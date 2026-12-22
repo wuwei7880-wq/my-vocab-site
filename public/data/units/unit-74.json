@@ -1,0 +1,62 @@
+[
+  {
+    "id": 3669,
+    "word": "panel",
+    "phonetic": "/ˈpænl/",
+    "unit": 74,
+    "core_vibe": {
+      "summary": "一块独立规整的“面/板”，或一排坐定发声的“专家席”",
+      "imagery": "先想一块方方正正的木板、太阳能板或汽车仪表盘；再把镜头拉远——评委们并排坐在一张长木板桌后，就成了“专家评审团 / 讨论小组”。"
+    },
+    "usages": [
+      {
+        "chunk": "control panel / solar panel",
+        "sentence": "Check the indicator light on the control panel before restarting the system.",
+        "translation": "重启系统之前，先看一下控制面板上的指示灯。",
+        "role": "实体面板 / 仪表板 / 太阳能板"
+      },
+      {
+        "chunk": "a panel of experts / judges",
+        "sentence": "A panel of five independent judges will score each startup pitch.",
+        "translation": "一个由五位独立评委组成的评审团将为每个创业路演打分。",
+        "role": "专家小组 / 评审团"
+      },
+      {
+        "chunk": "panel discussion",
+        "sentence": "The conference closed with a lively panel discussion on AI safety.",
+        "translation": "大会以一场关于 AI 安全的精彩圆桌讨论收尾。",
+        "role": "圆桌论坛 / 专题座谈"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "penal",
+        "tip": "a 变 e 意思天差地别：penal 跟 penalty（惩罚）同源，意思是“刑法的、刑事的”（如 penal code 刑法典）。"
+      },
+      {
+        "word": "pannel",
+        "tip": "常见拼写坑！标准拼法只有一个 n（panel），别顺手双写成了 pannel。"
+      },
+      {
+        "word": "canal",
+        "tip": "首字母不同容易扫视看错：canal 是“运河、水道”，panel 才是“面板/小组”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "panel",
+        "scenario": "指镶嵌成块的“面板”，或受邀点评、讨论的“专家席 / 评审小组”。"
+      },
+      {
+        "word": "board",
+        "scenario": "泛指木板、白板，引申为掌握实权的“董事会 / 委员会”（如 board of directors）。"
+      },
+      {
+        "word": "committee",
+        "scenario": "偏正式行政架构的“委员会”，通常为处理某项长期事务而设立。"
+      }
+    ],
+    "memory_hook": "一块“板”叫 panel，坐在一块长桌板后点评的一排专家也叫 panel；记住只有一个 n，e 开头（penal）是刑法。",
+    "pos": "n."
+  }
+]

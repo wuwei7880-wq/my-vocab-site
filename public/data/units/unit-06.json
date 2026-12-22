@@ -1,0 +1,62 @@
+[
+  {
+    "id": 275,
+    "word": "restrain",
+    "phonetic": "/rɪˈstreɪn/",
+    "unit": 6,
+    "core_vibe": {
+      "summary": "往回死死拉住，不让冲出去或失控",
+      "imagery": "就像手里紧紧攥着缰绳，把一匹要往前冲的烈马往后拽住——无论是拉住别人别动手，还是按住自己别发火、别笑出声。"
+    },
+    "usages": [
+      {
+        "chunk": "restrain oneself from doing sth",
+        "sentence": "She could barely restrain herself from laughing during the tense meeting.",
+        "translation": "在紧张的会议上，她差点没憋住笑出声来。",
+        "role": "克制自己的冲动 / 憋住不做某事"
+      },
+      {
+        "chunk": "restrain anger / laughter / tears",
+        "sentence": "He tried hard to restrain his anger when he saw the broken prototype.",
+        "translation": "看到摔坏的原型机，他极力压住心里的火气。",
+        "role": "压抑某种强烈情绪"
+      },
+      {
+        "chunk": "physically restrain someone",
+        "sentence": "Security guards had to restrain the fan who rushed onto the stage.",
+        "translation": "保安不得不按住那个冲上舞台的粉丝。",
+        "role": "用外力按住、制止某人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "retain",
+        "tip": "少了中间的 s 和 r：retain 是“留住、保留”（比如保留记忆、留住客户），没有“用力拽住”的对抗感。"
+      },
+      {
+        "word": "strain",
+        "tip": "去掉前缀 re-：strain 是“绷太紧、拉伤、过滤”，强调把弦拉到极限，而不是“往回拉住”。"
+      },
+      {
+        "word": "refrain",
+        "tip": "拼写像双胞胎：refrain 不及物，常说 refrain from doing（主动克制、忍住不做，多用于告示牌，如请勿吸烟），语气更书面客气。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "restrain",
+        "scenario": "强调“用力拽住、压住”，对象可以是情绪、冲动，也可以是活生生的人（有明显对抗感）。"
+      },
+      {
+        "word": "control",
+        "scenario": "最中性百搭的“控制、掌控”，既能控方向也能控情绪，不一定有“拼命憋住”的费劲感。"
+      },
+      {
+        "word": "curb",
+        "scenario": "新闻高频词，原意马勒/路沿，专指“遏制、勒住”通胀、消费、排放等抽象趋势。"
+      }
+    ],
+    "memory_hook": "re（往回）+ strain（拉紧）= 往回拽紧缰绳；见到 retain 别看花眼，少了个 s 就变成“保留”。",
+    "pos": "v."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1635,
+    "word": "transit",
+    "phonetic": "/ˈtrænzɪt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "人或货正在“穿过去、在路上、中转中”的流动状态",
+      "imagery": "像机场里写着“Transfer / Transit”的转机通道，或者物流追踪页上那句“运输途中”——重点不在起点和终点，而在“穿过中间这一段”。"
+    },
+    "usages": [
+      {
+        "chunk": "in transit",
+        "sentence": "Your parcel is currently in transit and should arrive by Friday.",
+        "translation": "你的包裹目前正在运输途中，预计周五送达。",
+        "role": "物流高频短语：在运输途中 / 运送中"
+      },
+      {
+        "chunk": "public transit",
+        "sentence": "Living near public transit saves me nearly an hour of commuting every day.",
+        "translation": "住在公共交通附近让我每天省下近一小时通勤时间。",
+        "role": "北美高频表达：公共交通系统（地铁、公交等）"
+      },
+      {
+        "chunk": "transit visa / transit hub",
+        "sentence": "Passengers staying inside the terminal for under 24 hours do not need a transit visa.",
+        "translation": "在航站楼内停留不超过 24 小时的旅客不需要过境签证。",
+        "role": "过境 / 中转枢纽"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transition",
+        "tip": "多出 -ion 后缀就变抽象了：transition 是“过渡、转型”（比如从学生到职场、能源转型），而 transit 更偏向物理上的“运送、中转、公交”。"
+      },
+      {
+        "word": "transmit",
+        "tip": "词尾是 mit（送出）：transmit 是“发射信号、传播病毒、传送数据”，不是人坐地铁或包裹在路上。"
+      },
+      {
+        "word": "transient",
+        "tip": "多了 en：transient 是形容词“转瞬即逝的、短暂的”（一晃就过去了）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transit",
+        "scenario": "强调“途中、过境、公共交通网络”，常见搭配 in transit / public transit。"
+      },
+      {
+        "word": "transport",
+        "scenario": "更泛指“运输行为或交通工具”（英式常说 public transport，美式更爱说 public transit）。"
+      },
+      {
+        "word": "commute",
+        "scenario": "专指每天家和公司之间“往返上下班通勤”，不用于货物运输。"
+      }
+    ],
+    "memory_hook": "trans（穿过）+ it（走）= 穿行而过；包裹在路上是 in transit，人生阶段转型才用 transition。",
+    "pos": "n. / v."
+  }
+]

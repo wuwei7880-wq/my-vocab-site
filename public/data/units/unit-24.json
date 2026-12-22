@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1195,
+    "word": "margin",
+    "phonetic": "/ˈmɑːrdʒɪn/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "最外圈留出来的“边儿”——纸页留白、安全余量、或赚头差价",
+      "imagery": "先看一张 A4 纸四周空出来的白边（页边距）；再把这圈“多出来的空间”套进生活：比对手多赢的票数、比成本多赚的利润、留给犯错的缓冲余地，全都是 margin。"
+    },
+    "usages": [
+      {
+        "chunk": "profit margin",
+        "sentence": "Rising shipping costs have squeezed our profit margin this quarter.",
+        "translation": "不断上涨的运费挤压了我们本季度的利润率。",
+        "role": "商业核心词：利润率 / 利润空间"
+      },
+      {
+        "chunk": "margin of error / safety margin",
+        "sentence": "When launching a rocket, there is virtually no margin for error.",
+        "translation": "发射火箭时，几乎没有任何容错余地。",
+        "role": "容错空间 / 安全余量"
+      },
+      {
+        "chunk": "win by a narrow margin",
+        "sentence": "The home team won the championship by a razor-thin margin.",
+        "translation": "主队以微弱优势拿下了冠军。",
+        "role": "（比分、票数的）差距、优势幅度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "marginal",
+        "tip": "形容词变形：表示“边缘的、微不足道的”（如 marginal improvement 微小改进），经济学里也指“边际的”（marginal cost）。"
+      },
+      {
+        "word": "margarine",
+        "tip": "千万别看串行！margarine 是“人造黄油”，和页边距、利润率八竿子打不着。"
+      },
+      {
+        "word": "marine",
+        "tip": "少了 g：marine 是“海洋的、海军陆战队的”，margin 才有“边缘、余量”的意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "margin",
+        "scenario": "强调“留出来的宽窄空间”：页边距、利润空间、容错余地、领先幅度。"
+      },
+      {
+        "word": "edge",
+        "scenario": "偏向“尖锐的边沿”或“竞争优势”（have an edge），没有“页边留白”的感觉。"
+      },
+      {
+        "word": "gap",
+        "scenario": "强调两者之间空出来的“缺口、鸿沟、代沟”，通常指需要填补的不足，而不是安全余量。"
+      }
+    ],
+    "memory_hook": "写 CSS 的人秒懂：margin 就是四周留出的“边空”——纸上叫页边距，账上叫利润空间，赛场上叫领先余量。",
+    "pos": "n."
+  }
+]

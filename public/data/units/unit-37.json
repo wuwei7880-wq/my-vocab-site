@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1847,
+    "word": "neat",
+    "phonetic": "/niːt/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "利落干净、恰到好处——既能夸桌面整洁，也能夸点子“真妙”",
+      "imagery": "一排码得齐刷刷的书、一段没有多余废话的巧思代码、或一杯不加冰不掺水的纯威士忌——核心都是“清爽、不拖泥带水、看着就舒服”。"
+    },
+    "usages": [
+      {
+        "chunk": "keep it neat and tidy",
+        "sentence": "She keeps her desk remarkably neat, with every cable tucked out of sight.",
+        "translation": "她的办公桌收拾得格外利落，每根线都藏得看不见。",
+        "role": "整洁利落、井井有条"
+      },
+      {
+        "chunk": "a neat trick / neat solution",
+        "sentence": "That's a really neat workaround for handling large JSON files.",
+        "translation": "那个处理大体积 JSON 文件的变通办法真巧妙。",
+        "role": "口语高频：巧妙的、很赞的、干脆漂亮的"
+      },
+      {
+        "chunk": "whisky neat",
+        "sentence": "He ordered a single malt whisky neat at the quiet hotel bar.",
+        "translation": "他在安静的酒店酒吧点了一杯不加冰的纯单一麦芽威士忌。",
+        "role": "饮品地道用法：纯饮（不加冰、不兑水）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "near",
+        "tip": "尾字母 t 变 r：near 是“靠近、附近”，neat 是“整洁的、巧妙的”。"
+      },
+      {
+        "word": "meat",
+        "tip": "首字母 m/n 一字之差，快速阅读时别看成“肉”。"
+      },
+      {
+        "word": "knit",
+        "tip": "发音和拼写容易混：knit /nɪt/ 是“编织毛衣”（k 不发音），neat /niːt/ 是长音“整洁利落”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "neat",
+        "scenario": "除了“整齐干净”，还带着“小巧利落、机灵巧妙”的夸赞感（美国口语常单说 Neat! = 酷/真不错）。"
+      },
+      {
+        "word": "tidy",
+        "scenario": "更专注在“收拾得井井有条、不乱丢东西”，一般不拿来夸一个创意很酷。"
+      },
+      {
+        "word": "clean",
+        "scenario": "强调“卫生、无污渍”（洗干净了）；桌子可以很 clean（没灰），但东西乱堆就不 neat。"
+      }
+    ],
+    "memory_hook": "clean 是没灰尘，tidy 是收好了，neat 是“又齐整又利落，看着极度舒适”——美剧里夸人点子妙也会直接喊一句 Neat!",
+    "pos": "adj."
+  }
+]
