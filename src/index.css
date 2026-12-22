@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-paper: #f8f7f3;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f2f0ea;
+  --color-ink: #181715;
+  --color-ink-muted: #5d5952;
+  --color-ink-subtle: #8b857b;
+  --color-hairline: #e7e3da;
+
+  --color-obsidian: #111110;
+  --color-obsidian-card: #191917;
+  --color-obsidian-elevated: #22221f;
+  --color-alabaster: #f2f0eb;
+  --color-alabaster-muted: #aba69d;
+  --color-alabaster-subtle: #78736a;
+  --color-obsidian-line: #2a2925;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-image: radial-gradient(
+      circle at 15% 0%,
+      rgba(217, 165, 85, 0.055),
+      transparent 42%
+    );
+  }
+
+  .dark body {
+    background-image: radial-gradient(
+      circle at 15% 0%,
+      rgba(217, 165, 85, 0.05),
+      transparent 45%
+    );
+  }
+}
+
+/* Tactile card depth */
+.editorial-card {
+  box-shadow:
+    0 1px 2px rgba(24, 23, 21, 0.04),
+    0 10px 30px -12px rgba(24, 23, 21, 0.07);
+}
+
+.dark .editorial-card {
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.35),
+    0 14px 36px -14px rgba(0, 0, 0, 0.55);
+}
+
+/* Subtle sticky note texture */
+.memory-note {
+  background: linear-gradient(135deg, #fffbe8 0%, #fef4cc 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    0 2px 6px rgba(146, 108, 16, 0.08);
+}
+
+.dark .memory-note {
+  background: linear-gradient(135deg, rgba(161, 118, 22, 0.2) 0%, rgba(120, 84, 14, 0.16) 100%);
+  box-shadow: inset 0 1px 0 rgba(251, 211, 102, 0.09);
+}
+
+/* Subtle fade-in animation for word transitions */
+@keyframes cardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-card-in {
+  animation: cardFadeIn 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Clean custom scrollbars */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(139, 133, 123, 0.28);
+  border-radius: 9999px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(139, 133, 123, 0.45);
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "word": "restrain",
+    "phonetic": "/rɪˈstreɪn/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "往回死死拉住，不让冲出去或失控",
+      "imagery": "就像手里紧紧攥着缰绳，把一匹要往前冲的烈马往后拽住——无论是拉住别人别动手，还是按住自己别发火、别笑出声。"
+    },
+    "usages": [
+      {
+        "chunk": "restrain oneself from doing sth",
+        "sentence": "She could barely restrain herself from laughing during the tense meeting.",
+        "translation": "在紧张的会议上，她差点没憋住笑出声来。",
+        "role": "克制自己的冲动 / 憋住不做某事"
+      },
+      {
+        "chunk": "restrain anger / laughter / tears",
+        "sentence": "He tried hard to restrain his anger when he saw the broken prototype.",
+        "translation": "看到摔坏的原型机，他极力压住心里的火气。",
+        "role": "压抑某种强烈情绪"
+      },
+      {
+        "chunk": "physically restrain someone",
+        "sentence": "Security guards had to restrain the fan who rushed onto the stage.",
+        "translation": "保安不得不按住那个冲上舞台的粉丝。",
+        "role": "用外力按住、制止某人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "retain",
+        "tip": "少了中间的 s 和 r：retain 是“留住、保留”（比如保留记忆、留住客户），没有“用力拽住”的对抗感。"
+      },
+      {
+        "word": "strain",
+        "tip": "去掉前缀 re-：strain 是“绷太紧、拉伤、过滤”，强调把弦拉到极限，而不是“往回拉住”。"
+      },
+      {
+        "word": "refrain",
+        "tip": "拼写像双胞胎：refrain 不及物，常说 refrain from doing（主动克制、忍住不做，多用于告示牌，如请勿吸烟），语气更书面客气。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "restrain",
+        "scenario": "强调“用力拽住、压住”，对象可以是情绪、冲动，也可以是活生生的人（有明显对抗感）。"
+      },
+      {
+        "word": "control",
+        "scenario": "最中性百搭的“控制、掌控”，既能控方向也能控情绪，不一定有“拼命憋住”的费劲感。"
+      },
+      {
+        "word": "curb",
+        "scenario": "新闻高频词，原意马勒/路沿，专指“遏制、勒住”通胀、消费、排放等抽象趋势。"
+      }
+    ],
+    "memory_hook": "re（往回）+ strain（拉紧）= 往回拽紧缰绳；见到 retain 别看花眼，少了个 s 就变成“保留”。",
+    "pos": "v."
+  },
+  {
+    "id": 2,
+    "word": "panel",
+    "phonetic": "/ˈpænl/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "一块独立规整的“面/板”，或一排坐定发声的“专家席”",
+      "imagery": "先想一块方方正正的木板、太阳能板或汽车仪表盘；再把镜头拉远——评委们并排坐在一张长木板桌后，就成了“专家评审团 / 讨论小组”。"
+    },
+    "usages": [
+      {
+        "chunk": "control panel / solar panel",
+        "sentence": "Check the indicator light on the control panel before restarting the system.",
+        "translation": "重启系统之前，先看一下控制面板上的指示灯。",
+        "role": "实体面板 / 仪表板 / 太阳能板"
+      },
+      {
+        "chunk": "a panel of experts / judges",
+        "sentence": "A panel of five independent judges will score each startup pitch.",
+        "translation": "一个由五位独立评委组成的评审团将为每个创业路演打分。",
+        "role": "专家小组 / 评审团"
+      },
+      {
+        "chunk": "panel discussion",
+        "sentence": "The conference closed with a lively panel discussion on AI safety.",
+        "translation": "大会以一场关于 AI 安全的精彩圆桌讨论收尾。",
+        "role": "圆桌论坛 / 专题座谈"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "penal",
+        "tip": "a 变 e 意思天差地别：penal 跟 penalty（惩罚）同源，意思是“刑法的、刑事的”（如 penal code 刑法典）。"
+      },
+      {
+        "word": "pannel",
+        "tip": "常见拼写坑！标准拼法只有一个 n（panel），别顺手双写成了 pannel。"
+      },
+      {
+        "word": "canal",
+        "tip": "首字母不同容易扫视看错：canal 是“运河、水道”，panel 才是“面板/小组”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "panel",
+        "scenario": "指镶嵌成块的“面板”，或受邀点评、讨论的“专家席 / 评审小组”。"
+      },
+      {
+        "word": "board",
+        "scenario": "泛指木板、白板，引申为掌握实权的“董事会 / 委员会”（如 board of directors）。"
+      },
+      {
+        "word": "committee",
+        "scenario": "偏正式行政架构的“委员会”，通常为处理某项长期事务而设立。"
+      }
+    ],
+    "memory_hook": "一块“板”叫 panel，坐在一块长桌板后点评的一排专家也叫 panel；记住只有一个 n，e 开头（penal）是刑法。",
+    "pos": "n."
+  },
+  {
+    "id": 3,
+    "word": "transit",
+    "phonetic": "/ˈtrænzɪt/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "人或货正在“穿过去、在路上、中转中”的流动状态",
+      "imagery": "像机场里写着“Transfer / Transit”的转机通道，或者物流追踪页上那句“运输途中”——重点不在起点和终点，而在“穿过中间这一段”。"
+    },
+    "usages": [
+      {
+        "chunk": "in transit",
+        "sentence": "Your parcel is currently in transit and should arrive by Friday.",
+        "translation": "你的包裹目前正在运输途中，预计周五送达。",
+        "role": "物流高频短语：在运输途中 / 运送中"
+      },
+      {
+        "chunk": "public transit",
+        "sentence": "Living near public transit saves me nearly an hour of commuting every day.",
+        "translation": "住在公共交通附近让我每天省下近一小时通勤时间。",
+        "role": "北美高频表达：公共交通系统（地铁、公交等）"
+      },
+      {
+        "chunk": "transit visa / transit hub",
+        "sentence": "Passengers staying inside the terminal for under 24 hours do not need a transit visa.",
+        "translation": "在航站楼内停留不超过 24 小时的旅客不需要过境签证。",
+        "role": "过境 / 中转枢纽"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transition",
+        "tip": "多出 -ion 后缀就变抽象了：transition 是“过渡、转型”（比如从学生到职场、能源转型），而 transit 更偏向物理上的“运送、中转、公交”。"
+      },
+      {
+        "word": "transmit",
+        "tip": "词尾是 mit（送出）：transmit 是“发射信号、传播病毒、传送数据”，不是人坐地铁或包裹在路上。"
+      },
+      {
+        "word": "transient",
+        "tip": "多了 en：transient 是形容词“转瞬即逝的、短暂的”（一晃就过去了）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transit",
+        "scenario": "强调“途中、过境、公共交通网络”，常见搭配 in transit / public transit。"
+      },
+      {
+        "word": "transport",
+        "scenario": "更泛指“运输行为或交通工具”（英式常说 public transport，美式更爱说 public transit）。"
+      },
+      {
+        "word": "commute",
+        "scenario": "专指每天家和公司之间“往返上下班通勤”，不用于货物运输。"
+      }
+    ],
+    "memory_hook": "trans（穿过）+ it（走）= 穿行而过；包裹在路上是 in transit，人生阶段转型才用 transition。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4,
+    "word": "margin",
+    "phonetic": "/ˈmɑːrdʒɪn/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "最外圈留出来的“边儿”——纸页留白、安全余量、或赚头差价",
+      "imagery": "先看一张 A4 纸四周空出来的白边（页边距）；再把这圈“多出来的空间”套进生活：比对手多赢的票数、比成本多赚的利润、留给犯错的缓冲余地，全都是 margin。"
+    },
+    "usages": [
+      {
+        "chunk": "profit margin",
+        "sentence": "Rising shipping costs have squeezed our profit margin this quarter.",
+        "translation": "不断上涨的运费挤压了我们本季度的利润率。",
+        "role": "商业核心词：利润率 / 利润空间"
+      },
+      {
+        "chunk": "margin of error / safety margin",
+        "sentence": "When launching a rocket, there is virtually no margin for error.",
+        "translation": "发射火箭时，几乎没有任何容错余地。",
+        "role": "容错空间 / 安全余量"
+      },
+      {
+        "chunk": "win by a narrow margin",
+        "sentence": "The home team won the championship by a razor-thin margin.",
+        "translation": "主队以微弱优势拿下了冠军。",
+        "role": "（比分、票数的）差距、优势幅度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "marginal",
+        "tip": "形容词变形：表示“边缘的、微不足道的”（如 marginal improvement 微小改进），经济学里也指“边际的”（marginal cost）。"
+      },
+      {
+        "word": "margarine",
+        "tip": "千万别看串行！margarine 是“人造黄油”，和页边距、利润率八竿子打不着。"
+      },
+      {
+        "word": "marine",
+        "tip": "少了 g：marine 是“海洋的、海军陆战队的”，margin 才有“边缘、余量”的意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "margin",
+        "scenario": "强调“留出来的宽窄空间”：页边距、利润空间、容错余地、领先幅度。"
+      },
+      {
+        "word": "edge",
+        "scenario": "偏向“尖锐的边沿”或“竞争优势”（have an edge），没有“页边留白”的感觉。"
+      },
+      {
+        "word": "gap",
+        "scenario": "强调两者之间空出来的“缺口、鸿沟、代沟”，通常指需要填补的不足，而不是安全余量。"
+      }
+    ],
+    "memory_hook": "写 CSS 的人秒懂：margin 就是四周留出的“边空”——纸上叫页边距，账上叫利润空间，赛场上叫领先余量。",
+    "pos": "n."
+  },
+  {
+    "id": 5,
+    "word": "neat",
+    "phonetic": "/niːt/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "利落干净、恰到好处——既能夸桌面整洁，也能夸点子“真妙”",
+      "imagery": "一排码得齐刷刷的书、一段没有多余废话的巧思代码、或一杯不加冰不掺水的纯威士忌——核心都是“清爽、不拖泥带水、看着就舒服”。"
+    },
+    "usages": [
+      {
+        "chunk": "keep it neat and tidy",
+        "sentence": "She keeps her desk remarkably neat, with every cable tucked out of sight.",
+        "translation": "她的办公桌收拾得格外利落，每根线都藏得看不见。",
+        "role": "整洁利落、井井有条"
+      },
+      {
+        "chunk": "a neat trick / neat solution",
+        "sentence": "That's a really neat workaround for handling large JSON files.",
+        "translation": "那个处理大体积 JSON 文件的变通办法真巧妙。",
+        "role": "口语高频：巧妙的、很赞的、干脆漂亮的"
+      },
+      {
+        "chunk": "whisky neat",
+        "sentence": "He ordered a single malt whisky neat at the quiet hotel bar.",
+        "translation": "他在安静的酒店酒吧点了一杯不加冰的纯单一麦芽威士忌。",
+        "role": "饮品地道用法：纯饮（不加冰、不兑水）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "near",
+        "tip": "尾字母 t 变 r：near 是“靠近、附近”，neat 是“整洁的、巧妙的”。"
+      },
+      {
+        "word": "meat",
+        "tip": "首字母 m/n 一字之差，快速阅读时别看成“肉”。"
+      },
+      {
+        "word": "knit",
+        "tip": "发音和拼写容易混：knit /nɪt/ 是“编织毛衣”（k 不发音），neat /niːt/ 是长音“整洁利落”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "neat",
+        "scenario": "除了“整齐干净”，还带着“小巧利落、机灵巧妙”的夸赞感（美国口语常单说 Neat! = 酷/真不错）。"
+      },
+      {
+        "word": "tidy",
+        "scenario": "更专注在“收拾得井井有条、不乱丢东西”，一般不拿来夸一个创意很酷。"
+      },
+      {
+        "word": "clean",
+        "scenario": "强调“卫生、无污渍”（洗干净了）；桌子可以很 clean（没灰），但东西乱堆就不 neat。"
+      }
+    ],
+    "memory_hook": "clean 是没灰尘，tidy 是收好了，neat 是“又齐整又利落，看着极度舒适”——美剧里夸人点子妙也会直接喊一句 Neat!",
+    "pos": "adj."
+  }
+]

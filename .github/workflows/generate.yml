@@ -1,0 +1,57 @@
+name: Auto Generate Vocabulary Data
+
+on:
+  schedule:
+    # 每小时自动运行一次（UTC 整点）
+    - cron: '0 * * * *'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: '本次最多生成多少个未生成单词'
+        required: false
+        default: '100'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vocab-auto-generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Gemini vocabulary batch generator
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          LIMIT="${{ github.event.inputs.limit || '100' }}"
+          python scripts/generate_vocab.py --limit "$LIMIT"
+
+      - name: Commit and push updated data (skip if all generated)
+        run: |
+          if [ -z "$(git status --porcelain public/data scripts/generated_cache.json)" ]; then
+            echo "wordlist.txt 已全部生成完毕或无新变更，自动跳过提交。"
+            exit 0
+          fi
+
+          TOTAL=$(grep -cve '^\s*$' wordlist.txt || echo 4000)
+          DONE=$(python3 -c 'import json; print(len(json.load(open("public/data/index.json", encoding="utf-8"))))')
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add public/data scripts/generated_cache.json
+          git commit -m "chore(vocab): auto-generate vocabulary batch (${DONE}/${TOTAL})"
+          git push
