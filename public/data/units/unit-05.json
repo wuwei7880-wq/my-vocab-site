@@ -1742,5 +1742,417 @@
     ],
     "memory_hook": "satisfy（满足）的过去分词作形容词，挂上 -ed，表示人被满足后的开心状态。",
     "pos": "adj."
+  },
+  {
+    "id": 241,
+    "word": "satisfactory",
+    "phonetic": "/ˌsætɪsˈfæktəri/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "刚刚好及格，达到了基本要求，没有惊喜但也没有毛病。",
+      "imagery": "你交了一份作业，老师打了个“Pass”，没有夸奖但也没扣分。这就是satisfactory，勉强过关，说得过去。"
+    },
+    "usages": [
+      {
+        "chunk": "satisfactory progress",
+        "sentence": "The student has made satisfactory progress this term.",
+        "translation": "这个学生这学期取得了令人满意的进步。",
+        "role": "学业评价"
+      },
+      {
+        "chunk": "reach a satisfactory result",
+        "sentence": "We need to reach a satisfactory result by Friday.",
+        "translation": "我们需要在周五前达成一个满意的结果。",
+        "role": "商务谈判"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "satisfaction",
+        "tip": "词尾是-ion，是名词“满意”；而satisfactory是-ory结尾，是形容词“满意的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "adequate",
+        "scenario": "强调刚好够用、凑合，比satisfactory更偏向“勉强达标”。"
+      },
+      {
+        "word": "acceptable",
+        "scenario": "强调可以接受，没达到优秀但也不会被拒绝。"
+      }
+    ],
+    "memory_hook": "satis（足够）+ factory（工厂）→ 工厂生产的东西刚刚好达到标准，也就是“勉强合格的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 242,
+    "word": "satisfaction",
+    "phonetic": "/ˌsætɪsˈfækʃn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "愿望被满足后的那种通体舒畅、心里踏实的爽感。",
+      "imagery": "大汗淋漓后喝下一大杯冰可乐，或者辛辛苦苦加班终于把Bug修好的一瞬间，那种深吸一口气的爽快就是satisfaction。"
+    },
+    "usages": [
+      {
+        "chunk": "a sense of satisfaction",
+        "sentence": "She felt a deep sense of satisfaction after finishing the marathon.",
+        "translation": "跑完马拉松后，她感到了一种深深的满足感。",
+        "role": "情感表达"
+      },
+      {
+        "chunk": "job satisfaction",
+        "sentence": "Higher salary does not always guarantee high job satisfaction.",
+        "translation": "更高的薪水并不总是能保证高度的工作满意度。",
+        "role": "职场讨论"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "satisfactory",
+        "tip": "带有-tory的是形容词，而带有-ction的是名词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fulfillment",
+        "scenario": "偏向精神上的实现感和人生价值的满足，比较宏大。"
+      },
+      {
+        "word": "pleasure",
+        "scenario": "单纯的快乐、高兴，不一定有“愿望被达成”的深度满足感。"
+      }
+    ],
+    "memory_hook": "动词 satisfy 变名词，把 fy 变成 ction，表示“被满足的状态（爽感）”。",
+    "pos": "n."
+  },
+  {
+    "id": 243,
+    "word": "receive",
+    "phonetic": "/rɪˈsiːv/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "被动地把别人递过来的东西接在手里或收进脑子里。",
+      "imagery": "你站在门口，快递员把包裹递过来，你伸手接住。或者别人对你说话，你耳朵“接收”到信息，这就叫receive。"
+    },
+    "usages": [
+      {
+        "chunk": "receive a message",
+        "sentence": "Did you receive my text message this morning?",
+        "translation": "你今天早上收到我的短信了吗？",
+        "role": "日常沟通"
+      },
+      {
+        "chunk": "receive an award",
+        "sentence": "She was invited to receive the award in person.",
+        "translation": "她被邀请亲自去领奖。",
+        "role": "正式场合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "achieve",
+        "tip": "长得像，但achieve是“通过努力达成目标”，而receive是“被动接收”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "get",
+        "scenario": "最口语化、最万能的“得到”，几乎可以替换所有receive。"
+      },
+      {
+        "word": "accept",
+        "scenario": "receive是“收到（包裹）”，accept是“打开并开心地收下（心意/邀请）”。"
+      }
+    ],
+    "memory_hook": "注意拼写是 i-e，不是 e-i。口诀：ei/ie不分时，记住 receive 是“i在前e在后”。",
+    "pos": "v."
+  },
+  {
+    "id": 244,
+    "word": "receiver",
+    "phonetic": "/rɪˈsiːvər/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "专门负责接东西的那个人、那部机器或那个端点。",
+      "imagery": "老式座机电话被你拿起来的那一部分（话筒），或者美式橄榄球场上专门跑过去接球的队员，他们都是receiver。"
+    },
+    "usages": [
+      {
+        "chunk": "pick up the receiver",
+        "sentence": "He picked up the receiver and dialed the number.",
+        "translation": "他拿起话筒拨了号码。",
+        "role": "打电话动作"
+      },
+      {
+        "chunk": "radio receiver",
+        "sentence": "The rescue team set up a satellite receiver in the mountains.",
+        "translation": "救援队在山里架设了一个卫星接收器。",
+        "role": "设备器材"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "receptionist",
+        "tip": "receiver是“接收器/接信人”，receptionist是“酒店前台接待员”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "recipient",
+        "scenario": "常用于正式场合，指“收件人、受赠人”（如奖金或邮件的接收者）。"
+      }
+    ],
+    "memory_hook": "receive（接收）+ er（人或物）= 接收者 / 接收器，毫无记忆负担。",
+    "pos": "n."
+  },
+  {
+    "id": 245,
+    "word": "receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "证明你买过东西、付过钱的那张薄薄的小纸条。",
+      "imagery": "你在超市结账，收银机吐出长长的一条纸，上面写着你买的每一样东西和总价，这就是receipt（注意中间的p不发音）。"
+    },
+    "usages": [
+      {
+        "chunk": "keep the receipt",
+        "sentence": "Make sure to keep the receipt in case you need to return the shoes.",
+        "translation": "一定要留好小票，以防你需要退这双鞋。",
+        "role": "购物常识"
+      },
+      {
+        "chunk": "upon receipt of",
+        "sentence": "Payment is due upon receipt of the invoice.",
+        "translation": "收到发票后即须付款。",
+        "role": "商务财务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "recipe",
+        "tip": "recipe是“菜谱、烹饪法”，receipt是“收据、发票”，千万别买完单管老板要 recipe。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sales slip",
+        "scenario": "更口语化的说法，指购物小票。"
+      }
+    ],
+    "memory_hook": "源自 receive（收到），把v变成pt。记住 p 是哑音不发音，读作 /rɪˈsiːt/。",
+    "pos": "n."
+  },
+  {
+    "id": 246,
+    "word": "receptionist",
+    "phonetic": "/rɪˈsepʃənɪst/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "公司大门或酒店大堂里那个笑脸迎人、接电话的小哥哥小姐姐。",
+      "imagery": "你一走进高级酒店大堂，前台桌子后面坐着的那位微笑着问“请问有什么可以帮您”的工作人员，就是receptionist。"
+    },
+    "usages": [
+      {
+        "chunk": "speak to the receptionist",
+        "sentence": "Please check in with the receptionist when you arrive.",
+        "translation": "你到达时请先跟前台接待员登记。",
+        "role": "商务拜访"
+      },
+      {
+        "chunk": "hotel receptionist",
+        "sentence": "She works as a receptionist at a four-star hotel.",
+        "translation": "她在一家四星级酒店担任前台接待员。",
+        "role": "职业介绍"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reception",
+        "tip": "reception是“接待会/前台区域”，加上 -ist 就变成了“在前台工作的那个人”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "front desk clerk",
+        "scenario": "美式英语中常用，指前台办事员。"
+      },
+      {
+        "word": "host",
+        "scenario": "偏向餐厅或活动的主办、迎宾，不完全是办公室前台。"
+      }
+    ],
+    "memory_hook": "reception（接待）+ ist（从事某职业的人）= 前台接待员。长尾巴单词慢慢拆。",
+    "pos": "n."
+  },
+  {
+    "id": 247,
+    "word": "reception",
+    "phonetic": "/rɪˈsepʃn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "对来客的盛大欢迎仪式，或者手机信号好不好。",
+      "imagery": "婚礼结束后大家一起吃喜酒的晚宴叫wedding reception；你在电梯里看手机显示没信号，就会抱怨“这里reception太差了”。"
+    },
+    "usages": [
+      {
+        "chunk": "bad reception",
+        "sentence": "I cannot hear you clearly because of the bad cell reception.",
+        "translation": "手机信号太差，我听不清你说话。",
+        "role": "通信故障"
+      },
+      {
+        "chunk": "wedding reception",
+        "sentence": "The couple hosted a big reception for 200 guests.",
+        "translation": "这对新人为200名宾客举办了一场盛大的婚宴。",
+        "role": "社交活动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "perception",
+        "tip": "perception是“感知、看法”，reception是“接待/信号”，首字母不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "welcome",
+        "scenario": "单纯的欢迎，而reception更偏向官方、正式的招待活动。"
+      },
+      {
+        "word": "signal",
+        "scenario": "指手机或Wi-Fi信号时，和reception完全同义。"
+      }
+    ],
+    "memory_hook": "receive 的名词变形，把“接收客人”延伸为“招待会”和“接收信号”。",
+    "pos": "n."
+  },
+  {
+    "id": 248,
+    "word": "accept",
+    "phonetic": "/əkˈsept/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "主动伸手接过来，并且打心眼里点头答应、笑纳。",
+      "imagery": "别人向你求婚，你开心地把戒指接过来戴上；或者公司发来Offer，你回复“我接受”。这就是accept，有主观同意的意味。"
+    },
+    "usages": [
+      {
+        "chunk": "accept an offer",
+        "sentence": "He decided to accept the job offer from Google.",
+        "translation": "他决定接受谷歌的工作邀请。",
+        "role": "职场选择"
+      },
+      {
+        "chunk": "accept responsibility",
+        "sentence": "A good leader must learn to accept responsibility for mistakes.",
+        "translation": "一个优秀的领导必须学会为错误承担责任。",
+        "role": "领导力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "except",
+        "tip": "except是“把……除外”，accept是“欣然接受”，发音极像但意思相反，大坑！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "take",
+        "scenario": "单纯的拿取，没有accept那种“心里认可、同意”的高兴劲儿。"
+      },
+      {
+        "word": "receive",
+        "scenario": "receive是客观收到，accept是主观高兴地收下。"
+      }
+    ],
+    "memory_hook": "ac（去）+ cept（拿）= 主动去拿、去接受。注意别和 except（除了）搞混。",
+    "pos": "v."
+  },
+  {
+    "id": 249,
+    "word": "concept",
+    "phonetic": "/ˈkɒnsept/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "大脑里那个最初的、抽象的点子或核心概念。",
+      "imagery": "设计师脑子里突然蹦出来的“把手机做成香蕉形状”的最初构思，或者课本里的“相对论”概念，这就是concept。"
+    },
+    "usages": [
+      {
+        "chunk": "brand new concept",
+        "sentence": "This cafe introduces a completely brand new concept to the city.",
+        "translation": "这家咖啡馆向这座城市引入了一个全新的概念。",
+        "role": "商业创意"
+      },
+      {
+        "chunk": "grasp the concept",
+        "sentence": "It took me a while to grasp the core concept of quantum physics.",
+        "translation": "我花了点时间才理解量子物理的核心概念。",
+        "role": "学习理解"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "concert",
+        "tip": "concert是“音乐会”，concept是“概念”，尾缀t和pt的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "idea",
+        "scenario": "更日常、更口语化的“想法、主意”，concept更偏向理论和系统化。"
+      },
+      {
+        "word": "notion",
+        "scenario": "带有主观色彩的“看法、见解”，有时指不太成熟的观念。"
+      }
+    ],
+    "memory_hook": "con（共同）+ cept（抓取）= 把零散的想法共同抓在一起，形成一个“概念”。",
+    "pos": "n."
+  },
+  {
+    "id": 250,
+    "word": "occur",
+    "phonetic": "/əˈkɜːr/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "事情突然在眼前冒出来、发生了（多指客观事件）。",
+      "imagery": "走在路上突然天降大雨，或者脑子里突然闪过一个灵感，这种“毫无征兆地发生”就是occur。"
+    },
+    "usages": [
+      {
+        "chunk": "accidents occur",
+        "sentence": "Most car accidents occur during rush hour.",
+        "translation": "大多数车祸都发生在交通高峰期。",
+        "role": "客观陈述"
+      },
+      {
+        "chunk": "it occurs to someone",
+        "sentence": "It suddenly occurred to me that I had left my keys at home.",
+        "translation": "我突然想起来我的钥匙落在家里了。",
+        "role": "灵光一现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cur",
+        "tip": "occur 是双写 r，过去式 occurred 也要双写 r 加 ed，千万别漏写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "happen",
+        "scenario": "最常用的“发生”，口语和书面均可，非常百搭。"
+      },
+      {
+        "word": "take place",
+        "scenario": "指经过安排、计划好的事情“举行、发生”（如奥运会、会议）。"
+      }
+    ],
+    "memory_hook": "oc + cur（跑），事情跑到你面前来 -> 发生了。注意写过去式时要双写r。",
+    "pos": "v."
   }
 ]

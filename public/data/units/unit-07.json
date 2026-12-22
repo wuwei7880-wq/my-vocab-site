@@ -1,0 +1,52 @@
+[
+  {
+    "id": 301,
+    "word": "weaken",
+    "phonetic": "/ˈwiːkən/",
+    "unit": 7,
+    "core_vibe": {
+      "summary": "慢慢抽走力气，让本来强壮的东西逐渐变弱、减弱。",
+      "imagery": "台风在登陆陆地后，一路上遇到高山阻挡和摩擦，风力开始一点点被消耗、剥离，原本咆哮的狂风渐渐变得有气无力。"
+    },
+    "usages": [
+      {
+        "chunk": "weaken the economy",
+        "sentence": "Inflation continued to weaken the national economy.",
+        "translation": "通货膨胀持续削弱着国民经济。",
+        "role": "削弱经济"
+      },
+      {
+        "chunk": "weaken resolve",
+        "sentence": "The endless delays began to weaken their resolve.",
+        "translation": "无休止的拖延开始消磨他们的决心。",
+        "role": "消磨意志"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "waken",
+        "tip": "唤醒、醒来。把 weak 换成 wake 再加 n，变成动词“唤醒”。"
+      },
+      {
+        "word": "weapon",
+        "tip": "武器。千万别把 weaken 错认成 weapon 军火。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weaken",
+        "scenario": "指力量、影响力或信心逐渐变弱、被削弱。"
+      },
+      {
+        "word": "undermine",
+        "scenario": "暗中破坏、逐渐动摇根基（如信任或体制）。"
+      },
+      {
+        "word": "reduce",
+        "scenario": "指数量、规模或程度上的减少。"
+      }
+    ],
+    "memory_hook": "weak（虚弱的）+ en（动词后缀：使……）= 使……变虚弱、削弱。",
+    "pos": "v."
+  }
+]

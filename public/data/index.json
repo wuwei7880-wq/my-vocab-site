@@ -1680,11 +1680,431 @@
     "unit": 5
   },
   {
+    "id": 241,
+    "word": "satisfactory",
+    "phonetic": "/ˌsætɪsˈfæktəri/",
+    "summary": "刚刚好及格，达到了基本要求，没有惊喜但也没有毛病。",
+    "unit": 5
+  },
+  {
+    "id": 242,
+    "word": "satisfaction",
+    "phonetic": "/ˌsætɪsˈfækʃn/",
+    "summary": "愿望被满足后的那种通体舒畅、心里踏实的爽感。",
+    "unit": 5
+  },
+  {
+    "id": 243,
+    "word": "receive",
+    "phonetic": "/rɪˈsiːv/",
+    "summary": "被动地把别人递过来的东西接在手里或收进脑子里。",
+    "unit": 5
+  },
+  {
+    "id": 244,
+    "word": "receiver",
+    "phonetic": "/rɪˈsiːvər/",
+    "summary": "专门负责接东西的那个人、那部机器或那个端点。",
+    "unit": 5
+  },
+  {
+    "id": 245,
+    "word": "receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "summary": "证明你买过东西、付过钱的那张薄薄的小纸条。",
+    "unit": 5
+  },
+  {
+    "id": 246,
+    "word": "receptionist",
+    "phonetic": "/rɪˈsepʃənɪst/",
+    "summary": "公司大门或酒店大堂里那个笑脸迎人、接电话的小哥哥小姐姐。",
+    "unit": 5
+  },
+  {
+    "id": 247,
+    "word": "reception",
+    "phonetic": "/rɪˈsepʃn/",
+    "summary": "对来客的盛大欢迎仪式，或者手机信号好不好。",
+    "unit": 5
+  },
+  {
+    "id": 248,
+    "word": "accept",
+    "phonetic": "/əkˈsept/",
+    "summary": "主动伸手接过来，并且打心眼里点头答应、笑纳。",
+    "unit": 5
+  },
+  {
+    "id": 249,
+    "word": "concept",
+    "phonetic": "/ˈkɒnsept/",
+    "summary": "大脑里那个最初的、抽象的点子或核心概念。",
+    "unit": 5
+  },
+  {
+    "id": 250,
+    "word": "occur",
+    "phonetic": "/əˈkɜːr/",
+    "summary": "事情突然在眼前冒出来、发生了（多指客观事件）。",
+    "unit": 5
+  },
+  {
+    "id": 251,
+    "word": "occurrence",
+    "phonetic": "/əˈkɜːrəns/",
+    "summary": "某事在现实中冒出来发生了，偏中性或正式",
+    "unit": 6
+  },
+  {
+    "id": 252,
+    "word": "happen",
+    "phonetic": "/ˈhæpən/",
+    "summary": "事情就这样发生了，最自然最日常的蹦出来",
+    "unit": 6
+  },
+  {
+    "id": 253,
+    "word": "happening",
+    "phonetic": "/ˈhæpənɪŋ/",
+    "summary": "正在发生的时髦新鲜事，充满现场动感",
+    "unit": 6
+  },
+  {
+    "id": 254,
+    "word": "traffic",
+    "phonetic": "/ˈtræfɪk/",
+    "summary": "路上密密麻麻奔跑流动的车流人流",
+    "unit": 6
+  },
+  {
+    "id": 255,
+    "word": "jam",
+    "phonetic": "/dʒæm/",
+    "summary": "被挤得死死的、动弹不得的果酱状态",
+    "unit": 6
+  },
+  {
+    "id": 256,
+    "word": "paste",
+    "phonetic": "/peɪst/",
+    "summary": "抹上浆糊死死粘在另一个地方",
+    "unit": 6
+  },
+  {
+    "id": 257,
+    "word": "accident",
+    "phonetic": "/ˈæksɪdənt/",
+    "summary": "意料之外的倒霉碰撞或事故",
+    "unit": 6
+  },
+  {
+    "id": 258,
+    "word": "incident",
+    "phonetic": "/ˈɪnsɪdənt/",
+    "summary": "发生的一件具体小插曲或摩擦事件",
+    "unit": 6
+  },
+  {
+    "id": 259,
+    "word": "occasion",
+    "phonetic": "/əˈkeɪʒən/",
+    "summary": "值得纪念或穿正装的特殊大日子、时刻",
+    "unit": 6
+  },
+  {
+    "id": 260,
+    "word": "occasional",
+    "phonetic": "/əˈkeɪʒənl/",
+    "summary": "偶尔来一次的、断断续续的",
+    "unit": 6
+  },
+  {
+    "id": 261,
+    "word": "opportunity",
+    "phonetic": "/ˌɒpəˈtjuːnəti/",
+    "summary": "命运刚好给你的那扇窗，能顺势往上爬的好时机。",
+    "unit": 6
+  },
+  {
+    "id": 262,
+    "word": "chance",
+    "phonetic": "/tʃɑːns/",
+    "summary": "全凭运气碰出来的可能，也许行也许不行。",
+    "unit": 6
+  },
+  {
+    "id": 263,
+    "word": "affair",
+    "phonetic": "/əˈfeə(r)/",
+    "summary": "手头正在忙活的各种破事，或是上不了台面的私情。",
+    "unit": 6
+  },
+  {
+    "id": 264,
+    "word": "fair",
+    "phonetic": "/feə(r)/",
+    "summary": "不偏不倚的公正，或者是人人都爱去的庙会集市。",
+    "unit": 6
+  },
+  {
+    "id": 265,
+    "word": "unfair",
+    "phonetic": "/ʌnˈfeə(r)/",
+    "summary": "明摆着欺负人、极其不公的憋屈感。",
+    "unit": 6
+  },
+  {
+    "id": 266,
+    "word": "fairly",
+    "phonetic": "/ˈfeəli/",
+    "summary": "不偏激、不极端，刚刚好处于“挺不错”的中间状态。",
+    "unit": 6
+  },
+  {
+    "id": 267,
+    "word": "event",
+    "phonetic": "/ɪˈvent/",
+    "summary": "值得专门记在日历上的大事件或正经比赛项目。",
+    "unit": 6
+  },
+  {
+    "id": 268,
+    "word": "eventually",
+    "phonetic": "/ɪˈventʃuəli/",
+    "summary": "兜兜转转折腾了一大圈，到头来该发生的还是发生了。",
+    "unit": 6
+  },
+  {
+    "id": 269,
+    "word": "final",
+    "phonetic": "/ˈfaɪnl/",
+    "summary": "拍板定案、再也没有商量余地的最后关头。",
+    "unit": 6
+  },
+  {
+    "id": 270,
+    "word": "finally",
+    "phonetic": "/ˈfaɪnəli/",
+    "summary": "总算把这桩心事了结了的长舒一口气。",
+    "unit": 6
+  },
+  {
+    "id": 271,
+    "word": "prevent",
+    "phonetic": "/prɪˈvent/",
+    "summary": "在事情发生前提前伸手拦住，不让它发生",
+    "unit": 6
+  },
+  {
+    "id": 272,
+    "word": "block",
+    "phonetic": "/blɒk/",
+    "summary": "像一块大木头一样挡在路中间，让人彻底过不去",
+    "unit": 6
+  },
+  {
+    "id": 273,
+    "word": "obstacle",
+    "phonetic": "/ˈɒbstəkl/",
+    "summary": "跑步路上突然冒出来的绊脚石或拦路虎",
+    "unit": 6
+  },
+  {
+    "id": 274,
+    "word": "hinder",
+    "phonetic": "/ˈhɪndə(r)/",
+    "summary": "在背后偷偷拉你后腿，让你的步伐变得沉重迟缓",
+    "unit": 6
+  },
+  {
     "id": 275,
     "word": "restrain",
     "phonetic": "/rɪˈstreɪn/",
     "summary": "往回死死拉住，不让冲出去或失控",
     "unit": 6
+  },
+  {
+    "id": 276,
+    "word": "ban",
+    "phonetic": "/bæn/",
+    "summary": "官方霸气盖戳：这事儿绝对不准干，违者重罚",
+    "unit": 6
+  },
+  {
+    "id": 277,
+    "word": "forbid",
+    "phonetic": "/fəˈbɪd/",
+    "summary": "用严厉的语气对人说：我绝不允许你这么做",
+    "unit": 6
+  },
+  {
+    "id": 278,
+    "word": "prohibit",
+    "phonetic": "/prəˈhɪbɪt/",
+    "summary": "白纸黑字写在规章制度里的法律禁令",
+    "unit": 6
+  },
+  {
+    "id": 279,
+    "word": "exhibit",
+    "phonetic": "/ɪɡˈzɪbɪt/",
+    "summary": "大大方方拿出来亮给所有人看，当做展品或证据",
+    "unit": 6
+  },
+  {
+    "id": 280,
+    "word": "exhibition",
+    "phonetic": "/ˌeksɪˈbɪʃn/",
+    "summary": "大型热闹的艺术展、博览会现场",
+    "unit": 6
+  },
+  {
+    "id": 281,
+    "word": "display",
+    "phonetic": "/dɪˈspleɪ/",
+    "summary": "把宝贝整整齐齐摆在最显眼的地方，吸引路人目光",
+    "unit": 6
+  },
+  {
+    "id": 282,
+    "word": "adventure",
+    "phonetic": "/ədˈventʃə(r)/",
+    "summary": "主动跳出舒适圈去经历未知刺激的探险和奇遇",
+    "unit": 6
+  },
+  {
+    "id": 283,
+    "word": "venture",
+    "phonetic": "/ˈventʃə(r)/",
+    "summary": "明知有风险却依然硬着头皮去闯的商业试水或冒险",
+    "unit": 6
+  },
+  {
+    "id": 284,
+    "word": "invent",
+    "phonetic": "/ɪnˈvent/",
+    "summary": "凭空创造出世界上原本不存在的科技或点子",
+    "unit": 6
+  },
+  {
+    "id": 285,
+    "word": "invention",
+    "phonetic": "/ɪnˈvenʃn/",
+    "summary": "改变人类生活的划时代发明创造或灵光一现的产物",
+    "unit": 6
+  },
+  {
+    "id": 286,
+    "word": "inventor",
+    "phonetic": "/ɪnˈventə(r)/",
+    "summary": "脑洞大开、整天捣鼓新玩意儿的发明家",
+    "unit": 6
+  },
+  {
+    "id": 287,
+    "word": "adapt",
+    "phonetic": "/əˈdæpt/",
+    "summary": "像变色龙一样主动改变自己去适应全新的环境或规则",
+    "unit": 6
+  },
+  {
+    "id": 288,
+    "word": "adopt",
+    "phonetic": "/əˈdɒpt/",
+    "summary": "把别人的孩子、宠物、方案或好习惯大方地“抱回家”归为己有",
+    "unit": 6
+  },
+  {
+    "id": 289,
+    "word": "adjust",
+    "phonetic": "/əˈdʒʌst/",
+    "summary": "这里拧一下、那里拨一下，把错位的状态重新调端正",
+    "unit": 6
+  },
+  {
+    "id": 290,
+    "word": "justify",
+    "phonetic": "/ˈdʒʌstɪfaɪ/",
+    "summary": "振振有词地搬出证据，证明自己做的事是完全合理合法的",
+    "unit": 6
+  },
+  {
+    "id": 291,
+    "word": "unjustified",
+    "phonetic": "/ʌnˈdʒʌstɪfaɪd/",
+    "summary": "毫无道理的、让人觉得莫名其妙且缺乏正当理由的",
+    "unit": 6
+  },
+  {
+    "id": 292,
+    "word": "justice",
+    "phonetic": "/ˈdʒʌstɪs/",
+    "summary": "天平两端的绝对公平，社会正义与司法审判。",
+    "unit": 6
+  },
+  {
+    "id": 293,
+    "word": "prejudice",
+    "phonetic": "/ˈpredʒʊdɪs/",
+    "summary": "不了解情况就先入为主的偏见与歧视。",
+    "unit": 6
+  },
+  {
+    "id": 294,
+    "word": "judge",
+    "phonetic": "/dʒʌdʒ/",
+    "summary": "法庭上敲法槌的大法官，或日常中对人对事评头论足。",
+    "unit": 6
+  },
+  {
+    "id": 295,
+    "word": "judgment",
+    "phonetic": "/ˈdʒʌdʒmənt/",
+    "summary": "大脑做出的最终判断、裁决力或人生洞察力。",
+    "unit": 6
+  },
+  {
+    "id": 296,
+    "word": "merit",
+    "phonetic": "/ˈmerɪt/",
+    "summary": "真凭实据的优秀优点，靠实力赢得的奖赏或价值。",
+    "unit": 6
+  },
+  {
+    "id": 297,
+    "word": "advantage",
+    "phonetic": "/ədˈvɑːntɪdʒ/",
+    "summary": "手里握着的王牌，高人一等的有利条件或优势。",
+    "unit": 6
+  },
+  {
+    "id": 298,
+    "word": "disadvantage",
+    "phonetic": "/ˌdɪsədˈvɑːntɪdʒ/",
+    "summary": "先天不足或后天落后的劣势与不利地位。",
+    "unit": 6
+  },
+  {
+    "id": 299,
+    "word": "weak",
+    "phonetic": "/wiːk/",
+    "summary": "风一吹就倒的虚弱，缺乏力量与说服力。",
+    "unit": 6
+  },
+  {
+    "id": 300,
+    "word": "weakness",
+    "phonetic": "/ˈwiːknəs/",
+    "summary": "人的软肋、缺点，或难以抗拒的喜爱偏好。",
+    "unit": 6
+  },
+  {
+    "id": 301,
+    "word": "weaken",
+    "phonetic": "/ˈwiːkən/",
+    "summary": "慢慢抽走力气，让本来强壮的东西逐渐变弱、减弱。",
+    "unit": 7
   },
   {
     "id": 1195,
