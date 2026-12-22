@@ -1730,5 +1730,433 @@
     ],
     "memory_hook": "in（在里面）+ habit（习惯/居住），在里面住成了习惯，也就是“栖息、居住于”。",
     "pos": "v."
+  },
+  {
+    "id": 141,
+    "word": "inhabitant",
+    "phonetic": "/ɪnˈhæbɪtənt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "在一个地方安营扎寨、长久住下来的本地居民",
+      "imagery": "想象一片原始森林里，小动物们筑巢安家，它们就是这片森林的“原住民”，在这里日出而作、日落而息。"
+    },
+    "usages": [
+      {
+        "chunk": "local inhabitant",
+        "sentence": "The island has only a few hundred inhabitants.",
+        "translation": "这个岛上只有几百名居民。",
+        "role": "主语/宾语"
+      },
+      {
+        "chunk": "forest inhabitant",
+        "sentence": "Monkeys are common inhabitants of these woods.",
+        "translation": "猴子是这片树林里常见的居民。",
+        "role": "定语修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "inheritance",
+        "tip": "后缀是 -ance（继承财产），而 inhabitant 后缀是 -ant（指人，居住者）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "resident",
+        "scenario": "最常用的正式词，指某小区的居民或某市的市民。"
+      },
+      {
+        "word": "citizen",
+        "scenario": "强调具有某国国籍的公民，政治色彩更强。"
+      }
+    ],
+    "memory_hook": "里面(in) + 居住(habits本意) + 人(-ant)，住在里面的人就是居民。",
+    "pos": "n."
+  },
+  {
+    "id": 142,
+    "word": "habit",
+    "phonetic": "/ˈhæbɪt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "身体或心理被反复穿上的无形衣服，即生活习惯",
+      "imagery": "就像每天早上醒来不用动脑子就去刷牙一样，身体自己会动，这是被日常小习惯像衣服一样牢牢套住的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "form a habit",
+        "sentence": "It takes time to form a new habit.",
+        "translation": "养成一个新习惯需要时间。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "bad habit",
+        "sentence": "He is trying to break his bad habits.",
+        "translation": "他正在努力改掉坏习惯。",
+        "role": "定中结构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "habitat",
+        "tip": "多了一个后缀 -at（动植物的栖息地），不要把习惯和栖息地搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "routine",
+        "scenario": "指固定的日常生活流程或常规动作，比 habit 更系统化。"
+      },
+      {
+        "word": "custom",
+        "scenario": "指集体、社会或国家的传统风俗习惯。"
+      }
+    ],
+    "memory_hook": "习惯就像一件穿在身上的衣服（hab-），天天穿就脱不下来了。",
+    "pos": "n."
+  },
+  {
+    "id": 143,
+    "word": "besides",
+    "phonetic": "/bɪˈsaɪdz/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "在……之外还加上别的，表示“除……之外还有”",
+      "imagery": "你手里已经拿了一个冰淇淋，旁边(sides)又多塞了一个鸡腿，这种“不仅有这个，还有那个”的累加感。"
+    },
+    "usages": [
+      {
+        "chunk": "besides this",
+        "sentence": "Besides English, she speaks French.",
+        "translation": "除了英语，她还会说法语（英语会，法语也会）。",
+        "role": "句首状语"
+      },
+      {
+        "chunk": "besides the fact",
+        "sentence": "I'm too tired, and besides, it's too late.",
+        "translation": "我太累了，而且再说，时间也太晚了。",
+        "role": "副词递进"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "beside",
+        "tip": "少了一个 s，意思是“在……旁边”（方位词），加了 s 才是“而且/除……之外”。"
+      },
+      {
+        "word": "except",
+        "tip": "except 是减法（把某物排除在外），besides 是加法（把某物加进来）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "in addition to",
+        "scenario": "书面或正式口语中表达“除……之外还”的高级短语。"
+      },
+      {
+        "word": "furthermore",
+        "scenario": "纯做副词表示“此外、而且”，用于推进论点。"
+      }
+    ],
+    "memory_hook": "在旁边(beside)加个s，变成“此外、还有”，像是在旁边不断加码。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 144,
+    "word": "except",
+    "phonetic": "/ɪkˈsept/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "像拿剪刀把整体中的某一部分咔嚓剪掉，表示“除了……”",
+      "imagery": "一篮子苹果全都是红的，唯独中间有一个青苹果被挑出去，这个被拿掉的动作就是 except 的减法艺术。"
+    },
+    "usages": [
+      {
+        "chunk": "except for",
+        "sentence": "The room was empty except for a chair.",
+        "translation": "除了有一把椅子，房间里空无一人。",
+        "role": "核心介词短语"
+      },
+      {
+        "chunk": "everyone except me",
+        "sentence": "Everyone went to the party except me.",
+        "translation": "除了我以外，所有人都去派对去了。",
+        "role": "排除特例"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expect",
+        "tip": "把 c 改成 p 就成了 expect（期待、预料），形近义远需小心。"
+      },
+      {
+        "word": "accept",
+        "tip": "首字母是 a，意思是“接受”，和表排除的 except 完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "apart from",
+        "scenario": "既可以表示“除了……之外（还有）”，也可以表示“除了……之外（没有）”。"
+      },
+      {
+        "word": "excluding",
+        "scenario": "更书面、更正式的“不包括……在内”。"
+      }
+    ],
+    "memory_hook": "出口(ex-)去抓(cept)剩下的，把不要的剔除在外，即“除了……之外”。",
+    "pos": "prep. / conj."
+  },
+  {
+    "id": 145,
+    "word": "exception",
+    "phonetic": "/ɪkˈsepʃn/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "规则大网里被特批漏掉的那个“破例”小淘气",
+      "imagery": "全班同学考试都及格了，只有小明不及格，小明就被当成了这次考试唯一的“例外”挂在黑板上。"
+    },
+    "usages": [
+      {
+        "chunk": "make an exception",
+        "sentence": "We can't make an exception for you.",
+        "translation": "我们不能为你破例。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "with the exception of",
+        "sentence": "All shops are open, with the exception of Sunday.",
+        "translation": "所有的店都开门，星期天除外。",
+        "role": "介词短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reception",
+        "tip": "前缀是 re-（接待、前台），而 exception 是 ex-（排除、特例）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anomaly",
+        "scenario": "指科学、数据或行为中极不正常的反常现象、特例。"
+      },
+      {
+        "word": "deviation",
+        "scenario": "偏离标准或常规的偏差。"
+      }
+    ],
+    "memory_hook": "动词 except 的名词形式，被除外的那个人或事就是“例外”。",
+    "pos": "n."
+  },
+  {
+    "id": 146,
+    "word": "combine",
+    "phonetic": "/kəmˈbaɪn/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "把两个独立的小东西手拉手融合成一个新东西",
+      "imagery": "把花生酱和果酱抹在同一片面包上，两者搅拌混合在一起，你中有我，我中有你，这就是 combine。"
+    },
+    "usages": [
+      {
+        "chunk": "combine A with B",
+        "sentence": "You should combine theory with practice.",
+        "translation": "你应该把理论与实践相结合。",
+        "role": "核心句型"
+      },
+      {
+        "chunk": "combine efforts",
+        "sentence": "Let's combine our efforts to finish the task.",
+        "translation": "让我们齐心协力（结合力量）完成这项任务。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "confine",
+        "tip": "f- 和 b- 的区别，confine 是“限制、禁闭”，combine 是“结合”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mix",
+        "scenario": "单纯物理上的混合（如调酒、拌沙拉），不一定融合成新事物。"
+      },
+      {
+        "word": "integrate",
+        "scenario": "指更深层次、系统化的融合（如系统集成、文化融合）。"
+      }
+    ],
+    "memory_hook": "共同(com-) + 绑在一起(-bine)，把好几样东西捆绑合并。",
+    "pos": "v."
+  },
+  {
+    "id": 147,
+    "word": "combination",
+    "phonetic": "/ˌkɒmbɪˈneɪʃn/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "好几种元素碰撞交织在一起产生的最终组合",
+      "imagery": "密码箱上的三个数字密码转到一起‘咔哒’锁开，或者多种味道调配出的完美配方，这就是 combination。"
+    },
+    "usages": [
+      {
+        "chunk": "in combination with",
+        "sentence": "The drug is used in combination with other treatments.",
+        "translation": "这种药物与其他疗法联合使用。",
+        "role": "介词短语"
+      },
+      {
+        "chunk": "winning combination",
+        "sentence": "Hard work and talent are a winning combination.",
+        "translation": "努力加上天赋是稳操胜券的组合。",
+        "role": "黄金搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ination",
+        "tip": "常和 imagination（想象力）的词尾混淆，注意前面是 combine 变来的 combination。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mixture",
+        "scenario": "强调混合后的产物形态。"
+      },
+      {
+        "word": "blend",
+        "scenario": "强调完美、无缝的融合（如咖啡豆的拼配）。"
+      }
+    ],
+    "memory_hook": "combine 的名词版，多元素结合在一起的“组合/密码”。",
+    "pos": "n."
+  },
+  {
+    "id": 148,
+    "word": "connect",
+    "phonetic": "/kəˈnekt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "两头牵线搭桥，让彼此通电或建立联系",
+      "imagery": "把手机充电线插进插座的一瞬间，屏幕亮起“正在充电”，这种把断开的双方连上的动作就是 connect。"
+    },
+    "usages": [
+      {
+        "chunk": "connect to",
+        "sentence": "Can I connect to your Wi-Fi?",
+        "translation": "我能连一下你的无线网吗？",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "connect with",
+        "sentence": "It's easy to connect with people online.",
+        "translation": "在网上与人建立联系很容易。",
+        "role": "社交互动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "correct",
+        "tip": "r 和 n 的区别。correct 是“正确的/纠正”，connect 是“连接”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "link",
+        "scenario": "像网页超链接一样，把两个点或事物串联起来。"
+      },
+      {
+        "word": "join",
+        "scenario": "物理上的加入或拼接（如加入俱乐部或两根木头接起来）。"
+      }
+    ],
+    "memory_hook": "共同(con-) + 结结巴巴缠绕(nect)，把两端连起来搭桥。",
+    "pos": "v."
+  },
+  {
+    "id": 149,
+    "word": "connection",
+    "phonetic": "/kəˈnekʃn/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "隐形的桥梁或人脉网，彼此之间有千丝万缕的联系",
+      "imagery": "侦探在白板上用红毛线把几个嫌疑人的照片连起来，找出他们之间的幕后黑道关系网，这就是 connection。"
+    },
+    "usages": [
+      {
+        "chunk": "internet connection",
+        "sentence": "The internet connection is very slow today.",
+        "translation": "今天的网络连接非常慢。",
+        "role": "科技场景"
+      },
+      {
+        "chunk": "make a connection",
+        "sentence": "I tried to make a connection between the two events.",
+        "translation": "我试图在这两起事件之间建立联系。",
+        "role": "逻辑思考"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "collection",
+        "tip": "collect 的名词（收藏品），不要和 connect 的名词 connection 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "relationship",
+        "scenario": "侧重人与人之间的情感或业务关系。"
+      },
+      {
+        "word": "network",
+        "scenario": "由多个连接点织成的大型网络或人脉圈。"
+      }
+    ],
+    "memory_hook": "connect 的名词，网线插头连好后的“连接状态”或“人脉关系”。",
+    "pos": "n."
+  },
+  {
+    "id": 150,
+    "word": "disconnect",
+    "phonetic": "/ˌdɪskəˈnekt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "冷酷地拔掉插头，瞬间断开连接或失联",
+      "imagery": "吵架时直接挂断电话，或者玩网游时电脑突然弹出一个红色的“断开连接(Disconnected)”图标。"
+    },
+    "usages": [
+      {
+        "chunk": "disconnect the power",
+        "sentence": "Remember to disconnect the power before fixing it.",
+        "translation": "修理前记得切断电源。",
+        "role": "安全警示"
+      },
+      {
+        "chunk": "feel disconnected",
+        "sentence": "She felt disconnected from the modern world.",
+        "translation": "她觉得自己与现代社会脱节了。",
+        "role": "心理感受"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "discontent",
+        "tip": "词尾是 -tent（不满情绪），而 disconnect 词尾是 -nect（断开连接）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unplug",
+        "scenario": "字面意思上的拔掉插头（电器断电）。"
+      },
+      {
+        "word": "cut off",
+        "scenario": "强行切断（如电话被挂断、水电气被掐断）。"
+      }
+    ],
+    "memory_hook": "否定前缀 dis-（不/反）+ 连上(connect)，反向操作就是“断开连接、拔电源”。",
+    "pos": "v."
   }
 ]

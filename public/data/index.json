@@ -980,6 +980,706 @@
     "unit": 3
   },
   {
+    "id": 141,
+    "word": "inhabitant",
+    "phonetic": "/ɪnˈhæbɪtənt/",
+    "summary": "在一个地方安营扎寨、长久住下来的本地居民",
+    "unit": 3
+  },
+  {
+    "id": 142,
+    "word": "habit",
+    "phonetic": "/ˈhæbɪt/",
+    "summary": "身体或心理被反复穿上的无形衣服，即生活习惯",
+    "unit": 3
+  },
+  {
+    "id": 143,
+    "word": "besides",
+    "phonetic": "/bɪˈsaɪdz/",
+    "summary": "在……之外还加上别的，表示“除……之外还有”",
+    "unit": 3
+  },
+  {
+    "id": 144,
+    "word": "except",
+    "phonetic": "/ɪkˈsept/",
+    "summary": "像拿剪刀把整体中的某一部分咔嚓剪掉，表示“除了……”",
+    "unit": 3
+  },
+  {
+    "id": 145,
+    "word": "exception",
+    "phonetic": "/ɪkˈsepʃn/",
+    "summary": "规则大网里被特批漏掉的那个“破例”小淘气",
+    "unit": 3
+  },
+  {
+    "id": 146,
+    "word": "combine",
+    "phonetic": "/kəmˈbaɪn/",
+    "summary": "把两个独立的小东西手拉手融合成一个新东西",
+    "unit": 3
+  },
+  {
+    "id": 147,
+    "word": "combination",
+    "phonetic": "/ˌkɒmbɪˈneɪʃn/",
+    "summary": "好几种元素碰撞交织在一起产生的最终组合",
+    "unit": 3
+  },
+  {
+    "id": 148,
+    "word": "connect",
+    "phonetic": "/kəˈnekt/",
+    "summary": "两头牵线搭桥，让彼此通电或建立联系",
+    "unit": 3
+  },
+  {
+    "id": 149,
+    "word": "connection",
+    "phonetic": "/kəˈnekʃn/",
+    "summary": "隐形的桥梁或人脉网，彼此之间有千丝万缕的联系",
+    "unit": 3
+  },
+  {
+    "id": 150,
+    "word": "disconnect",
+    "phonetic": "/ˌdɪskəˈnekt/",
+    "summary": "冷酷地拔掉插头，瞬间断开连接或失联",
+    "unit": 3
+  },
+  {
+    "id": 151,
+    "word": "link",
+    "phonetic": "/lɪŋk/",
+    "summary": "把两个独立的东西用一根链条紧紧扣在一起",
+    "unit": 4
+  },
+  {
+    "id": 152,
+    "word": "bridge",
+    "phonetic": "/brɪdʒ/",
+    "summary": "跨越鸿沟的桥梁，让原本无法通行的地方连通",
+    "unit": 4
+  },
+  {
+    "id": 153,
+    "word": "join",
+    "phonetic": "/dʒɔɪn/",
+    "summary": "主动把自己塞进一个圈子里成为其中一员",
+    "unit": 4
+  },
+  {
+    "id": 154,
+    "word": "joint",
+    "phonetic": "/dʒɔɪnt/",
+    "summary": "身体骨头交汇的关节，或者大家一起联手的行动",
+    "unit": 4
+  },
+  {
+    "id": 155,
+    "word": "separate",
+    "phonetic": "/ˈsepəreɪt/",
+    "summary": "本来混在一起的东西，硬生生被分开了",
+    "unit": 4
+  },
+  {
+    "id": 156,
+    "word": "integrate",
+    "phonetic": "/ˈɪntɪɡreɪt/",
+    "summary": "把零散的碎片完美揉成一个整体，不分彼此",
+    "unit": 4
+  },
+  {
+    "id": 157,
+    "word": "integrity",
+    "phonetic": "/ɪnˈteɡrəti/",
+    "summary": "做人做事有节操、不妥协的完整骨气",
+    "unit": 4
+  },
+  {
+    "id": 158,
+    "word": "immigrate",
+    "phonetic": "/ˈɪmɪɡreɪt/",
+    "summary": "打包行李，从别的国家移居进来当新居民",
+    "unit": 4
+  },
+  {
+    "id": 159,
+    "word": "immigrant",
+    "phonetic": "/ˈɪmɪɡrənt/",
+    "summary": "跨越国界来到新土地上扎根的外来移民者",
+    "unit": 4
+  },
+  {
+    "id": 160,
+    "word": "migration",
+    "phonetic": "/maɪˈɡreɪʃn/",
+    "summary": "大部队像候鸟一样按季节大规模地整体搬家",
+    "unit": 4
+  },
+  {
+    "id": 161,
+    "word": "bind",
+    "phonetic": "/baɪnd/",
+    "summary": "像绳子一样把东西死死捆在一起，拆不开",
+    "unit": 4
+  },
+  {
+    "id": 162,
+    "word": "bond",
+    "phonetic": "/bɒnd/",
+    "summary": "人与人之间无形的感情纽带或化学键",
+    "unit": 4
+  },
+  {
+    "id": 163,
+    "word": "bend",
+    "phonetic": "/bend/",
+    "summary": "把直的东西弄弯，或者自己鞠躬弯腰",
+    "unit": 4
+  },
+  {
+    "id": 164,
+    "word": "twist",
+    "phonetic": "/twɪst/",
+    "summary": "像拧毛巾一样旋转、扭曲，或者剧情急转直下",
+    "unit": 4
+  },
+  {
+    "id": 165,
+    "word": "associate",
+    "phonetic": "/əˈsəʊʃieɪt/",
+    "summary": "脑子里把两件不相干的事自动挂钩，或者合伙共事",
+    "unit": 4
+  },
+  {
+    "id": 166,
+    "word": "association",
+    "phonetic": "/əˌsəʊʃiˈeɪʃn/",
+    "summary": "志同道合的人搞的协会，或者大脑里蹦出的联想",
+    "unit": 4
+  },
+  {
+    "id": 167,
+    "word": "society",
+    "phonetic": "/səˈsaɪəti/",
+    "summary": "我们所有人生活在一起的那个大熔炉、大社会",
+    "unit": 4
+  },
+  {
+    "id": 168,
+    "word": "social",
+    "phonetic": "/ˈsəʊʃl/",
+    "summary": "和人群、交际、聚会有关的社交属性",
+    "unit": 4
+  },
+  {
+    "id": 169,
+    "word": "mix",
+    "phonetic": "/mɪks/",
+    "summary": "把不同颜色的颜料或食材搅拌在一起，难分彼此",
+    "unit": 4
+  },
+  {
+    "id": 170,
+    "word": "mixture",
+    "phonetic": "/ˈmɪkstʃə(r)/",
+    "summary": "各种杂七杂八的东西揉合在一起的大杂烩",
+    "unit": 4
+  },
+  {
+    "id": 171,
+    "word": "stir",
+    "phonetic": "/stɜːr/",
+    "summary": "搅动液体或挑起某种情绪、风波",
+    "unit": 4
+  },
+  {
+    "id": 172,
+    "word": "comprehensive",
+    "phonetic": "/ˌkɒmprɪˈhensɪv/",
+    "summary": "全包圆的、无所不包的、全方位的",
+    "unit": 4
+  },
+  {
+    "id": 173,
+    "word": "comprehension",
+    "phonetic": "/ˌkɒmprɪˈhenʃn/",
+    "summary": "脑子转过弯来的理解力和领悟力",
+    "unit": 4
+  },
+  {
+    "id": 174,
+    "word": "communicate",
+    "phonetic": "/kəˈmjuːnɪkeɪt/",
+    "summary": "把心里的想法打包发给对方，建立连接",
+    "unit": 4
+  },
+  {
+    "id": 175,
+    "word": "communication",
+    "phonetic": "/kəˌmjuːnɪˈkeɪʃn/",
+    "summary": "交流的桥梁、对话与联络本身",
+    "unit": 4
+  },
+  {
+    "id": 176,
+    "word": "mutual",
+    "phonetic": "/ˈmjuːtʃuəl/",
+    "summary": "你情我愿的、双向奔赴的",
+    "unit": 4
+  },
+  {
+    "id": 177,
+    "word": "community",
+    "phonetic": "/kəˈmjuːnəti/",
+    "summary": "抱团取暖的小圈子、社区、共同体",
+    "unit": 4
+  },
+  {
+    "id": 178,
+    "word": "neighbor",
+    "phonetic": "/ˈneɪbər/",
+    "summary": "住在你隔壁或附近的街坊邻居",
+    "unit": 4
+  },
+  {
+    "id": 179,
+    "word": "neighborhood",
+    "phonetic": "/ˈneɪbərhʊd/",
+    "summary": "充满烟火气的小区、街区、周边一带",
+    "unit": 4
+  },
+  {
+    "id": 180,
+    "word": "nearby",
+    "phonetic": "/ˌnɪəˈbaɪ/",
+    "summary": "触手可及的、就在附近的",
+    "unit": 4
+  },
+  {
+    "id": 181,
+    "word": "nearly",
+    "phonetic": "/ˈnɪəli/",
+    "summary": "差一点就到了，迈出了九十九步但还没撞线。",
+    "unit": 4
+  },
+  {
+    "id": 182,
+    "word": "almost",
+    "phonetic": "/ˈɔːlməʊst/",
+    "summary": "所有的部分都铺垫好了，差最后临门一脚。",
+    "unit": 4
+  },
+  {
+    "id": 183,
+    "word": "mostly",
+    "phonetic": "/ˈməʊstli/",
+    "summary": "大体上、大部分时间是这样，但不绝对。",
+    "unit": 4
+  },
+  {
+    "id": 184,
+    "word": "contact",
+    "phonetic": "/ˈkɒntækt/",
+    "summary": "双方建立连接，搭上桥梁或发生物理接触。",
+    "unit": 4
+  },
+  {
+    "id": 185,
+    "word": "touch",
+    "phonetic": "/tʌtʃ/",
+    "summary": "用手或身体碰一下，或者走心地戳中痛点。",
+    "unit": 4
+  },
+  {
+    "id": 186,
+    "word": "attach",
+    "phonetic": "/əˈtætʃ/",
+    "summary": "把一个小东西死死粘在、扣在大东西上。",
+    "unit": 4
+  },
+  {
+    "id": 187,
+    "word": "attachment",
+    "phonetic": "/əˈtætʃmənt/",
+    "summary": "挂在后面的附件，或是心里割舍不掉的依恋。",
+    "unit": 4
+  },
+  {
+    "id": 188,
+    "word": "adhere",
+    "phonetic": "/ədˈhɪə(r)/",
+    "summary": "像胶水一样死死黏住不放，或严格遵守规矩。",
+    "unit": 4
+  },
+  {
+    "id": 189,
+    "word": "stick",
+    "phonetic": "/stɪk/",
+    "summary": "拿根棍子戳，或者像口香糖一样粘在鞋底甩不掉。",
+    "unit": 4
+  },
+  {
+    "id": 190,
+    "word": "sticky",
+    "phonetic": "/ˈstɪki/",
+    "summary": "黏糊糊的，沾手甩不脱，局面也很棘手。",
+    "unit": 4
+  },
+  {
+    "id": 191,
+    "word": "clue",
+    "phonetic": "/kluː/",
+    "summary": "迷雾中的一缕微光，顺着它就能解开谜团的线索",
+    "unit": 4
+  },
+  {
+    "id": 192,
+    "word": "cue",
+    "phonetic": "/kjuː/",
+    "summary": "导演打的手势或台词提示，暗示你该上场或开口了",
+    "unit": 4
+  },
+  {
+    "id": 193,
+    "word": "thread",
+    "phonetic": "/θred/",
+    "summary": "把零散事物串起来的细线，也是网络论坛里的讨论串",
+    "unit": 4
+  },
+  {
+    "id": 194,
+    "word": "bottom",
+    "phonetic": "/ˈbɑːtəm/",
+    "summary": "万物的最底层、最深处，跌无可跌的绝对基底",
+    "unit": 4
+  },
+  {
+    "id": 195,
+    "word": "beneath",
+    "phonetic": "/bɪˈniːθ/",
+    "summary": "正下方，被表面掩盖住的内层或有失身份的低端",
+    "unit": 4
+  },
+  {
+    "id": 196,
+    "word": "underneath",
+    "phonetic": "/ˌʌndərˈniːθ/",
+    "summary": "被重物、衣服或外表死死压在最底下的那个正下方",
+    "unit": 4
+  },
+  {
+    "id": 197,
+    "word": "below",
+    "phonetic": "/bɪˈloʊ/",
+    "summary": "位置比某标准低，像温度计刻度或楼下住户",
+    "unit": 4
+  },
+  {
+    "id": 198,
+    "word": "under",
+    "phonetic": "/ˈʌndər/",
+    "summary": "最万能的“在……下面”，受到管制、压制或遮蔽",
+    "unit": 4
+  },
+  {
+    "id": 199,
+    "word": "undergo",
+    "phonetic": "/ˌʌndərˈɡoʊ/",
+    "summary": "肉体或精神被生活“推着”经历一场蜕变或手术",
+    "unit": 4
+  },
+  {
+    "id": 200,
+    "word": "undertake",
+    "phonetic": "/ˌʌndərˈteɪk/",
+    "summary": "主动把艰巨的任务、项目或责任“揽上身”",
+    "unit": 4
+  },
+  {
+    "id": 201,
+    "word": "undertaking",
+    "phonetic": "/ˈʌndəteɪkɪŋ/",
+    "summary": "把一摊大事揽到自己身上去干的宏大事业或艰难任务。",
+    "unit": 5
+  },
+  {
+    "id": 202,
+    "word": "underground",
+    "phonetic": "/ˈʌndəɡraʊnd/",
+    "summary": "藏在地底下见不得光，或是游离于主流之外的地下秘密状态。",
+    "unit": 5
+  },
+  {
+    "id": 203,
+    "word": "ground",
+    "phonetic": "/ɡraʊnd/",
+    "summary": "脚踏实地的地面，或者支持某个观点的现实依据。",
+    "unit": 5
+  },
+  {
+    "id": 204,
+    "word": "background",
+    "phonetic": "/ˈbækɡraʊnd/",
+    "summary": "主舞台后面那些看不见但决定了现状的来龙去脉与背景底色。",
+    "unit": 5
+  },
+  {
+    "id": 205,
+    "word": "bacteria",
+    "phonetic": "/bækˈtɪəriə/",
+    "summary": "肉眼看不见却无处不在、既能帮人也能害人的微小细菌。",
+    "unit": 5
+  },
+  {
+    "id": 206,
+    "word": "undermine",
+    "phonetic": "/ˌʌndəˈmaɪn/",
+    "summary": "像暗地里挖墙脚一样，悄悄瓦解、削弱别人的信心或基础。",
+    "unit": 5
+  },
+  {
+    "id": 207,
+    "word": "determine",
+    "phonetic": "/dɪˈtɜːmɪn/",
+    "summary": "拍板决定、查明真相，或者下定决心非干不可。",
+    "unit": 5
+  },
+  {
+    "id": 208,
+    "word": "underline",
+    "phonetic": "/ˌʌndəˈlaɪn/",
+    "summary": "在重点句子下面划红线，强调这部分内容极其重要。",
+    "unit": 5
+  },
+  {
+    "id": 209,
+    "word": "outline",
+    "phonetic": "/ˈaʊtlaɪn/",
+    "summary": "只抓主干不抠细节的轮廓大纲，一眼看清全貌。",
+    "unit": 5
+  },
+  {
+    "id": 210,
+    "word": "deadline",
+    "phonetic": "/ˈdedlaɪn/",
+    "summary": "逼得人喘不过气、绝对不能跨越的最后交稿期限。",
+    "unit": 5
+  },
+  {
+    "id": 211,
+    "word": "headline",
+    "phonetic": "/ˈhedlaɪn/",
+    "summary": "报纸最大的头条标题，一眼定生死的核心焦点。",
+    "unit": 5
+  },
+  {
+    "id": 212,
+    "word": "forth",
+    "phonetic": "/fɔːrθ/",
+    "summary": "从起点向外、向前延伸的动作状态，书面感极强。",
+    "unit": 5
+  },
+  {
+    "id": 213,
+    "word": "foresee",
+    "phonetic": "/fɔːrˈsiː/",
+    "summary": "在事情发生前提前看透，自带上帝视角的预知能力。",
+    "unit": 5
+  },
+  {
+    "id": 214,
+    "word": "forward",
+    "phonetic": "/ˈfɔːrwərd/",
+    "summary": "眼睛看着前方，身体不断朝前迈进的进取状态。",
+    "unit": 5
+  },
+  {
+    "id": 215,
+    "word": "ahead",
+    "phonetic": "/əˈhed/",
+    "summary": "在空间或时间上走在别人前头，处于领先位置。",
+    "unit": 5
+  },
+  {
+    "id": 216,
+    "word": "confront",
+    "phonetic": "/kənˈfrʌnt/",
+    "summary": "正面硬刚，把问题或敌人直接堵在脸上面对。",
+    "unit": 5
+  },
+  {
+    "id": 217,
+    "word": "confrontation",
+    "phonetic": "/ˌkɑːnfrʌnˈteɪʃn/",
+    "summary": "剑拔弩张的正面冲突，火药味十足的对峙场面。",
+    "unit": 5
+  },
+  {
+    "id": 218,
+    "word": "broad",
+    "phonetic": "/brɔːd/",
+    "summary": "横向跨度很大、非常宽广敞亮的大视野。",
+    "unit": 5
+  },
+  {
+    "id": 219,
+    "word": "broaden",
+    "phonetic": "/ˈbrɔːdn/",
+    "summary": "把原本狭窄的东西一点点向两边撑开、扩大。",
+    "unit": 5
+  },
+  {
+    "id": 220,
+    "word": "board",
+    "phonetic": "/bɔːrd/",
+    "summary": "一块平整的木板，衍生出董事会或登上交通工具的动作。",
+    "unit": 5
+  },
+  {
+    "id": 221,
+    "word": "aboard",
+    "phonetic": "/əˈbɔːrd/",
+    "summary": "上去啦！登上了交通工具或组织内部的那个瞬间状态。",
+    "unit": 5
+  },
+  {
+    "id": 222,
+    "word": "abroad",
+    "phonetic": "/əˈbrɔːd/",
+    "summary": "走出了国门，在遥远的异国他乡飘着。",
+    "unit": 5
+  },
+  {
+    "id": 223,
+    "word": "broadcast",
+    "phonetic": "/ˈbrɔːdkæst/",
+    "summary": "向四面八方像播种一样把声音和信号传出去。",
+    "unit": 5
+  },
+  {
+    "id": 224,
+    "word": "wide",
+    "phonetic": "/waɪd/",
+    "summary": "横向拉得特开、空间感极强的“宽”。",
+    "unit": 5
+  },
+  {
+    "id": 225,
+    "word": "widely",
+    "phonetic": "/ˈwaɪdli/",
+    "summary": "范围铺得超级广，到处都是、人人都这么觉得。",
+    "unit": 5
+  },
+  {
+    "id": 226,
+    "word": "widen",
+    "phonetic": "/ˈwaɪdn/",
+    "summary": "让原本窄的地方慢慢变宽、撑大。",
+    "unit": 5
+  },
+  {
+    "id": 227,
+    "word": "width",
+    "phonetic": "/wɪdθ/",
+    "summary": "从左到右横跨过去的那个“宽度尺寸”。",
+    "unit": 5
+  },
+  {
+    "id": 228,
+    "word": "wild",
+    "phonetic": "/waɪld/",
+    "summary": "没人管、随性生长、充满原始野性的状态。",
+    "unit": 5
+  },
+  {
+    "id": 229,
+    "word": "wildlife",
+    "phonetic": "/ˈwaɪldlaɪf/",
+    "summary": "在大自然野外自由自在蹦跶的动植物总和。",
+    "unit": 5
+  },
+  {
+    "id": 230,
+    "word": "outdoors",
+    "phonetic": "/ˈaʊtdɔːrz/",
+    "summary": "一脚迈出门框，头顶就是蓝天白露的大户外。",
+    "unit": 5
+  },
+  {
+    "id": 231,
+    "word": "indoors",
+    "phonetic": "/ˌɪnˈdɔːrz/",
+    "summary": "待在建筑物内部，也就是躲进屋子里，不出去晒太阳吹风。",
+    "unit": 5
+  },
+  {
+    "id": 232,
+    "word": "branch",
+    "phonetic": "/bræntʃ/",
+    "summary": "大树分出来的一截树枝，或者大机构分出来的子分部。",
+    "unit": 5
+  },
+  {
+    "id": 233,
+    "word": "random",
+    "phonetic": "/ˈrændəm/",
+    "summary": "毫无规律、瞎碰运气的，也就是随便乱来的。",
+    "unit": 5
+  },
+  {
+    "id": 234,
+    "word": "randomly",
+    "phonetic": "/ˈrændəmli/",
+    "summary": "以完全不按套路、碰运气的方式去做某事。",
+    "unit": 5
+  },
+  {
+    "id": 235,
+    "word": "nature",
+    "phonetic": "/ˈneɪtʃər/",
+    "summary": "大自然的山川草木，或者人骨子里自带的天性。",
+    "unit": 5
+  },
+  {
+    "id": 236,
+    "word": "natural",
+    "phonetic": "/ˈnætʃrəl/",
+    "summary": "天生就这样的、纯天然的，不是人工瞎搞出来的。",
+    "unit": 5
+  },
+  {
+    "id": 237,
+    "word": "tent",
+    "phonetic": "/tent/",
+    "summary": "户外露营时搭的那个帆布小帐篷。",
+    "unit": 5
+  },
+  {
+    "id": 238,
+    "word": "content",
+    "phonetic": "/kənˈtent 或 ˈkɑːntent/",
+    "summary": "作名词时指盒子里装的东西或文章内容；作形容词时指心里满足、知足常乐。",
+    "unit": 5
+  },
+  {
+    "id": 239,
+    "word": "satisfy",
+    "phonetic": "/ˈsætɪsfaɪ/",
+    "summary": "让某人吃饱、喝足、愿望达成，也就是把人伺候得舒舒服服。",
+    "unit": 5
+  },
+  {
+    "id": 240,
+    "word": "satisfied",
+    "phonetic": "/ˈsætɪsfaɪd/",
+    "summary": "愿望被实现后，脸上挂着微笑、心里觉得很对劲的满足状态。",
+    "unit": 5
+  },
+  {
     "id": 275,
     "word": "restrain",
     "phonetic": "/rɪˈstreɪn/",

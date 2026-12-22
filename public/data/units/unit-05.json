@@ -1,0 +1,1746 @@
+[
+  {
+    "id": 201,
+    "word": "undertaking",
+    "phonetic": "/ˈʌndəteɪkɪŋ/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "把一摊大事揽到自己身上去干的宏大事业或艰难任务。",
+      "imagery": "想象你走上空无一人的舞台，拍着胸脯向所有人承诺：‘这个项目我接了！’那种既兴奋又感到责任重大的开局画面。"
+    },
+    "usages": [
+      {
+        "chunk": "a massive undertaking",
+        "sentence": "Rebuilding the city's ancient drainage system is a massive undertaking.",
+        "translation": "重建这座城市的古老排水系统是一项极其庞大的工程。",
+        "role": "形容任务艰巨"
+      },
+      {
+        "chunk": "a joint undertaking",
+        "sentence": "The space exploration program is a joint undertaking between two nations.",
+        "translation": "太空探索计划是两个国家共同承担的事业。",
+        "role": "表合作项目"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "underage",
+        "tip": "词尾不同。undertaking 是 take（承担），underage 是 age（年龄），指未成年。"
+      },
+      {
+        "word": "understatement",
+        "tip": "后缀不同。undertaking 是揽下活，understatement 是保守的说法、轻描淡写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enterprise",
+        "scenario": "强调商业性或带有冒险性质的大型事业。"
+      },
+      {
+        "word": "endeavor",
+        "scenario": "更偏向文学色彩的努力或尝试，常指个人或团体的奋斗。"
+      }
+    ],
+    "memory_hook": "under（在下面）+ taking（拿）：在水面下偷偷把重担拿起来扛着，这就是‘承办、企业’。",
+    "pos": "n."
+  },
+  {
+    "id": 202,
+    "word": "underground",
+    "phonetic": "/ˈʌndəɡraʊnd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "藏在地底下见不得光，或是游离于主流之外的地下秘密状态。",
+      "imagery": "就像城市繁华街道的下方，藏着错综复杂的地铁网络和不为人知的地下暗流，充满神秘和反叛感。"
+    },
+    "usages": [
+      {
+        "chunk": "the underground network",
+        "sentence": "They communicated through an underground network during the war.",
+        "translation": "他们在战争期间通过地下秘密网络进行联络。",
+        "role": "表地下组织"
+      },
+      {
+        "chunk": "underground parking",
+        "sentence": "There is a large underground parking lot beneath the shopping mall.",
+        "translation": "购物中心下面有一个大型地下停车场。",
+        "role": "表物理位置"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "undergrowth",
+        "tip": "结尾是 growth（生长），指森林里的下层灌木丛，别和地下的 underground 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "secret",
+        "scenario": "普通的秘密，没有地下组织或隐蔽空间的联想。"
+      },
+      {
+        "word": "subterranean",
+        "scenario": "更书面、更学术的词汇，专门指字面意义上的地表以下。"
+      }
+    ],
+    "memory_hook": "under（在...下面）+ ground（地面）：字面意思就是‘在地面下面’，引申出地下铁和地下党。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 203,
+    "word": "ground",
+    "phonetic": "/ɡraʊnd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "脚踏实地的地面，或者支持某个观点的现实依据。",
+      "imagery": "双脚死死踩在泥土或水泥地上那种踏实感，或者飞机由于故障被死死扣在地面上无法起飞的窘境。"
+    },
+    "usages": [
+      {
+        "chunk": "on the ground",
+        "sentence": "Journalists were sent straight to the ground to report the news.",
+        "translation": "记者被直接派往第一现场进行实地报道。",
+        "role": "表实地一线"
+      },
+      {
+        "chunk": "common ground",
+        "sentence": "Despite their arguments, they finally found some common ground.",
+        "translation": "尽管争吵不休，他们最终还是找到了一些共同点。",
+        "role": "表共识"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "grand",
+        "tip": "元音字母顺序不同。ground 有 ou（像地面踩出的坑），grand 是宏大的。"
+      },
+      {
+        "word": "guard",
+        "tip": "字母完全不同，guard 是警卫，不要把 ground 拼成 guard。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "earth",
+        "scenario": "强调地球这个星球或泥土材质本身。"
+      },
+      {
+        "word": "floor",
+        "scenario": "指建筑内部的人工铺就的地面（地板）。"
+      }
+    ],
+    "memory_hook": "记住‘脚踏实地（ground）’，飞机被禁飞（grounded）也是因为落回了地面。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 204,
+    "word": "background",
+    "phonetic": "/ˈbækɡraʊnd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "主舞台后面那些看不见但决定了现状的来龙去脉与背景底色。",
+      "imagery": "就像拍证件照时身后的那块蓝幕，或者一个人成长经历、家庭条件的‘底子’，衬托出前台的主角。"
+    },
+    "usages": [
+      {
+        "chunk": "family background",
+        "sentence": "Candidates are chosen based on merit, regardless of family background.",
+        "translation": "候选人的选拔基于能力，而与家庭背景无关。",
+        "role": "表出身背景"
+      },
+      {
+        "chunk": "in the background",
+        "sentence": "Soft music was playing quietly in the background.",
+        "translation": "轻柔的音乐在背景里静静地播放着。",
+        "role": "表背景环境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "backyard",
+        "tip": "后院（yard）和背景（ground）的区别，一个是种菜的院子，一个是抽象或视觉的背景。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "context",
+        "scenario": "语言、事件发生的上下文或大环境，偏逻辑层面。"
+      },
+      {
+        "word": "history",
+        "scenario": "侧重过去的经历或发展历史。"
+      }
+    ],
+    "memory_hook": "back（后面）+ ground（地面/衬托）：站在背后的东西，就是背景和底色。",
+    "pos": "n."
+  },
+  {
+    "id": 205,
+    "word": "bacteria",
+    "phonetic": "/bækˈtɪəriə/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "肉眼看不见却无处不在、既能帮人也能害人的微小细菌。",
+      "imagery": "显微镜下那些蠕动的小棍子或小圆球，成群结队地在酸奶里或伤口上疯狂复制。"
+    },
+    "usages": [
+      {
+        "chunk": "harmful bacteria",
+        "sentence": "Boiling water is an effective way to kill harmful bacteria.",
+        "translation": "把水烧开是杀死有害细菌的有效方法。",
+        "role": "表有害微生物"
+      },
+      {
+        "chunk": "gut bacteria",
+        "sentence": "Eating yogurt helps maintain a healthy balance of gut bacteria.",
+        "translation": "吃酸奶有助于维持肠道菌群的健康平衡。",
+        "role": "表肠道菌群"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bacterium",
+        "tip": "bacterium 是单数（-um结尾），bacteria 是复数（-a结尾），别用错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "germs",
+        "scenario": "通俗口语中的‘细菌、病菌’，小孩子也能听懂。"
+      },
+      {
+        "word": "microbes",
+        "scenario": "泛指所有微生物，范围比 bacteria 更广。"
+      }
+    ],
+    "memory_hook": "复数形式以 a 结尾（类似 data），单数是 bacterium，注意别加 s。",
+    "pos": "n."
+  },
+  {
+    "id": 206,
+    "word": "undermine",
+    "phonetic": "/ˌʌndəˈmaɪn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "像暗地里挖墙脚一样，悄悄瓦解、削弱别人的信心或基础。",
+      "imagery": "就像在城堡底下偷偷挖地道，表面上风平浪静，实际上整座大楼的基石已经被你掏空，随时会轰然倒塌。"
+    },
+    "usages": [
+      {
+        "chunk": "undermine confidence",
+        "sentence": "Constant criticism can seriously undermine a child's confidence.",
+        "translation": "不断的批评会严重摧毁孩子的自信心。",
+        "role": "表削弱信心"
+      },
+      {
+        "chunk": "undermine authority",
+        "sentence": "His rude behavior was seen as an attempt to undermine authority.",
+        "translation": "他粗鲁的行为被视作是企图动摇权威。",
+        "role": "表瓦解权威"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "underline",
+        "tip": "mine 是挖矿/地基（搞破坏），line 是画线（做重点），意思完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weaken",
+        "scenario": "普普通通地变弱，不一定是暗中使坏。"
+      },
+      {
+        "word": "sabotage",
+        "scenario": "蓄意破坏、搞破坏活动，动作更具破坏性和公开性。"
+      }
+    ],
+    "memory_hook": "under（在...下面）+ mine（挖矿/地雷）：在人家底下挖洞埋地雷，当然是在‘暗中破坏’。",
+    "pos": "v."
+  },
+  {
+    "id": 207,
+    "word": "determine",
+    "phonetic": "/dɪˈtɜːmɪn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "拍板决定、查明真相，或者下定决心非干不可。",
+      "imagery": "法官在法庭上手一挥敲下法槌：‘就这么定了！’或者你在十字路口用指南针死死锁定方向，不再犹豫。"
+    },
+    "usages": [
+      {
+        "chunk": "determine the cause",
+        "sentence": "An autopsy will be performed to determine the exact cause of death.",
+        "translation": "将进行尸检以查明确切的死因。",
+        "role": "表查明原因"
+      },
+      {
+        "chunk": "be determined to",
+        "sentence": "She is determined to pass the difficult exam on her first try.",
+        "translation": "她下定决心要在第一次尝试时就通过这个高难度考试。",
+        "role": "表决心坚定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "terminate",
+        "tip": "term（终点/期限）开头的 terminate 是终止、结束，不要和 determine 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "decide",
+        "scenario": "日常做决定的口语词，比 determine 更随意。"
+      },
+      {
+        "word": "resolve",
+        "scenario": "内心经历挣扎后的正式决定或决心。"
+      }
+    ],
+    "memory_hook": "de（向下）+ term（边界/期限）：把模棱两可的事划定边界，彻底‘决定’下来。",
+    "pos": "v."
+  },
+  {
+    "id": 208,
+    "word": "underline",
+    "phonetic": "/ˌʌndəˈlaɪn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "在重点句子下面划红线，强调这部分内容极其重要。",
+      "imagery": "老师批改作业时，用红笔在写得极好的核心观点下面重重地画上一道横线，生怕你忽略。"
+    },
+    "usages": [
+      {
+        "chunk": "underline the importance",
+        "sentence": "Recent events underline the importance of international cooperation.",
+        "translation": "最近发生的事件突显了国际合作的重要性。",
+        "role": "表强调凸显"
+      },
+      {
+        "chunk": "underline key words",
+        "sentence": "Remember to underline key words while reading the test passage.",
+        "translation": "在阅读测试文章时，记得在关键词下面划线。",
+        "role": "表划线标记"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "undermine",
+        "tip": "line 是划线做标记，mine 是挖地基搞破坏，一正一反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "emphasize",
+        "scenario": "口头或文字上的强调，最为通用。"
+      },
+      {
+        "word": "highlight",
+        "scenario": "像用荧光笔高亮标记一样，把重点突显出来。"
+      }
+    ],
+    "memory_hook": "under（在...下面）+ line（线）：在字词‘下面画线’，也就是‘强调’。",
+    "pos": "v."
+  },
+  {
+    "id": 209,
+    "word": "outline",
+    "phonetic": "/ˈaʊtlaɪn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "只抓主干不抠细节的轮廓大纲，一眼看清全貌。",
+      "imagery": "画家作画时先用铅笔勾勒出人物或建筑的外部线条，不涂颜色，骨架立刻就出来了。"
+    },
+    "usages": [
+      {
+        "chunk": "outline of a plan",
+        "sentence": "He gave a brief outline of his new business plan.",
+        "translation": "他简要概述了他的新商业计划大纲。",
+        "role": "表计划大纲"
+      },
+      {
+        "chunk": "in outline",
+        "sentence": "The new policy was explained in outline at the meeting.",
+        "translation": "这项新政策在会议上作了粗线条的概述。",
+        "role": "表概括地"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "outlook",
+        "tip": "out（外）+ look（看），指人生观、展望，和画线无关。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "summary",
+        "scenario": "对文章或事件的文字总结，不一定有线条感。"
+      },
+      {
+        "word": "framework",
+        "scenario": "指系统的框架结构，比 outline 更偏向工程或理论架构。"
+      }
+    ],
+    "memory_hook": "out（外面）+ line（线条）：画在最外面的线条，就是‘轮廓、大纲’。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 210,
+    "word": "deadline",
+    "phonetic": "/ˈdedlaɪn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "逼得人喘不过气、绝对不能跨越的最后交稿期限。",
+      "imagery": "想象监狱操场上画着一条白色的警戒线（Dead Line），囚犯一旦越过就会被开枪。工作中的死线也是如此，超时就‘死’。"
+    },
+    "usages": [
+      {
+        "chunk": "meet a deadline",
+        "sentence": "Everyone is working overtime to meet the Friday deadline.",
+        "translation": "为了赶上周五的最后期限，大家都在加班。",
+        "role": "表按时完成"
+      },
+      {
+        "chunk": "miss a deadline",
+        "sentence": "If we miss this deadline, we will lose the big contract.",
+        "translation": "如果我们错过了这个最后期限，就会失去这个大合同。",
+        "role": "表逾期失败"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "headline",
+        "tip": "head 是头版头条，dead 是死线，首字母不同，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "time limit",
+        "scenario": "普通的时间限制，没有 deadline 那么强的压迫感。"
+      },
+      {
+        "word": "due date",
+        "scenario": "作业、账单或生孩子的‘应到/截止日期’，偏正式或日常。"
+      }
+    ],
+    "memory_hook": "dead（死）+ line（线）：越过这条线你就‘死’定拉，这就是残酷的‘最后期限’。",
+    "pos": "n."
+  },
+  {
+    "id": 211,
+    "word": "headline",
+    "phonetic": "/ˈhedlaɪn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "报纸最大的头条标题，一眼定生死的核心焦点。",
+      "imagery": "想象清晨厚重报纸的最上方，用特大黑体字横跨整页的那个重磅新闻标题，所有人路过都忍不住先扫一眼。"
+    },
+    "usages": [
+      {
+        "chunk": "make the headlines",
+        "sentence": "The unexpected scandal made the evening headlines across the nation.",
+        "translation": "这个突如其来的丑闻登上了全国晚间新闻的头条。",
+        "role": "成为重大新闻"
+      },
+      {
+        "chunk": "headline news",
+        "sentence": "Let's turn to sports before the headline news ends.",
+        "translation": "让我们在头条新闻结束前转到体育板块。",
+        "role": "头条新闻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "deadeline",
+        "tip": "虽然长得像，但 deadline 是死线（截止日期），headline 是头条，千万别把头条当成最后期限。"
+      },
+      {
+        "word": "baseline",
+        "tip": "baseline 指基准线，headline 重点在于 head（头部、最前），代表最显眼的标题。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "title",
+        "scenario": "泛指任何文章或书籍的标题，而 headline 特指新闻媒体的重磅头条。"
+      },
+      {
+        "word": "caption",
+        "scenario": "通常指图片下方的说明文字或小标题，没有 headline 那种全场瞩目的震撼感。"
+      }
+    ],
+    "memory_hook": "head（头）+ line（线）= 顶在最头上的那行字，即压轴的头条新闻。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 212,
+    "word": "forth",
+    "phonetic": "/fɔːrθ/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "从起点向外、向前延伸的动作状态，书面感极强。",
+      "imagery": "古代骑士拔出宝剑向前一挥，或者人从屋子里迈步走到大太阳底下的那种向外推移的动态感。"
+    },
+    "usages": [
+      {
+        "chunk": "back and forth",
+        "sentence": "He walked back and forth in the corridor, waiting for the results.",
+        "translation": "他在走廊里来回踱步，等待着结果。",
+        "role": "来来回回"
+      },
+      {
+        "chunk": "and so forth",
+        "sentence": "We discussed project timelines, budgets, and so forth.",
+        "translation": "我们讨论了项目时间表、预算等等。",
+        "role": "诸如此类"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fourth",
+        "tip": "fourth 多了一个字母 u，是数字“第四”；forth 没有 u，是“向外、向前”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "forward",
+        "scenario": "forward 更口语化且兼具方向和形容词性，forth 则多用于固定短语或较正式的文学叙述。"
+      }
+    ],
+    "memory_hook": "长得像 four 减掉 u，想象你迈出第四步，正式向前方（forth）出发。",
+    "pos": "adv."
+  },
+  {
+    "id": 213,
+    "word": "foresee",
+    "phonetic": "/fɔːrˈsiː/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "在事情发生前提前看透，自带上帝视角的预知能力。",
+      "imagery": "你站在高高的山岗上，透过浓雾提前看清了远处即将到来的暴风雨，心里早有了应对的底数。"
+    },
+    "usages": [
+      {
+        "chunk": "foresee the future",
+        "sentence": "No one can accurately foresee what the market will look like next year.",
+        "translation": "没有人能准确预知明年市场会是什么样子。",
+        "role": "预见未来"
+      },
+      {
+        "chunk": "hard to foresee",
+        "sentence": "Such a sudden breakdown in communication was hard to foresee.",
+        "translation": "这种突如其来的沟通中断是很难预料的。",
+        "role": "难以预料"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "forsee",
+        "tip": "常见拼写错误！foresee 中间有两个 e，不要漏掉了前缀 fore- 后面自带的那个 e。"
+      },
+      {
+        "word": "oversee",
+        "tip": "oversee 是从上面往下看，负责监督；foresee 是在时间轴的前面看，负责预见。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anticipate",
+        "scenario": "侧重于对未来的发生有所准备并采取行动，foresee 纯粹指用眼光提前看到。"
+      },
+      {
+        "word": "predict",
+        "scenario": "多指通过科学分析或数据推算做出预测，foresee 常常带有某种直觉或宏观远见。"
+      }
+    ],
+    "memory_hook": "fore（前）+ see（看）= 提前看，也就是未卜先知、预见。",
+    "pos": "v."
+  },
+  {
+    "id": 214,
+    "word": "forward",
+    "phonetic": "/ˈfɔːrwərd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "眼睛看着前方，身体不断朝前迈进的进取状态。",
+      "imagery": "跑步比赛中枪声一响，运动员身体前倾，双脚充满爆发力地向终点线冲刺的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "move forward",
+        "sentence": "Despite the setbacks, we need to move forward with the plan.",
+        "translation": "尽管遭遇挫折，我们还是得把计划推进下去。",
+        "role": "向前推进"
+      },
+      {
+        "chunk": "look forward to",
+        "sentence": "I am looking forward to hearing from you soon.",
+        "translation": "我非常期待早日听到你的消息。",
+        "role": "热切期盼"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "foreword",
+        "tip": "书的前言叫 foreword（前边的话），而方向的“向前”是 forward（带有 ward 后缀）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "onward",
+        "scenario": "onward 强调“继续向前不停歇”，而 forward 则是最通用的向前方向词。"
+      }
+    ],
+    "memory_hook": "for（为了）+ ward（方向）= 一直朝着前方的方向走，稳步向前。",
+    "pos": "adv. / adj. / v."
+  },
+  {
+    "id": 215,
+    "word": "ahead",
+    "phonetic": "/əˈhed/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "在空间或时间上走在别人前头，处于领先位置。",
+      "imagery": "雾气蒙蒙的高速公路上，你的车一脚油门超到了大货车的前面，视野豁然开朗。"
+    },
+    "usages": [
+      {
+        "chunk": "ahead of schedule",
+        "sentence": "Thanks to hard work, the construction was completed ahead of schedule.",
+        "translation": "多亏了大家的努力，建设工程比预定计划提前完成了。",
+        "role": "提前"
+      },
+      {
+        "chunk": "straight ahead",
+        "sentence": "Keep walking straight ahead and you will find the museum.",
+        "translation": "一直往前走，你就能找到那家博物馆。",
+        "role": "直行前方"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ahed",
+        "tip": "拼写陷阱，中间只有一个 h，不要写成了 a-h-e-a-d 以外的奇怪拼法。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "in front",
+        "scenario": "in front 通常指静态的空间位置在前面，ahead 既可指空间领先，也可指时间超前。"
+      }
+    ],
+    "memory_hook": "a + head（头）= 你的头探在最前面，所以是领先、在前方。",
+    "pos": "adv."
+  },
+  {
+    "id": 216,
+    "word": "confront",
+    "phonetic": "/kənˈfrʌnt/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "正面硬刚，把问题或敌人直接堵在脸上面对。",
+      "imagery": "两个人在狭窄的巷子里狭路相逢，互不相让，胸口贴着胸口直视对方的眼睛，气氛剑拔弩张。"
+    },
+    "usages": [
+      {
+        "chunk": "confront a challenge",
+        "sentence": "We must bravely confront the economic challenges ahead.",
+        "translation": "我们必须勇敢地正视眼前的经济挑战。",
+        "role": "正视挑战"
+      },
+      {
+        "chunk": "be confronted with",
+        "sentence": "She was suddenly confronted with a difficult ethical dilemma.",
+        "translation": "她突然面临着一个艰难的伦理困境。",
+        "role": "面临、遭遇"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "comfort",
+        "tip": "comfort 是安慰、舒适（有 m）；confront 是对抗、直面（有 n 和 fr）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "face",
+        "scenario": "face 比较中性，指客观面对；confront 则更有气势、更具对抗性和主动出击感。"
+      },
+      {
+        "word": "challenge",
+        "scenario": "作动词时常指当面叫板、挑衅，比 confront 更有挑起争端的火药味。"
+      }
+    ],
+    "memory_hook": "con（共同）+ front（正面、额头）= 额头对额头，正面刚。",
+    "pos": "v."
+  },
+  {
+    "id": 217,
+    "word": "confrontation",
+    "phonetic": "/ˌkɑːnfrʌnˈteɪʃn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "剑拔弩张的正面冲突，火药味十足的对峙场面。",
+      "imagery": "谈判桌两边的人突然同时拍案而起，怒目圆睁，空气中仿佛有火星在滋滋作响的激烈争吵画面。"
+    },
+    "usages": [
+      {
+        "chunk": "avoid confrontation",
+        "sentence": "They tried every means to avoid a direct confrontation with the management.",
+        "translation": "他们想尽一切办法来避免与管理层发生正面冲突。",
+        "role": "避免冲突"
+      },
+      {
+        "chunk": "military confrontation",
+        "sentence": "Diplomats are working around the clock to prevent military confrontation.",
+        "translation": "外交官们正夜以继日地工作以防止军事对峙。",
+        "role": "军事对峙"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conversation",
+        "tip": "虽然长得很像，但 conversation 是和气地聊天，confrontation 是吵架对峙，差之千里！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "conflict",
+        "scenario": "conflict 范围更广，可以是长期的战争或内耗；confrontation 强调那种当面锣对面鼓的激烈对峙。"
+      },
+      {
+        "word": "clash",
+        "scenario": "clash 常指短暂而激烈的冲突（如街头冲突），confrontation 往往更具戏剧张力。"
+      }
+    ],
+    "memory_hook": "confront 的名词版，把 frunt 变成 front 加 ation，两张脸互相对着干，引发冲突。",
+    "pos": "n."
+  },
+  {
+    "id": 218,
+    "word": "broad",
+    "phonetic": "/brɔːd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "横向跨度很大、非常宽广敞亮的大视野。",
+      "imagery": "站在一望无际的大草原上，双臂向两边大大张开，感觉视野和胸怀一下子全都被打开了。"
+    },
+    "usages": [
+      {
+        "chunk": "broad daylight",
+        "sentence": "The bold robbery took place in broad daylight.",
+        "translation": "这起胆大包天的抢劫案竟然发生在大白天。",
+        "role": "大白天"
+      },
+      {
+        "chunk": "a broad smile",
+        "sentence": "He greeted us at the door with a broad smile.",
+        "translation": "他带着灿烂的笑容在门口迎接我们。",
+        "role": "灿烂的笑容"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "board",
+        "tip": "board 是木板或登机，broad 是宽阔（中间带一个代表宽敞的 a）。"
+      },
+      {
+        "word": "bread",
+        "tip": "bread 是吃的面包，broad 是宽的，拼写只差一个字母 o 和 e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wide",
+        "scenario": "wide 侧重两点之间的绝对距离大（如宽马路），broad 侧重面积宽广、宏大（如宽阔的胸怀、大白天）。"
+      }
+    ],
+    "memory_hook": "b-r-o-a-d，中间有个 oa 就像一张咧开的大嘴或者宽广的地平线。",
+    "pos": "adj."
+  },
+  {
+    "id": 219,
+    "word": "broaden",
+    "phonetic": "/ˈbrɔːdn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "把原本狭窄的东西一点点向两边撑开、扩大。",
+      "imagery": "你在乡间小路上走着，两边的树木突然向后退去，道路越走越宽，通向了宏伟的大马路。"
+    },
+    "usages": [
+      {
+        "chunk": "broaden one's horizons",
+        "sentence": "Traveling abroad is a great way to broaden your horizons.",
+        "translation": "出国旅游是开阔眼界的好方法。",
+        "role": "开阔眼界"
+      },
+      {
+        "chunk": "broaden the scope",
+        "sentence": "The company decided to broaden the scope of its business.",
+        "translation": "公司决定扩大其业务范围。",
+        "role": "扩大范围"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "burden",
+        "tip": "burden 是沉重的负担，broaden 是使变宽，别把变宽和背包袱搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "widen",
+        "scenario": "widen 多用于物理尺寸的变宽（如拓宽河道），broaden 常用于抽象概念的拓宽（如视野、知识面）。"
+      },
+      {
+        "word": "expand",
+        "scenario": "expand 侧重全面向四周膨胀变大，broaden 专门强调横向的宽阔化。"
+      }
+    ],
+    "memory_hook": "broad（宽的）+ en（动词后缀：使……）= 使……变宽、开阔。",
+    "pos": "v."
+  },
+  {
+    "id": 220,
+    "word": "board",
+    "phonetic": "/bɔːrd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "一块平整的木板，衍生出董事会或登上交通工具的动作。",
+      "imagery": "古代船只靠岸时搭在岸上的那块木板，人们必须踩着这块板走上船，这就是“登船（board）”。"
+    },
+    "usages": [
+      {
+        "chunk": "on board",
+        "sentence": "Welcome on board! Please find your seat and fasten your belt.",
+        "translation": "欢迎登机！请找到您的座位并系好安全带。",
+        "role": "在船上/飞机上"
+      },
+      {
+        "chunk": "board of directors",
+        "sentence": "The decision must be approved by the board of directors.",
+        "translation": "这个决定必须得到董事会的批准。",
+        "role": "董事会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "broad",
+        "tip": "board 是名词/动词（木板/登机），r 在 d 前面；broad 是形容词（宽广的），a 在 o 前面。"
+      },
+      {
+        "word": "bored",
+        "tip": "bored 结尾多了一个 d 变成无聊，board 是木板或上车。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "get on",
+        "scenario": "get on 是口语里上公交车或火车，board 则是飞机、轮船等较正式交通工具的“登乘”。"
+      },
+      {
+        "word": "committee",
+        "scenario": "committee 指一般的委员会，board 常特指公司最高决策层的“董事会”。"
+      }
+    ],
+    "memory_hook": "小时候老师用木板（board）黑板擦擦黑板，现在我们踩着木板（board）上飞机。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 221,
+    "word": "aboard",
+    "phonetic": "/əˈbɔːrd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "上去啦！登上了交通工具或组织内部的那个瞬间状态。",
+      "imagery": "想象你气喘吁吁地跑向刚要开船的轮船，踩上舷梯的那一刻，船长对你喊：Welcome aboard! 你正式在这个大船或集体里了。"
+    },
+    "usages": [
+      {
+        "chunk": "welcome aboard",
+        "sentence": "Welcome aboard to our new marketing director!",
+        "translation": "欢迎我们新来的市场总监加入团队！",
+        "role": "欢迎加入"
+      },
+      {
+        "chunk": "all aboard",
+        "sentence": "All aboard! The train is about to leave in one minute.",
+        "translation": "全部上车！火车将在的一分钟内开出。",
+        "role": "催促登车"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "abroad",
+        "tip": "字母r和o位置变了。aboard带b表示上船/登机，abroad带road表示在路上/出国。"
+      },
+      {
+        "word": "board",
+        "tip": "aboard比board多了一个前缀a-，就像at / on的概念，表示“在……上面”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "on board",
+        "scenario": "最地道的等价短语，多用于商业团队或交通工具中。"
+      },
+      {
+        "word": "in",
+        "scenario": "普通介词，但aboard更有那种“集体育成、共同登船”的参与感。"
+      }
+    ],
+    "memory_hook": "a（去）+ board（木板/船舷），脚踩上船舷的那块木板，就是登机、登船、加入团队。",
+    "pos": "adv. / prep."
+  },
+  {
+    "id": 222,
+    "word": "abroad",
+    "phonetic": "/əˈbrɔːd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "走出了国门，在遥远的异国他乡飘着。",
+      "imagery": "拖着沉甸甸的行李箱走出异国机场的到达大厅，四周全是看不懂的外国文字和面孔，这种空气里弥漫着异国风情的感觉就是abroad。"
+    },
+    "usages": [
+      {
+        "chunk": "study abroad",
+        "sentence": "She has always dreamed of pursuing a master's degree abroad.",
+        "translation": "她一直梦想着去国外的大学攻读硕士学位。",
+        "role": "出国留学"
+      },
+      {
+        "chunk": "travel abroad",
+        "sentence": "Traveling abroad can broaden your horizons and change your mindset.",
+        "translation": "出国旅游能开阔眼界、改变你的思维方式。",
+        "role": "出国旅游"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "aboard",
+        "tip": "千万别混淆。aboard是上车上船，abroad是出国去海外。"
+      },
+      {
+        "word": "broad",
+        "tip": "abroad前面加了个a-，broad本身是“宽的”，但在海外就像视野被放宽一样。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overseas",
+        "scenario": "指跨越大海去到境外，常可和abroad互换。"
+      },
+      {
+        "word": "internationally",
+        "scenario": "侧重指国际范围内，比abroad更正式商业。"
+      }
+    ],
+    "memory_hook": "a + broad（宽广的陆地），走出了本土，去到更宽广的世界各地，即出国。",
+    "pos": "adv."
+  },
+  {
+    "id": 223,
+    "word": "broadcast",
+    "phonetic": "/ˈbrɔːdkæst/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "向四面八方像播种一样把声音和信号传出去。",
+      "imagery": "农民抓起一把谷种，用力向空中撒开，谷粒落向四方。旧时广播也是把信号向千家万户无死角地“撒”出去。"
+    },
+    "usages": [
+      {
+        "chunk": "broadcast live",
+        "sentence": "The championship match will be broadcast live across the country.",
+        "translation": "这场冠军赛将在全国范围内进行现场直播。",
+        "role": "现场直播"
+      },
+      {
+        "chunk": "broadcast message",
+        "sentence": "The system will broadcast an emergency warning if necessary.",
+        "translation": "如有必要，该系统将广播一条紧急警告信息。",
+        "role": "广播信息"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "forecast",
+        "tip": "尾巴都是cast（投射），fore-是提前，broad-是向四方，所以一个是预报一个是广播。"
+      },
+      {
+        "word": "podcast",
+        "tip": "现代播客词汇，把broad换成了pod（豌豆/随身听），现代感更强。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transmit",
+        "scenario": "侧重技术层面的信号传输，偏科技理科感。"
+      },
+      {
+        "word": "air",
+        "scenario": "口语中常用（如go on air），指节目上星播出。"
+      }
+    ],
+    "memory_hook": "broad（宽广地）+ cast（撒/投掷），把声音像撒种一样向四面八方投射出去，就是广播。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 224,
+    "word": "wide",
+    "phonetic": "/waɪd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "横向拉得特开、空间感极强的“宽”。",
+      "imagery": "站在一望无际的大草原上，双手恨不得向两边无限展开，视野从左到右毫无遮拦，这就是wide给人的空旷感。"
+    },
+    "usages": [
+      {
+        "chunk": "wide open",
+        "sentence": "The opportunity is wide open for anyone willing to work hard.",
+        "translation": "对于任何肯努力的人来说，这个机会都是完全敞开的。",
+        "role": "完全敞开"
+      },
+      {
+        "chunk": "wide range",
+        "sentence": "Our online store offers a wide range of electronic gadgets.",
+        "translation": "我们的网店提供种类繁多的电子小玩意。",
+        "role": "范围广泛"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "white",
+        "tip": "d和t的差别。wide是宽，white是白色。"
+      },
+      {
+        "word": "weed",
+        "tip": "元音字母变了。wide发ai的音，weed发i的音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "broad",
+        "scenario": "broad偏指平面或抽象范围的宽阔，wide更强调两端之间的实际距离大。"
+      },
+      {
+        "word": "expansive",
+        "scenario": "更加书面化，形容规模或胸怀极其广阔。"
+      }
+    ],
+    "memory_hook": "嘴巴张大到极致（wide awake），两边距离拉得很宽，就是wide。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 225,
+    "word": "widely",
+    "phonetic": "/ˈwaɪdli/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "范围铺得超级广，到处都是、人人都这么觉得。",
+      "imagery": "一滴墨水滴进水杯迅速晕染开来，满杯水都变黑了。某种观点或产品被成千上万的人在不同的地方同时接受和使用。"
+    },
+    "usages": [
+      {
+        "chunk": "widely used",
+        "sentence": "English is widely used as a global lingua franca.",
+        "translation": "英语作为一种全球通用语，被广泛使用。",
+        "role": "广泛使用"
+      },
+      {
+        "chunk": "widely accepted",
+        "sentence": "This theory is not yet widely accepted by the scientific community.",
+        "translation": "这个理论尚未被科学界广泛接受。",
+        "role": "广泛接受"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wildly",
+        "tip": "中间差了一个字母d！widely是wide加ly（广泛地），wildly是wild加ly（疯狂地）。"
+      },
+      {
+        "word": "whitey",
+        "tip": "形近音异，切勿把widely拼成带有歧视色彩的词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "extensively",
+        "scenario": "强调深度和广度并存的大规模应用，偏正式。"
+      },
+      {
+        "word": "generally",
+        "scenario": "侧重通常情况下的大多数，范围不及widely那样散开。"
+      }
+    ],
+    "memory_hook": "wide（宽）+ ly（副词后缀），把“宽”铺到各个角落，就是广泛地、普遍地。",
+    "pos": "adv."
+  },
+  {
+    "id": 226,
+    "word": "widen",
+    "phonetic": "/ˈwaɪdn/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "让原本窄的地方慢慢变宽、撑大。",
+      "imagery": "家门口那条只能过单车的小土路，轰隆隆开来挖掘机，把两边的杂草和土坡推掉，马路肉眼可见地变宽了。"
+    },
+    "usages": [
+      {
+        "chunk": "widen horizons",
+        "sentence": "Traveling to different countries can help widen your horizons.",
+        "translation": "去不同的国家旅行能帮你开阔眼界。",
+        "role": "开阔视野"
+      },
+      {
+        "chunk": "widen the gap",
+        "sentence": "The tech giant is trying to widen the gap with its competitors.",
+        "translation": "这家科技巨头正试图拉大与竞争对手的差距。",
+        "role": "拉大差距"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hidden",
+        "tip": "h开头的hidden是隐藏，widen是w开头表示变宽。"
+      },
+      {
+        "word": "wooden",
+        "tip": "后缀都是-en，但wooden是指材质木头的，widen是指变宽的动词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "broaden",
+        "scenario": "常和horizon、mind等抽象词搭配，widen多用于道路、差距等具体或可量化的变宽。"
+      },
+      {
+        "word": "expand",
+        "scenario": "指整体体积或规模的膨胀扩大，范围比widen更大。"
+      }
+    ],
+    "memory_hook": "wide（宽的）+ en（动词后缀：使……），让某东西变得宽敞，也就是拓宽。",
+    "pos": "v."
+  },
+  {
+    "id": 227,
+    "word": "width",
+    "phonetic": "/wɪdθ/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "从左到右横跨过去的那个“宽度尺寸”。",
+      "imagery": "买新沙发时，拿着卷尺从沙发的左边扶手拉到右边扶手，读出来的那个具体数字就是它的width。"
+    },
+    "usages": [
+      {
+        "chunk": "length and width",
+        "sentence": "You need to measure both the length and width of the room.",
+        "translation": "你需要测量这个房间的长和宽。",
+        "role": "长和宽"
+      },
+      {
+        "chunk": "full width",
+        "sentence": "The image should be displayed at full width on mobile screens.",
+        "translation": "该图像应在手机屏幕上以全宽度显示。",
+        "role": "全宽显示"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "depth",
+        "tip": "都是表示尺度的名词（结尾都有th），depth是深度，width是宽度。"
+      },
+      {
+        "word": "with",
+        "tip": "长得太像了！width最后多了个字母h，表示“横向的距离”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "breadth",
+        "scenario": "breadth偏向广度、胸襟或抽象概念的宽，width是纯粹的物理横向尺寸。"
+      },
+      {
+        "word": "across",
+        "scenario": "作副词时表示横向跨度，但width是名词形式。"
+      }
+    ],
+    "memory_hook": "wide（宽）变名词加上-th，就像deep变成depth一样，专门指“宽度”这个物理量。",
+    "pos": "n."
+  },
+  {
+    "id": 228,
+    "word": "wild",
+    "phonetic": "/waɪld/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "没人管、随性生长、充满原始野性的状态。",
+      "imagery": "非洲大草原上狂奔的狮子群，没有任何栅栏，风吹乱它们的鬃毛，那种不受人类束缚、充满生命力的野性。"
+    },
+    "usages": [
+      {
+        "chunk": "in the wild",
+        "sentence": "Many endangered animals are struggling to survive in the wild.",
+        "translation": "许多濒危动物正在野外艰难求生。",
+        "role": "在野外"
+      },
+      {
+        "chunk": "wild guess",
+        "sentence": "I haven't looked at the stats, so this is just a wild guess.",
+        "translation": "我还没看数据，这只是我瞎猜的。",
+        "role": "瞎猜/大胆猜测"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wind",
+        "tip": "l和n的区别。wild是野性的，wind是风。"
+      },
+      {
+        "word": "mild",
+        "tip": "押韵词。mild是温和的，wild是狂野的，首字母m和w刚好相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "untamed",
+        "scenario": "强调从未被驯服过，野性比wild更纯粹。"
+      },
+      {
+        "word": "feral",
+        "scenario": "多指家养动物逃到野外后变得凶猛的野生状态。"
+      }
+    ],
+    "memory_hook": "孙悟空大闹天宫不受约束，它就是最wild（野性难驯）的代表。",
+    "pos": "adj."
+  },
+  {
+    "id": 229,
+    "word": "wildlife",
+    "phonetic": "/ˈwaɪldlaɪf/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "在大自然野外自由自在蹦跶的动植物总和。",
+      "imagery": "CCTV纪录片里，长颈鹿在树荫下吃树叶，斑马在河边喝水，镜头摇过一望无际的丛林，这就是生生不息的野生动植物世界。"
+    },
+    "usages": [
+      {
+        "chunk": "wildlife protection",
+        "sentence": "The government has enacted new laws for wildlife protection.",
+        "translation": "政府已经颁布了保护野生动物的新法律。",
+        "role": "野生动物保护"
+      },
+      {
+        "chunk": "wildlife reserve",
+        "sentence": "We took a jeep safari through the local wildlife reserve.",
+        "translation": "我们乘吉普车穿越了当地的野生动物保护区。",
+        "role": "野生动物保护区"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wildly",
+        "tip": "不要把wildlife写成副词形式，它是wild+life组合合成的复合名词。"
+      },
+      {
+        "word": "lifestyle",
+        "tip": "尾巴都是life，但前面是wild（野生）而不是style（风格）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fauna and flora",
+        "scenario": "极度书面化的学术词汇，分别指动物群和植物群。"
+      },
+      {
+        "word": "nature",
+        "scenario": "指大自然整体，而wildlife专指野外的生物。"
+      }
+    ],
+    "memory_hook": "wild（野生的）+ life（生命），在野外生存的各种生命，即野生动植物。",
+    "pos": "n."
+  },
+  {
+    "id": 230,
+    "word": "outdoors",
+    "phonetic": "/ˈaʊtdɔːrz/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "一脚迈出门框，头顶就是蓝天白露的大户外。",
+      "imagery": "周末宅家太久，猛地推开厚重的大门，阳光刺得你眯起眼，清风迎面扑来，你正式来到了屋子外面。"
+    },
+    "usages": [
+      {
+        "chunk": "great outdoors",
+        "sentence": "I love spending my weekends hiking and enjoying the great outdoors.",
+        "translation": "我喜欢把周末时间花在徒步和享受大自然上。",
+        "role": "广袤的户外"
+      },
+      {
+        "chunk": "play outdoors",
+        "sentence": "Children nowadays should spend more time playing outdoors.",
+        "translation": "现在的孩子们应该花更多时间在户外玩耍。",
+        "role": "在户外玩"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "outdoor",
+        "tip": "带s的outdoors是副词（在户外），不带s的outdoor是形容词（户外的，后面必跟名词）。"
+      },
+      {
+        "word": "indoors",
+        "tip": "反义词。in-是屋里，out-是屋外，尾巴都有表示地点的-s。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "in the open air",
+        "scenario": "非常诗意的表达，强调在大自然新鲜空气里。"
+      },
+      {
+        "word": "outside",
+        "scenario": "可以是室外，也可以是门外、外面任何地方，outdoors更侧重“大自然户外”。"
+      }
+    ],
+    "memory_hook": "out（外面）+ door（门）+ s（副词后缀），两扇大门之外的地方，即户外。",
+    "pos": "adv. / n."
+  },
+  {
+    "id": 231,
+    "word": "indoors",
+    "phonetic": "/ˌɪnˈdɔːrz/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "待在建筑物内部，也就是躲进屋子里，不出去晒太阳吹风。",
+      "imagery": "外面正刮着大风下着暴雨，你果断关紧窗户，舒服地窝在客厅温暖的沙发里，这就是典型的 indoors 状态。"
+    },
+    "usages": [
+      {
+        "chunk": "stay indoors",
+        "sentence": "It was too cold outside, so we decided to stay indoors.",
+        "translation": "外面太冷了，所以我们决定待在室外里面。",
+        "role": "室内活动"
+      },
+      {
+        "chunk": "keep indoors",
+        "sentence": "The heavy rain kept everyone indoors all afternoon.",
+        "translation": "大雨把所有人都留在了屋里整整一个下午。",
+        "role": "被迫不出门"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "indoor",
+        "tip": "少了一个 s，它是形容词，只能放名词前面，比如 indoor pool（室内泳池）；而 indoors 是副词，直接作状语。"
+      },
+      {
+        "word": "doors",
+        "tip": "是 door 的复数（门），加了 in- 就变成了“在门里面”，即室内。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "indoors",
+        "scenario": "强调动作发生在建筑物内部的区域，不特指哪个房间。"
+      },
+      {
+        "word": "inside",
+        "scenario": "范围更广，不仅指屋里，还可以指盒子里、车里任何封闭空间内部。"
+      }
+    ],
+    "memory_hook": "in（在里面）加 doors（多扇门合起来），不就是被关在好几扇门保护着的屋子里吗？",
+    "pos": "adv."
+  },
+  {
+    "id": 232,
+    "word": "branch",
+    "phonetic": "/bræntʃ/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "大树分出来的一截树枝，或者大机构分出来的子分部。",
+      "imagery": "抬头看一棵参天大树，主干往上延伸出好几条粗壮的手臂，上面长满了绿叶，这每一条手臂就是 branch。"
+    },
+    "usages": [
+      {
+        "chunk": "tree branch",
+        "sentence": "The cat got stuck high up on a tree branch.",
+        "translation": "那只猫被卡在高高的树枝上动弹不得。",
+        "role": "树枝"
+      },
+      {
+        "chunk": "bank branch",
+        "sentence": "I need to go to the local bank branch to update my card.",
+        "translation": "我得去当地的银行分行更新一下我的卡。",
+        "role": "分机构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bench",
+        "tip": "元音字母是 e，表示公园里坐的长椅；而 branch 是 a，意思是树枝或分行。"
+      },
+      {
+        "word": "brand",
+        "tip": "末尾是 nd（品牌），容易跟 branch（树枝/分支）的 nch 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "branch",
+        "scenario": "指树木的分枝，或企业机构的下属分部、分支机构。"
+      },
+      {
+        "word": "bough",
+        "scenario": "专指树木粗大、坚固的主大枝，文学色彩更浓厚。"
+      }
+    ],
+    "memory_hook": "联想：b（不）+ ranch（牧场），牧场里没有大树，所以去旁边找树枝（branch）烧火。",
+    "pos": "n."
+  },
+  {
+    "id": 233,
+    "word": "random",
+    "phonetic": "/ˈrændəm/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "毫无规律、瞎碰运气的，也就是随便乱来的。",
+      "imagery": "你闭上眼睛在歌单里胡乱点了一首歌，或者闭眼抓阄决定今晚吃啥，这种没有任何套路的盲选就是 random。"
+    },
+    "usages": [
+      {
+        "chunk": "random choice",
+        "sentence": "It was just a random choice, but it turned out great.",
+        "translation": "这只是一个随意的选择，但结果出奇的好。",
+        "role": "盲目选择"
+      },
+      {
+        "chunk": "at random",
+        "sentence": "The teacher picked three students at random to answer.",
+        "translation": "老师随机点名了三个学生来回答问题。",
+        "role": "随机抽选"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "randon",
+        "tip": "这个词拼法是错的，标准拼写末尾必须是 -om，切勿写成 -on。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "random",
+        "scenario": "强调完全碰运气、不走任何套路的瞎选。"
+      },
+      {
+        "word": "arbitrary",
+        "scenario": "带有主观独断、凭个人喜好随意决定的意味，贬义色彩更重。"
+      }
+    ],
+    "memory_hook": "ran（跑）+ dom（dominate主宰），乱跑不受控制主宰的，不就是随机乱撞的么。",
+    "pos": "adj."
+  },
+  {
+    "id": 234,
+    "word": "randomly",
+    "phonetic": "/ˈrændəmli/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "以完全不按套路、碰运气的方式去做某事。",
+      "imagery": "你在街上瞎溜达，看到路人就随便挑一个送花，这种无厘头、没提前计划的行为就是 randomly 在搞事情。"
+    },
+    "usages": [
+      {
+        "chunk": "chosen randomly",
+        "sentence": "The winners will be chosen randomly from all entries.",
+        "translation": "获奖者将从所有参赛作品中随机抽取产生。",
+        "role": "随机选出"
+      },
+      {
+        "chunk": "speak randomly",
+        "sentence": "He started talking randomly about aliens in the middle of the meeting.",
+        "translation": "他在开会开到一半时，突然开始天马行空地乱扯外星人。",
+        "role": "乱说一通"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "random",
+        "tip": "random 是形容词（随机的），加上 -ly 后变成了副词（随机地），专门修饰动作。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "randomly",
+        "scenario": "侧重动作执行时毫无规律、纯靠瞎碰。"
+      },
+      {
+        "word": "accidentally",
+        "scenario": "侧重无心之失、纯属巧合，不是故意去碰运气的。"
+      }
+    ],
+    "memory_hook": "在形容词 random 后面直接加上副词后缀 -ly，秒变“随机地”。",
+    "pos": "adv."
+  },
+  {
+    "id": 235,
+    "word": "nature",
+    "phonetic": "/ˈneɪtʃər/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "大自然的山川草木，或者人骨子里自带的天性。",
+      "imagery": "周末逃离高楼大厦，钻进郁郁葱葱的原始森林，深吸一口带泥土芬芳的空气，这就是回归 nature。"
+    },
+    "usages": [
+      {
+        "chunk": "in nature",
+        "sentence": "We should learn to live in harmony with nature.",
+        "translation": "我们应该学会与大自然和谐共处。",
+        "role": "大自然"
+      },
+      {
+        "chunk": "human nature",
+        "sentence": "It is only human nature to want to be liked.",
+        "translation": "希望被人喜欢只是人之常情（人类的天性）。",
+        "role": "本性天性"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mature",
+        "tip": "把首字母 n 改成 m，意思就从大自然变成了“成熟的”。"
+      },
+      {
+        "word": "nation",
+        "tip": "形近但意思风马牛不相及，nation 是国家，nature 是大自然。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nature",
+        "scenario": "指整个大自然生态系统，或人与动物的原本天性。"
+      },
+      {
+        "word": "wildlife",
+        "scenario": "专门指大自然里的野生动植物，范围比 nature 更具体。"
+      }
+    ],
+    "memory_hook": "谐音“内趣”——大自然内在充满着各种神奇有趣的奥秘。",
+    "pos": "n."
+  },
+  {
+    "id": 236,
+    "word": "natural",
+    "phonetic": "/ˈnætʃrəl/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "天生就这样的、纯天然的，不是人工瞎搞出来的。",
+      "imagery": "桌上摆着一个刚从果树上摘下来的红苹果，没有打蜡也没有催熟剂，拿起来咬一口满嘴原汁原味，这就是 natural。"
+    },
+    "usages": [
+      {
+        "chunk": "natural beauty",
+        "sentence": "She prefers to wear little makeup to show her natural beauty.",
+        "translation": "她喜欢化淡妆来展现自己天生的美貌。",
+        "role": "天生自然"
+      },
+      {
+        "chunk": "natural talent",
+        "sentence": "He has a natural talent for playing the piano.",
+        "translation": "他在弹钢琴方面有着与生俱来的天赋。",
+        "role": "天赋异禀"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nature",
+        "tip": "nature 是名词（大自然/天性），加后缀 -al 变成形容词（天然的/天生的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "natural",
+        "scenario": "强调非人工合成、顺其自然的状态。"
+      },
+      {
+        "word": "organic",
+        "scenario": "常用于食品行业，指纯天然、无化肥农药污染的有机生态。"
+      }
+    ],
+    "memory_hook": "nature（大自然）的长辈，带个 -al 尾巴，就是“天然的、大自然产出的”意思。",
+    "pos": "adj."
+  },
+  {
+    "id": 237,
+    "word": "tent",
+    "phonetic": "/tent/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "户外露营时搭的那个帆布小帐篷。",
+      "imagery": "你在山顶草地上，把支架撑起来，用钉子固定好帆布，一个能遮风避雨的临时小窝（tent）就搞定了。"
+    },
+    "usages": [
+      {
+        "chunk": "pitch a tent",
+        "sentence": "We arrived just before dark and quickly pitched a tent.",
+        "translation": "我们在天黑前赶到，并迅速搭好了一个帐篷。",
+        "role": "搭帐篷"
+      },
+      {
+        "chunk": "sleep in a tent",
+        "sentence": "The kids were so excited to sleep in a tent for the first time.",
+        "translation": "孩子们第一次睡在帐篷里，兴奋得不得了。",
+        "role": "住帐篷"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tenth",
+        "tip": "末尾多了一个 th，意思是“第十”；而 tent 是没有尾巴的“帐篷”。"
+      },
+      {
+        "word": "rent",
+        "tip": "首字母换成 r，意思是租房子的租金，别把帐篷租出去了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tent",
+        "scenario": "户外露营最常用的便携式帆布帐篷。"
+      },
+      {
+        "word": "marquee",
+        "scenario": "大型活动用的那种能容纳很多人的巨大露天遮阳篷或大帐篷。"
+      }
+    ],
+    "memory_hook": "联想：t（像一把伞骨）+ ent（里面），在支撑的架子里藏身，就是帐篷。",
+    "pos": "n."
+  },
+  {
+    "id": 238,
+    "word": "content",
+    "phonetic": "/kənˈtent 或 ˈkɑːntent/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "作名词时指盒子里装的东西或文章内容；作形容词时指心里满足、知足常乐。",
+      "imagery": "打开快递箱，里面塞得满满当当的东西就是 content；吃饱喝足躺在躺椅上，一脸安逸说“我很知足”，也是 content。"
+    },
+    "usages": [
+      {
+        "chunk": "table of contents",
+        "sentence": "Please check the table of contents to find the chapter.",
+        "translation": "请查阅目录来找到对应的章节。",
+        "role": "书本目录"
+      },
+      {
+        "chunk": "be content with",
+        "sentence": "You should be content with what you have now.",
+        "translation": "你应该知足于你现在所拥有的东西。",
+        "role": "知足常乐"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "context",
+        "tip": "中间是 xt 而不是 nt，context 是上下文语境，别跟内容和满足混淆了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "content",
+        "scenario": "表示对现状感到满足，或者指文章、视频包含的具体内容。"
+      },
+      {
+        "word": "satisfied",
+        "scenario": "更侧重因为愿望得到满足或需求被兑现后的高兴状态。"
+      }
+    ],
+    "memory_hook": "con（全部）+ tent（撑满），装得满满当当的内容，或者内心被幸福填满的满足感。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 239,
+    "word": "satisfy",
+    "phonetic": "/ˈsætɪsfaɪ/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "让某人吃饱、喝足、愿望达成，也就是把人伺候得舒舒服服。",
+      "imagery": "大汗淋漓跑完步后，一口气干完一整瓶冰可乐，胃里那种“爽到极致、全满足了”的赶脚就是 satisfy。"
+    },
+    "usages": [
+      {
+        "chunk": "satisfy a need",
+        "sentence": "This simple meal can easily satisfy your daily nutrition need.",
+        "translation": "这顿简单的饭菜就能轻松满足你一天的营养需求。",
+        "role": "满足需求"
+      },
+      {
+        "chunk": "satisfy customers",
+        "sentence": "Our primary goal is to satisfy our customers.",
+        "translation": "我们的首要目标就是让客户满意。",
+        "role": "使人满意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "satisfied",
+        "tip": "satisfy 是动词（满足），加上 -ed 变成形容词（感到满意的），别搞混词性。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "satisfy",
+        "scenario": "满足某人的生理或心理需求、期待。"
+      },
+      {
+        "word": "fulfill",
+        "scenario": "强调实现远大的梦想、诺言或严肃的合同条款。"
+      }
+    ],
+    "memory_hook": "sati（足够、饱）+ fy（使……），把人弄饱、弄够了，就是让人满意。",
+    "pos": "v."
+  },
+  {
+    "id": 240,
+    "word": "satisfied",
+    "phonetic": "/ˈsætɪsfaɪd/",
+    "unit": 5,
+    "core_vibe": {
+      "summary": "愿望被实现后，脸上挂着微笑、心里觉得很对劲的满足状态。",
+      "imagery": "吃完一顿米其林大餐，你摸着圆滚滚的肚子，靠在椅子上露出了欣慰、挑不出毛病的笑容，这就是 satisfied 的表情。"
+    },
+    "usages": [
+      {
+        "chunk": "feel satisfied",
+        "sentence": "She felt satisfied with her progress in learning English.",
+        "translation": "她对自己在学英语方面的进步感到很满意。",
+        "role": "感到满意"
+      },
+      {
+        "chunk": "a satisfied customer",
+        "sentence": "We always aim to turn every buyer into a satisfied customer.",
+        "translation": "我们始终旨在把每个买家都变成满意的顾客。",
+        "role": "满意的客户"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "satisfy",
+        "tip": "satisfy 是动词原形，而 satisfied 是动词变过来的形容词，用来形容人的状态。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "satisfied",
+        "scenario": "对结果、服务或现状感到满意、挑不出毛病。"
+      },
+      {
+        "word": "pleased",
+        "scenario": "语气较轻，表示因某件小好事成功而感到高兴、开心。"
+      }
+    ],
+    "memory_hook": "satisfy（满足）的过去分词作形容词，挂上 -ed，表示人被满足后的开心状态。",
+    "pos": "adj."
+  }
+]

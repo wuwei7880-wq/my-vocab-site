@@ -1,0 +1,2242 @@
+[
+  {
+    "id": 151,
+    "word": "link",
+    "phonetic": "/lɪŋk/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "把两个独立的东西用一根链条紧紧扣在一起",
+      "imagery": "想象一条铁链上环环相扣的铁环，或者网页上点击就能跳转的蓝色超链接，它们都在无形中把两端牢牢连在了一起。"
+    },
+    "usages": [
+      {
+        "chunk": "link A to B",
+        "sentence": "This new highway will link the two major cities.",
+        "translation": "这条新高速公路将把这两座主要城市连接起来。",
+        "role": "物理连接"
+      },
+      {
+        "chunk": "a weak link",
+        "sentence": "We must fix the weak link in our security system.",
+        "translation": "我们必须修复安全系统中的薄弱环节。",
+        "role": "比喻隐患"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "line",
+        "tip": "少了个k。line是直线，link多了一个k像小环，表示扣在一起。"
+      },
+      {
+        "word": "lake",
+        "tip": "元音和辅音完全不同。lake是湖泊，link是链接。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "connect",
+        "scenario": "最常用的连接，侧重客观上通电或接触。"
+      },
+      {
+        "word": "join",
+        "scenario": "侧重加入某个群体或拼合在一起。"
+      }
+    ],
+    "memory_hook": "联想k像钥匙环（key ring），用来link（连接）钥匙。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 152,
+    "word": "bridge",
+    "phonetic": "/brɪdʒ/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "跨越鸿沟的桥梁，让原本无法通行的地方连通",
+      "imagery": "站在奔流的河水两岸，中间有一座坚固的石桥跨过去，把彼此拉近，消除隔阂。"
+    },
+    "usages": [
+      {
+        "chunk": "build a bridge",
+        "sentence": "We need to build a bridge of understanding between generations.",
+        "translation": "我们需要在代与代之间架起一座理解的桥梁。",
+        "role": "比喻沟通"
+      },
+      {
+        "chunk": "cross the bridge",
+        "sentence": "Let's cross that bridge when we come to it.",
+        "translation": "到时候再说吧（船到桥头自然直）。",
+        "role": "经典习语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fridge",
+        "tip": "首字母f和b的区别。fridge是冰箱，bridge是桥。"
+      },
+      {
+        "word": "badge",
+        "tip": "结尾都是dge，但badge是徽章，bridge是桥。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "connect",
+        "scenario": "通用连接。"
+      },
+      {
+        "word": "span",
+        "scenario": "强调跨越空间或时间的长度。"
+      }
+    ],
+    "memory_hook": "不黎哥（bridge）修了一座桥，方便大家过河。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 153,
+    "word": "join",
+    "phonetic": "/dʒɔɪn/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "主动把自己塞进一个圈子里成为其中一员",
+      "imagery": "就像两只手紧紧握在一起，或者你新到一个公司，高高兴兴地加入他们的午餐小团体。"
+    },
+    "usages": [
+      {
+        "chunk": "join a club",
+        "sentence": "Would you like to join our book club?",
+        "translation": "你想加入我们的读书俱乐部吗？",
+        "role": "加入组织"
+      },
+      {
+        "chunk": "join forces",
+        "sentence": "The two companies decided to join forces.",
+        "translation": "这两家公司决定强强联手。",
+        "role": "合作联合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "coin",
+        "tip": "把j换成c就是硬币（coin），注意字形只有首字母不同。"
+      },
+      {
+        "word": "joint",
+        "tip": "join多了一个t，变成关节或连接处。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "participate",
+        "scenario": "强调参与活动，不如join那么有归属感。"
+      },
+      {
+        "word": "unite",
+        "scenario": "侧重联合对抗或形成整体。"
+      }
+    ],
+    "memory_hook": "搞因（join）为志同道合，所以加入了组织。",
+    "pos": "v."
+  },
+  {
+    "id": 154,
+    "word": "joint",
+    "phonetic": "/dʒɔɪnt/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "身体骨头交汇的关节，或者大家一起联手的行动",
+      "imagery": "活动一下手肘或膝盖，两截骨头在那里灵活转动；或者是两家店合伙开店，这也叫joint venture。"
+    },
+    "usages": [
+      {
+        "chunk": "joint effort",
+        "sentence": "This success is the result of a joint effort.",
+        "translation": "这个成功是大家共同努力的结果。",
+        "role": "共同的"
+      },
+      {
+        "chunk": "aching joints",
+        "sentence": "Cold weather always makes my joints ache.",
+        "translation": "寒冷的天气总是让我的关节酸痛。",
+        "role": "身体关节"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "point",
+        "tip": "把j换成p就是point（点），两者的押韵很像。"
+      },
+      {
+        "word": "join",
+        "tip": "joint比join多了一个t，名词形容词化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shared",
+        "scenario": "强调共同拥有或分担。"
+      },
+      {
+        "word": "collective",
+        "scenario": "强调集体的力量。"
+      }
+    ],
+    "memory_hook": "join（加入）加个t，就像两根骨头在连接处t形交汇。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 155,
+    "word": "separate",
+    "phonetic": "/ˈsepəreɪt/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "本来混在一起的东西，硬生生被分开了",
+      "imagery": "就像把混在一起的黑白棋子重新挑拣开，各走各的路，中间划清界限。"
+    },
+    "usages": [
+      {
+        "chunk": "separate ways",
+        "sentence": "After graduation, we went our separate ways.",
+        "translation": "毕业后，我们各奔东西了。",
+        "role": "分道扬镳"
+      },
+      {
+        "chunk": "keep separate",
+        "sentence": "Please keep your personal life separate from work.",
+        "translation": "请把你的个人生活和工作分开。",
+        "role": "保持隔离"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "seperate",
+        "tip": "拼写雷区！中间千万别写e，正确拼写是a-r-a（sep-a-rate）。"
+      },
+      {
+        "word": "desperate",
+        "tip": "后缀一样但前缀不同，desperate是绝望的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "divide",
+        "scenario": "侧重把整体切成若干部分。"
+      },
+      {
+        "word": "isolate",
+        "scenario": "侧重孤立、完全隔绝开。"
+      }
+    ],
+    "memory_hook": "中间有“a”人（a rat）把它们分开了：sep-a-rat-e。",
+    "pos": "v. / adj."
+  },
+  {
+    "id": 156,
+    "word": "integrate",
+    "phonetic": "/ˈɪntɪɡreɪt/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "把零散的碎片完美揉成一个整体，不分彼此",
+      "imagery": "把面粉、水和鸡蛋揉成一个光滑的面团，彻底融合，再也分不出谁是谁。"
+    },
+    "usages": [
+      {
+        "chunk": "integrate into",
+        "sentence": "It takes time to integrate into a new culture.",
+        "translation": "融入新文化需要时间。",
+        "role": "融入集体"
+      },
+      {
+        "chunk": "integrate theory with practice",
+        "sentence": "We should integrate theory with practice.",
+        "translation": "我们应该把理论与实践结合起来。",
+        "role": "理论结合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interpret",
+        "tip": "容易看混，interpret是口译或解释，integrate是融合。"
+      },
+      {
+        "word": "invest",
+        "tip": "invest是投资，字形完全不同但常被混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "blend",
+        "scenario": "侧重物理或风格上的混合。"
+      },
+      {
+        "word": "merge",
+        "scenario": "侧重公司或道路的合并。"
+      }
+    ],
+    "memory_hook": "in（进）+ tegr（整体）+ ate（动词后缀），整体融进去了。",
+    "pos": "v."
+  },
+  {
+    "id": 157,
+    "word": "integrity",
+    "phonetic": "/ɪnˈteɡrəti/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "做人做事有节操、不妥协的完整骨气",
+      "imagery": "一块精密的玉石没有一丝裂纹，表里如一，哪怕遇到诱惑也绝不破碎碎骨。"
+    },
+    "usages": [
+      {
+        "chunk": "lack of integrity",
+        "sentence": "He was criticized for his lack of professional integrity.",
+        "translation": "他因缺乏职业操守而受到批评。",
+        "role": "职业操守"
+      },
+      {
+        "chunk": "maintain integrity",
+        "sentence": "We must maintain the integrity of our data.",
+        "translation": "我们必须保护数据的完整性。",
+        "role": "完整无损"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "integrate",
+        "tip": "integrity是它派生出的名词，指精神或结构的完整纯洁。"
+      },
+      {
+        "word": "intelligence",
+        "tip": "intelligence是智商，integrity是节操，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "honesty",
+        "scenario": "侧重单纯的诚实。"
+      },
+      {
+        "word": "completeness",
+        "scenario": "侧重物理上的完整无缺。"
+      }
+    ],
+    "memory_hook": "in（不）+ tegr（破损）+ ity（名词），内心完整没有瑕疵，就是有节操。",
+    "pos": "n."
+  },
+  {
+    "id": 158,
+    "word": "immigrate",
+    "phonetic": "/ˈɪmɪɡreɪt/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "打包行李，从别的国家移居进来当新居民",
+      "imagery": "一个人拿着护照穿过海关大门，正式踏入一个陌生的国家开始全新的生活。"
+    },
+    "usages": [
+      {
+        "chunk": "immigrate to",
+        "sentence": "My grandparents decided to immigrate to Canada.",
+        "translation": "我的祖父母决定移民去加拿大。",
+        "role": "移居国外"
+      },
+      {
+        "chunk": "immigrate legally",
+        "sentence": "It's not easy to immigrate legally these days.",
+        "translation": "如今合法移民并非易事。",
+        "role": "合法移民"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "emigrate",
+        "tip": "e开头是‘移出’原国籍，im开头是‘移入’新国家，方向相反。"
+      },
+      {
+        "word": "migrate",
+        "tip": "migrate是动物或人类的迁徙，不一定指跨国。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "relocate",
+        "scenario": "泛指搬迁住所，不一定是跨国。"
+      },
+      {
+        "word": "settle",
+        "scenario": "侧重在某地定居下来。"
+      }
+    ],
+    "memory_hook": "im像in（进来），移民到一个国家里，所以是immigrate。",
+    "pos": "v."
+  },
+  {
+    "id": 159,
+    "word": "immigrant",
+    "phonetic": "/ˈɪmɪɡrənt/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "跨越国界来到新土地上扎根的外来移民者",
+      "imagery": "站在异国他乡的街头，手里拉着行李箱，眼神中带着对未来的期待与陌生。"
+    },
+    "usages": [
+      {
+        "chunk": "illegal immigrant",
+        "sentence": "The government is cracking down on illegal immigrants.",
+        "translation": "政府正在严厉打击非法移民。",
+        "role": "非法移民"
+      },
+      {
+        "chunk": "immigrant family",
+        "sentence": "They are a second-generation immigrant family.",
+        "translation": "他们是一个移民二代家庭。",
+        "role": "移民家庭"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "immigrate",
+        "tip": "带e结尾的是动词（动作），带nt结尾的是名词（人）。"
+      },
+      {
+        "word": "emigrant",
+        "tip": "e开头是移出国的移民，im是来本国的移民。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "foreigner",
+        "scenario": "侧重外国国籍，不一定长期定居。"
+      },
+      {
+        "word": "newcomer",
+        "scenario": "指任何新到的人，语气更温和。"
+      }
+    ],
+    "memory_hook": "动词immigrate把e换成nt，就变成了那个移民‘人’。",
+    "pos": "n."
+  },
+  {
+    "id": 160,
+    "word": "migration",
+    "phonetic": "/maɪˈɡreɪʃn/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "大部队像候鸟一样按季节大规模地整体搬家",
+      "imagery": "秋天空中成群的大雁排成人字形往南方飞，或者非洲大草原上成千上万的动物跨越河水大迁徙。"
+    },
+    "usages": [
+      {
+        "chunk": "bird migration",
+        "sentence": "We can observe bird migration in autumn.",
+        "translation": "我们可以在秋天观察到候鸟迁徙。",
+        "role": "动物迁徙"
+      },
+      {
+        "chunk": "rural-to-urban migration",
+        "sentence": "Rural-to-urban migration is common in developing countries.",
+        "translation": "农村向城市的劳动力流动在发展中国家很常见。",
+        "role": "人口流动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "magician",
+        "tip": "别看错成魔术师，migration中间有gr（迁徙的动作痕迹）。"
+      },
+      {
+        "word": "immigration",
+        "tip": "immigration特指跨国移民，migration范围更大包括动物迁徙。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "movement",
+        "scenario": "最广义的移动。"
+      },
+      {
+        "word": "relocation",
+        "scenario": "侧重办公室或家庭的搬迁。"
+      }
+    ],
+    "memory_hook": "动词migrate去掉e加上ation变成名词，脑补大雁大迁徙的宏大场面。",
+    "pos": "n."
+  },
+  {
+    "id": 161,
+    "word": "bind",
+    "phonetic": "/baɪnd/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "像绳子一样把东西死死捆在一起，拆不开",
+      "imagery": "想象你用一根粗麻绳把两根木头缠绕扎紧，它们就再也无法独自散开，彼此被强制固定成了一个整体。"
+    },
+    "usages": [
+      {
+        "chunk": "bind sb to sth",
+        "sentence": "The contract binds the company to provide health insurance.",
+        "translation": "合同规定该公司必须提供医疗保险。",
+        "role": "法律契约"
+      },
+      {
+        "chunk": "be bound to",
+        "sentence": "Mistakes are bound to happen when you are learning.",
+        "translation": "在学习过程中犯错是必然会发生的。",
+        "role": "势必发生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "band",
+        "tip": "字母 i 变成 a，band 指乐队或带子，bind 是动词捆绑。"
+      },
+      {
+        "word": "bond",
+        "tip": "o 的开口比 i 大，bond 指无形的羁绊或纽带，bind 是具体的捆绑动作。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bind",
+        "scenario": "强调物理或契约上的强制捆绑和约束。"
+      },
+      {
+        "word": "tie",
+        "scenario": "更日常，指普通的打结或系上鞋带。"
+      },
+      {
+        "word": "fasten",
+        "scenario": "强调扣紧安全带或门窗，防止脱落。"
+      }
+    ],
+    "memory_hook": "捆绑（bind）要用麻绳，中间带个 i 就像一根竖直紧绷的绳子。",
+    "pos": "v."
+  },
+  {
+    "id": 162,
+    "word": "bond",
+    "phonetic": "/bɒnd/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "人与人之间无形的感情纽带或化学键",
+      "imagery": "两个人在风雨中相依为命多年，内心深处产生了一种像钢水浇铸一样的信任和连接，谁也无法切断。"
+    },
+    "usages": [
+      {
+        "chunk": "strong bond",
+        "sentence": "They formed a strong bond during their time in the army.",
+        "translation": "他们在部队服役期间建立了深厚的感情纽带。",
+        "role": "情感连接"
+      },
+      {
+        "chunk": "family bond",
+        "sentence": "Family bonds can withstand any hardship.",
+        "translation": "家庭亲情能够经受住任何艰难困苦。",
+        "role": "亲情维系"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bind",
+        "tip": "i 变 o，bind 是动作捆绑，bond 是结果产生的纽带或债券。"
+      },
+      {
+        "word": "pond",
+        "tip": "b 变成 p，pond 是池塘，bond 是纽带。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bond",
+        "scenario": "侧重情感、友谊或分子间的深层羁绊。"
+      },
+      {
+        "word": "connection",
+        "scenario": "中性词，可指人际、网络或任何事物的连接。"
+      },
+      {
+        "word": "tie",
+        "scenario": "指具体的社会关系或联系。"
+      }
+    ],
+    "memory_hook": "bo（波）加 nd，像波浪一样荡漾开去的情感连接，就是心灵的纽带。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 163,
+    "word": "bend",
+    "phonetic": "/bend/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "把直的东西弄弯，或者自己鞠躬弯腰",
+      "imagery": "你手里拿着一根生铁扁担，用力往下压，它没有断，而是顺势弯成了一道弧形。"
+    },
+    "usages": [
+      {
+        "chunk": "bend down",
+        "sentence": "He had to bend down to pick up the dropped keys.",
+        "translation": "他不得不弯下腰去捡掉落的钥匙。",
+        "role": "身体动作"
+      },
+      {
+        "chunk": "bend the rules",
+        "sentence": "We cannot bend the rules just for one person.",
+        "translation": "我们不能为了一个人而通融规则。",
+        "role": "灵活变通"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "band",
+        "tip": "e 变成 a，band 是乐队，bend 是弯曲。"
+      },
+      {
+        "word": "blend",
+        "tip": "bend 前面加个 l 就成了 blend（混合），注意拼写差异。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bend",
+        "scenario": "指物体或身体的弯曲、屈服。"
+      },
+      {
+        "word": "curve",
+        "scenario": "指道路或线条呈现出优美的弧线。"
+      },
+      {
+        "word": "flex",
+        "scenario": "指肌肉的收缩或灵活活动关节。"
+      }
+    ],
+    "memory_hook": "e 就像一个弯曲的人形，看到 bend 就想起弯腰驼背的样子。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 164,
+    "word": "twist",
+    "phonetic": "/twɪst/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "像拧毛巾一样旋转、扭曲，或者剧情急转直下",
+      "imagery": "洗完衣服后，你双手反向使劲，把湿毛巾里的水狠狠拧出来，毛巾被扭得变了形。"
+    },
+    "usages": [
+      {
+        "chunk": "twist one's ankle",
+        "sentence": "She tripped on the stairs and twisted her ankle.",
+        "translation": "她在楼梯上绊倒，扭伤了脚踝。",
+        "role": "身体受伤"
+      },
+      {
+        "chunk": "a plot twist",
+        "sentence": "The movie ended with an unexpected plot twist.",
+        "translation": "这部电影以一个意想不到的剧情反转结束。",
+        "role": "剧情反转"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "twelve",
+        "tip": "前缀 twi 相似，但 twist 是扭曲，twelve 是数字十二。"
+      },
+      {
+        "word": "waist",
+        "tip": "发音相近但字形不同，waist 是腰部，twist 是扭转动作。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "twist",
+        "scenario": "强调旋转、扭伤或情节的突然反转。"
+      },
+      {
+        "word": "turn",
+        "scenario": "普通的转弯或方向改变。"
+      },
+      {
+        "word": "spin",
+        "scenario": "高速地旋转，像陀螺一样。"
+      }
+    ],
+    "memory_hook": "tw（双）+ ist，双手往两个方向用力，这就是扭转（twist）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 165,
+    "word": "associate",
+    "phonetic": "/əˈsəʊʃieɪt/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "脑子里把两件不相干的事自动挂钩，或者合伙共事",
+      "imagery": "一提到夏天，你脑子里立刻浮现出冰镇西瓜和蝉鸣，这两个画面在你的大脑里被强行关联在了一起。"
+    },
+    "usages": [
+      {
+        "chunk": "associate with",
+        "sentence": "I don't like to associate with dishonest people.",
+        "translation": "我不喜欢和不诚实的人交往。",
+        "role": "结交往来"
+      },
+      {
+        "chunk": "associate A with B",
+        "sentence": "Most people associate red with danger.",
+        "translation": "大多数人把红色和危险联系在一起。",
+        "role": "联想记忆"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sociable",
+        "tip": "同源词，sociable 是好交际的，associate 是动词联想或合伙人。"
+      },
+      {
+        "word": "dissociate",
+        "tip": "加了表示否定的前缀 dis，意思是分裂、断绝关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "associate",
+        "scenario": "强调心理上的联想或商务上的合伙伙伴。"
+      },
+      {
+        "word": "connect",
+        "scenario": "客观上的连接，没有那么多主观联想色彩。"
+      },
+      {
+        "word": "link",
+        "scenario": "像链条一样把信息或线索串联起来。"
+      }
+    ],
+    "memory_hook": "as（去）+ soci（同伴）+ ate（动词后缀），去找同伴聚在一起，就是联想与交往。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 166,
+    "word": "association",
+    "phonetic": "/əˌsəʊʃiˈeɪʃn/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "志同道合的人搞的协会，或者大脑里蹦出的联想",
+      "imagery": "一群业余摄影爱好者聚在一起，成立了一个摄影协会，大家平时一起搞活动、办展览。"
+    },
+    "usages": [
+      {
+        "chunk": "in association with",
+        "sentence": "The event was organized in association with local charities.",
+        "translation": "该活动是与当地慈善机构联合举办的。",
+        "role": "联合合作"
+      },
+      {
+        "chunk": "football association",
+        "sentence": "He works for the national football association.",
+        "translation": "他在国家足球协会工作。",
+        "role": "官方机构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assassination",
+        "tip": "千万别看错，那是暗杀（assassinate 的名词），association 是协会与联想。"
+      },
+      {
+        "word": "sociology",
+        "tip": "词根相同，但 sociology 是社会学，这个是协会。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "association",
+        "scenario": "指正规的协会、社团或心理学上的联想。"
+      },
+      {
+        "word": "society",
+        "scenario": "指更大的整个社会或高端的上流社交圈。"
+      },
+      {
+        "word": "organization",
+        "scenario": "泛指任何组织、机构或公司。"
+      }
+    ],
+    "memory_hook": "associate 加个名词后缀 tion，把大伙儿聚在一起的组织就叫协会。",
+    "pos": "n."
+  },
+  {
+    "id": 167,
+    "word": "society",
+    "phonetic": "/səˈsaɪəti/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "我们所有人生活在一起的那个大熔炉、大社会",
+      "imagery": "从高空俯瞰一座巨大的城市，千千万万的人在里面工作、恋爱、生活、遵循着各种看不见的规矩，这就叫社会。"
+    },
+    "usages": [
+      {
+        "chunk": "modern society",
+        "sentence": "Technology plays a crucial role in modern society.",
+        "translation": "科技在现代社会中发挥着至关重要的作用。",
+        "role": "社会背景"
+      },
+      {
+        "chunk": "contribute to society",
+        "sentence": "Everyone should try to contribute to society.",
+        "translation": "每个人都应该努力为社会做贡献。",
+        "role": "公民责任"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "social",
+        "tip": "society 是名词（社会），social 是形容词（社会的、社交的）。"
+      },
+      {
+        "word": "variety",
+        "tip": "结尾相似但意思完全不同，variety 是多样性。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "society",
+        "scenario": "指整个人类社会或特定的社交圈子。"
+      },
+      {
+        "word": "community",
+        "scenario": "指较小的社区、邻里或特定兴趣群体。"
+      },
+      {
+        "word": "public",
+        "scenario": "强调公众、广大老百姓整体。"
+      }
+    ],
+    "memory_hook": "soci（同伴）+ ety，一群同伴聚在一起生活，构成了社会。",
+    "pos": "n."
+  },
+  {
+    "id": 168,
+    "word": "social",
+    "phonetic": "/ˈsəʊʃl/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "和人群、交际、聚会有关的社交属性",
+      "imagery": "周末的派对上，大家端着酒杯互相自我介绍、加微信、谈笑风生，这种热闹的氛围就是典型的社交场景。"
+    },
+    "usages": [
+      {
+        "chunk": "social media",
+        "sentence": "Young people spend hours scrolling through social media.",
+        "translation": "年轻人花几个小时刷社交媒体。",
+        "role": "高频搭配"
+      },
+      {
+        "chunk": "social skills",
+        "sentence": "Good social skills are important for career success.",
+        "translation": "良好的社交能力对职业成功很重要。",
+        "role": "个人能力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "society",
+        "tip": "society 是名词（社会），social 是形容词（社交的）。"
+      },
+      {
+        "word": "special",
+        "tip": "字母很像但含义差十万八千里，special 是特别的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "social",
+        "scenario": "指人与人交往的、社交的或社会的。"
+      },
+      {
+        "word": "sociable",
+        "scenario": "专门用来形容人性格开朗、合群、喜欢交际。"
+      },
+      {
+        "word": "public",
+        "scenario": "涉及公众利益或大众层面的。"
+      }
+    ],
+    "memory_hook": "society 去掉 ety 加上 al，就变成了形容词——社会的、爱社交的。",
+    "pos": "adj."
+  },
+  {
+    "id": 169,
+    "word": "mix",
+    "phonetic": "/mɪks/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "把不同颜色的颜料或食材搅拌在一起，难分彼此",
+      "imagery": "你做沙拉时，把红色的西红柿、绿色的黄瓜和白色的沙拉酱倒在大碗里，用勺子用力搅拌均匀。"
+    },
+    "usages": [
+      {
+        "chunk": "mix with",
+        "sentence": "Oil does not mix well with water.",
+        "translation": "油和水很难融合在一起。",
+        "role": "物理特性"
+      },
+      {
+        "chunk": "mix up",
+        "sentence": "I always mix up their names because they look alike.",
+        "translation": "我总是把他们的名字搞混，因为他们长得太像了。",
+        "role": "混淆弄错"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "max",
+        "tip": "i 变成 a，max 是最大值（maximum 缩写），mix 是混合。"
+      },
+      {
+        "word": "fix",
+        "tip": "首字母不同，fix 是修理，mix 是混合。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mix",
+        "scenario": "最日常的混合，动植物或固体液体皆可。"
+      },
+      {
+        "word": "blend",
+        "scenario": "强调混合得非常均匀、天衣无缝，常用于烹饪或声音。"
+      },
+      {
+        "word": "stir",
+        "scenario": "特指用勺子等工具在容器里搅拌的动作。"
+      }
+    ],
+    "memory_hook": "把不同的东西 m（摸）在一起，就是混合（mix）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 170,
+    "word": "mixture",
+    "phonetic": "/ˈmɪkstʃə(r)/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "各种杂七杂八的东西揉合在一起的大杂烩",
+      "imagery": "桌上摆着一盘坚果，里面有花生、腰果、葡萄干和巧克力豆，各种味道混杂在一起，成了一个混合物。"
+    },
+    "usages": [
+      {
+        "chunk": "a mixture of",
+        "sentence": "His speech was a mixture of humor and seriousness.",
+        "translation": "他的演讲兼具幽默与严肃。",
+        "role": "抽象组合"
+      },
+      {
+        "chunk": "chemical mixture",
+        "sentence": "This liquid is a complex chemical mixture.",
+        "translation": "这种液体是一种复杂的化学混合物。",
+        "role": "科学术语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fixture",
+        "tip": "f 换成 m，fixture 是固定装置，mixture 是混合物。"
+      },
+      {
+        "word": "feature",
+        "tip": "拼写很像，feature 是特征，mixture 是混合体。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mixture",
+        "scenario": "具体的物理混合物或抽象情感的交织。"
+      },
+      {
+        "word": "blend",
+        "scenario": "通常指融合得极佳的高级混合物（如咖啡豆、茶）。"
+      },
+      {
+        "word": "combination",
+        "scenario": "强调不同元素的组合或搭配。"
+      }
+    ],
+    "memory_hook": "mix 加名词后缀 ture，混合在一起的产物就是混合物（mixture）。",
+    "pos": "n."
+  },
+  {
+    "id": 171,
+    "word": "stir",
+    "phonetic": "/stɜːr/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "搅动液体或挑起某种情绪、风波",
+      "imagery": "想象你用勺子在浓稠的咖啡里转圈圈，把底下的糖搅上来；或者微风吹起水面，激起层层涟漪。引申为在人群里挑起事端、引发轰动。"
+    },
+    "usages": [
+      {
+        "chunk": "stir the coffee",
+        "sentence": "She added some sugar and began to stir the coffee gently.",
+        "translation": "她加了点糖，开始轻轻搅拌咖啡。",
+        "role": "物理搅拌"
+      },
+      {
+        "chunk": "stir up trouble",
+        "sentence": "He loves to gossip just to stir up trouble among friends.",
+        "translation": "他喜欢八卦，纯粹是为了在朋友中挑起事端。",
+        "role": "挑起事端"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "star",
+        "tip": "字母 i 变成 a。star 是星星、明星，而 stir 是搅动。"
+      },
+      {
+        "word": "stare",
+        "tip": "多了一个尾巴 e。stare 是瞪着看，stir 是搅拌。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stir",
+        "scenario": "强调动作上的搅动或情绪上的微微触动。"
+      },
+      {
+        "word": "mix",
+        "scenario": "侧重把不同的东西融合成一体，不一定强调转圈搅拌。"
+      },
+      {
+        "word": "provoke",
+        "scenario": "指带有恶意或挑衅性地激起某人的强烈反应。"
+      }
+    ],
+    "memory_hook": "搅拌咖啡时发出丝丝（stir）的声音，顺便把水搅混、把情绪挑起来。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 172,
+    "word": "comprehensive",
+    "phonetic": "/ˌkɒmprɪˈhensɪv/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "全包圆的、无所不包的、全方位的",
+      "imagery": "就像去吃豪华自助餐，从前菜、主食到甜品应有尽有，甚至连餐后纸巾都给你备好。一个comprehensive的计划，就是连盲区都考虑到了。"
+    },
+    "usages": [
+      {
+        "chunk": "comprehensive guide",
+        "sentence": "This website offers a comprehensive guide to learning English grammar.",
+        "translation": "这个网站提供了学习英语语法的全方位指南。",
+        "role": "全面指南"
+      },
+      {
+        "chunk": "comprehensive insurance",
+        "sentence": "It is wise to buy comprehensive insurance for your new car.",
+        "translation": "为你的新车购买全险是明智的。",
+        "role": "综合保险"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "comprehensible",
+        "tip": "后缀是 -ible 而不是 -ensive。comprehensible 是“能听懂的”，comprehensive 是“全面的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "comprehensive",
+        "scenario": "强调范围极广、大而全，把所有细节一网打尽。"
+      },
+      {
+        "word": "thorough",
+        "scenario": "强调做事做彻底、不留死角，偏向深入而不是大范围。"
+      },
+      {
+        "word": "complete",
+        "scenario": "指数量或结构上完整无缺，没有东西落下。"
+      }
+    ],
+    "memory_hook": "come（来）+ prehend（抓）+ ive，把能抓到的东西全抓过来，主打一个全都要。",
+    "pos": "adj."
+  },
+  {
+    "id": 173,
+    "word": "comprehension",
+    "phonetic": "/ˌkɒmprɪˈhenʃn/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "脑子转过弯来的理解力和领悟力",
+      "imagery": "就像你听天书时突然开窍，原本乱麻一样的知识点在脑子里瞬间连成网，啪的一下点亮了灯泡。"
+    },
+    "usages": [
+      {
+        "chunk": "reading comprehension",
+        "sentence": "English exams always test your reading comprehension.",
+        "translation": "英语考试总是考查你的阅读理解能力。",
+        "role": "阅读理解"
+      },
+      {
+        "chunk": "beyond my comprehension",
+        "sentence": "Why he gave up the job is completely beyond my comprehension.",
+        "translation": "他为什么放弃那份工作，我完全理解不了。",
+        "role": "无法理解"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "apprehension",
+        "tip": "头尾字母几乎一样，但 app- 偏向内心的担忧、恐惧，com- 则是脑力的理解。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "comprehension",
+        "scenario": "常用于学术或测试中，指对复杂语言或概念的整体理解。"
+      },
+      {
+        "word": "understanding",
+        "scenario": "最日常的理解，既可以指智力上的懂，也可以指人与人之间的包容体谅。"
+      }
+    ],
+    "memory_hook": "comprhend（理解）的名词版。脑子里把概念全盘“抓（prehend）”住，就是理解。",
+    "pos": "n."
+  },
+  {
+    "id": 174,
+    "word": "communicate",
+    "phonetic": "/kəˈmjuːnɪkeɪt/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "把心里的想法打包发给对方，建立连接",
+      "imagery": "两个人拿着对讲机滋滋通电，或者像拔河时绳子这头的劲儿顺畅地传到了那头，达到心意相通的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "communicate effectively",
+        "sentence": "Good leaders know how to communicate effectively with their team.",
+        "translation": "优秀的领导懂得如何与团队进行有效沟通。",
+        "role": "有效沟通"
+      },
+      {
+        "chunk": "communicate with",
+        "sentence": "Animals communicate with each other through sounds and body language.",
+        "translation": "动物通过声音和肢体语言互相交流。",
+        "role": "与……交流"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "community",
+        "tip": "长得很像，但 community 是名词“社区”，communicate 是动词“沟通”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "communicate",
+        "scenario": "强调信息的双向传递与思想交流，不限于说话。"
+      },
+      {
+        "word": "express",
+        "scenario": "侧重单向地把自己的情感或想法宣泄、表达出来。"
+      },
+      {
+        "word": "contact",
+        "scenario": "侧重跟某人取得联系、通上信，不一定在深入交流。"
+      }
+    ],
+    "memory_hook": "com（共同）+ munic（公共、流通），把各自私藏的信息变成公共财产，让大家通气。",
+    "pos": "v."
+  },
+  {
+    "id": 175,
+    "word": "communication",
+    "phonetic": "/kəˌmjuːnɪˈkeɪʃn/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "交流的桥梁、对话与联络本身",
+      "imagery": "想象两个村子之间架起了一座铁索桥，物资和人流可以顺畅运过去。没有这桥，两边就是信息孤岛。"
+    },
+    "usages": [
+      {
+        "chunk": "lack of communication",
+        "sentence": "Many relationship problems stem from a lack of communication.",
+        "translation": "许多恋爱问题都源于缺乏沟通。",
+        "role": "缺乏沟通"
+      },
+      {
+        "chunk": "means of communication",
+        "sentence": "The internet has changed our primary means of communication.",
+        "translation": "互联网改变了我们主要的交流方式。",
+        "role": "交流方式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "competition",
+        "tip": "千万别眼花看成比赛。communication 含有 munic（公共），是交流；competition 有 pete（追求），是竞争。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "communication",
+        "scenario": "指人与人交流、传达信息的整个过程或手段。"
+      },
+      {
+        "word": "interaction",
+        "scenario": "侧重双方你来我往的互动，行动上的交锋更多。"
+      }
+    ],
+    "memory_hook": "communicate 变名词，去掉e加ion，变成“交流、通讯”这档子事。",
+    "pos": "n."
+  },
+  {
+    "id": 176,
+    "word": "mutual",
+    "phonetic": "/ˈmjuːtʃuəl/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "你情我愿的、双向奔赴的",
+      "imagery": "就像照镜子，你对镜子笑，镜子也对你笑；或者双向暗恋，你俩同时发现对方眼里的星星，绝对不是单相思。"
+    },
+    "usages": [
+      {
+        "chunk": "mutual benefit",
+        "sentence": "We are looking for a business partnership of mutual benefit.",
+        "translation": "我们正在寻求互利共赢的商业合作伙伴关系。",
+        "role": "互利"
+      },
+      {
+        "chunk": "mutual friend",
+        "sentence": "We met each other through a mutual friend at a party.",
+        "translation": "我们在派对上通过一位共同的朋友认识了彼此。",
+        "role": "共同的朋友"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mortal",
+        "tip": "长相有点像，但 mortal 是会死的、凡人的，mutual 是相互的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mutual",
+        "scenario": "严格指双方对彼此都有同样的感情或动作（如 mutual respect 相互尊重）。"
+      },
+      {
+        "word": "common",
+        "scenario": "指大家共同拥有的，不一定强调双向流动（如 common goal 共同目标）。"
+      }
+    ],
+    "memory_hook": "互踩（mutual）脚，你踩我一下我踩你一下，绝对是双向互动的。",
+    "pos": "adj."
+  },
+  {
+    "id": 177,
+    "word": "community",
+    "phonetic": "/kəˈmjuːnəti/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "抱团取暖的小圈子、社区、共同体",
+      "imagery": "村头大榕树下唠嗑的大爷大妈们，或者是玩同一个游戏、有着共同爱好的线上网友聚集地，大家有福同享。"
+    },
+    "usages": [
+      {
+        "chunk": "local community",
+        "sentence": "The local community came together to clean up the park.",
+        "translation": "当地社区的人们聚在一起清理公园。",
+        "role": "本地社区"
+      },
+      {
+        "chunk": "online community",
+        "sentence": "He is an active member of this online gaming community.",
+        "translation": "他是这个线上游戏圈子的活跃分子。",
+        "role": "网络社群"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "communication",
+        "tip": "不要把 community 读成 communication，它们词根一样但后缀不同，一个是社区，一个是沟通。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "community",
+        "scenario": "强调由于居住在同一地区或有共同兴趣而形成的紧密团体。"
+      },
+      {
+        "word": "society",
+        "scenario": "范围宏大得多，指整个人类社会或较大的国民社会。"
+      }
+    ],
+    "memory_hook": "commune（群居、交心）+ ity（名词后缀），大家聚在一起过日子的地方就是社区。",
+    "pos": "n."
+  },
+  {
+    "id": 178,
+    "word": "neighbor",
+    "phonetic": "/ˈneɪbər/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "住在你隔壁或附近的街坊邻居",
+      "imagery": "穿着睡衣去敲门借葱的人，或者在阳台上晾衣服时能隔空打个招呼的熟面孔。"
+    },
+    "usages": [
+      {
+        "chunk": "good neighbor",
+        "sentence": "It is a blessing to have a kind and helpful neighbor.",
+        "translation": "有个善良又乐于助人的邻居真是一种福气。",
+        "role": "好邻居"
+      },
+      {
+        "chunk": "next-door neighbor",
+        "sentence": "My next-door neighbor plays the piano every night.",
+        "translation": "我隔壁的邻居每天晚上都弹钢琴。",
+        "role": "隔壁邻居"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bourbor",
+        "tip": "拼写时注意中间的 -eigh-，长得怪但要记住，不要写成 neibor。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "neighbor",
+        "scenario": "特指住在你家隔壁或附近的具体某个人。"
+      },
+      {
+        "word": "friend",
+        "scenario": "指关系亲密的朋友，邻居不一定是朋友，但可以是熟人。"
+      }
+    ],
+    "memory_hook": "neigh（马叫声）+ bor，住在马厩隔壁的人，不就是邻居吗？",
+    "pos": "n."
+  },
+  {
+    "id": 179,
+    "word": "neighborhood",
+    "phonetic": "/ˈneɪbərhʊd/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "充满烟火气的小区、街区、周边一带",
+      "imagery": "楼下有早餐铺、修鞋摊、拐角有便利店的那片生活区，闭着眼睛都能闻到路边炸油条的香味。"
+    },
+    "usages": [
+      {
+        "chunk": "safe neighborhood",
+        "sentence": "They moved to a quiet and safe neighborhood last year.",
+        "translation": "他们去年搬到一个安静又安全的街区。",
+        "role": "安全的小区"
+      },
+      {
+        "chunk": "in the neighborhood",
+        "sentence": "Is there a good coffee shop in the neighborhood?",
+        "translation": "这附近有什么好的咖啡馆吗？",
+        "role": "在这附近"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "brotherhood",
+        "tip": "后缀都是 -hood（表示状态或群体），但一个是邻居（neighbor），一个是兄弟（brother）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "neighborhood",
+        "scenario": "侧重有居住氛围的社区、街坊四邻所在的区域。"
+      },
+      {
+        "word": "district",
+        "scenario": "偏向行政划分的区域或商业区，比较冷冰冰。"
+      }
+    ],
+    "memory_hook": "neighbor（邻居）+ hood（群落后缀），一群邻居扎堆居住的地方就是街区。",
+    "pos": "n."
+  },
+  {
+    "id": 180,
+    "word": "nearby",
+    "phonetic": "/ˌnɪəˈbaɪ/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "触手可及的、就在附近的",
+      "imagery": "不用开车，步行五分钟就能买到冰淇淋的距离，抬头不见低头见的地方。"
+    },
+    "usages": [
+      {
+        "chunk": "nearby restaurant",
+        "sentence": "We decided to have dinner at a nearby restaurant.",
+        "translation": "我们决定在附近的一家餐厅吃晚饭。",
+        "role": "附近的餐厅"
+      },
+      {
+        "chunk": "live nearby",
+        "sentence": "Do you live nearby or do you need a ride?",
+        "translation": "你住在附近还是需要我顺便载你一段？",
+        "role": "住在附近"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nearly",
+        "tip": "形近音也近！nearly 是“几乎、差不多”，nearby 是“就在附近”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nearby",
+        "scenario": "形容词或副词，指距离不远，走几步路就能到。"
+      },
+      {
+        "word": "close",
+        "scenario": "可以指距离近，也可以指关系近、时间近。"
+      },
+      {
+        "word": "adjacent",
+        "scenario": "非常正式，指紧挨着的、比邻的地理位置。"
+      }
+    ],
+    "memory_hook": "near（附近）+ by（在旁边），就在旁边呆着，妥妥的“附近”。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 181,
+    "word": "nearly",
+    "phonetic": "/ˈnɪəli/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "差一点就到了，迈出了九十九步但还没撞线。",
+      "imagery": "想象你在跑百米冲刺，眼看就要撞到终点红线了，脚步踉跄了一下，虽然极其接近，但裁判说：还差最后一点点。"
+    },
+    "usages": [
+      {
+        "chunk": "nearly finished",
+        "sentence": "I am nearly finished with this report, just give me five minutes.",
+        "translation": "这份报告我快写完了，再给我五分钟。",
+        "role": "快要完成"
+      },
+      {
+        "chunk": "nearly everyone",
+        "sentence": "Nearly everyone in the office attended the farewell party.",
+        "translation": "办公室里几乎所有人都参加了告别派对。",
+        "role": "几乎全部"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "neatly",
+        "tip": "字母l变成t。neatly是整齐地（来自neat整洁），nearly是接近（来自near附近）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nearly",
+        "scenario": "强调差一点点就达到某种状态或完成。"
+      },
+      {
+        "word": "almost",
+        "scenario": "与nearly高度通用，但范围更广，常可无缝替换。"
+      }
+    ],
+    "memory_hook": "near（附近）加上ly，离目标就在“附近”了，说明差一点点就成了。",
+    "pos": "adv."
+  },
+  {
+    "id": 182,
+    "word": "almost",
+    "phonetic": "/ˈɔːlməʊst/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "所有的部分都铺垫好了，差最后临门一脚。",
+      "imagery": "就像拼图拼好了最后一块，或者蛋糕已经烤好只差拿出来，那种“大局已定、万事俱备”的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "almost time",
+        "sentence": "It is almost time to board the plane, please get ready.",
+        "translation": "差不多该登机了，请准备好。",
+        "role": "时间将至"
+      },
+      {
+        "chunk": "almost forgot",
+        "sentence": "I almost forgot to lock the front door this morning.",
+        "translation": "我今天早上差一点忘了锁前门。",
+        "role": "险些发生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "most",
+        "tip": "most是大多数，almost在前面加了al，变成“差不多、几乎”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "almost",
+        "scenario": "侧重于“差一点就全部完成了”，语气比nearly更厚重一点。"
+      },
+      {
+        "word": "practically",
+        "scenario": "强调“实际上已经跟真的差不多了”，偏口语。"
+      }
+    ],
+    "memory_hook": "all（全部）加most（大部分），全网大部分都搞定了，不就等于“差不多”了吗？",
+    "pos": "adv."
+  },
+  {
+    "id": 183,
+    "word": "mostly",
+    "phonetic": "/ˈməʊstli/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "大体上、大部分时间是这样，但不绝对。",
+      "imagery": "一盘混合水果沙拉，里面有苹果、香蕉和一颗草莓，虽然有别的，但放眼望去基本上全都是苹果。"
+    },
+    "usages": [
+      {
+        "chunk": "mostly sunny",
+        "sentence": "The weather forecast says it will be mostly sunny this weekend.",
+        "translation": "天气预报说这周末大部分时间都是晴天。",
+        "role": "大体天气"
+      },
+      {
+        "chunk": "mostly spend",
+        "sentence": "I mostly spend my weekends reading books and watching movies.",
+        "translation": "我的周末基本上都是用来读书和看电影的。",
+        "role": "多半时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "musty",
+        "tip": "musty是发霉的，mostly是副词“大部分地”，不要看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mostly",
+        "scenario": "强调比例占大头，通常如此。"
+      },
+      {
+        "word": "mainly",
+        "scenario": "侧重核心原因或主要成分，偏正式。"
+      }
+    ],
+    "memory_hook": "most（大多数）+ ly，把大部分的东西加个后缀，就变成了“大多数情况下、主要地”。",
+    "pos": "adv."
+  },
+  {
+    "id": 184,
+    "word": "contact",
+    "phonetic": "/ˈkɒntækt/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "双方建立连接，搭上桥梁或发生物理接触。",
+      "imagery": "两个人在茫茫人海中交换了微信号，或者电路终于“触碰”通电了，彼此之间有了信息或实体的交流。"
+    },
+    "usages": [
+      {
+        "chunk": "keep in contact",
+        "sentence": "Let us keep in contact after you move to New York.",
+        "translation": "等你搬去纽约后，咱们保持联系。",
+        "role": "保持联络"
+      },
+      {
+        "chunk": "eye contact",
+        "sentence": "During the interview, try to maintain good eye contact.",
+        "translation": "面试时，尽量保持良好的眼神交流。",
+        "role": "眼神接触"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contract",
+        "tip": "n和r的位置很阴险。contract是合同，contact是联系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contact",
+        "scenario": "既指人与人的日常沟通联系，也指物理碰触。"
+      },
+      {
+        "word": "reach out",
+        "scenario": "更口语化，指主动发信息或打电话去联系别人。"
+      }
+    ],
+    "memory_hook": "con（共同）+ tact（接触），大家聚在一起共同产生接触，就是“联系、交往”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 185,
+    "word": "touch",
+    "phonetic": "/tʌtʃ/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "用手或身体碰一下，或者走心地戳中痛点。",
+      "imagery": "你用手指轻轻戳了一下猫咪的鼻子，它缩了缩头；或者电影里的一句台词直接戳中了你的泪点，内心被“触动”了。"
+    },
+    "usages": [
+      {
+        "chunk": "do not touch",
+        "sentence": "Please do not touch the exhibits in the art gallery.",
+        "translation": "请不要触摸美术馆里的展品。",
+        "role": "禁止触摸"
+      },
+      {
+        "chunk": "deeply touched",
+        "sentence": "We were all deeply touched by her inspiring story.",
+        "translation": "我们都被她励志的故事深深打动了。",
+        "role": "深受感动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "torch",
+        "tip": "r和u互换。torch是火把，touch是触摸。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "touch",
+        "scenario": "最基础的物理触碰，也用于抽象的感情感动。"
+      },
+      {
+        "word": "feel",
+        "scenario": "侧重用手去感受质感，或者主观感受。"
+      }
+    ],
+    "memory_hook": "谐音“他掐”：他用手掐了你一下，这就是“触碰”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 186,
+    "word": "attach",
+    "phonetic": "/əˈtætʃ/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "把一个小东西死死粘在、扣在大东西上。",
+      "imagery": "你给邮件添加了一个PDF附件，或者把一个挂件“啪嗒”一声扣在钥匙链上，两者合体了。"
+    },
+    "usages": [
+      {
+        "chunk": "attach a file",
+        "sentence": "Don't forget to attach the resume to your email.",
+        "translation": "别忘了在邮件里添加简历附件。",
+        "role": "添加附件"
+      },
+      {
+        "chunk": "be attached to",
+        "sentence": "I am deeply attached to this old house where I grew up.",
+        "translation": "我对这栋我长大的老房子有着深厚的感情。",
+        "role": "依恋不舍"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attack",
+        "tip": "t和ck的区别。attack是攻击，attach是连接、贴上。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "attach",
+        "scenario": "强调固定连接到某个主体上，或发邮件贴附件。"
+      },
+      {
+        "word": "connect",
+        "scenario": "侧重两端互相连通，不一定黏在一起。"
+      }
+    ],
+    "memory_hook": "at（去）+ tach（贴），去把标签贴在上面，就是“固定、依附”。",
+    "pos": "v."
+  },
+  {
+    "id": 187,
+    "word": "attachment",
+    "phonetic": "/əˈtætʃmənt/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "挂在后面的附件，或是心里割舍不掉的依恋。",
+      "imagery": "左边是邮件里带的回形针图标（附件），右边是你抱着从小玩到大的旧抱枕不撒手（情感依恋）。"
+    },
+    "usages": [
+      {
+        "chunk": "email attachment",
+        "sentence": "Please check the document in the email attachment.",
+        "translation": "请查看邮件附件里的文件。",
+        "role": "邮件附件"
+      },
+      {
+        "chunk": "emotional attachment",
+        "sentence": "Pets can create a strong emotional attachment with their owners.",
+        "translation": "宠物能与主人建立强烈的情感依恋。",
+        "role": "情感纽带"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attainment",
+        "tip": "t-a-i-n是获得，t-a-t-c-h是贴上。attachment是附件/依恋。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "attachment",
+        "scenario": "既指电脑文件附件，也指人对事物的依恋。"
+      },
+      {
+        "word": "affection",
+        "scenario": "纯粹指对人的喜爱和温情。"
+      }
+    ],
+    "memory_hook": "attach（动词：黏附/加附件）+ ment（名词后缀），变成名词“附件”或“情感依恋”。",
+    "pos": "n."
+  },
+  {
+    "id": 188,
+    "word": "adhere",
+    "phonetic": "/ədˈhɪə(r)/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "像胶水一样死死黏住不放，或严格遵守规矩。",
+      "imagery": "创可贴紧紧贴在皮肤上撕都撕不掉；或者你是个守法好公民，心里那条底线死死黏在规章制度上绝不逾越。"
+    },
+    "usages": [
+      {
+        "chunk": "adhere to the rules",
+        "sentence": "All employees must adhere to the company safety guidelines.",
+        "translation": "所有员工都必须严格遵守公司安全指南。",
+        "role": "遵守规则"
+      },
+      {
+        "chunk": "adhere to the surface",
+        "sentence": "This strong glue can adhere to almost any surface.",
+        "translation": "这种强力胶水可以牢牢黏在几乎任何表面上。",
+        "role": "紧密黏附"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "severe",
+        "tip": "s开头的severe是严厉的、严重的，adhere是粘附/遵守。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "adhere",
+        "scenario": "书面用语，强调死死黏住或严格遵守原则。"
+      },
+      {
+        "word": "stick",
+        "scenario": "口语化，表达粘住或坚持更接地气。"
+      }
+    ],
+    "memory_hook": "ad（去）+ here（这），来到这里就死死“粘”在这里，严格遵守规定不走了。",
+    "pos": "v."
+  },
+  {
+    "id": 189,
+    "word": "stick",
+    "phonetic": "/stɪk/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "拿根棍子戳，或者像口香糖一样粘在鞋底甩不掉。",
+      "imagery": "小时候调皮用树枝（stick）去捅马蜂窝，结果口香糖粘（stick）在鞋底，怎么抠都抠不下来，还卡在那里动不了。"
+    },
+    "usages": [
+      {
+        "chunk": "stick to the plan",
+        "sentence": "No matter what happens, we must stick to our original plan.",
+        "translation": "不管发生什么，我们都必须坚持原计划。",
+        "role": "坚持计划"
+      },
+      {
+        "chunk": "stuck in traffic",
+        "sentence": "I am so sorry I am late, I got stuck in heavy traffic.",
+        "translation": "非常抱歉我迟到了，我被堵在严重的车流里了。",
+        "role": "动弹不得"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stock",
+        "tip": "o和i的区别。stock是库存/股票，stick是棍子/粘住。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stick",
+        "scenario": "高频日常用词，指粘住、坚持或卡住。"
+      },
+      {
+        "word": "adhere",
+        "scenario": "更正式，多用于规则或物理紧密粘合。"
+      }
+    ],
+    "memory_hook": "“死踢卡”：被口香糖死死粘住卡在鞋底，你拼命踢也踢不掉。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 190,
+    "word": "sticky",
+    "phonetic": "/ˈstɪki/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "黏糊糊的，沾手甩不脱，局面也很棘手。",
+      "imagery": "夏天的汗水把衣服黏在背上难受极了；或者吃完冰糖葫芦手指变得黏糊糊的，还顺便形容一个让人头大、很难处理的棘手问题。"
+    },
+    "usages": [
+      {
+        "chunk": "sticky fingers",
+        "sentence": "The toddler had sticky fingers after eating ice cream.",
+        "translation": "小娃娃吃完冰淇淋后，手指黏糊糊的。",
+        "role": "手指黏腻"
+      },
+      {
+        "chunk": "sticky situation",
+        "sentence": "How are we going to get out of this sticky situation?",
+        "translation": "我们该怎么摆脱这个棘手的困境？",
+        "role": "棘手局面"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stiky",
+        "tip": "注意中间是双写ck，不要写成单k（stiky是错拼）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sticky",
+        "scenario": "形容物体表面发黏，或事情棘手难办。"
+      },
+      {
+        "word": "tricky",
+        "scenario": "侧重诡异、狡猾或不好对付，不一定发黏。"
+      }
+    ],
+    "memory_hook": "stick（粘）+ y（形容词后缀），粘糊糊的不仅指实物，还能形容“棘手”的人际关系。",
+    "pos": "adj."
+  },
+  {
+    "id": 191,
+    "word": "clue",
+    "phonetic": "/kluː/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "迷雾中的一缕微光，顺着它就能解开谜团的线索",
+      "imagery": "就像侦探在案发现场角落发现的一枚半截烟头，它不起眼，但顺着它就能摸出整个真相。"
+    },
+    "usages": [
+      {
+        "chunk": "give a clue",
+        "sentence": "Can you give me a clue about who sent this gift?",
+        "translation": "你能给我一点关于谁送了这个礼物的线索吗？",
+        "role": "提供线索"
+      },
+      {
+        "chunk": "no clue",
+        "sentence": "I have no clue where I left my car keys.",
+        "translation": "我完全不知道我的车钥匙放哪儿了。",
+        "role": "毫无头绪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cue",
+        "tip": "少了个l。cue是台词或提示暗示，clue是侦探破案的线索。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clue",
+        "scenario": "指破案或解谜中的客观线索、蛛丝马迹。"
+      },
+      {
+        "word": "hint",
+        "scenario": "侧重于别人给你的善意“提示”或“暗示”。"
+      }
+    ],
+    "memory_hook": "联想“可露丽（canelé）”甜点，你在迷宫里靠着一块可露丽的气味找到了出口线索。",
+    "pos": "n."
+  },
+  {
+    "id": 192,
+    "word": "cue",
+    "phonetic": "/kjuː/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "导演打的手势或台词提示，暗示你该上场或开口了",
+      "imagery": "想象你在话剧舞台上正紧张着，侧幕条的导演突然对你比了个手势，这就是在给你 cue，提醒你该接台词了。"
+    },
+    "usages": [
+      {
+        "chunk": "take one's cue from",
+        "sentence": "I'll take my cue from you and start wrapping up my speech.",
+        "translation": "我将看你的眼色行事，开始结束我的演讲。",
+        "role": "听从暗示"
+      },
+      {
+        "chunk": "on cue",
+        "sentence": "Right on cue, it started raining the moment we stepped outside.",
+        "translation": "说来也巧，我们刚出门雨就准时下起来了。",
+        "role": "准时发生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clue",
+        "tip": "多了一个l。clue是破案线索，cue是上场提示。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cue",
+        "scenario": "强调行为或言语的触发信号、提示。"
+      },
+      {
+        "word": "signal",
+        "scenario": "偏向机械、电子或更具象的信号。"
+      }
+    ],
+    "memory_hook": "字母Q（queue的长音）排队入场前，需要听到导演给你的 cue（提示）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 193,
+    "word": "thread",
+    "phonetic": "/θred/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "把零散事物串起来的细线，也是网络论坛里的讨论串",
+      "imagery": "就像手里攥着一根缝衣线，把散落的珠子一颗颗串成漂亮的项链；或者像刷微博时看到的一个长效讨论话题。"
+    },
+    "usages": [
+      {
+        "chunk": "lose the thread",
+        "sentence": "He spoke so fast that I completely lost the thread of his argument.",
+        "translation": "他说得太快，我完全跟不上他论述的思路了。",
+        "role": "丢失思路"
+      },
+      {
+        "chunk": "common thread",
+        "sentence": "A love for travel is the common thread that connects us all.",
+        "translation": "对旅行的热爱是将我们所有人连接在一起的共同纽带。",
+        "role": "共同纽带"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "threat",
+        "tip": "结尾是at。thread是棉线/思路，threat是威胁。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thread",
+        "scenario": "强调逻辑的贯穿线或实体的细线。"
+      },
+      {
+        "word": "string",
+        "scenario": "更粗的绳子，或者泛指一串。"
+      }
+    ],
+    "memory_hook": "太累了（too tired）还要穿针引线（thread），简直让人崩溃。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 194,
+    "word": "bottom",
+    "phonetic": "/ˈbɑːtəm/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "万物的最底层、最深处，跌无可跌的绝对基底",
+      "imagery": "就像你疯狂喝奶茶，直到吸管触到塑料杯最凹陷的那个底，或者站在大峡谷深不见底的谷底抬头看天。"
+    },
+    "usages": [
+      {
+        "chunk": "at the bottom of",
+        "sentence": "Who is really at the bottom of this trouble?",
+        "translation": "到底是谁在这次麻烦的背后搞鬼？",
+        "role": "……的根源"
+      },
+      {
+        "chunk": "rock bottom",
+        "sentence": "After losing his job, he hit rock bottom before turning his life around.",
+        "translation": "失业后，他在人生跌入谷底后才开始扭转局面。",
+        "role": "谷底"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "button",
+        "tip": "中间是tt，而bottom是tt加om。button是衣服纽扣。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bottom",
+        "scenario": "最日常通用的底部、末端。"
+      },
+      {
+        "word": "base",
+        "scenario": "强调支撑整个结构的基座。"
+      }
+    ],
+    "memory_hook": "把包（bag）里的东西全倒出来（tom），才能看到最底下的（bottom）东西。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 195,
+    "word": "beneath",
+    "phonetic": "/bɪˈniːθ/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "正下方，被表面掩盖住的内层或有失身份的低端",
+      "imagery": "就像你踩在沙滩上，表面看起来平平无奇，但 beneath 的沙子里其实藏着很多小螃蟹；或者某事配不上你的身份。"
+    },
+    "usages": [
+      {
+        "chunk": "beneath the surface",
+        "sentence": "Beneath the surface, she is actually a very insecure person.",
+        "translation": "在表象之下，她其实是一个极度没有安全感的人。",
+        "role": "表象之下"
+      },
+      {
+        "chunk": "beneath one's dignity",
+        "sentence": "He felt that asking for an apology was beneath his dignity.",
+        "translation": "他觉得去索要道歉有失自己的尊严。",
+        "role": "有失身份"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "between",
+        "tip": "between是两者之间，beneath是在……正下方。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beneath",
+        "scenario": "常用于抽象层面的“在……掩盖下”或“配不上”。"
+      },
+      {
+        "word": "under",
+        "scenario": "最常用的物理正下方。"
+      }
+    ],
+    "memory_hook": "be（是）+ neath（谐音：泥土），深陷泥土正下方，被重重掩盖。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 196,
+    "word": "underneath",
+    "phonetic": "/ˌʌndərˈniːθ/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "被重物、衣服或外表死死压在最底下的那个正下方",
+      "imagery": "就像你穿着厚厚羽绒服，underneath 里面其实只穿了一件薄背心；或者猫咪躲在沙发床垫的最底下。"
+    },
+    "usages": [
+      {
+        "chunk": "hidden underneath",
+        "sentence": "There were old love letters hidden underneath the floorboards.",
+        "translation": "旧地板下面藏着泛黄的情书。",
+        "role": "藏在底下"
+      },
+      {
+        "chunk": "calm underneath",
+        "sentence": "He looked confident, but he was shaking underneath.",
+        "translation": "他表面上看起来很自信，但实际上内心抖得厉害。",
+        "role": "内心深处"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "beneath",
+        "tip": "beneath偏书面和抽象，underneath比under更强调被完全覆盖住的下方。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "underneath",
+        "scenario": "强调被实体遮盖或压在最底层。"
+      },
+      {
+        "word": "under",
+        "scenario": "泛指在下方，不一定被完全覆盖。"
+      }
+    ],
+    "memory_hook": "under（在下面）+ neath（下方），双重叠加，死死压在最底下。",
+    "pos": "prep. / adv. / n."
+  },
+  {
+    "id": 197,
+    "word": "below",
+    "phonetic": "/bɪˈloʊ/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "位置比某标准低，像温度计刻度或楼下住户",
+      "imagery": "就像看天气预报时，温度指针稳稳地指在零度以下；或者看文章时，答案在正文下方。"
+    },
+    "usages": [
+      {
+        "chunk": "below zero",
+        "sentence": "The temperature dropped well below zero last night.",
+        "translation": "昨晚气温骤降，远低于零度。",
+        "role": "低于零度"
+      },
+      {
+        "chunk": "below average",
+        "sentence": "His performance this semester is a bit below average.",
+        "translation": "他这学期的表现有点低于平均水平。",
+        "role": "低于平均"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "blow",
+        "tip": "字母顺序不同，blow是吹，below是在……下面。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "below",
+        "scenario": "指抽象或具体的“低于某个水平/刻度”。"
+      },
+      {
+        "word": "under",
+        "scenario": "指物理上的正下方或受其遮盖。"
+      }
+    ],
+    "memory_hook": "be + low（低），保持低姿态，处于标准水平以下。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 198,
+    "word": "under",
+    "phonetic": "/ˈʌndər/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "最万能的“在……下面”，受到管制、压制或遮蔽",
+      "imagery": "就像猫咪乖乖趴在桌子 under，或者文件盖了红头公章表示 under review（审核中）。"
+    },
+    "usages": [
+      {
+        "chunk": "under control",
+        "sentence": "Don't panic, the situation is completely under control.",
+        "translation": "别慌，局势完全在掌控之中。",
+        "role": "在掌控中"
+      },
+      {
+        "chunk": "under pressure",
+        "sentence": "She works remarkably well even when she is under high pressure.",
+        "translation": "即使在高压之下，她的工作表现也极为出色。",
+        "role": "在压力下"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "order",
+        "tip": "order是命令或顺序，容易和under混淆拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "under",
+        "scenario": "最常见，涵盖物理下方及抽象的受控制、受影响状态。"
+      },
+      {
+        "word": "over",
+        "scenario": "反义词，表示在上方或超过。"
+      }
+    ],
+    "memory_hook": "安德（under）大叔总是被压在最底层干苦力活。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 199,
+    "word": "undergo",
+    "phonetic": "/ˌʌndərˈɡoʊ/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "肉体或精神被生活“推着”经历一场蜕变或手术",
+      "imagery": "就像毛毛虫钻进茧里，必须 undergo 一场痛苦的黑化重组，最后才能破茧成蝶。"
+    },
+    "usages": [
+      {
+        "chunk": "undergo surgery",
+        "sentence": "He had to undergo major surgery on his knee last week.",
+        "translation": "他上周不得不接受了一场重大的膝盖手术。",
+        "role": "经历手术"
+      },
+      {
+        "chunk": "undergo changes",
+        "sentence": "The company is currently undergoing a massive structural change.",
+        "translation": "公司目前正在经历大规模的结构重组。",
+        "role": "经历变革"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "underneath",
+        "tip": "undergo是动词（经历），underneath是介词/副词（在……下面）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "undergo",
+        "scenario": "专指经历痛苦、变革、测试或医学治疗等深刻变化。"
+      },
+      {
+        "word": "experience",
+        "scenario": "更日常、广泛地指经历各种事情。"
+      }
+    ],
+    "memory_hook": "under（在下面）+ go（走），从痛苦的经历底下走过一遍，脱胎换骨。",
+    "pos": "v."
+  },
+  {
+    "id": 200,
+    "word": "undertake",
+    "phonetic": "/ˌʌndərˈteɪk/",
+    "unit": 4,
+    "core_vibe": {
+      "summary": "主动把艰巨的任务、项目或责任“揽上身”",
+      "imagery": "就像在团队开会没人敢接烂摊子时，你把胸脯一拍说“这个项目我来接了”，这就是 undertake。"
+    },
+    "usages": [
+      {
+        "chunk": "undertake a project",
+        "sentence": "She volunteered to undertake the responsibility for the new campaign.",
+        "translation": "她自愿承担起新宣传活动的责任。",
+        "role": "承接项目"
+      },
+      {
+        "chunk": "undertake a study",
+        "sentence": "The lab will undertake a comprehensive study on air pollution.",
+        "translation": "实验室将着手开展一项关于空气污染的综合研究。",
+        "role": "开展研究"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "overtake",
+        "tip": "overtake是超车超越，undertake是承担接受。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "undertake",
+        "scenario": "正式地承诺、承担某项艰巨任务或研究。"
+      },
+      {
+        "word": "take on",
+        "scenario": "更口语化、日常地指承担工作或责任。"
+      }
+    ],
+    "memory_hook": "under（在下面）+ take（拿），把重任扛在肩膀下面，自己挑大梁。",
+    "pos": "v."
+  }
+]
