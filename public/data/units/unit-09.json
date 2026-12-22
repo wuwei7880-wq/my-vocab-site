@@ -40,5 +40,2151 @@
     ],
     "memory_hook": "em（进入）+ ploy（运用、折腾），把人弄进公司里为你所用，就是“雇用”。",
     "pos": "v."
+  },
+  {
+    "id": 402,
+    "word": "employee",
+    "phonetic": "/ˌemplɔɪˈiː/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "拿老板工资干活的打工人，也就是被雇佣的员工。",
+      "imagery": "写字楼里工位上疯狂敲键盘的你我他，月底就靠老板发工资活命。"
+    },
+    "usages": [
+      {
+        "chunk": "employee benefits",
+        "sentence": "The company offers great employee benefits including health insurance.",
+        "translation": "这家公司提供很好的员工福利，包括医疗保险。",
+        "role": "福利待遇"
+      },
+      {
+        "chunk": "employee turnover",
+        "sentence": "High employee turnover is a major issue for the restaurant.",
+        "translation": "员工流动率高是这家餐厅的一个大问题。",
+        "role": "人员流动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "employer",
+        "tip": "结尾是-er的是发工资的老板，结尾是-ee的是拿工资的员工。"
+      },
+      {
+        "word": "employment",
+        "tip": "结尾是-ment的是名词后缀，表示就业或受雇状态。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "staff",
+        "scenario": "通常指全体员工，是个集合概念。"
+      },
+      {
+        "word": "worker",
+        "scenario": "更偏向体力劳动者或普通基层员工。"
+      }
+    ],
+    "memory_hook": "employ（雇用）+ ee（受动者，被雇用的人）= 打工人。",
+    "pos": "n."
+  },
+  {
+    "id": 403,
+    "word": "employer",
+    "phonetic": "/ɪmˈplɔɪər/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "给员工发钱的老板或企业，拥有雇佣权的大佬。",
+      "imagery": "坐在宽敞办公室里签字画押、决定谁能留下来拿薪水的人。"
+    },
+    "usages": [
+      {
+        "chunk": "potential employer",
+        "sentence": "You should impress your potential employer during the interview.",
+        "translation": "面试时你应该给潜在的雇主留下深刻印象。",
+        "role": "潜在雇主"
+      },
+      {
+        "chunk": "employer liability",
+        "sentence": "Employer liability covers workplace accidents.",
+        "translation": "雇主责任险涵盖了工作场所的意外事故。",
+        "role": "雇主责任"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "employee",
+        "tip": "把-er换成-ee，身份就从发工资的老板变成了打工的员工。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "boss",
+        "scenario": "口语中最常用的老板，泛指上司。"
+      },
+      {
+        "word": "company",
+        "scenario": "书面或宏观上指代作为雇主的单位或企业。"
+      }
+    ],
+    "memory_hook": "employ（雇用）+ er（人，干某事的主体）= 雇主、老板。",
+    "pos": "n."
+  },
+  {
+    "id": 404,
+    "word": "employment",
+    "phonetic": "/ɪmˈplɔɪmənt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "有活干、有钱拿的就业状态，或者被雇用的那种契约关系。",
+      "imagery": "毕业生终于签下三方协议、拿到工牌那一刻心里踏实的就业安全感。"
+    },
+    "usages": [
+      {
+        "chunk": "full-time employment",
+        "sentence": "She is looking for full-time employment after graduation.",
+        "translation": "她毕业后正在寻找全职工作机会。",
+        "role": "全职就业"
+      },
+      {
+        "chunk": "rate of employment",
+        "sentence": "The government is trying to boost the rate of employment.",
+        "translation": "政府正试图提高就业率。",
+        "role": "就业率"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unemployment",
+        "tip": "前面加了 un- 前缀，意思立马变成失业。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "job",
+        "scenario": "日常说的具体工作岗位。"
+      },
+      {
+        "word": "work",
+        "scenario": "泛指工作或干活这件事情本身。"
+      }
+    ],
+    "memory_hook": "employ（雇用）+ ment（名词后缀，表状态）= 就业状态。",
+    "pos": "n."
+  },
+  {
+    "id": 405,
+    "word": "hire",
+    "phonetic": "/ˈhaɪər/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "花钱把人招进公司，或者花钱把车、设备租过来用。",
+      "imagery": "HR向优秀的求职者抛出橄榄枝说“我们录用你了”，或者在海边度假租辆自行车。"
+    },
+    "usages": [
+      {
+        "chunk": "hire new staff",
+        "sentence": "We need to hire new staff for the upcoming project.",
+        "translation": "我们需要为即将到来的项目招募新员工。",
+        "role": "招募员工"
+      },
+      {
+        "chunk": "hire a car",
+        "sentence": "Let's hire a car to explore the countryside.",
+        "translation": "我们租辆车去乡下逛逛吧。",
+        "role": "租车"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "higher",
+        "tip": "虽然读音完全一样，但这是 high 的比较级，表示更高。"
+      },
+      {
+        "word": "hair",
+        "tip": "少了一个i，指头顶上的头发。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "employ",
+        "scenario": "更正式，指长期雇用某人为其工作。"
+      },
+      {
+        "word": "rent",
+        "scenario": "美式英语中常用rent表示租车或租房，hire在英式中更常见。"
+      }
+    ],
+    "memory_hook": "想记住这个词，就想象HR对你说：嗨（hi），re（r）录用你啦！",
+    "pos": "v. / n."
+  },
+  {
+    "id": 406,
+    "word": "utilize",
+    "phonetic": "/ˈjuːtəlaɪz/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "把手头现有的资源或工具发挥最大价值，变废为宝地使用。",
+      "imagery": "荒岛求生时，把渴了的椰子壳拿来当碗盛水，物尽其用。"
+    },
+    "usages": [
+      {
+        "chunk": "utilize resources",
+        "sentence": "We must utilize natural resources more efficiently.",
+        "translation": "我们必须更高效地利用自然资源。",
+        "role": "利用资源"
+      },
+      {
+        "chunk": "utilize spare time",
+        "sentence": "He tries to utilize his spare time to learn coding.",
+        "translation": "他试图利用空闲时间学习编程。",
+        "role": "利用时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "utilise",
+        "tip": "这是英式拼法，美式用z，英式用s，意思完全一样。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "use",
+        "scenario": "最基础的“使用”，日常生活中怎么用都行。"
+      },
+      {
+        "word": "make use of",
+        "scenario": "口语和书面都很常用的地道短语，比单纯的use高级一点。"
+      }
+    ],
+    "memory_hook": "utility（效用）+ ze（动词后缀）= 让东西发挥出最大效用、好好利用。",
+    "pos": "v."
+  },
+  {
+    "id": 407,
+    "word": "utility",
+    "phonetic": "/juːˈtɪlati/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "日常生活离不开的水电气公用事业，或者物品派上用场的好用程度。",
+      "imagery": "每个月底收到的水费、电费账单，或者手机里那些小而美的实用工具软件。"
+    },
+    "usages": [
+      {
+        "chunk": "utility bills",
+        "sentence": "Electricity and water are included in the utility bills.",
+        "translation": "电费和水费都包含在公用事业账单里了。",
+        "role": "水电气费"
+      },
+      {
+        "chunk": "high utility",
+        "sentence": "This kitchen gadget has a high utility.",
+        "translation": "这个厨房小玩意非常实用。",
+        "role": "实用性高"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "futility",
+        "tip": "把u换成f，意思变成了徒劳、无用功。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "usefulness",
+        "scenario": "强调有用性、实用价值。"
+      }
+    ],
+    "memory_hook": "util（有用）+ ity（名词后缀）= 实用性，公用事业（因为水电气最有用）。",
+    "pos": "n."
+  },
+  {
+    "id": 408,
+    "word": "recruit",
+    "phonetic": "/rɪˈkruːt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "像军队拉新兵入伍或公司到处招兵买马一样，吸纳新鲜血液。",
+      "imagery": "征兵处拉起横幅，或者大厂HR去高校春招，在一群大学生里挑优秀苗子。"
+    },
+    "usages": [
+      {
+        "chunk": "recruit new members",
+        "sentence": "The club is trying to recruit new members.",
+        "translation": "这个俱乐部正试图招募新成员。",
+        "role": "招募新成员"
+      },
+      {
+        "chunk": "recruit top talent",
+        "sentence": "Startups need to recruit top talent to grow fast.",
+        "translation": "初创公司需要招揽顶尖人才才能快速发展。",
+        "role": "招揽人才"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "recurrent",
+        "tip": "形近但意思是反复发生的，千万别当成招聘。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hire",
+        "scenario": "偏向最终录用这个结果，而recruit强调招募、物色新人的过程。"
+      },
+      {
+        "word": "enroll",
+        "scenario": "指注册入学或加入某个组织。"
+      }
+    ],
+    "memory_hook": "re（重新）+ crui（路）+ t：在路上重新搜罗、寻找各路英雄好汉加入。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 409,
+    "word": "wage",
+    "phonetic": "/weɪdʒ/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "按小时或按周结算的体力活儿薪水，通常是蓝领工人的工钱。",
+      "imagery": "工地大叔周五晚上拿到沉甸甸的现钞周薪，脸上露出的憨厚笑容。"
+    },
+    "usages": [
+      {
+        "chunk": "minimum wage",
+        "sentence": "The government decided to raise the minimum wage.",
+        "translation": "政府决定提高最低工资标准。",
+        "role": "最低工资"
+      },
+      {
+        "chunk": "hourly wage",
+        "sentence": "She earns a decent hourly wage at the cafe.",
+        "translation": "她在咖啡馆赚取不错的时薪。",
+        "role": "按小时计酬的工资"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "age",
+        "tip": "把前面的w去掉，就成了年龄的age。"
+      },
+      {
+        "word": "page",
+        "tip": "把w换成p，就成了书本的页码。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "salary",
+        "scenario": "wage通常按小时或周发放给蓝领，而salary是按月或年发给白领的固定薪水。"
+      },
+      {
+        "word": "pay",
+        "scenario": "最通用的统称，指付给你的报酬。"
+      }
+    ],
+    "memory_hook": "为了微薄的工资（wage），每天起早贪黑累成“危急（w+age）”状态。",
+    "pos": "n."
+  },
+  {
+    "id": 410,
+    "word": "salary",
+    "phonetic": "/ˈsæləri/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "坐办公室的白领们每个月准时打到卡里的固定薪水。",
+      "imagery": "每月号发薪日那天，手机弹出银行到账通知，看着一长串数字瞬间精神焕发。"
+    },
+    "usages": [
+      {
+        "chunk": "annual salary",
+        "sentence": "His annual salary is over one hundred thousand dollars.",
+        "translation": "他的年薪超过十万美元。",
+        "role": "年薪"
+      },
+      {
+        "chunk": "salary increase",
+        "sentence": "Most employees are hoping for a salary increase this year.",
+        "translation": "大多数员工都希望今年能加薪。",
+        "role": "加薪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "celery",
+        "tip": "把最前面的sa换成ce，意思就变成了解腻的芹菜。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wage",
+        "scenario": "wage是按时按周给的工钱，salary是白领稳稳当当拿的月薪/年薪。"
+      },
+      {
+        "word": "income",
+        "scenario": "收入的统称，不仅包含工资，还包括投资收益等。"
+      }
+    ],
+    "memory_hook": "发了月薪（salary），赶紧去买把芹菜（celery）回家庆祝，俩词发音极像。",
+    "pos": "n."
+  },
+  {
+    "id": 411,
+    "word": "pay",
+    "phonetic": "/peɪ/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "掏钱给别人，无论是买单、付工资还是付出代价，核心都是“给回报”。",
+      "imagery": "结账时帅气地把手机伸过去扫码“嘀”一声，钱从自己账户划给商家。"
+    },
+    "usages": [
+      {
+        "chunk": "pay the bill",
+        "sentence": "Don't worry, I will pay the bill tonight.",
+        "translation": "别担心，今晚我来买单。",
+        "role": "买单"
+      },
+      {
+        "chunk": "pay attention",
+        "sentence": "Please pay attention to the teacher's instructions.",
+        "translation": "请注意听老师的指示。",
+        "role": "注意力集中"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "day",
+        "tip": "把首字母p换成d，就成了每一天的day。"
+      },
+      {
+        "word": "play",
+        "tip": "中间加个l，付钱的动作就变成了玩耍的play。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "salary",
+        "scenario": "pay作名词时可以指工资报酬，而salary特指固定薪水。"
+      },
+      {
+        "word": "cover",
+        "scenario": "口语中常说 I'll cover it 代替 I'll pay for it。"
+      }
+    ],
+    "memory_hook": "简单直接的一个字：pei（拼音发音类似），掏钱买单干脆利落。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 412,
+    "word": "payment",
+    "phonetic": "/ˈpeɪmənt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "一手交钱一手交货的最终付账行为或金钱数额。",
+      "imagery": "你网购完看着购物车终于点了付款，手机弹出扣款成功通知，那笔肉痛又解脱的真金白银就是payment。"
+    },
+    "usages": [
+      {
+        "chunk": "make a payment",
+        "sentence": "You can make a payment online using your credit card.",
+        "translation": "你可以用信用卡在线付款。",
+        "role": "支付动作"
+      },
+      {
+        "chunk": "receive payment",
+        "sentence": "We expect to receive payment within 30 days.",
+        "translation": "我们期望在30天内收到货款。",
+        "role": "收款状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pavement",
+        "tip": "多了一个v字母，意思是人行道，就像pave铺路加ment变名词，路是铺出来走人的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "payment",
+        "scenario": "指具体的某一次付款、支付动作或总金额。"
+      },
+      {
+        "word": "pay",
+        "scenario": "更日常口语化，既可做动词也可作名词指薪水。"
+      }
+    ],
+    "memory_hook": "pay（付款）加上后缀ment变成名词，就是付款、支付的钱。",
+    "pos": "n."
+  },
+  {
+    "id": 413,
+    "word": "earn",
+    "phonetic": "/ɜːrn/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "凭真本事流汗流泪换回来的金钱或尊重。",
+      "imagery": "大夏天顶着太阳在工地搬砖，或者熬夜改PPT到凌晨两点，最后拿到沉甸甸的工资，这就是一分耕耘一分收获的earn。"
+    },
+    "usages": [
+      {
+        "chunk": "earn a living",
+        "sentence": "He works two jobs just to earn a living for his family.",
+        "translation": "他打两份工只为了养家糊口。",
+        "role": "谋生"
+      },
+      {
+        "chunk": "earn respect",
+        "sentence": "She earned the respect of her team through hard work.",
+        "translation": "她通过努力工作赢得了团队的尊重。",
+        "role": "赢得声誉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yearn",
+        "tip": "前面多了一个y，意思是渴望、想念，把earn连读时前面仿佛有一声叹息y。"
+      },
+      {
+        "word": "urn",
+        "tip": "少了一个ea，意思是骨灰盒或大茶炉，长得像但完全是两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "earn",
+        "scenario": "强调通过劳动、付出或表现应得的报酬或赞誉。"
+      },
+      {
+        "word": "win",
+        "scenario": "偏向于竞争、比赛中获胜而得到的奖品或荣誉。"
+      }
+    ],
+    "memory_hook": "ear（耳朵）后面加个n，用耳朵听着老板发工资的声音，踏踏实实地赚钱。",
+    "pos": "v."
+  },
+  {
+    "id": 414,
+    "word": "apply",
+    "phonetic": "/əˈplaɪ/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "像膏药一样贴上去，或者正式向某个地方递交申请。",
+      "imagery": "你手里拿着写好的求职简历，恭恭敬敬地递给前台，或者把创可贴紧紧贴在伤口上，这种投递和附着就是apply。"
+    },
+    "usages": [
+      {
+        "chunk": "apply for a job",
+        "sentence": "Thousands of graduates apply for this position every year.",
+        "translation": "每年有成千上万的毕业生申请这个职位。",
+        "role": "求职申请"
+      },
+      {
+        "chunk": "apply cream",
+        "sentence": "Remember to apply sunscreen before going outside.",
+        "translation": "出门前记得涂防晒霜。",
+        "role": "涂抹敷用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "imply",
+        "tip": "首字母是i而不是ap，意思是暗示、含沙射影，别搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "apply",
+        "scenario": "正式提出申请（职位、签证等）或涂抹物理质地。"
+      },
+      {
+        "word": "request",
+        "scenario": "更偏向于口头或书面提出某个具体的要求或请求。"
+      }
+    ],
+    "memory_hook": "ad-（去）+ ply（折叠、投身），把自己的资料折好投进去，就是申请。",
+    "pos": "v."
+  },
+  {
+    "id": 415,
+    "word": "applicant",
+    "phonetic": "/ˈæplɪkənt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "手里揣着简历排队等面试的求职者本人。",
+      "imagery": "招聘会现场西装革履、手里攥着厚厚一沓简历、满脸写着“看看我吧”的应聘者乌央乌央一大片，他们全都是applicant。"
+    },
+    "usages": [
+      {
+        "chunk": "successful applicant",
+        "sentence": "The successful applicant will start work next month.",
+        "translation": "被录用的申请人将于下个月开始工作。",
+        "role": "录用者"
+      },
+      {
+        "chunk": "qualified applicant",
+        "sentence": "We received over a hundred applications from qualified applicants.",
+        "translation": "我们收到了来自合格申请者的百余份简历。",
+        "role": "合格求职者"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "application",
+        "tip": "application是名词‘申请表/申请过程’，而applicant带nt结尾，指的是‘人’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "applicant",
+        "scenario": "特指求职、入学等流程中的申请人。"
+      },
+      {
+        "word": "candidate",
+        "scenario": "更常用于竞选、面试最终候选人阶段。"
+      }
+    ],
+    "memory_hook": "apply去掉y加icant（人后缀，音似“凯旋”），去申请工作的人就是申请者。",
+    "pos": "n."
+  },
+  {
+    "id": 416,
+    "word": "application",
+    "phonetic": "/ˌæplɪˈkeɪʃn/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "那张填满个人信息的表格，或者手机里的手机软件（App）。",
+      "imagery": "你坐在电脑前一格一格填写的网申表格，或者手机桌面上图标点来点去的外卖软件，底层逻辑都是把功能应用到实处。"
+    },
+    "usages": [
+      {
+        "chunk": "submit an application",
+        "sentence": "Make sure to submit your application before the deadline.",
+        "translation": "确保在截止日期前提交你的申请。",
+        "role": "提交申请"
+      },
+      {
+        "chunk": "mobile application",
+        "sentence": "This mobile application helps you track your daily steps.",
+        "translation": "这款手机应用程序能帮你记录每日步数。",
+        "role": "手机应用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "applicant",
+        "tip": "application是表格或App，applicant是活生生去填表的人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "application",
+        "scenario": "书面的申请表、求职信或软件应用。"
+      },
+      {
+        "word": "app",
+        "scenario": "application的口语缩写，专指手机或电脑软件。"
+      }
+    ],
+    "memory_hook": "apply变名词加ation，既能指填写的“申请表”，也能指手机里的“App”。",
+    "pos": "n."
+  },
+  {
+    "id": 417,
+    "word": "supply",
+    "phonetic": "/səˈplaɪ/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "仓库里源源不断拉货过来、管够的物资补给。",
+      "imagery": "超市货架空了，大卡车连夜运来一箱箱矿泉水和纸巾瞬间塞满，这种随时能用上的物资供应就是supply。"
+    },
+    "usages": [
+      {
+        "chunk": "water supply",
+        "sentence": "The heavy rain contaminated the local water supply.",
+        "translation": "大雨污染了当地的供水系统。",
+        "role": "供水"
+      },
+      {
+        "chunk": "supply and demand",
+        "sentence": "Prices are determined by the laws of supply and demand.",
+        "translation": "价格由供求关系规律决定。",
+        "role": "供应与需求"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "comply",
+        "tip": "长得很像但首字母是c，意思是遵守、顺从规则。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "supply",
+        "scenario": "强调向缺少的地方源源不断地提供物资或服务。"
+      },
+      {
+        "word": "provide",
+        "scenario": "提供具体需要的东西，用法更偏向于动作过程。"
+      }
+    ],
+    "memory_hook": "sub-（在底下）+ ply（铺开），在背后默默把物资备齐，就是供应、补给。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 418,
+    "word": "supplement",
+    "phonetic": "/ˈsʌplɪmənt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "觉得不够完美而额外塞进去的补剂、附件或增补。",
+      "imagery": "你最近熬夜多脸色不好，每天早上吞一把维生素C保健品，这罐药片就是帮你查漏补缺的supplement。"
+    },
+    "usages": [
+      {
+        "chunk": "dietary supplement",
+        "sentence": "Many athletes take protein supplements to build muscle.",
+        "translation": "许多运动员服用蛋白质补剂来增肌。",
+        "role": "营养补剂"
+      },
+      {
+        "chunk": "supplement income",
+        "sentence": "She writes freelance articles to supplement her income.",
+        "translation": "她写自由稿件来增加收入。",
+        "role": "增加收入"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "implement",
+        "tip": "首字母是im，意思是实施、执行计划，不要把单词前半截看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "supplement",
+        "scenario": "原本已经有了，再额外加一点点以求完美或补足。"
+      },
+      {
+        "word": "addition",
+        "scenario": "纯粹的增加、添加，没有特指“为了弥补不足”的含义。"
+      }
+    ],
+    "memory_hook": "sup（sub向下/补充）+ ple（满）+ ment，把不满的地方补到满，就是补充剂。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 419,
+    "word": "provide",
+    "phonetic": "/prəˈvaɪd/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "贴心地把别人需要的东西提前准备好并送到手边。",
+      "imagery": "你去朋友家做客刚进门，热心的主人立刻笑盈盈地递上一杯热茶和一双拖鞋，这种照顾周到的供给就是provide。"
+    },
+    "usages": [
+      {
+        "chunk": "provide information",
+        "sentence": "Please provide your contact details on this form.",
+        "translation": "请在此表格上提供您的联系方式。",
+        "role": "提供信息"
+      },
+      {
+        "chunk": "provide support",
+        "sentence": "The government will provide financial support to small businesses.",
+        "translation": "政府将向小企业提供资金支持。",
+        "role": "提供支持"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "prevent",
+        "tip": "长得像但意思是阻止、预防，千万别把provide的v误认成t。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "provide",
+        "scenario": "正式或日常地提供必需品、服务或信息。"
+      },
+      {
+        "word": "supply",
+        "scenario": "更侧重于大批量、周期性的物资调配和货源供给。"
+      }
+    ],
+    "memory_hook": "pro（向前）+ vide（看），提前看到别人的需求并满足它，就是提供。",
+    "pos": "v."
+  },
+  {
+    "id": 420,
+    "word": "provision",
+    "phonetic": "/prəˈvɪʒn/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "合同里的附加条款，或者长途跋涉前准备的一大箱干粮。",
+      "imagery": "荒野求生节目开播前，队员们往背包里塞满压缩饼干和罐头（粮草补给），同时仔细阅读合同里的“如遇恶劣天气该如何”的条款，这就是provision。"
+    },
+    "usages": [
+      {
+        "chunk": "make provision for",
+        "sentence": "You should make provision for your retirement early.",
+        "translation": "你应该趁早为退休生活做好财务防范和准备。",
+        "role": "做好准备"
+      },
+      {
+        "chunk": "legal provision",
+        "sentence": "This is a key provision under the current tax law.",
+        "translation": "这是现行税法中的一项关键条款。",
+        "role": "法律条款"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "television",
+        "tip": "结尾都是vision的读音，但provision前面是pro，意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "provision",
+        "scenario": "侧重法律条文规定，或长途生存所需的后勤食物储备。"
+      },
+      {
+        "word": "clause",
+        "scenario": "特指合同、法律文件中的具体条款、分句。"
+      }
+    ],
+    "memory_hook": "provide的名词变体，前瞻性的防范措施或合同条款，以及打包带走的粮草。",
+    "pos": "n."
+  },
+  {
+    "id": 421,
+    "word": "provided",
+    "phonetic": "/prəˈvaɪdɪd/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "语气郑重的“只要……就……”（相当于if的升级版）。",
+      "imagery": "老板开会拍着胸脯说：“这周末的团建假我可以批，但前提是周五的报表必须全做完。”这个“只要”就是provided。"
+    },
+    "usages": [
+      {
+        "chunk": "provided that",
+        "sentence": "You can go out to play, provided that you finish your homework.",
+        "translation": "只要你写完作业，就可以出去玩。",
+        "role": "条件从句"
+      },
+      {
+        "chunk": "provided safety",
+        "sentence": "We will travel tomorrow, provided the weather is fine.",
+        "translation": "只要天气好，我们明天就出发。",
+        "role": "假设前提"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "providing",
+        "tip": "providing和provided都可以做连词表示‘只要’，意思完全一样可以互换。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "provided",
+        "scenario": "书面或稍正式的口语中，表示严格的附带条件（只要……）。"
+      },
+      {
+        "word": "if",
+        "scenario": "最常见、最百搭的“如果/假设”，语气比provided更口语化和温和。"
+      }
+    ],
+    "memory_hook": "provide加上ed变成连词，相当于“只要提供这个条件，事情就能成”。",
+    "pos": "conj."
+  },
+  {
+    "id": 422,
+    "word": "firm",
+    "phonetic": "/fɜːrm/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "像钉在地里一样，稳稳当当不松动",
+      "imagery": "想象你用手去推一根深深插进泥土里的粗大木桩，任凭你怎么摇晃，它都纹丝不动，那种硬朗扎实的触感就是 firm。"
+    },
+    "usages": [
+      {
+        "chunk": "firm belief",
+        "sentence": "She holds a firm belief that education can change lives.",
+        "translation": "她坚信教育能够改变命运。",
+        "role": "坚定的信念"
+      },
+      {
+        "chunk": "firm handshake",
+        "sentence": "He gave me a firm handshake when we met.",
+        "translation": "我们见面时，他有力地跟我握了手。",
+        "role": "有力的握手"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "farm",
+        "tip": "字母 i 变成 a。farm 是种地养动物的农场，firm 是结实的。"
+      },
+      {
+        "word": "form",
+        "tip": "字母 i 变成 o。form 是形状或表格，firm 是公司或坚固的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "firm",
+        "scenario": "强调基础扎实、立场坚定或身体部位结实。"
+      },
+      {
+        "word": "solid",
+        "scenario": "侧重指物体内部实心、结构坚固，不偷工减料。"
+      },
+      {
+        "word": "steady",
+        "scenario": "强调过程稳定、不晃动或节奏平稳向前。"
+      }
+    ],
+    "memory_hook": "发音联想“夫姆”：大男人（夫）踩木桩，站得稳稳当当（firm）。",
+    "pos": "adj."
+  },
+  {
+    "id": 423,
+    "word": "firmly",
+    "phonetic": "/ˈfɜːrmli/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "恶狠狠地、死死地、不容商量地做某事",
+      "imagery": "想象拔河比赛时，队员们双手死死抠住粗麻绳，脚掌像树根一样扎进泥土里，咬着牙绝不松手的那种状态。"
+    },
+    "usages": [
+      {
+        "chunk": "firmly believe",
+        "sentence": "I firmly believe that hard work pays off in the end.",
+        "translation": "我深信努力到最后一定会有回报。",
+        "role": "深信不疑"
+      },
+      {
+        "chunk": "hold firmly",
+        "sentence": "The child held firmly to his mother's hand in the crowd.",
+        "translation": "在人群中，小孩紧紧拉着妈妈的手。",
+        "role": "紧紧抓住"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "formerly",
+        "tip": "多了一个 er。formerly 是以前、从前，firmly 是坚定地。"
+      },
+      {
+        "word": "family",
+        "tip": "完全不同的词根，别把 firmly 的 ly 当成名词后缀去联想。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "firmly",
+        "scenario": "强调态度或动作的坚定不移。"
+      },
+      {
+        "word": "tightly",
+        "scenario": "侧重物理空间上的紧密包裹，没有缝隙。"
+      },
+      {
+        "word": "strongly",
+        "scenario": "侧重力量大、程度深，偏向抽象支持或反对。"
+      }
+    ],
+    "memory_hook": "firm（坚固）加上副词后缀 ly，变成“坚定地、死死地”，动作感拉满。",
+    "pos": "adv."
+  },
+  {
+    "id": 424,
+    "word": "confirm",
+    "phonetic": "/kənˈfɜːrm/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "给模糊的消息盖个戳，拍板说“这事儿准了”",
+      "imagery": "想象你在网购了一张机票后，邮箱突然弹出一条带有绿色对勾的邮件：“您的航班已出票成功”，这种吃下定心丸的感觉就是 confirm。"
+    },
+    "usages": [
+      {
+        "chunk": "confirm the reservation",
+        "sentence": "Please call the restaurant to confirm your reservation.",
+        "translation": "请给餐厅打电话确认一下你的预订。",
+        "role": "确认预订"
+      },
+      {
+        "chunk": "confirm the news",
+        "sentence": "The spokesman refused to confirm the news.",
+        "translation": "发言人拒绝证实这条消息。",
+        "role": "证实消息"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conform",
+        "tip": "字母 i 变成 o。conform 是随大流、遵守规则，confirm 是确认。"
+      },
+      {
+        "word": "inform",
+        "tip": "前缀是 in。inform 是通知别人，confirm 是再次确认。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "confirm",
+        "scenario": "通过核实来最终确定安排或事实。"
+      },
+      {
+        "word": "verify",
+        "scenario": "侧重通过检查、证据来核实真伪。"
+      },
+      {
+        "word": "validate",
+        "scenario": "带有法律或官方效力的认可、使合法生效。"
+      }
+    ],
+    "memory_hook": "con（全部）+ firm（坚固）= 把所有事情拍板固定下来，即“确认”。",
+    "pos": "v."
+  },
+  {
+    "id": 425,
+    "word": "tight",
+    "phonetic": "/taɪt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "勒得慌、卡得死，连空气都挤不进去的紧绷",
+      "imagery": "想象你吃完年夜饭去穿去年买的牛仔裤，拉链拉到一半肚子被勒得生疼，或者戒指卡在胖乎乎的手指上拔不下来，那种勒肉的紧就是 tight。"
+    },
+    "usages": [
+      {
+        "chunk": "tight schedule",
+        "sentence": "We have a very tight schedule during this business trip.",
+        "translation": "我们这次出差的日程排得非常满。",
+        "role": "日程紧凑"
+      },
+      {
+        "chunk": "hold tight",
+        "sentence": "Hold tight, the roller coaster is about to start!",
+        "translation": "抓紧了，过山车要启动了！",
+        "role": "抓紧"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fight",
+        "tip": "首字母 f 换成 t。fight 是打架，tight 是紧的。"
+      },
+      {
+        "word": "light",
+        "tip": "首字母 l 换成 t。light 是光或轻，tight 是紧。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tight",
+        "scenario": "物理上勒得紧、空间挤迫或时间预算吃紧。"
+      },
+      {
+        "word": "close",
+        "scenario": "空间或距离上的贴近，如门关得很严实。"
+      },
+      {
+        "word": "compact",
+        "scenario": "强调体积小巧、结构紧凑、不浪费空间。"
+      }
+    ],
+    "memory_hook": "太（tai）特（te）紧了：衣服买太小，勒得人发“紧”（tight）。",
+    "pos": "adj."
+  },
+  {
+    "id": 426,
+    "word": "loose",
+    "phonetic": "/luːs/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "松松垮垮、晃晃悠悠，随时快要掉下来的状态",
+      "imagery": "想象你穿着一条大两号的裤子走在路上，裤腰直往下掉，每走一步都要提一下，或者椅子腿螺丝松了，坐上去左右摇晃，这种松垮感就是 loose。"
+    },
+    "usages": [
+      {
+        "chunk": "loose clothes",
+        "sentence": "I prefer wearing loose clothes when I do yoga.",
+        "translation": "我练瑜伽时更喜欢穿宽松的衣服。",
+        "role": "宽松的衣服"
+      },
+      {
+        "chunk": "loose tooth",
+        "sentence": "The boy was wiggling his loose tooth with his tongue.",
+        "translation": "小男孩正用舌头舔着那颗快要掉的松动牙齿。",
+        "role": "松动的牙齿"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lose",
+        "tip": "少了一个 o，读音短促（/luːz/）。lose 是弄丢，loose 是松的。"
+      },
+      {
+        "word": "choose",
+        "tip": "虽然都有 oo，但开头是 ch。choose 是选择。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "loose",
+        "scenario": "衣服宽大、绳子没系紧、零件松动。"
+      },
+      {
+        "word": "slack",
+        "scenario": "绳子、帆布等由于缺乏张力而下垂、松弛。"
+      },
+      {
+        "word": "baggy",
+        "scenario": "特指衣服因为过大而肥大下垂、不贴身。"
+      }
+    ],
+    "memory_hook": "双 o 就像两个套索，少了一个绑不紧，所以双 o 的 loose 是“松的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 427,
+    "word": "loosen",
+    "phonetic": "/ˈluːsən/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "把原本死死卡住或绑紧的东西卸点劲、弄松",
+      "imagery": "想象吃完火锅肚子圆滚滚，你偷偷把皮带扣往后挪一个孔，或者用大号螺丝刀把生锈的螺丝往左拧松两圈，这个让它变松的动作就是 loosen。"
+    },
+    "usages": [
+      {
+        "chunk": "loosen the grip",
+        "sentence": "He had to loosen his grip on the rope as his hands hurt.",
+        "translation": "因为手疼，他不得不把抓绳子的手松开一些。",
+        "role": "放松抓握"
+      },
+      {
+        "chunk": "loosen up",
+        "sentence": "A short warm-up will help loosen up your muscles.",
+        "translation": "简短的热身运动有助于放松你的肌肉。",
+        "role": "放松筋骨"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "listen",
+        "tip": "中间是 i 不是 oo。listen 是听，loosen 是放松。"
+      },
+      {
+        "word": "lesson",
+        "tip": "意思是课程，注意区分拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "loosen",
+        "scenario": "使变松、放松肌肉或绳结。"
+      },
+      {
+        "word": "relax",
+        "scenario": "更侧重精神、身体或规则的放松、不那么紧绷。"
+      },
+      {
+        "word": "slacken",
+        "scenario": "使速度、力度减缓或绳索松弛下来。"
+      }
+    ],
+    "memory_hook": "loose（松的）+ en（动词后缀：变……），合起来就是“把……弄松”。",
+    "pos": "v."
+  },
+  {
+    "id": 428,
+    "word": "loosely",
+    "phonetic": "/ˈluːsli/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "松垮垮地、草率地、大致沾点边地",
+      "imagery": "想象你用一根很长的绳子随便在纸箱上绕了两圈，打了个松散的结，一拽就开；或者说话时没咬文嚼字，只是“大致上、宽泛地”举个例子。"
+    },
+    "usages": [
+      {
+        "chunk": "loosely based on",
+        "sentence": "The movie is loosely based on a true story.",
+        "translation": "这部电影大致取材于真实故事（艺术加工较多）。",
+        "role": "大致基于"
+      },
+      {
+        "chunk": "tied loosely",
+        "sentence": "The parcel was loosely wrapped in brown paper.",
+        "translation": "包裹只用牛皮纸松垮垮地包了一下。",
+        "role": "松垮地包裹"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lossily",
+        "tip": "计算机术语里的有损地，极少见，别和 loosely 混淆。"
+      },
+      {
+        "word": "loudly",
+        "tip": "d 和 s 的区别。loudly 是大声地，loosely 是松松垮垮地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "loosely",
+        "scenario": "动作不紧凑，或定义、关系比较宽泛。"
+      },
+      {
+        "word": "vaguely",
+        "scenario": "侧重记忆模糊、表达不清晰、模棱两可。"
+      },
+      {
+        "word": "roughly",
+        "scenario": "强调大致、差不多，偏向数字、估算或粗鲁。"
+      }
+    ],
+    "memory_hook": "loose（松的）+ ly（副词后缀），字面意思就是“松松垮垮地、宽泛地”。",
+    "pos": "adv."
+  },
+  {
+    "id": 429,
+    "word": "undo",
+    "phonetic": "/ʌnˈduː/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "时光倒流，撤销刚才干的蠢事或解开扣子",
+      "imagery": "想象你在电脑里不小心删了一段辛苦码好的文字，气得直拍大腿，然后疯狂按快捷键 Ctrl + Z，屏幕上的文字瞬间又回来了，这就是 undo。"
+    },
+    "usages": [
+      {
+        "chunk": "undo the button",
+        "sentence": "He sat down on the sofa and undid his top button.",
+        "translation": "他坐到沙发上，解开了最上面的扣子。",
+        "role": "解开扣子"
+      },
+      {
+        "chunk": "cannot be undone",
+        "sentence": "Mistakes were made, and what is done cannot be undone.",
+        "translation": "错已经铸成，覆水难收了。",
+        "role": "无法撤销"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "under",
+        "tip": "词尾是 r。under 是在……下面，undo 是撤销。"
+      },
+      {
+        "word": "until",
+        "tip": "意思是直到……为止，注意拼写结构。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "undo",
+        "scenario": "撤销电脑操作、解开绳结扣子、或试图抹平过失。"
+      },
+      {
+        "word": "cancel",
+        "scenario": "取消未来的计划、预订或合同。"
+      },
+      {
+        "word": "reverse",
+        "scenario": "扭转方向、局势或倒车。"
+      }
+    ],
+    "memory_hook": "un（否定前缀，反向动作）+ do（做），合起来就是“反着做”，即“撤销、解开”。",
+    "pos": "v."
+  },
+  {
+    "id": 430,
+    "word": "screw",
+    "phonetic": "/skruː/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "带螺纹的小铁钉，或把事情彻底搞砸的无奈",
+      "imagery": "想象你组装宜家书柜时，手里拿着一个小螺丝钉，用螺丝刀“吱吱呀呀”把它死死拧进木板孔里；或者更地道点，把事情全搞砸了（screw up）。"
+    },
+    "usages": [
+      {
+        "chunk": "screw up",
+        "sentence": "I'm so sorry, I really screwed up this time.",
+        "translation": "太对不起了，这次我把事情彻底搞砸了。",
+        "role": "搞砸"
+      },
+      {
+        "chunk": "tighten the screw",
+        "sentence": "Make sure you tighten the screw so the chair won't wobble.",
+        "translation": "一定要把螺丝拧紧，这样椅子才不会晃悠。",
+        "role": "拧紧螺丝"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "scare",
+        "tip": "意思是害怕。注意 screw 发音带 /r/ 和双元音 /uː/。"
+      },
+      {
+        "word": "screen",
+        "tip": "多了个 n。screen 是屏幕，screw 是螺丝或搞砸。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "screw",
+        "scenario": "名词指螺丝，动词常在口语中表示拧紧或搞砸。"
+      },
+      {
+        "word": "bolt",
+        "scenario": "指那种比较大、需要配合螺母使用的螺栓。"
+      },
+      {
+        "word": "mess up",
+        "scenario": "纯粹口语化的“把事情弄得一团糟”。"
+      }
+    ],
+    "memory_hook": "联想“死抠”：拧螺丝得用力“死抠”着旋转，一不小心就把事情“死抠（screw）”砸了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 431,
+    "word": "manage",
+    "phonetic": "/ˈmænɪdʒ/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "连哄带骗带干，总算把烂摊子应付下来了",
+      "imagery": "想象公司项目快要deadline了，电脑突然死机，老板在一旁催，你急得满头大汗，但最后硬是东拼西凑、焦头烂额地把任务搞定了，这种“勉强对付过去、掌控住局面”就是 manage。"
+    },
+    "usages": [
+      {
+        "chunk": "manage to do",
+        "sentence": "Despite the heavy traffic, we managed to catch the train.",
+        "translation": "尽管交通拥堵，我们还是设法赶上了火车。",
+        "role": "设法做到"
+      },
+      {
+        "chunk": "manage time",
+        "sentence": "Learning how to manage time is crucial for students.",
+        "translation": "学会如何管理时间对学生至关重要。",
+        "role": "管理时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "massage",
+        "tip": "拼写很像但意思是按摩。manage 后面是 n-a-g-e。"
+      },
+      {
+        "word": "message",
+        "tip": "元音字母有区别。message 是信息，manage 是管理或设法。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "manage",
+        "scenario": "强调在困难情况下“设法办成”或日常管理店铺、团队。"
+      },
+      {
+        "word": "handle",
+        "scenario": "侧重动手去“处理、应对”某个具体问题或棘手情况。"
+      },
+      {
+        "word": "succeed",
+        "scenario": "强调取得圆满成功、达成宏大目标，比 manage 语调更积极。"
+      }
+    ],
+    "memory_hook": "谐音“慢呢急”：事情再多、进展再慢呢，别急（manage），总能想办法搞定它。",
+    "pos": "v."
+  },
+  {
+    "id": 432,
+    "word": "management",
+    "phonetic": "/ˈmænɪdʒmənt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "像拿捏一头倔驴一样掌控局面和安排事务",
+      "imagery": "一个优秀的团队主心骨，手里拿着日程表，在一团乱麻的办公室里指挥若定，把焦头烂额的员工和错综复杂的问题安排得井井有条。"
+    },
+    "usages": [
+      {
+        "chunk": "project management",
+        "sentence": "Good project management keeps the team on track and within budget.",
+        "translation": "优秀的项目管理能让团队按部就班并不超预算。",
+        "role": "工作场景"
+      },
+      {
+        "chunk": "management team",
+        "sentence": "The new management team decided to cut costs.",
+        "translation": "新的管理层决定削减开支。",
+        "role": "职场高频"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "measurement",
+        "tip": "少了个n，多了个s。measurement是measure（测量）变来的，指尺寸大小；management是manage（管理）变来的，指带队伍。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "administration",
+        "scenario": "更偏向政府机关或大型机构的行政管理与后勤运转"
+      },
+      {
+        "word": "leadership",
+        "scenario": "更强调指引方向、鼓舞人心的领导力，而不只是管杂事"
+      }
+    ],
+    "memory_hook": "manage（管理）后面加上名词后缀ment，变成名词“管理层”或“管理”，手忙脚乱时最需要它。",
+    "pos": "n."
+  },
+  {
+    "id": 433,
+    "word": "manager",
+    "phonetic": "/ˈmænɪdʒə(r)/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "那个天天替老板背锅、帮下属擦屁股的头儿",
+      "imagery": "办公室里穿着得体但眉头紧锁的人，一边要应付上司劈头盖脸的指标，一边要安抚摸鱼的下属，还要处理各种突发烂摊子。"
+    },
+    "usages": [
+      {
+        "chunk": "general manager",
+        "sentence": "She was promoted to general manager last week.",
+        "translation": "她上周被晋升为总经理。",
+        "role": "晋升场景"
+      },
+      {
+        "chunk": "talk to the manager",
+        "sentence": "I am not happy with this service; I want to talk to the manager.",
+        "translation": "我对这个服务很不满，我要找经理谈谈。",
+        "role": "投诉场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "passenger",
+        "tip": "尾巴都是anger，但开头不一样。passenger是坐车的乘客，manager是管事的经理。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "supervisor",
+        "scenario": "通常指一线监工或直接盯着你干活的直属上级"
+      },
+      {
+        "word": "director",
+        "scenario": "级别更高，通常负责公司某个大方向的董事或总监"
+      }
+    ],
+    "memory_hook": "manage后面加er变成人，专门管（manage）人做事的那个人就是经理。",
+    "pos": "n."
+  },
+  {
+    "id": 434,
+    "word": "operate",
+    "phonetic": "/ˈɒpəreɪt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "转动机器或者在手术台上拿刀开整",
+      "imagery": "老司机熟练地转动方向盘踩离合，或者医生聚精会神地操作高精尖的手术器械，让整个系统或身体重新跑起来。"
+    },
+    "usages": [
+      {
+        "chunk": "operate a machine",
+        "sentence": "Only trained staff are allowed to operate this heavy machinery.",
+        "translation": "只有受过培训的员工才被允许操作这台重型机器。",
+        "role": "工业安全"
+      },
+      {
+        "chunk": "operate on",
+        "sentence": "The doctor had to operate on the patient immediately.",
+        "translation": "医生必须立刻给病人做手术。",
+        "role": "医疗场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cooperate",
+        "tip": "前面加了co（共同），意思是合作，而operate是单打独斗去操作或动手术。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "run",
+        "scenario": "口语中常用来表示经营店铺或运转系统"
+      },
+      {
+        "word": "function",
+        "scenario": "强调机器或器官本身能正常运作、发挥功能"
+      }
+    ],
+    "memory_hook": "oper像opera（歌剧），要想让歌剧院运转或机器开动，都需要有人去operate（操作）。",
+    "pos": "v."
+  },
+  {
+    "id": 435,
+    "word": "operator",
+    "phonetic": "/ˈɒpəreɪtə(r)/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "躲在机器后面或总机那头按按钮的人",
+      "imagery": "以前老电影里，电话接线员戴着耳机飞速插拔插销；或者工厂里那个穿着工作服、死死盯着仪表盘的机器操作工。"
+    },
+    "usages": [
+      {
+        "chunk": "phone operator",
+        "sentence": "Hold the line and I will connect you to the operator.",
+        "translation": "请别挂断，我为您接通人工总机。",
+        "role": "客服场景"
+      },
+      {
+        "chunk": "tour operator",
+        "sentence": "They booked a package tour with a local tour operator.",
+        "translation": "他们向当地一家旅行社预订了打包旅游服务。",
+        "role": "旅游行业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "elevator",
+        "tip": "都是or结尾表职业或物，但elevator是电梯，operator是操作员。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "technician",
+        "scenario": "偏向专门修理和调试的技术员，而不只是按开关的操作工"
+      },
+      {
+        "word": "driver",
+        "scenario": "特定指代开车或交通工具的操作者"
+      }
+    ],
+    "memory_hook": "operate（操作）后面加or，专门负责操作机器或接听电话的人。",
+    "pos": "n."
+  },
+  {
+    "id": 436,
+    "word": "operation",
+    "phonetic": "/ˌɒpəˈreɪʃn/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "一整套高难度的大动作、大手术或大计划",
+      "imagery": "医院无影灯下紧张的开胸手术，或者特种部队深夜潜入执行的军事行动，每个环节都在严密运转。"
+    },
+    "usages": [
+      {
+        "chunk": "business operation",
+        "sentence": "The company expanded its operations into Europe last year.",
+        "translation": "这家公司去年将其业务拓展到了欧洲。",
+        "role": "商业运作"
+      },
+      {
+        "chunk": "rescue operation",
+        "sentence": "The rescue operation was hampered by bad weather.",
+        "translation": "搜救行动因恶劣天气而受阻。",
+        "role": "救援场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cooperation",
+        "tip": "注意开头的co，指合作。operation指独自或系统性的运作/手术。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "surgery",
+        "scenario": "特指医疗外科手术"
+      },
+      {
+        "word": "campaign",
+        "scenario": "指有目的的大型军事、商业或政治推行活动"
+      }
+    ],
+    "memory_hook": "operate变名词就是operation，既能指公司运转，也能指开刀手术。",
+    "pos": "n."
+  },
+  {
+    "id": 437,
+    "word": "operational",
+    "phonetic": "/ˌɒpəˈreɪʃənl/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "一切就绪、随时可以开干的状态",
+      "imagery": "废弃的工厂经过大修后，总闸一推，所有的指示灯全亮了，机器轰鸣，宣告正式进入随时可干活的运营状态。"
+    },
+    "usages": [
+      {
+        "chunk": "fully operational",
+        "sentence": "The new airport will be fully operational by next month.",
+        "translation": "新机场将于下个月全面投入运营。",
+        "role": "设施启用"
+      },
+      {
+        "chunk": "operational cost",
+        "sentence": "We need to find ways to cut operational costs.",
+        "translation": "我们需要想办法削减运营成本。",
+        "role": "财务场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "optional",
+        "tip": "长得极像，但optional是option（可选的）变来的，指可去可不去；operational是指能正常运转的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "functional",
+        "scenario": "强调东西没坏、能用，但未必像operational那样形成了一整套大体系在运转"
+      },
+      {
+        "word": "working",
+        "scenario": "日常口语中表示正在工作或能运行的"
+      }
+    ],
+    "memory_hook": "operation后面加al变成形容词，代表系统或设备处于“可运营、能跑通”的状态。",
+    "pos": "adj."
+  },
+  {
+    "id": 438,
+    "word": "surgery",
+    "phonetic": "/ˈsɜːdʒəri/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "医生拿着手术刀在人体上做精细的缝合切除",
+      "imagery": "无影灯下，外科医生全神贯注，镊子和手术刀精准交替，进行一场惊心动魄但能救命的开刀手术。"
+    },
+    "usages": [
+      {
+        "chunk": "have surgery",
+        "sentence": "He has to have surgery on his knee next week.",
+        "translation": "他下周得做膝盖手术。",
+        "role": "就医场景"
+      },
+      {
+        "chunk": "major surgery",
+        "sentence": "Recovery after major surgery takes several weeks.",
+        "translation": "大手术后的恢复需要好几个星期。",
+        "role": "康复护理"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "surgeon",
+        "tip": "surgery是名词“手术”本身，而surgeon是“外科医生”本人，别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "operation",
+        "scenario": "含义更广，可以是军事或商业行动，但当指医疗手术时两者通用"
+      }
+    ],
+    "memory_hook": "词根sur（手）结合出来的大动作，在医学上特指“开刀、做手术”。",
+    "pos": "n."
+  },
+  {
+    "id": 439,
+    "word": "surgeon",
+    "phonetic": "/ˈsɜːdʒən/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "那个走起路来双手高举、眼神凌厉的外科圣手",
+      "imagery": "身穿绿大褂、戴着无菌手套的医生，在手术台前快准狠地切开病灶，拥有顶级手艺和泰山崩于前而色不变的心理素质。"
+    },
+    "usages": [
+      {
+        "chunk": "brain surgeon",
+        "sentence": "It doesn't take a brain surgeon to figure that out.",
+        "translation": "这又不是多难的事，用不着是个脑外科专家才能懂。（常用讽刺语）",
+        "role": "地道习语"
+      },
+      {
+        "chunk": "plastic surgeon",
+        "sentence": "She consulted a plastic surgeon about a nose job.",
+        "translation": "她就隆鼻手术咨询了一位整形外科医生。",
+        "role": "医疗美容"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "surgery",
+        "tip": "surgery是事件（手术），surgeon是人物（外科医生）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "doctor",
+        "scenario": "泛指所有医生，而surgeon专指动手术的外科大夫"
+      },
+      {
+        "word": "physician",
+        "scenario": "通常指内科医生，不用拿刀做手术的那种"
+      }
+    ],
+    "memory_hook": "surgery（手术）去掉y换成n，就成了做手术的那个“外科医生”。",
+    "pos": "n."
+  },
+  {
+    "id": 440,
+    "word": "dentist",
+    "phonetic": "/ˈdentɪst/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "让你一躺上牙椅就吓得直哆嗦的挖牙匠",
+      "imagery": "嘴里塞着棉花卷、面目狰狞地听着钻头滋滋作响，眼前坐着那个手里拿个铁钩子、笑眯眯问你“疼不疼”的牙医。"
+    },
+    "usages": [
+      {
+        "chunk": "go to the dentist",
+        "sentence": "I hate going to the dentist because of the drilling sound.",
+        "translation": "我讨厌去看牙医，因为有钻牙的声音。",
+        "role": "日常生活"
+      },
+      {
+        "chunk": "dental clinic",
+        "sentence": "She works as a receptionist at a local dentist's.",
+        "translation": "她在一家当地牙科诊所当接待员。",
+        "role": "职业场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "artist",
+        "tip": "后缀都是ist表职业，但dentist从dent（牙齿）来，指牙医；artist是艺术家。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "orthodontist",
+        "scenario": "专攻牙齿矫正、给你戴钢牙套的正畸医生"
+      }
+    ],
+    "memory_hook": "dent是“牙齿”的词根（比如dent凹痕），后面加ist，专门跟牙齿打交道的人就是牙医。",
+    "pos": "n."
+  },
+  {
+    "id": 441,
+    "word": "identical",
+    "phonetic": "/aɪˈdentɪkl/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "从里到外、连裤衩都一模一样的双胞胎即视感",
+      "imagery": "两块长得像一个模子刻出来的双胞胎，或者两份复印出来的合同，字迹、标点连同墨水深浅都完全对得上，找不出半点差别。"
+    },
+    "usages": [
+      {
+        "chunk": "identical twins",
+        "sentence": "The brothers are identical twins, so it's hard to tell them apart.",
+        "translation": "这两兄弟是同卵双胞胎，所以很难分清他们。",
+        "role": "人物外貌"
+      },
+      {
+        "chunk": "identical to",
+        "sentence": "His handwriting is almost identical to his father's.",
+        "translation": "他的字迹跟他父亲的几乎一模一样。",
+        "role": "对比描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "identity",
+        "tip": "identity是名词“身份”，identical是形容词“完全相同的”，注意词性与拼写变体。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "same",
+        "scenario": "最普通的相同，而identical强调几乎百分之百雷同、找不到区别"
+      },
+      {
+        "word": "matching",
+        "scenario": "指款式或颜色成双配套、相匹配的"
+      }
+    ],
+    "memory_hook": "来自identity（身份），连身份都认不出来，说明他俩长得完全identical（一模一样）。",
+    "pos": "adj."
+  },
+  {
+    "id": 442,
+    "word": "cooperate",
+    "phonetic": "/koʊˈɑːpəreɪt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "大家凑在一起干活，为了同一个目标齐心协力。",
+      "imagery": "就像几个人一起抬一张大桌子，一个人喊口号，大家一起使劲，步调一致地把桌子抬到指定位置。"
+    },
+    "usages": [
+      {
+        "chunk": "cooperate with someone",
+        "sentence": "We need all departments to cooperate with us on this project.",
+        "translation": "我们需要所有部门在这个项目上配合我们。",
+        "role": "协作配合"
+      },
+      {
+        "chunk": "fully cooperate",
+        "sentence": "The suspect promised to fully cooperate with the police investigation.",
+        "translation": "嫌疑人承诺全力配合警方的调查。",
+        "role": "全力配合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "corporate",
+        "tip": "字母e的位置不同。cooperate多了一个o和er，是动词“合作”；corporate是形容词“公司的”或名词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cooperate",
+        "scenario": "强调为了共同利益而分工合作、互相配合。"
+      },
+      {
+        "word": "collaborate",
+        "scenario": "偏向高智商或艺术创作层面的“联手协作”，如写书、科研。"
+      }
+    ],
+    "memory_hook": "co（共同）+ operate（操作）= 共同操作，不就是一起合作干活吗？",
+    "pos": "v."
+  },
+  {
+    "id": 443,
+    "word": "cooperation",
+    "phonetic": "/koʊˌɑːpəˈreɪʃn/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "众人劲往一处使的状态，也就是我们常说的“合作”和“配合”。",
+      "imagery": "拔河比赛时，两边队员身体向后倾，双手死死抓紧绳子，全场观众能感受到那种无声的默契和高度配合。"
+    },
+    "usages": [
+      {
+        "chunk": "close cooperation",
+        "sentence": "The success of the mission relies on close cooperation between the two teams.",
+        "translation": "任务的成功取决于两支队伍的紧密合作。",
+        "role": "紧密合作"
+      },
+      {
+        "chunk": "thank you for your cooperation",
+        "sentence": "Thank you for your cooperation during this security check.",
+        "translation": "感谢您在本次安检过程中的配合。",
+        "role": "感谢配合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "corporation",
+        "tip": "形近音近。corporation带rp，指“大企业、大公司”；cooperation带op，指“合作、配合”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cooperation",
+        "scenario": "通用的日常合作与配合。"
+      },
+      {
+        "word": "teamwork",
+        "scenario": "更侧重团队精神和小组成员之间的默契打配合。"
+      }
+    ],
+    "memory_hook": "由 cooperate 变过来的名词，把 te 改成 tion 结尾，表示动作的结果——合作。",
+    "pos": "n."
+  },
+  {
+    "id": 444,
+    "word": "corporate",
+    "phonetic": "/ˈkɔːrpərət/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "带着浓厚大公司、职场西装革履和商业利益的干练气场。",
+      "imagery": "高耸入云的写字楼里，玻璃窗倒映着身穿职业装的白领们端着咖啡走过，空气中弥漫着KPI和商业PPT的气息。"
+    },
+    "usages": [
+      {
+        "chunk": "corporate culture",
+        "sentence": "Every company tries to build a positive corporate culture.",
+        "translation": "每家公司都努力建立积极的企业文化。",
+        "role": "企业文化"
+      },
+      {
+        "chunk": "corporate ladder",
+        "sentence": "He spent ten years climbing the corporate ladder to become CEO.",
+        "translation": "他花了十年时间在职场步步高升，最终成为了首席执行官。",
+        "role": "职场晋升阶梯"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cooperate",
+        "tip": "少了个r，多了个o。corporate是“公司的”；cooperate是“合作”动词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "corporate",
+        "scenario": "泛指属于大企业或大公司的。"
+      },
+      {
+        "word": "business",
+        "scenario": "更口语化，泛指商业的、生意的。"
+      }
+    ],
+    "memory_hook": "corpor（身体、团体）+ ate（形容词后缀）= 像一个庞大组织身体一样的，即大公司的。",
+    "pos": "adj."
+  },
+  {
+    "id": 445,
+    "word": "corporation",
+    "phonetic": "/ˌkɔːrpəˈreɪʃn/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "那种资金雄厚、层级复杂的大型跨国公司或财阀集团。",
+      "imagery": "巨无霸级别的商业帝国，一栋大楼里塞满了上千名员工，前台立着硕大的烫金金属Logo，掌控着庞大资金流。"
+    },
+    "usages": [
+      {
+        "chunk": "multinational corporation",
+        "sentence": "She works as a lawyer for a tech corporation.",
+        "translation": "她是一家科技大公司的执业律师。",
+        "role": "科技公司"
+      },
+      {
+        "chunk": "giant corporation",
+        "sentence": "Small local shops are struggling to survive against giant corporations.",
+        "translation": "当地的小店铺在巨型企业的挤压下艰难求生。",
+        "role": "巨型企业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cooperation",
+        "tip": "拼写仅差几个字母。corporation有r（公司）；cooperation有op（合作）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "corporation",
+        "scenario": "侧指规模大、正规的注册大企业、法人集团。"
+      },
+      {
+        "word": "company",
+        "scenario": "普通大小的公司，范围更广更日常。"
+      }
+    ],
+    "memory_hook": "corporate（公司）变名词，大公司（corporation）就像一个庞大的法人实体。",
+    "pos": "n."
+  },
+  {
+    "id": 446,
+    "word": "incorporate",
+    "phonetic": "/ɪnˈkɔːrpəreɪt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "把各种零散好东西揉进一个大整体里，融会贯通。",
+      "imagery": "做手抓饼时，把鸡蛋、火腿、生菜和酱料全部裹进面皮里，卷成一个完美的整体一口咬下去。"
+    },
+    "usages": [
+      {
+        "chunk": "incorporate into",
+        "sentence": "We should incorporate modern technology into our daily teaching.",
+        "translation": "我们应该把现代科技融入日常教学中。",
+        "role": "融入、结合"
+      },
+      {
+        "chunk": "incorporate feedback",
+        "sentence": "The designer will incorporate user feedback into the next version.",
+        "translation": "设计师将把用户的反馈意见整合到下一个版本中。",
+        "role": "采纳并整合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cooperate",
+        "tip": "前面多了in-。incorporate意思是“合并、包含”；cooperate意思是“合作”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "incorporate",
+        "scenario": "强调把某物融为一个整体的内部。"
+      },
+      {
+        "word": "integrate",
+        "scenario": "强调不同系统或元素之间无缝、深度的结合。"
+      }
+    ],
+    "memory_hook": "in（进入）+ corporate（公司/团体）= 把外部东西收编进团体里，即“合并、包含”。",
+    "pos": "v."
+  },
+  {
+    "id": 447,
+    "word": "compete",
+    "phonetic": "/kəmˈpiːt/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "红着眼睛争第一，为了有限的资源和名额展开厮杀。",
+      "imagery": "运动场上发令枪响的那一刻，几名短跑运动员像离弦的箭一样冲出去，谁都想第一个撞线。"
+    },
+    "usages": [
+      {
+        "chunk": "compete with someone",
+        "sentence": "Small businesses find it hard to compete with giant online retailers.",
+        "translation": "小微企业发现很难与大型在线零售巨头竞争。",
+        "role": "与……竞争"
+      },
+      {
+        "chunk": "compete for",
+        "sentence": "Three athletes will compete for the gold medal tonight.",
+        "translation": "今晚将有三位运动员争夺金牌。",
+        "role": "争夺……"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "complete",
+        "tip": "字母位置极易眼花。compete中间是pet（竞争）；complete中间是plet（完整）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "compete",
+        "scenario": "最标准的“竞争、对抗”。"
+      },
+      {
+        "word": "rival",
+        "scenario": "可做动词，侧指作为对手与对方匹敌、抗衡。"
+      }
+    ],
+    "memory_hook": "com（共同）+ pet（追逐）= 大家一起在后面追同一个目标，这就是竞争。",
+    "pos": "v."
+  },
+  {
+    "id": 448,
+    "word": "competitor",
+    "phonetic": "/kəmˈpetɪtər/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "在市场或赛场上跟你抢饭碗、死磕到底的竞争对手。",
+      "imagery": "两家开在对门的面馆，每天中午都在门口拉客、比拼价格和味道，互相虎视眈眈。"
+    },
+    "usages": [
+      {
+        "chunk": "main competitor",
+        "sentence": "Our main competitor just launched a cheaper smartphone.",
+        "translation": "我们的主要竞争对手刚推出了一款更便宜的智能手机。",
+        "role": "主要竞争对手"
+      },
+      {
+        "chunk": "beat the competitor",
+        "sentence": "We need better marketing strategy to beat our competitors.",
+        "translation": "我们需要更好的营销策略来击败竞争对手。",
+        "role": "击败对手"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "computer",
+        "tip": "拼写极像。competitor有两个t，指“竞争对手”；computer有u和tr，指“电脑”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "competitor",
+        "scenario": "商业场上的竞争对手、竞争者。"
+      },
+      {
+        "word": "rival",
+        "scenario": "更有宿敌感、全方位死对头的意思。"
+      }
+    ],
+    "memory_hook": "compete（竞争）+ -or（人/物后缀）= 搞竞争的那个人，即竞争对手。",
+    "pos": "n."
+  },
+  {
+    "id": 449,
+    "word": "competitive",
+    "phonetic": "/kəmˈpetətɪv/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "很有狼性、不服输，或者价格各方面在市场上很能打。",
+      "imagery": "招聘会现场，几十个人简历上都写着名校经历和各种证书，大家为了一个职位暗自较劲。"
+    },
+    "usages": [
+      {
+        "chunk": "competitive price",
+        "sentence": "We offer high-quality products at a very competitive price.",
+        "translation": "我们以极具竞争力的价格提供高质量的产品。",
+        "role": "价格很有竞争力"
+      },
+      {
+        "chunk": "highly competitive",
+        "sentence": "The job market for fresh graduates is extremely competitive right now.",
+        "translation": "目前应届毕业生的就业市场竞争异常激烈。",
+        "role": "竞争激烈"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "compatible",
+        "tip": "形近意远。compatible指“兼容的”；competitive指“竞争性的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "competitive",
+        "scenario": "指充满竞争精神的，或价格/实力很有竞争优势的。"
+      },
+      {
+        "word": "ambitious",
+        "scenario": "形容人很有野心、争强好胜。"
+      }
+    ],
+    "memory_hook": "compete（竞争）+ -itive（有……倾向的）= 好胜的、处处想赢的、有竞争力的。",
+    "pos": "adj."
+  },
+  {
+    "id": 450,
+    "word": "competition",
+    "phonetic": "/ˌkɑːmpəˈtɪʃn/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "真刀真枪的比赛、大比拼，或者大环境里的行业竞争。",
+      "imagery": "电视上那种层层选拔的歌唱选秀节目，选手们站在舞台上，台下评委打分，紧张气氛拉满。"
+    },
+    "usages": [
+      {
+        "chunk": "win a competition",
+        "sentence": "She won first place in the national dancing competition.",
+        "translation": "她获得了全国舞蹈比赛的第一名。",
+        "role": "赢得比赛"
+      },
+      {
+        "chunk": "face fierce competition",
+        "sentence": "Many small companies are struggling to survive the fierce market competition.",
+        "translation": "许多小公司在残酷的市场竞争中艰难求生。",
+        "role": "面对激烈竞争"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cooperation",
+        "tip": "极易看错。competition是“竞争”；cooperation是“合作”。字母p后边的字母完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "competition",
+        "scenario": "指具体的赛事，或行业整体的竞争态势。"
+      },
+      {
+        "word": "contest",
+        "scenario": "多指规模较小、有评委打分的比赛（如演讲比赛、歌唱比赛）。"
+      }
+    ],
+    "memory_hook": "compete 的名词形式，把结尾变成 -ition，代表竞争和比赛本身。",
+    "pos": "n."
   }
 ]

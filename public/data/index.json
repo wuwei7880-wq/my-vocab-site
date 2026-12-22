@@ -2807,6 +2807,706 @@
     "unit": 9
   },
   {
+    "id": 402,
+    "word": "employee",
+    "phonetic": "/ˌemplɔɪˈiː/",
+    "summary": "拿老板工资干活的打工人，也就是被雇佣的员工。",
+    "unit": 9
+  },
+  {
+    "id": 403,
+    "word": "employer",
+    "phonetic": "/ɪmˈplɔɪər/",
+    "summary": "给员工发钱的老板或企业，拥有雇佣权的大佬。",
+    "unit": 9
+  },
+  {
+    "id": 404,
+    "word": "employment",
+    "phonetic": "/ɪmˈplɔɪmənt/",
+    "summary": "有活干、有钱拿的就业状态，或者被雇用的那种契约关系。",
+    "unit": 9
+  },
+  {
+    "id": 405,
+    "word": "hire",
+    "phonetic": "/ˈhaɪər/",
+    "summary": "花钱把人招进公司，或者花钱把车、设备租过来用。",
+    "unit": 9
+  },
+  {
+    "id": 406,
+    "word": "utilize",
+    "phonetic": "/ˈjuːtəlaɪz/",
+    "summary": "把手头现有的资源或工具发挥最大价值，变废为宝地使用。",
+    "unit": 9
+  },
+  {
+    "id": 407,
+    "word": "utility",
+    "phonetic": "/juːˈtɪlati/",
+    "summary": "日常生活离不开的水电气公用事业，或者物品派上用场的好用程度。",
+    "unit": 9
+  },
+  {
+    "id": 408,
+    "word": "recruit",
+    "phonetic": "/rɪˈkruːt/",
+    "summary": "像军队拉新兵入伍或公司到处招兵买马一样，吸纳新鲜血液。",
+    "unit": 9
+  },
+  {
+    "id": 409,
+    "word": "wage",
+    "phonetic": "/weɪdʒ/",
+    "summary": "按小时或按周结算的体力活儿薪水，通常是蓝领工人的工钱。",
+    "unit": 9
+  },
+  {
+    "id": 410,
+    "word": "salary",
+    "phonetic": "/ˈsæləri/",
+    "summary": "坐办公室的白领们每个月准时打到卡里的固定薪水。",
+    "unit": 9
+  },
+  {
+    "id": 411,
+    "word": "pay",
+    "phonetic": "/peɪ/",
+    "summary": "掏钱给别人，无论是买单、付工资还是付出代价，核心都是“给回报”。",
+    "unit": 9
+  },
+  {
+    "id": 412,
+    "word": "payment",
+    "phonetic": "/ˈpeɪmənt/",
+    "summary": "一手交钱一手交货的最终付账行为或金钱数额。",
+    "unit": 9
+  },
+  {
+    "id": 413,
+    "word": "earn",
+    "phonetic": "/ɜːrn/",
+    "summary": "凭真本事流汗流泪换回来的金钱或尊重。",
+    "unit": 9
+  },
+  {
+    "id": 414,
+    "word": "apply",
+    "phonetic": "/əˈplaɪ/",
+    "summary": "像膏药一样贴上去，或者正式向某个地方递交申请。",
+    "unit": 9
+  },
+  {
+    "id": 415,
+    "word": "applicant",
+    "phonetic": "/ˈæplɪkənt/",
+    "summary": "手里揣着简历排队等面试的求职者本人。",
+    "unit": 9
+  },
+  {
+    "id": 416,
+    "word": "application",
+    "phonetic": "/ˌæplɪˈkeɪʃn/",
+    "summary": "那张填满个人信息的表格，或者手机里的手机软件（App）。",
+    "unit": 9
+  },
+  {
+    "id": 417,
+    "word": "supply",
+    "phonetic": "/səˈplaɪ/",
+    "summary": "仓库里源源不断拉货过来、管够的物资补给。",
+    "unit": 9
+  },
+  {
+    "id": 418,
+    "word": "supplement",
+    "phonetic": "/ˈsʌplɪmənt/",
+    "summary": "觉得不够完美而额外塞进去的补剂、附件或增补。",
+    "unit": 9
+  },
+  {
+    "id": 419,
+    "word": "provide",
+    "phonetic": "/prəˈvaɪd/",
+    "summary": "贴心地把别人需要的东西提前准备好并送到手边。",
+    "unit": 9
+  },
+  {
+    "id": 420,
+    "word": "provision",
+    "phonetic": "/prəˈvɪʒn/",
+    "summary": "合同里的附加条款，或者长途跋涉前准备的一大箱干粮。",
+    "unit": 9
+  },
+  {
+    "id": 421,
+    "word": "provided",
+    "phonetic": "/prəˈvaɪdɪd/",
+    "summary": "语气郑重的“只要……就……”（相当于if的升级版）。",
+    "unit": 9
+  },
+  {
+    "id": 422,
+    "word": "firm",
+    "phonetic": "/fɜːrm/",
+    "summary": "像钉在地里一样，稳稳当当不松动",
+    "unit": 9
+  },
+  {
+    "id": 423,
+    "word": "firmly",
+    "phonetic": "/ˈfɜːrmli/",
+    "summary": "恶狠狠地、死死地、不容商量地做某事",
+    "unit": 9
+  },
+  {
+    "id": 424,
+    "word": "confirm",
+    "phonetic": "/kənˈfɜːrm/",
+    "summary": "给模糊的消息盖个戳，拍板说“这事儿准了”",
+    "unit": 9
+  },
+  {
+    "id": 425,
+    "word": "tight",
+    "phonetic": "/taɪt/",
+    "summary": "勒得慌、卡得死，连空气都挤不进去的紧绷",
+    "unit": 9
+  },
+  {
+    "id": 426,
+    "word": "loose",
+    "phonetic": "/luːs/",
+    "summary": "松松垮垮、晃晃悠悠，随时快要掉下来的状态",
+    "unit": 9
+  },
+  {
+    "id": 427,
+    "word": "loosen",
+    "phonetic": "/ˈluːsən/",
+    "summary": "把原本死死卡住或绑紧的东西卸点劲、弄松",
+    "unit": 9
+  },
+  {
+    "id": 428,
+    "word": "loosely",
+    "phonetic": "/ˈluːsli/",
+    "summary": "松垮垮地、草率地、大致沾点边地",
+    "unit": 9
+  },
+  {
+    "id": 429,
+    "word": "undo",
+    "phonetic": "/ʌnˈduː/",
+    "summary": "时光倒流，撤销刚才干的蠢事或解开扣子",
+    "unit": 9
+  },
+  {
+    "id": 430,
+    "word": "screw",
+    "phonetic": "/skruː/",
+    "summary": "带螺纹的小铁钉，或把事情彻底搞砸的无奈",
+    "unit": 9
+  },
+  {
+    "id": 431,
+    "word": "manage",
+    "phonetic": "/ˈmænɪdʒ/",
+    "summary": "连哄带骗带干，总算把烂摊子应付下来了",
+    "unit": 9
+  },
+  {
+    "id": 432,
+    "word": "management",
+    "phonetic": "/ˈmænɪdʒmənt/",
+    "summary": "像拿捏一头倔驴一样掌控局面和安排事务",
+    "unit": 9
+  },
+  {
+    "id": 433,
+    "word": "manager",
+    "phonetic": "/ˈmænɪdʒə(r)/",
+    "summary": "那个天天替老板背锅、帮下属擦屁股的头儿",
+    "unit": 9
+  },
+  {
+    "id": 434,
+    "word": "operate",
+    "phonetic": "/ˈɒpəreɪt/",
+    "summary": "转动机器或者在手术台上拿刀开整",
+    "unit": 9
+  },
+  {
+    "id": 435,
+    "word": "operator",
+    "phonetic": "/ˈɒpəreɪtə(r)/",
+    "summary": "躲在机器后面或总机那头按按钮的人",
+    "unit": 9
+  },
+  {
+    "id": 436,
+    "word": "operation",
+    "phonetic": "/ˌɒpəˈreɪʃn/",
+    "summary": "一整套高难度的大动作、大手术或大计划",
+    "unit": 9
+  },
+  {
+    "id": 437,
+    "word": "operational",
+    "phonetic": "/ˌɒpəˈreɪʃənl/",
+    "summary": "一切就绪、随时可以开干的状态",
+    "unit": 9
+  },
+  {
+    "id": 438,
+    "word": "surgery",
+    "phonetic": "/ˈsɜːdʒəri/",
+    "summary": "医生拿着手术刀在人体上做精细的缝合切除",
+    "unit": 9
+  },
+  {
+    "id": 439,
+    "word": "surgeon",
+    "phonetic": "/ˈsɜːdʒən/",
+    "summary": "那个走起路来双手高举、眼神凌厉的外科圣手",
+    "unit": 9
+  },
+  {
+    "id": 440,
+    "word": "dentist",
+    "phonetic": "/ˈdentɪst/",
+    "summary": "让你一躺上牙椅就吓得直哆嗦的挖牙匠",
+    "unit": 9
+  },
+  {
+    "id": 441,
+    "word": "identical",
+    "phonetic": "/aɪˈdentɪkl/",
+    "summary": "从里到外、连裤衩都一模一样的双胞胎即视感",
+    "unit": 9
+  },
+  {
+    "id": 442,
+    "word": "cooperate",
+    "phonetic": "/koʊˈɑːpəreɪt/",
+    "summary": "大家凑在一起干活，为了同一个目标齐心协力。",
+    "unit": 9
+  },
+  {
+    "id": 443,
+    "word": "cooperation",
+    "phonetic": "/koʊˌɑːpəˈreɪʃn/",
+    "summary": "众人劲往一处使的状态，也就是我们常说的“合作”和“配合”。",
+    "unit": 9
+  },
+  {
+    "id": 444,
+    "word": "corporate",
+    "phonetic": "/ˈkɔːrpərət/",
+    "summary": "带着浓厚大公司、职场西装革履和商业利益的干练气场。",
+    "unit": 9
+  },
+  {
+    "id": 445,
+    "word": "corporation",
+    "phonetic": "/ˌkɔːrpəˈreɪʃn/",
+    "summary": "那种资金雄厚、层级复杂的大型跨国公司或财阀集团。",
+    "unit": 9
+  },
+  {
+    "id": 446,
+    "word": "incorporate",
+    "phonetic": "/ɪnˈkɔːrpəreɪt/",
+    "summary": "把各种零散好东西揉进一个大整体里，融会贯通。",
+    "unit": 9
+  },
+  {
+    "id": 447,
+    "word": "compete",
+    "phonetic": "/kəmˈpiːt/",
+    "summary": "红着眼睛争第一，为了有限的资源和名额展开厮杀。",
+    "unit": 9
+  },
+  {
+    "id": 448,
+    "word": "competitor",
+    "phonetic": "/kəmˈpetɪtər/",
+    "summary": "在市场或赛场上跟你抢饭碗、死磕到底的竞争对手。",
+    "unit": 9
+  },
+  {
+    "id": 449,
+    "word": "competitive",
+    "phonetic": "/kəmˈpetətɪv/",
+    "summary": "很有狼性、不服输，或者价格各方面在市场上很能打。",
+    "unit": 9
+  },
+  {
+    "id": 450,
+    "word": "competition",
+    "phonetic": "/ˌkɑːmpəˈtɪʃn/",
+    "summary": "真刀真枪的比赛、大比拼，或者大环境里的行业竞争。",
+    "unit": 9
+  },
+  {
+    "id": 451,
+    "word": "competent",
+    "phonetic": "/ˈkɑːmpɪtənt/",
+    "summary": "能胜任、有两把刷子、做事靠谱不掉链子。",
+    "unit": 10
+  },
+  {
+    "id": 452,
+    "word": "complete",
+    "phonetic": "/kəmˈpliːt/",
+    "summary": "把缺失的最后一块拼图补齐，让整体圆满无憾",
+    "unit": 10
+  },
+  {
+    "id": 453,
+    "word": "completely",
+    "phonetic": "/kəmˈpliːtli/",
+    "summary": "毫无保留地、百分之百地彻底翻转或发生",
+    "unit": 10
+  },
+  {
+    "id": 454,
+    "word": "rival",
+    "phonetic": "/ˈraɪvl/",
+    "summary": "狭路相逢的死对手，既恨之入骨又惺惺相惜",
+    "unit": 10
+  },
+  {
+    "id": 455,
+    "word": "ready",
+    "phonetic": "/ˈredi/",
+    "summary": "万事俱备只欠东风，随时可以开干的状态",
+    "unit": 10
+  },
+  {
+    "id": 456,
+    "word": "readily",
+    "phonetic": "/ˈredɪli/",
+    "summary": "不带一丝犹豫、痛快又爽快地答应或发生",
+    "unit": 10
+  },
+  {
+    "id": 457,
+    "word": "versus",
+    "phonetic": "/ˈvɜːsəs/",
+    "summary": "两军对垒的对决线，中间划一条楚河汉界",
+    "unit": 10
+  },
+  {
+    "id": 458,
+    "word": "compare",
+    "phonetic": "/kəmˈpeə(r)/",
+    "summary": "把两个东西放在天平两端，看看谁轻谁重、谁优谁劣",
+    "unit": 10
+  },
+  {
+    "id": 459,
+    "word": "comparable",
+    "phonetic": "/ˈkɒmprəbl/",
+    "summary": "水平差不多的量级，放在一起比才有意义",
+    "unit": 10
+  },
+  {
+    "id": 460,
+    "word": "comparative",
+    "phonetic": "/kəmˈpærətɪv/",
+    "summary": "不是绝对的好坏，而是靠“对比出来的”相对感觉",
+    "unit": 10
+  },
+  {
+    "id": 461,
+    "word": "comparison",
+    "phonetic": "/kəmˈpærɪsn/",
+    "summary": "把事物摆上台面比一比的那个动作或结果",
+    "unit": 10
+  },
+  {
+    "id": 462,
+    "word": "despair",
+    "phonetic": "/dɪˈspeə(r)/",
+    "summary": "天塌下来的彻底绝望，手里最后一根救命稻草也断了",
+    "unit": 10
+  },
+  {
+    "id": 463,
+    "word": "appear",
+    "phonetic": "/əˈpɪə(r)/",
+    "summary": "本来看不见，突然一下子冒出来了或者露面了",
+    "unit": 10
+  },
+  {
+    "id": 464,
+    "word": "appearance",
+    "phonetic": "/əˈpɪərəns/",
+    "summary": "露出来的外表长相，或者大咖公开出场亮相",
+    "unit": 10
+  },
+  {
+    "id": 465,
+    "word": "disappear",
+    "phonetic": "/ˌdɪsəˈpɪə(r)/",
+    "summary": "刚才还在眼前，一眨眼就彻底没影了",
+    "unit": 10
+  },
+  {
+    "id": 466,
+    "word": "vanish",
+    "phonetic": "/ˈvænɪʃ/",
+    "summary": "像变魔术一样瞬间蒸发，连渣都不剩",
+    "unit": 10
+  },
+  {
+    "id": 467,
+    "word": "missing",
+    "phonetic": "/ˈmɪsɪŋ/",
+    "summary": "该在的位子空了，人或者物件找不到了",
+    "unit": 10
+  },
+  {
+    "id": 468,
+    "word": "miss",
+    "phonetic": "/mɪs/",
+    "summary": "差一点就抓住了却错过了，或者因为分离而心里空落落的想念",
+    "unit": 10
+  },
+  {
+    "id": 469,
+    "word": "amaze",
+    "phonetic": "/əˈmeɪz/",
+    "summary": "让人惊掉下巴，完全超出想象的神奇震撼",
+    "unit": 10
+  },
+  {
+    "id": 470,
+    "word": "amazing",
+    "phonetic": "/əˈmeɪzɪŋ/",
+    "summary": "棒到让人疯狂点赞，好得无可挑剔的惊艳",
+    "unit": 10
+  },
+  {
+    "id": 471,
+    "word": "astonish",
+    "phonetic": "/əˈstɒnɪʃ/",
+    "summary": "狠狠地吓一大跳，被突如其来的事实震得说不出话",
+    "unit": 10
+  },
+  {
+    "id": 472,
+    "word": "stone",
+    "phonetic": "/stoʊn/",
+    "summary": "自然界中独立存在、表面光滑的小圆石头。",
+    "unit": 10
+  },
+  {
+    "id": 473,
+    "word": "rock",
+    "phonetic": "/rɑːk/",
+    "summary": "庞大粗糙的大山岩或摇晃摆动的动作。",
+    "unit": 10
+  },
+  {
+    "id": 474,
+    "word": "amuse",
+    "phonetic": "/əˈmjuːz/",
+    "summary": "让人觉得好笑、开心或被逗乐。",
+    "unit": 10
+  },
+  {
+    "id": 475,
+    "word": "amusement",
+    "phonetic": "/əˈmjuːzmənt/",
+    "summary": "娱乐活动、消遣或者是好笑的心情。",
+    "unit": 10
+  },
+  {
+    "id": 476,
+    "word": "library",
+    "phonetic": "/ˈlaɪbrəri/",
+    "summary": "藏书丰富、安静严肃的图书馆。",
+    "unit": 10
+  },
+  {
+    "id": 477,
+    "word": "emerge",
+    "phonetic": "/ɪˈmɜːrdʒ/",
+    "summary": "从黑暗或遮挡物中慢慢浮现、露面。",
+    "unit": 10
+  },
+  {
+    "id": 478,
+    "word": "emergency",
+    "phonetic": "/ɪˈmɜːrdʒənsi/",
+    "summary": "意料之外、十万火急的紧急情况。",
+    "unit": 10
+  },
+  {
+    "id": 479,
+    "word": "surface",
+    "phonetic": "/ˈsɜːrfɪs/",
+    "summary": "物体的最外表、表面或水面。",
+    "unit": 10
+  },
+  {
+    "id": 480,
+    "word": "float",
+    "phonetic": "/floʊt/",
+    "summary": "轻飘飘地浮在水面或空中不沉下去。",
+    "unit": 10
+  },
+  {
+    "id": 481,
+    "word": "survey",
+    "phonetic": "/ˈsɜːrveɪ/",
+    "summary": "从高处俯瞰全貌，或者做问卷调查统计民意。",
+    "unit": 10
+  },
+  {
+    "id": 482,
+    "word": "convey",
+    "phonetic": "/kənˈveɪ/",
+    "summary": "把心里的想法、货物或信息稳稳当当运送到对方那里",
+    "unit": 10
+  },
+  {
+    "id": 483,
+    "word": "research",
+    "phonetic": "/rɪˈsɜːrtʃ/",
+    "summary": "为了挖出真相而一遍又一遍地深入钻研和调查",
+    "unit": 10
+  },
+  {
+    "id": 484,
+    "word": "trade",
+    "phonetic": "/treɪd/",
+    "summary": "你拿我有用的东西换你手里的宝贝，互通有无",
+    "unit": 10
+  },
+  {
+    "id": 485,
+    "word": "bid",
+    "phonetic": "/bɪd/",
+    "summary": "在拍卖会或竞标时大喊一声“我出这个价！”",
+    "unit": 10
+  },
+  {
+    "id": 486,
+    "word": "commerce",
+    "phonetic": "/ˈkɑːmɜːrs/",
+    "summary": "全社会范围内大规模的买卖和商品流通网络",
+    "unit": 10
+  },
+  {
+    "id": 487,
+    "word": "commercial",
+    "phonetic": "/kəˈmɜːrʃl/",
+    "summary": "一切向钱看、为了做生意赚钱而存在的商业运作",
+    "unit": 10
+  },
+  {
+    "id": 488,
+    "word": "commercialize",
+    "phonetic": "/kəˈmɜːrʃəlaɪz/",
+    "summary": "把实验室里的好点子包装好推向市场，变成赚钱的商品",
+    "unit": 10
+  },
+  {
+    "id": 489,
+    "word": "business",
+    "phonetic": "/ˈbɪznəs/",
+    "summary": "忙忙碌碌的正经买卖、公司或者你该管的闲事",
+    "unit": 10
+  },
+  {
+    "id": 490,
+    "word": "sale",
+    "phonetic": "/seɪl/",
+    "summary": "商品贴上打折红标签，或者成功卖出东西那一瞬间的爽快",
+    "unit": 10
+  },
+  {
+    "id": 491,
+    "word": "merchant",
+    "phonetic": "/ˈmɜːrtʃənt/",
+    "summary": "走南闯北倒买倒卖、精打细算的古代或现代商人",
+    "unit": 10
+  },
+  {
+    "id": 492,
+    "word": "invest",
+    "phonetic": "/ɪnˈvest/",
+    "summary": "把钱或时间投进未来，期望以后能连本带利收回来。",
+    "unit": 10
+  },
+  {
+    "id": 493,
+    "word": "investment",
+    "phonetic": "/ɪnˈvestmənt/",
+    "summary": "为了未来回报而付出的大笔金钱、时间和资源。",
+    "unit": 10
+  },
+  {
+    "id": 494,
+    "word": "investigate",
+    "phonetic": "/ɪnˈvestɪɡeɪt/",
+    "summary": "带着疑问去现场扒开真相，像侦探一样彻底查个底朝天。",
+    "unit": 10
+  },
+  {
+    "id": 495,
+    "word": "investigation",
+    "phonetic": "/ɪnˌvestɪˈɡeɪʃn/",
+    "summary": "一场官方且全面的破案或深入查证的过程。",
+    "unit": 10
+  },
+  {
+    "id": 496,
+    "word": "statistic",
+    "phonetic": "/stəˈtɪstɪk/",
+    "summary": "把一堆乱七八糟的现实数字归纳成冷冰冰但有说服力的指标。",
+    "unit": 10
+  },
+  {
+    "id": 497,
+    "word": "statistical",
+    "phonetic": "/stəˈtɪstɪkl/",
+    "summary": "完全靠数据和概率说话的，讲究科学严谨而不是凭感觉。",
+    "unit": 10
+  },
+  {
+    "id": 498,
+    "word": "data",
+    "phonetic": "/ˈdeɪtə/",
+    "summary": "客观存在的事实与数字，是所有AI和商业决策的底层燃料。",
+    "unit": 10
+  },
+  {
+    "id": 499,
+    "word": "datum",
+    "phonetic": "/ˈdeɪtəm/",
+    "summary": "单条的、孤立的数据点（data 的单数形式，极少在口语单用）。",
+    "unit": 10
+  },
+  {
+    "id": 500,
+    "word": "database",
+    "phonetic": "/ˈdeɪtəbeɪs/",
+    "summary": "把海量信息分门别类安全锁好的超级数字大仓库。",
+    "unit": 10
+  },
+  {
+    "id": 501,
+    "word": "accommodate",
+    "phonetic": "/əˈkɑːmədeɪt/",
+    "summary": "张开双臂腾出地方，既能装下客人过夜，也能灵活迁就别人的需求。",
+    "unit": 11
+  },
+  {
     "id": 1195,
     "word": "margin",
     "phonetic": "/ˈmɑːrdʒɪn/",

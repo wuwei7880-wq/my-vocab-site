@@ -1,0 +1,44 @@
+[
+  {
+    "id": 501,
+    "word": "accommodate",
+    "phonetic": "/əˈkɑːmədeɪt/",
+    "unit": 11,
+    "core_vibe": {
+      "summary": "张开双臂腾出地方，既能装下客人过夜，也能灵活迁就别人的需求。",
+      "imagery": "家里突然来了亲戚，你赶忙把沙发腾空、铺好被子，笑着说：“快请坐，我这儿绝对能住得下你们一家。”"
+    },
+    "usages": [
+      {
+        "chunk": "accommodate guests",
+        "sentence": "The new hotel can comfortably accommodate up to 500 guests.",
+        "translation": "这家新酒店最多可以舒适地容纳500位客人。",
+        "role": "服务行业"
+      },
+      {
+        "chunk": "accommodate changes",
+        "sentence": "We need to adjust our schedule to accommodate the new changes.",
+        "translation": "我们需要调整日程以顺应这些新变化。",
+        "role": "职场应变"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "accumulate",
+        "tip": "accommodate 有两个双写字母 c 和 m；accumulate 是积累，别把两者的拼写记串了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "accommodate",
+        "scenario": "既指空间上“容纳”，也指心理或安排上“通融、配合”。"
+      },
+      {
+        "word": "lodge",
+        "scenario": "主要强调提供临时住宿或借宿地方。"
+      }
+    ],
+    "memory_hook": "拼写魔鬼：双c、双m、带两个o。记住是“给别人腾（ac-）空间（commo-）办（date）事”。",
+    "pos": "v."
+  }
+]
