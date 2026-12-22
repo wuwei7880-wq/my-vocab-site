@@ -2107,6 +2107,706 @@
     "unit": 7
   },
   {
+    "id": 302,
+    "word": "wake",
+    "phonetic": "/weɪk/",
+    "summary": "从深沉的睡眠中睁开眼，意识重新上线。",
+    "unit": 7
+  },
+  {
+    "id": 303,
+    "word": "waken",
+    "phonetic": "/ˈweɪkən/",
+    "summary": "让某人或某种感觉从沉睡中苏醒过来。",
+    "unit": 7
+  },
+  {
+    "id": 304,
+    "word": "awake",
+    "phonetic": "/əˈweɪk/",
+    "summary": "处于清醒状态的，眼睛睁开、脑子在线的。",
+    "unit": 7
+  },
+  {
+    "id": 305,
+    "word": "rouse",
+    "phonetic": "/raʊz/",
+    "summary": "把沉睡或懒散的人硬生生拽起来，激起斗志或情绪。",
+    "unit": 7
+  },
+  {
+    "id": 306,
+    "word": "shortcoming",
+    "phonetic": "/ˈʃɔːrtkʌmɪŋ/",
+    "summary": "做事或做人差了一截的缺点、短板。",
+    "unit": 7
+  },
+  {
+    "id": 307,
+    "word": "whisper",
+    "phonetic": "/ˈwɪspər/",
+    "summary": "把嘴凑到别人耳边，气音阵阵的悄悄话。",
+    "unit": 7
+  },
+  {
+    "id": 308,
+    "word": "aloud",
+    "phonetic": "/əˈlaʊd/",
+    "summary": "为了让人听见而发出了声音的，大声地。",
+    "unit": 7
+  },
+  {
+    "id": 309,
+    "word": "loud",
+    "phonetic": "/laʊd/",
+    "summary": "声音分贝爆表，或者颜色花哨得刺眼。",
+    "unit": 7
+  },
+  {
+    "id": 310,
+    "word": "envy",
+    "phonetic": "/ˈenvi/",
+    "summary": "看着别人过得比自己好，心里酸溜溜的嫉妒。",
+    "unit": 7
+  },
+  {
+    "id": 311,
+    "word": "envious",
+    "phonetic": "/ˈenviəs/",
+    "summary": "满眼放光、心里发酸、对别人的好东西垂涎欲滴的。",
+    "unit": 7
+  },
+  {
+    "id": 312,
+    "word": "jealous",
+    "phonetic": "/ˈdʒeləs/",
+    "summary": "看着别人好心里酸溜溜的，生怕好东西被抢走。",
+    "unit": 7
+  },
+  {
+    "id": 313,
+    "word": "grateful",
+    "phonetic": "/ˈɡreɪtfl/",
+    "summary": "心里满满的谢意，觉得受之有恩很温暖。",
+    "unit": 7
+  },
+  {
+    "id": 314,
+    "word": "gratitude",
+    "phonetic": "/ˈɡrætɪtuːd/",
+    "summary": "心存感激的那股温热情绪和态度的名词化。",
+    "unit": 7
+  },
+  {
+    "id": 315,
+    "word": "grave",
+    "phonetic": "/ɡreɪv/",
+    "summary": "既是埋人的坟墓，又指事情严重得让人笑不出来。",
+    "unit": 7
+  },
+  {
+    "id": 316,
+    "word": "gravity",
+    "phonetic": "/ˈɡrævəti/",
+    "summary": "牢牢把物体往下拉的万有引力，或事情重大的压迫感。",
+    "unit": 7
+  },
+  {
+    "id": 317,
+    "word": "severe",
+    "phonetic": "/sɪˈvɪər/",
+    "summary": "下手狠、条件苛刻、情况严重到让人难受。",
+    "unit": 7
+  },
+  {
+    "id": 318,
+    "word": "serious",
+    "phonetic": "/ˈsɪəriəs/",
+    "summary": "不苟言笑、认认真真，或者事情挺让人头疼的。",
+    "unit": 7
+  },
+  {
+    "id": 319,
+    "word": "series",
+    "phonetic": "/ˈsɪəriːz/",
+    "summary": "一个接一个、成串连麦出现的相同或相关事物。",
+    "unit": 7
+  },
+  {
+    "id": 320,
+    "word": "chain",
+    "phonetic": "/tʃeɪn/",
+    "summary": "环环相扣的铁链，或连锁开遍全国的商业大牌。",
+    "unit": 7
+  },
+  {
+    "id": 321,
+    "word": "grant",
+    "phonetic": "/ɡrɑːnt/",
+    "summary": "大手一挥，爽快地批准、给钱或满足你的请求。",
+    "unit": 7
+  },
+  {
+    "id": 322,
+    "word": "greet",
+    "phonetic": "/ɡriːt/",
+    "summary": "迎上去打招呼，用言语或行动表达初次相见或重逢的欢迎。",
+    "unit": 7
+  },
+  {
+    "id": 323,
+    "word": "greeting",
+    "phonetic": "/ˈɡriːtɪŋ/",
+    "summary": "打招呼时说的话或做出的动作，即问候语、致意。",
+    "unit": 7
+  },
+  {
+    "id": 324,
+    "word": "wave",
+    "phonetic": "/weɪv/",
+    "summary": "手掌像波浪一样在空中挥动，传递告别、打招呼或指挥的信号。",
+    "unit": 7
+  },
+  {
+    "id": 325,
+    "word": "grab",
+    "phonetic": "/ɡræb/",
+    "summary": "猛地伸手一把抓过来，动作迅速、带点急迫或强占意味。",
+    "unit": 7
+  },
+  {
+    "id": 326,
+    "word": "grasp",
+    "phonetic": "/ɡrɑːsp/",
+    "summary": "死死抓牢实体物品，或者脑子开窍、真正深刻理解抽象概念。",
+    "unit": 7
+  },
+  {
+    "id": 327,
+    "word": "grass",
+    "phonetic": "/ɡrɑːs/",
+    "summary": "地面上长出的一片片绿色小草，构成了大自然的绿毯。",
+    "unit": 7
+  },
+  {
+    "id": 328,
+    "word": "lawn",
+    "phonetic": "/lɔːn/",
+    "summary": "人工打理得整整齐齐、平整美观的草坪。",
+    "unit": 7
+  },
+  {
+    "id": 329,
+    "word": "seize",
+    "phonetic": "/siːz/",
+    "summary": "看准时机一把夺过，或者强力控制、强行占领。",
+    "unit": 7
+  },
+  {
+    "id": 330,
+    "word": "program",
+    "phonetic": "/ˈprəʊɡræm/",
+    "summary": "提前安排好的计划流程，或者写给电脑执行的代码程序。",
+    "unit": 7
+  },
+  {
+    "id": 331,
+    "word": "schedule",
+    "phonetic": "/ˈʃeduːl/",
+    "summary": "列满具体时间和事项的时间表、日程安排。",
+    "unit": 7
+  },
+  {
+    "id": 332,
+    "word": "routine",
+    "phonetic": "/ruːˈtiːn/",
+    "summary": "像机械齿轮一样周而复始的日常套路和固定程序",
+    "unit": 7
+  },
+  {
+    "id": 333,
+    "word": "scheme",
+    "phonetic": "/skiːm/",
+    "summary": "在脑子里精心盘算、偷偷策划的阴谋或宏大计划",
+    "unit": 7
+  },
+  {
+    "id": 334,
+    "word": "task",
+    "phonetic": "/tɑːsk/",
+    "summary": "上面派下来必须得啃完的硬骨头任务和苦差事",
+    "unit": 7
+  },
+  {
+    "id": 335,
+    "word": "reply",
+    "phonetic": "/rɪˈplaɪ/",
+    "summary": "针对别人的话做出言语上的回音和答复",
+    "unit": 7
+  },
+  {
+    "id": 336,
+    "word": "respond",
+    "phonetic": "/rɪˈspɒnd/",
+    "summary": "受到刺激或呼唤后的条件反射式行动或回应",
+    "unit": 7
+  },
+  {
+    "id": 337,
+    "word": "response",
+    "phonetic": "/rɪˈspɒns/",
+    "summary": "respond 的名词形态，抛出去的球落地的回音",
+    "unit": 7
+  },
+  {
+    "id": 338,
+    "word": "responsible",
+    "phonetic": "/rɪˈspɒnsəbl/",
+    "summary": "把责任稳稳扛在肩上、靠谱且敢于担当的性格",
+    "unit": 7
+  },
+  {
+    "id": 339,
+    "word": "responsibility",
+    "phonetic": "/rɪˌspɒnsəˈbɪləti/",
+    "summary": "沉甸甸压在肩膀上、甩都甩不掉的职责和义务",
+    "unit": 7
+  },
+  {
+    "id": 340,
+    "word": "liable",
+    "phonetic": "/ˈlaɪəbl/",
+    "summary": "法律上赖不掉的赔偿责任，或者极其容易发生的糟糕倾向",
+    "unit": 7
+  },
+  {
+    "id": 341,
+    "word": "oblige",
+    "phonetic": "/əˈblaɪdʒ/",
+    "summary": "被法律、规矩或人情世故五花大绑，不得不去做的无奈感",
+    "unit": 7
+  },
+  {
+    "id": 342,
+    "word": "obligation",
+    "phonetic": "/ˌɒblɪˈɡeɪʃn/",
+    "summary": "被法律、合同或良心五花大绑的绝对义务",
+    "unit": 7
+  },
+  {
+    "id": 343,
+    "word": "duty",
+    "phonetic": "/ˈdjuːti/",
+    "summary": "骨子里认定的本职分内事和天职",
+    "unit": 7
+  },
+  {
+    "id": 344,
+    "word": "correspond",
+    "phonetic": "/ˌkɒrəˈspɒnd/",
+    "summary": "两边严丝合缝地对上号或经常书信传情",
+    "unit": 7
+  },
+  {
+    "id": 345,
+    "word": "corresponding",
+    "phonetic": "/ˌkɒrəˈspɒndɪŋ/",
+    "summary": "买一赠一、按图索骥的那种“相应的”",
+    "unit": 7
+  },
+  {
+    "id": 346,
+    "word": "correspondence",
+    "phonetic": "/ˌkɒrəˈspɒndəns/",
+    "summary": "雪片般的信件往来或两件事物的吻合度",
+    "unit": 7
+  },
+  {
+    "id": 347,
+    "word": "correspondent",
+    "phonetic": "/ˌkɒrəˈspɒndənt/",
+    "summary": "在前线写稿连线总部的战地记者",
+    "unit": 7
+  },
+  {
+    "id": 348,
+    "word": "according",
+    "phonetic": "/əˈkɔːdɪŋ/",
+    "summary": "看风使舵、照章办事的依从状态",
+    "unit": 7
+  },
+  {
+    "id": 349,
+    "word": "according to",
+    "phonetic": "/əˈkɔːdɪŋ tuː/",
+    "summary": "甩锅或搬救兵时的“据...所说”",
+    "unit": 7
+  },
+  {
+    "id": 350,
+    "word": "record",
+    "phonetic": "/ˈrekɔːd (n.) / rɪˈkɔːd (v.)/",
+    "summary": "把声音、影像或辉煌战绩刻在历史里",
+    "unit": 7
+  },
+  {
+    "id": 351,
+    "word": "recorder",
+    "phonetic": "/rɪˈkɔːdər/",
+    "summary": "全天候无死角抓取声音的小黑盒",
+    "unit": 8
+  },
+  {
+    "id": 352,
+    "word": "follow",
+    "phonetic": "/ˈfɒləʊ/",
+    "summary": "像小尾巴一样紧跟在后面，无论是脚步还是规则。",
+    "unit": 8
+  },
+  {
+    "id": 353,
+    "word": "following",
+    "phonetic": "/ˈfɒləʊɪŋ/",
+    "summary": "紧接着发生的事情，就像排队时的下一个。",
+    "unit": 8
+  },
+  {
+    "id": 354,
+    "word": "fellow",
+    "phonetic": "/ˈfɛləʊ/",
+    "summary": "志同道合的哥们儿，圈子里的自己人。",
+    "unit": 8
+  },
+  {
+    "id": 355,
+    "word": "approach",
+    "phonetic": "/əˈprəʊtʃ/",
+    "summary": "慢慢靠近某个目标，或者解决问题的方法论。",
+    "unit": 8
+  },
+  {
+    "id": 356,
+    "word": "access",
+    "phonetic": "/ˈæksɛs/",
+    "summary": "通往资源的通行证，有权进去拿东西的感觉。",
+    "unit": 8
+  },
+  {
+    "id": 357,
+    "word": "accessible",
+    "phonetic": "/əkˈsɛsɪbəl/",
+    "summary": "轻而易举能搞定、进得去、摸得着的好接近。",
+    "unit": 8
+  },
+  {
+    "id": 358,
+    "word": "excess",
+    "phonetic": "/ɪkˈsɛs/",
+    "summary": "超标了，多得溢出来让人有点负担。",
+    "unit": 8
+  },
+  {
+    "id": 359,
+    "word": "excessive",
+    "phonetic": "/ɪkˈsɛsɪv/",
+    "summary": "太夸张了，已经过了合理红线的“过度”。",
+    "unit": 8
+  },
+  {
+    "id": 360,
+    "word": "exceed",
+    "phonetic": "/ɪkˈsiːd/",
+    "summary": "打破记录、超标，把原本的上限远远甩在身后。",
+    "unit": 8
+  },
+  {
+    "id": 361,
+    "word": "ancestor",
+    "phonetic": "/ˈænsɛstə/",
+    "summary": "族谱最顶端的那位老祖宗，生命的源头。",
+    "unit": 8
+  },
+  {
+    "id": 362,
+    "word": "process",
+    "phonetic": "/ˈprɑːses/",
+    "summary": "一步步把原料变成成品的流水线加工过程。",
+    "unit": 8
+  },
+  {
+    "id": 363,
+    "word": "proceed",
+    "phonetic": "/prəˈsiːd/",
+    "summary": "停顿之后继续往前走，办正事。",
+    "unit": 8
+  },
+  {
+    "id": 364,
+    "word": "procedure",
+    "phonetic": "/prəˈsiːdʒər/",
+    "summary": "办事必须遵守的死板规定和套路步骤。",
+    "unit": 8
+  },
+  {
+    "id": 365,
+    "word": "precede",
+    "phonetic": "/prɪˈsiːd/",
+    "summary": "时间或空间上排在前面，当带头大哥。",
+    "unit": 8
+  },
+  {
+    "id": 366,
+    "word": "preceding",
+    "phonetic": "/prɪˈsiːdɪŋ/",
+    "summary": "紧挨着前面那一个，刚才提到的。",
+    "unit": 8
+  },
+  {
+    "id": 367,
+    "word": "procession",
+    "phonetic": "/prəˈseʃn/",
+    "summary": "浩浩荡荡排队游行的队伍。",
+    "unit": 8
+  },
+  {
+    "id": 368,
+    "word": "troop",
+    "phonetic": "/truːp/",
+    "summary": "成群结队的大兵或乌合之众。",
+    "unit": 8
+  },
+  {
+    "id": 369,
+    "word": "force",
+    "phonetic": "/fɔːrs/",
+    "summary": "物理上的推力，或者逼迫别人就范的蛮力。",
+    "unit": 8
+  },
+  {
+    "id": 370,
+    "word": "forceful",
+    "phonetic": "/ˈfɔːrsfl/",
+    "summary": "说话做事极其强势、有说服力的。",
+    "unit": 8
+  },
+  {
+    "id": 371,
+    "word": "reinforce",
+    "phonetic": "/ˌriːɪnˈfɔːrs/",
+    "summary": "给原本薄弱的东西加钢筋，搬救兵加固。",
+    "unit": 8
+  },
+  {
+    "id": 372,
+    "word": "enforce",
+    "phonetic": "/ɪnˈfɔːrs/",
+    "summary": "硬着头皮去执行，不管你愿不愿意都要遵守",
+    "unit": 8
+  },
+  {
+    "id": 373,
+    "word": "enforcement",
+    "phonetic": "/ɪnˈfɔːrsmənt/",
+    "summary": "铁面无私的强制执行和落地监管",
+    "unit": 8
+  },
+  {
+    "id": 374,
+    "word": "workforce",
+    "phonetic": "/ˈwɜːrkfɔːrs/",
+    "summary": "一个公司或国家拉出去能干活的总兵力",
+    "unit": 8
+  },
+  {
+    "id": 375,
+    "word": "work",
+    "phonetic": "/wɜːrk/",
+    "summary": "为了搞定事情而付出脑力和体力的折腾",
+    "unit": 8
+  },
+  {
+    "id": 376,
+    "word": "worker",
+    "phonetic": "/ˈwɜːrkər/",
+    "summary": "穿着工装埋头苦干的基层打工人",
+    "unit": 8
+  },
+  {
+    "id": 377,
+    "word": "clerk",
+    "phonetic": "/klɜːrk/",
+    "summary": "坐在柜台后面盖章、录数据或卖货的办事员",
+    "unit": 8
+  },
+  {
+    "id": 378,
+    "word": "workplace",
+    "phonetic": "/ˈwɜːrkpleɪs/",
+    "summary": "大家坐在一起尔虞我诈、搬砖赚钱的办公室",
+    "unit": 8
+  },
+  {
+    "id": 379,
+    "word": "labor",
+    "phonetic": "/ˈleɪbər/",
+    "summary": "出卖力气、汗流浃背的苦力活",
+    "unit": 8
+  },
+  {
+    "id": 380,
+    "word": "progress",
+    "phonetic": "/ˈprɑːɡrəs/",
+    "summary": "像开着车一直往前开，事情有了实质性进展",
+    "unit": 8
+  },
+  {
+    "id": 381,
+    "word": "progressive",
+    "phonetic": "/prəˈɡresɪv/",
+    "summary": "思想很前卫，不守旧，总想搞创新和改革",
+    "unit": 8
+  },
+  {
+    "id": 382,
+    "word": "aggressive",
+    "phonetic": "/əˈɡresɪv/",
+    "summary": "带着强烈的攻击性与进攻欲望，一心想赢、想压倒对方。",
+    "unit": 8
+  },
+  {
+    "id": 383,
+    "word": "aggression",
+    "phonetic": "/əˈɡreʃn/",
+    "summary": "那种随时准备动手或动口的挑衅、攻击和敌意行为。",
+    "unit": 8
+  },
+  {
+    "id": 384,
+    "word": "advance",
+    "phonetic": "/ədˈvɑːns/",
+    "summary": "像游戏里按前进键一样，时间、技术或金钱往前挪动、升级。",
+    "unit": 8
+  },
+  {
+    "id": 385,
+    "word": "advanced",
+    "phonetic": "/ədˈvɑːnst/",
+    "summary": "走在队伍最前沿的，不是基础款，而是高级、顶配的。",
+    "unit": 8
+  },
+  {
+    "id": 386,
+    "word": "prior",
+    "phonetic": "/ˈpraɪə(r)/",
+    "summary": "时间或顺序上排在更前面的、以前发生过的。",
+    "unit": 8
+  },
+  {
+    "id": 387,
+    "word": "priority",
+    "phonetic": "/praɪˈɒrəti/",
+    "summary": "事情堆成山时，最先要办、最牛、最重要的头等大事。",
+    "unit": 8
+  },
+  {
+    "id": 388,
+    "word": "economy",
+    "phonetic": "/ɪˈkɒnəmi/",
+    "summary": "整个社会怎么赚钱、花钱、做买卖的庞大经济大盘。",
+    "unit": 8
+  },
+  {
+    "id": 389,
+    "word": "economic",
+    "phonetic": "/ˌiːkəˈnɒmɪk/",
+    "summary": "跟钱、商业、GDP这些宏观经济利益紧密挂钩的。",
+    "unit": 8
+  },
+  {
+    "id": 390,
+    "word": "economics",
+    "phonetic": "/ˌiːkəˈnɒmɪks/",
+    "summary": "大学里研究供求关系、通货膨胀和怎么管钱的经济学专业。",
+    "unit": 8
+  },
+  {
+    "id": 391,
+    "word": "economical",
+    "phonetic": "/ˌiːkəˈnɒmɪkl/",
+    "summary": "精打细算、不浪费一分钱，花最少的钱办成事的超高性价比。",
+    "unit": 8
+  },
+  {
+    "id": 392,
+    "word": "develop",
+    "phonetic": "/dɪˈvɛləp/",
+    "summary": "把原本包着的东西慢慢打开，让它成长、变大、变成熟。",
+    "unit": 8
+  },
+  {
+    "id": 393,
+    "word": "development",
+    "phonetic": "/dɪˈvɛləpmənt/",
+    "summary": "事物不断长大、演变、搞出新成果的那个全过程。",
+    "unit": 8
+  },
+  {
+    "id": 394,
+    "word": "company",
+    "phonetic": "/ˈkʌmpəni/",
+    "summary": "大家聚在一起分着吃面包，后来泛指企业或陪伴。",
+    "unit": 8
+  },
+  {
+    "id": 395,
+    "word": "accompany",
+    "phonetic": "/əˈkʌmpəni/",
+    "summary": "黏在别人旁边一起走，做伴或者随之发生。",
+    "unit": 8
+  },
+  {
+    "id": 396,
+    "word": "companion",
+    "phonetic": "/kəmˈpæniən/",
+    "summary": "陪在你身边、一块儿赶路或过日子的人。",
+    "unit": 8
+  },
+  {
+    "id": 397,
+    "word": "manufacture",
+    "phonetic": "/ˌmænjʊˈfæktʃər/",
+    "summary": "用机器大批量地把原材料做成商品。",
+    "unit": 8
+  },
+  {
+    "id": 398,
+    "word": "manufacturer",
+    "phonetic": "/ˌmænjʊˈfæktʃərər/",
+    "summary": "背后默默开工厂、造东西的老板或大企业。",
+    "unit": 8
+  },
+  {
+    "id": 399,
+    "word": "manual",
+    "phonetic": "/ˈmænjuəl/",
+    "summary": "用双手的，或者厚厚一本教你一步步操作的手册。",
+    "unit": 8
+  },
+  {
+    "id": 400,
+    "word": "colleague",
+    "phonetic": "/ˈkɒliːɡ/",
+    "summary": "在同一个地方上班、天天见面的职场战友。",
+    "unit": 8
+  },
+  {
+    "id": 401,
+    "word": "employ",
+    "phonetic": "/ɪmˈplɔɪ/",
+    "summary": "把人请来为你干活发工资，或者把方法拿来用。",
+    "unit": 9
+  },
+  {
     "id": 1195,
     "word": "margin",
     "phonetic": "/ˈmɑːrdʒɪn/",

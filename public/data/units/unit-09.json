@@ -1,0 +1,44 @@
+[
+  {
+    "id": 401,
+    "word": "employ",
+    "phonetic": "/ɪmˈplɔɪ/",
+    "unit": 9,
+    "core_vibe": {
+      "summary": "把人请来为你干活发工资，或者把方法拿来用。",
+      "imagery": "老板坐在办公桌后对你说“录用你了”，你从此每周按时去打卡；或者厨师做菜时“采用”了一种秘制酱料。"
+    },
+    "usages": [
+      {
+        "chunk": "employ staff",
+        "sentence": "The local store employs over fifty people.",
+        "translation": "这家本地商店雇用了五十多名员工。",
+        "role": "雇用员工"
+      },
+      {
+        "chunk": "employ a strategy",
+        "sentence": "We need to employ a new marketing strategy to boost sales.",
+        "translation": "我们需要采用一项新的营销策略来促进销售。",
+        "role": "运用策略"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "employee",
+        "tip": "多了一个ee结尾，employ是老板“雇用（动词）”，employee是被雇用的“员工（名词）”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hire",
+        "scenario": "更口语，指招募、临时或正式雇用某人上岗。"
+      },
+      {
+        "word": "use",
+        "scenario": "最通用的“使用”，用物品、方法时最常用。"
+      }
+    ],
+    "memory_hook": "em（进入）+ ploy（运用、折腾），把人弄进公司里为你所用，就是“雇用”。",
+    "pos": "v."
+  }
+]
