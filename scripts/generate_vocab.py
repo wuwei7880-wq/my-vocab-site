@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 LexiDepth 4,000-word Deep-Memory Vocabulary Generator
-- Uses Gemini 2.5 Flash REST API (zero external dependencies)
+- Uses gemini-3.5-flash-lite API (zero external dependencies)
 - Batches 10 words per request with structured JSON schema output
 - Enforces 6-second interval between API calls to respect free-tier RPM limits
 - Supports --limit (default 100) and resumable caching in scripts/generated_cache.json
@@ -27,7 +27,7 @@ PUBLIC_DATA_DIR = ROOT_DIR / "public" / "data"
 INDEX_PATH = PUBLIC_DATA_DIR / "index.json"
 UNITS_DIR = PUBLIC_DATA_DIR / "units"
 
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite。"
 GEMINI_ENDPOINT = (
     f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL_NAME}:generateContent"
 )
