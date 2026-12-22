@@ -1,0 +1,884 @@
+[
+  {
+    "id": 651,
+    "word": "property",
+    "phonetic": "/ˈprɒpəti/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "写着你名字的私人物品、房产，或者是物质本身自带的属性。",
+      "imagery": "你在买下的一套别墅大门前插上“私人领地，闲人免进”的牌子，这房子就是你的 property；同时，化学课上研究某种金属导电的物理 property（属性）。"
+    },
+    "usages": [
+      {
+        "chunk": "private property",
+        "sentence": "Trespassing is prohibited because this is private property.",
+        "translation": "严禁擅自闯入，因为这是私人财产。",
+        "role": "私人财产"
+      },
+      {
+        "chunk": "intellectual property",
+        "sentence": "The company strictly protects its intellectual property rights.",
+        "translation": "该公司严格保护其知识产权。",
+        "role": "知识产权"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "poverty",
+        "tip": "极易混淆！r在前是property（财产），v在前是poverty（贫穷）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "possession",
+        "scenario": "强调个人拥有的物品或财物。"
+      },
+      {
+        "word": "estate",
+        "scenario": "指规模较大的庄园、房产遗产。"
+      }
+    ],
+    "memory_hook": "谐音“扑热死提” -> 为了争夺房产（property），两家人大打出手。",
+    "pos": "n."
+  },
+  {
+    "id": 652,
+    "word": "proper",
+    "phonetic": "/ˈprɒpə(r)/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "恰如其分的规矩和体面，合乎身份与标准。",
+      "imagery": "想象你在参加一场重要晚宴，西装革履，领带系得一丝不苟，举止完全符合所有社交礼仪，这就是 proper 带给人的规范感。"
+    },
+    "usages": [
+      {
+        "chunk": "in the proper manner",
+        "sentence": "Please handle the documents in the proper manner.",
+        "translation": "请以恰当的方式处理这些文件。",
+        "role": "标准方式"
+      },
+      {
+        "chunk": "the proper time",
+        "sentence": "Wait for the proper time to announce the news.",
+        "translation": "等待合适的时间再公布这个消息。",
+        "role": "恰当时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "property",
+        "tip": "多了 rty，意思是资产或属性，别和形容词 proper 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "proper",
+        "scenario": "强调符合规矩、标准和身份。"
+      },
+      {
+        "word": "right",
+        "scenario": "更日常，指对的、正确的。"
+      }
+    ],
+    "memory_hook": "联想 pro（专业）+ per（每个），每个人都按专业标准做，自然就 proper（合乎规范）了。",
+    "pos": "adj."
+  },
+  {
+    "id": 653,
+    "word": "properly",
+    "phonetic": "/ˈprɒpəli/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "妥妥帖帖地，把事情做到位、没瑕疵。",
+      "imagery": "就像修车师傅不仅把零件装上了，还用抹布擦得锃亮、测试了三遍确保万无一失，这就叫 properly。"
+    },
+    "usages": [
+      {
+        "chunk": "work properly",
+        "sentence": "My laptop is not working properly today.",
+        "translation": "我的笔记本电脑今天运转不正常。",
+        "role": "正常运作"
+      },
+      {
+        "chunk": "understand properly",
+        "sentence": "Make sure you understand the instructions properly.",
+        "translation": "确保你完全弄懂了这些说明。",
+        "role": "充分理解"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "proudly",
+        "tip": "字母 u 和 r 位置容易手残写错，proudly 是骄傲地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "properly",
+        "scenario": "强调符合标准地、完全地把事做好。"
+      },
+      {
+        "word": "correctly",
+        "scenario": "纯粹指对错层面上的正确。"
+      }
+    ],
+    "memory_hook": "proper 加上副词后缀 ly，就是把事情做得妥妥当当、本本分分。",
+    "pos": "adv."
+  },
+  {
+    "id": 654,
+    "word": "appropriate",
+    "phonetic": "/əˈprəʊpriət/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "看菜下饭的妥帖，场合对头，怎么看怎么顺眼。",
+      "imagery": "想象你去爬山却穿了一双闪亮的皮鞋，这就很不 appropriate；换成透气的运动鞋，那就是当下最 appropriate 的选择。"
+    },
+    "usages": [
+      {
+        "chunk": "appropriate for",
+        "sentence": "This movie is not appropriate for young children.",
+        "translation": "这部电影不适合小孩子看。",
+        "role": "适合某场合"
+      },
+      {
+        "chunk": "take appropriate action",
+        "sentence": "We need to take appropriate action immediately.",
+        "translation": "我们需要立即采取适当的行动。",
+        "role": "恰当措施"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "approximate",
+        "tip": "长得极像，但 approximate 是大约的、估算的，别眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "appropriate",
+        "scenario": "强调特指情境下最得体、最合适的。"
+      },
+      {
+        "word": "suitable",
+        "scenario": "泛指适合，适用范围更广。"
+      }
+    ],
+    "memory_hook": "ap（去向）+ propri（私有的/恰当的），把对的东西归到对的地方，就是 appropriate（恰当的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 655,
+    "word": "appropriately",
+    "phonetic": "/əˈprəʊpriətli/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "见什么人说什么话，处理得体、应对得当。",
+      "imagery": "在葬礼上肃穆，在婚礼上欢笑，你把每个场合的反应都拿捏得恰到好处，这就是 appropriately 的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "respond appropriately",
+        "sentence": "He failed to respond appropriately to the criticism.",
+        "translation": "他没有对批评做出得体的回应。",
+        "role": "得体回应"
+      },
+      {
+        "chunk": "dressed appropriately",
+        "sentence": "Guests should be dressed appropriately for the gala.",
+        "translation": "来宾参加晚会应着装得体。",
+        "role": "着装得体"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "approximately",
+        "tip": "由 approximate 衍生出的副词，意思是大约，千万别和 appropriately 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "appropriately",
+        "scenario": "强调根据环境、身份做出得体反应。"
+      },
+      {
+        "word": "accordingly",
+        "scenario": "强调依情况做出对应的调整。"
+      }
+    ],
+    "memory_hook": "appropriate 去 e 加 ly，就是以一种恰如其分、得体的方式去做事。",
+    "pos": "adv."
+  },
+  {
+    "id": 656,
+    "word": "possess",
+    "phonetic": "/pəˈzes/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "把宝贝牢牢抓在手里的占有感，内化为自身的特质。",
+      "imagery": "恶龙盘踞在洞穴中央，爪子死死护住身下的金山银山，这种“这都是我的”掌控感就是 possess。"
+    },
+    "usages": [
+      {
+        "chunk": "possess the ability",
+        "sentence": "Do you possess the ability to lead this team?",
+        "translation": "你具备领导这个团队的能力吗？",
+        "role": "拥有能力"
+      },
+      {
+        "chunk": "possessed by",
+        "sentence": "She seemed possessed by a strange idea.",
+        "translation": "她似乎被一个奇怪的想法给迷住了/控制了。",
+        "role": "被控制"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "process",
+        "tip": "process 是过程、处理，中间是 c，而 possess 里面是双 s。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "possess",
+        "scenario": "书面色彩更强，强调拥有或内在具备某种品质。"
+      },
+      {
+        "word": "have",
+        "scenario": "最口语、最万能的“有”。"
+      }
+    ],
+    "memory_hook": "pos（坐/位置）+ sess（坐），稳稳坐在上面占有它，就是 possess（拥有）。",
+    "pos": "v."
+  },
+  {
+    "id": 657,
+    "word": "possession",
+    "phonetic": "/pəˈzeʃn/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "实打实的私人物品，或者被占有的状态。",
+      "imagery": "你搬家时紧紧抱在怀里的那个小纸箱，里面装的全是你最珍贵的个人私有物品，满满的安全感。"
+    },
+    "usages": [
+      {
+        "chunk": "personal possessions",
+        "sentence": "Please keep your personal possessions with you at all times.",
+        "translation": "请随时保管好你的随身个人物品。",
+        "role": "个人财产"
+      },
+      {
+        "chunk": "in possession of",
+        "sentence": "The police are in possession of new evidence.",
+        "translation": "警方掌握了新的证据。",
+        "role": "持有、拥有"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "profession",
+        "tip": "profession 是职业，不要把 possession 的双 s 看成 f。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "possession",
+        "scenario": "指具体拥有的财物或占有权。"
+      },
+      {
+        "word": "belongings",
+        "scenario": "更偏向日常行李、随身带的东西。"
+      }
+    ],
+    "memory_hook": "possess 的名词形态，结尾把 ss 变成 ssion，代表你真正拥有的东西。",
+    "pos": "n."
+  },
+  {
+    "id": 658,
+    "word": "assess",
+    "phonetic": "/əˈses/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "拿着放大镜上下打量，对价值或情况给出专业估价。",
+      "imagery": "古玩店老板拿着放大镜仔细端详桌上的瓷器，敲敲边缘，最后缓缓吐出一个估价，这就是 assess。"
+    },
+    "usages": [
+      {
+        "chunk": "assess the damage",
+        "sentence": "Insurance adjusters came to assess the damage after the storm.",
+        "translation": "暴风雨过后，保险理赔员来评估损失。",
+        "role": "评估损失"
+      },
+      {
+        "chunk": "assess the situation",
+        "sentence": "We need to pause and assess the situation before acting.",
+        "translation": "我们在行动前需要停下来评估一下局势。",
+        "role": "评估局势"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "access",
+        "tip": "access 是通道、进入，不要和 assess（评估）混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "assess",
+        "scenario": "强调为了评估价值、能力或损失而做出专业判断。"
+      },
+      {
+        "word": "evaluate",
+        "scenario": "更侧重全方位、多标准的综合评价。"
+      }
+    ],
+    "memory_hook": "as（去）+ sess（坐），坐在旁边仔细审视打分，就是在 assess（评估）。",
+    "pos": "v."
+  },
+  {
+    "id": 659,
+    "word": "assessment",
+    "phonetic": "/əˈsesmənt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "一份有理有据的评估报告或最终打分。",
+      "imagery": "老师发下来的期末综合测评表，上面不仅有分数，还有细致的评语和改进建议，这就是 assessment。"
+    },
+    "usages": [
+      {
+        "chunk": "risk assessment",
+        "sentence": "A thorough risk assessment is required before launching the project.",
+        "translation": "在启动项目前需要进行全面的风险评估。",
+        "role": "风险评估"
+      },
+      {
+        "chunk": "make an assessment",
+        "sentence": "It is too early to make a final assessment.",
+        "translation": "现在做出最终评估还为时过早。",
+        "role": "做出评估"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assignment",
+        "tip": "assignment 是作业、任务，别把 assessment 错看成交作业。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "assessment",
+        "scenario": "指评估的过程或结果，常用于教育、风险、资产领域。"
+      },
+      {
+        "word": "evaluation",
+        "scenario": "多用于绩效、方案成效的综合评价。"
+      }
+    ],
+    "memory_hook": "assess 动词加上名词后缀 ment，就变成了评估报告或测评结果。",
+    "pos": "n."
+  },
+  {
+    "id": 660,
+    "word": "benefit",
+    "phonetic": "/ˈbenɪfɪt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "实打实的好处和甜头，对你有用、让你滋润。",
+      "imagery": "吃下刚摘的新鲜水果，不仅解渴，还觉得浑身舒爽、元气满满，这种身体和心灵双重受益的感觉就是 benefit。"
+    },
+    "usages": [
+      {
+        "chunk": "mutual benefit",
+        "sentence": "We are looking for a partnership of mutual benefit.",
+        "translation": "我们在寻找互利共赢的合作关系。",
+        "role": "互利共赢"
+      },
+      {
+        "chunk": "benefit from",
+        "sentence": "Everyone can benefit from regular exercise.",
+        "translation": "每个人都能从规律运动中受益。",
+        "role": "从中受益"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "deficit",
+        "tip": "deficit 是赤字、亏损，词尾和 benefit 像，但意思完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "benefit",
+        "scenario": "最常用的好处、优势、福利统称。"
+      },
+      {
+        "word": "advantage",
+        "scenario": "强调相比于他人的竞争优势。"
+      }
+    ],
+    "memory_hook": "bene（好，前缀）+ fit（合适），对你好的、合适的事物，就是 benefit（好处）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 661,
+    "word": "beneficial",
+    "phonetic": "/ˌbenɪˈfɪʃl/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "有营养的、吃了不亏的，对发展大有裨益。",
+      "imagery": "就像每天清晨喝下一杯温开水，对肠胃和精神都有着实实在在的滋养作用，这就是 beneficial 的功效。"
+    },
+    "usages": [
+      {
+        "chunk": "beneficial to",
+        "sentence": "Fresh vegetables are beneficial to your health.",
+        "translation": "新鲜蔬菜对你的健康有益。",
+        "role": "对……有益"
+      },
+      {
+        "chunk": "beneficial effect",
+        "sentence": "The new policy has a beneficial effect on the economy.",
+        "translation": "这项新政策对经济产生了积极的影响。",
+        "role": "积极影响"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "artificial",
+        "tip": "artificial 是人造的、虚假的，别和 beneficial 的后缀 -cial 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beneficial",
+        "scenario": "正式且广泛地指对健康、结果等有益的。"
+      },
+      {
+        "word": "helpful",
+        "scenario": "更日常、更泛指有帮助的。"
+      }
+    ],
+    "memory_hook": "bene（好）+ ficial（形容词后缀），凡是能带来好结果的，全都是 beneficial（有益的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 662,
+    "word": "profit",
+    "phonetic": "/ˈprɒfɪt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "兜里的真金白银，扣除成本后真正落袋的纯赚。",
+      "imagery": "就像你去夜市摆摊，卖柠檬水收了100块现金，但买柠檬和糖花了60块，最后手里剩下的40块纯利就是它。"
+    },
+    "usages": [
+      {
+        "chunk": "make a profit",
+        "sentence": "Our small business finally managed to make a profit this month.",
+        "translation": "我们的小企业这个月终于设法实现盈利了。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "profit from",
+        "sentence": "Everyone can profit from reading this inspiring book.",
+        "translation": "每个人都能从阅读这本鼓舞人心的书中受益。",
+        "role": "动词用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "prophet",
+        "tip": "字母o变e，意思是“先知、预言家”。别把赚钱的profit当成算命的prophet。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "profit",
+        "scenario": "强调商业或个人的实际资金盈余。"
+      },
+      {
+        "word": "gain",
+        "scenario": "泛指任何形式的收获或增加，不一定指钱。"
+      }
+    ],
+    "memory_hook": "联想pro（专业）+ fit（合适），干得专业又合适，自然能赚大钱（profit）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 663,
+    "word": "profitable",
+    "phonetic": "/ˈprɒfɪtəbl/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "能生钱的、稳赚不赔的，干这事儿准有油水。",
+      "imagery": "就像你发现了一家开在学校门口的炸鸡店，每天排长队，数钱数到手软，这就是一门极其profitable的好生意。"
+    },
+    "usages": [
+      {
+        "chunk": "a profitable business",
+        "sentence": "She turned her hobby into a highly profitable business.",
+        "translation": "她把自己的爱好变成了一桩极其赚钱的生意。",
+        "role": "高频搭配"
+      },
+      {
+        "chunk": "profitable investment",
+        "sentence": "Real estate used to be a very profitable investment here.",
+        "translation": "房地产过去在这里曾是一项非常有利可图的投资。",
+        "role": "场景应用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "probable",
+        "tip": "少了个fit，变成probable（很可能的）。别把赚钱错看成概率。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "profitable",
+        "scenario": "侧重经济上有利可图、能带来利润。"
+      },
+      {
+        "word": "lucrative",
+        "scenario": "更加高级和书面，形容工作或项目“肥差、暴利”。"
+      }
+    ],
+    "memory_hook": "profit（利润）加上 able（能够），字面意思就是“能搞到钱的”，秒懂。",
+    "pos": "adj."
+  },
+  {
+    "id": 664,
+    "word": "pension",
+    "phonetic": "/ˈpenʃn/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "退休后国家或公司按月发给你的生活养老金。",
+      "imagery": "就像你辛辛苦苦干了几十年，终于到了退休年龄，每个月不用上班，卡里却准时打进来一笔养老钱，安度晚年。"
+    },
+    "usages": [
+      {
+        "chunk": "live on a pension",
+        "sentence": "My grandfather is retired and now lives on a small pension.",
+        "translation": "我爷爷退休了，现在靠一笔微薄的养老金生活。",
+        "role": "生活场景"
+      },
+      {
+        "chunk": "pension scheme",
+        "sentence": "The company offers a great pension scheme for full-time staff.",
+        "translation": "这家公司为全职员工提供极佳的养老金计划。",
+        "role": "职场搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "passion",
+        "tip": "形状很像，但passion是“激情”，pension是“养老金”。别把激情当饭吃成退休金。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pension",
+        "scenario": "专指退休后定期领取的养老金。"
+      },
+      {
+        "word": "retirement fund",
+        "scenario": "指个人或集体筹集的退休基金。"
+      }
+    ],
+    "memory_hook": "谐音“盼薪”——退休老人最大的盼头，不就是按时发养老薪水吗？",
+    "pos": "n."
+  },
+  {
+    "id": 665,
+    "word": "subsidy",
+    "phonetic": "/ˈsʌbsɪdi/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "官方给的真金白银补贴，帮你减轻生活或经营压力。",
+      "imagery": "就像你买新能源汽车时，国家直接给你减免了一大笔钱，或者农民种地时政府发农资补贴，这就是在背后托你一把。"
+    },
+    "usages": [
+      {
+        "chunk": "government subsidy",
+        "sentence": "Public transport relies heavily on government subsidy to stay cheap.",
+        "translation": "公共交通严重依赖政府补贴来维持低价。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "receive a subsidy",
+        "sentence": "Local farmers will receive a subsidy for planting organic crops.",
+        "translation": "当地农民种植有机作物将会获得补贴。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "substance",
+        "tip": "词尾是stance而不是sidy，substance意思是“物质”，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "subsidy",
+        "scenario": "侧重政府或机构对特定行业的经济补贴。"
+      },
+      {
+        "word": "allowance",
+        "scenario": "偏向个人或内部津贴，如零花钱、住房津贴。"
+      }
+    ],
+    "memory_hook": "sub（在下面）+ sid（坐），大家坐在下面接住官方送来的福利补贴。",
+    "pos": "n."
+  },
+  {
+    "id": 666,
+    "word": "welfare",
+    "phonetic": "/ˈwelfeə(r)/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "社会发放的福利保障，确保人人都有基本尊严。",
+      "imagery": "就像寒冬里社区给困难家庭发的米面油，或者失业后领到的救济金，让你觉得这座城市背后有人兜底。"
+    },
+    "usages": [
+      {
+        "chunk": "social welfare",
+        "sentence": "A strong social welfare system helps reduce poverty in the country.",
+        "translation": "完善的社会福利制度有助于减少该国的贫困。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "animal welfare",
+        "sentence": "More and more people are paying attention to animal welfare.",
+        "translation": "越来越多的人开始关注动物福利问题。",
+        "role": "拓展用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "farewell",
+        "tip": "把welfare倒过来写就是farewell（告别）。一个是社会福利，一个是挥手再见。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "welfare",
+        "scenario": "指公众的整体福祉、福利和救济系统。"
+      },
+      {
+        "word": "well-being",
+        "scenario": "更强调个人的身心健康和幸福感。"
+      }
+    ],
+    "memory_hook": "wel（好）+ fare（过日子），大家一起把日子过好，这就是社会福利。",
+    "pos": "n."
+  },
+  {
+    "id": 667,
+    "word": "add",
+    "phonetic": "/æd/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "往里扔东西，数字变大或者味道更丰富。",
+      "imagery": "就像你煮一锅汤，觉得不够咸，顺手往里多撒了一勺盐；或者在购物车里多加了一双鞋。"
+    },
+    "usages": [
+      {
+        "chunk": "add to",
+        "sentence": "The bad weather only added to our difficulties.",
+        "translation": "恶劣的天气无异于雪上加霜，增加了我们的困难。",
+        "role": "常用短语"
+      },
+      {
+        "chunk": "add sugar",
+        "sentence": "Would you like to add some sugar to your coffee?",
+        "translation": "你愿意在咖啡里加点糖吗？",
+        "role": "生活场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "address",
+        "tip": "add后面加了ress，意思是“地址”或“演讲”，别把add当成完整单词看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "add",
+        "scenario": "最基础的“添加、增加”。"
+      },
+      {
+        "word": "increase",
+        "scenario": "强调数量或程度的上升，侧重结果。"
+      }
+    ],
+    "memory_hook": "双d就像两只手往篮子里不断塞东西，这就是add（添加）。",
+    "pos": "v."
+  },
+  {
+    "id": 668,
+    "word": "addition",
+    "phonetic": "/əˈdɪʃn/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "加法运算，或者额外添置进来的新东西。",
+      "imagery": "就像你在原有的团队里，又新招进来一个顶尖程序员，这个新人就是团队的一个great addition（绝佳补充）。"
+    },
+    "usages": [
+      {
+        "chunk": "in addition",
+        "sentence": "In addition to English, she speaks fluent French.",
+        "translation": "除了英语，她还会说流利的法语。",
+        "role": "高频短语"
+      },
+      {
+        "chunk": "a welcome addition",
+        "sentence": "The new coffee machine is a welcome addition to our office.",
+        "translation": "这台新咖啡机是我们办公室备受欢迎的新成员/好东西。",
+        "role": "地道表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "edition",
+        "tip": "首字母是e不是a，edition是书籍的“版本”，别跟addition（增加）搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "addition",
+        "scenario": "强调额外添加的部分或数学加法。"
+      },
+      {
+        "word": "supplement",
+        "scenario": "指正式的补充物、增刊或营养补剂。"
+      }
+    ],
+    "memory_hook": "add（动词加）+ ition（名词后缀），合起来就是“增加、加法”的名词形态。",
+    "pos": "n."
+  },
+  {
+    "id": 669,
+    "word": "additional",
+    "phonetic": "/əˈdɪʃənl/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "额外附赠的、除了标配之外还要多出来的。",
+      "imagery": "就像你去住酒店，前台告诉你：‘房间含双早，但如果要加床，需要支付additional fee（额外费用）。’"
+    },
+    "usages": [
+      {
+        "chunk": "additional cost",
+        "sentence": "Delivery is free with no additional cost.",
+        "translation": "包邮送达，不产生任何额外费用。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "additional information",
+        "sentence": "Please check our website for additional information.",
+        "translation": "请查看我们的网站以获取更多信息。",
+        "role": "商务场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "traditional",
+        "tip": "词尾一样，但tradition是传统，additional是额外。一个是老祖宗的，一个是额外加的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "additional",
+        "scenario": "客观描述“附加的、额外的”。"
+      },
+      {
+        "word": "extra",
+        "scenario": "更口语化，常用作额外奖励或多出来的物件。"
+      }
+    ],
+    "memory_hook": "addition（增加）变形容词，专门修饰那些多出来的、额外的东西。",
+    "pos": "adj."
+  },
+  {
+    "id": 670,
+    "word": "leap",
+    "phonetic": "/liːp/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "纵身一跃、跨栏般的大幅度向前腾空跳跃。",
+      "imagery": "就像超级马里奥过水沟时猛地按跳跃键，双脚腾空跨越障碍；或者股价突然暴涨，在图表上画出一道陡峭的上升曲线。"
+    },
+    "usages": [
+      {
+        "chunk": "a leap of faith",
+        "sentence": "Starting my own business felt like a huge leap of faith.",
+        "translation": "自己创业感觉就像是凭着信仰盲目跨出的一大步。",
+        "role": "经典地道短语"
+      },
+      {
+        "chunk": "leap year",
+        "sentence": "February has 29 days in a leap year.",
+        "translation": "闰年的二月有29天。",
+        "role": "常识搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "leave",
+        "tip": "v变成p，leave是“离开”，leap是“跳跃”。千万别把跳走看成离开。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "leap",
+        "scenario": "强调动作幅度大、有爆发力的跨越或跳跃。"
+      },
+      {
+        "word": "jump",
+        "scenario": "最日常、最普通的“跳”。"
+      }
+    ],
+    "memory_hook": "联想leaf（树叶），风一吹，青蛙从一片树叶leap（跳）到另一片树叶上。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 671,
+    "word": "count",
+    "phonetic": "/kaʊnt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "数数、清点，或者“管用、有分量”。",
+      "imagery": "就像你小时候过年数压岁钱，一张一张点清楚；或者在紧急关头，老大发话了‘关键时刻兄弟的话才算数’。"
+    },
+    "usages": [
+      {
+        "chunk": "every second counts",
+        "sentence": "Hurry up! Every second counts in this rescue operation.",
+        "translation": "快点！这次救援行动中每一秒都至关重要。",
+        "role": "经典口语"
+      },
+      {
+        "chunk": "count on",
+        "sentence": "You can always count on me when things get tough.",
+        "translation": "遇到困难时，你永远可以指望我。",
+        "role": "高频短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "country",
+        "tip": "多了一个ry，country是国家，count是数数。国家可不能随便瞎数。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "count",
+        "scenario": "既指点数数量，也指具有价值和重要性（matter）。"
+      },
+      {
+        "word": "calculate",
+        "scenario": "偏向书面和复杂的数学计算。"
+      }
+    ],
+    "memory_hook": "谐音“抗”——遇到困难挺身抗住，因为你的每一分努力都count（算数、管用）！",
+    "pos": "n. / v."
+  }
+]

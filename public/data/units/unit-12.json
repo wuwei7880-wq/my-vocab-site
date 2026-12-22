@@ -896,5 +896,1315 @@
     ],
     "memory_hook": "intense（强烈的）加上名词后缀 -ity，就变成了“强度、烈度”。",
     "pos": "n."
+  },
+  {
+    "id": 572,
+    "word": "intensive",
+    "phonetic": "/ɪnˈtensɪv/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "高强度、高密度，把所有力气浓缩在一小块地方榨干。",
+      "imagery": "就像健身房里的魔鬼训练营，教练在短短一小时内让你做完一整天的动作，密度大到让人喘不过气。"
+    },
+    "usages": [
+      {
+        "chunk": "intensive care",
+        "sentence": "He was admitted to the intensive care unit after the accident.",
+        "translation": "他在事故后被送入了重症监护室。",
+        "role": "医疗高强度"
+      },
+      {
+        "chunk": "intensive course",
+        "sentence": "She took an intensive language course before moving to Paris.",
+        "translation": "她在搬到巴黎之前参加了一个高强度的语言进修班。",
+        "role": "学习高强度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "extensive",
+        "tip": "ex-是向外扩散（广阔的），in-是向内压缩（高强度的），别混了。"
+      },
+      {
+        "word": "intent",
+        "tip": "intent是意图或专心的，少了一个-sive后缀。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "intensive",
+        "scenario": "强调在短时间内高浓度、高压力、高效率的投入。"
+      },
+      {
+        "word": "concentrated",
+        "scenario": "多用于物理或化学上的浓度高，或者注意力极度集中。"
+      }
+    ],
+    "memory_hook": "in（往里）+ tens（拉紧）+ ive，像一根被拉到极致的橡皮筋，充满高强度的紧绷感。",
+    "pos": "adj."
+  },
+  {
+    "id": 573,
+    "word": "intensively",
+    "phonetic": "/ɪnˈtensɪvli/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "像开着涡轮增压一样，集中全部火力死磕一件事。",
+      "imagery": "深夜的办公室里，你一个人开着台灯，疯狂地敲击键盘，四周安静得只有打字声，这就是高强度地推进。"
+    },
+    "usages": [
+      {
+        "chunk": "study intensively",
+        "sentence": "I studied intensively for two weeks before the final exam.",
+        "translation": "期末考试前我高强度地突击学习了两周。",
+        "role": "刻苦复习"
+      },
+      {
+        "chunk": "farmed intensively",
+        "sentence": "The land has been farmed intensively for decades.",
+        "translation": "这片土地几十年来一直被高强度地耕作。",
+        "role": "密集使用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "extensively",
+        "tip": "extensively指范围广、面积大，而intensively指密度高、力度猛。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "intensively",
+        "scenario": "侧重于短时间内火力全开、不间断的高密度行动。"
+      },
+      {
+        "word": "heavily",
+        "scenario": "通常指程度深或分量重，偏宏观描写。"
+      }
+    ],
+    "memory_hook": "由intensive加副词后缀-ly而来，画面感就是加足马力、集中火力地干。",
+    "pos": "adv."
+  },
+  {
+    "id": 574,
+    "word": "intensify",
+    "phonetic": "/ɪnˈtensɪfaɪ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "把音量或火候往上拧，让局势或情绪变得越来越猛烈。",
+      "imagery": "就像转动音响的旋钮，音乐声从背景轻唱瞬间变成震耳欲聋的摇滚乐，气氛彻底被点燃升级。"
+    },
+    "usages": [
+      {
+        "chunk": "intensify the efforts",
+        "sentence": "The police decided to intensify their search for the missing child.",
+        "translation": "警方决定加大对失踪儿童的搜寻力度。",
+        "role": "加大力度"
+      },
+      {
+        "chunk": "tensions intensify",
+        "sentence": "Border tensions began to intensify after the midnight incident.",
+        "translation": "午夜冲突发生后，边境紧张局势开始加剧。",
+        "role": "局势升级"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "identify",
+        "tip": "字母长得很像，但identify是认出、鉴别，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "intensify",
+        "scenario": "多用于冲突、风暴、努力等过程或程度的加剧。"
+      },
+      {
+        "word": "escalate",
+        "scenario": "常特指冲突、矛盾、价格像坐电梯一样直线上升。"
+      }
+    ],
+    "memory_hook": "tension（紧张）加上动词后缀-fy（使……），字面意思就是“让事情变得更紧绷、更激烈”。",
+    "pos": "v."
+  },
+  {
+    "id": 575,
+    "word": "steady",
+    "phonetic": "/ˈstedi/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "不晃、不飘、不慌不忙，稳稳当当向前走。",
+      "imagery": "老船长掌舵时沉稳的双手，任凭风浪再大，船也按照既定路线平稳前行，给人满满的安全感。"
+    },
+    "usages": [
+      {
+        "chunk": "steady growth",
+        "sentence": "The company reported steady growth in sales this quarter.",
+        "translation": "该公司报告本季度销售额实现稳步增长。",
+        "role": "平稳增长"
+      },
+      {
+        "chunk": "steady job",
+        "sentence": "He wants to settle down and find a steady job.",
+        "translation": "他想安定下来，找一份稳定的工作。",
+        "role": "稳定工作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "study",
+        "tip": "字母e和u的区别，别把“稳定”看成了“学习”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "steady",
+        "scenario": "侧重持续向前、有节奏且不摇晃的稳健状态。"
+      },
+      {
+        "word": "stable",
+        "scenario": "侧重结构牢固、不易倒塌或改变的静态稳定。"
+      }
+    ],
+    "memory_hook": "站得稳（stand）的变体，像不倒翁一样，怎么推都稳如泰山。",
+    "pos": "adj."
+  },
+  {
+    "id": 576,
+    "word": "stable",
+    "phonetic": "/ˈsteɪbl/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "地基扎实、雷打不动，怎么折腾都不倒的稳固状态。",
+      "imagery": "深埋在岩基里的摩天大楼地基，经历地震也纹丝不动，或者指农场里关马的坚固“马厩”。"
+    },
+    "usages": [
+      {
+        "chunk": "stable economy",
+        "sentence": "A stable economy attracts more foreign investment.",
+        "translation": "稳定的经济能吸引更多外资。",
+        "role": "经济稳定"
+      },
+      {
+        "chunk": "in stable condition",
+        "sentence": "The patient is now in stable condition after the surgery.",
+        "translation": "术后病人的病情目前已经平稳。",
+        "role": "病情平稳"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "staple",
+        "tip": "中间多了个p，staple是订书钉或主食，跟stable的“稳定”风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stable",
+        "scenario": "强调牢固可靠、不易崩塌的宏观稳定。"
+      },
+      {
+        "word": "secure",
+        "scenario": "强调安全感、没有后顾之忧的稳固。"
+      }
+    ],
+    "memory_hook": "既是形容词“稳定的”，又是名词“马厩”。把马关在坚固的马厩里，马才不会乱跑。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 577,
+    "word": "stabilize",
+    "phonetic": "/ˈsteɪbəlaɪz/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "给摇晃不安的东西踩一脚刹车，让它重新安稳下来。",
+      "imagery": "飞机遇上强烈气流剧烈颠簸，机长沉着操作调整飞行姿态，飞机终于平稳飞过气流区。"
+    },
+    "usages": [
+      {
+        "chunk": "stabilize prices",
+        "sentence": "The government took emergency measures to stabilize prices.",
+        "translation": "政府采取紧急措施来稳定物价。",
+        "role": "稳物价"
+      },
+      {
+        "chunk": "stabilize the patient",
+        "sentence": "Doctors worked quickly to stabilize the injured man.",
+        "translation": "医生迅速采取行动，使伤者情况稳定下来。",
+        "role": "稳病情"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sterilize",
+        "tip": "sterilize是消毒灭菌，千万别把“稳定病情”写成了“给病人消毒”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stabilize",
+        "scenario": "指让原本动荡、下跌或上升的局势平静下来。"
+      },
+      {
+        "word": "balance",
+        "scenario": "强调通过调整各方力量达到天平两端的平衡。"
+      }
+    ],
+    "memory_hook": "stable（稳定）+ 动词后缀-ize（使……），意思就是“让……稳下来”。",
+    "pos": "v."
+  },
+  {
+    "id": 578,
+    "word": "stability",
+    "phonetic": "/stəˈbɪləti/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "安全感和确定性的代名词，天下太平、波澜不惊的底气。",
+      "imagery": "坐在装有高级减震器的豪车里，外面坑坑洼洼，车内却像平地一样舒适，这就是科技带来的稳定性。"
+    },
+    "usages": [
+      {
+        "chunk": "political stability",
+        "sentence": "Foreign investors value political stability above all else.",
+        "translation": "外国投资者最看重政治稳定性。",
+        "role": "政治稳定"
+      },
+      {
+        "chunk": "financial stability",
+        "sentence": "Saving money gives her a sense of financial stability.",
+        "translation": "存钱带给她一种财务上的安全感和稳定感。",
+        "role": "财务稳定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "availability",
+        "tip": "后缀虽然一样，但availability是“可用性”，别跟“稳定性”搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stability",
+        "scenario": "侧重长期的稳固、不发生剧烈动荡的状态。"
+      },
+      {
+        "word": "permanence",
+        "scenario": "强调永久性、永恒不变的特质。"
+      }
+    ],
+    "memory_hook": "stable的名词形态，把-le变-ity，表示“稳定性、稳固性”这种抽象概念。",
+    "pos": "n."
+  },
+  {
+    "id": 579,
+    "word": "establish",
+    "phonetic": "/ɪˈstæblɪʃ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "白手起家，从无到有把摊子支棱起来，确立地位。",
+      "imagery": "古代部落首领在一片荒地上插上族旗，建起第一座房子，宣布“这块地盘以后归我们了”。"
+    },
+    "usages": [
+      {
+        "chunk": "establish a company",
+        "sentence": "He managed to establish his own tech startup at age 25.",
+        "translation": "他在25岁时成功创立了自己的科技创业公司。",
+        "role": "创立公司"
+      },
+      {
+        "chunk": "establish a connection",
+        "sentence": "Police are trying to establish a connection between the two crimes.",
+        "translation": "警方正试图确定这两起罪行之间是否存在某种联系。",
+        "role": "确立联系"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "astonish",
+        "tip": "astonish是使震惊，不要误以为跟“建立”有什么血缘关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "establish",
+        "scenario": "正式建构公司、机构、规则或确立事实/声誉。"
+      },
+      {
+        "word": "found",
+        "scenario": "多用于创办城市、学校、基金会等，更强调起步的基石。"
+      }
+    ],
+    "memory_hook": "e（向外）+ stab（刺入）+ lish，像把木桩狠狠钉进地里来建立营地，一目了然。",
+    "pos": "v."
+  },
+  {
+    "id": 580,
+    "word": "establishment",
+    "phonetic": "/ɪˈstæblɪʃmənt/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "既指创办的机构店铺，也可以指既得利益的当权派老钱阶层。",
+      "imagery": "街角那家开了几十年的老字号咖啡馆，或者指那些坐在高档写字楼里制定规则的既得利益大佬们。"
+    },
+    "usages": [
+      {
+        "chunk": "local establishment",
+        "sentence": "That cozy restaurant is a popular local establishment.",
+        "translation": "那家温馨的餐厅是当地一家颇受欢迎的老店。",
+        "role": "知名店铺"
+      },
+      {
+        "chunk": "challenge the establishment",
+        "sentence": "The young politicians ran a campaign to challenge the political establishment.",
+        "translation": "这批年轻政客发起竞选，意在挑战传统的政治权贵阶层。",
+        "role": "当权阶层"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "astonishment",
+        "tip": "由astonish派生而来的“震惊”，切勿与“机构/权贵”混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "establishment",
+        "scenario": "既可指实体企业机构，也可引申为建制派、当权阶层。"
+      },
+      {
+        "word": "institution",
+        "scenario": "偏向大型公共机构、社会习俗或长期存在的官方组织。"
+      }
+    ],
+    "memory_hook": "establish（建立）+ ment（名词后缀），建好的成果既可以是一家店，也可以是一个既得权力圈子。",
+    "pos": "n."
+  },
+  {
+    "id": 581,
+    "word": "foundation",
+    "phonetic": "/faʊnˈdeɪʃn/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "最底下的根基，撑起整栋大楼或整套理论的秘密底牌。",
+      "imagery": "摩天大楼动工前，工人们向下深挖数十米浇筑的厚重水泥地基，没有它，楼再高也得塌。"
+    },
+    "usages": [
+      {
+        "chunk": "build a foundation",
+        "sentence": "Grammar and vocabulary form the foundation of language learning.",
+        "translation": "语法和词汇构成了语言学习的基础。",
+        "role": "打好基础"
+      },
+      {
+        "chunk": "charitable foundation",
+        "sentence": "She set up a charitable foundation to help homeless children.",
+        "translation": "她成立了一个慈善基金会来帮助无家可归的儿童。",
+        "role": "慈善基金"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fountain",
+        "tip": "fountain是喷泉，foundation是地基/基金会，千万别把“打好地基”写成“打好喷泉”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "foundation",
+        "scenario": "既指建筑或理论的物理/抽象底子，也指非营利基金会。"
+      },
+      {
+        "word": "basis",
+        "scenario": "偏向抽象依据或底层逻辑（如论点的基础）。"
+      }
+    ],
+    "memory_hook": "found（建立/地基）+ ation（名词后缀），就是撑起一切的最底层支撑。",
+    "pos": "n."
+  },
+  {
+    "id": 582,
+    "word": "profound",
+    "phonetic": "/prəˈfaʊnd/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "极深的、深刻到震撼心灵的。",
+      "imagery": "想象你站在一个无底深渊的边上，往下看黑漆漆一片，深不见底。这种深不见底的感觉，就是形容思想、影响或悲伤极其厚重、深刻。"
+    },
+    "usages": [
+      {
+        "chunk": "profound impact",
+        "sentence": "The new technology had a profound impact on education.",
+        "translation": "这项新技术对教育产生了深远的影响。",
+        "role": "形容影响深刻"
+      },
+      {
+        "chunk": "profound changes",
+        "sentence": "Society is undergoing profound changes.",
+        "translation": "社会正在经历深刻的变化。",
+        "role": "形容变化巨大"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "profound vs proud",
+        "tip": "proud 是骄傲的，profound 多了个字母段落ound，表示深邃。"
+      },
+      {
+        "word": "profound vs pound",
+        "tip": "pound 是英镑或敲打，profound 前面有 pro，意思是极其深刻的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deep",
+        "scenario": "最基础的深，可指水深或感情深。"
+      },
+      {
+        "word": "profound",
+        "scenario": "更高级的书面词，常用于思想、影响、悲伤等抽象概念的极深。"
+      },
+      {
+        "word": "heavy",
+        "scenario": "口语中常用于表达沉重感。"
+      }
+    ],
+    "memory_hook": "pro（向前）+ found（建立的底子）往前挖到最底部，自然是极深刻的。",
+    "pos": "adj."
+  },
+  {
+    "id": 583,
+    "word": "base",
+    "phonetic": "/beɪs/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "最底下、托着整个东西的底座或根基。",
+      "imagery": "想象一座灯塔，下面那个用水泥死死钉在地面上的粗壮基座，它不显眼，但所有重量都压在它上面。这就是一切的起点和支撑点。"
+    },
+    "usages": [
+      {
+        "chunk": "at the base of",
+        "sentence": "We found a small cabin at the base of the mountain.",
+        "translation": "我们在山脚下发现了一间小屋。",
+        "role": "表示在...底部"
+      },
+      {
+        "chunk": "military base",
+        "sentence": "The soldiers returned to the military base.",
+        "translation": "士兵们回到了军事基地。",
+        "role": "表示基地"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "base vs bass",
+        "tip": "bass 作为低音时发音变短促，而 base 读长音的 /eɪ/。"
+      },
+      {
+        "word": "base vs case",
+        "tip": "仅首字母不同，case 是箱子或情况，base 是底部。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "base",
+        "scenario": "最直观的物理底部或军事/组织基地。"
+      },
+      {
+        "word": "foundation",
+        "scenario": "强调建筑或机构的专业地基。"
+      },
+      {
+        "word": "bottom",
+        "scenario": "泛指任何东西的最下面。"
+      }
+    ],
+    "memory_hook": "棒球比赛里每个垒包就叫 base，也就是跑垒员踩的那个安全底座。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 584,
+    "word": "basis",
+    "phonetic": "/ˈbeɪsɪs/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "抽象的根据、理由或规律性的基础。",
+      "imagery": "想象一栋房子的隐形图纸和地基，虽然你看不到实体，但所有的墙壁和房间都是根据这个逻辑搭建出来的。这就是做事的出发点和依据。"
+    },
+    "usages": [
+      {
+        "chunk": "on a regular basis",
+        "sentence": "He exercises on a regular basis.",
+        "translation": "他有规律地进行锻炼。",
+        "role": "表示定期地"
+      },
+      {
+        "chunk": "on the basis of",
+        "sentence": "We selected candidates on the basis of merit.",
+        "translation": "我们根据能力挑选候选人。",
+        "role": "表示根据..."
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "basis vs base",
+        "tip": "base 通常是具体底座；basis 是抽象的依据、规则或基础。"
+      },
+      {
+        "word": "basis vs biased",
+        "tip": "biased 是偏心的，字母拼写完全不同，不要混淆读音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "basis",
+        "scenario": "强调支撑观点或制度的依据、原则。"
+      },
+      {
+        "word": "ground",
+        "scenario": "常用于复数 grounds，表示理由或根据。"
+      },
+      {
+        "word": "foundation",
+        "scenario": "更偏向实体或系统的根基。"
+      }
+    ],
+    "memory_hook": "base 的名词升级版，加了 -is，专门用来表示理论上的“根据、基准”。",
+    "pos": "n."
+  },
+  {
+    "id": 585,
+    "word": "basic",
+    "phonetic": "/ˈbeɪsɪk/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "最基础的、最核心而不可或缺的。",
+      "imagery": "想象煮饭时必须用的大米和水，没有花里胡哨的点缀，但这是活下去的根本。这就是最基本、最基础的东西。"
+    },
+    "usages": [
+      {
+        "chunk": "basic needs",
+        "sentence": "Water and food are basic human needs.",
+        "translation": "水和食物是人类的基本需求。",
+        "role": "表示基本需求"
+      },
+      {
+        "chunk": "basic skills",
+        "sentence": "Reading and writing are basic skills.",
+        "translation": "阅读和写作是基本技能。",
+        "role": "表示基本技能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "basic vs basin",
+        "tip": "basin 多了个 n，意思是盆地或水盆，跟基础完全无关。"
+      },
+      {
+        "word": "basic vs panic",
+        "tip": "押韵但意思相反，panic 是恐慌，basic 是基础。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "basic",
+        "scenario": "最日常、最普通的入门级概念。"
+      },
+      {
+        "word": "fundamental",
+        "scenario": "更正式，强调根本性、不可动摇的法则。"
+      },
+      {
+        "word": "elementary",
+        "scenario": "初级的，通常用于小学或极简阶段。"
+      }
+    ],
+    "memory_hook": "base 加上形容词后缀 -ic，变成“基础的”，也就是小白入门必备的。",
+    "pos": "adj."
+  },
+  {
+    "id": 586,
+    "word": "basically",
+    "phonetic": "/ˈbeɪsɪkli/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "说白了、基本上、大体上就是这样。",
+      "imagery": "当别人跟你解释一大堆复杂废话时，你一挥手总结：“说白了，不就是这回事嘛！”这个词就是用来抛开细节、直奔本质的口头禅。"
+    },
+    "usages": [
+      {
+        "chunk": "basically means",
+        "sentence": "This rule basically means we can't leave early.",
+        "translation": "这条规则基本上意味着我们不能早退。",
+        "role": "用于总结核心意思"
+      },
+      {
+        "chunk": "basically the same",
+        "sentence": "The two products are basically the same.",
+        "translation": "这两款产品基本上是一样的。",
+        "role": "表示大体相似"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "basically vs specially",
+        "tip": "specially 是专门地，basically 是基本上，词尾都是 -ally 但意思天差地远。"
+      },
+      {
+        "word": "basically vs practically",
+        "tip": "practically 也有“简直、几乎”的意思，但 basically 强调整体归纳。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "basically",
+        "scenario": "口语和写作中最高频的“基本上/说白了”。"
+      },
+      {
+        "word": "essentially",
+        "scenario": "更书面、更强调本质上如此。"
+      },
+      {
+        "word": "mostly",
+        "scenario": "侧重于数量或频率上的“主要地、大半”。"
+      }
+    ],
+    "memory_hook": "basic + ally，把基础情况副词化，就是“基本上、归根结底”。",
+    "pos": "adv."
+  },
+  {
+    "id": 587,
+    "word": "construction",
+    "phonetic": "/kənˈstrʌkʃn/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "把材料一块块搭起来的建设与施工过程。",
+      "imagery": "想象马路边热火朝天的工地，挖掘机轰鸣，工人们戴着安全帽把钢筋水泥砌成大楼。这种“从无到有拼起来”的过程就是 construction。"
+    },
+    "usages": [
+      {
+        "chunk": "under construction",
+        "sentence": "The website is currently under construction.",
+        "translation": "该网站目前正在建设中。",
+        "role": "表示正在建设"
+      },
+      {
+        "chunk": "construction worker",
+        "sentence": "He works as a construction worker.",
+        "translation": "他是一名建筑工人。",
+        "role": "表示建筑行业人员"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "construction vs destruction",
+        "tip": "con 是建造，de 是摧毁，两者的前缀决定了相反的命运。"
+      },
+      {
+        "word": "construction vs instruction",
+        "tip": "in 是指令/教导，con 是建造。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "construction",
+        "scenario": "实体的建筑施工或抽象的概念搭建。"
+      },
+      {
+        "word": "building",
+        "scenario": "既可以指建筑物本身，也可以指建造过程。"
+      },
+      {
+        "word": "development",
+        "scenario": "更偏向项目的开发与发展。"
+      }
+    ],
+    "memory_hook": "con（共同）+ struct（建造，像 structure）+ ion（名词后缀），大家一起造大楼。",
+    "pos": "n."
+  },
+  {
+    "id": 588,
+    "word": "structure",
+    "phonetic": "/ˈstrʌktʃə(r)/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "骨架、架构，各个部分拼在一起的固定形态。",
+      "imagery": "想象剥开皮的动物骨骼，或者一栋大楼露出来的钢筋铁骨。它支撑着整个外表不倒塌，这就是事物的内在结构和骨架。"
+    },
+    "usages": [
+      {
+        "chunk": "organizational structure",
+        "sentence": "The company changed its organizational structure.",
+        "translation": "公司调整了组织架构。",
+        "role": "表示组织结构"
+      },
+      {
+        "chunk": "underlying structure",
+        "sentence": "We need to analyze the underlying structure of the problem.",
+        "translation": "我们需要分析这个问题的潜在结构。",
+        "role": "表示内在骨架"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "structure vs sculpture",
+        "tip": "sculpture 是雕塑，structure 是结构，别把 l 和 tr 搞混。"
+      },
+      {
+        "word": "structure vs stricture",
+        "tip": "stricture 是限制、苛评，长得极像但含义风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "structure",
+        "scenario": "强调系统的骨架、框架和组织方式。"
+      },
+      {
+        "word": "framework",
+        "scenario": "更偏向理论或计划的支撑框架。"
+      },
+      {
+        "word": "organization",
+        "scenario": "强调各部分的组合与编排方式。"
+      }
+    ],
+    "memory_hook": "struct（建造）+ ure（名词后缀），造出来的成品骨架就是结构。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 589,
+    "word": "infrastructure",
+    "phonetic": "/ˈɪnfrəstrʌktʃə(r)/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "社会正常运转的底层硬核设施（水电、交通等）。",
+      "imagery": "想象一个城市地底下的蜘蛛网：纵横交错的水管、电缆、地铁轨道，以及地面的公路桥梁。虽然平时看不见，但一旦坏了全城瘫痪，这就是基础设施。"
+    },
+    "usages": [
+      {
+        "chunk": "upgrade infrastructure",
+        "sentence": "The city plans to upgrade its transportation infrastructure.",
+        "translation": "该市计划升级其交通基础设施。",
+        "role": "表示升级基建"
+      },
+      {
+        "chunk": "critical infrastructure",
+        "sentence": "Power plants are part of critical infrastructure.",
+        "translation": "发电厂是关键基础设施的一部分。",
+        "role": "表示关键基建"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "infrastructure vs structure",
+        "tip": "infrastructure 多了 infra- 前缀，表示在...之下的底层架构。"
+      },
+      {
+        "word": "infrastructure vs agriculture",
+        "tip": "agriculture 是农业，别把结尾的 culture 和 structure 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "infrastructure",
+        "scenario": "专指国家或城市的交通、水电、网络等基建。"
+      },
+      {
+        "word": "public works",
+        "scenario": "公共工程，偏向政府建造的项目。"
+      },
+      {
+        "word": "base",
+        "scenario": "泛指任何支撑点。"
+      }
+    ],
+    "memory_hook": "infra（在...之下）+ structure（结构），在最底层撑起整个社会运转的东西就是基建。",
+    "pos": "n."
+  },
+  {
+    "id": 590,
+    "word": "frame",
+    "phonetic": "/freɪm/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "框住画作或界定范围的外框与骨架。",
+      "imagery": "想象挂在墙上的木质相框，它把一张照片规整地圈在里面，不让它散掉。也可以指自行车的金属车架，或者给人“设局陷害”时把罪名套上去。"
+    },
+    "usages": [
+      {
+        "chunk": "picture frame",
+        "sentence": "She put the photo in a silver picture frame.",
+        "translation": "她把照片放进了一个银质相框里。",
+        "role": "表示相框"
+      },
+      {
+        "chunk": "time frame",
+        "sentence": "We need to finish this project within a strict time frame.",
+        "translation": "我们需要在一个严格的时间框架内完成这个项目。",
+        "role": "表示时间范围"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "frame vs flame",
+        "tip": "flame 是火焰，frame 是边框，把 r 换成 l 意思大变。"
+      },
+      {
+        "word": "frame vs game",
+        "tip": "仅首字母不同，game 是游戏，frame 是框架。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "frame",
+        "scenario": "边界明确的外框、车架或时间范围。"
+      },
+      {
+        "word": "border",
+        "scenario": "单纯的边缘线条或国界。"
+      },
+      {
+        "word": "skeleton",
+        "scenario": "纯粹的骨架。"
+      }
+    ],
+    "memory_hook": "记住“相框（frame）”，就能联想到把东西框起来、支撑起来的各种框架。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 591,
+    "word": "framework",
+    "phonetic": "/ˈfreɪmwɜːk/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "做事遵循的总体框架、大纲或体系。",
+      "imagery": "想象搭帐篷时先竖起来的那个伞状骨架，有了这个架子，你往上面铺帆布就有了方向。写论文或制定政策时，那个大纲体系就是 framework。"
+    },
+    "usages": [
+      {
+        "chunk": "legal framework",
+        "sentence": "The deal must operate within a legal framework.",
+        "translation": "这笔交易必须在法律框架内运作。",
+        "role": "表示法律框架"
+      },
+      {
+        "chunk": "provide a framework",
+        "sentence": "This theory provides a framework for future research.",
+        "translation": "该理论为未来的研究提供了一个框架。",
+        "role": "表示提供体系"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "framework vs teamwork",
+        "tip": "teamwork 是团队合作，framework 是框架，尾巴都是 work 但头不同。"
+      },
+      {
+        "word": "framework vs housework",
+        "tip": "housework 是家务活，不要把 frame 认成 house。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "framework",
+        "scenario": "强调理论、计划或规则的宏观支撑体系。"
+      },
+      {
+        "word": "structure",
+        "scenario": "更侧重物理或组织的结构、骨架。"
+      },
+      {
+        "word": "outline",
+        "scenario": "简单的提纲或轮廓。"
+      }
+    ],
+    "memory_hook": "frame（框架）+ work（工作/结构），把框架搭起来工作，即“系统框架、大纲”。",
+    "pos": "n."
+  },
+  {
+    "id": 592,
+    "word": "brave",
+    "phonetic": "/breɪv/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "明知害怕却依然挺身而出的勇气与酷劲",
+      "imagery": "想象一个身披战甲的战士，面对体型大他十倍的巨龙，双腿虽然在微微发抖，但眼神坚定，依然选择向前迈出第一步。"
+    },
+    "usages": [
+      {
+        "chunk": "a brave choice",
+        "sentence": "Quitting a stable job to start a business was a brave choice.",
+        "translation": "辞去稳定的工作去创业是一个勇敢的选择。",
+        "role": "形容决策很有魄力"
+      },
+      {
+        "chunk": "be brave enough to",
+        "sentence": "You need to be brave enough to face your own mistakes.",
+        "translation": "你需要有足够的勇气去面对自己的错误。",
+        "role": "形容敢于面对现实"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "curve",
+        "tip": "多了一个c，意思是曲线，长得像但含义风马牛不相及。"
+      },
+      {
+        "word": "grave",
+        "tip": "把b换成g，就变成了坟墓或严肃的，不要混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "brave",
+        "scenario": "最日常的勇敢，口语中表达不怕困难或危险的高频词。"
+      },
+      {
+        "word": "courageous",
+        "scenario": "更正式一些，强调带有道德力量或崇高目标的勇敢。"
+      }
+    ],
+    "memory_hook": "把brave拆成 bar（酒吧）+ ve（vege素食），在肉食者为主的酒吧里点素菜需要极大的勇敢！",
+    "pos": "adj."
+  },
+  {
+    "id": 593,
+    "word": "bravery",
+    "phonetic": "/ˈbreɪvəri/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "一种被所有人称赞的、闪闪发光的英雄气概",
+      "imagery": "颁奖典礼上，消防员胸前挂着金灿灿的勋章，台下掌声雷动，全场致敬的正是他冲进火海时的那种无畏气概。"
+    },
+    "usages": [
+      {
+        "chunk": "medal for bravery",
+        "sentence": "He received a medal for bravery after saving the drowning child.",
+        "translation": "他在救起溺水儿童后被授予勇气勋章。",
+        "role": "用于表彰英勇行为"
+      },
+      {
+        "chunk": "show great bravery",
+        "sentence": "She showed incredible bravery in fighting against the illness.",
+        "translation": "她在与病魔抗争时展现了惊人的勇气。",
+        "role": "赞扬面对绝境时的坚韧"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "brachery",
+        "tip": "无此常见单词，千万别受发音误导多加字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bravery",
+        "scenario": "侧重于具体行为或事件中表现出来的英勇精神。"
+      },
+      {
+        "word": "courage",
+        "scenario": "更内化、更精神层面的内在胆量与魄力。"
+      }
+    ],
+    "memory_hook": "在brave后面加上名词后缀 -ery，就变成了名词勇敢、英勇行为。",
+    "pos": "n."
+  },
+  {
+    "id": 594,
+    "word": "courage",
+    "phonetic": "/ˈkʌrɪdʒ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "藏在心底、遇到大风大浪时撑起你的一股底气",
+      "imagery": "夜深人静你独自走在黑暗的小巷里，虽然心里发毛，但你深吸一口气，把双手握成拳头，体内涌现出一股温暖而坚定的力量。"
+    },
+    "usages": [
+      {
+        "chunk": "lose courage",
+        "sentence": "Don't lose courage even when things get tough.",
+        "translation": "即使情况变得艰难，也不要失去勇气。",
+        "role": "劝诫不要气馁"
+      },
+      {
+        "chunk": "have the courage to",
+        "sentence": "Do you have the courage to speak up in front of the boss?",
+        "translation": "你敢不敢在老板面前直言不讳？",
+        "role": "指敢于做某事的胆量"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "carriage",
+        "tip": "拼写极易混淆，carriage中间有ia，意思是马车或车厢。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "courage",
+        "scenario": "最地道、最常用的名词勇气，强调面对恐惧时的内心支撑。"
+      },
+      {
+        "word": "bravery",
+        "scenario": "侧重外在的英勇表现和英雄式的壮举。"
+      }
+    ],
+    "memory_hook": "谐音“卡拉姬”，卡拉OK里的女主角面对全场观众，鼓起courage上台高歌一曲。",
+    "pos": "n."
+  },
+  {
+    "id": 595,
+    "word": "courageous",
+    "phonetic": "/kəˈreɪdʒəs/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "带着正义感与使命感的、光明磊落的勇敢",
+      "imagery": "法庭上，证人顶着黑恶势力的威胁，依然掷地有声地揭露真相，这种大义凛然的形象就是courageous的最佳写照。"
+    },
+    "usages": [
+      {
+        "chunk": "a courageous decision",
+        "sentence": "Blowing the whistle on the company was a courageous decision.",
+        "translation": "揭发公司的内幕是一个需要极高正义感的勇敢决定。",
+        "role": "形容富有正义和牺牲精神的决策"
+      },
+      {
+        "chunk": "courageous action",
+        "sentence": "We must take courageous action to protect the environment.",
+        "translation": "我们必须采取有魄力的行动来保护环境。",
+        "role": "形容雷厉风行的举措"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contagious",
+        "tip": "形近词，contagious意思是会传染的，千万别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "courageous",
+        "scenario": "偏正式、书面化，强调由于崇高信念而产生的勇敢。"
+      },
+      {
+        "word": "brave",
+        "scenario": "日常通用，大小场面通吃。"
+      }
+    ],
+    "memory_hook": "courage（勇气）+ ous（多……的），满脑子、到处都是勇气的人，自然就是courageous（勇敢的）啦。",
+    "pos": "adj."
+  },
+  {
+    "id": 596,
+    "word": "encourage",
+    "phonetic": "/ɪnˈkʌrɪdʒ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "拍拍肩膀说“你能行”，给别人疯狂注入信心",
+      "imagery": "教练在比赛中场休息时，双手握住你的肩膀，直视你的眼睛大喊：“你可以的！去把胜利拿回来！”你瞬间热血沸腾。"
+    },
+    "usages": [
+      {
+        "chunk": "encourage sb to do",
+        "sentence": "My parents always encourage me to try new things.",
+        "translation": "我父母总是鼓励我尝试新事物。",
+        "role": "表示鼓励某人做某事"
+      },
+      {
+        "chunk": "encourage growth",
+        "sentence": "The new policy is designed to encourage economic growth.",
+        "translation": "这项新政策旨在促进经济增长。",
+        "role": "表示助长、促使发展"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "discourage",
+        "tip": "en-（使...）变成 dis-（向下、否定），意思直接反转成打击、劝阻。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "encourage",
+        "scenario": "最常用的“打气、支持、鼓励”。"
+      },
+      {
+        "word": "support",
+        "scenario": "侧重全方位的支持（不仅是口头打气，也包括物质或行动）。"
+      }
+    ],
+    "memory_hook": "en（使……）+ courage（勇气），字面意思就是“把勇气塞进别人身体里”，即鼓励。",
+    "pos": "v."
+  },
+  {
+    "id": 597,
+    "word": "encouragement",
+    "phonetic": "/ɪnˈkʌrɪdʒmənt/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "雪中送炭的暖心话语，让你重燃斗志的动力源泉",
+      "imagery": "你在学骑自行车时摔得鼻青脸肿想放弃，妈妈递来一杯热可可和一句温柔的夸奖，这股暖意让你立刻扶起车子重新跨了上去。"
+    },
+    "usages": [
+      {
+        "chunk": "words of encouragement",
+        "sentence": "Thank you for your kind words of encouragement.",
+        "translation": "谢谢你暖心的鼓励之词。",
+        "role": "表达对他人鼓励的感谢"
+      },
+      {
+        "chunk": "need encouragement",
+        "sentence": "Children need constant encouragement as they learn.",
+        "translation": "小孩子在学习的过程中需要持续的鼓励。",
+        "role": "表示成长路上需要打气"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "enhancement",
+        "tip": "由 enhance（提高、增强）变来的名词，别和鼓励混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "encouragement",
+        "scenario": "专指口头或精神上的支持与打气。"
+      },
+      {
+        "word": "motivation",
+        "scenario": "偏向内在的动力、积极性或外界给的驱动力。"
+      }
+    ],
+    "memory_hook": "encourage动词后面加名词后缀 -ment，就是名词“鼓励、打气”了。",
+    "pos": "n."
+  },
+  {
+    "id": 598,
+    "word": "discourage",
+    "phonetic": "/dɪsˈkʌrɪdʒ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "兜头泼一盆冷水，把别人的热情和信心彻底浇灭",
+      "imagery": "你兴高采烈地拿着刚画的画给朋友看，对方却撇撇嘴说：“画得真丑，根本没天赋，别浪费时间了。”你的热情瞬间降到冰点。"
+    },
+    "usages": [
+      {
+        "chunk": "feel discouraged",
+        "sentence": "It is easy to feel discouraged when your goals take too long.",
+        "translation": "当你的目标耗时太长时，很容易感到沮丧。",
+        "role": "表达气馁、泄气"
+      },
+      {
+        "chunk": "discourage sb from",
+        "sentence": "High taxes discourage people from investing.",
+        "translation": "高税收打消了人们投资的积极性。",
+        "role": "表示劝阻、使打消念头"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "encourage",
+        "tip": "前缀从dis变成en，意思直接从泼冷水反转为加油打气。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "discourage",
+        "scenario": "侧重通过言语或现状打击某人的信心。"
+      },
+      {
+        "word": "deter",
+        "scenario": "偏向通过威慑或严重后果让某人不敢去做某事（如法律威慑）。"
+      }
+    ],
+    "memory_hook": "dis（否定、向下）+ courage（勇气），把勇气往下踩、弄没了，就是打击、泄气。",
+    "pos": "v."
+  },
+  {
+    "id": 599,
+    "word": "urge",
+    "phonetic": "/ɜːrdʒ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "内心某个猫爪在挠的冲动，或火烧眉毛的催促",
+      "imagery": "深夜看到深夜食堂的烤串视频，胃里的小馋虫疯狂造反，你产生了一种“现在立刻马上就要点外卖”的不可抗拒的冲动。"
+    },
+    "usages": [
+      {
+        "chunk": "feel an urge to",
+        "sentence": "I felt a sudden urge to laugh during the serious meeting.",
+        "translation": "在严肃的会议上，我突然有一种想笑的冲动。",
+        "role": "形容情不自禁的念头"
+      },
+      {
+        "chunk": "urge sb to do",
+        "sentence": "Environmental groups urge governments to take action.",
+        "translation": "环保组织敦促各国政府采取行动。",
+        "role": "催促、强力建议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "merge",
+        "tip": "把u换成m，意思是合并，注意词形区别。"
+      },
+      {
+        "word": "urge",
+        "tip": "短小精悍，不要和urgent的名词形式弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "urge",
+        "scenario": "既可作动词催促，也可作名词指无法克制的冲动。"
+      },
+      {
+        "word": "impulse",
+        "scenario": "更侧重毫无理智、一时的冲动购物或冲动行为。"
+      }
+    ],
+    "memory_hook": "谐音“饿急”，人饿急了的时候，胃里就会产生吃东西的强烈urge（冲动）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 600,
+    "word": "urgent",
+    "phonetic": "/ˈɜːrdʒənt/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "十万火急、马上就要处理的燃眉之急",
+      "imagery": "手机屏幕上突然弹出一个红色感叹号的弹窗提示“您的银行账户检测到异常登录，请立刻验证”，让你心脏漏跳半拍的紧迫感。"
+    },
+    "usages": [
+      {
+        "chunk": "urgent matter",
+        "sentence": "I have to leave now; I have an urgent matter to deal with.",
+        "translation": "我得走了，我有一件十万火急的事要处理。",
+        "role": "形容十万火急的事情"
+      },
+      {
+        "chunk": "matter of urgent importance",
+        "sentence": "Climate change is a matter of urgent importance.",
+        "translation": "气候变化是一件刻不容缓的重大事情。",
+        "role": "强调事情具有极高优先级"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "argent",
+        "tip": "首字母变成a，在化学里代表银，千万别拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "urgent",
+        "scenario": "非常地道的高频词，指事情迫在眉睫、急需解决。"
+      },
+      {
+        "word": "emergency",
+        "scenario": "通常用作名词，指突发的紧急情况（注意词性）。"
+      }
+    ],
+    "memory_hook": "urge（催促）+ ent（形容词后缀），一直被催着做的事，那肯定是非常urgent（紧急的）！",
+    "pos": "adj."
   }
 ]

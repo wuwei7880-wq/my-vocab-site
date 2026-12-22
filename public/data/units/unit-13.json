@@ -1,0 +1,2234 @@
+[
+  {
+    "id": 601,
+    "word": "bold",
+    "phonetic": "/boʊld/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "敢想敢干、行事张扬甚至有点“初生牛犊不怕虎”的狂",
+      "imagery": "一个穿着花衬衫的年轻人，在面试官面前直接把脚翘在桌子上说：“我觉得你们公司现在这套方案太逊了，看我的！”这种胆大包天的酷劲。"
+    },
+    "usages": [
+      {
+        "chunk": "make a bold move",
+        "sentence": "The company made a bold move by cutting prices in half.",
+        "translation": "这家公司采取了把价格减半的大胆举措。",
+        "role": "形容策略或行动非常大胆、激进"
+      },
+      {
+        "chunk": "bold print",
+        "sentence": "Important keywords are usually written in bold.",
+        "translation": "重要的关键词通常用粗体字书写。",
+        "role": "字体排版中的“加粗”"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bald",
+        "tip": "把o换成a，意思就变成了秃头的，地中海既视感。"
+      },
+      {
+        "word": "bowl",
+        "tip": "字母顺序微调，bowl是饭碗，别看串了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bold",
+        "scenario": "侧重胆大包天、敢于创新或特立独行（含褒义或中性）。"
+      },
+      {
+        "word": "daring",
+        "scenario": "侧重喜欢冒险、敢于做危险或刺激事情的胆识。"
+      }
+    ],
+    "memory_hook": "想象一个光头（bald）大叔，不仅不害羞，还在头顶纹了个大老虎，这人简直太bold（大胆、张扬）了！",
+    "pos": "adj."
+  },
+  {
+    "id": 602,
+    "word": "bald",
+    "phonetic": "/bɔːld/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "头上寸草不生，或者字面光秃秃没有装饰。",
+      "imagery": "想象一个中年大叔，头顶油亮亮的像一颗剥了壳的熟鸡蛋，一根头发也没有，这就是最极致的bald。"
+    },
+    "usages": [
+      {
+        "chunk": "go bald",
+        "sentence": "Many men start to go bald in their thirties.",
+        "translation": "许多男人在三十多岁时开始谢顶。",
+        "role": "描述状态变化"
+      },
+      {
+        "chunk": "a bald statement",
+        "sentence": "That is a bald statement without any supporting evidence.",
+        "translation": "那是一个没有任何证据支持的赤裸裸的陈述。",
+        "role": "引申义（无修饰的）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bold",
+        "tip": "字母o像圆溜溜的眼睛，表示大胆、突出的；而a像秃顶的脑袋，是bald。"
+      },
+      {
+        "word": "build",
+        "tip": "多了一个i和u，意思是建造，别和秃头搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hairless",
+        "scenario": "指完全没有毛发的，偏生物或科学客观描述。"
+      },
+      {
+        "word": "barren",
+        "scenario": "指土地贫瘠、寸草不生的，属于比喻义。"
+      }
+    ],
+    "memory_hook": "联想：b（不）+ ald（读音“老的”），人老了头发就掉光了，变成bald秃头。",
+    "pos": "adj."
+  },
+  {
+    "id": 603,
+    "word": "inspire",
+    "phonetic": "/ɪnˈspaɪər/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "往你心里注入一股热血，让你突然有了干劲和灵感。",
+      "imagery": "就像暗室里突然被点燃了一把火炬，或者导师拍拍你的肩膀说了一句话，让你原本死寂的心瞬间充满了斗志。"
+    },
+    "usages": [
+      {
+        "chunk": "inspire someone to do",
+        "sentence": "Her teacher inspired her to pursue a career in art.",
+        "translation": "她的老师激励她去追求艺术事业。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "inspire confidence",
+        "sentence": "The leader's speech inspired confidence in the team.",
+        "translation": "领导的演讲给团队注入了信心。",
+        "role": "抽象事物搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expire",
+        "tip": "头尾不同，in-是往里注气（激发），ex-是气出去了（到期失效）。"
+      },
+      {
+        "word": "aspire",
+        "tip": "a开头表示向着目标渴望，in-则是从内部被激发灵感。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "motivate",
+        "scenario": "侧重给实际行动的动力，偏向推着你往前走。"
+      },
+      {
+        "word": "encourage",
+        "scenario": "侧重精神上的鼓励和打气，比较温和。"
+      }
+    ],
+    "memory_hook": "前缀in（往里）+ spire（呼吸、灵魂），把激情和灵感吸到灵魂深处，从而激发灵感。",
+    "pos": "v."
+  },
+  {
+    "id": 604,
+    "word": "spirit",
+    "phonetic": "/ˈspɪrɪt/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "看不见但摸得着的精气神、灵魂或核心骨气。",
+      "imagery": "当一个人在暴雨中跌倒又顽强爬起来，那种眼里闪烁的光芒和不服输的劲儿，就是所谓的spirit。"
+    },
+    "usages": [
+      {
+        "chunk": "team spirit",
+        "sentence": "Good communication is essential for building team spirit.",
+        "translation": "良好的沟通对于建立团队精神至关重要。",
+        "role": "常见组合"
+      },
+      {
+        "chunk": "in high spirits",
+        "sentence": "The children were in high spirits during the trip.",
+        "translation": "孩子们在旅行期间兴高采烈。",
+        "role": "固定短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spit",
+        "tip": "少了个rir，意思是吐口水，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "soul",
+        "scenario": "更偏向宗教或哲学层面的灵魂。"
+      },
+      {
+        "word": "morale",
+        "scenario": "特指团队或军队的士气。"
+      }
+    ],
+    "memory_hook": "字面自带呼吸感，人有一口气（spirit）在，就代表有灵魂和斗志。",
+    "pos": "n."
+  },
+  {
+    "id": 605,
+    "word": "spiritual",
+    "phonetic": "/ˈspɪrɪtʃuəl/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "精神上的、心灵深处的，跟物质金钱完全没关系。",
+      "imagery": "深夜独自坐在寺庙或安静的房间里，思考人生意义、冥想打坐的那种心灵涤荡的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "spiritual growth",
+        "sentence": "Yoga and meditation help promote spiritual growth.",
+        "translation": "瑜伽和冥想有助于促进心灵成长。",
+        "role": "常用搭配"
+      },
+      {
+        "chunk": "spiritual leader",
+        "sentence": "He is widely respected as a spiritual leader.",
+        "translation": "他作为精神领袖受到广泛尊敬。",
+        "role": "社会身份"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spatial",
+        "tip": "形近但意思是空间的，别跟心灵的spiritual搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mental",
+        "scenario": "偏向心理的、大脑认知层面的。"
+      },
+      {
+        "word": "emotional",
+        "scenario": "偏向情绪和感情波动的。"
+      }
+    ],
+    "memory_hook": "在spirit（精神）后面加-ual变成形容词，专指跟灵魂和精神世界挂钩的事物。",
+    "pos": "adj."
+  },
+  {
+    "id": 606,
+    "word": "aspire",
+    "phonetic": "/əˈspaɪər/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "心里有远大志向，眼巴巴地渴望着去实现它。",
+      "imagery": "一个穷小子站在摩天大楼底下，仰起头看着顶层，眼里闪烁着光芒，暗暗发誓有一天也要站在那里。"
+    },
+    "usages": [
+      {
+        "chunk": "aspire to be",
+        "sentence": "Many young people aspire to be successful entrepreneurs.",
+        "translation": "许多年轻人渴望成为成功的企业家。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "aspire to greatness",
+        "sentence": "True artists always aspire to greatness in their work.",
+        "translation": "真正的艺术家在作品中总是追求卓越。",
+        "role": "高级表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expire",
+        "tip": "ex是到期，as（ad-）是向着目标，前缀决定了命运完全不同。"
+      },
+      {
+        "word": "inspire",
+        "tip": "in是激发别人，as是自己向往。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "strive",
+        "scenario": "不仅是心里想，还强调付诸努力去奋斗。"
+      },
+      {
+        "word": "yearn",
+        "scenario": "侧重内心深处非常深切的渴望和思念。"
+      }
+    ],
+    "memory_hook": "谐音“我死牌儿” -> 我哪怕死也要拿到那张王牌，立志要成功！",
+    "pos": "v."
+  },
+  {
+    "id": 607,
+    "word": "expire",
+    "phonetic": "/ɪkˈspaɪər/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "一口气咽下去了，合同、食品或者证件到期作废了。",
+      "imagery": "牛奶盒子上的保质期到了，或者身份证上的日期过了，就像人咽下最后一口气一样，彻底失效不能用了。"
+    },
+    "usages": [
+      {
+        "chunk": "passport expires",
+        "sentence": "My passport expires next month, so I need to renew it.",
+        "translation": "我的护照下个月过期，所以我得去换新。",
+        "role": "证件日常"
+      },
+      {
+        "chunk": "the contract expires",
+        "sentence": "The lease on our apartment expires in December.",
+        "translation": "我们公寓的租约在十二月份到期。",
+        "role": "合同商务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "inspire",
+        "tip": "ex是气出去了（到期），in是气进来了（受鼓舞）。"
+      },
+      {
+        "word": "acquire",
+        "tip": "ac-是获取，ex-是到期，别看错词根。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "run out",
+        "scenario": "口语中最常用的短语表达（时间/期限用尽）。"
+      },
+      {
+        "word": "terminate",
+        "scenario": "正式的终止、解除合同或协议。"
+      }
+    ],
+    "memory_hook": "ex（出）+ spire（呼吸），最后一口气呼出去了，那就是嗝屁了、到期失效了。",
+    "pos": "v."
+  },
+  {
+    "id": 608,
+    "word": "cease",
+    "phonetic": "/siːs/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "动作彻底停下来，再也不继续了（多用于正式语境）。",
+      "imagery": "一台轰鸣的机器突然被拉下了电闸，齿轮慢慢卡住，周围瞬间陷入绝对的死寂。"
+    },
+    "usages": [
+      {
+        "chunk": "cease fire",
+        "sentence": "Both countries agreed to cease fire after months of war.",
+        "translation": "经过几个月的战争，两国同意停火。",
+        "role": "军事政治"
+      },
+      {
+        "chunk": "cease to exist",
+        "sentence": "The old company will cease to exist by next year.",
+        "translation": "这家老公司到明年将不复存在。",
+        "role": "书面常用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ease",
+        "tip": "少了一个c，意思是轻松、容易，不要和cease混淆。"
+      },
+      {
+        "word": "chase",
+        "tip": "拼写很像，但chase是追逐，cease是停止。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stop",
+        "scenario": "最通用、最口语化的停下。"
+      },
+      {
+        "word": "halt",
+        "scenario": "带有戛然而止、突发性停止的意味。"
+      }
+    ],
+    "memory_hook": "联想：“吸死” -> 抽烟把气吸死不通了，动作也就停止（cease）了。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 609,
+    "word": "pause",
+    "phonetic": "/pɔːz/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "暂时按一下暂停键，喘口气待会儿接着来。",
+      "imagery": "看电影时突然想上个厕所，随手按下了遥控器的暂停键，画面定格，等回来再继续播放。"
+    },
+    "usages": [
+      {
+        "chunk": "press pause",
+        "sentence": "Let me press pause on the video while I grab a snack.",
+        "translation": "我去拿个零食，让我在视频上按个暂停。",
+        "role": "日常操作"
+      },
+      {
+        "chunk": "pause for thought",
+        "sentence": "His question gave us all a moment to pause for thought.",
+        "translation": "他的问题让我们所有人都停下来思考了一会儿。",
+        "role": "抽象停顿"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "paws",
+        "tip": "动物的爪子，同音异形词，注意拼写是au。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hesitate",
+        "scenario": "偏向做决定前由于犹豫不决而停顿。"
+      },
+      {
+        "word": "break",
+        "scenario": "指工作或活动中间的一小段休息时间。"
+      }
+    ],
+    "memory_hook": "音标像“跑死” -> 跑步太累了必须暂停（pause）歇会儿再跑。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 610,
+    "word": "cancel",
+    "phonetic": "/ˈkænsəl/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "原本说好的事情直接划掉，不搞了。",
+      "imagery": "计划周末去野餐，结果外面倾盆大雨，你拿起笔在行程表上狠狠画了个大叉，宣布取消。"
+    },
+    "usages": [
+      {
+        "chunk": "cancel the meeting",
+        "sentence": "We had to cancel the meeting due to bad weather.",
+        "translation": "由于天气不好，我们不得不取消会议。",
+        "role": "职场常用"
+      },
+      {
+        "chunk": "cancel a flight",
+        "sentence": "The airline decided to cancel several morning flights.",
+        "translation": "航空公司决定取消几个早班航班。",
+        "role": "交通出行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "council",
+        "tip": "指地方议会，发音接近但拼写是oun，极易混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "call off",
+        "scenario": "最地道的日常口语动词短语，完全可以替代cancel。"
+      },
+      {
+        "word": "abolish",
+        "scenario": "专指从法律或制度上彻底废除某项规定。"
+      }
+    ],
+    "memory_hook": "音标谐音“看死人” -> 计划全泡汤了，气得就像要看死人一样，直接取消（cancel）。",
+    "pos": "v."
+  },
+  {
+    "id": 611,
+    "word": "hang",
+    "phonetic": "/hæŋ/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "挂着、吊着，或者电脑卡死转圈圈。",
+      "imagery": "一件衣服用衣架挂在衣柜钩子上晃荡，或者电脑屏幕卡住不动了，俗称“挂了”。"
+    },
+    "usages": [
+      {
+        "chunk": "hang out",
+        "sentence": "I usually hang out with my friends on weekends.",
+        "translation": "我通常在周末和朋友们一起闲逛、厮混。",
+        "role": "高频短语"
+      },
+      {
+        "chunk": "hang up",
+        "sentence": "Don't hang up yet, I haven't finished explaining.",
+        "translation": "先别挂电话，我还没解释完呢。",
+        "role": "电话用语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hungry",
+        "tip": "虽然长得有点像，但hungry是饿，hang是挂，完全两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suspend",
+        "scenario": "把东西悬挂起来，引申为悬置、暂停职位。"
+      },
+      {
+        "word": "freeze",
+        "scenario": "指电脑屏幕卡死时最常用的动词。"
+      }
+    ],
+    "memory_hook": "联想：h（横）+ ang（昂）-> 把衣服横着昂起挂（hang）在衣架上。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 612,
+    "word": "halt",
+    "phonetic": "/hɔːlt/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "急刹车般的强行停下，瞬间定格所有动作",
+      "imagery": "想象你在马路上骑自行车，突然前方冲出一只小狗，你双脚死死踩住刹车，车子滑行一段后猛地停住。这种急刹定格就是halt。"
+    },
+    "usages": [
+      {
+        "chunk": "come to a halt",
+        "sentence": "Production came to a halt due to the power outage.",
+        "translation": "由于断电，生产陷入了停顿。",
+        "role": "固定搭配"
+      },
+      {
+        "chunk": "halt the spread",
+        "sentence": "We must take measures to halt the spread of rumors.",
+        "translation": "我们必须采取措施阻止谣言的传播。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "salt",
+        "tip": "首字母s变成h。salt是食盐，halt是停止。"
+      },
+      {
+        "word": "helm",
+        "tip": "字母l和t的区别。helm是舵，halt是停止。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stop",
+        "scenario": "最日常的停止，涵盖所有情况。"
+      },
+      {
+        "word": "pause",
+        "scenario": "暂时的停顿，一会儿还会继续（比如播放视频暂停）。"
+      },
+      {
+        "word": "halt",
+        "scenario": "强调急刹车般的、戛然而止的强制停止。"
+      }
+    ],
+    "memory_hook": "联想“喊停（h-alt）”：大喊一声“Alt（停止）”，让所有人都必须立刻停下来。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 613,
+    "word": "mood",
+    "phonetic": "/muːd/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "人说变就变的内心天气与情绪氛围",
+      "imagery": "就像头顶的一块云，刚才还是晴空万里，突然飘来一阵雨就成了阴天。这个随时波动的内心气候，就是你的mood。"
+    },
+    "usages": [
+      {
+        "chunk": "in a bad mood",
+        "sentence": "Don't talk to him today; he is in a bad mood.",
+        "translation": "今天别跟他说话，他心情不好。",
+        "role": "状态描述"
+      },
+      {
+        "chunk": "in the mood for",
+        "sentence": "I'm not in the mood for watching a scary movie tonight.",
+        "translation": "我今晚没心情看恐怖片。",
+        "role": "意愿表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "food",
+        "tip": "首字母f和m的区别。food是食物，mood是心情。"
+      },
+      {
+        "word": "moon",
+        "tip": "结尾nn和od的区别。moon是月亮，mood是心情。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mood",
+        "scenario": "指转瞬即逝、随环境变化的当前情绪。"
+      },
+      {
+        "word": "temper",
+        "scenario": "指比较固定的脾气或容易发火的倾向。"
+      },
+      {
+        "word": "emotion",
+        "scenario": "更正式、更强烈的情感（如愤怒、悲伤、喜悦）。"
+      }
+    ],
+    "memory_hook": "木头（mu）的度量（od）很难猜，就像女人的心情一样善变难懂。",
+    "pos": "n."
+  },
+  {
+    "id": 614,
+    "word": "moon",
+    "phonetic": "/muːn/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "夜空中那轮清冷皎洁的银盘",
+      "imagery": "深夜独自走在回家的小路上，抬头看见漆黑天幕中挂着一轮圆圆的明月，洒下清冷柔和的银光，这就是moon。"
+    },
+    "usages": [
+      {
+        "chunk": "full moon",
+        "sentence": "The full moon shone brightly through the window.",
+        "translation": "满月透过窗户洒下明亮的光芒。",
+        "role": "自然现象"
+      },
+      {
+        "chunk": "moonlight",
+        "sentence": "They walked along the beach in the moonlight.",
+        "translation": "他们在月光下沿着沙滩散步。",
+        "role": "复合词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "soon",
+        "tip": "首字母s变成m。soon是不久，moon是月亮。"
+      },
+      {
+        "word": "noon",
+        "tip": "首字母n变成m。noon是中午，moon是月亮。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "moon",
+        "scenario": "特指地球的天然卫星——月亮。"
+      },
+      {
+        "word": "satellite",
+        "scenario": "泛指人造或天然卫星，范围更广。"
+      }
+    ],
+    "memory_hook": "两个“o”就像月亮圆圆的眼睛，挂在夜空看着你。",
+    "pos": "n."
+  },
+  {
+    "id": 615,
+    "word": "temper",
+    "phonetic": "/ˈtempər/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "体内随时可能被点燃的小火山和坏脾气",
+      "imagery": "想象一个人的内心像一个火炉，平时文质彬彬，一旦遇到不顺心的事，体内的温度瞬间飙升，脾气“轰”地一下就炸了。"
+    },
+    "usages": [
+      {
+        "chunk": "lose one's temper",
+        "sentence": "Try not to lose your temper when dealing with difficult clients.",
+        "translation": "跟难缠的客户打交道时，尽量别发脾气。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "keep one's temper",
+        "sentence": "She managed to keep her temper despite the unfair criticism.",
+        "translation": "尽管受到不公正的批评，她还是设法克制住了脾气。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "temperature",
+        "tip": "temper是词根，后面加上ature就变成了温度。"
+      },
+      {
+        "word": "temporary",
+        "tip": "前缀temp相同，但temporary是暂时的，temper是脾气。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "temper",
+        "scenario": "指容易发火的坏脾气或情绪控制力。"
+      },
+      {
+        "word": "mood",
+        "scenario": "指短暂的心情好坏，不一定是发脾气。"
+      },
+      {
+        "word": "anger",
+        "scenario": "具体的愤怒情绪。"
+      }
+    ],
+    "memory_hook": "太跑（temp-er）步太累了，火气上来忍不住发脾气。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 616,
+    "word": "temperature",
+    "phonetic": "/ˈtemprətʃər/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "空气或身体冷热高低的精确刻度",
+      "imagery": "生病时把水银体温计夹在胳肢窝下，拿出来眯着眼看那根红线停在多少度；或者看手机天气预报上的气温数字。"
+    },
+    "usages": [
+      {
+        "chunk": "body temperature",
+        "sentence": "Check your body temperature if you feel feverish.",
+        "translation": "如果你觉得有点发烧，测一下体温。",
+        "role": "医学健康"
+      },
+      {
+        "chunk": "drop in temperature",
+        "sentence": "There will be a sudden drop in temperature tomorrow.",
+        "translation": "明天气温会骤降。",
+        "role": "天气描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "temporary",
+        "tip": "前半部分拼写极像（tempor-），注意别把temperature写成temporary。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "temperature",
+        "scenario": "科学且客观的冷热度数值。"
+      },
+      {
+        "word": "heat",
+        "scenario": "强调热度或炎热的感觉。"
+      }
+    ],
+    "memory_hook": "temper（脾气/温度）+ ature（名词后缀），把脾气燃烧的度数（温度）记下来。",
+    "pos": "n."
+  },
+  {
+    "id": 617,
+    "word": "annoy",
+    "phonetic": "/əˈnɔɪ/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "像苍蝇在耳边嗡嗡叫那样招人烦",
+      "imagery": "午休时正想睡个好觉，耳边偏偏传出一只蚊子“嗡嗡嗡”的烦人叫声，赶又赶不走，心里直起火，这就是annoy。"
+    },
+    "usages": [
+      {
+        "chunk": "get on someone's nerves",
+        "sentence": "His constant complaining really annoys me.",
+        "translation": "他没完没了的抱怨真让我心烦。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "easily annoyed",
+        "sentence": "Lacking sleep makes people easily annoyed.",
+        "translation": "缺乏睡眠让人容易烦躁。",
+        "role": "状态形容"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "enjoy",
+        "tip": "前缀不同。enjoy是享受快乐，annoy是惹人烦恼。"
+      },
+      {
+        "word": "alloy",
+        "tip": "字母n变成l。alloy是合金，annoy是烦扰。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "annoy",
+        "scenario": "持续的、轻度的烦扰（像苍蝇干扰）。"
+      },
+      {
+        "word": "bother",
+        "scenario": "打扰、麻烦别人做事的烦。"
+      },
+      {
+        "word": "anger",
+        "scenario": "程度更深，直接把人惹生气了。"
+      }
+    ],
+    "memory_hook": "安（an）啦，别在noy（脑回路里）总想着那些烦心事来招惹我。",
+    "pos": "v."
+  },
+  {
+    "id": 618,
+    "word": "annoyed",
+    "phonetic": "/əˈnɔɪd/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "被人反复骚扰后，脸上写满“别理我”的烦躁",
+      "imagery": "你正在专心赶方案，旁边同事每隔两分钟就大声问你一个白痴问题，你转过头去眉头紧锁，眼神里充满了不耐烦。"
+    },
+    "usages": [
+      {
+        "chunk": "feel annoyed",
+        "sentence": "I felt annoyed when my flight was delayed again.",
+        "translation": "当我的航班再次延误时，我觉得很烦躁。",
+        "role": "心理感受"
+      },
+      {
+        "chunk": "annoyed with",
+        "sentence": "She was annoyed with herself for making such a silly mistake.",
+        "translation": "她为自己犯了这么蠢的错误而感到恼火。",
+        "role": "介词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "annoying",
+        "tip": "ed结尾表示“人感到烦”，ing结尾表示“事物本身很烦人”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "annoyed",
+        "scenario": "因琐事感到有些不爽、烦躁的。"
+      },
+      {
+        "word": "irritated",
+        "scenario": "被反复挑逗或刺激后，神经紧绷、极其不耐烦的。"
+      },
+      {
+        "word": "upset",
+        "scenario": "内心失落、难过或生气的。"
+      }
+    ],
+    "memory_hook": "annoy加了ed，变成形容词“感到烦躁的”，对号入座人的情绪。",
+    "pos": "adj."
+  },
+  {
+    "id": 619,
+    "word": "bore",
+    "phonetic": "/bɔːr/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "无聊到灵肉分离、只想原地抠脚的痛苦",
+      "imagery": "坐在台下听一场毫无营养、满篇假大空的冗长讲座，台上的领导滔滔不绝，台下的你哈欠连天，感觉每一秒钟都像过了一个世纪。"
+    },
+    "usages": [
+      {
+        "chunk": "bore someone to death",
+        "sentence": "His endless stories about his golf game bore me to death.",
+        "translation": "他没完没了讲他打高尔夫的事，简直无聊死我了。",
+        "role": "极度无聊"
+      },
+      {
+        "chunk": "what a bore",
+        "sentence": "Having to stay at home all weekend is such a bore.",
+        "translation": "整个周末都得呆在家里，真没劲透了。",
+        "role": "感叹表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "born",
+        "tip": "多一个字母n。born是出生，bore是使厌烦（过去式也可以是bear的过去式）。"
+      },
+      {
+        "word": "boat",
+        "tip": "字母r变成t。boat是船，bore是无聊。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bore",
+        "scenario": "让人觉得无聊、乏味（动词）。"
+      },
+      {
+        "word": "tire",
+        "scenario": "让人感到疲倦、精疲力竭。"
+      }
+    ],
+    "memory_hook": "波儿（bore）讲的故事太老套了，听得人直打哈欠，真无聊。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 620,
+    "word": "boring",
+    "phonetic": "/ˈbɔːrɪŋ/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "散发着枯燥气息、能把活人憋闷坏的",
+      "imagery": "看着窗外灰蒙蒙的雨天，屋里空无一人，电视里放着重播了八百遍的肥皂剧，整个世界无趣到了极点，这就是boring。"
+    },
+    "usages": [
+      {
+        "chunk": "boring lecture",
+        "sentence": "Half of the students fell asleep during the boring lecture.",
+        "translation": "一半的学生在这个枯燥的讲座中睡着了。",
+        "role": "修饰事物"
+      },
+      {
+        "chunk": "life is boring",
+        "sentence": "Without hobbies, daily life can become very boring.",
+        "translation": "如果没有爱好，日常生活会变得非常乏味。",
+        "role": "生活状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bored",
+        "tip": "bored指人感到无聊，boring指事物本身无聊。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "boring",
+        "scenario": "常规的、缺乏趣味的无聊。"
+      },
+      {
+        "word": "dull",
+        "scenario": "死气沉沉的、暗淡无趣的（天气或性格）。"
+      },
+      {
+        "word": "tedious",
+        "scenario": "因繁琐、重复而极其枯燥的。"
+      }
+    ],
+    "memory_hook": "bore（无聊）+ ing（令人……的），合起来就是“让人直犯困的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 621,
+    "word": "tedious",
+    "phonetic": "/ˈtiːdiəs/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "又长又碎、折磨人耐心的机械式繁琐",
+      "imagery": "想象你坐在办公桌前，面对着一万行错乱的Excel表格，需要人工一行行核对、复制、粘贴。这种没完没了的机械重复，折磨得人头皮发麻。"
+    },
+    "usages": [
+      {
+        "chunk": "tedious task",
+        "sentence": "Data entry can be a very tedious task.",
+        "translation": "录入数据可能是一项非常繁琐枯燥的工作。",
+        "role": "工作场景"
+      },
+      {
+        "chunk": "tedious process",
+        "sentence": "Applying for a visa is often a long and tedious process.",
+        "translation": "申请签证通常是一个漫长而繁琐的过程。",
+        "role": "流程描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hideous",
+        "tip": "押韵词。hideous是丑陋恐怖的，tedious是繁琐枯燥的。"
+      },
+      {
+        "word": "previous",
+        "tip": "词尾相似。previous是先前的，tedious是枯燥的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tedious",
+        "scenario": "强调因为繁琐、冗长、机械而极其折磨人。"
+      },
+      {
+        "word": "boring",
+        "scenario": "泛指一切没意思、无聊的人或事。"
+      },
+      {
+        "word": "repetitive",
+        "scenario": "强调机械重复的（不一定痛苦，但单调）。"
+      }
+    ],
+    "memory_hook": "“梯队的（te-di-ous）”工作太多了，层层叠叠、又繁琐又无聊。",
+    "pos": "adj."
+  },
+  {
+    "id": 622,
+    "word": "dull",
+    "phonetic": "/dʌl/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "像一把生锈的钝刀，切东西费劲，人也变得迟钝无趣。",
+      "imagery": "想象一把钝了的剪刀，无论怎么用力都只能把纸扯破，切不出利落的口子；天气阴沉得像蒙了一层洗不净的灰布，连空气都透着无聊和乏味。"
+    },
+    "usages": [
+      {
+        "chunk": "a dull pain",
+        "sentence": "She felt a dull pain in her lower back after hours of sitting.",
+        "translation": "她坐了几个小时后，感到下背部一阵闷痛。",
+        "role": "身体钝痛"
+      },
+      {
+        "chunk": "life is dull",
+        "sentence": "He finds routine office life incredibly dull and uninspiring.",
+        "translation": "他觉得日复一日的办公室生活无聊透顶，毫无灵感。",
+        "role": "生活乏味"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "skull",
+        "tip": "头骨。比dull多了一个sk-，想象坚硬的头骨保护着大脑。"
+      },
+      {
+        "word": "null",
+        "tip": "无效的、等于零的。把dull的d换成n，就是数学里的“空/零”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "boring",
+        "scenario": "最日常的“无聊”，指某件事或人直白地让人觉得没意思。"
+      },
+      {
+        "word": "tedious",
+        "scenario": "强调因为繁琐、重复而带来的枯燥和心烦。"
+      }
+    ],
+    "memory_hook": "读音像“搭儿”——大热天搭个破棚子，里面闷热又无趣，整个人都变得dull（迟钝无聊）了。",
+    "pos": "adj."
+  },
+  {
+    "id": 623,
+    "word": "bother",
+    "phonetic": "/ˈbɒðə(r)/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "像蚊子在耳边嗡嗡叫，或者自己嫌麻烦懒得动弹。",
+      "imagery": "正在聚精会神看剧时，旁边总有人不停地碎碎念打扰你；或者你想做饭，但一想到洗锅刷碗的繁琐就直摆手：算了吧，太bother了，懒得费劲。"
+    },
+    "usages": [
+      {
+        "chunk": "don't bother",
+        "sentence": "Don't bother cooking tonight; we can just order takeout.",
+        "translation": "今晚别费劲做饭了，我们直接点外卖吧。",
+        "role": "劝人免去麻烦"
+      },
+      {
+        "chunk": "bother someone",
+        "sentence": "Sorry to bother you, but could you help me with this form?",
+        "translation": "抱歉打扰一下，你能帮我填一下这个表格吗？",
+        "role": "礼貌打扰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "brother",
+        "tip": "兄弟。只比bother少了一个r的错觉？不对，brother多了一个r在开头，但长得极像，别把兄弟当成麻烦。"
+      },
+      {
+        "word": "ather",
+        "tip": "无此常见词。注意中间是-oth-，读音咬舌头。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "annoy",
+        "scenario": "侧重于惹人生气、心烦。"
+      },
+      {
+        "word": "trouble",
+        "scenario": "带来实质性的麻烦或困难。"
+      }
+    ],
+    "memory_hook": "“拔牙”的谐音。拔牙又疼又麻烦，千万别去bother（自找麻烦/打扰）牙医了。",
+    "pos": "v."
+  },
+  {
+    "id": 624,
+    "word": "disturb",
+    "phonetic": "/dɪˈstɜːb/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "打破原本平静的状态，像在水面上扔了块石头激起涟漪。",
+      "imagery": "本来图书馆里鸦雀无声、岁月静好，突然有人手机外放视频，那刺耳的声音瞬间把全场的宁静给“搅合”了，大家纷纷皱眉向他看去。"
+    },
+    "usages": [
+      {
+        "chunk": "do not disturb",
+        "sentence": "She hung a 'Do Not Disturb' sign on her hotel room door.",
+        "translation": "她在酒店房间门上挂了块“请勿打扰”的牌子。",
+        "role": "经典酒店提示"
+      },
+      {
+        "chunk": "disturb the peace",
+        "sentence": "Playing loud music at midnight can disturb the peace.",
+        "translation": "半夜放很大声的音乐会扰乱治安/平静。",
+        "role": "扰乱平静"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disaster",
+        "tip": "灾难。虽然都有dis-开头，但disturb是打扰，disaster是天灾人祸。"
+      },
+      {
+        "word": "turbine",
+        "tip": "涡轮。词尾长得有点像，但含义风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "interrupt",
+        "scenario": "专门指打断别人的说话或正在进行的动作。"
+      },
+      {
+        "word": "disrupt",
+        "scenario": "强调彻底破坏、打乱正常的秩序或流程。"
+      }
+    ],
+    "memory_hook": "dis（否定、破坏）+ turb（旋转、骚动）。把原本转得好好的局势搅乱，就是disturb（打扰）。",
+    "pos": "v."
+  },
+  {
+    "id": 625,
+    "word": "trouble",
+    "phonetic": "/ˈtrʌbl/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "生活里掉进坑里的糟心事，让人头大、直呼倒霉。",
+      "imagery": "想象你赶着去面试，车却在半路爆胎了，雨还哗哗地下，鞋子也湿透了——这种一团乱麻、让你焦头烂额的窘境，就是标准的trouble。"
+    },
+    "usages": [
+      {
+        "chunk": "get into trouble",
+        "sentence": "He always manages to get into trouble whenever he travels alone.",
+        "translation": "他每次独自旅行总能惹上麻烦。",
+        "role": "陷入麻烦"
+      },
+      {
+        "chunk": "save trouble",
+        "sentence": "Buying pre-cut vegetables can save a lot of trouble in the kitchen.",
+        "translation": "买切好的蔬菜可以在厨房省去不少麻烦。",
+        "role": "省去麻烦"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "double",
+        "tip": "双倍的。把tr换成d就是double，双倍的麻烦简直让人崩溃。"
+      },
+      {
+        "word": "bubble",
+        "tip": "泡泡。把tr换成b就是气泡，一戳就破。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "problem",
+        "scenario": "偏向客观需要解决的数学题、技术难题等。"
+      },
+      {
+        "word": "difficulty",
+        "scenario": "指过程中的阻碍或艰难程度。"
+      }
+    ],
+    "memory_hook": "“踏破”的谐音。鞋子踏破了，出门全是trouble（麻烦事），真倒霉！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 626,
+    "word": "troublesome",
+    "phonetic": "/ˈtrʌblsəm/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "像一块甩不掉的牛皮糖，虽然不致命，但极其折腾人。",
+      "imagery": "家里那个老旧的水龙头总是时不时滴水，修了好几次过几天又开始漏，换新的又嫌贵——这种让人心里长草、反反复复的磨人琐事，就是troublesome。"
+    },
+    "usages": [
+      {
+        "chunk": "a troublesome cough",
+        "sentence": "He has been dealing with a troublesome cough for weeks.",
+        "translation": "他这几周一直被一阵缠绵不愈的咳嗽折磨。",
+        "role": "磨人的病痛"
+      },
+      {
+        "chunk": "troublesome task",
+        "sentence": "Dealing with tax paperwork is always a troublesome task.",
+        "translation": "处理税务文件一直是个让人头疼的繁琐任务。",
+        "role": "繁琐的任务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "handsome",
+        "tip": "帅气的。都是 -some 结尾（表示“具有某种倾向的”），但一个让人头疼，一个让人心动。"
+      },
+      {
+        "word": "awesome",
+        "tip": "极棒的。同样是 -some 后缀，意思完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "annoying",
+        "scenario": "指单纯招人烦、让人起急。"
+      },
+      {
+        "word": "burdensome",
+        "scenario": "侧重像挑担子一样沉重、压得人喘不过气。"
+      }
+    ],
+    "memory_hook": "trouble（麻烦）+ some（后缀：多……的）。浑身都是麻烦的，自然就是让人头疼的troublesome。",
+    "pos": "adj."
+  },
+  {
+    "id": 627,
+    "word": "burden",
+    "phonetic": "/ˈbɜːdn/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "肩膀上压着沉甸甸的沙袋，每走一步都直不起腰。",
+      "imagery": "山区挑山工肩膀上挑着几十斤重的货物，脊梁骨被压得弯弯的，每迈出一步山路都大汗淋漓；心里也一样，背负着沉重的债务或秘密时，那种透不过气的压迫感就是burden。"
+    },
+    "usages": [
+      {
+        "chunk": "heavy burden",
+        "sentence": "Carrying such a heavy financial burden can cause severe stress.",
+        "translation": "承担如此沉重的经济负担会导致严重的精神压力。",
+        "role": "沉重的负担"
+      },
+      {
+        "chunk": "ease the burden",
+        "sentence": "The new tax policy aims to ease the burden on small businesses.",
+        "translation": "新税收政策旨在减轻小企业的负担。",
+        "role": "减轻负担"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "garden",
+        "tip": "花园。只把开头的b换成g，花园是放松的地方，burden是压力的源泉。"
+      },
+      {
+        "word": "bardon",
+        "tip": "无此词。注意拼写是 -den 结尾，不是 -don。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "load",
+        "scenario": "泛指装载的货物或心理上的重担，比较中性。"
+      },
+      {
+        "word": "weight",
+        "scenario": "字面是重量，常比喻压在心头的精神压力。"
+      }
+    ],
+    "memory_hook": "“爸的恩”谐音。爸爸为了养家，默默扛起全家的burden（重担），我们要体谅父亲的辛苦。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 628,
+    "word": "cheer",
+    "phonetic": "/tʃɪə(r)/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "像足球场上突然爆发出的大合唱，把整个人点燃了。",
+      "imagery": "当支持的队伍在最后一秒踢进绝杀球，全场数万名观众瞬间从座位上弹起来，高举双臂疯狂呐喊、挥舞毛巾，那种热血沸腾、喜庆欢呼的氛围扑面而来。"
+    },
+    "usages": [
+      {
+        "chunk": "cheer for",
+        "sentence": "The crowd gathered in the stadium to cheer for their home team.",
+        "translation": "人群聚集在体育场里为他们的主队加油呐喊。",
+        "role": "为主队加油"
+      },
+      {
+        "chunk": "cheer up",
+        "sentence": "Cheer up! Things will get better tomorrow.",
+        "translation": "振作点！明天会好起来的。",
+        "role": "劝人开心/振作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chair",
+        "tip": "椅子。把ee换成ai，坐在chair上可不能随便cheer（欢呼）。"
+      },
+      {
+        "word": "beer",
+        "tip": "啤酒。韵脚一样，喝着beer看着球赛，忍不住大声cheer。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "applaud",
+        "scenario": "侧重于用热烈的鼓掌来表达赞赏和认可。"
+      },
+      {
+        "word": "encourage",
+        "scenario": "长期的精神鼓励、给别人打气撑腰。"
+      }
+    ],
+    "memory_hook": "“企鹅”的谐音。南极的企鹅集体跳舞庆祝，大家一起cheer（欢呼）！",
+    "pos": "v. / n."
+  },
+  {
+    "id": 629,
+    "word": "cheerful",
+    "phonetic": "/ˈtʃɪəfl/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "像自带一个小太阳，走到哪里就把笑声和暖意带到哪里。",
+      "imagery": "推开咖啡馆的门，迎面撞上一个店员，她正系着围裙哼着轻快的歌，脸上挂着毫无阴霾的灿烂笑容，眼神亮晶晶的，看一眼就让人觉得今天心情也变好了。"
+    },
+    "usages": [
+      {
+        "chunk": "cheerful disposition",
+        "sentence": "Despite all her hardships, she maintains a cheerful disposition.",
+        "translation": "尽管历经艰难，她依然保持着乐观开朗的性格。",
+        "role": "性格开朗"
+      },
+      {
+        "chunk": "cheerful voice",
+        "sentence": "He answered the phone in a bright and cheerful voice.",
+        "translation": "他用清脆愉快的语气接了电话。",
+        "role": "语气欢快"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "careful",
+        "tip": "仔细的。长得极像！careful是小心翼翼，cheerful是高高兴兴，千万别看混。"
+      },
+      {
+        "word": "fearful",
+        "tip": "害怕的。字尾都是 -ful，但一个是乐天派，一个是胆小鬼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "joyful",
+        "scenario": "内心充满极大喜悦的，偏书面或盛大节日感。"
+      },
+      {
+        "word": "happy",
+        "scenario": "最通用、最高频的“开心、快乐”。"
+      }
+    ],
+    "memory_hook": "cheer（欢呼）+ ful（充满的）。心里充满欢呼声和阳光的人，当然是个cheerful（乐观开朗）的开心果。",
+    "pos": "adj."
+  },
+  {
+    "id": 630,
+    "word": "clap",
+    "phonetic": "/klæp/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "双手掌心猛地一合，发出清脆响亮的“啪啪”声。",
+      "imagery": "精彩的魔术表演结束时，台下观众齐刷刷伸出双手，用力拍击手掌，清脆的掌声如潮水般涌向舞台中央，表达内心的惊叹与赞许。"
+    },
+    "usages": [
+      {
+        "chunk": "clap one's hands",
+        "sentence": "The children began to clap their hands in excitement.",
+        "translation": "孩子们兴奋地鼓起掌来。",
+        "role": "拍手鼓掌"
+      },
+      {
+        "chunk": "give a clap",
+        "sentence": "Let's give a big clap for our guest speaker today.",
+        "translation": "让我们为今天的特邀演讲嘉宾热烈鼓掌。",
+        "role": "给个掌声"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cap",
+        "tip": "帽子。少了一个l，戴在头上可拍不响。"
+      },
+      {
+        "word": "crab",
+        "tip": "螃蟹。把p换成b，横着走路的螃蟹可不会clap（鼓掌）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "applaud",
+        "scenario": "正式场合的鼓掌喝彩，范围比clap更广。"
+      },
+      {
+        "word": "slap",
+        "scenario": "把手掌打在别人脸或物体上，动作相似但带有攻击性。"
+      }
+    ],
+    "memory_hook": "“开啦拍”的谐音。演出一开场，大家就赶紧clap（鼓掌）叫好。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 631,
+    "word": "celebrate",
+    "phonetic": "/ˈselɪbreɪt/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "开香槟、切蛋糕，把快乐放大并向全世界宣告这一天很特别。",
+      "imagery": "办公室里大家围站在一起，香槟的塞子“砰”的一声飞向天花板，泡沫四溅，所有人举起纸杯高喊干杯，庆祝项目终于顺利拿下。"
+    },
+    "usages": [
+      {
+        "chunk": "celebrate a birthday",
+        "sentence": "We are planning to celebrate her birthday at a nice Italian restaurant.",
+        "translation": "我们正计划去一家不错的意大利餐厅给她过生日。",
+        "role": "庆祝生日"
+      },
+      {
+        "chunk": "celebrate success",
+        "sentence": "The team went out for dinner to celebrate their hard-won success.",
+        "translation": "团队出去聚餐，庆祝他们来之不易的成功。",
+        "role": "庆祝成功"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "celery",
+        "tip": "芹菜。前面拼写很像（cel-），但吃芹菜可不是在庆祝。"
+      },
+      {
+        "word": "celebrity",
+        "tip": "名人。词根同源，名人总是在聚光灯下被人们celebrate（庆祝/追捧）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "observe",
+        "scenario": "偏向庄重、传统地“庆祝或遵守”节日、仪式。"
+      },
+      {
+        "word": "party",
+        "scenario": "作为动词时，指大肆聚会、狂欢庆祝。"
+      }
+    ],
+    "memory_hook": "cel（谐音“赛”或“喜”）+ brate（创造）。把喜庆的氛围创造出来，就是celebrate（庆祝）。",
+    "pos": "v."
+  },
+  {
+    "id": 632,
+    "word": "congratulate",
+    "phonetic": "/kənˈɡrætʃuleɪt/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "向取得好成绩的人表达祝贺，握手道喜。",
+      "imagery": "想象朋友考上大学，你快步走过去重重地拍着他的肩膀说：“真有你的，恭喜啊！”这种把喜悦传递给对方的动作就是 congratulate。"
+    },
+    "usages": [
+      {
+        "chunk": "congratulate sb on sth",
+        "sentence": "I want to congratulate you on your promotion.",
+        "translation": "我想为你的晋升向你表示祝贺。",
+        "role": "向某人喜事道贺"
+      },
+      {
+        "chunk": "congratulate oneself",
+        "sentence": "She congratulated herself on making the right choice.",
+        "translation": "她为自己做出正确的选择而感到沾沾自喜。",
+        "role": "自我表扬"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "celebrate",
+        "tip": "congratulate 是向某人“道喜”，而 celebrate 是大家一起“庆祝/狂欢”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "congratulate",
+        "scenario": "用于正式或真诚地向具体某个人表达祝贺。"
+      },
+      {
+        "word": "compliment",
+        "scenario": "侧重于对别人的外表、才华等进行赞美。"
+      }
+    ],
+    "memory_hook": "con（共同）+ grat（高兴）+ ulate（动词后缀），大家一起高兴，就是向你道喜。",
+    "pos": "v."
+  },
+  {
+    "id": 633,
+    "word": "congratulation",
+    "phonetic": "/kənˌɡrætʃuˈleɪʃn/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "把祝贺的话说出口，通常用复数形式表达喜悦。",
+      "imagery": "脑海中浮现婚礼或者毕业典礼上，大家齐声高喊“Congratulations!”并抛起帽子的热闹欢腾场景。"
+    },
+    "usages": [
+      {
+        "chunk": "offer one's congratulations",
+        "sentence": "Please accept my warmest congratulations.",
+        "translation": "请接受我最热烈的祝贺。",
+        "role": "表达恭喜"
+      },
+      {
+        "chunk": "congratulations on",
+        "sentence": "Congratulations on passing the driving test!",
+        "translation": "恭喜你通过驾照考试！",
+        "role": "日常道贺"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "congratulate",
+        "tip": "congratulate 是动词（道喜），congratulation 是名词（祝贺的话）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "congratulations",
+        "scenario": "最常用的道贺用语，多用复数。"
+      },
+      {
+        "word": "felicitations",
+        "scenario": "极其正式的书面祝贺用语，日常极少用。"
+      }
+    ],
+    "memory_hook": "动词加 -ion 变成名词，复数形式常用于直接对别人说“恭喜恭喜”。",
+    "pos": "n."
+  },
+  {
+    "id": 634,
+    "word": "festival",
+    "phonetic": "/ˈfestɪvl/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "大家聚在一起吃喝玩乐的盛大节日或庆典。",
+      "imagery": "想象春节或音乐节上满街的彩灯、震耳欲聋的音乐、熙熙攘攘的人群和空气中弥漫的快乐气息。"
+    },
+    "usages": [
+      {
+        "chunk": "music festival",
+        "sentence": "We are going to a huge music festival this weekend.",
+        "translation": "我们这个周末要去看一个大型音乐节。",
+        "role": "文娱活动"
+      },
+      {
+        "chunk": "traditional festival",
+        "sentence": "The Mid-Autumn Festival is a traditional Chinese festival.",
+        "translation": "中秋节是一个中国传统节日。",
+        "role": "传统佳节"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "feast",
+        "tip": "feast 指“盛宴、大餐”，festival 指持续时间较长的“节日、会演”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "festival",
+        "scenario": "强调带有庆祝性质的节日、文化节或音乐节。"
+      },
+      {
+        "word": "holiday",
+        "scenario": "可以指法定假日，也可以指休息放假的假期。"
+      }
+    ],
+    "memory_hook": "fest（狂欢、宴会）+ ival，让人忍不住想去凑热闹狂欢的日子就是节日。",
+    "pos": "n."
+  },
+  {
+    "id": 635,
+    "word": "balloon",
+    "phonetic": "/bəˈluːn/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "吹满了气、圆滚滚且随时会飘走的彩色气球。",
+      "imagery": "一个小男孩手里抓着一束五颜六色的氢气球，风一吹，气球晃晃悠悠地往天上飘。"
+    },
+    "usages": [
+      {
+        "chunk": "blow up a balloon",
+        "sentence": "It took him a long time to blow up the balloon.",
+        "translation": "他花了很长时间才把气球吹大。",
+        "role": "吹气球"
+      },
+      {
+        "chunk": "hot air balloon",
+        "sentence": "We watched the hot air balloons rise into the sky.",
+        "translation": "我们看着热气球升上天空。",
+        "role": "热气球"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bullet",
+        "tip": "bullet 是子弹，balloon 是气球，千万别把气球当子弹吹。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "balloon",
+        "scenario": "指充气的橡胶气球或热气球。"
+      }
+    ],
+    "memory_hook": "ball（球）+ oon（大后缀），大圆球加上皮质感，就是气球。",
+    "pos": "n."
+  },
+  {
+    "id": 636,
+    "word": "pool",
+    "phonetic": "/puːl/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "一汪清澈的水池，或者大家凑在一起的资源池。",
+      "imagery": "夏日阳光下碧蓝的游泳池水波粼粼，旁边躺着休息的人，或者几个人把钱凑在一起形成的资金池。"
+    },
+    "usages": [
+      {
+        "chunk": "swimming pool",
+        "sentence": "The kids are having fun in the swimming pool.",
+        "translation": "孩子们在游泳池里玩得很开心。",
+        "role": "游泳池"
+      },
+      {
+        "chunk": "car pool",
+        "sentence": "We share a car pool to save gas money.",
+        "translation": "我们拼车上下班来省油钱。",
+        "role": "拼车同盟"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "poor",
+        "tip": "pool 带双 o 是水池，poor 带 r 是贫穷的，别拼错了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pool",
+        "scenario": "人工水池、游泳池，或共享的资源集合。"
+      },
+      {
+        "word": "pond",
+        "scenario": "指自然的、通常在户外的池塘。"
+      }
+    ],
+    "memory_hook": "联想：p（屁）+ ool（屋里），在屋里憋了个屁，噗通一声跳进水池（pool）。",
+    "pos": "n."
+  },
+  {
+    "id": 637,
+    "word": "fortune",
+    "phonetic": "/ˈfɔːrtʃən/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "命运之神眷顾带来的好运，或者一大笔巨额财富。",
+      "imagery": "转动命运的幸运轮盘，指针刚好停在大奖上，不仅带来了好运气，还顺便砸来一座金山。"
+    },
+    "usages": [
+      {
+        "chunk": "make a fortune",
+        "sentence": "He made a fortune in the tech industry.",
+        "translation": "他在科技行业赚了一大笔钱。",
+        "role": "发大财"
+      },
+      {
+        "chunk": "tell someone's fortune",
+        "sentence": "She went to a gypsy to have her fortune told.",
+        "translation": "她去找吉普赛人算命。",
+        "role": "算命"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fortunate",
+        "tip": "fortune 是名词（财富/运气），fortunate 是形容词（幸运的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wealth",
+        "scenario": "侧重于拥有金钱和资产的“财富”本身。"
+      },
+      {
+        "word": "luck",
+        "scenario": "纯粹指运气好坏，没有财富的意思。"
+      }
+    ],
+    "memory_hook": "fort（城堡）+ une，守住城堡就能发大财，既代表运气又代表财富。",
+    "pos": "n."
+  },
+  {
+    "id": 638,
+    "word": "fortunate",
+    "phonetic": "/ˈfɔːrtʃənət/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "觉得自己运气真好、被老天爷保佑的。",
+      "imagery": "出门眼看要迟到，结果刚好赶上最后一班末班车，拍拍胸口长舒一口气：“我太幸运了！”"
+    },
+    "usages": [
+      {
+        "chunk": "be fortunate to do sth",
+        "sentence": "I am fortunate to have such supportive friends.",
+        "translation": "我很幸运能有这么支持我的朋友。",
+        "role": "感到庆幸"
+      },
+      {
+        "chunk": "fortunate enough",
+        "sentence": "She was fortunate enough to win the scholarship.",
+        "translation": "她足够幸运，赢得了奖学金。",
+        "role": "足够幸运"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unfortunately",
+        "tip": "fortunate 是幸运，加了前缀 un- 和后缀 -ly 就变成不幸地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lucky",
+        "scenario": "更日常、口语化的“幸运”。"
+      },
+      {
+        "word": "fortunate",
+        "scenario": "书面色彩更浓，常指因客观条件好而感到“庆幸”。"
+      }
+    ],
+    "memory_hook": "fortune（运气）+ ate（形容词后缀），沾了运气的光，就是幸运的。",
+    "pos": "adj."
+  },
+  {
+    "id": 639,
+    "word": "fortunately",
+    "phonetic": "/ˈfɔːrtʃənətli/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "万幸的是，还好有惊无险地发生了好事。",
+      "imagery": "开车在路上突然爆胎，正绝望时发现旁边刚好是个修理厂，双手合十感叹：“幸亏啊！”"
+    },
+    "usages": [
+      {
+        "chunk": "fortunately for sb",
+        "sentence": "Fortunately for us, the rain stopped just in time.",
+        "translation": "对我们来说很幸运的是，雨及时停了。",
+        "role": "幸亏有"
+      },
+      {
+        "chunk": "fortunately, ...",
+        "sentence": "Fortunately, nobody was hurt in the accident.",
+        "translation": "幸好，事故中没有人受伤。",
+        "role": "句首副词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unfortunate",
+        "tip": "看清词首有没有否定前缀 un-，意思完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "luckily",
+        "scenario": "口语中用得更多、更随意的“幸亏”。"
+      },
+      {
+        "word": "fortunately",
+        "scenario": "稍微正式一点，常放在句首引出好消息。"
+      }
+    ],
+    "memory_hook": "fortunate（幸运的）+ ly（副词后缀），幸运地，也就是“幸亏/万幸”。",
+    "pos": "adv."
+  },
+  {
+    "id": 640,
+    "word": "unfortunate",
+    "phonetic": "/ʌnˈfɔːrtʃənət/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "倒霉的、让人感到遗憾和不走运的。",
+      "imagery": "兴高采烈去海边度假，结果连下三天暴雨，只能在酒店看天花板，一脸无奈地觉得真倒霉。"
+    },
+    "usages": [
+      {
+        "chunk": "an unfortunate event",
+        "sentence": "That was an unfortunate incident we should forget.",
+        "translation": "那是我们应该忘记的一件不幸的事。",
+        "role": "倒霉的事"
+      },
+      {
+        "chunk": "it is unfortunate that",
+        "sentence": "It is unfortunate that you missed the party.",
+        "translation": "真遗憾你错过了派对。",
+        "role": "感到遗憾"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fortunate",
+        "tip": "un- 是否定前缀，去掉它就是幸运，加上它就是不幸。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unlucky",
+        "scenario": "偏口语，指运气背、倒霉。"
+      },
+      {
+        "word": "unfortunate",
+        "scenario": "更委婉、得体地表达“不幸的、令人遗憾的”。"
+      }
+    ],
+    "memory_hook": "un（不）+ fortunate（幸运的），背离了幸运，自然就是倒霉、不幸的。",
+    "pos": "adj."
+  },
+  {
+    "id": 641,
+    "word": "unfortunately",
+    "phonetic": "/ʌnˈfɔːrtʃənətli/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "不凑巧的是，偏偏在这个时候出幺蛾子了。",
+      "imagery": "满怀期待去约会，结果刚出门天空就下起暴雨，叹着气对电话说：“不巧的是，我被困在路上了。”"
+    },
+    "usages": [
+      {
+        "chunk": "unfortunately not",
+        "sentence": "Can you help me? Unfortunately not.",
+        "translation": "你能帮我吗？很遗憾不能。",
+        "role": "遗憾拒绝"
+      },
+      {
+        "chunk": "unfortunately for",
+        "sentence": "Unfortunately for him, he missed the train.",
+        "translation": "很不凑巧他错过了火车。",
+        "role": "对某人不幸的是"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fortunately",
+        "tip": "注意千万别漏写了 un-，否则意思直接从“幸亏”变成“不巧”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unluckily",
+        "scenario": "直白的倒霉、不走运。"
+      },
+      {
+        "word": "unfortunately",
+        "scenario": "礼貌而遗憾地指出坏消息、不巧的情况。"
+      }
+    ],
+    "memory_hook": "un + fortunate + ly，不幸运地，也就是日常口中的“很不巧、遗憾的是”。",
+    "pos": "adv."
+  },
+  {
+    "id": 642,
+    "word": "fate",
+    "phonetic": "/feɪt/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "不可抗拒的命运轨迹，像终点站的铁轨一样注定。",
+      "imagery": "想象你在一个巨大的迷宫里奔跑，无论怎么转弯，头顶上那只无形的大手早已画好了终点红叉。这就是你的命，躲也躲不掉。"
+    },
+    "usages": [
+      {
+        "chunk": "seal someone's fate",
+        "sentence": "His careless mistake sealed his fate in the competition.",
+        "translation": "他粗心的失误注定了他在这次比赛中的结局。",
+        "role": "决定命运"
+      },
+      {
+        "chunk": "leave things to fate",
+        "sentence": "There is nothing more we can do, so we have to leave it to fate.",
+        "translation": "我们无能为力了，只能听天由命。",
+        "role": "听天由命"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "face",
+        "tip": "把t换成c。face是脸或面对，fate是命运。"
+      },
+      {
+        "word": "rate",
+        "tip": "把f换成r。rate是比率，fate是命运。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "destiny",
+        "scenario": "偏向宏大、积极的宏伟使命或好运结局。"
+      },
+      {
+        "word": "doom",
+        "scenario": "专指不可避免的灾难性毁灭结局。"
+      }
+    ],
+    "memory_hook": "发音联想“费特” -> 费尽心机也没用，一切都是命（fate）。",
+    "pos": "n."
+  },
+  {
+    "id": 643,
+    "word": "wealth",
+    "phonetic": "/welθ/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "看得见的巨额财富与精神宝藏，满满当当的安全感。",
+      "imagery": "推开地下室的大门，里面堆满了金币、珠宝和古董，甚至连空气中都弥漫着金钱的味道，这就是 wealth 带来的那种踏实的富足感。"
+    },
+    "usages": [
+      {
+        "chunk": "accumulate wealth",
+        "sentence": "He spent decades working hard to accumulate wealth for his family.",
+        "translation": "他花了几十年努力工作为家人积累财富。",
+        "role": "积累财富"
+      },
+      {
+        "chunk": "a wealth of",
+        "sentence": "The experienced teacher shared a wealth of knowledge with us.",
+        "translation": "这位经验丰富的老师与我们分享了丰富的知识。",
+        "role": "丰富的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "health",
+        "tip": "把w换成h。health是健康，wealth是财富，身体健康是最大的财富。"
+      },
+      {
+        "word": "stealth",
+        "tip": "st+ealth。stealth是秘密潜行，wealth是财富。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fortune",
+        "scenario": "既可指巨额财富，也可指好运气。"
+      },
+      {
+        "word": "riches",
+        "scenario": "偏向具体可见的物质钱财。"
+      }
+    ],
+    "memory_hook": "health（健康）加上w（win赢），赢得了健康和财富（wealth）。",
+    "pos": "n."
+  },
+  {
+    "id": 644,
+    "word": "wealthy",
+    "phonetic": "/ˈwelθi/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "口袋鼓鼓、出手阔绰的富豪状态。",
+      "imagery": "一个穿着高定西装的人从劳斯莱斯里下来，去高级餐厅连菜单都不看直接点最贵的主食，浑身上下写满了“老子有钱”四个字。"
+    },
+    "usages": [
+      {
+        "chunk": "wealthy family",
+        "sentence": "She was born into a wealthy family in downtown London.",
+        "translation": "她出生于伦敦市中心的一个富裕家庭。",
+        "role": "富裕家庭"
+      },
+      {
+        "chunk": "wealthy individual",
+        "sentence": "The project was funded by a wealthy individual.",
+        "translation": "这个项目由一位富有的个人资助。",
+        "role": "富裕个人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "healthy",
+        "tip": "把w换成h。healthy是健康的，wealthy是有钱的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rich",
+        "scenario": "最日常、直接的“有钱”，口语常用。"
+      },
+      {
+        "word": "affluent",
+        "scenario": "书面或正式用语，指富裕、富饶的社会阶层或地区。"
+      }
+    ],
+    "memory_hook": "wealth（财富）加 y 变成形容词，有钱的（wealthy）。",
+    "pos": "adj."
+  },
+  {
+    "id": 645,
+    "word": "poverty",
+    "phonetic": "/ˈpɒvəti/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "口袋空空、吃了上顿没下顿的极端贫穷困境。",
+      "imagery": "寒风呼啸的冬夜，一间四处漏风的破木屋里，只有一碗见底的稀粥和瑟瑟发抖的孩子，这就是 poverty 带来的彻骨清贫。"
+    },
+    "usages": [
+      {
+        "chunk": "live in poverty",
+        "sentence": "Millions of people still live in extreme poverty around the world.",
+        "translation": "世界上仍有数百万人生活在极度贫困之中。",
+        "role": "生活在贫困中"
+      },
+      {
+        "chunk": "escape poverty",
+        "sentence": "Education is the best way for them to escape poverty.",
+        "translation": "教育是他们摆脱贫困的最好途径。",
+        "role": "摆脱贫困"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "property",
+        "tip": "容易在拼写上眼花。property是财产，poverty是贫困，刚好反义词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "destitution",
+        "scenario": "指赤贫、衣食无着落的极端绝境。"
+      },
+      {
+        "word": "hardship",
+        "scenario": "指生活艰难、缺衣少食的困顿时期。"
+      }
+    ],
+    "memory_hook": "联想“破屋儿蒂” -> 家里破得连屋顶都没有了，陷入贫困（poverty）。",
+    "pos": "n."
+  },
+  {
+    "id": 646,
+    "word": "poor",
+    "phonetic": "/pʊə(r)/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "不仅指没钱，也可以是质量拉胯或让人心生怜悯的倒霉样。",
+      "imagery": "看着小流浪狗在雨中瑟瑟发抖，你心里直犯嘀咕：“真可怜（poor dog）”；或者拿到一张考了20分的卷子，心里感叹：“这成绩真烂（poor score）”。"
+    },
+    "usages": [
+      {
+        "chunk": "poor quality",
+        "sentence": "I returned the jacket because of its poor quality.",
+        "translation": "因为质量太差，我把夹克退了。",
+        "role": "质量差"
+      },
+      {
+        "chunk": "poor guy",
+        "sentence": "Poor guy, he missed his flight by literally one minute.",
+        "translation": "真倒霉的家伙，他差整整一分钟没赶上飞机。",
+        "role": "真可怜"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pour",
+        "tip": "同音词陷阱。pour是倾倒液体，poor是贫穷或可怜。"
+      },
+      {
+        "word": "door",
+        "tip": "把p换成d。door是门，poor是穷。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "needy",
+        "scenario": "强调物质上极度匮乏、需要救济的穷。"
+      },
+      {
+        "word": "pitiful",
+        "scenario": "强调处境凄惨、让人同情的“可怜”。"
+      }
+    ],
+    "memory_hook": "谐音“扑” -> 穷得都快扑倒在地上要饭了（poor）。",
+    "pos": "adj."
+  },
+  {
+    "id": 647,
+    "word": "asset",
+    "phonetic": "/ˈæset/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "能给你带来价值和底气的宝贵资产或核心优势。",
+      "imagery": "你不仅有银行存款、房产这些硬资产，还长了一张巧舌如簧的嘴。在职场上，你的沟通能力就是你行走江湖的顶级 asset。"
+    },
+    "usages": [
+      {
+        "chunk": "valuable asset",
+        "sentence": "Her fluency in three languages makes her a valuable asset to the team.",
+        "translation": "她流利掌握三种语言，这使她成为团队中的宝贵财富。",
+        "role": "宝贵资产"
+      },
+      {
+        "chunk": "fixed asset",
+        "sentence": "The company had to sell some fixed assets to pay off debts.",
+        "translation": "公司不得不出售一些固定资产来偿还债务。",
+        "role": "固定资产"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assess",
+        "tip": "ss结尾。assess是评估，asset是资产。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "resource",
+        "scenario": "指可资利用的资源或手段。"
+      },
+      {
+        "word": "advantage",
+        "scenario": "指个人的优势、长处或有利条件。"
+      }
+    ],
+    "memory_hook": "as+set（像一样+设置好） -> 把好东西都设置成自己的资产（asset）。",
+    "pos": "n."
+  },
+  {
+    "id": 648,
+    "word": "settle",
+    "phonetic": "/ˈsetl/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "尘埃落定，从漂泊到安居、从争吵到拍板的踏实感。",
+      "imagery": "浑浊的水静置一段时间后，泥沙沉底（settle），水变清了；两帮人吵得面红耳赤，最后签了字握手言和，也是 settle。"
+    },
+    "usages": [
+      {
+        "chunk": "settle down",
+        "sentence": "After years of traveling, he decided to get married and settle down.",
+        "translation": "游历多年后，他决定结婚并安定下来。",
+        "role": "安定下来"
+      },
+      {
+        "chunk": "settle an argument",
+        "sentence": "Let's flip a coin to settle the argument once and for all.",
+        "translation": "我们抛硬币来彻底解决这场争论吧。",
+        "role": "解决争端"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cattle",
+        "tip": "把se换成ca。cattle是牛群，settle是安家/解决。"
+      },
+      {
+        "word": "kettle",
+        "tip": "把se换成ke。kettle是水壶，settle是安定。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "resolve",
+        "scenario": "侧重于通过讨论或脑力解决问题、疑难。"
+      },
+      {
+        "word": "establish",
+        "scenario": "侧重于建立家园或稳固的事业基业。"
+      }
+    ],
+    "memory_hook": "谐音“赛特勒” -> 赛场特异功能者把混乱的局面都搞定了（settle）。",
+    "pos": "v."
+  },
+  {
+    "id": 649,
+    "word": "settlement",
+    "phonetic": "/ˈsetlmənt/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "争端画上句号的庭外和解，或者是荒凉之地上建起的新村落。",
+      "imagery": "法庭外，原告和被告律师交换文件，签字按手印，几百万赔偿款到账，官司终于有了 settlement；或者拓荒者在山谷搭起帐篷，成了个小 settlement。"
+    },
+    "usages": [
+      {
+        "chunk": "reach a settlement",
+        "sentence": "Both companies finally reached a settlement out of court.",
+        "translation": "两家公司最终在庭外达成了和解协议。",
+        "role": "达成和解"
+      },
+      {
+        "chunk": "human settlement",
+        "sentence": "Archaeologists found ancient human settlements near the river.",
+        "translation": "考古学家在河附近发现了古代人类定居点。",
+        "role": "人类定居点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "statement",
+        "tip": "s-t-a-t-e-m-e-n-t是声明/账单，settlement是和解/定居点。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "agreement",
+        "scenario": "指双方达成的通用协议或契约。"
+      },
+      {
+        "word": "resolution",
+        "scenario": "指问题得到解决的最终结果。"
+      }
+    ],
+    "memory_hook": "settle（安定/解决）+ ment（名词后缀）= 达成和解或定居点（settlement）。",
+    "pos": "n."
+  },
+  {
+    "id": 650,
+    "word": "upset",
+    "phonetic": "/ʌpˈset/",
+    "unit": 13,
+    "core_vibe": {
+      "summary": "底朝天的翻转，引申为情绪崩溃或比赛爆冷被掀翻。",
+      "imagery": "你端着一盆热汤正走着，脚下一滑，盆整个底朝上扣了（upset），汤洒了一地。此时你的胃（stomach upset）和心情（upset mood）全乱套了。"
+    },
+    "usages": [
+      {
+        "chunk": "upset stomach",
+        "sentence": "Eating expired milk gave me a terrible upset stomach.",
+        "translation": "喝了过期牛奶让我肠胃很不舒服。",
+        "role": "肠胃不适"
+      },
+      {
+        "chunk": "get upset",
+        "sentence": "Don't get upset over such trivial things.",
+        "translation": "别为这种鸡毛蒜皮的小事生气伤心。",
+        "role": "感到沮丧"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "offset",
+        "tip": "o-f-f-s-e-t是抵消，u-p-s-e-t是打翻/难过。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "distress",
+        "scenario": "侧重精神上的极度痛苦与焦虑。"
+      },
+      {
+        "word": "disappoint",
+        "scenario": "侧重因期望落空而感到失望。"
+      }
+    ],
+    "memory_hook": "up（向上）+ set（放） -> 把桌子向上掀翻了，心态也崩溃了（upset）。",
+    "pos": "v. / adj. / n."
+  }
+]
