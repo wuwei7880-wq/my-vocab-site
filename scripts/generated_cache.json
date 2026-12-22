@@ -288,5 +288,1609 @@
       }
     ],
     "memory_hook": "clean 是没灰尘，tidy 是收好了，neat 是“又齐整又利落，看着极度舒适”——美剧里夸人点子妙也会直接喊一句 Neat!"
+  },
+  "act": {
+    "word": "act",
+    "phonetic": "/ækt/",
+    "core_vibe": {
+      "summary": "动起来，做出实际行动或在舞台上假装。",
+      "imagery": "像你在排练话剧时听到导演大喊 Action！你立刻进入角色，或者在现实中直接撸起袖子干活。"
+    },
+    "usages": [
+      {
+        "chunk": "act as",
+        "sentence": "He had to act as both manager and translator.",
+        "translation": "他不得不既当经理又当翻译。",
+        "role": "充当、担任"
+      },
+      {
+        "chunk": "act on",
+        "sentence": "We must act on the police's advice immediately.",
+        "translation": "我们必须立刻按照警方的建议采取行动。",
+        "role": "奉行、对...采取行动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "apt",
+        "tip": "少了一个c。apt 意思是倾向于、恰当的，而 act 是纯纯的动词“行动”或“表演”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "action",
+        "scenario": "强调动作或行动本身，而 act 更侧重于具体的单次行为或演戏的行为。"
+      },
+      {
+        "word": "behave",
+        "scenario": "侧重表现得乖不乖、有礼貌，而 act 可以是任何实际做事。"
+      }
+    ],
+    "memory_hook": "联想“挨踢(act)”，要想不挨踢，你必须赶紧行动起来去反抗！",
+    "pos": "v. / n."
+  },
+  "actor": {
+    "word": "actor",
+    "phonetic": "/ˈæktər/",
+    "core_vibe": {
+      "summary": "在聚光灯下演戏的男演员，或局内人。",
+      "imagery": "一个穿着华丽戏服的男人站在舞台中央，声泪俱下地演着别人的故事，全场观众都在看他。"
+    },
+    "usages": [
+      {
+        "chunk": "famous actor",
+        "sentence": "He is a famous actor who has won several awards.",
+        "translation": "他是一位曾获得多个奖项的著名男演员。",
+        "role": "知名男演员"
+      },
+      {
+        "chunk": "key actor",
+        "sentence": "Small businesses are key actors in the local economy.",
+        "translation": "小型企业是当地经济中的关键参与者。",
+        "role": "关键参与者"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "author",
+        "tip": "拼写长相有相似处。author 是用笔写书的作家，actor 是用身体演戏的演员。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "performer",
+        "scenario": "范围更广，包括杂技、魔术、舞蹈等各种表演者，actor 专指戏剧电影演员。"
+      },
+      {
+        "word": "star",
+        "scenario": "更强调名气和咖位，actor 则相对中性地指代职业。"
+      }
+    ],
+    "memory_hook": "act（行动、表演）+ or（人）= 那个在台上表演的人，男演员。",
+    "pos": "n."
+  },
+  "actress": {
+    "word": "actress",
+    "phonetic": "/ˈæktrəs/",
+    "core_vibe": {
+      "summary": "在舞台或镜头前大放异彩的女演员。",
+      "imagery": "红毯上闪光灯闪烁，一位优雅的女明星穿着定制礼服向粉丝挥手微笑。"
+    },
+    "usages": [
+      {
+        "chunk": "lead actress",
+        "sentence": "She won the Oscar for best lead actress.",
+        "translation": "她获得了奥斯卡最佳女主角奖。",
+        "role": "最佳女主角"
+      },
+      {
+        "chunk": "talented actress",
+        "sentence": "The young actress showed great emotional depth.",
+        "translation": "这位年轻的女演员展现了极强的感情深度。",
+        "role": "才华横溢的女演员"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "actor",
+        "tip": "actor 早期通指演员，现代多用 actress 专门指女性演员，注意后缀 -ress 是阴性标志。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "performer",
+        "scenario": "泛指表演者，不分男女，actress 则精确锁定女性演员。"
+      }
+    ],
+    "memory_hook": "actor 后面加表示女性的后缀 -ress，就变成了女演员。",
+    "pos": "n."
+  },
+  "action": {
+    "word": "action",
+    "phonetic": "/ˈækʃn/",
+    "core_vibe": {
+      "summary": "实打实的行动、动作或打斗场面。",
+      "imagery": "电影院里爆米花香气中，大银幕上两辆赛车在火花带闪电中生死狂飙，这就是纯粹的 action。"
+    },
+    "usages": [
+      {
+        "chunk": "take action",
+        "sentence": "We need to take action before it is too late.",
+        "translation": "我们必须在为时已晚之前采取行动。",
+        "role": "采取行动"
+      },
+      {
+        "chunk": "action movie",
+        "sentence": "He loves watching Hollywood action movies.",
+        "translation": "他喜欢看好莱坞动作片。",
+        "role": "动作片"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "auction",
+        "tip": "字母顺序微调。auction 是拍卖，action 是行动，千万别把拍电影喊成拍买。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deed",
+        "scenario": "更偏向于高尚或正式的“行为、功绩”，action 则是最常用的泛指行动。"
+      },
+      {
+        "word": "activity",
+        "scenario": "侧重群体性的、热闹的活动，action 强调动态的过程或措施。"
+      }
+    ],
+    "memory_hook": "act（行动）+ -ion（名词后缀），把“动”变成“行动”这个名词。",
+    "pos": "n."
+  },
+  "active": {
+    "word": "active",
+    "phonetic": "/ˈæktɪv/",
+    "core_vibe": {
+      "summary": "像永动机一样精力充沛、积极活跃的。",
+      "imagery": "周末早晨公园里那个一边跑步一边跟所有人打招呼、浑身发光充满活力的阳光大男孩。"
+    },
+    "usages": [
+      {
+        "chunk": "stay active",
+        "sentence": "It is important for older people to stay active.",
+        "translation": "对老年人来说保持生活活跃和运动很重要。",
+        "role": "保持活跃"
+      },
+      {
+        "chunk": "active member",
+        "sentence": "She has been an active member of the club for years.",
+        "translation": "多年来她一直是该俱乐部极具积极性的成员。",
+        "role": "活跃成员"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "captive",
+        "tip": "头尾带字母不同。captive 是被俘虏的，active 则是自由自在充满活力的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "energetic",
+        "scenario": "侧重肉体上的精力旺盛、不知疲倦，active 偏向精神和行动上的积极参与。"
+      },
+      {
+        "word": "dynamic",
+        "scenario": "形容人或事物充满革新精神、不断变化发展，active 更日常。"
+      }
+    ],
+    "memory_hook": "act（行动）+ ive（具有...特性的）= 总是喜欢动个不停的，非常积极活跃的。",
+    "pos": "adj."
+  },
+  "activity": {
+    "word": "activity",
+    "phonetic": "/ækˈtɪvəti/",
+    "core_vibe": {
+      "summary": "大家聚在一起热热闹闹干的各种具体活动。",
+      "imagery": "夏令营里孩子们一会儿画画、一会儿拔河、到处都是人影闪动的热闹场景。"
+    },
+    "usages": [
+      {
+        "chunk": "outdoor activity",
+        "sentence": "Hiking is a popular outdoor activity in autumn.",
+        "translation": "徒步是秋季一项很受欢迎的户外活动。",
+        "role": "户外活动"
+      },
+      {
+        "chunk": "business activity",
+        "sentence": "Economic activity slowed down due to the pandemic.",
+        "translation": "由于疫情，经济活动放缓了。",
+        "role": "经济活动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "actor",
+        "tip": "词根虽然都是 act，但 activity 指活动，actor 指演员，词性与含义完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "event",
+        "scenario": "通常指大型的、正式的活动或赛事，activity 可以是很小很随意的日常活动。"
+      },
+      {
+        "word": "action",
+        "scenario": "action 偏重单独的举动，activity 则是具体的、通常持续一段时间的项目活动。"
+      }
+    ],
+    "memory_hook": "active（活跃的）变名词后缀 -ity，就成了让人活跃起来的各种“活动”。",
+    "pos": "n."
+  },
+  "actual": {
+    "word": "actual",
+    "phonetic": "/ˈæktʃuəl/",
+    "core_vibe": {
+      "summary": "不扯淡、不虚构，真真切切摆在眼前的。",
+      "imagery": "网购时看着图片挺完美，收到快递打开一看，那个“真实的、实实在在”的实物。"
+    },
+    "usages": [
+      {
+        "chunk": "actual cost",
+        "sentence": "The actual cost was much higher than expected.",
+        "translation": "实际成本比预期高得多。",
+        "role": "实际成本"
+      },
+      {
+        "chunk": "actual size",
+        "sentence": "The photo is shown at actual size.",
+        "translation": "这张照片是以实际大小显示的。",
+        "role": "实际大小"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "casual",
+        "tip": "形近音不近。casual 是随意的、休闲的，actual 是来真的、实际的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "real",
+        "scenario": "最口语、最万能的“真实的”，actual 更强调对比想象和传言时“切切实实的”。"
+      },
+      {
+        "word": "true",
+        "scenario": "侧重符合事实、真实无误，actual 强调不是虚拟或估算的。"
+      }
+    ],
+    "memory_hook": "act（行动、事实）+ ual = 切实发生的，绝不含水分的实际情况。",
+    "pos": "adj."
+  },
+  "actually": {
+    "word": "actually",
+    "phonetic": "/ˈæktʃuəli/",
+    "core_vibe": {
+      "summary": "说实话、居然、竟然，用来反转或强调事实。",
+      "imagery": "朋友对你说“我其实（actually）一个人吃了一整张两斤重的披萨”，你瞪大眼睛看着他觉得不可思议。"
+    },
+    "usages": [
+      {
+        "chunk": "actually happen",
+        "sentence": "Did that actually happen, or is it a dream?",
+        "translation": "那真的发生了，还是只是一场梦？",
+        "role": "实际上发生"
+      },
+      {
+        "chunk": "actually like",
+        "sentence": "I thought I would hate it, but I actually liked it.",
+        "translation": "我本以为我会讨厌它，但实际上我还挺喜欢的。",
+        "role": "居然喜欢"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "currently",
+        "tip": "常被混淆。currently 是目前、当前，actually 是实际上、竟然，时间轴和语气完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "in fact",
+        "scenario": "用来补充说明或递进事实，actually 常常带有“居然、意料之外”的小情绪。"
+      },
+      {
+        "word": "really",
+        "scenario": "really 用来加强语气（真的很...），actually 偏向揭示真相（实际上...）。"
+      }
+    ],
+    "memory_hook": "actual（实际的）加上副词后缀 -ly，就是“实际上、竟然”的意思，口语高频词。",
+    "pos": "adv."
+  },
+  "virtual": {
+    "word": "virtual",
+    "phonetic": "/ˈvɜːrtʃuəl/",
+    "core_vibe": {
+      "summary": "用电脑或网络搞出来的、虚拟的、几乎等同真实的。",
+      "imagery": "你戴上VR眼镜，虽然脚踩在客厅地板上，但眼前已经是火星表面的壮丽峡谷了。"
+    },
+    "usages": [
+      {
+        "chunk": "virtual reality",
+        "sentence": "Virtual reality is changing the way we play games.",
+        "translation": "虚拟现实正在改变我们玩游戏的方式。",
+        "role": "虚拟现实"
+      },
+      {
+        "chunk": "virtual meeting",
+        "sentence": "We had a virtual meeting instead of flying to New York.",
+        "translation": "我们开了一个线上虚拟会议，而不是飞去纽约。",
+        "role": "线上会议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vertical",
+        "tip": "字母顺序大变。vertical 是垂直的，virtual 是虚拟的，千万别把垂直起降说成虚拟起降。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "online",
+        "scenario": "指联网的、网上的，virtual 更有“虽非实体但胜似实体”的技术感。"
+      },
+      {
+        "word": "digital",
+        "scenario": "侧重数字化的，virtual 侧重模拟现实的虚拟空间。"
+      }
+    ],
+    "memory_hook": "谐音“围去抓老”：在虚拟世界（virtual）里组队去打怪抓老怪。",
+    "pos": "adj."
+  },
+  "virtually": {
+    "word": "virtually",
+    "phonetic": "/ˈvɜːrtʃuəli/",
+    "core_vibe": {
+      "summary": "八九不离十、几乎、差不多就是这样了。",
+      "imagery": "考试考了99.5分，虽然不是满分，但在所有人眼里这“基本上”就等于满分了。"
+    },
+    "usages": [
+      {
+        "chunk": "virtually impossible",
+        "sentence": "It is virtually impossible to finish this in an hour.",
+        "translation": "要在扁平的一小时内完成这个，几乎是不可能的。",
+        "role": "几乎不可能"
+      },
+      {
+        "chunk": "virtually all",
+        "sentence": "Virtually all students passed the final exam.",
+        "translation": "几乎所有的学生都通过了期末考试。",
+        "role": "几乎所有"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "visually",
+        "tip": "只差一个字母。visually 是视觉上、好看不好看，virtually 是几乎、差不离。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "almost",
+        "scenario": "最口语的“差不多、几乎”，virtually 听起来更书面、更精确一点点。"
+      },
+      {
+        "word": "nearly",
+        "scenario": "和 almost 几乎同义，侧重接近某个目标或状态。"
+      }
+    ],
+    "memory_hook": "virtual（虚拟的）+ -ly（副词后缀）= 在虚拟的边缘试探，也就是“几乎、差不多”。",
+    "pos": "adv."
+  },
+  "react": {
+    "word": "react",
+    "phonetic": "/riˈækt/",
+    "core_vibe": {
+      "summary": "受到外部刺激后，身体或情绪本能地做出回应",
+      "imagery": "想象你在黑暗中突然被朋友拍了一下肩膀，身体条件反射似地猛一哆嗦并转过身去，这就是最纯正的 react。"
+    },
+    "usages": [
+      {
+        "chunk": "react to criticism",
+        "sentence": "How did the team react to the harsh criticism from their boss?",
+        "translation": "团队对老板严厉的批评作出了什么反应？",
+        "role": "应对批评"
+      },
+      {
+        "chunk": "react strongly",
+        "sentence": "Some people react strongly to certain types of food additives.",
+        "translation": "有些人对某些类型的食品添加剂反应强烈。",
+        "role": "强烈反应"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "redact",
+        "tip": "re-da-ct 里面有 da，像带（代）码涂黑，意思是涂黑、删改（机密文件），别和 react 的反应搞混了。"
+      },
+      {
+        "word": "extract",
+        "tip": "ex 是往外，extract 是提取；react 是 re（回）+act（动），受刺激往回动。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "respond",
+        "scenario": "偏向理性的、深思熟虑后的回答或行动，而 react 往往更本能、更快。"
+      },
+      {
+        "word": "reply",
+        "scenario": "主要指用语言或文字进行回复，侧重交流。"
+      }
+    ],
+    "memory_hook": "re（向回）+ act（行动），像皮球撞到墙上回弹一样，外界给刺激，你就回敬一个动作。",
+    "pos": "v."
+  },
+  "reaction": {
+    "word": "reaction",
+    "phonetic": "/riˈækʃn/",
+    "core_vibe": {
+      "summary": "外界刺激后产生的本能反应或化学层面的变化",
+      "imagery": "把小苏打倒进白醋里，瞬间滋滋冒泡冲起白沫，这个看得见的剧烈变化就是典型的 chemical reaction。"
+    },
+    "usages": [
+      {
+        "chunk": "allergic reaction",
+        "sentence": "He had a severe allergic reaction after eating peanuts.",
+        "translation": "他吃完花生后产生了严重的过敏反应。",
+        "role": "过敏反应"
+      },
+      {
+        "chunk": "chain reaction",
+        "sentence": "The factory fire triggered a chain reaction of safety inspections.",
+        "translation": "工厂大火引发了一连串的安全检查连锁反应。",
+        "role": "连锁反应"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "relation",
+        "tip": "relation 是关系、亲戚，千万别把 reaction 的 c 漏掉了，有 c 才有反作用和反应。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "response",
+        "scenario": "指对某种号召、政策或询问做出的正式或非正式回应。"
+      },
+      {
+        "word": "feedback",
+        "scenario": "多指产品、服务或行为之后的意见反馈和效果收集。"
+      }
+    ],
+    "memory_hook": "react 加上名词后缀 ion，就是动词“反应”变成的名词“反应/化学反应”。",
+    "pos": "n."
+  },
+  "exact": {
+    "word": "exact",
+    "phonetic": "/ɪɡˈzækt/",
+    "core_vibe": {
+      "summary": "分毫不差的精准，没有半点模糊和水分",
+      "imagery": "老钟表匠用放大镜对准齿轮，卡尺量出来的尺寸连一根头发丝的误差都没有，这就是 exact 的极致精确。"
+    },
+    "usages": [
+      {
+        "chunk": "exact amount",
+        "sentence": "Please pay the exact amount if you are using cash.",
+        "translation": "如果你用现金，请付确切的金额。",
+        "role": "确切金额"
+      },
+      {
+        "chunk": "at that exact moment",
+        "sentence": "At that exact moment, the lights went out completely.",
+        "translation": "就在那个确切的瞬间，灯全部熄灭了。",
+        "role": "精确时刻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exacting",
+        "tip": "exacting 虽然是其衍生词，但意思是“苛求的、严厉的”，形容人要求极高，别误以为只是 exact 的动名词。"
+      },
+      {
+        "word": "exaggerate",
+        "tip": "长得很像但意思是夸张、吹牛，千万别把 exact 和它混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "precise",
+        "scenario": "强调过程、测量或科学数据的极度精细和专业。"
+      },
+      {
+        "word": "accurate",
+        "scenario": "强调事实、结果符合真相，没有错误。"
+      }
+    ],
+    "memory_hook": "ex（出来）+ act（做），事情做出来刚好严丝合缝，一点不多一点不少，就是精确。",
+    "pos": "adj."
+  },
+  "exactly": {
+    "word": "exactly",
+    "phonetic": "/ɪɡˈzæktli/",
+    "core_vibe": {
+      "summary": "完全正确、正是如此，没有一丝一毫的偏差",
+      "imagery": "你跟朋友猜谜底，你刚说出一个词，朋友一拍大腿大喊“对，就是这个！”，这就是 exactly 的神态。"
+    },
+    "usages": [
+      {
+        "chunk": "That's exactly what...",
+        "sentence": "That's exactly what I was trying to tell you.",
+        "translation": "这正是我一直想对你说的。",
+        "role": "正合我意"
+      },
+      {
+        "chunk": "take exactly ten minutes",
+        "sentence": "The shortcut will take us exactly ten minutes to walk.",
+        "translation": "走这条近路正好花我们十分钟。",
+        "role": "精确耗时"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "especially",
+        "tip": "especially 是“尤其、特别是”，不要因为长得长、尾巴都是 ly 就和 exactly 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "precisely",
+        "scenario": "语气正式且严肃，常用于强调数字或时间的精确性。"
+      },
+      {
+        "word": "spot on",
+        "scenario": "口语中极常用，表示完全说对了、精准无误。"
+      }
+    ],
+    "memory_hook": "exact（精确的）+ ly（副词后缀），稳稳当本地落在最准的点上。",
+    "pos": "adv."
+  },
+  "precise": {
+    "word": "precise",
+    "phonetic": "/prɪˈsaɪs/",
+    "core_vibe": {
+      "summary": "细致入微、不差毫厘的精准与严谨",
+      "imagery": "狙击手透过高倍瞄准镜，将十字准星稳稳锁死在百米外目标靶心最核心的一个小黑点上。"
+    },
+    "usages": [
+      {
+        "chunk": "precise measurements",
+        "sentence": "Science experiments require precise measurements of every chemical.",
+        "translation": "科学实验需要对每种化学品进行精确的测量。",
+        "role": "精准测量"
+      },
+      {
+        "chunk": "at this precise time",
+        "sentence": "The train arrived at this precise time every single day.",
+        "translation": "这列火车每天都在这个精确的时间到达。",
+        "role": "精准时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "concise",
+        "tip": "concise 是精炼的、简明的（文章或语言），precise 是精确的（数据或行动）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exact",
+        "scenario": "指数量、结果等客观事实的绝对正确，不含糊。"
+      },
+      {
+        "word": "accurate",
+        "scenario": "指信息、计算或表述正确无误，贴近事实真相。"
+      }
+    ],
+    "memory_hook": "pre（提前）+ cise（切），提前把多余的边角料全切掉，留下的就是最精准的部分。",
+    "pos": "adj."
+  },
+  "precision": {
+    "word": "precision",
+    "phonetic": "/prɪˈsɪʒn/",
+    "core_vibe": {
+      "summary": "精雕细琢、吹毛求疵的高精度与高水准",
+      "imagery": "瑞士制表师用镊子夹起比沙粒还小的零件，心如止水地镶嵌进表盘，整个过程散发着高精尖的匠人手艺。"
+    },
+    "usages": [
+      {
+        "chunk": "with precision",
+        "sentence": "The surgeon operated on the patient's heart with incredible precision.",
+        "translation": "外科医生以极高的精确度为病人的心脏动了手术。",
+        "role": "精准操作"
+      },
+      {
+        "chunk": "precision engineering",
+        "sentence": "Germany is globally famous for its precision engineering.",
+        "translation": "德国因其精密工程而闻名全球。",
+        "role": "精密工程"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "process",
+        "tip": "process 是流程、过程，有 c-e-s-s，别和 precision 结尾的 -sion 搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "accuracy",
+        "scenario": "侧重结果没有错误、符合标准；precision 更强调过程的高级与精细。"
+      }
+    ],
+    "memory_hook": "precise 的名词形式，把结尾改一改，代表那种高精尖、容不得半点沙子的硬核实力。",
+    "pos": "n."
+  },
+  "precisely": {
+    "word": "precisely",
+    "phonetic": "/prɪˈsaɪsli/",
+    "core_vibe": {
+      "summary": "一字不差、完全就是这个意思的精确肯定",
+      "imagery": "开会时老板抛出一个核心痛点，你猛点头脱口而出：“对，切中要害，我说的就是这个！”"
+    },
+    "usages": [
+      {
+        "chunk": "precisely what I mean",
+        "sentence": "That is precisely what I meant when I sent that email.",
+        "translation": "这正是我发那封邮件时所要表达的意思。",
+        "role": "正是此意"
+      },
+      {
+        "chunk": "precisely at noon",
+        "sentence": "We need to gather in the lobby precisely at noon.",
+        "translation": "我们需要在正午十二点整在大堂集合。",
+        "role": "时间整点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "previously",
+        "tip": "previously 是先前、以前，长得很像但意思完全不同，注意辨认词根。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exactly",
+        "scenario": "更偏日常口语，用于赞同或数字完全一致；precisely 更显专业严谨。"
+      },
+      {
+        "word": "strictly",
+        "scenario": "强调严格地、死守规则地执行。"
+      }
+    ],
+    "memory_hook": "precise + ly，精准地、严丝合缝地，说话做事不带一点跑偏。",
+    "pos": "adv."
+  },
+  "behave": {
+    "word": "behave",
+    "phonetic": "/bɪˈheɪv/",
+    "core_vibe": {
+      "summary": "在公共场合或规矩下，管好自己的一言一行",
+      "imagery": "妈妈带熊孩子去高档餐厅前蹲下来嘱咐：“进去一定要乖，不许大喊大叫哦！”这就是叫孩子 behave。"
+    },
+    "usages": [
+      {
+        "chunk": "behave yourself",
+        "sentence": "The teacher warned the teenagers to behave themselves at the museum.",
+        "translation": "老师警告这群青少年在博物馆里要规矩一点。",
+        "role": "规矩点"
+      },
+      {
+        "chunk": "behave well",
+        "sentence": "Our family dog always behaves well when guests come over.",
+        "translation": "我们家的狗在客人来的时候总是表现得很乖。",
+        "role": "表现良好"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "believe",
+        "tip": "believe 是相信，中间是 lie；behave 是表现，中间是 have，千万别拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "act",
+        "scenario": "侧重具体的动作、扮演或临时的表现，不一定关乎道德或规矩。"
+      },
+      {
+        "word": "conduct oneself",
+        "scenario": "书面语或正式场合用语，指某人的为人处世与品行。"
+      }
+    ],
+    "memory_hook": "be（变得）+ have（拥有），把自己良好的教养和规矩“拥有”在身上，举止得体。",
+    "pos": "v."
+  },
+  "behavior": {
+    "word": "behavior",
+    "phonetic": "/bɪˈheɪvjər/",
+    "core_vibe": {
+      "summary": "一个人或动物日常长期表现出来的固定行事做派",
+      "imagery": "动物学家坐在热带雨林的帐篷里，拿着望远镜一连几天观察大猩猩觅食和社交的种种动作习惯。"
+    },
+    "usages": [
+      {
+        "chunk": "bad behavior",
+        "sentence": "The principal suspended the student due to repeated bad behavior.",
+        "translation": "校长因为该学生屡次不良行为而对其进行了停学处分。",
+        "role": "不良行为"
+      },
+      {
+        "chunk": "consumer behavior",
+        "sentence": "Marketers spend millions studying modern consumer behavior patterns.",
+        "translation": "市场营销人员花数百万美元研究现代消费者的行为模式。",
+        "role": "消费行为"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "beverage",
+        "tip": "beverage 是饮料，别把 behavior 的结尾和它混为一谈。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "conduct",
+        "scenario": "偏向道德伦理层面的操守和行为规范。"
+      },
+      {
+        "word": "actions",
+        "scenario": "泛指具体的、单个的动作或举动。"
+      }
+    ],
+    "memory_hook": "behave 变名词加 ior，美式拼写去掉 u 的烦恼，指一个人长期的行为举止。",
+    "pos": "n."
+  },
+  "practice": {
+    "word": "practice",
+    "phonetic": "/ˈpræktɪs/",
+    "core_vibe": {
+      "summary": "为了精通某个技能，一遍又一遍地重复死磕",
+      "imagery": "小提琴手每天晚上关在琴房里，把同一段复杂的指法拉上个几百遍，琴弦都磨出了亮光。"
+    },
+    "usages": [
+      {
+        "chunk": "practice makes perfect",
+        "sentence": "Don't worry about initial mistakes; practice makes perfect.",
+        "translation": "别担心刚开始的错误，熟能生巧。",
+        "role": "熟能生巧"
+      },
+      {
+        "chunk": "put into practice",
+        "sentence": "It is time to put our new marketing strategy into practice.",
+        "translation": "是时候把我们新的营销策略付诸实践了。",
+        "role": "付诸实践"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "practise",
+        "tip": "英式英语中 practise 是动词，practice 是名词；美式英语统一都用 practice（以 c 结尾）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exercise",
+        "scenario": "多指为了锻炼身体、头脑或解题而进行的单次练习。"
+      },
+      {
+        "word": "rehearse",
+        "scenario": "特指音乐、戏剧或演讲上台前的彩排。"
+      }
+    ],
+    "memory_hook": "prac（搞、干）+ tice，把学到的理论在现实中一遍遍去干、去操练。",
+    "pos": "n. / v."
+  },
+  "practise": {
+    "word": "practise",
+    "phonetic": "/ˈpræktɪs/",
+    "core_vibe": {
+      "summary": "通过一遍遍重复动作，把生疏的技能变成肌肉记忆。",
+      "imagery": "想象一个钢琴演奏者在台灯下，手指在黑白键上机械而专注地重复着同一个困难的乐段，直到闭着眼睛也能完美弹奏出来。"
+    },
+    "usages": [
+      {
+        "chunk": "practise the piano",
+        "sentence": "She has to practise the piano for an hour every day.",
+        "translation": "她每天必须练习一个小时的钢琴。",
+        "role": "日常练习"
+      },
+      {
+        "chunk": "practise speaking English",
+        "sentence": "You need to practise speaking English with native speakers.",
+        "translation": "你需要和母语者练习说英语。",
+        "role": "技能训练"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "practice",
+        "tip": "在英式英语中，带s的是动词，带c的是名词。美式英语中则统一用 practice。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "practise",
+        "scenario": "强调通过反复做某事来提高技能熟练度。"
+      },
+      {
+        "word": "rehearse",
+        "scenario": "特指戏剧、音乐或演讲正式上演前的排练。"
+      }
+    ],
+    "memory_hook": "英式拼写中，动词带s（se），名词带c。记住“s”像动作延伸的曲线。",
+    "pos": "v."
+  },
+  "practical": {
+    "word": "practical",
+    "phonetic": "/ˈpræktɪkl/",
+    "core_vibe": {
+      "summary": "不扯虚的，能直接解决实际问题、好用又管用的。",
+      "imagery": "面对一个花里胡哨但容易坏的设计，老师傅拿出一卷胶带和螺丝刀，三两下修好并实用地说：这才是最解决问题的办法。"
+    },
+    "usages": [
+      {
+        "chunk": "practical experience",
+        "sentence": "Employers are looking for candidates with practical experience.",
+        "translation": "雇主们正在寻找有实际工作经验的候选人。",
+        "role": "实际经验"
+      },
+      {
+        "chunk": "practical solution",
+        "sentence": "We need to find a practical solution to this problem.",
+        "translation": "我们需要为这个问题找到一个切实可行的解决方案。",
+        "role": "可行方案"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "practicable",
+        "tip": "虽然形似，但 practicable 指理论上“可行、办得到”的，而 practical 指“实用的、现实的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "practical",
+        "scenario": "强调注重实效、贴近现实生活。"
+      },
+      {
+        "word": "pragmatic",
+        "scenario": "偏书面或商务，指务实的、一切从实际结果出发的。"
+      }
+    ],
+    "memory_hook": "practical 就是由 practice（实践）衍生来的，能落到实践上的就是实用的。",
+    "pos": "adj."
+  },
+  "practically": {
+    "word": "practically",
+    "phonetic": "/ˈpræktɪkli/",
+    "core_vibe": {
+      "summary": "字面意思是实际地，但口语中常当“几乎、简直”用。",
+      "imagery": "冰箱里空空如也，连片菜叶都没有，你打开叹气说：“家里简直（practically）什么都没有了。”离绝对空无一物只差那么一点点。"
+    },
+    "usages": [
+      {
+        "chunk": "practically impossible",
+        "sentence": "It is practically impossible to finish this by tonight.",
+        "translation": "今晚完成这个简直是不可能的。",
+        "role": "几乎不可能"
+      },
+      {
+        "chunk": "practically finished",
+        "sentence": "I am practically finished with my report.",
+        "translation": "我的报告几乎快写完了。",
+        "role": "几乎完成"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "practically",
+        "tip": "注意它在口语中的高频替身作用，常用来替代 literally 或 almost。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "almost",
+        "scenario": "最普通的“几乎”，侧重程度接近。"
+      },
+      {
+        "word": "virtually",
+        "scenario": "更为书面化的“几乎、实质上”，强调虽然不完全是，但效果一样。"
+      }
+    ],
+    "memory_hook": "当老外说 practically 时，八成是在夸张地表达“差一点就……”或“简直就是”。",
+    "pos": "adv."
+  },
+  "training": {
+    "word": "training",
+    "phonetic": "/ˈtreɪnɪŋ/",
+    "core_vibe": {
+      "summary": "系统化的集训或操练，让人脱胎换骨掌握新本领。",
+      "imagery": "清晨的操场上，教练吹着哨子，几十名队员汗流浃背地做着统一的体能动作，这就是脱离新手村的魔鬼培训。"
+    },
+    "usages": [
+      {
+        "chunk": "receive training",
+        "sentence": "New employees must receive training before starting the job.",
+        "translation": "新员工在开始工作前必须接受培训。",
+        "role": "接受培训"
+      },
+      {
+        "chunk": "strength training",
+        "sentence": "He does strength training three times a week.",
+        "translation": "他每周进行三次力量训练。",
+        "role": "力量训练"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "train",
+        "tip": "train 是动词或名词（火车），加上 -ing 变成名词 training（培训过程）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "training",
+        "scenario": "侧重技能或体能的系统性培养与练习。"
+      },
+      {
+        "word": "education",
+        "scenario": "侧重学校里长期的、理论与知识的综合教育。"
+      }
+    ],
+    "memory_hook": "就像火车（train）在固定的轨道上行驶一样，training 就是把你带上规范轨道的专业训练。",
+    "pos": "n."
+  },
+  "train": {
+    "word": "train",
+    "phonetic": "/treɪn/",
+    "core_vibe": {
+      "summary": "既是拉着长长车厢的火车，也是训练人或动物的动作。",
+      "imagery": "左边是一列冒着白烟长长的绿皮火车在铁轨上轰鸣；右边是训狗师手里拿着肉干，耐心地训练小狗坐下。"
+    },
+    "usages": [
+      {
+        "chunk": "miss the train",
+        "sentence": "Hurry up, or we will miss the train!",
+        "translation": "快点，不然我们要错过火车了！",
+        "role": "赶交通"
+      },
+      {
+        "chunk": "train hard",
+        "sentence": "The athletes train hard for the upcoming Olympics.",
+        "translation": "运动员们为即将到来的奥运会刻苦训练。",
+        "role": "刻苦训练"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trail",
+        "tip": "trail 是小路、痕迹，不要把 train 的 n 错写成 l。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "train",
+        "scenario": "作为动词指培养、训练技能或体能。"
+      },
+      {
+        "word": "coach",
+        "scenario": "作为动词侧重针对具体比赛或战术进行指导。"
+      }
+    ],
+    "memory_hook": "一词多义：交通工具“火车”和动词“训练”，长长的一串车厢就像连贯的动作。",
+    "pos": "n. / v."
+  },
+  "trainer": {
+    "word": "trainer",
+    "phonetic": "/ˈtreɪnə(r)/",
+    "core_vibe": {
+      "summary": "带练的教练、培训师，或者英式英语里的运动鞋。",
+      "imagery": "健身房里那个穿着紧身衣、拿着计时器冲你大喊“再做一个”的魔鬼健身教练；或者脚上那双轻便舒适的运动鞋。"
+    },
+    "usages": [
+      {
+        "chunk": "personal trainer",
+        "sentence": "She hired a personal trainer to help her lose weight.",
+        "translation": "她雇了一个私人教练来帮她减肥。",
+        "role": "私教"
+      },
+      {
+        "chunk": "a pair of trainers",
+        "sentence": "He bought a new pair of white trainers.",
+        "translation": "他买了一双新白球鞋。",
+        "role": "运动鞋（英式）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trainee",
+        "tip": "结尾是 -er 的是发号施令的“教练/培训师”，结尾是 -ee 的是被培训的“学员/新人”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "trainer",
+        "scenario": "多指健身教练、企业内训师或运动鞋（英式）。"
+      },
+      {
+        "word": "instructor",
+        "scenario": "多指驾校、滑雪或瑜伽等特定项目的专业指导员。"
+      }
+    ],
+    "memory_hook": "train（训练）+ er（人）= 负责训练别人的人（教练），英式英语里也指运动鞋。",
+    "pos": "n."
+  },
+  "coach": {
+    "word": "coach",
+    "phonetic": "/kəʊtʃ/",
+    "core_vibe": {
+      "summary": "运筹帷幄的战术教练，或是长途大巴车。",
+      "imagery": "篮球场边，教练拿着战术板，在暂停时大声布置最后一分钟的绝杀战术，全队围拢过来聚精会神地听着。"
+    },
+    "usages": [
+      {
+        "chunk": "head coach",
+        "sentence": "The head coach was fired after a series of losses.",
+        "translation": "在遭遇连败后，主教练被解雇了。",
+        "role": "主教练"
+      },
+      {
+        "chunk": "take a coach",
+        "sentence": "We decided to take a coach to the mountains.",
+        "translation": "我们决定坐长途大巴去山区。",
+        "role": "长途大巴"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "couch",
+        "tip": "coach 带 o-a（教练坐在长途车上），couch 带 o-u（懒人瘫在沙发上）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "coach",
+        "scenario": "常用于体育运动、个人成长指导或长途客车。"
+      },
+      {
+        "word": "mentor",
+        "scenario": "指职场或人生中给予长远指导和精神支持的导师。"
+      }
+    ],
+    "memory_hook": "从最早的“四轮马车”演变而来，现在既指带队的教练，也指长途大巴车。",
+    "pos": "n. / v."
+  },
+  "tutor": {
+    "word": "tutor",
+    "phonetic": "/ˈtjuːtə(r)/",
+    "core_vibe": {
+      "summary": "一对一开小灶的家庭教师或学业辅导老师。",
+      "imagery": "灯光下，老师和学生并肩坐在一张桌子旁，手里拿着红笔，耐心地帮学生逐句讲解昨天做错的数学题。"
+    },
+    "usages": [
+      {
+        "chunk": "maths tutor",
+        "sentence": "His parents hired a maths tutor for him.",
+        "translation": "他父母给他请了一位数学家教。",
+        "role": "家庭教师"
+      },
+      {
+        "chunk": "tutor students",
+        "sentence": "She tutors college students in physics part-time.",
+        "translation": "她兼职辅导大学生物理。",
+        "role": "课外辅导"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tumor",
+        "tip": "字母 m 和 t 的区别，不要把 tutor（家教）错写成让人害怕的词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tutor",
+        "scenario": "强调一对一或小班制的学业辅导。"
+      },
+      {
+        "word": "teacher",
+        "scenario": "指学校里面对全班授课的普通老师。"
+      }
+    ],
+    "memory_hook": "tu（读音像“图”）+ tor = 在图纸和书本上给你开小灶、指点迷津的人。",
+    "pos": "n. / v."
+  },
+  "tuition": {
+    "word": "tuition",
+    "phonetic": "/tjuˈɪʃn/",
+    "core_vibe": {
+      "summary": "交给学校的学费，或者私人家教的教学辅导费。",
+      "imagery": "开学季，家长拿着厚厚一沓钞票或者刷卡交学费，看着收费单上那一长串数字心疼又期待。"
+    },
+    "usages": [
+      {
+        "chunk": "tuition fees",
+        "sentence": "University tuition fees have risen sharply this year.",
+        "translation": "今年大学学费大幅上涨。",
+        "role": "学费支出"
+      },
+      {
+        "chunk": "pay tuition",
+        "sentence": "Many students have to work part-time to pay their tuition.",
+        "translation": "许多学生不得不兼职来支付学费。",
+        "role": "支付学费"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tuition",
+        "tip": "注意它是不可数或可数名词，常与 fees 连用表示学费总额。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tuition",
+        "scenario": "指高等院校的学费或私人授课的学费。"
+      },
+      {
+        "word": "school fees",
+        "scenario": "中小学收取的各项杂费或学费总称。"
+      }
+    ],
+    "memory_hook": "tutor（家教）衍生出 tuition（学费/学费开销），找家教和上学都要花 tuition。",
+    "pos": "n."
+  },
+  "able": {
+    "word": "able",
+    "phonetic": "/ˈeɪbl/",
+    "core_vibe": {
+      "summary": "有能力、有本事搞定某事，绝不掉链子。",
+      "imagery": "拍拍胸脯自信地说：“这事包在我身上，我有这个能力办妥！”浑身散发着靠谱的光芒。"
+    },
+    "usages": [
+      {
+        "chunk": "be able to",
+        "sentence": "I will be able to finish this report by tomorrow.",
+        "translation": "我明天之前能够完成这份报告。",
+        "role": "能够做某事"
+      },
+      {
+        "chunk": "an able manager",
+        "sentence": "She is an able manager who handles crises well.",
+        "translation": "她是一位能干的经理，处理危机很有一套。",
+        "role": "精明能干"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "apple",
+        "tip": "字母 b 和 pp 的区别，不要把 able（有能力的）写成水果 apple。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "able",
+        "scenario": "最基础的“有能力的、能够的”。"
+      },
+      {
+        "word": "capable",
+        "scenario": "强调具备胜任某项工作的高超潜质和能力。"
+      }
+    ],
+    "memory_hook": "able 作为后缀或者独立单词，核心就是“行！能干！”",
+    "pos": "adj."
+  },
+  "unable": {
+    "word": "unable",
+    "phonetic": "/ʌnˈeɪbl/",
+    "core_vibe": {
+      "summary": "暂时办不到，处于有心无力、干瞪眼的卡壳状态。",
+      "imagery": "你站在饮料机前，手里没零钱，眼睁睁看着屏幕亮着却买不了喝的，那种‘想干却做不到’的无奈感。"
+    },
+    "usages": [
+      {
+        "chunk": "be unable to do",
+        "sentence": "I was unable to reach him on the phone all morning.",
+        "translation": "我一整个早上都联系不上他。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "remain unable to",
+        "sentence": "The company remains unable to explain the system crash.",
+        "translation": "该公司仍然无法解释系统崩溃的原因。",
+        "role": "进阶用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "enable",
+        "tip": "前缀un-表示否定（不能），前缀en-表示使能（能够），完全相反。"
+      },
+      {
+        "word": "disable",
+        "tip": "unable是客观做不到，disable通常指被剥夺了能力或被残疾/禁用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unable",
+        "scenario": "通用词，强调由于缺乏条件或能力而暂时办不到。"
+      },
+      {
+        "word": "incapable",
+        "scenario": "偏重性格或本质上的无能，语气更重带有贬义。"
+      }
+    ],
+    "memory_hook": "un（不）+ able（能的）= 不能的。像手机没电开不了机，就是处在unable的状态。",
+    "pos": "adj."
+  },
+  "disabled": {
+    "word": "disabled",
+    "phonetic": "/dɪsˈeɪbld/",
+    "core_vibe": {
+      "summary": "身体或功能受损，需要特殊辅助才能运转的状态。",
+      "imagery": "电脑被病毒破坏了某个核心显卡功能，虽然还能开机但很多画面显示不出来，也就是功能被禁用了。"
+    },
+    "usages": [
+      {
+        "chunk": "disabled access",
+        "sentence": "The museum has good disabled access for wheelchair users.",
+        "translation": "这家博物馆为轮椅使用者提供了很好的无障碍通道。",
+        "role": "高频场景"
+      },
+      {
+        "chunk": "disabled person",
+        "sentence": "Public transport should be accessible to every disabled person.",
+        "translation": "公共交通应当对每一位残障人士无障碍开放。",
+        "role": "标准称呼"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disliked",
+        "tip": "中间差了一个字母a，disliked是讨厌，disabled是残疾或禁用的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disabled",
+        "scenario": "现代英语中规范且尊重的残障、残疾表达。"
+      },
+      {
+        "word": "handicapped",
+        "scenario": "老式说法，现在较少使用，有时特指行动不便。"
+      }
+    ],
+    "memory_hook": "dis（否定）+ able（能）+ d = 能力被拿掉了，引申为残疾的或功能禁用的。",
+    "pos": "adj."
+  },
+  "handicap": {
+    "word": "handicap",
+    "phonetic": "/ˈhændikæp/",
+    "core_vibe": {
+      "summary": "前进路上的绊脚石，或者是故意设定的让步障碍。",
+      "imagery": "赛跑时在优秀选手脚上绑沙袋，或者高尔夫球赛里给高手增加难度，这就是制造不公平但平衡的差距。"
+    },
+    "usages": [
+      {
+        "chunk": "a major handicap",
+        "sentence": "Not speaking English fluently can be a major handicap in global business.",
+        "translation": "英语说不流利在全球商业中可能是一个极大的劣势。",
+        "role": "喻指障碍"
+      },
+      {
+        "chunk": "overcome a handicap",
+        "sentence": "She managed to overcome her physical handicap and won the race.",
+        "translation": "她成功克服了身体障碍，赢得了比赛。",
+        "role": "励志搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "handcraft",
+        "tip": "handicap尾巴是-cap（帽子/限制），handcraft尾巴是-craft（工艺），千万别眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "obstacle",
+        "scenario": "普通的客观阻碍或困难。"
+      },
+      {
+        "word": "disadvantage",
+        "scenario": "处于不利地位，比handicap范围更广。"
+      }
+    ],
+    "memory_hook": "古时手拿帽子（hand in cap）抽签定障碍。记住它就是发展路上的绊脚石或劣势。",
+    "pos": "n. / v."
+  },
+  "ability": {
+    "word": "ability",
+    "phonetic": "/əˈbɪləti/",
+    "core_vibe": {
+      "summary": "体内暗藏的硬核实力，说到就能做到的本事。",
+      "imagery": "武侠小说里高手出招行云流水，那种不费吹灰之力就搞定复杂任务的过硬手艺和底气。"
+    },
+    "usages": [
+      {
+        "chunk": "have the ability to",
+        "sentence": "Do you have the ability to finish this project by Friday?",
+        "translation": "你有能力在周五前完成这个项目吗？",
+        "role": "核心句型"
+      },
+      {
+        "chunk": "proven ability",
+        "sentence": "She has a proven ability to manage large teams under pressure.",
+        "translation": "她具备在压力下管理大型团队的有目共睹的能力。",
+        "role": "职场高频"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "utility",
+        "tip": "长相极像，utility是实用工具或水电气公共事业，别跟能力搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ability",
+        "scenario": "最通用，指后天通过学习或练习获得的具体干活本领。"
+      },
+      {
+        "word": "capability",
+        "scenario": "更强调潜在的力量或能够胜任某种复杂任务的潜能。"
+      }
+    ],
+    "memory_hook": "able（能干的）变成名词后缀 -ity 就是能力。能干的人当然有ability。",
+    "pos": "n."
+  },
+  "enable": {
+    "word": "enable",
+    "phonetic": "/ɪˈneɪbl/",
+    "core_vibe": {
+      "summary": "给对方递梯子、开绿灯，让某人瞬间具备搞定事情的超能力。",
+      "imagery": "游戏里队友给你加了个‘攻击力翻倍’的buff，你本来打不过Boss，现在瞬间可以单刷了。"
+    },
+    "usages": [
+      {
+        "chunk": "enable someone to do",
+        "sentence": "This scholarship will enable her to study abroad.",
+        "translation": "这笔奖学金将使她能够出国留学。",
+        "role": "黄金句型"
+      },
+      {
+        "chunk": "enable the feature",
+        "sentence": "Go to settings and enable two-factor authentication for security.",
+        "translation": "去设置里开启双重身份验证以确保安全。",
+        "role": "科技数码"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unable",
+        "tip": "un-是关门，en-是开门，enable是让事情变成可能。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "allow",
+        "scenario": "侧重于从规则或权限上允许别人做某事。"
+      },
+      {
+        "word": "empower",
+        "scenario": "侧重于赋予权力或精神上的赋能，比enable更有气势。"
+      }
+    ],
+    "memory_hook": "en（使……）+ able（能）= 使能够。就像给汽车加满油，enable它向前冲。",
+    "pos": "v."
+  },
+  "capable": {
+    "word": "capable",
+    "phonetic": "/ˈkeɪpəbl/",
+    "core_vibe": {
+      "summary": "靠谱、能扛事，丢给他什么都能利落搞定的人精状态。",
+      "imagery": "公司空降了一位女主管，开会雷厉风行，搞危机公关滴水不漏，大家心里直犯嘀咕：‘这人真能干！’"
+    },
+    "usages": [
+      {
+        "chunk": "capable of doing",
+        "sentence": "I am fully capable of handling this on my own.",
+        "translation": "我有绝对的能力自己处理好这件事。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "a capable leader",
+        "sentence": "The team needs a calm and capable leader during crisis.",
+        "translation": "团队在危机时刻需要一个沉着能干的领导者。",
+        "role": "日常赞美"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "capital",
+        "tip": "字形容易混淆，capital是资本或首都，capable是能干的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "capable",
+        "scenario": "形容人办事得力、能力强，也指事物能胜任某种作用。"
+      },
+      {
+        "word": "competent",
+        "scenario": "强调达到合格标准、胜任工作，偏向专业度。"
+      }
+    ],
+    "memory_hook": "cap（抓、容纳）+ able（能够的）= 能把事情全抓在手里，绝对靠谱的capable。",
+    "pos": "adj."
+  },
+  "capacity": {
+    "word": "capacity",
+    "phonetic": "/kəˈpæsəti/",
+    "core_vibe": {
+      "summary": "肚量、容积或脑容量的极限大水缸。",
+      "imagery": "演唱会体育场外挂着‘今日门票售罄，场内人数已达最大容量’的牌子，再也塞不进一个人了。"
+    },
+    "usages": [
+      {
+        "chunk": "at full capacity",
+        "sentence": "The factory is running at full capacity to meet Christmas orders.",
+        "translation": "这家工厂正开足马力全负荷生产，以赶圣诞节的订单。",
+        "role": "高频搭配"
+      },
+      {
+        "chunk": "storage capacity",
+        "sentence": "My new phone has a storage capacity of 512 gigabytes.",
+        "translation": "我的新手机有512吉字节的存储容量。",
+        "role": "数码生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "city",
+        "tip": "虽然都有-city结尾，但capacity前面是capac（源自动词capture的词根），意为容纳。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "capacity",
+        "scenario": "强调物理空间的容积或工厂、大脑的最大负荷量。"
+      },
+      {
+        "word": "volume",
+        "scenario": "侧重三维空间的体积或音响的音量大小。"
+      }
+    ],
+    "memory_hook": "cap（抓/容纳）+ city（城市般的容量）= 像一个城市那么能装，这就是容量。",
+    "pos": "n."
+  },
+  "capital": {
+    "word": "capital",
+    "phonetic": "/ˈkæpɪtl/",
+    "core_vibe": {
+      "summary": "压箱底的本钱、全场老大或者国家的绝对核心。",
+      "imagery": "大富翁游戏里你面前堆着的小绿钞和金砖，这些就是你东山再起的‘资本’，也是全场最关键的筹码。"
+    },
+    "usages": [
+      {
+        "chunk": "venture capital",
+        "sentence": "Many tech startups rely heavily on venture capital to survive.",
+        "translation": "许多科技初创公司严重依赖风险投资来维持生存。",
+        "role": "商业投资"
+      },
+      {
+        "chunk": "capital city",
+        "sentence": "Beijing is the capital city of China.",
+        "translation": "北京是中国的首都。",
+        "role": "基础地理"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "capitol",
+        "tip": "美国国会大厦拼作capitol（字母o结尾），而金钱资本是capital（字母a结尾）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "funds",
+        "scenario": "指手头可以立刻动用的流动资金。"
+      },
+      {
+        "word": "wealth",
+        "scenario": "指一个人或国家拥有的总体财富和资产。"
+      }
+    ],
+    "memory_hook": "cap（头、顶端）+ ital = 脑袋瓜最重要，国家首脑（首都）或钱财老本（资本）都是最头等大事。",
+    "pos": "n. / adj."
+  },
+  "captain": {
+    "word": "captain",
+    "phonetic": "/ˈkæptɪn/",
+    "core_vibe": {
+      "summary": "穿制服掌舵的老大，一船或一队的主心骨。",
+      "imagery": "狂风巨浪中，客机机长或游轮船长稳稳坐在驾驶位上，眼神坚定地指挥所有人‘听我口令，转舵！’"
+    },
+    "usages": [
+      {
+        "chunk": "team captain",
+        "sentence": "He was chosen as the captain of the national football team.",
+        "translation": "他被选为国家足球队的队长。",
+        "role": "体育场景"
+      },
+      {
+        "chunk": "captain of industry",
+        "sentence": "Steve Jobs was a true captain of the tech industry.",
+        "translation": "史蒂夫·乔布斯是科技界真正的领军人物。",
+        "role": "高端商业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "caption",
+        "tip": "caption是图片下方的说明文字，captain是带头冲锋的船长或队长。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "leader",
+        "scenario": "泛指任何团队的领导者或领头羊。"
+      },
+      {
+        "word": "skipper",
+        "scenario": "多用于船长、滑雪队队长或运动教练的非正式口语表达。"
+      }
+    ],
+    "memory_hook": "cap（头）+ tain = 站在队伍最头上的那个人，就是船长或队长。",
+    "pos": "n. / v."
+  },
+  "capture": {
+    "word": "capture",
+    "phonetic": "/ˈkæptʃə(r)/",
+    "core_vibe": {
+      "summary": "一把抓住、活捉或者把美好瞬间定格在镜头里。",
+      "imagery": "猫科动物在草原上猛地飞扑，一爪子按住逃跑的猎物；或者你按下快门，把日落瞬间永久锁定在相册里。"
+    },
+    "usages": [
+      {
+        "chunk": "capture the moment",
+        "sentence": "Photography is a great way to capture precious family moments.",
+        "translation": "摄影是捕捉珍贵家庭瞬间的好方法。",
+        "role": "摄影生活"
+      },
+      {
+        "chunk": "capture attention",
+        "sentence": "The colorful advertising poster instantly captured my attention.",
+        "translation": "这张色彩斑斓的广告海报瞬间吸引了我的注意力。",
+        "role": "创意营销"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "captive",
+        "tip": "capture是动词‘抓捕’，captive则是被抓的‘俘虏’（名词/形容词）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "seize",
+        "scenario": "强调动作迅猛地强行抓获或夺取。"
+      },
+      {
+        "word": "catch",
+        "scenario": "最日常的抓到、赶上，比capture更口语化。"
+      }
+    ],
+    "memory_hook": "cap（抓）+ ture（名词/动作后缀）= 像警察抓小偷或相机抓拍画面一样，一把捕获。",
+    "pos": "v. / n."
   }
 }

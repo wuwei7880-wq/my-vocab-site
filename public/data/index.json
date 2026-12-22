@@ -1,5 +1,285 @@
 [
   {
+    "id": 1,
+    "word": "act",
+    "phonetic": "/ækt/",
+    "summary": "动起来，做出实际行动或在舞台上假装。",
+    "unit": 1
+  },
+  {
+    "id": 2,
+    "word": "actor",
+    "phonetic": "/ˈæktər/",
+    "summary": "在聚光灯下演戏的男演员，或局内人。",
+    "unit": 1
+  },
+  {
+    "id": 3,
+    "word": "actress",
+    "phonetic": "/ˈæktrəs/",
+    "summary": "在舞台或镜头前大放异彩的女演员。",
+    "unit": 1
+  },
+  {
+    "id": 4,
+    "word": "action",
+    "phonetic": "/ˈækʃn/",
+    "summary": "实打实的行动、动作或打斗场面。",
+    "unit": 1
+  },
+  {
+    "id": 5,
+    "word": "active",
+    "phonetic": "/ˈæktɪv/",
+    "summary": "像永动机一样精力充沛、积极活跃的。",
+    "unit": 1
+  },
+  {
+    "id": 6,
+    "word": "activity",
+    "phonetic": "/ækˈtɪvəti/",
+    "summary": "大家聚在一起热热闹闹干的各种具体活动。",
+    "unit": 1
+  },
+  {
+    "id": 7,
+    "word": "actual",
+    "phonetic": "/ˈæktʃuəl/",
+    "summary": "不扯淡、不虚构，真真切切摆在眼前的。",
+    "unit": 1
+  },
+  {
+    "id": 8,
+    "word": "actually",
+    "phonetic": "/ˈæktʃuəli/",
+    "summary": "说实话、居然、竟然，用来反转或强调事实。",
+    "unit": 1
+  },
+  {
+    "id": 9,
+    "word": "virtual",
+    "phonetic": "/ˈvɜːrtʃuəl/",
+    "summary": "用电脑或网络搞出来的、虚拟的、几乎等同真实的。",
+    "unit": 1
+  },
+  {
+    "id": 10,
+    "word": "virtually",
+    "phonetic": "/ˈvɜːrtʃuəli/",
+    "summary": "八九不离十、几乎、差不多就是这样了。",
+    "unit": 1
+  },
+  {
+    "id": 11,
+    "word": "react",
+    "phonetic": "/riˈækt/",
+    "summary": "受到外部刺激后，身体或情绪本能地做出回应",
+    "unit": 1
+  },
+  {
+    "id": 12,
+    "word": "reaction",
+    "phonetic": "/riˈækʃn/",
+    "summary": "外界刺激后产生的本能反应或化学层面的变化",
+    "unit": 1
+  },
+  {
+    "id": 13,
+    "word": "exact",
+    "phonetic": "/ɪɡˈzækt/",
+    "summary": "分毫不差的精准，没有半点模糊和水分",
+    "unit": 1
+  },
+  {
+    "id": 14,
+    "word": "exactly",
+    "phonetic": "/ɪɡˈzæktli/",
+    "summary": "完全正确、正是如此，没有一丝一毫的偏差",
+    "unit": 1
+  },
+  {
+    "id": 15,
+    "word": "precise",
+    "phonetic": "/prɪˈsaɪs/",
+    "summary": "细致入微、不差毫厘的精准与严谨",
+    "unit": 1
+  },
+  {
+    "id": 16,
+    "word": "precision",
+    "phonetic": "/prɪˈsɪʒn/",
+    "summary": "精雕细琢、吹毛求疵的高精度与高水准",
+    "unit": 1
+  },
+  {
+    "id": 17,
+    "word": "precisely",
+    "phonetic": "/prɪˈsaɪsli/",
+    "summary": "一字不差、完全就是这个意思的精确肯定",
+    "unit": 1
+  },
+  {
+    "id": 18,
+    "word": "behave",
+    "phonetic": "/bɪˈheɪv/",
+    "summary": "在公共场合或规矩下，管好自己的一言一行",
+    "unit": 1
+  },
+  {
+    "id": 19,
+    "word": "behavior",
+    "phonetic": "/bɪˈheɪvjər/",
+    "summary": "一个人或动物日常长期表现出来的固定行事做派",
+    "unit": 1
+  },
+  {
+    "id": 20,
+    "word": "practice",
+    "phonetic": "/ˈpræktɪs/",
+    "summary": "为了精通某个技能，一遍又一遍地重复死磕",
+    "unit": 1
+  },
+  {
+    "id": 21,
+    "word": "practise",
+    "phonetic": "/ˈpræktɪs/",
+    "summary": "通过一遍遍重复动作，把生疏的技能变成肌肉记忆。",
+    "unit": 1
+  },
+  {
+    "id": 22,
+    "word": "practical",
+    "phonetic": "/ˈpræktɪkl/",
+    "summary": "不扯虚的，能直接解决实际问题、好用又管用的。",
+    "unit": 1
+  },
+  {
+    "id": 23,
+    "word": "practically",
+    "phonetic": "/ˈpræktɪkli/",
+    "summary": "字面意思是实际地，但口语中常当“几乎、简直”用。",
+    "unit": 1
+  },
+  {
+    "id": 24,
+    "word": "training",
+    "phonetic": "/ˈtreɪnɪŋ/",
+    "summary": "系统化的集训或操练，让人脱胎换骨掌握新本领。",
+    "unit": 1
+  },
+  {
+    "id": 25,
+    "word": "train",
+    "phonetic": "/treɪn/",
+    "summary": "既是拉着长长车厢的火车，也是训练人或动物的动作。",
+    "unit": 1
+  },
+  {
+    "id": 26,
+    "word": "trainer",
+    "phonetic": "/ˈtreɪnə(r)/",
+    "summary": "带练的教练、培训师，或者英式英语里的运动鞋。",
+    "unit": 1
+  },
+  {
+    "id": 27,
+    "word": "coach",
+    "phonetic": "/kəʊtʃ/",
+    "summary": "运筹帷幄的战术教练，或是长途大巴车。",
+    "unit": 1
+  },
+  {
+    "id": 28,
+    "word": "tutor",
+    "phonetic": "/ˈtjuːtə(r)/",
+    "summary": "一对一开小灶的家庭教师或学业辅导老师。",
+    "unit": 1
+  },
+  {
+    "id": 29,
+    "word": "tuition",
+    "phonetic": "/tjuˈɪʃn/",
+    "summary": "交给学校的学费，或者私人家教的教学辅导费。",
+    "unit": 1
+  },
+  {
+    "id": 30,
+    "word": "able",
+    "phonetic": "/ˈeɪbl/",
+    "summary": "有能力、有本事搞定某事，绝不掉链子。",
+    "unit": 1
+  },
+  {
+    "id": 31,
+    "word": "unable",
+    "phonetic": "/ʌnˈeɪbl/",
+    "summary": "暂时办不到，处于有心无力、干瞪眼的卡壳状态。",
+    "unit": 1
+  },
+  {
+    "id": 32,
+    "word": "disabled",
+    "phonetic": "/dɪsˈeɪbld/",
+    "summary": "身体或功能受损，需要特殊辅助才能运转的状态。",
+    "unit": 1
+  },
+  {
+    "id": 33,
+    "word": "handicap",
+    "phonetic": "/ˈhændikæp/",
+    "summary": "前进路上的绊脚石，或者是故意设定的让步障碍。",
+    "unit": 1
+  },
+  {
+    "id": 34,
+    "word": "ability",
+    "phonetic": "/əˈbɪləti/",
+    "summary": "体内暗藏的硬核实力，说到就能做到的本事。",
+    "unit": 1
+  },
+  {
+    "id": 35,
+    "word": "enable",
+    "phonetic": "/ɪˈneɪbl/",
+    "summary": "给对方递梯子、开绿灯，让某人瞬间具备搞定事情的超能力。",
+    "unit": 1
+  },
+  {
+    "id": 36,
+    "word": "capable",
+    "phonetic": "/ˈkeɪpəbl/",
+    "summary": "靠谱、能扛事，丢给他什么都能利落搞定的人精状态。",
+    "unit": 1
+  },
+  {
+    "id": 37,
+    "word": "capacity",
+    "phonetic": "/kəˈpæsəti/",
+    "summary": "肚量、容积或脑容量的极限大水缸。",
+    "unit": 1
+  },
+  {
+    "id": 38,
+    "word": "capital",
+    "phonetic": "/ˈkæpɪtl/",
+    "summary": "压箱底的本钱、全场老大或者国家的绝对核心。",
+    "unit": 1
+  },
+  {
+    "id": 39,
+    "word": "captain",
+    "phonetic": "/ˈkæptɪn/",
+    "summary": "穿制服掌舵的老大，一船或一队的主心骨。",
+    "unit": 1
+  },
+  {
+    "id": 40,
+    "word": "capture",
+    "phonetic": "/ˈkæptʃə(r)/",
+    "summary": "一把抓住、活捉或者把美好瞬间定格在镜头里。",
+    "unit": 1
+  },
+  {
     "id": 275,
     "word": "restrain",
     "phonetic": "/rɪˈstreɪn/",
