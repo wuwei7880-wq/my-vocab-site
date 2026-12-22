@@ -880,5 +880,1279 @@
     ],
     "memory_hook": "谐音“抗”——遇到困难挺身抗住，因为你的每一分努力都count（算数、管用）！",
     "pos": "n. / v."
+  },
+  {
+    "id": 672,
+    "word": "countless",
+    "phonetic": "/ˈkaʊntləs/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "多到根本数不过来，多得让人眼花缭乱。",
+      "imagery": "想象你在海滩上抓起一把沙子，或者面对夜空中密密麻麻的繁星，手里的数数动作根本赶不上数量的爆炸，只能双手一摊感叹：太多了！"
+    },
+    "usages": [
+      {
+        "chunk": "countless times",
+        "sentence": "I have told you countless times not to leave the door unlocked.",
+        "translation": "我已经无数次告诉过你，不要不锁门就走。",
+        "role": "强调次数极多"
+      },
+      {
+        "chunk": "countless opportunities",
+        "sentence": "The internet offers countless opportunities for young entrepreneurs.",
+        "translation": "互联网为年轻创业者提供了无数的机会。",
+        "role": "表示机遇繁多"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "counter",
+        "tip": "counter 是柜台或反击，而 countless 是 count 加上否定后缀 less，意思是无法数尽。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "countless",
+        "scenario": "强调数量极多、难以计数的主观感受。"
+      },
+      {
+        "word": "innumerable",
+        "scenario": "更正式的书面用语，常用于学术或正式文章中形容数目庞大。"
+      }
+    ],
+    "memory_hook": "count（数）+ less（没有）= 没法数 = 多得数不清。",
+    "pos": "adj."
+  },
+  {
+    "id": 673,
+    "word": "account",
+    "phonetic": "/əˈkaʊnt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "记录、交代或账户，核心是把事情说清楚或钱款算明白。",
+      "imagery": "就像古代账房先生在账本上一笔一笔做记录，向东家一五一十地交代钱花哪儿去了，或者你在手机上核对银行账单。"
+    },
+    "usages": [
+      {
+        "chunk": "take into account",
+        "sentence": "We must take all factors into account before making a decision.",
+        "translation": "在做决定前，我们必须把所有因素都考虑进去。",
+        "role": "核心高频短语"
+      },
+      {
+        "chunk": "bank account",
+        "sentence": "She transferred money from her savings account to her checking account.",
+        "translation": "她把钱从储蓄账户转到了支票账户。",
+        "role": "金融账户场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "amount",
+        "tip": "amount 表示数量、总额，结尾是 mount（山），而 account 结尾是 count（数、计算）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "account",
+        "scenario": "用于账户、账号或长篇的陈述、解释。"
+      },
+      {
+        "word": "report",
+        "scenario": "侧重于正式的调查报告或新闻报道。"
+      }
+    ],
+    "memory_hook": "ac（加强）+ count（计算）= 每一笔都要详细计算和交代，引申为账户和解释。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 674,
+    "word": "counter",
+    "phonetic": "/ˈkaʊntər/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "面对面交涉的柜台，或者针锋相对的反击。",
+      "imagery": "画面一：你在快餐店隔着高高的柜台向服务员点餐；画面二：两个人吵架，你不仅不退缩，还一步上前怼回去，这就是反击（counter）。"
+    },
+    "usages": [
+      {
+        "chunk": "over the counter",
+        "sentence": "Most cold medicines can be bought over the counter.",
+        "translation": "大多数感冒药都是非处方药（可以直接在柜台买到）。",
+        "role": "零售场景"
+      },
+      {
+        "chunk": "counter the argument",
+        "sentence": "He successfully countered their arguments with solid evidence.",
+        "translation": "他用确凿的证据成功反驳了他们的观点。",
+        "role": "辩论反击"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "country",
+        "tip": "country 是国家，别把 counter 的 er 拼成 ry。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "counter",
+        "scenario": "动词用作反驳、反击，具有强烈的对抗性。"
+      },
+      {
+        "word": "oppose",
+        "scenario": "更温和或泛指的反对、对抗。"
+      }
+    ],
+    "memory_hook": "count 是数数，能坐在数钱桌（counter）后面的都是柜台服务员或敢于反击的人。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 675,
+    "word": "encounter",
+    "phonetic": "/ɪnˈkaʊntər/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "走着走着突然迎面撞上，多指意外相遇或突发状况。",
+      "imagery": "你在街角转弯，突然和一个老朋友（或者一只凶猛的野兽）迎面撞了个满怀，这种毫无防备的“狭路相逢”就是 encounter。"
+    },
+    "usages": [
+      {
+        "chunk": "encounter difficulties",
+        "sentence": "The project encountered unexpected difficulties in the early stage.",
+        "translation": "这个项目在早期遇到了意想不到的困难。",
+        "role": "遭遇问题"
+      },
+      {
+        "chunk": "chance encounter",
+        "sentence": "Their meeting at the airport was just a chance encounter.",
+        "translation": "他们在机场的相遇纯属偶然。",
+        "role": "意外邂逅"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "encourage",
+        "tip": "encourage 是鼓励（courage 勇气），encounter 是迎面相遇（counter 面对）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "encounter",
+        "scenario": "强调意外地、迎面遭遇问题或某人。"
+      },
+      {
+        "word": "meet",
+        "scenario": "普通的见面，可以是有计划的，也可以是偶然的。"
+      }
+    ],
+    "memory_hook": "en（进入）+ counter（面对面）= 毫无防备地进入面对面的境地，即偶遇或遭遇。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 676,
+    "word": "counterpart",
+    "phonetic": "/ˈkaʊntərpɑːrt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "职位相当、功能对等的人或物，也就是“对口单位的同行”。",
+      "imagery": "两国的经济部长在谈判桌前握手，虽然国籍不同，但他们在各自系统里的地位和职责完全是对等的，就像照镜子一样。"
+    },
+    "usages": [
+      {
+        "chunk": "meet with counterpart",
+        "sentence": "The Chinese premier met with his American counterpart in Geneva.",
+        "translation": "中国总理在日内瓦会见了美国同行（美方对应职位官员）。",
+        "role": "政商外交"
+      },
+      {
+        "chunk": "modern counterpart",
+        "sentence": "This ancient tool has no modern counterpart.",
+        "translation": "这种古代工具在现代找不到对应的替代品。",
+        "role": "事物对等"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "counterplot",
+        "tip": "counterplot 是反阴谋，part 是部分/对应角色，注意后缀是 part。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "counterpart",
+        "scenario": "特指在不同机构、国家中职责和地位相同的人或物。"
+      },
+      {
+        "word": "peer",
+        "scenario": "泛指同龄人或同行，不强调职位对等。"
+      }
+    ],
+    "memory_hook": "counter（对立/对应）+ part（部分/角色）= 在另一个地方扮演相同角色的人，即对应的人或物。",
+    "pos": "n."
+  },
+  {
+    "id": 677,
+    "word": "calculate",
+    "phonetic": "/ˈkælkjuːleɪt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "动脑筋盘算、精打细算或动笔计算结果。",
+      "imagery": "数学课上你在草稿纸上疯狂列竖式，或者买菜时在脑子里飞速盘算到底花了几块几毛钱。"
+    },
+    "usages": [
+      {
+        "chunk": "calculate the cost",
+        "sentence": "We need to carefully calculate the cost before starting the renovation.",
+        "translation": "在开始装修前，我们需要仔细计算成本。",
+        "role": "算账规划"
+      },
+      {
+        "chunk": "calculated risk",
+        "sentence": "Investing in this startup is a calculated risk.",
+        "translation": "投资这家初创公司是一次经过深思熟虑的冒险。",
+        "role": "形容词衍生（经过计算的）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "calendar",
+        "tip": "calendar 是日历（结尾是 dar），calculate 是计算（结尾是 ate）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "calculate",
+        "scenario": "侧重通过数学方法或逻辑推理得出准确数值。"
+      },
+      {
+        "word": "estimate",
+        "scenario": "侧重于大致的估算，不需要精确到个位数。"
+      }
+    ],
+    "memory_hook": "源自古罗马用小石子（calculus）算账的习惯，搬着小石子算就是 calculate。",
+    "pos": "v."
+  },
+  {
+    "id": 678,
+    "word": "calculation",
+    "phonetic": "/ˌkælkjuˈleɪʃn/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "计算的过程，或者深思熟虑后的盘算结果。",
+      "imagery": "黑板上写满了密密麻麻的微积分公式和数字，这是无数次大脑推演与计算（calculation）碰撞出的火花。"
+    },
+    "usages": [
+      {
+        "chunk": "make a calculation",
+        "sentence": "According to my calculations, we should arrive by noon.",
+        "translation": "根据我的计算，我们应该在中午前到达。",
+        "role": "依据测算"
+      },
+      {
+        "chunk": "political calculation",
+        "sentence": "His resignation was a carefully planned political calculation.",
+        "translation": "他的辞职是经过精心策划的政治盘算。",
+        "role": "谋划权衡"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "calculator",
+        "tip": "calculation 是名词“计算/结果”，calculator 是带屏幕的“计算器”工具。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "calculation",
+        "scenario": "指具体的计算行为或算计过程。"
+      },
+      {
+        "word": "computation",
+        "scenario": "更偏向电脑程序或高精尖科学的大规模数据运算。"
+      }
+    ],
+    "memory_hook": "calculate 去掉 e 加 ion 变成名词，表示计算这个动作或结果。",
+    "pos": "n."
+  },
+  {
+    "id": 679,
+    "word": "calculator",
+    "phonetic": "/ˈkælkjuˌleɪtər/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "那个按几下就能帮出结果的电子计算器。",
+      "imagery": "考试时手里攥着的卡西欧科学计算器，太阳能小屏幕闪烁着数字，按键按下去发出清脆的咔哒声。"
+    },
+    "usages": [
+      {
+        "chunk": "use a calculator",
+        "sentence": "Are we allowed to use a calculator during the math exam?",
+        "translation": "数学考试时我们允许使用计算器吗？",
+        "role": "日常工具"
+      },
+      {
+        "chunk": "pocket calculator",
+        "sentence": "My grandfather still keeps an old pocket calculator in his drawer.",
+        "translation": "我爷爷的抽屉里还留着一个旧袖珍计算器。",
+        "role": "便携设备"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "calculate",
+        "tip": "calculator 结尾是 or（指物：计算器），calculate 结尾是 ate（动词：计算）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "calculator",
+        "scenario": "指手持的或电子的计算工具。"
+      },
+      {
+        "word": "computer",
+        "scenario": "指功能强大的电脑，虽然远祖也是计算器，但现代指个人电脑。"
+      }
+    ],
+    "memory_hook": "calculate（计算）+ or（表物后缀，人或机器）= 帮人计算的机器 = 计算器。",
+    "pos": "n."
+  },
+  {
+    "id": 680,
+    "word": "estimate",
+    "phonetic": "/ˈestɪmət/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "八九不离十的估算、大致猜一下。",
+      "imagery": "装修师傅站在毛坯房里，环顾四周，摸着下巴大概估了一下：“这活儿得花个两万块，工期半个月。”这就是没精确测量前的 estimate。"
+    },
+    "usages": [
+      {
+        "chunk": "roughly estimate",
+        "sentence": "We can roughly estimate the expenses for the trip.",
+        "translation": "我们可以粗略估算一下这次旅行的费用。",
+        "role": "大致估算"
+      },
+      {
+        "chunk": "cost estimate",
+        "sentence": "The contractor provided a detailed cost estimate for the repair.",
+        "translation": "承包商为维修工程提供了一份详细的费用估算。",
+        "role": "报价评估"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "evaluate",
+        "tip": "evaluate 是评估价值/水平，estimate 侧重估算数量/价格。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "estimate",
+        "scenario": "侧重根据经验和有限信息进行合理猜测和估算。"
+      },
+      {
+        "word": "guess",
+        "scenario": "盲目地猜测，缺乏数据支撑。"
+      }
+    ],
+    "memory_hook": "e（出）+ 词根 stim（价值/评估）= 评估出大致的价值或数量。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 681,
+    "word": "underestimate",
+    "phonetic": "/ˌʌndərˈestɪmət/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "把人或事看扁了，严重低估其实力或难度。",
+      "imagery": "龟兔赛跑里骄傲的兔子觉得乌龟爬得太慢，大大低估了乌龟的毅力，结果半路睡觉阴沟翻船，这就是经典的 underestimate。"
+    },
+    "usages": [
+      {
+        "chunk": "underestimate the difficulty",
+        "sentence": "Don't underestimate the difficulty of learning a new language.",
+        "translation": "千万不要低估学习一门新语言的难度。",
+        "role": "提醒防范"
+      },
+      {
+        "chunk": "underestimate someone",
+        "sentence": "He looks quiet, but never underestimate his potential.",
+        "translation": "他看起来很安静，但千万别低估他的潜力。",
+        "role": "切莫看扁"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "overestimate",
+        "tip": "overestimate 是高估，underestimate 是低估，前缀 over 和 under 正好相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "underestimate",
+        "scenario": "专门指在评估对手、困难或时间时估算过低。"
+      },
+      {
+        "word": "undervalue",
+        "scenario": "多指低估某人或某物的真正价值、重要性。"
+      }
+    ],
+    "memory_hook": "under（在…之下）+ estimate（估算）= 估算值定得太低了 = 低估。",
+    "pos": "v."
+  },
+  {
+    "id": 682,
+    "word": "approximate",
+    "phonetic": "/əˈprɒksɪmeɪt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "八九不离十，无限接近那个真实的目标。",
+      "imagery": "就像你拿尺子去量桌子，虽然没法精确到纳米，但量出来的数字已经跟真实大小差不离了，处于一个高度接近的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "approximate to",
+        "sentence": "The cost will approximate to one thousand dollars.",
+        "translation": "费用将接近一千美元。",
+        "role": "动词搭配"
+      },
+      {
+        "chunk": "approximate figure",
+        "sentence": "Can you give me an approximate figure for the project?",
+        "translation": "你能给我一个这个项目的大致数字吗？",
+        "role": "形容词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "approximately",
+        "tip": "这是它的副词形态，词尾多了ly，注意不要把词性混淆。"
+      },
+      {
+        "word": "appreciate",
+        "tip": "长相有点像，但意思是感激或欣赏，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "approximate",
+        "scenario": "强调无限靠近真实数值或状态。"
+      },
+      {
+        "word": "rough",
+        "scenario": "更偏口语，指粗略的、大致的。"
+      },
+      {
+        "word": "close",
+        "scenario": "最日常的词，指距离或数值很近。"
+      }
+    ],
+    "memory_hook": "联想 ap（去）+ proxy（代理），代理人做的事就是无限接近本人的意思，即近似。",
+    "pos": "v. / adj."
+  },
+  {
+    "id": 683,
+    "word": "approximately",
+    "phonetic": "/əˈprɒksɪmətli/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "大约、差不多，说话留有余地的黄金副词。",
+      "imagery": "你在买东西时对朋友说‘大概两百块吧’，这个‘大概’就是给自己留个缓冲，不用把话说死。"
+    },
+    "usages": [
+      {
+        "chunk": "approximately three hours",
+        "sentence": "The flight takes approximately three hours.",
+        "translation": "这次航班大约需要三个小时。",
+        "role": "修饰时间"
+      },
+      {
+        "chunk": "cost approximately",
+        "sentence": "The repair will cost approximately fifty dollars.",
+        "translation": "修理费大约要五十美元。",
+        "role": "修饰金额"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "approximate",
+        "tip": "这是动词或形容词形式，少了一个-ly后缀。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "approximately",
+        "scenario": "书面和口语中都很常用的‘大约’。"
+      },
+      {
+        "word": "about",
+        "scenario": "最常用、最随意的‘大约’。"
+      },
+      {
+        "word": "roughly",
+        "scenario": "带有粗略估计、不那么精准的意味。"
+      }
+    ],
+    "memory_hook": "由 approximate 变来的副词，专门用来修饰数字和时间，表示大约。",
+    "pos": "adv."
+  },
+  {
+    "id": 684,
+    "word": "intimate",
+    "phonetic": "/ˈɪntɪmət/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "知根知底的亲密，不拿自己当外人。",
+      "imagery": "两个无话不谈的闺蜜躺在一张床上吃零食、聊秘密，这种连灵魂都贴在一起的感觉就是 intimate。"
+    },
+    "usages": [
+      {
+        "chunk": "intimate friend",
+        "sentence": "She is one of my most intimate friends.",
+        "translation": "她是我最亲密的朋友之一。",
+        "role": "形容词搭配"
+      },
+      {
+        "chunk": "intimate knowledge",
+        "sentence": "He has an intimate knowledge of the city.",
+        "translation": "他对这座城市有着深入的了解。",
+        "role": "表示熟悉度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "estimate",
+        "tip": "拼写只差几个字母，但 estimate 是估计，intimate 是亲密。"
+      },
+      {
+        "word": "ultimate",
+        "tip": "尾缀都是 -imate，但 ultimate 指终极的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "intimate",
+        "scenario": "强调关系极深、非常私密或了解透彻。"
+      },
+      {
+        "word": "close",
+        "scenario": "普通的亲密或关系好。"
+      },
+      {
+        "word": "personal",
+        "scenario": "侧重私人的、个人的。"
+      }
+    ],
+    "memory_hook": "in（里面）+ tim（贴贴），把人迎进内心的最深处，当然是极亲密的。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 685,
+    "word": "imitate",
+    "phonetic": "/ˈɪmɪteɪt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "照着葫芦画瓢，惟妙惟肖地模仿。",
+      "imagery": "小猴子看着饲养员用勺子喝水，它也抓起勺子有模有样地学起来，这就是经典的模仿动作。"
+    },
+    "usages": [
+      {
+        "chunk": "imitate someone's voice",
+        "sentence": "He can perfectly imitate his teacher's voice.",
+        "translation": "他能完美地模仿他老师的声音。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "try to imitate",
+        "sentence": "Children often try to imitate their parents.",
+        "translation": "小孩子经常试图模仿他们的父母。",
+        "role": "常见动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "intimate",
+        "tip": "字母 m 和 n 的区别，千万别把模仿写成亲密。"
+      },
+      {
+        "word": "irritate",
+        "tip": "长相相似，但 irritate 是惹恼、刺激的意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "imitate",
+        "scenario": "指模仿动作、声音或行为风格。"
+      },
+      {
+        "word": "copy",
+        "scenario": "直接复制，贬义色彩可能更强一点。"
+      },
+      {
+        "word": "mimic",
+        "scenario": "侧重滑稽地、滑首弄姿地模仿。"
+      }
+    ],
+    "memory_hook": "联想 image（图像），把别人的样子做成图像印在自己身上，就是模仿。",
+    "pos": "v."
+  },
+  {
+    "id": 686,
+    "word": "imitation",
+    "phonetic": "/ˌɪmɪˈteɪʃn/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "山寨货或仿制品，一眼假的模仿产物。",
+      "imagery": "你在地摊上看到一个标价极低的知名品牌包包，拿起来一摸质感不对，这就是个拙劣的 imitation。"
+    },
+    "usages": [
+      {
+        "chunk": "imitation leather",
+        "sentence": "The jacket is made of imitation leather.",
+        "translation": "这件夹克是人造皮革做的。",
+        "role": "定语修饰"
+      },
+      {
+        "chunk": "cheap imitation",
+        "sentence": "This watch is just a cheap imitation.",
+        "translation": "这块手表只是个廉价的山寨货。",
+        "role": "名词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "imagination",
+        "tip": "都有 -ation 后缀，但 imagination 是想象力，imitation 是模仿。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "imitation",
+        "scenario": "偏向仿制品、人造替代品。"
+      },
+      {
+        "word": "copy",
+        "scenario": "复制品、抄袭件。"
+      },
+      {
+        "word": "fake",
+        "scenario": "口语中常用的假货。"
+      }
+    ],
+    "memory_hook": "imitate 的名词形式，动词是模仿，名词就是模仿品或山寨货。",
+    "pos": "n."
+  },
+  {
+    "id": 687,
+    "word": "hesitate",
+    "phonetic": "/ˈhɛzɪteɪt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "心里直打鼓，伸出去的脚又缩了回来。",
+      "imagery": "你站在高高的跳水板边缘，看着下面冰凉的水，脚趾头抓紧边缘，内心纠结着到底要不要跳。"
+    },
+    "usages": [
+      {
+        "chunk": "hesitate to do",
+        "sentence": "Don't hesitate to ask if you have any questions.",
+        "translation": "如果有任何问题，请尽管问，不要犹豫。",
+        "role": "核心句型"
+      },
+      {
+        "chunk": "hesitate for a moment",
+        "sentence": "She hesitated for a moment before answering.",
+        "translation": "她在回答前犹豫了一会儿。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hesitation",
+        "tip": "这是 hesitation 的动词原形，名词把 -ate 改成 -ation。"
+      },
+      {
+        "word": "haitate",
+        "tip": "常见的错误拼写，中间是 e 不是 a。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hesitate",
+        "scenario": "指因拿不定主意而产生短暂的停顿或犹豫。"
+      },
+      {
+        "word": "pause",
+        "scenario": "单纯的停顿，不一定是因为内心纠结。"
+      },
+      {
+        "word": "dally",
+        "scenario": "拖延、磨蹭的意思。"
+      }
+    ],
+    "memory_hook": "谐音‘核桃、死他’，脑子里像卡了核桃一样转不动，急得要死，所以犹豫不决。",
+    "pos": "v."
+  },
+  {
+    "id": 688,
+    "word": "candidate",
+    "phonetic": "/ˈkændɪdət/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "万事俱备、正排队等着被选中的幸运儿。",
+      "imagery": "面试官手里拿着一叠简历，外面坐着一排西装革履的求职者，每个人都是入选候选人。"
+    },
+    "usages": [
+      {
+        "chunk": "presidential candidate",
+        "sentence": "He is a candidate for the presidency.",
+        "translation": "他是总统候选人。",
+        "role": "政治搭配"
+      },
+      {
+        "chunk": "suitable candidate",
+        "sentence": "We are still looking for a suitable candidate.",
+        "translation": "我们仍在寻找合适的人选。",
+        "role": "职场搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "candle",
+        "tip": "前缀有点像，但 candle 是蜡烛，千万别看串了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "candidate",
+        "scenario": "多用于选举、求职等正式场合的候选人。"
+      },
+      {
+        "word": "applicant",
+        "scenario": "单纯指提交了申请的人。"
+      },
+      {
+        "word": "nominee",
+        "scenario": "被提名奖项或职位的人。"
+      }
+    ],
+    "memory_hook": "古罗马候选人穿白色长袍（candid），谐音‘看地得特’，看着这块地的人特别独特，就是候选人。",
+    "pos": "n."
+  },
+  {
+    "id": 689,
+    "word": "simulate",
+    "phonetic": "/ˈsɪmjuleɪt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "电脑里跑模型，用科技复刻现实场景。",
+      "imagery": "飞行员坐在全动模拟舱里，看着屏幕上的狂风暴雨，手握操纵杆练习应对突发故障。"
+    },
+    "usages": [
+      {
+        "chunk": "simulate conditions",
+        "sentence": "Scientists use computers to simulate weather conditions.",
+        "translation": "科学家们用计算机来模拟天气状况。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "simulate reality",
+        "sentence": "The game tries to simulate real-life driving.",
+        "translation": "这款游戏试图模拟现实生活中的驾驶。",
+        "role": "游戏科技"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stimulate",
+        "tip": "字母 m 和 t 的区别！simulate 是模拟，stimulate 是刺激。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "simulate",
+        "scenario": "强调通过技术手段对真实环境或过程进行模仿。"
+      },
+      {
+        "word": "imitate",
+        "scenario": "偏向生物层面的动作行为模仿。"
+      },
+      {
+        "word": "replicate",
+        "scenario": "精确复制、复现。"
+      }
+    ],
+    "memory_hook": "谐音‘细木拉特’，把细节用木头一点点拉起来建模，就是模拟。",
+    "pos": "v."
+  },
+  {
+    "id": 690,
+    "word": "stimulate",
+    "phonetic": "/ˈstɪmjuleɪt/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "给死气沉沉的系统打一针兴奋剂。",
+      "imagery": "一杯冰美式咖啡灌下去，原本昏昏欲睡的大脑瞬间被强行开机，细胞全被激活了。"
+    },
+    "usages": [
+      {
+        "chunk": "stimulate interest",
+        "sentence": "The teacher tried to stimulate students' interest in science.",
+        "translation": "老师试图激发学生对科学的兴趣。",
+        "role": "教育搭配"
+      },
+      {
+        "chunk": "stimulate growth",
+        "sentence": "The new policy will stimulate economic growth.",
+        "translation": "新政策将刺激经济增长。",
+        "role": "经济搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "simulate",
+        "tip": "形近双胞胎！stimulate 有 t（刺激），simulate 是 m（模拟）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stimulate",
+        "scenario": "强调激发活力、促进生长或兴趣。"
+      },
+      {
+        "word": "encourage",
+        "scenario": "偏向心理层面的鼓励、促成。"
+      },
+      {
+        "word": "provoke",
+        "scenario": "多指激起某种强烈反应（常含贬义或意外）。"
+      }
+    ],
+    "memory_hook": "联想 stick（棍子），用棍子戳（ti）一下，就是在刺激它产生反应。",
+    "pos": "v."
+  },
+  {
+    "id": 691,
+    "word": "spur",
+    "phonetic": "/spɜːr/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "骑马时用靴刺狠狠一夹，马儿瞬间狂奔。",
+      "imagery": "骑士靴子脚后跟的铁马刺猛地一碰马肚子，马吃痛立刻向前冲刺，这就是推动爆发的动力源。"
+    },
+    "usages": [
+      {
+        "chunk": "on the spur of the moment",
+        "sentence": "We decided to go to the beach on the spur of the moment.",
+        "translation": "我们临时起意决定去海滩。",
+        "role": "经典短语"
+      },
+      {
+        "chunk": "spur economic growth",
+        "sentence": "Lower taxes will spur economic growth.",
+        "translation": "减税将刺激经济增长。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spare",
+        "tip": "拼写只差一个字母，spare 是多余的或抽空，spur 是马刺或促进。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spur",
+        "scenario": "强调突如其来的推动力或策动。"
+      },
+      {
+        "word": "urge",
+        "scenario": "极力劝说、强烈驱使。"
+      },
+      {
+        "word": "boost",
+        "scenario": "提升、使之增长。"
+      }
+    ],
+    "memory_hook": "短小精悍的词，像马刺（spur）一样扎一下，瞬间给你干劲。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 692,
+    "word": "simultaneous",
+    "phonetic": "/ˌsɪmlˈteɪniəs/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "多个事情在同一分同一秒发生，步调完全一致。",
+      "imagery": "想象两个跳水运动员从不同高台起跳，却像按了复制粘贴一样，在空中做出完全同步的动作，水花几乎同时溅起。"
+    },
+    "usages": [
+      {
+        "chunk": "simultaneous translation",
+        "sentence": "The conference provided simultaneous translation in three languages.",
+        "translation": "会议提供了三种语言的同声传译。",
+        "role": "同声传译"
+      },
+      {
+        "chunk": "simultaneous release",
+        "sentence": "They announced a simultaneous release of the movie worldwide.",
+        "translation": "他们宣布这部电影将在全球同步上映。",
+        "role": "同步发布"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spontaneous",
+        "tip": "字母t开头的spontaneous意思是自主的、即兴的，别和同时发生的simultaneous混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "simultaneous",
+        "scenario": "强调客观上时间点完全重合。"
+      },
+      {
+        "word": "concurrent",
+        "scenario": "多用于事件、政策或危机同时发生并存。"
+      }
+    ],
+    "memory_hook": "simu（像模拟器）+ taneous，像电脑双开模拟器一样，两边画面完全同步发生。",
+    "pos": "adj."
+  },
+  {
+    "id": 693,
+    "word": "simultaneously",
+    "phonetic": "/ˌsɪmlˈteɪniəsli/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "多个动作在同一分同一秒进行着，谁也不耽误谁。",
+      "imagery": "你一边用左手疯狂回微信，一边用右手大口吃汉堡，两件事同时在发生，忙得像个陀螺。"
+    },
+    "usages": [
+      {
+        "chunk": "laugh and cry simultaneously",
+        "sentence": "She managed to laugh and cry simultaneously upon hearing the good news.",
+        "translation": "听到这个好消息时，她忍不住破涕为笑，又哭又笑。",
+        "role": "同时又哭又笑"
+      },
+      {
+        "chunk": "occur simultaneously",
+        "sentence": "The two explosions occurred simultaneously in different parts of the city.",
+        "translation": "这两起爆炸在城市的两个不同地方同时发生。",
+        "role": "同时发生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spontaneously",
+        "tip": "词尾长得很像，但spontaneously是自发地、不由自主地，不要张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "simultaneously",
+        "scenario": "最标准的副词，指时间上不分先后。"
+      },
+      {
+        "word": "at the same time",
+        "scenario": "最口语化、最常用的表达方式。"
+      }
+    ],
+    "memory_hook": "在simultaneous词尾直接加ly变成副词，表示动作‘同时地’进行。",
+    "pos": "adv."
+  },
+  {
+    "id": 694,
+    "word": "spill",
+    "phonetic": "/spɪl/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "液体不小心洒出或秘密不经意漏出，覆水难收。",
+      "imagery": "端着满满一杯热咖啡急匆匆走路，手一抖全洒在白衬衫上，或者心里藏不住话把秘密全倒出来了。"
+    },
+    "usages": [
+      {
+        "chunk": "spill the beans",
+        "sentence": "Come on, spill the beans and tell me who won the competition.",
+        "translation": "快点，把秘密抖出来，告诉我谁赢了比赛。",
+        "role": "泄露秘密"
+      },
+      {
+        "chunk": "spill coffee",
+        "sentence": "I accidentally spilled coffee all over my keyboard.",
+        "translation": "我不小心把咖啡全洒在键盘上了。",
+        "role": "洒了咖啡"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spell",
+        "tip": "spell是拼写或魔咒，spill多了一个i，代表液体流出来细长的一条线。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spill",
+        "scenario": "强调液体不小心溢出或口风不严。"
+      },
+      {
+        "word": "pour",
+        "scenario": "强调主观上有意识地倾倒液体。"
+      }
+    ],
+    "memory_hook": "死拼（spill）端水，结果手一抖全洒了。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 695,
+    "word": "swear",
+    "phonetic": "/swer/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "举手发誓或者情绪激动时爆粗口骂人。",
+      "imagery": "古代骑士手按圣经庄严发誓绝不叛变，或者现代人在堵车时气得疯狂爆粗口。"
+    },
+    "usages": [
+      {
+        "chunk": "swear an oath",
+        "sentence": "The new president will swear an oath of office tomorrow.",
+        "translation": "新总统将于明天宣誓就职。",
+        "role": "宣誓"
+      },
+      {
+        "chunk": "swear at",
+        "sentence": "It is rude to swear at customers.",
+        "translation": "对顾客爆粗口是很粗鲁的。",
+        "role": "对……说脏话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sweat",
+        "tip": "sweat是流汗，swear是发誓，中间字母r变成t意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "swear",
+        "scenario": "严肃起誓或日常骂脏话。"
+      },
+      {
+        "word": "promise",
+        "scenario": "单纯的许诺、承诺，语气没那么重。"
+      }
+    ],
+    "memory_hook": "发誓（swear）要穿（wear）西装，前面加个s变swear。",
+    "pos": "v."
+  },
+  {
+    "id": 696,
+    "word": "wear",
+    "phonetic": "/wer/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "把衣物穿在身上，或经年累月使用产生的磨损痕迹。",
+      "imagery": "早上精挑细选把衣服穿上身；一条牛仔裤穿了五年，膝盖和裤脚都磨破了毛边。"
+    },
+    "usages": [
+      {
+        "chunk": "wear and tear",
+        "sentence": "The carpet shows signs of normal wear and tear.",
+        "translation": "这地毯显示出正常使用的磨损痕迹。",
+        "role": "磨损"
+      },
+      {
+        "chunk": "wear a mask",
+        "sentence": "Everyone must wear a mask inside the hospital.",
+        "translation": "在医院里面每个人都必须戴口罩。",
+        "role": "戴口罩"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "where",
+        "tip": "where是表地点的疑问词，比wear多了一个h。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wear",
+        "scenario": "状态持续在身上（衣服、首饰、表情）。"
+      },
+      {
+        "word": "put on",
+        "scenario": "强调穿衣服的动作过程。"
+      }
+    ],
+    "memory_hook": "为了美丽（we），每天都要穿（wear）新衣服。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 697,
+    "word": "spoil",
+    "phonetic": "/spɔɪl/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "好东西变质坏掉了，或者把人惯坏了。",
+      "imagery": "夏天忘放冰箱的牛奶彻底发酸变质了；或者长辈对熊孩子无底线溺爱，把孩子宠坏了。"
+    },
+    "usages": [
+      {
+        "chunk": "spoil the surprise",
+        "sentence": "Don't tell him the plan, or you'll spoil the surprise.",
+        "translation": "别告诉他这个计划，否则你会剧透惊喜的。",
+        "role": "搞砸惊喜"
+      },
+      {
+        "chunk": "milk spoil",
+        "sentence": "Keep the milk in the fridge so it doesn't spoil.",
+        "translation": "把牛奶放在冰箱里，免得它变质。",
+        "role": "牛奶变质"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "soil",
+        "tip": "soil是泥土，spoil比soil多了一个字母p，代表弄坏变质。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spoil",
+        "scenario": "食物腐坏、心情或计划被毁、人被惯坏。"
+      },
+      {
+        "word": "ruin",
+        "scenario": "彻底毁坏，破坏程度更重。"
+      }
+    ],
+    "memory_hook": "死破（spoil）的食物，肯定变质不能吃了。",
+    "pos": "v."
+  },
+  {
+    "id": 698,
+    "word": "ruin",
+    "phonetic": "/ˈruːɪn/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "原本好端端的东西被彻底搞砸、摧毁或破产。",
+      "imagery": "精心准备的婚礼当天下起特大暴雨，整个婚礼现场一塌糊涂，全被毁了。"
+    },
+    "usages": [
+      {
+        "chunk": "ruin someone's life",
+        "sentence": "False accusations can ruin an innocent person's life.",
+        "translation": "虚假的指控可以毁掉一个无辜之人的生活。",
+        "role": "毁掉某人生活"
+      },
+      {
+        "chunk": "ruin a party",
+        "sentence": "Bad weather threatened to ruin our outdoor party.",
+        "translation": "糟糕的天气眼看就要毁了我们的户外派对。",
+        "role": "毁了派对"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rain",
+        "tip": "下雨ruin（毁了）心情，ruin比rain多了一个字母u。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ruin",
+        "scenario": "侧重整体被破坏得面目全非、无法挽回。"
+      },
+      {
+        "word": "destroy",
+        "scenario": "物理毁灭或彻底消灭，力度最强。"
+      }
+    ],
+    "memory_hook": "入阴（ruin），掉进阴沟里，前途彻底被毁了。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 699,
+    "word": "destroy",
+    "phonetic": "/dɪˈstrɔɪ/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "用暴力或毁灭性力量彻底砸碎、消灭干净。",
+      "imagery": "怪兽一脚踩下去，把整栋摩天大楼夷为平地，连渣都不剩。"
+    },
+    "usages": [
+      {
+        "chunk": "destroy the evidence",
+        "sentence": "The criminal tried to destroy the evidence before police arrived.",
+        "translation": "罪犯试图在警察到达前销毁证据。",
+        "role": "销毁证据"
+      },
+      {
+        "chunk": "destroy confidence",
+        "sentence": "Constant criticism can destroy a child's confidence.",
+        "translation": "不断的批评会摧毁一个孩子的自信心。",
+        "role": "摧毁信心"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "destiny",
+        "tip": "destiny是命运，destroy是毁灭，后半截完全不同，千万别看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "destroy",
+        "scenario": "物理彻底摧毁、化为乌有。"
+      },
+      {
+        "word": "damage",
+        "scenario": "部分损坏、受损，还能修复。"
+      }
+    ],
+    "memory_hook": "De（向下）+ stroy（造），往下拆造好的东西，也就是‘摧毁’。",
+    "pos": "v."
+  },
+  {
+    "id": 700,
+    "word": "destruction",
+    "phonetic": "/dɪˈstrʌkʃn/",
+    "unit": 14,
+    "core_vibe": {
+      "summary": "毁灭、破坏带来的满目疮痍与废墟状态。",
+      "imagery": "地震过后的城市街道，倒塌的房屋、碎裂的瓦砾，到处都是灾难带来的毁灭。"
+    },
+    "usages": [
+      {
+        "chunk": "mass destruction",
+        "sentence": "The country was accused of possessing weapons of mass destruction.",
+        "translation": "该国被指控拥有大规模杀伤性武器。",
+        "role": "大规模杀伤"
+      },
+      {
+        "chunk": "bring destruction",
+        "sentence": "War always brings death and destruction.",
+        "translation": "战争总是带来死亡和毁灭。",
+        "role": "带来毁灭"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "instruction",
+        "tip": "instruction是说明书，destruction是毁灭，后缀都是ion但前缀完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "destruction",
+        "scenario": "destroy的名词形式，指大面积破坏。"
+      },
+      {
+        "word": "ruin",
+        "scenario": "既可作动词也可作名词，偏向残破状态。"
+      }
+    ],
+    "memory_hook": "destroy变名词加tion，读音很像‘迪斯尼去死球’，带来毁灭。",
+    "pos": "n."
   }
 ]

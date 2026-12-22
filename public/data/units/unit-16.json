@@ -1,0 +1,908 @@
+[
+  {
+    "id": 751,
+    "word": "knock",
+    "phonetic": "/nɒk/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "‘咚咚咚’用手指节敲门或者迎面撞击的声音",
+      "imagery": "你站在朋友家门口，伸出右手食指弯曲，用力在木门上‘咚咚咚’敲了三下，等待里面的人开门。"
+    },
+    "usages": [
+      {
+        "chunk": "knock on the door",
+        "sentence": "Always knock on the door before entering the office.",
+        "translation": "进办公室前一定要先敲门。",
+        "role": "敲门"
+      },
+      {
+        "chunk": "knock down",
+        "sentence": "The old building was knocked down to make way for a mall.",
+        "translation": "那栋老建筑被推倒，为建商场让路。",
+        "role": "拆除、撞倒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nock",
+        "tip": "nock 是弓弦上的扣弦槽，而敲门敲打是常用的 knock（开头有字母 k 不发音）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "knock",
+        "scenario": "用手、棍子敲打门窗或物体表面。"
+      },
+      {
+        "word": "tap",
+        "scenario": "轻轻地、温柔地轻拍或轻敲（声音很小）。"
+      },
+      {
+        "word": "bang",
+        "scenario": "砰砰巨响地猛撞、猛砸。"
+      }
+    ],
+    "memory_hook": "k 不发音，直接读“诺克”，想象诺克萨斯大汉‘咚咚咚’疯狂敲门（knock）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 752,
+    "word": "shock",
+    "phonetic": "/ʃɒk/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "突然的猛烈撞击或精神上的晴天霹雳",
+      "imagery": "像毫无防备时突然摸到了裸露的电线，或者看到杯子从桌上直直坠落瞬间那种心脏漏跳一拍的惊吓感。"
+    },
+    "usages": [
+      {
+        "chunk": "in a state of shock",
+        "sentence": "She was in a state of shock after hearing the sudden news.",
+        "translation": "听到这个突发消息后，她处于震惊的状态中。",
+        "role": "形容人受惊吓的呆滞状态"
+      },
+      {
+        "chunk": "come as a shock",
+        "sentence": "The resignation of the CEO came as a huge shock to everyone.",
+        "translation": "首席执行官的辞职让所有人都大吃一惊。",
+        "role": "形容事情出人意料"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stock",
+        "tip": "把h换成t。shock是惊吓，stock是库存或股票，买错股票会让你shock。"
+      },
+      {
+        "word": "sock",
+        "tip": "少了个h。sock是袜子，shock是震惊，千万别把袜子当成炸弹。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shock",
+        "scenario": "强调突发性的、让人大脑空白的瞬间惊吓"
+      },
+      {
+        "word": "surprise",
+        "scenario": "更日常，通常指惊喜或一般的意料之外，刺激没那么大"
+      }
+    ],
+    "memory_hook": "联想音译“休克”，人受到巨大的shock（震惊）直接就休克了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 753,
+    "word": "shocking",
+    "phonetic": "/ˈʃɒkɪŋ/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "让人三观尽毁、直呼离谱的极度震惊感",
+      "imagery": "就像刷短视频时突然刷到一个极其毁三观、让人目瞪口呆的社会新闻，忍不住脱口而出：太离谱了吧！"
+    },
+    "usages": [
+      {
+        "chunk": "shocking news",
+        "sentence": "We woke up to some shocking news this morning.",
+        "translation": "我们今天早上醒来听到了一些令人震惊的消息。",
+        "role": "描述极度意外的新闻"
+      },
+      {
+        "chunk": "shocking behavior",
+        "sentence": "His shocking behavior at the party disgusted everyone.",
+        "translation": "他在派对上令人发指的行为让所有人都感到厌恶。",
+        "role": "形容行为极其恶劣离谱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shaking",
+        "tip": "shaking是shake的ing形式（发抖），而shocking是让人震惊的，差了一个c。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shocking",
+        "scenario": "带有强烈的负面震惊或颠覆常理的意味"
+      },
+      {
+        "word": "scandalous",
+        "scenario": "侧重于丑闻级别的、让人蒙羞的恶劣"
+      }
+    ],
+    "memory_hook": "shock（震惊）加ing变成形容词，专门用来形容那些极其毁三观的事物。",
+    "pos": "adj."
+  },
+  {
+    "id": 754,
+    "word": "shake",
+    "phonetic": "/ʃeɪk/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "由于寒冷、恐惧或故意用力产生的剧烈摇晃",
+      "imagery": "像手里端着一杯满得快溢出的热咖啡，手因为激动或害怕而在不停地哆嗦，或者像大力摇晃番茄酱瓶。"
+    },
+    "usages": [
+      {
+        "chunk": "shake hands",
+        "sentence": "The two leaders met and agreed to shake hands.",
+        "translation": "两位领导人会面并同意握手。",
+        "role": "表示礼貌的肢体动作"
+      },
+      {
+        "chunk": "shake off",
+        "sentence": "He finally managed to shake off his cold after a week.",
+        "translation": "过了一周，他终于设法摆脱了感冒。",
+        "role": "摆脱、甩掉某种状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shape",
+        "tip": "k变成p。shake是摇晃，shape是形状，千万别把摇晃摇成了形状。"
+      },
+      {
+        "word": "share",
+        "tip": "k变成r。shake是摇动，share是分享，动作完全不搭边。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shake",
+        "scenario": "最通用的双向摇晃或哆嗦动作"
+      },
+      {
+        "word": "tremble",
+        "scenario": "多指因寒冷或内心恐惧而产生的细微、不由自主的颤抖"
+      }
+    ],
+    "memory_hook": "摇晃（shake）杯子时，冰块碰撞发出的声音就像在发抖。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 755,
+    "word": "stroke",
+    "phonetic": "/strəʊk/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "带着温度的一下抚摸，或脑部突发的致命一击",
+      "imagery": "一方面是手掌温柔地在猫咪背上顺毛抚摸，另一方面是指命运突然给身体大脑来了一记重击（中风）。"
+    },
+    "usages": [
+      {
+        "chunk": "suffer a stroke",
+        "sentence": "My grandfather suffered a stroke last year.",
+        "translation": "我爷爷去年中风了。",
+        "role": "医疗健康场景"
+      },
+      {
+        "chunk": "at a stroke",
+        "sentence": "All these problems were solved at a stroke.",
+        "translation": "所有这些问题一下子全被解决了。",
+        "role": "形容一举成功、一触即发"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "strike",
+        "tip": "o变成i。stroke是抚摸或中风，strike是打击或罢工，注意元音字母区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stroke",
+        "scenario": "指带有方向性的抚摸划过，或特定的医疗突发病症"
+      },
+      {
+        "word": "pat",
+        "scenario": "更侧重于用手掌轻轻拍打，而不是顺着摸"
+      }
+    ],
+    "memory_hook": "st（死推）+roke，中风就像死神在背后推了你一把，而轻抚则是温柔的划过。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 756,
+    "word": "strain",
+    "phonetic": "/streɪn/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "被拉到极致、紧绷到快要断裂的压力感",
+      "imagery": "像用力拉扯一根已经老化的皮筋，皮筋发出紧绷的哀鸣，感觉下一秒就要啪地一声断掉。"
+    },
+    "usages": [
+      {
+        "chunk": "under great strain",
+        "sentence": "The healthcare system is under great strain right now.",
+        "translation": "医疗系统目前承受着巨大的压力。",
+        "role": "描述系统或人压力山大"
+      },
+      {
+        "chunk": "muscle strain",
+        "sentence": "He suffered a muscle strain while lifting heavy weights.",
+        "translation": "他在举重时受了肌肉拉伤。",
+        "role": "运动医学场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stain",
+        "tip": "少了一个r。stain是污渍，strain是拉紧或压力，有r才有拉扯的筋骨感。"
+      },
+      {
+        "word": "stream",
+        "tip": "结尾不同。stream是小溪，strain是压力拉伤。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "strain",
+        "scenario": "强调过度拉伸或长期精神、物理紧绷带来的损伤"
+      },
+      {
+        "word": "pressure",
+        "scenario": "更广泛的心理或物理压力，不一定达到快断裂的程度"
+      }
+    ],
+    "memory_hook": "死拽（strain）绳子，把绳子拽得紧绷受压，肌肉都快拉伤了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 757,
+    "word": "stripe",
+    "phonetic": "/straɪp/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "规规矩矩的一道条纹或斑马线",
+      "imagery": "就像监狱犯人穿的囚服上的黑白杠，或者斑马身上那清晰醒目的黑白条纹，是一道道笔直的线。"
+    },
+    "usages": [
+      {
+        "chunk": "red and white stripes",
+        "sentence": "The flag features red and white stripes.",
+        "translation": "这面旗帜有红白相间的条纹。",
+        "role": "描述物体花纹"
+      },
+      {
+        "chunk": "tiger stripes",
+        "sentence": "Tigers are easily recognized by their black stripes.",
+        "translation": "老虎因其黑色条纹而很容易被认出来。",
+        "role": "描述动物特征"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "strip",
+        "tip": "多了一个e。strip是长条或脱衣，stripe特指身上的条纹花样。"
+      },
+      {
+        "word": "type",
+        "tip": "st换成t。stripe是条纹，type是类型，长相相似但意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stripe",
+        "scenario": "特指有规律的、一条条的色带或花纹"
+      },
+      {
+        "word": "line",
+        "scenario": "更宽泛的线条概念，不一定表现为宽的花纹色块"
+      }
+    ],
+    "memory_hook": "strip（条）加上e，就变成了身上的一道条纹（stripe）。",
+    "pos": "n."
+  },
+  {
+    "id": 758,
+    "word": "tear",
+    "phonetic": "/tɪə(r)/ 或 /teə(r)/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "眼眶里滑落的泪水，或把纸张粗暴撕裂的动作",
+      "imagery": "读/tɪə/时，是伤心时从眼角滑落的温热泪滴；读/teə/时，是双手用力把情书一把撕成两半的解气画面。"
+    },
+    "usages": [
+      {
+        "chunk": "burst into tears",
+        "sentence": "She couldn't hold it back and burst into tears.",
+        "translation": "她再也忍不住了，放声大哭起来。",
+        "role": "描述情绪崩溃流泪"
+      },
+      {
+        "chunk": "tear up",
+        "sentence": "He decided to tear up the contract and start over.",
+        "translation": "他决定撕毁合同并重新开始。",
+        "role": "毁坏文件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fear",
+        "tip": "t换成f。tear是眼泪或撕裂，fear是恐惧，只差一个首字母。"
+      },
+      {
+        "word": "wear",
+        "tip": "t换成w。tear是撕开，wear是穿戴，发音和拼写都容易混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tear",
+        "scenario": "既可指眼泪，也可指暴力物理撕裂"
+      },
+      {
+        "word": "rip",
+        "scenario": "更强调刺啦一声把布料或纸张猛力撕破"
+      }
+    ],
+    "memory_hook": "伤心时掉下的眼泪（tear），就像被无情生活撕裂（tear）的心情一样痛。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 759,
+    "word": "contrast",
+    "phonetic": "/ˈkɒntrɑːst/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "把两个东西放在一起时产生的强烈反差感",
+      "imagery": "就像在一张极度黑暗的照片里突然打进一道雪白的光，黑白分明，对比强烈到让人一眼就能看出区别。"
+    },
+    "usages": [
+      {
+        "chunk": "in contrast to",
+        "sentence": "In contrast to his brother, he is quite outgoing.",
+        "translation": "与他哥哥形成鲜明对比的是，他相当外向。",
+        "role": "用于引出对比对象"
+      },
+      {
+        "chunk": "sharp contrast",
+        "sentence": "The rich neighborhood stands in sharp contrast to the slums.",
+        "translation": "富人区与贫民窟形成了鲜明的对比。",
+        "role": "强调反差极度巨大"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contact",
+        "tip": "tr变成ct。contact是联系，contrast是对比，中间字母组合完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contrast",
+        "scenario": "强调并排放在一起时显现出的巨大差异"
+      },
+      {
+        "word": "difference",
+        "scenario": "普通的客观差异，不一定带有强烈的视觉或属性反差感"
+      }
+    ],
+    "memory_hook": "con（共同）+trast（拉开），把两个事物拉开距离，产生强烈的对比。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 760,
+    "word": "contrary",
+    "phonetic": "/ˈkɒntrəri/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "180度大转弯的背道而驰与唱反调",
+      "imagery": "就像所有人都往左走，偏偏有一个人非要硬着头皮往右冲，摆明了就是要跟你对着干。"
+    },
+    "usages": [
+      {
+        "chunk": "on the contrary",
+        "sentence": "I thought he would be angry, but on the contrary, he laughed.",
+        "translation": "我以为他会生气，恰恰相反，他笑了。",
+        "role": "用于转折纠正对方的误解"
+      },
+      {
+        "chunk": "contrary to popular belief",
+        "sentence": "Contrary to popular belief, sharks do not hunt humans actively.",
+        "translation": "与大众普遍认为的相反，鲨鱼并不主动袭击人类。",
+        "role": "打破大众刻板印象"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contrast",
+        "tip": "contrary是形容词或名词（相反的），contrast多作名词动词（对比），注意词性。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contrary",
+        "scenario": "强调方向或逻辑上的完全相反、唱反调"
+      },
+      {
+        "word": "opposite",
+        "scenario": "空间或性质上的正对立面，更直接常规"
+      }
+    ],
+    "memory_hook": "con（对着）+trary（转），思路转到了反方向，就是相反的、唱反调的。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 761,
+    "word": "strategy",
+    "phonetic": "/ˈstrætədʒi/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "为了赢下整场游戏而精心谋划的顶层大招",
+      "imagery": "就像在打王者荣耀或下国际象棋时，开局前在脑子里盘算好的整套战术布局和赢棋套路，而不是盲目蛮干。"
+    },
+    "usages": [
+      {
+        "chunk": "marketing strategy",
+        "sentence": "The company needs a new marketing strategy to boost sales.",
+        "translation": "公司需要一个新的营销策略来提振销量。",
+        "role": "商业商务场景"
+      },
+      {
+        "chunk": "long-term strategy",
+        "sentence": "We must focus on our long-term strategy rather than quick wins.",
+        "translation": "我们必须专注于长期战略，而不是眼前的蝇头小利。",
+        "role": "宏观规划场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tragedy",
+        "tip": "字形容易看错。strategy是战略，tragedy是悲剧，千万别把公司战略搞成了悲剧。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "strategy",
+        "scenario": "宏观的、全局性的长远战略规划"
+      },
+      {
+        "word": "tactic",
+        "scenario": "为了配合战略而临时采取的具体战术或小招数"
+      }
+    ],
+    "memory_hook": "死死（stra）拿捏住（tegy）全局，这就是运筹帷幄的战略。",
+    "pos": "n."
+  },
+  {
+    "id": 762,
+    "word": "strategic",
+    "phonetic": "/strəˈtiːdʒɪk/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "不为眼前吃亏，站在高处做长远布局的。",
+      "imagery": "像下棋高手那样，虽然现在丢了一个小兵，但为了最后把对方将死，在暗中悄悄布下一个大局。"
+    },
+    "usages": [
+      {
+        "chunk": "strategic decision",
+        "sentence": "Moving the headquarters was a strategic decision for future growth.",
+        "translation": "搬迁总部是为了未来发展的战略决策。",
+        "role": "关键决策"
+      },
+      {
+        "chunk": "strategic partnership",
+        "sentence": "The two tech giants formed a strategic partnership.",
+        "translation": "这两家科技巨头结成了战略合作伙伴关系。",
+        "role": "商务合作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "statistics",
+        "tip": "虽然长得有点像，但这是统计学，别把数字统计当成战略规划。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "strategic",
+        "scenario": "强调全局性、长期性和关键性的谋划。"
+      },
+      {
+        "word": "tactical",
+        "scenario": "指具体的、短期的、为了赢下当前这一仗的小招数。"
+      }
+    ],
+    "memory_hook": "strate（来自 strategy 策略）加形容词后缀，像军师出谋划策那样，充满大局观。",
+    "pos": "adj."
+  },
+  {
+    "id": 763,
+    "word": "burst",
+    "phonetic": "/bɜːst/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "包不住了，瞬间冲破束缚炸开的。",
+      "imagery": "就像吹得太满的气球突然‘砰’的一声炸裂，或者积攒已久的眼泪一下子夺眶而出。"
+    },
+    "usages": [
+      {
+        "chunk": "burst into tears",
+        "sentence": "She couldn't help but burst into tears upon hearing the news.",
+        "translation": "听到这个消息，她忍不住放声大哭起来。",
+        "role": "情感爆发"
+      },
+      {
+        "chunk": "burst with energy",
+        "sentence": "The kids are always bursting with energy in the morning.",
+        "translation": "孩子们早晨总是精力充沛。",
+        "role": "状态饱满"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "boost",
+        "tip": "boost 是往上抬、促进，没有 burst 那种撑破、炸开的动态感。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "burst",
+        "scenario": "强调内部压力过大导致的突然破裂或情绪喷涌。"
+      },
+      {
+        "word": "explode",
+        "scenario": "指伴随巨大声响和破坏力的爆炸，动静通常比 burst 更猛烈。"
+      }
+    ],
+    "memory_hook": "发音像‘爆死它’，气球吹太大就要爆死它，瞬间破裂。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 764,
+    "word": "explode",
+    "phonetic": "/ɪkˈspləʊd/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "能量瞬间释放，轰的一声炸开的。",
+      "imagery": "电影里炸弹被引爆的瞬间，火光冲天、碎片四溅，或者某人气到极点时当场发飙。"
+    },
+    "usages": [
+      {
+        "chunk": "explode with anger",
+        "sentence": "He was pushed too far and finally exploded with anger.",
+        "translation": "他被逼得太紧，最后终于气得火冒三丈。",
+        "role": "情绪失控"
+      },
+      {
+        "chunk": "population explode",
+        "sentence": "The city saw its population explode over the last decade.",
+        "translation": "在过去十年里，这座城市的人口呈爆炸式增长。",
+        "role": "数量暴增"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "explore",
+        "tip": "中间一个是 pl（炸弹），一个是 pr（探索），千万别把爆炸看成去探索。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "explode",
+        "scenario": "最常用的物理或情绪爆炸动词。"
+      },
+      {
+        "word": "detonate",
+        "scenario": "多指人为蓄意‘引爆’炸弹，偏专业和军事化。"
+      }
+    ],
+    "memory_hook": "ex（往外）+ plode（跑、冲），能量全部往外冲，直接炸裂开来。",
+    "pos": "v."
+  },
+  {
+    "id": 765,
+    "word": "explosion",
+    "phonetic": "/ɪkˈspləʊʒn/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "轰的一声，惊天动地的爆炸场面。",
+      "imagery": "火光、烟雾、冲击波，伴随着震耳欲聋的巨响，一切在瞬间被炸得粉碎。"
+    },
+    "usages": [
+      {
+        "chunk": "cause an explosion",
+        "sentence": "A gas leak can easily cause a massive explosion.",
+        "translation": "煤气泄漏很容易引发大规模爆炸。",
+        "role": "事故成因"
+      },
+      {
+        "chunk": "explosion of information",
+        "sentence": "We are living in an era of information explosion.",
+        "translation": "我们正生活在一个信息爆炸的时代。",
+        "role": "形容激增"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expansion",
+        "tip": "expansion 是膨胀、扩张，而 explosion 是直接炸开，别混淆了名次后缀。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "explosion",
+        "scenario": "标准的爆炸名词，也可形容数量的急剧爆发。"
+      },
+      {
+        "word": "blast",
+        "scenario": "侧重爆炸产生的强烈冲击波和风暴感。"
+      }
+    ],
+    "memory_hook": "explode 的名词版，结尾从 de 变成 sion，表示爆炸这一事件本身。",
+    "pos": "n."
+  },
+  {
+    "id": 766,
+    "word": "explosive",
+    "phonetic": "/ɪkˈspləʊsɪv/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "一碰就炸，极度危险或情绪一触即发的。",
+      "imagery": "手雷上拉了弦的导火索，或者某人脾气暴躁，稍微惹一下就原地大发雷霆。"
+    },
+    "usages": [
+      {
+        "chunk": "explosive growth",
+        "sentence": "The brand experienced explosive growth in online sales.",
+        "translation": "该品牌的网上销售额经历了爆发式增长。",
+        "role": "商业增长"
+      },
+      {
+        "chunk": "explosive situation",
+        "sentence": "Diplomats are trying to calm the explosive situation.",
+        "translation": "外交官们正试图平息一触即发的紧张局势。",
+        "role": "紧张局势"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expensive",
+        "tip": "虽然长得像，但贵的只是钱包受不了，这个可是会真的‘炸’的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "explosive",
+        "scenario": "形容事物或脾气随时会猛烈爆发。"
+      },
+      {
+        "word": "volatile",
+        "scenario": "形容情绪或市场变化无常、极不稳定。"
+      }
+    ],
+    "memory_hook": "explode 变形容词，带ive后缀，指‘具有爆炸性的’或‘易爆的’。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 767,
+    "word": "exploit",
+    "phonetic": "/ɪkˈsplɔɪt/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "榨干价值，或者靠本事干了件牛事。",
+      "imagery": "资本家拼命压榨打工人的剩余价值，或者英雄孤身一人完成了一次惊天动地的壮举。"
+    },
+    "usages": [
+      {
+        "chunk": "exploit loopholes",
+        "sentence": "Hokers always try to exploit loopholes in the system.",
+        "translation": "黑客总是试图利用系统中的漏洞。",
+        "role": "钻空子"
+      },
+      {
+        "chunk": "exploit natural resources",
+        "sentence": "We should not over-exploit natural resources.",
+        "translation": "我们不应该过度开发自然资源。",
+        "role": "资源开发"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "explore",
+        "tip": "explore 是去看、去发现（好词）；exploit 是去榨取、剥削（往往贬义）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "utilize",
+        "scenario": "中性词，指合理利用资源发挥作用。"
+      },
+      {
+        "word": "abuse",
+        "scenario": "强调对人或规则的恶劣滥用与压榨。"
+      }
+    ],
+    "memory_hook": "ex（出去）+ ploit（压榨），把对方最后一点价值全压榨剥夺出来。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 768,
+    "word": "explore",
+    "phonetic": "/ɪkˈsplɔː(r)/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "背起行囊，去未知的地方到处看看。",
+      "imagery": "小男孩拿着放大镜在神秘的森林里东瞧西看，或者宇航员踏上从未有人去过的外星球。"
+    },
+    "usages": [
+      {
+        "chunk": "explore the world",
+        "sentence": "Young people love to travel and explore the world.",
+        "translation": "年轻人喜欢旅游并探索世界。",
+        "role": "开阔眼界"
+      },
+      {
+        "chunk": "explore options",
+        "sentence": "We need to explore all possible options before making a call.",
+        "translation": "在做决定前，我们需要探讨所有可能的选项。",
+        "role": "寻求方案"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "implore",
+        "tip": "im 是恳求，ex 是探索，首字母不同，动作完全两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "explore",
+        "scenario": "为了寻找真相或新奇事物而四处实地考察。"
+      },
+      {
+        "word": "investigate",
+        "scenario": "带着怀疑和目的去进行严肃的调查取证。"
+      }
+    ],
+    "memory_hook": "ex（往外）+plore（喊叫、寻找），在外面大喊着四处寻找新大陆。",
+    "pos": "v."
+  },
+  {
+    "id": 769,
+    "word": "explorer",
+    "phonetic": "/ɪkˈsplɔːrər/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "不怕死、到处闯荡的冒险家。",
+      "imagery": "哥伦布这样顶着狂风巨浪在茫茫大海上寻找新大陆的传奇船长。"
+    },
+    "usages": [
+      {
+        "chunk": "polar explorer",
+        "sentence": "The polar explorer survived months in the freezing snow.",
+        "translation": "这位极地探险家在冰冷的雪地里生存了几个月。",
+        "role": "极限探险"
+      },
+      {
+        "chunk": "space explorer",
+        "sentence": "Modern space explorers are looking for life on Mars.",
+        "translation": "现代太空探索者正在火星上寻找生命。",
+        "role": "航天开拓"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "employer",
+        "tip": "employer 是发工资的老板，explorer 是到处跑的探险家，千万别弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "explorer",
+        "scenario": "指去地理未知区域实地发现的人。"
+      },
+      {
+        "word": "pioneer",
+        "scenario": "更侧重于在某一领域（如科技、思想）开先河的开拓者。"
+      }
+    ],
+    "memory_hook": "explore 后面加 er，变成人的后缀，专门指去探索世界的人。",
+    "pos": "n."
+  },
+  {
+    "id": 770,
+    "word": "exploration",
+    "phonetic": "/ˌekspləˈreɪʃn/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "人类对未知世界充满好奇的实地探索行为。",
+      "imagery": "人类造出火箭发射升空，或者潜水器深入万米海底，那一场场伟大的探索征程。"
+    },
+    "usages": [
+      {
+        "chunk": "space exploration",
+        "sentence": "Space exploration costs a huge amount of money.",
+        "translation": "太空探索需要花费巨额资金。",
+        "role": "航天活动"
+      },
+      {
+        "chunk": "further exploration",
+        "sentence": "This theory requires further exploration and study.",
+        "translation": "这个理论需要进一步的探索和研究。",
+        "role": "深度研究"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "explanation",
+        "tip": "explanation 是解释说明，exploration 是探索发现，千万别把解释当成探索。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exploration",
+        "scenario": "强调长途的、未知的、开创性的实地探索。"
+      },
+      {
+        "word": "discovery",
+        "scenario": "侧重于探索之后‘终于找到了’那个结果。"
+      }
+    ],
+    "memory_hook": "explore 的名词形式，去掉 e 加 ation，指轰轰烈烈的探索大动作。",
+    "pos": "n."
+  },
+  {
+    "id": 771,
+    "word": "stage",
+    "phonetic": "/steɪdʒ/",
+    "unit": 16,
+    "core_vibe": {
+      "summary": "演出的舞台，或者人生发展的一个个阶段。",
+      "imagery": "剧场里打着聚光灯的木质舞台，演员在上边闪闪发光；或者爬楼梯时，你正踩在其中的某一阶上。"
+    },
+    "usages": [
+      {
+        "chunk": "early stage",
+        "sentence": "The project is still in its early stage.",
+        "translation": "这个项目目前仍处于早期阶段。",
+        "role": "发展阶段"
+      },
+      {
+        "chunk": "take the stage",
+        "sentence": "The keynote speaker finally took the stage.",
+        "translation": "主讲人终于走上了舞台。",
+        "role": "登台亮相"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cage",
+        "tip": "cage 是关动物的笼子，stage 是施展才华的舞台，差得十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stage",
+        "scenario": "指流程或人生中一个接一个的特定阶段或舞台。"
+      },
+      {
+        "word": "phase",
+        "scenario": "更偏向科学或自然规律中的周期性变化阶段。"
+      }
+    ],
+    "memory_hook": "联想‘死爹姐’（谐音梗）：在舞台（stage）上把悲剧演得全场大哭。",
+    "pos": "n. / v."
+  }
+]
