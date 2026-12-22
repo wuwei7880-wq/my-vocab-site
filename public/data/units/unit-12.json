@@ -1,0 +1,900 @@
+[
+  {
+    "id": 551,
+    "word": "drawer",
+    "phonetic": "/drɔːər/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "桌子或柜子里可以拉进拉出的抽屉",
+      "imagery": "你坐在书桌前，哗啦一声把最上面那层卡住的抽屉用力拉开，里面躺着你的日记本和钥匙。"
+    },
+    "usages": [
+      {
+        "chunk": "desk drawer",
+        "sentence": "I keep my passport in the top desk drawer.",
+        "translation": "我的护照放在办公桌最上面的抽屉里。",
+        "role": "家具部位"
+      },
+      {
+        "chunk": "open a drawer",
+        "sentence": "She opened the drawer to look for a pen.",
+        "translation": "她打开抽屉找一支笔。",
+        "role": "日常动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "draw",
+        "tip": "少了一个er，draw是动词画或拉，drawer是名词抽屉（能被拉出来的东西）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "drawer",
+        "scenario": "家具里的抽屉。"
+      },
+      {
+        "word": "compartment",
+        "scenario": "隔间、舱位，范围更广的储物格。"
+      }
+    ],
+    "memory_hook": "draw（拉）+ er（物），能被你‘拉’进拉出的那个家具小方格，就是抽屉。",
+    "pos": "n."
+  },
+  {
+    "id": 552,
+    "word": "sketch",
+    "phonetic": "/sketʃ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "三两下勾勒出大致轮廓的草图或速写。",
+      "imagery": "画家拿着炭笔，手腕灵活地在纸上飞快划过几下，没费什么功夫，一个人的大体形态和神韵就跃然纸上。"
+    },
+    "usages": [
+      {
+        "chunk": "rough sketch",
+        "sentence": "Can you draw a rough sketch of the design?",
+        "translation": "你能画个设计的草图吗？",
+        "role": "设计草图"
+      },
+      {
+        "chunk": "sketch out",
+        "sentence": "Let's sketch out the plan for the weekend.",
+        "translation": "我们来大致勾勒一下周末的计划吧。",
+        "role": "草拟方案"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "retch",
+        "tip": "少了个 s，意思大变，指恶心作呕。"
+      },
+      {
+        "word": "stretch",
+        "tip": "多了一截 tr，意思是伸展、拉伸。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "outline",
+        "scenario": "强调列出框架或大纲，偏向文字或结构。"
+      },
+      {
+        "word": "draft",
+        "scenario": "指更完整的初稿，不仅是简单线条。"
+      }
+    ],
+    "memory_hook": "联想“死给扯”：画素描时死命扯开画纸，快速勾勒轮廓。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 553,
+    "word": "sketchy",
+    "phonetic": "/ˈsketʃi/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "让人觉得有点可疑、不靠谱或信息不全的状况。",
+      "imagery": "夜里路过一条黑乎乎的小巷子，路灯一闪一闪，墙角站着几个鬼鬼祟祟的人，直觉告诉你此地不宜久留，这就是 sketchy。"
+    },
+    "usages": [
+      {
+        "chunk": "sketchy details",
+        "sentence": "The information we have right now is very sketchy.",
+        "translation": "我们目前掌握的信息非常不全面。",
+        "role": "信息模糊"
+      },
+      {
+        "chunk": "sketchy neighborhood",
+        "sentence": "I don't think it's safe to walk through that sketchy neighborhood at night.",
+        "translation": "我觉得晚上走过那个可疑的街区不太安全。",
+        "role": "环境可疑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "catchy",
+        "tip": "把 sk 换成 c，指歌曲或广告朗朗上口、抓人眼球。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suspicious",
+        "scenario": "指行为或人本身有嫌疑、让人怀疑。"
+      },
+      {
+        "word": "shady",
+        "scenario": "俚语中极常用，形容人或勾当见不得光、不地道。"
+      }
+    ],
+    "memory_hook": "像草图（sketch）一样没画完整，说明情况含糊不清、很不靠谱。",
+    "pos": "adj."
+  },
+  {
+    "id": 554,
+    "word": "withdraw",
+    "phonetic": "/wɪðˈdrɔː/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "主动把手伸回来，也就是撤退、取钱或退出的意思。",
+      "imagery": "你在ATM机前把银行卡退出来，或者在群聊里感觉气氛不对默默退群，这种“抽身离开”的动作就是 withdraw。"
+    },
+    "usages": [
+      {
+        "chunk": "withdraw money",
+        "sentence": "I need to go to the ATM to withdraw some cash.",
+        "translation": "我需要去自动取款机取点现金。",
+        "role": "取钱"
+      },
+      {
+        "chunk": "withdraw from",
+        "sentence": "She decided to withdraw from the competition due to an injury.",
+        "translation": "由于受伤，她决定退出比赛。",
+        "role": "退出比赛"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "withstand",
+        "tip": "后半部分是 stand（站立），意思是经受住、抗住。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pull out",
+        "scenario": "口语常用，指从某项合作或活动中撤出。"
+      },
+      {
+        "word": "retreat",
+        "scenario": "军事或正式撤退，强调向后退却。"
+      }
+    ],
+    "memory_hook": "with（向后/反向）+ draw（拉），往后拉回自己的手，即撤回、取款。",
+    "pos": "v."
+  },
+  {
+    "id": 555,
+    "word": "withdrawal",
+    "phonetic": "/wɪðˈdrɔːəl/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "撤回、取钱的动作，或者戒毒戒瘾时的痛苦戒断反应。",
+      "imagery": "把钱从银行拿出来是取款；如果把长期依赖的东西一下子拿走，人浑身难受、直打哆嗦，那就是可怕的戒断反应。"
+    },
+    "usages": [
+      {
+        "chunk": "cash withdrawal",
+        "sentence": "There is a limit on daily cash withdrawals.",
+        "translation": "每日现金提取额度有限制。",
+        "role": "取现限制"
+      },
+      {
+        "chunk": "withdrawal symptoms",
+        "sentence": "Caffeine withdrawal can give you a terrible headache.",
+        "translation": "戒咖啡因会让你头痛欲裂。",
+        "role": "戒断症状"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "arrival",
+        "tip": "词尾一样，但 arrival 是 arrive 的名次形式，指到达。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "removal",
+        "scenario": "强调移除或拿掉某物。"
+      }
+    ],
+    "memory_hook": "在 withdraw 后面加上名词后缀 al，既指取款，也指戒断反应。",
+    "pos": "n."
+  },
+  {
+    "id": 556,
+    "word": "withstand",
+    "phonetic": "/wɪðˈstænd/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "正面迎击并稳稳顶住压力，经受住考验。",
+      "imagery": "狂风暴雨中，一棵参天大树死死扎根在泥土里，任凭风吹雨打就是不倒，这种硬扛到底的姿态就是 withstand。"
+    },
+    "usages": [
+      {
+        "chunk": "withstand pressure",
+        "sentence": "The bridge is designed to withstand heavy earthquakes.",
+        "translation": "这座桥梁的设计能够经受住强烈的地震。",
+        "role": "抗震结构"
+      },
+      {
+        "chunk": "withstand the test",
+        "sentence": "Their friendship has withstood the test of time.",
+        "translation": "他们的友谊经受住了时间的考验。",
+        "role": "经受考验"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "understand",
+        "tip": "别看都有 stand，understand 是理解，withstand 是顶住。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "endure",
+        "scenario": "侧重长时间的忍耐痛苦或艰难处境。"
+      },
+      {
+        "word": "resist",
+        "scenario": "侧重抵抗外力或诱惑的侵袭。"
+      }
+    ],
+    "memory_hook": "with（对抗）+ stand（站立），对抗着风雨站立，即经受住、顶住。",
+    "pos": "v."
+  },
+  {
+    "id": 557,
+    "word": "clash",
+    "phonetic": "/klæʃ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "尖锐的碰撞声，引申为观点冲突或日程撞车。",
+      "imagery": "两把剑在空中猛烈相交，发出刺耳的“铛”的一声火花四溅；或者两个人意见不合当场吵起来，气场硬碰硬。"
+    },
+    "usages": [
+      {
+        "chunk": "schedule clash",
+        "sentence": "I can't attend the meeting due to a schedule clash.",
+        "translation": "由于日程冲突，我无法参加会议。",
+        "role": "日程冲突"
+      },
+      {
+        "chunk": "clash with",
+        "sentence": "The two teams clashed in the final match.",
+        "translation": "两支队伍在决赛中展开了激烈的对决。",
+        "role": "激烈交锋"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "crash",
+        "tip": "sh 是清脆的撞击声，sh 变成 sh 的近亲 sh... 呃，crash 则是轰然坠毁、系统崩溃。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "conflict",
+        "scenario": "更正式，指长时间或深层次的矛盾冲突。"
+      },
+      {
+        "word": "disagree",
+        "scenario": "指观点不一致，语气相对温和。"
+      }
+    ],
+    "memory_hook": "联想“嗑啦死”：两个意见不合的人互嗑，结果矛盾激化、当场冲突。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 558,
+    "word": "crash",
+    "phonetic": "/kræʃ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "毫无防备地轰然坠毁、系统崩溃或倒头大睡。",
+      "imagery": "开车走神一头撞上护栏发出巨响；或者电脑蓝屏死机；再或者加班到半夜累瘫在床上秒睡，都是 crash。"
+    },
+    "usages": [
+      {
+        "chunk": "system crash",
+        "sentence": "A sudden power outage caused a system crash.",
+        "translation": "突发的停电导致系统崩溃。",
+        "role": "系统崩溃"
+      },
+      {
+        "chunk": "car crash",
+        "sentence": "He was lucky to survive a terrible car crash.",
+        "translation": "他大难不死，在一场可怕的车祸中活了下来。",
+        "role": "车祸事故"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clash",
+        "tip": "clash 是金属碰撞或冲突，crash 是整台机器撞毁或掉落。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "colide",
+        "scenario": "指物体在运动中相撞。"
+      },
+      {
+        "word": "collapse",
+        "scenario": "指结构彻底垮塌或人虚脱晕倒。"
+      }
+    ],
+    "memory_hook": "车子开太快，‘卡’的一声‘死’（crash）在树上了，彻底撞毁。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 559,
+    "word": "ashamed",
+    "phonetic": "/əˈʃeɪmd/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "干了丢脸的事后，心里感到羞愧、脸红和不好意思。",
+      "imagery": "当众出丑或者做错了事被抓包，脸上火辣辣的发烫，恨不得在地上找个缝钻进去，这种内心极度尴尬的心理就是 ashamed。"
+    },
+    "usages": [
+      {
+        "chunk": "ashamed of",
+        "sentence": "You shouldn't be ashamed of making mistakes.",
+        "translation": "你不应该为犯错误感到羞耻。",
+        "role": "感到羞愧"
+      },
+      {
+        "chunk": "feel ashamed",
+        "sentence": "He felt deeply ashamed of his behavior last night.",
+        "translation": "他对昨晚自己的行为感到深深的羞愧。",
+        "role": "深感内疚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ash",
+        "tip": "只留下前面，意思是灰烬、骨灰。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "embarrassed",
+        "scenario": "侧重当众出丑的尴尬，程度比 ashamed 轻。"
+      },
+      {
+        "word": "guilty",
+        "scenario": "侧重做错事后的良心不安与负罪感。"
+      }
+    ],
+    "memory_hook": "a + shame（羞耻），前面加个前缀，整个人都陷在羞耻感里了。",
+    "pos": "adj."
+  },
+  {
+    "id": 560,
+    "word": "shame",
+    "phonetic": "/ʃeɪm/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "让人觉得遗憾、丢脸的事，或者强烈的羞耻感。",
+      "imagery": "错过了免费吃大餐的机会，你拍大腿说“太遗憾了吧！”；或者某人干了缺德事遭人唾弃，大家指责他“真不知羞耻”，这就是 shame。"
+    },
+    "usages": [
+      {
+        "chunk": "What a shame!",
+        "sentence": "What a shame that you can't come to the party.",
+        "translation": "太遗憾了，你来不了派对。",
+        "role": "表示惋惜"
+      },
+      {
+        "chunk": "put to shame",
+        "sentence": "Her cooking puts mine to shame.",
+        "translation": "她的厨艺把我的比得黯然失色。",
+        "role": "大相径庭/自愧不如"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shape",
+        "tip": "把 m 改成 p，意思是形状、身材。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pity",
+        "scenario": "作“遗憾”讲时，与 shame 完全同义，如 What a pity!"
+      },
+      {
+        "word": "disgrace",
+        "scenario": "指彻底丢脸、败坏名声的耻辱。"
+      }
+    ],
+    "memory_hook": "谐音“谁木”：木头人做错了事，觉得好丢脸、好遗憾。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 561,
+    "word": "cash",
+    "phonetic": "/kæʃ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "手里实打实的现钞、现金，而不是手机里的数字。",
+      "imagery": "钱包里那一叠摸得着、绿油油或红通通的纸币钞票，去小店买菜大妈最喜欢的那种硬通货就是 cash。"
+    },
+    "usages": [
+      {
+        "chunk": "cash or card",
+        "sentence": "Do you prefer to pay by cash or card?",
+        "translation": "你倾向于付现金还是刷卡？",
+        "role": "支付方式"
+      },
+      {
+        "chunk": "cash flow",
+        "sentence": "The small business is currently having cash flow problems.",
+        "translation": "这家小企业目前正面临现金流问题。",
+        "role": "现金流"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "catch",
+        "tip": "t 变成 sh，catch 是抓住，cash 是现金。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "currency",
+        "scenario": "指国家发行的法定货币、流通货币。"
+      },
+      {
+        "word": "funds",
+        "scenario": "指更宏观的资金、基金或大笔备用金。"
+      }
+    ],
+    "memory_hook": "卡死（cash）在没有现金的窘境里，出门买菜才发现必须带纸币。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 562,
+    "word": "flash",
+    "phonetic": "/flæʃ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "像闪电或灯泡一样，突然亮一下或者一闪而过。",
+      "imagery": "想象你在黑夜里用手机开着闪光灯猛地一照，或者看到一辆赛车带着火花从眼前呼啸而过，那种极快、极亮的视觉冲击。"
+    },
+    "usages": [
+      {
+        "chunk": "flash a smile",
+        "sentence": "She turned around and flashed a warm smile.",
+        "translation": "她转过身来，微微一笑。",
+        "role": "微笑一闪"
+      },
+      {
+        "chunk": "in a flash",
+        "sentence": "The summer vacation was over in a flash.",
+        "translation": "暑假一晃眼就过去了。",
+        "role": "转瞬即逝"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flesh",
+        "tip": "中间是e不是a，flesh是肉体、果肉，flash是闪光。"
+      },
+      {
+        "word": "flask",
+        "tip": "后面多了一个k，flask是烧瓶或扁酒壶。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "flash",
+        "scenario": "指转瞬即逝的光芒、灵感或动作。"
+      },
+      {
+        "word": "glimpse",
+        "scenario": "侧重于视觉上“匆匆一瞥”看到某物。"
+      }
+    ],
+    "memory_hook": "联想相机闪光灯（Flash），拍照时“咔嚓”一闪，就是这个词。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 563,
+    "word": "dash",
+    "phonetic": "/dæʃ/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "因为赶时间而猛冲、飞奔，或者往汤里加一点点料。",
+      "imagery": "想象外卖小哥为了不超时，在红绿灯前拔腿狂奔的狼狈背影；或者做菜时手一抖，往咖啡里倒了一点点奶。"
+    },
+    "usages": [
+      {
+        "chunk": "make a dash for",
+        "sentence": "We made a dash for the bus in the heavy rain.",
+        "translation": "我们在大雨中朝公交车冲过去。",
+        "role": "冒雨猛冲"
+      },
+      {
+        "chunk": "a dash of",
+        "sentence": "Add a dash of salt to the soup.",
+        "translation": "在汤里加一点点盐。",
+        "role": "少许佐料"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dish",
+        "tip": "中间是i不是a，dish是盘子、菜肴，dash是猛冲。"
+      },
+      {
+        "word": "dust",
+        "tip": "字母完全不同，dust是灰尘，切勿混淆发音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dash",
+        "scenario": "强调短距离内的全速猛冲、急奔。"
+      },
+      {
+        "word": "rush",
+        "scenario": "泛指因为时间紧迫而匆忙行动。"
+      }
+    ],
+    "memory_hook": "打死（dashi）也要往前冲，所以 dash 就是猛冲、飞奔。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 564,
+    "word": "sense",
+    "phonetic": "/sens/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "感官接收到的直觉，或者脑子里那根懂道理的弦。",
+      "imagery": "闭上眼睛用鼻子闻到烤面包的香味（五官感觉），或者突然觉得气氛不对、对方在撒谎（第六感/道理）。"
+    },
+    "usages": [
+      {
+        "chunk": "make sense",
+        "sentence": "What he said just doesn't make any sense.",
+        "translation": "他刚才说的话根本讲不通。",
+        "role": "讲得通"
+      },
+      {
+        "chunk": "have a sense of",
+        "sentence": "She has a great sense of humor.",
+        "translation": "她非常有幽默感。",
+        "role": "某种感觉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "since",
+        "tip": "since表示自从，中间是i，不要和sense的e搞混。"
+      },
+      {
+        "word": "scene",
+        "tip": "scene是场景，拼写复杂得多，有c。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sense",
+        "scenario": "侧重肉体感官或对局势的直觉领悟。"
+      },
+      {
+        "word": "feeling",
+        "scenario": "更偏向纯粹的情绪和主观感受。"
+      }
+    ],
+    "memory_hook": "三思（s-e-n-s-e）而后行，靠的就是你的理智和判断力（sense）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 565,
+    "word": "sensitive",
+    "phonetic": "/ˈsensətɪv/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "像剥了皮的洋葱一样，对外界刺激极其敏感、易受伤。",
+      "imagery": "皮肤碰到一点点毛毛草就红肿发痒（身体敏感），或者别人随口一句玩笑话她就躲在角落里哭半天（心思敏感）。"
+    },
+    "usages": [
+      {
+        "chunk": "sensitive to",
+        "sentence": "My teeth are very sensitive to cold water.",
+        "translation": "我的牙齿对冷水非常敏感。",
+        "role": "对……敏感"
+      },
+      {
+        "chunk": "sensitive issue",
+        "sentence": "Let's avoid talking about such a sensitive issue.",
+        "translation": "咱们别讨论这么敏感的话题了。",
+        "role": "敏感话题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sensible",
+        "tip": "结尾是-ible，指理智、明智；sensitive是敏感。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sensitive",
+        "scenario": "强调反应过敏、多愁善感或一触即发。"
+      },
+      {
+        "word": "delicate",
+        "scenario": "指需要小心翼翼对待的微妙或脆弱状态。"
+      }
+    ],
+    "memory_hook": "sense（感觉）+ it（它）+ ive（形容词后缀），对外界感觉抓得很紧的，就是“敏感的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 566,
+    "word": "sensible",
+    "phonetic": "/ˈsensəbl/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "脑子很清醒，做出的决定很靠谱、很懂大局。",
+      "imagery": "暴雨天出门主动带伞，买东西货比三家不乱花冤枉钱，长辈夸你是个懂事、稳重、拎得清的孩子。"
+    },
+    "usages": [
+      {
+        "chunk": "a sensible choice",
+        "sentence": "Staying indoors during the storm is a sensible choice.",
+        "translation": "暴风雨天呆在室内是个明智的选择。",
+        "role": "明智选择"
+      },
+      {
+        "chunk": "make a sensible decision",
+        "sentence": "She made a sensible decision to quit the bad job.",
+        "translation": "她做出了辞掉那份糟糕工作的明智决定。",
+        "role": "理智决定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sensitive",
+        "tip": "结尾是-itive，指容易玻璃心、敏感；sensible是理智懂事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sensible",
+        "scenario": "指行为举止符合逻辑、明智靠谱。"
+      },
+      {
+        "word": "reasonable",
+        "scenario": "侧重想法或要求合情合理。"
+      }
+    ],
+    "memory_hook": "能合乎 sense（道理）的，必然是 sensible（明智、理智）的做法。",
+    "pos": "adj."
+  },
+  {
+    "id": 567,
+    "word": "nonsense",
+    "phonetic": "/ˈnɒnsns/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "完全不着边际的胡说八道、废话连篇。",
+      "imagery": "听到有人信誓旦旦地说猪能在天上飞，你翻了个白眼心里想：“这人在满嘴跑火车放什么屁话呢。”"
+    },
+    "usages": [
+      {
+        "chunk": "talk nonsense",
+        "sentence": "Stop talking nonsense and get to work.",
+        "translation": "别说废话了，赶紧干活。",
+        "role": "胡说八道"
+      },
+      {
+        "chunk": "utter nonsense",
+        "sentence": "What he wrote in the report is utter nonsense.",
+        "translation": "他在报告里写的东西简直一团胡扯。",
+        "role": "纯属胡扯"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nonstop",
+        "tip": "nonstop是马不停蹄、不休息，nonsense是胡说八道。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nonsense",
+        "scenario": "指毫无意义、荒谬的言论或废话。"
+      },
+      {
+        "word": "rubbish",
+        "scenario": "垃圾，可用来形容言论像垃圾一样毫无价值。"
+      }
+    ],
+    "memory_hook": "non（无、不是）+ sense（理智/道理）= 没道理的话 = 胡说八道、废话。",
+    "pos": "n."
+  },
+  {
+    "id": 568,
+    "word": "tense",
+    "phonetic": "/tens/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "肌肉或气氛像拉满的弓弦一样，紧绷得让人透不过气。",
+      "imagery": "考试发卷前全班死一般寂静，大家握着笔手心出汗；或者跟老板在办公室面面相觑，空气仿佛都要结冰。"
+    },
+    "usages": [
+      {
+        "chunk": "feel tense",
+        "sentence": "I always feel tense before a job interview.",
+        "translation": "我每次面试前都觉得很紧张。",
+        "role": "感到紧张"
+      },
+      {
+        "chunk": "tense atmosphere",
+        "sentence": "There was a tense atmosphere in the meeting room.",
+        "translation": "会议室里的气氛十分紧张。",
+        "role": "紧张气氛"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tenth",
+        "tip": "tenth是第十，多了一个h，千万别看错。"
+      },
+      {
+        "word": "tent",
+        "tip": "tent是露营帐篷，tense是紧张的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tense",
+        "scenario": "强调由于压力导致的心理或肌肉紧绷。"
+      },
+      {
+        "word": "nervous",
+        "scenario": "日常口语中最常用的“紧张、焦虑”。"
+      }
+    ],
+    "memory_hook": "太难受（tensen->tense）了，考试前紧张得肌肉都僵硬了。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 569,
+    "word": "tension",
+    "phonetic": "/ˈtenʃn/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "那种一触即发的紧绷感、矛盾或心理压力。",
+      "imagery": "拔河比赛时双方队员死死拽住绳子，中间的红线绷得笔直，所有人都屏住呼吸等待最后崩断的那一刻。"
+    },
+    "usages": [
+      {
+        "chunk": "ease tension",
+        "sentence": "A good joke helped to ease the tension in the room.",
+        "translation": "一个好笑的笑话缓解了房间里的紧张气氛。",
+        "role": "缓解紧张"
+      },
+      {
+        "chunk": "build tension",
+        "sentence": "The music in the movie builds tension effectively.",
+        "translation": "电影里的音乐有效地营造了紧张感。",
+        "role": "制造紧张感"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attention",
+        "tip": "attention是注意力，结尾发音虽像但词义风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tension",
+        "scenario": "既可指物理拉力，也可指人际关系或局势的剑拔弩张。"
+      },
+      {
+        "word": "pressure",
+        "scenario": "侧重外界施加的重压感。"
+      }
+    ],
+    "memory_hook": "tense（紧张的）的名词形式，把尾巴改成-sion，就是“紧张局势、拉力”。",
+    "pos": "n."
+  },
+  {
+    "id": 570,
+    "word": "intense",
+    "phonetic": "/ɪnˈtens/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "强烈到爆、浓烈到极致的程度。",
+      "imagery": "大夏天正午毒辣刺眼的太阳烤得皮肤生疼；或者期末复习时那种高强度、近乎疯狂内卷的窒息感。"
+    },
+    "usages": [
+      {
+        "chunk": "intense heat",
+        "sentence": "We had to stay indoors to escape the intense heat.",
+        "translation": "我们不得不呆在室内以躲避酷暑。",
+        "role": "酷热/剧烈的高温"
+      },
+      {
+        "chunk": "intense pressure",
+        "sentence": "He cracked under intense pressure.",
+        "translation": "他在巨大的压力下崩溃了。",
+        "role": "巨大压力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "intent",
+        "tip": "intent是意图、打算，末尾是t不是s。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "intense",
+        "scenario": "形容程度极深、强烈到让人无法忽视。"
+      },
+      {
+        "word": "extreme",
+        "scenario": "极端、超越常规边界的。"
+      }
+    ],
+    "memory_hook": "in（往里）+ tense（紧绷），把所有力量都压进去，主打一个“强烈、剧烈”。",
+    "pos": "adj."
+  },
+  {
+    "id": 571,
+    "word": "intensity",
+    "phonetic": "/ɪnˈtensəti/",
+    "unit": 12,
+    "core_vibe": {
+      "summary": "强度有多大、火力有多猛的量化表现。",
+      "imagery": "调节健身房跑步机的坡度和速度，看着屏幕上跳动的“运动强度”数值越来越高，累得大汗淋漓。"
+    },
+    "usages": [
+      {
+        "chunk": "high intensity",
+        "sentence": "High intensity interval training burns fat quickly.",
+        "translation": "高强度间歇训练能快速燃烧脂肪。",
+        "role": "高强度"
+      },
+      {
+        "chunk": "light intensity",
+        "sentence": "Adjust the lamp to a lower intensity.",
+        "translation": "把台灯的亮度调低一点。",
+        "role": "光照强度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "identity",
+        "tip": "identity是身份，不要把 intensity 认成身份证明。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "intensity",
+        "scenario": "专指力量、光照、情感或运动的强烈程度。"
+      },
+      {
+        "word": "strength",
+        "scenario": "偏向客观的力量或实力大小。"
+      }
+    ],
+    "memory_hook": "intense（强烈的）加上名词后缀 -ity，就变成了“强度、烈度”。",
+    "pos": "n."
+  }
+]
