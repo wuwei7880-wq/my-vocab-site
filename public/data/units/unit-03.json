@@ -1,0 +1,1734 @@
+[
+  {
+    "id": 101,
+    "word": "professional",
+    "phonetic": "/prəˈfɛʃənəl/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "举手投足间写满“我懂行、交给我放心”的靠谱专业感",
+      "imagery": "想象一个穿剪裁利落西装的赛车手，冷静地踩着离合，每个转弯都精准得像尺子量过。这就是专业，不慌乱，因为千百次的练习让他把完美变成了本能。"
+    },
+    "usages": [
+      {
+        "chunk": "professional advice",
+        "sentence": "You should seek professional advice before signing the contract.",
+        "translation": "你在签合同前应该去听听专业人士的意见。",
+        "role": "寻求专业建议"
+      },
+      {
+        "chunk": "professional athlete",
+        "sentence": "She trains six hours a day to maintain her status as a professional athlete.",
+        "translation": "她每天训练六个小时以保持职业运动员的状态。",
+        "role": "职业运动员"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "professor",
+        "tip": "结尾是 -ssor 而非 -sional，意思是大学教授，别把职业人搞成了教书匠。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "professional",
+        "scenario": "强调技能熟练、收费或靠其谋生的正规水平"
+      },
+      {
+        "word": "expert",
+        "scenario": "侧重于某个领域的知识极其渊博、权威"
+      }
+    ],
+    "memory_hook": "前缀 pro（向前、高级）+ fession（职业职业）+ al，高级职业人就是专业人士。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 102,
+    "word": "confess",
+    "phonetic": "/kənˈfɛs/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "心里藏着大石头，终于咬牙全盘托出的坦白认罪",
+      "imagery": "暗恋一个人太久或者偷吃了冰箱里最后一个冰淇淋，那种内心煎熬到极点后，突然深吸一口气红着脸全盘招认的释怀一瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "confess to a crime",
+        "sentence": "The suspect finally confessed to the crime after hours of questioning.",
+        "translation": "嫌疑人在数小时审讯后终于承认了罪行。",
+        "role": "招认罪行"
+      },
+      {
+        "chunk": "confess one's love",
+        "sentence": "He decided to confess his love to her under the stars.",
+        "translation": "他决定在星空下向她表白爱意。",
+        "role": "表白心意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "confusion",
+        "tip": "虽然都有 con- 开头，但 confuse 是混乱，confess 是坦白，别把懵圈当成自首。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "confess",
+        "scenario": "强调坦白过错、隐瞒的真相或内心情感"
+      },
+      {
+        "word": "admit",
+        "scenario": "更日常，指承认客观事实或观点，不一定带负罪感"
+      }
+    ],
+    "memory_hook": "con（全部）+ fess（说出），把藏在心底的话全倒出来，就是坦白。",
+    "pos": "v."
+  },
+  {
+    "id": 103,
+    "word": "expert",
+    "phonetic": "/ˈɛkspɜːrt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "闭着眼睛也能把这事搞定的扫地僧式行家里手",
+      "imagery": "一个满手老茧的修表匠，拿放大镜瞄一眼就能指出哪里卡了齿轮。他不需要查说明书，因为经验已经长进他的骨头里了。"
+    },
+    "usages": [
+      {
+        "chunk": "expert in",
+        "sentence": "She is an expert in digital marketing strategy.",
+        "translation": "她是数字营销策略领域的专家。",
+        "role": "精通某领域"
+      },
+      {
+        "chunk": "expert opinion",
+        "sentence": "The judge asked for an expert opinion on the technical data.",
+        "translation": "法官要求就技术数据提供专家意见。",
+        "role": "专家意见"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "export",
+        "tip": "字母 p 和 r 位置换一下，export 就成了出口货物，千万别把专家运到国外去了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expert",
+        "scenario": "泛指各行各业的行家里手、资深人士"
+      },
+      {
+        "word": "specialist",
+        "scenario": "侧重于医疗、科研等细分领域的专科或专门人才"
+      }
+    ],
+    "memory_hook": "ex（出来）+ pert（机灵的），经历多而精炼出来的人，就是专家。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 104,
+    "word": "expertise",
+    "phonetic": "/ˌɛkspɜːrˈtiːz/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "脑子里装满别人花钱也买不到的硬核独家手艺",
+      "imagery": "老中医把脉三秒就能说出你昨晚几点睡的，这种让人拍案叫绝的硬核专业知识和技术，就是拿钱都买不到的专长。"
+    },
+    "usages": [
+      {
+        "chunk": "technical expertise",
+        "sentence": "The project requires a high level of technical expertise.",
+        "translation": "这个项目需要很高水平的技术专长。",
+        "role": "技术专长"
+      },
+      {
+        "chunk": "share expertise",
+        "sentence": "We invited consultants to share their expertise with our team.",
+        "translation": "我们邀请顾问来和团队分享他们的专业知识。",
+        "role": "分享专长"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expensive",
+        "tip": "别把 expertise（专长）当成 expensive（昂贵的），虽然专长确实往往很贵。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expertise",
+        "scenario": "指具体的专业技能、知识或专长，通常是名词"
+      },
+      {
+        "word": "know-how",
+        "scenario": "更口语化，指“诀窍”、“门道”或实操技术"
+      }
+    ],
+    "memory_hook": "expert（专家）+ ise（名词后缀），专家所拥有的东西就是专长与专业技能。",
+    "pos": "n."
+  },
+  {
+    "id": 105,
+    "word": "academic",
+    "phonetic": "/ˌækəˈdɛmɪk/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "带着浓浓象牙塔、图书馆和厚重论文味的学术范儿",
+      "imagery": "百年老校图书馆里成排的羊皮纸精装书，深夜未熄的台灯下，学者正用红笔一丝不苟地批注着某篇关于量子力学的论文。"
+    },
+    "usages": [
+      {
+        "chunk": "academic year",
+        "sentence": "The new academic year begins in September.",
+        "translation": "新学年在九月份开始。",
+        "role": "学年"
+      },
+      {
+        "chunk": "academic research",
+        "sentence": "He dedicated his whole life to academic research.",
+        "translation": "他把一生都奉献给了学术研究。",
+        "role": "学术研究"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "academy",
+        "tip": "academy 是名词“研究院/专科院校”，academic 是它的形容词或“学术人员”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "academic",
+        "scenario": "纯正的学院派、理论派，注重书本与研究"
+      },
+      {
+        "word": "scholarly",
+        "scenario": "偏向文人墨客那种博学、严谨、古典的风格"
+      }
+    ],
+    "memory_hook": "源自古希腊柏拉图的讲学地点 Akademeia，凡是跟那里沾边的都是学术的。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 106,
+    "word": "scholar",
+    "phonetic": "/ˈskɒlər/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "把读书当饭吃、把钻研当乐趣的资深读书人",
+      "imagery": "一个穿着略显宽大但干净的长衫、鼻梁上架着老花镜的老头，在泛黄的古籍堆里翻找文献，眼神里闪烁着发现真理的光芒。"
+    },
+    "usages": [
+      {
+        "chunk": "renowned scholar",
+        "sentence": "A renowned scholar gave a lecture on ancient history.",
+        "translation": "一位知名的学者做了一场关于古代历史的讲座。",
+        "role": "知名学者"
+      },
+      {
+        "chunk": "classical scholar",
+        "sentence": "He is a leading classical scholar of his generation.",
+        "translation": "他是他那一辈顶尖的古典文学学者。",
+        "role": "古典学者"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "school",
+        "tip": "虽然长得像，但 scholar 指的是人（学者），school 是地方（学校）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "scholar",
+        "scenario": "传统意义上的学者、文人，尤指人文社科领域"
+      },
+      {
+        "word": "researcher",
+        "scenario": "现代感更强，侧重于做实验或调查的科研人员"
+      }
+    ],
+    "memory_hook": "school（学校）变个身加 ar，在学校里钻研到极致的人就是学者。",
+    "pos": "n."
+  },
+  {
+    "id": 107,
+    "word": "scholarship",
+    "phonetic": "/ˈskɒlərʃɪp/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "学霸用成绩换来的真金白银奖学金或深厚学问",
+      "imagery": "校长笑眯眯地把一张写着大额数字的巨型支票递给寒窗苦读多年的穷学生，这不仅是经济援助，更是对顶级学术成果的加冕。"
+    },
+    "usages": [
+      {
+        "chunk": "full scholarship",
+        "sentence": "She was awarded a full scholarship to study in the UK.",
+        "translation": "她获得了一项去英国留学的全额奖学金。",
+        "role": "全额奖学金"
+      },
+      {
+        "chunk": "win a scholarship",
+        "sentence": "He worked hard to win a scholarship for college.",
+        "translation": "他努力学习以赢得大学奖学金。",
+        "role": "赢得奖学金"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spaceship",
+        "tip": "别把 scholarship 认成 spaceship（宇宙飞船），虽然拿了它确实能带你飞。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "scholarship",
+        "scenario": "特指学校或机构颁发的奖学金、学术补助"
+      },
+      {
+        "word": "grant",
+        "scenario": "通常指政府或基金会提供的科研、教育津贴"
+      }
+    ],
+    "memory_hook": "scholar（学者）+ ship（身份/状态），学者的身份带来了奖学金和学问。",
+    "pos": "n."
+  },
+  {
+    "id": 108,
+    "word": "invite",
+    "phonetic": "/ɪnˈvaɪt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "笑意盈盈地把手一伸：来吧，这儿有你的位置",
+      "imagery": "周末傍晚，邻居隔着栅栏笑着向你挥手，邀请你今晚来院子里一起吃刚出炉的烤肉。那种热络、欢迎的友好姿态。"
+    },
+    "usages": [
+      {
+        "chunk": "invite someone to dinner",
+        "sentence": "Let's invite our neighbors to dinner this weekend.",
+        "translation": "我们这周末邀请邻居来吃晚饭吧。",
+        "role": "邀请某人吃饭"
+      },
+      {
+        "chunk": "invite comments",
+        "sentence": "The new policy is designed to invite public feedback.",
+        "translation": "新政策旨在征求公众的反馈意见。",
+        "role": "征求意见"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "invent",
+        "tip": "invent 是发明创造（凭空搞出新东西），invite 是邀请（把人请过来），中间差个 v 和 t 的顺序。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "invite",
+        "scenario": "最日常、最通用的邀请、相邀"
+      },
+      {
+        "word": "summon",
+        "scenario": "严肃或威严地传唤、召集，通常带有不可拒绝的意味"
+      }
+    ],
+    "memory_hook": "in（进来）+ vite（生命活力），把你请进门来一起生活，就是邀请。",
+    "pos": "v."
+  },
+  {
+    "id": 109,
+    "word": "invitation",
+    "phonetic": "/ˌɪnvɪˈteɪʃən/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "那张烫金纸片或弹出的微信链接：这是专属入场券",
+      "imagery": "邮箱里躺着一封设计精美的婚礼请柬，拆开时甚至能闻到淡淡的香水味。看到它的一刹那，你成了这场聚会的正式局内人。"
+    },
+    "usages": [
+      {
+        "chunk": "accept an invitation",
+        "sentence": "Thank you for the invitation, I'd love to go.",
+        "translation": "谢谢你的邀请，我很乐意去。",
+        "role": "接受邀请"
+      },
+      {
+        "chunk": "wedding invitation",
+        "sentence": "She received a wedding invitation from her childhood friend.",
+        "translation": "她收到了青梅竹马好友的婚礼请柬。",
+        "role": "婚礼请柬"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "invention",
+        "tip": "别把 invitation（请柬）看成 invention（发明），请柬是用来联络感情的，不是拿来申请专利的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "invitation",
+        "scenario": "正规的名词形式，指请柬、邀请函"
+      },
+      {
+        "word": "offer",
+        "scenario": "在商业或录用语境中，指工作机会的“录用通知”"
+      }
+    ],
+    "memory_hook": "invite 动词去 e 加 ation，完美变成名词“邀请函”。",
+    "pos": "n."
+  },
+  {
+    "id": 110,
+    "word": "freshman",
+    "phonetic": "/ˈfrɛʃmən/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "抱着地图在校园里狂转、满脸清澈愚蠢的大一新生",
+      "imagery": "开学第一天，背着巨大双肩包的男生站在巨大的校园路标前，手里拿着课程表，看谁都像学长学姐，浑身散发着“初来乍到请多关照”的青涩味。"
+    },
+    "usages": [
+      {
+        "chunk": "college freshman",
+        "sentence": "As a college freshman, she joined three different clubs.",
+        "translation": "作为一名大学新生，她加入了三个不同的俱乐部。",
+        "role": "大一新生"
+      },
+      {
+        "chunk": "freshman year",
+        "sentence": "He struggled with homesickness during his freshman year.",
+        "translation": "他在大一那年经历了一阵严重的想家情绪。",
+        "role": "大一学年"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fisherman",
+        "tip": "fisherman 是捕鱼的渔夫，freshman 是刚进校的新生，千万别把大学生扔到海里去捕鱼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "freshman",
+        "scenario": "美式英语中专指大学或高中的第一年新生"
+      },
+      {
+        "word": "fresher",
+        "scenario": "英联邦国家（如英国、澳大利亚）常用的大一新生简称"
+      }
+    ],
+    "memory_hook": "fresh（新鲜的）+ man（人），新鲜出炉、带着青草香气刚进校门的人就是大一新生。",
+    "pos": "n."
+  },
+  {
+    "id": 111,
+    "word": "veteran",
+    "phonetic": "/ˈvɛtərən/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "饱经风霜的资深老油条，见过大风大浪的行业大牛。",
+      "imagery": "想象一个退伍老兵坐在军营长椅上，卷起裤腿全是当年战地留下的伤疤。在职场里，他就是那个淡定喝着茶、眼神犀利、任何突发状况都吓不倒的老员工。"
+    },
+    "usages": [
+      {
+        "chunk": "a combat veteran",
+        "sentence": "He is a combat veteran who served two tours in the Middle East.",
+        "translation": "他是一位在中东服役过两次的退伍老兵。",
+        "role": "军事老兵"
+      },
+      {
+        "chunk": "industry veteran",
+        "sentence": "An industry veteran with over twenty years of experience stepped in to lead.",
+        "translation": "一位拥有二十多年经验的行业老将出面领导了这项工作。",
+        "role": "职场资深人士"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vegetable",
+        "tip": "字母长相有点像，但 vegetable 是蔬菜，veteran 是资深老兵或行家。"
+      },
+      {
+        "word": "voter",
+        "tip": "voter 只是去投票的人，而 veteran 是经历过风雨的老前辈。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expert",
+        "scenario": "强调专业技能高超。"
+      },
+      {
+        "word": "old hand",
+        "scenario": "口语常用，指经验丰富的老手。"
+      }
+    ],
+    "memory_hook": "联想“威特老人的(veteran)”，老威特在公司干了三十年，成了人人都敬畏的行业老兵。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 112,
+    "word": "sophisticated",
+    "phonetic": "/səˈfɪstɪkeɪtɪd/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "经历多、懂套路的高级货，既指人成熟懂世故，又指机器高端精细。",
+      "imagery": "想象一个穿着高定西装、端着红酒在晚宴上游刃有余的精英，或者一块精密得像艺术品的手表，内部结构复杂而完美。"
+    },
+    "usages": [
+      {
+        "chunk": "sophisticated software",
+        "sentence": "The company uses sophisticated software to analyze customer behavior.",
+        "translation": "该公司使用复杂的软件来分析客户行为。",
+        "role": "高级技术"
+      },
+      {
+        "chunk": "sophisticated taste",
+        "sentence": "Her sophisticated taste in art makes her a great gallery curator.",
+        "translation": "她对艺术的高雅品味使她成为一名优秀的画廊策展人。",
+        "role": "品味成熟"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "specific",
+        "tip": "specific 指具体的、明确的，sophisticated 指复杂的、老练的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "advanced",
+        "scenario": "侧重技术或水平的先进。"
+      },
+      {
+        "word": "worldly",
+        "scenario": "侧重人经历丰富、世故老练。"
+      }
+    ],
+    "memory_hook": "so（很）+ fish（像）+ ticated（联想icate），像个精明的老狐狸一样，说明这个人或机器极其老练复杂。",
+    "pos": "adj."
+  },
+  {
+    "id": 113,
+    "word": "junior",
+    "phonetic": "/ˈdʒuːniər/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "资历浅、年纪小的初级菜鸟，但在学校里却代表大三学生。",
+      "imagery": "公司里刚入职的实习生，工位在角落，见谁都礼貌地叫“老师”，桌上堆满厚厚的资料等待前辈带飞。"
+    },
+    "usages": [
+      {
+        "chunk": "junior developer",
+        "sentence": "We are currently hiring a junior developer for our mobile team.",
+        "translation": "我们目前正在为移动端团队招募一名初级开发人员。",
+        "role": "初级员工"
+      },
+      {
+        "chunk": "junior year",
+        "sentence": "She spent her junior year studying abroad in France.",
+        "translation": "她在大三时去法国做了交换生。",
+        "role": "大学三年级"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "senior",
+        "tip": "junior 是年资低的菜鸟，senior 是资深的老前辈，刚好相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beginner",
+        "scenario": "强调刚开始学，经验为零。"
+      },
+      {
+        "word": "subordinate",
+        "scenario": "侧重职位上的下属关系。"
+      }
+    ],
+    "memory_hook": "记住“拒绝对吧(ju-ni-or)”的谐音，初来乍到的新人总是不敢轻易拒绝别人的安排。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 114,
+    "word": "senior",
+    "phonetic": "/ˈsiːniər/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "级别高、资历老的前辈，在学校里则指大四准毕业生。",
+      "imagery": "公司开会时坐在长桌正中央、双手交叉听汇报的主管，或者是即将毕业、开始四处面试的大学老学长。"
+    },
+    "usages": [
+      {
+        "chunk": "senior management",
+        "sentence": "Senior management approved the new budget plan this morning.",
+        "translation": "高层管理人员今天上午批准了新的预算计划。",
+        "role": "高管团队"
+      },
+      {
+        "chunk": "senior citizen",
+        "sentence": "The museum offers free admission for senior citizens.",
+        "translation": "博物馆对老年人免费开放。",
+        "role": "老年人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "junior",
+        "tip": "拼写前半部分相似，但 senior 是老前辈，junior 是小菜鸟。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "elder",
+        "scenario": "侧重指年长者。"
+      },
+      {
+        "word": "superior",
+        "scenario": "侧重职位阶梯上的上下级。"
+      }
+    ],
+    "memory_hook": "谐音“死你哦”，对公司老前辈（senior）顶撞，老前辈可能会说“死你哦”别没大没小。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 115,
+    "word": "dormitory",
+    "phonetic": "/ˈdɔːrmətɔːri/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "学生或员工住的大集体宿舍，充满烟火气和夜聊声。",
+      "imagery": "深夜熄灯后的大学宿舍楼，几张铁架床，散落的球鞋，空气中弥漫着泡面的香味，隔壁隐约传来打游戏的呐喊。"
+    },
+    "usages": [
+      {
+        "chunk": "college dormitory",
+        "sentence": "He spent his first year living in a noisy college dormitory.",
+        "translation": "他的大一是在吵闹的大学宿舍里度过的。",
+        "role": "大学宿舍"
+      },
+      {
+        "chunk": "dormitory room",
+        "sentence": "Students are required to keep their dormitory rooms clean.",
+        "translation": "学生被要求保持宿舍房间清洁。",
+        "role": "宿舍房间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "laboratory",
+        "tip": "后缀都是 -tory，但 laboratory 是做实验的实验室，dormitory 是睡觉的宿舍。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dorm",
+        "scenario": "口语中最常用的简写形式。"
+      },
+      {
+        "word": "hostel",
+        "scenario": "多指青年旅舍或集体招待所。"
+      }
+    ],
+    "memory_hook": "联想“兜儿摸偷去(dormitory)”，在集体宿舍里总有人晚上偷偷摸摸去翻室友的零食。",
+    "pos": "n."
+  },
+  {
+    "id": 116,
+    "word": "graduate",
+    "phonetic": "/ˈɡrædʒueɪt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "拿到学位毕业走人，或者指已经毕业的大学毕业生。",
+      "imagery": "礼堂里，校长把学位证交到你手里，你把学士帽的流苏从右边拨到左边，把束缚多年的课本高高抛向天空。"
+    },
+    "usages": [
+      {
+        "chunk": "graduate from university",
+        "sentence": "She plans to graduate from university next summer.",
+        "translation": "她计划明年夏天从大学毕业。",
+        "role": "顺利毕业"
+      },
+      {
+        "chunk": "recent graduate",
+        "sentence": "The company is looking to hire a recent graduate for marketing.",
+        "translation": "该公司正准备招聘一名应届毕业生从事市场营销工作。",
+        "role": "应届生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "graduation",
+        "tip": "graduate 是动词或名词（毕业生），graduation 专门指毕业典礼或毕业这件事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "alumnus",
+        "scenario": "特指学校的男校友。"
+      },
+      {
+        "word": "finish school",
+        "scenario": "日常口语表达，指完成学业。"
+      }
+    ],
+    "memory_hook": "grade（年级）+ ate（吃掉），把所有的年级都“吃”透了，说明你终于熬到毕业了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 117,
+    "word": "graduation",
+    "phonetic": "/ˌɡrædʒuˈeɪʃn/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "充满仪式感的毕业典礼，学生生涯的终点与成人礼。",
+      "imagery": "穿上沉重的学士服，全家人聚在一起疯狂拍照，校长发表冗长的致辞，空气中弥漫着离别的伤感与对未来的期待。"
+    },
+    "usages": [
+      {
+        "chunk": "graduation ceremony",
+        "sentence": "All family members are invited to attend the graduation ceremony.",
+        "translation": "所有家庭成员都被邀请参加毕业典礼。",
+        "role": "毕业典礼"
+      },
+      {
+        "chunk": "graduation day",
+        "sentence": "He cried tears of joy on his graduation day.",
+        "translation": "他在毕业典礼那天流下了喜悦的泪水。",
+        "role": "毕业当天"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "graduate",
+        "tip": "带 -ion 后结的 graduation 是名词仪式，graduate 可以是动词或毕业生本人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "commencement",
+        "scenario": "美式英语中非常正式的毕业典礼称呼。"
+      },
+      {
+        "word": "convocation",
+        "scenario": "常用于指大学集会式的毕业典礼。"
+      }
+    ],
+    "memory_hook": "在 graduate 的基础上加 -ion，把“毕业”这个动作变成了盛大的“毕业典礼”名词。",
+    "pos": "n."
+  },
+  {
+    "id": 118,
+    "word": "undergraduate",
+    "phonetic": "/ˌʌndərˈɡrædʒuət/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "还没拿到学位的本科生，大学里最清纯也最迷茫的主力军。",
+      "imagery": "背着双肩包匆忙穿梭于各大教学楼之间，期末复习时在图书馆疯狂突击到深夜的普通大学生。"
+    },
+    "usages": [
+      {
+        "chunk": "undergraduate student",
+        "sentence": "The library offers special study rooms for undergraduate students.",
+        "translation": "图书馆为本科生提供专门的自习室。",
+        "role": "本科生"
+      },
+      {
+        "chunk": "undergraduate degree",
+        "sentence": "He is currently pursuing an undergraduate degree in economics.",
+        "translation": "他目前正在攻读经济学本科学位。",
+        "role": "本科学历"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "postgraduate",
+        "tip": "under- 代表还没毕业的本科生，post- 代表毕业后读研的研究生。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "college student",
+        "scenario": "更通俗、泛指所有大学生。"
+      },
+      {
+        "word": "bachelor student",
+        "scenario": "侧重指正在拿学士学位的学生。"
+      }
+    ],
+    "memory_hook": "under（在…下面）+ graduate（毕业生），还没到真正毕业拿学位的时候，还在读本科呢。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 119,
+    "word": "gradually",
+    "phonetic": "/ˈɡrædʒuəli/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "一点一点地、温水煮青蛙般不知不觉地发生着改变。",
+      "imagery": "清晨太阳慢慢升起，天色从漆黑到微亮再到大亮，你几乎察觉不到中间哪一秒变亮的，但回过神来天已经全亮了。"
+    },
+    "usages": [
+      {
+        "chunk": "gradually improve",
+        "sentence": "Her English speaking skills have gradually improved over the months.",
+        "translation": "这几个月来，她的英语口语能力在逐渐提高。",
+        "role": "逐渐提升"
+      },
+      {
+        "chunk": "gradually change",
+        "sentence": "The weather is gradually getting warmer as spring arrives.",
+        "translation": "随着春天的到来，天气正逐渐变暖。",
+        "role": "逐渐变化"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "greatly",
+        "tip": "greatly 是大大地、非常，gradually 是慢慢地、渐进地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "slowly",
+        "scenario": "强调速度慢，但不一定有持续演进感。"
+      },
+      {
+        "word": "steadily",
+        "scenario": "侧重稳步、持续地向前推进。"
+      }
+    ],
+    "memory_hook": "graduate 的副词变体，像台阶（grade）一样，一级一级慢慢往上爬，就是 gradually。",
+    "pos": "adv."
+  },
+  {
+    "id": 120,
+    "word": "gradual",
+    "phonetic": "/ˈɡrædʒuəl/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "循序渐进的、坡度缓和的，没有突变的。",
+      "imagery": "爬一座斜坡很长但很缓的山，虽然一直在走，但并不觉得陡峭吃力，是一点点累積高度的路径。"
+    },
+    "usages": [
+      {
+        "chunk": "gradual process",
+        "sentence": "Learning a new language is a gradual process that takes patience.",
+        "translation": "学习一门新语言是一个需要耐心的渐进过程。",
+        "role": "渐进过程"
+      },
+      {
+        "chunk": "gradual recovery",
+        "sentence": "The patient is making a gradual recovery after the surgery.",
+        "translation": "手术后，病人正在逐渐康复。",
+        "role": "逐步恢复"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "grateful",
+        "tip": "grateful 是心存感激的，gradual 是循序渐进的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "step-by-step",
+        "scenario": "更加口语化，强调一步一个脚印。"
+      },
+      {
+        "word": "progressive",
+        "scenario": "侧重持续向前发展的状态。"
+      }
+    ],
+    "memory_hook": "grade（台阶）+ ual（形容词后缀），像走台阶一样，不急躁，一步步稳稳上升的。",
+    "pos": "adj."
+  },
+  {
+    "id": 121,
+    "word": "step",
+    "phonetic": "/stɛp/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "脚底下的移动，每一次迈出都是改变现状的动作。",
+      "imagery": "想象你正站在悬崖边，或者走上高高的台阶，抬脚、落下，这脚底板实打实接触地面的每一步，就是生活的推进。"
+    },
+    "usages": [
+      {
+        "chunk": "step by step",
+        "sentence": "Learning a new language is a journey that you must take step by step.",
+        "translation": "学一门新语言是一段你必须一步一个脚印去走的旅程。",
+        "role": "稳步推进"
+      },
+      {
+        "chunk": "take a step back",
+        "sentence": "Let's take a step back and look at the big picture before making a decision.",
+        "translation": "我们在做决定之前，先退一步看看大局。",
+        "role": "退后观察"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "steep",
+        "tip": "多了一个e，变成形容词表示‘险峻的、陡峭的’，发音也略有不同。"
+      },
+      {
+        "word": "sleep",
+        "tip": "l变t的区别，一个是睡觉，一个是走路迈腿。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "step",
+        "scenario": "强调具体的一步、动作或台阶。"
+      },
+      {
+        "word": "pace",
+        "scenario": "强调行走的节奏、速度或步伐。"
+      }
+    ],
+    "memory_hook": "踩台阶要一步一步（step）来，千万别踩空了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 122,
+    "word": "thesis",
+    "phonetic": "/ˈθiːsɪs/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "你要力证的核心观点，也就是你舌战群儒的底气所在。",
+      "imagery": "你站在大学礼堂的讲台正中央，身后PPT上写着你几个月苦思冥想得出的唯一结论，这就是你全场死守的学术阵地。"
+    },
+    "usages": [
+      {
+        "chunk": "prove a thesis",
+        "sentence": "The researcher spent three years trying to prove her thesis.",
+        "translation": "研究人员花了三年时间试图证明她的核心论点。",
+        "role": "证明论点"
+      },
+      {
+        "chunk": "master's thesis",
+        "sentence": "He is currently staying up late writing his master's thesis.",
+        "translation": "他目前正在熬夜写硕士毕业论文。",
+        "role": "硕士论文"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "these",
+        "tip": "these是this的复数（这些），而thesis结尾是sis，代表单数论点或论文。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thesis",
+        "scenario": "多指学术论文或需要严密论证的中心思想。"
+      },
+      {
+        "word": "argument",
+        "scenario": "更口语化，泛指你为了说服别人而提出的理由或论点。"
+      }
+    ],
+    "memory_hook": "这些（these）死（sis）守不放的观点，就是你的论文核心（thesis）。",
+    "pos": "n."
+  },
+  {
+    "id": 123,
+    "word": "examine",
+    "phonetic": "/ɪɡˈzæmɪn/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "用放大镜死死盯住看，绝不放过任何一个小细毛病。",
+      "imagery": "法医戴着白手套，拿着放大镜在案发现场一点点搜寻证据，或者医生拿小手电扒开你的眼皮检查，这就是全方位地细看。"
+    },
+    "usages": [
+      {
+        "chunk": "examine closely",
+        "sentence": "The customs officer examined the passport very closely.",
+        "translation": "海关官员非常仔细地检查了这本护照。",
+        "role": "仔细检查"
+      },
+      {
+        "chunk": "examine the evidence",
+        "sentence": "The jury needs more time to examine all the evidence.",
+        "translation": "陪审团需要更多时间来审查所有的证据。",
+        "role": "审查证据"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "example",
+        "tip": "都有exam开头，但example是‘例子’，examine是动词‘检查’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "examine",
+        "scenario": "正式用语，强调为了找出问题或真相而做的细致检查。"
+      },
+      {
+        "word": "check",
+        "scenario": "生活化常用词，大致看一眼、核对一下对不对即可。"
+      }
+    ],
+    "memory_hook": "考试（exam）之前，必须把错题拿出来仔细检查（examine）一番。",
+    "pos": "v."
+  },
+  {
+    "id": 124,
+    "word": "examination",
+    "phonetic": "/ɪɡˌzæmɪˈneɪʃən/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "大检查大拷问的仪式，让人心跳加速的严肃时刻。",
+      "imagery": "期末考场上发卷子那一刻全场的鸦雀无声，或者医院里躺在冰冷B超机上等待医生宣布结果的紧张氛围。"
+    },
+    "usages": [
+      {
+        "chunk": "medical examination",
+        "sentence": "A thorough medical examination is required before starting the job.",
+        "translation": "入职前需要进行全面的体检。",
+        "role": "体格检查"
+      },
+      {
+        "chunk": "under examination",
+        "sentence": "The suspect's financial records are currently under examination.",
+        "translation": "嫌疑人的财务记录目前正在受审查。",
+        "role": "接受审查"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exclamation",
+        "tip": "容易和表示感叹的词形混淆，注意中间是exam（考试/检查）而不是exclaim。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "examination",
+        "scenario": "正式名词，指深度的考试、体检或法律/科学审查。"
+      },
+      {
+        "word": "exam",
+        "scenario": "口语简写，专指学校里的小考或期末考。"
+      }
+    ],
+    "memory_hook": "动词examine加上名词后缀-ation，就变成了那场让人头皮发麻的大检查（examination）。",
+    "pos": "n."
+  },
+  {
+    "id": 125,
+    "word": "check",
+    "phonetic": "/tʃɛk/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "随手扫一眼、打个勾，确认一切正常就过。",
+      "imagery": "你打包好行李准备出门，手里拿着清单一项项画勾‘OK、OK、OK’，或者买完单顺手拿过账单看一眼金额对不对。"
+    },
+    "usages": [
+      {
+        "chunk": "double check",
+        "sentence": "Always double check your flight details before leaving for the airport.",
+        "translation": "去机场前一定要双重确认你的航班信息。",
+        "role": "再次确认"
+      },
+      {
+        "chunk": "check in",
+        "sentence": "We need to check in at the hotel before exploring the city.",
+        "translation": "我们在去探索这座城市之前，得先去酒店前台办理入住。",
+        "role": "登记入住"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cheque",
+        "tip": "这是英式拼法，表示银行支票；美式直接写check。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "check",
+        "scenario": "最日常、最万能的确认或核对动作。"
+      },
+      {
+        "word": "verify",
+        "scenario": "非常正式，通过官方手段或证据来‘核实真伪’。"
+      }
+    ],
+    "memory_hook": "去餐厅买单喊一声‘买单/check’，顺便核对一下账单有没有算错。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 126,
+    "word": "degree",
+    "phonetic": "/dɪˈɡriː/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "楼梯上的一级，或者温度计上的刻度，标志着程度或身份的高低。",
+      "imagery": "温度计里水银柱往上爬，每升一格就是一度；或者你上大学四年毕业时手里拿的那张沉甸甸的学位证书。"
+    },
+    "usages": [
+      {
+        "chunk": "university degree",
+        "sentence": "Having a university degree doesn't guarantee you a high-paying job.",
+        "translation": "拥有大学学位并不能保证你能找到高薪工作。",
+        "role": "学位文凭"
+      },
+      {
+        "chunk": "to some degree",
+        "sentence": "I agree with your plan to some degree, but it still has flaws.",
+        "translation": "我在某种程度上同意你的计划，但它仍有漏洞。",
+        "role": "在某种程度上"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "decree",
+        "tip": "中间是cr（法令）而不是gr（台阶/度数），不要拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "degree",
+        "scenario": "指温度、角度、程度或学术学位。"
+      },
+      {
+        "word": "extent",
+        "scenario": "多指范围、面积或抽象层面的‘程度、地步’。"
+      }
+    ],
+    "memory_hook": "拿到大学学位（degree），人生温度计直接升了好几度。",
+    "pos": "n."
+  },
+  {
+    "id": 127,
+    "word": "level",
+    "phonetic": "/ˈlɛvəl/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "水平面一样的平整，或者游戏里你打怪升级的段位。",
+      "imagery": "泥水匠手里拿的那根带气泡的水准尺，气泡稳稳停在正中间，说明地面绝对平了；或者打游戏时屏幕正上方显示的Lv.99。"
+    },
+    "usages": [
+      {
+        "chunk": "at a high level",
+        "sentence": "She speaks English at a very high conversational level.",
+        "translation": "她英语口语达到了很高的流利水平。",
+        "role": "高水平"
+      },
+      {
+        "chunk": "sea level",
+        "sentence": "The peak of the mountain is 3,000 meters above sea level.",
+        "translation": "山峰海拔3000米（在海平面之上）。",
+        "role": "海平面"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "novel",
+        "tip": "n开头是小说，l开头是水平或等级，千万别看串。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "level",
+        "scenario": "强调所处的高度、水平面或能力层级。"
+      },
+      {
+        "word": "standard",
+        "scenario": "强调作为衡量标准的‘标准、水准’。"
+      }
+    ],
+    "memory_hook": "两个l就像两根平行线，代表着绝对平坦的水平面（level）。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 128,
+    "word": "rank",
+    "phonetic": "/ræŋk/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "军队里的军衔排排坐，谁高谁低一目了然。",
+      "imagery": "阅兵式上士兵们按高矮胖瘦和军衔高低站成笔直的方阵，或者热歌榜单上从第一名到第十名竖着排列的硬性名次。"
+    },
+    "usages": [
+      {
+        "chunk": "rank high",
+        "sentence": "This university ranks high among business schools worldwide.",
+        "translation": "这所大学在全球商学院中排名靠前。",
+        "role": "排名靠前"
+      },
+      {
+        "chunk": "the ranks",
+        "sentence": "He started as a common soldier and rose through the ranks.",
+        "translation": "他从普通士兵做起，一路晋升上来了。",
+        "role": "普通成员/队伍"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bank",
+        "tip": "b和r的区别，存钱去bank，排排坐看rank。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rank",
+        "scenario": "强调在组织、名单或地位中的上下尊卑排名。"
+      },
+      {
+        "word": "rate",
+        "scenario": "强调打分、评估出来的评级或速率。"
+      }
+    ],
+    "memory_hook": "燃（ran）客（k）排位赛，看谁能在全服里排进前三名（rank）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 129,
+    "word": "scale",
+    "phonetic": "/skeɪl/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "大到顶天的规模，或者鱼身上一片片的细密鳞片。",
+      "imagery": "左手托着一把能称大货的磅秤，右手看着地图上1:10000的微缩比例尺，脑子里瞬间宏大起来的‘体量感’。"
+    },
+    "usages": [
+      {
+        "chunk": "on a large scale",
+        "sentence": "The factory plans to produce electric cars on a large scale next year.",
+        "translation": "这家工厂计划明年大规模生产电动汽车。",
+        "role": "大规模地"
+      },
+      {
+        "chunk": "from one to ten scale",
+        "sentence": "On a scale of one to ten, how would you rate this movie?",
+        "translation": "如果按一到十的分数来评判，你给这部电影打几分？",
+        "role": "量表/评分阶梯"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "school",
+        "tip": "虽然都有skl的发音感，但school是学校，scale是规模或鱼鳞。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "scale",
+        "scenario": "强调宏大的规模、体量或评分等级的尺度。"
+      },
+      {
+        "word": "size",
+        "scenario": "指具体的尺寸、大小（多用于衣物或物件）。"
+      }
+    ],
+    "memory_hook": "死磕（scale）搞大项目，直接把公司规模（scale）拉到最大。",
+    "pos": "n."
+  },
+  {
+    "id": 130,
+    "word": "discipline",
+    "phonetic": "/ˈdɪsəplɪn/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "铁律般的自律规矩，或者大学里的一个学术专业学科。",
+      "imagery": "教官在操场上训话，所有人双手贴紧裤缝动都不敢动一下的军纪；或者大学图书馆里划分得清清楚楚的文史哲各个专业领域。"
+    },
+    "usages": [
+      {
+        "chunk": "self-discipline",
+        "sentence": "Success in fitness requires a high level of daily self-discipline.",
+        "translation": "健身成功需要极高的日常自律能力。",
+        "role": "自我约束"
+      },
+      {
+        "chunk": "academic discipline",
+        "sentence": "Economics is a complex academic discipline that requires math skills.",
+        "translation": "经济学是一门需要数学功底的复杂学术学科。",
+        "role": "学术学科"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disciple",
+        "tip": "形近词，少了中间的pl，意思是‘信徒、门徒’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "discipline",
+        "scenario": "强调纪律、自我约束，或大学里的专业分科。"
+      },
+      {
+        "word": "subject",
+        "scenario": "通俗指学校里学的各个科目（如数学、物理）。"
+      }
+    ],
+    "memory_hook": "迪斯尼（disney）乐园排队也需要遵守秩序和纪律（discipline）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 131,
+    "word": "disciplined",
+    "phonetic": "/ˈdɪsəplɪnd/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "像军队一样高度自律，按规矩办事",
+      "imagery": "想象一个奥运体操运动员，每天早上五点雷打不动起床训练，每一个动作都严格对准镜子调整，整个人像上了发条的精准机器。"
+    },
+    "usages": [
+      {
+        "chunk": "a disciplined approach",
+        "sentence": "We need a more disciplined approach to managing our budget.",
+        "translation": "我们需要用更严谨规范的方法来管理预算。",
+        "role": "工作方法"
+      },
+      {
+        "chunk": "highly disciplined",
+        "sentence": "She is highly disciplined when it comes to her diet.",
+        "translation": "她在控制饮食方面极其自律。",
+        "role": "个人品质"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disciple",
+        "tip": "少了个结尾的d，意思是信徒、门徒，别把人当成形容词了。"
+      },
+      {
+        "word": "discipline",
+        "tip": "名词或动词原形（纪律/训练），加ed后变成形容词“受过训练的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disciplined",
+        "scenario": "强调靠后天训练和毅力养成的自律。"
+      },
+      {
+        "word": "rigorous",
+        "scenario": "多用于形容学术、标准或测试极其严苛、严密。"
+      },
+      {
+        "word": "strict",
+        "scenario": "侧重于规矩定得很严、对别人要求很苛刻。"
+      }
+    ],
+    "memory_hook": "discipline（纪律）加上 ed 变成形容词，脑补“遵守纪律的人浑身散发着钢铁般的自律光芒”。",
+    "pos": "adj."
+  },
+  {
+    "id": 132,
+    "word": "principle",
+    "phonetic": "/ˈprɪnsəpl/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "做人底线和根本原则，碰不得的杠杠",
+      "imagery": "想象一座大楼的钢筋地基，不管表面的装修怎么换，这个地基是绝对不能动的，它撑起了你所有的行为准则。"
+    },
+    "usages": [
+      {
+        "chunk": "matter of principle",
+        "sentence": "It is a matter of principle for me not to lie.",
+        "translation": "对我来说，不撒谎是一个原则问题。",
+        "role": "立场声明"
+      },
+      {
+        "chunk": "in principle",
+        "sentence": "They agreed to the deal in principle.",
+        "translation": "他们原则上同意了这笔交易。",
+        "role": "大致同意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "principal",
+        "tip": "结尾是pal（好朋友），校长是学校里级别最高的人；而 principle 结尾是ple，像 rule（规则）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "principle",
+        "scenario": "抽象的道德原则或科学基本原理。"
+      },
+      {
+        "word": "rule",
+        "scenario": "具体的规章制度，通常带有强制性。"
+      },
+      {
+        "word": "value",
+        "scenario": "个人或社会的价值观、信念系统。"
+      }
+    ],
+    "memory_hook": "词尾是 p-l-e，联想 rule（规则），原则就是内化在心里的超级大规则。",
+    "pos": "n."
+  },
+  {
+    "id": 133,
+    "word": "principal",
+    "phonetic": "/ˈprɪnsəpl/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "老大、最重要的那个，不是校长就是本金",
+      "imagery": "想象学校升旗仪式上，站在最中间、级别最高、管着所有老师的校长，他就是全场的“首要人物”。"
+    },
+    "usages": [
+      {
+        "chunk": "principal reason",
+        "sentence": "Cost is the principal reason for our decision.",
+        "translation": "成本是我们做出该决定的首要原因。",
+        "role": "核心原因"
+      },
+      {
+        "chunk": "school principal",
+        "sentence": "The school principal gave a speech at the assembly.",
+        "translation": "校长在全校集会上发表了讲话。",
+        "role": "学校职位"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "principle",
+        "tip": "pal（好朋友/校长）指人或首要的，ple（规则）指原则。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "principal",
+        "scenario": "最核心的、位高权重的。"
+      },
+      {
+        "word": "main",
+        "scenario": "普通的“主要的”，口语中最常用。"
+      },
+      {
+        "word": "chief",
+        "scenario": "带有头头、首领意味的主要。"
+      }
+    ],
+    "memory_hook": "记住词尾 pal（好朋友），校长（principal）总是全校师生最需要巴结的“好朋友”兼老大。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 134,
+    "word": "course",
+    "phonetic": "/kɔːrs/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "一条往前延伸的路，不管是课程、进程还是高尔夫球场",
+      "imagery": "想象一艘航船在海面上划出的固定航迹，或者是一条弯弯曲曲向前延伸的河流，顺着这个轨道必然会走到终点。"
+    },
+    "usages": [
+      {
+        "chunk": "of course",
+        "sentence": "Of course I will help you with your project.",
+        "translation": "我当然会帮你的项目。",
+        "role": "理所当然"
+      },
+      {
+        "chunk": "change course",
+        "sentence": "The company had to change course due to market shifts.",
+        "translation": "由于市场变化，公司不得不改变发展方向。",
+        "role": "调整方向"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "coarse",
+        "tip": "中间多了个a，意思是粗糙的、粗俗的，跟路线毫无关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "course",
+        "scenario": "强调发展的进程、路线或一系列课程。"
+      },
+      {
+        "word": "path",
+        "scenario": "具体的、脚下踩的小路或人生道路。"
+      },
+      {
+        "word": "route",
+        "scenario": "交通运输的固定路线或行程。"
+      }
+    ],
+    "memory_hook": "our（我们的）前面加 c，我们在同一条 course（航向/课程）上一起前进。",
+    "pos": "n."
+  },
+  {
+    "id": 135,
+    "word": "case",
+    "phonetic": "/keɪs/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "装东西的壳子，或者发生的事情、案例",
+      "imagery": "想象一个侦探随身携带的黑色皮质公文箱，里面装满了各种案发现场的证据、卷宗和证物。"
+    },
+    "usages": [
+      {
+        "chunk": "in case",
+        "sentence": "Take an umbrella just in case it rains.",
+        "translation": "带把伞吧，以防万一下雨。",
+        "role": "防备情况"
+      },
+      {
+        "chunk": "in this case",
+        "sentence": "In this case, we need to act immediately.",
+        "translation": "既然是这种情况，我们得立刻采取行动。",
+        "role": "特定情况"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "base",
+        "tip": "换了个首字母，base 是底部/基底，case 是盒子/情况。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "case",
+        "scenario": "指具体的事件、案例或法律诉讼。"
+      },
+      {
+        "word": "situation",
+        "scenario": "泛指某时某刻的整体局势或状况。"
+      },
+      {
+        "word": "instance",
+        "scenario": "侧重于举例时的“一个实例”。"
+      }
+    ],
+    "memory_hook": "手机壳叫 phone case，把情况、案例统统装进这个大“壳子”里记。",
+    "pos": "n."
+  },
+  {
+    "id": 136,
+    "word": "president",
+    "phonetic": "/ˈprezɪdənt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "坐在会议桌正前方主持大局的人，总统或大学校长",
+      "imagery": "想象白宫椭圆形办公室里，坐在那张巨大红木办公桌后面的美国总统，他代表着整个国家最高的行政权力。"
+    },
+    "usages": [
+      {
+        "chunk": "the president of the company",
+        "sentence": "She was recently appointed president of the company.",
+        "translation": "她最近被任命为公司总裁。",
+        "role": "公司高管"
+      },
+      {
+        "chunk": "mr. president",
+        "sentence": "Mr. President, the press is waiting outside.",
+        "translation": "总统先生，记者们在外面等着呢。",
+        "role": "尊称头衔"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "resident",
+        "tip": "把前缀 pre 换成 re，president 是总统，resident 是居民。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "president",
+        "scenario": "国家元首、公司总裁或大学校长。"
+      },
+      {
+        "word": "chairman",
+        "scenario": "委员会或董事会的主席。"
+      },
+      {
+        "word": "CEO",
+        "scenario": "公司的首席执行官，侧重业务运营。"
+      }
+    ],
+    "memory_hook": "pre（在前面）+ sident（坐着），坐在所有人前头开会的人就是老大、总统。",
+    "pos": "n."
+  },
+  {
+    "id": 137,
+    "word": "resident",
+    "phonetic": "/ˈrezɪdənt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "在一个地方安家落户的常住居民",
+      "imagery": "想象一个穿着睡衣在小区里遛狗的大爷，他对小区的每一棵树、每一家店都门清，因为他天天都住在这里。"
+    },
+    "usages": [
+      {
+        "chunk": "local resident",
+        "sentence": "Local residents protested against the new factory.",
+        "translation": "当地居民抗议新建这家工厂。",
+        "role": "社区居民"
+      },
+      {
+        "chunk": "permanent resident",
+        "sentence": "He applied to become a permanent resident.",
+        "translation": "他申请成为永久居民。",
+        "role": "身份状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "president",
+        "tip": "pre 是总统，re 是居民，注意首字母的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "resident",
+        "scenario": "强调在某地长期居住的人。"
+      },
+      {
+        "word": "inhabitant",
+        "scenario": "偏学术或地理概念上的动植物或人类“栖息/居住者”。"
+      },
+      {
+        "word": "citizen",
+        "scenario": "强调拥有某国国籍的“公民”。"
+      }
+    ],
+    "memory_hook": "re（反复、持续）+ sid（坐），一直坐在同一个屋檐下的人就是居民。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 138,
+    "word": "residence",
+    "phonetic": "/ˈrezɪdəns/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "气派的大宅子，官方认定的住所",
+      "imagery": "想象郊区一座带大花园的豪宅，门口挂着铜质铭牌，这里是某位大人物法定的正式居所。"
+    },
+    "usages": [
+      {
+        "chunk": "private residence",
+        "sentence": "This is a private residence, please do not enter.",
+        "translation": "这是私人住宅，请勿入内。",
+        "role": "私人领地"
+      },
+      {
+        "chunk": "take up residence",
+        "sentence": "They took up residence in Paris last year.",
+        "translation": "他们去年在巴黎安家落户了。",
+        "role": "定居生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "resident",
+        "tip": "resident 是住在里面的人（名词/形容词），residence 是人住的那个房子（名词）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "residence",
+        "scenario": "比较正式、高档的住宅或官邸。"
+      },
+      {
+        "word": "house",
+        "scenario": "普通的独立式房子。"
+      },
+      {
+        "word": "home",
+        "scenario": "带有情感温度的“家”。"
+      }
+    ],
+    "memory_hook": "resident（居民）的名词变体，把 nt 换成 nce，变身为“宅邸、住所”。",
+    "pos": "n."
+  },
+  {
+    "id": 139,
+    "word": "reside",
+    "phonetic": "/rɪˈzaɪd/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "长期安营扎寨，住在某处",
+      "imagery": "想象一只候鸟终于找到了心仪的枝头，把窝安稳地扎在那里，再也不想到处颠沛流离了。"
+    },
+    "usages": [
+      {
+        "chunk": "reside in",
+        "sentence": "The author currently resides in London.",
+        "translation": "这位作家目前定居在伦敦。",
+        "role": "居住地点"
+      },
+      {
+        "chunk": "reside with",
+        "sentence": "He chose to reside with his parents.",
+        "translation": "他选择和父母住在一起。",
+        "role": "同住状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "decide",
+        "tip": "长得极像，把开头的 re 换成 de 就成了“决定”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reside",
+        "scenario": "书面语或正式语体中表达“居住在”。"
+      },
+      {
+        "word": "live",
+        "scenario": "最日常、口语中最常用的“住”。"
+      },
+      {
+        "word": "dwell",
+        "scenario": "文学色彩较浓的“栖息、居住”。"
+      }
+    ],
+    "memory_hook": "re（固定）+ sid（坐），在一个地方安稳地坐下来，就是 reside（定居）。",
+    "pos": "v."
+  },
+  {
+    "id": 140,
+    "word": "inhabit",
+    "phonetic": "/ɪnˈhæbɪt/",
+    "unit": 3,
+    "core_vibe": {
+      "summary": "生物大面积占领某地，在此繁衍生息",
+      "imagery": "想象国家地理纪录片里，成群的野生动物在广袤的非洲大草原上自由奔跑、繁衍，这片土地就是它们的栖息地。"
+    },
+    "usages": [
+      {
+        "chunk": "inhabit the earth",
+        "sentence": "Various species inhabit the deep ocean.",
+        "translation": "各种各样的物种栖息在深海中。",
+        "role": "生物栖息"
+      },
+      {
+        "chunk": "inhabit a region",
+        "sentence": "An ancient tribe once inhabited this valley.",
+        "translation": "一个古老的部落曾在这片山谷里居住。",
+        "role": "历史居住"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exhibit",
+        "tip": "前缀从 in 变成了 ex，inhabit 是住进去，exhibit 是摆出来展览。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inhabit",
+        "scenario": "多用于野生动物或人类族群对某片区域的“占据、栖息”。"
+      },
+      {
+        "word": "populate",
+        "scenario": "侧重于人群大量迁入并填满某个地方。"
+      },
+      {
+        "word": "occupy",
+        "scenario": "强调占据空间或被某种状态所占据。"
+      }
+    ],
+    "memory_hook": "in（在里面）+ habit（习惯/居住），在里面住成了习惯，也就是“栖息、居住于”。",
+    "pos": "v."
+  }
+]

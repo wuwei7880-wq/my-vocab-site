@@ -280,6 +280,706 @@
     "unit": 1
   },
   {
+    "id": 41,
+    "word": "escape",
+    "phonetic": "/ɪˈskeɪp/",
+    "summary": "从危险、监禁或令人窒息的环境中成功溜走或逃脱。",
+    "unit": 1
+  },
+  {
+    "id": 42,
+    "word": "evade",
+    "phonetic": "/ɪˈveɪd/",
+    "summary": "像泥鳅一样滑不留手，巧妙地躲开追捕、税收或正面回答。",
+    "unit": 1
+  },
+  {
+    "id": 43,
+    "word": "avoid",
+    "phonetic": "/əˈvɔɪd/",
+    "summary": "提前预判风险，主动绕开不好的事情或不愿意见的人。",
+    "unit": 1
+  },
+  {
+    "id": 44,
+    "word": "calm",
+    "phonetic": "/kɑːm/",
+    "summary": "狂风暴雨中稳如老狗，内心毫无波澜的平静状态。",
+    "unit": 1
+  },
+  {
+    "id": 45,
+    "word": "mature",
+    "phonetic": "/məˈtʃʊər/",
+    "summary": "水果熟透了甘甜诱人，人经历风雨后变得稳重懂事。",
+    "unit": 1
+  },
+  {
+    "id": 46,
+    "word": "moral",
+    "phonetic": "/ˈmɒrəl/",
+    "summary": "发自内心的道德良知，知道什么该做、什么为人不齿。",
+    "unit": 1
+  },
+  {
+    "id": 47,
+    "word": "morality",
+    "phonetic": "/məˈrælɪti/",
+    "summary": "整个社会或个人坚守的道德标准和行为准则集合。",
+    "unit": 1
+  },
+  {
+    "id": 48,
+    "word": "ethic",
+    "phonetic": "/ˈeθɪk/",
+    "summary": "行业圈子里或者骨子里的职业操守和行为准则。",
+    "unit": 1
+  },
+  {
+    "id": 49,
+    "word": "alarm",
+    "phonetic": "/əˈlɑːm/",
+    "summary": "刺耳的警报声突然响起，瞬间让人心惊肉跳的惊恐感。",
+    "unit": 1
+  },
+  {
+    "id": 50,
+    "word": "loom",
+    "phonetic": "/luːm/",
+    "summary": "不祥的阴影或巨大的危机在远方慢慢放大，压迫感十足。",
+    "unit": 1
+  },
+  {
+    "id": 51,
+    "word": "boom",
+    "phonetic": "/buːm/",
+    "summary": "突然的巨响或者生意、经济像坐火箭一样原地起飞。",
+    "unit": 2
+  },
+  {
+    "id": 52,
+    "word": "bloom",
+    "phonetic": "/bluːm/",
+    "summary": "花朵盛开，或者人变得越来越有光彩、状态极佳。",
+    "unit": 2
+  },
+  {
+    "id": 53,
+    "word": "bomb",
+    "phonetic": "/bɒm/",
+    "summary": "实实在在的炸弹，或者某件事情彻底搞砸、扑街。",
+    "unit": 2
+  },
+  {
+    "id": 54,
+    "word": "boost",
+    "phonetic": "/buːst/",
+    "summary": "在背后推一把，让信心、业绩或能量瞬间往上窜。",
+    "unit": 2
+  },
+  {
+    "id": 55,
+    "word": "magic",
+    "phonetic": "/ˈmædʒɪk/",
+    "summary": "超越现实的魔法，或者形容某事神奇得不可思议。",
+    "unit": 2
+  },
+  {
+    "id": 56,
+    "word": "mirror",
+    "phonetic": "/ˈmɪrə(r)/",
+    "summary": "照出真实模样的镜子，或者如实反映现实的一面镜子。",
+    "unit": 2
+  },
+  {
+    "id": 57,
+    "word": "miracle",
+    "phonetic": "/ˈmɪrəkl/",
+    "summary": "概率几乎为零却偏偏发生了的奇迹。",
+    "unit": 2
+  },
+  {
+    "id": 58,
+    "word": "misery",
+    "phonetic": "/ˈmɪzəri/",
+    "summary": "身心备受煎熬的极度痛苦和悲惨处境。",
+    "unit": 2
+  },
+  {
+    "id": 59,
+    "word": "miserable",
+    "phonetic": "/ˈmɪzərəbl/",
+    "summary": "惨兮兮的，让人看了直摇头的心情糟糕或天气恶劣。",
+    "unit": 2
+  },
+  {
+    "id": 60,
+    "word": "miserably",
+    "phonetic": "/ˈmɪzərəbli/",
+    "summary": "极其糟糕地、惨不忍睹地把事情搞砸了。",
+    "unit": 2
+  },
+  {
+    "id": 61,
+    "word": "mask",
+    "phonetic": "/mæsk/",
+    "summary": "在脸上盖上一层伪装，藏住真实的面孔或情绪。",
+    "unit": 2
+  },
+  {
+    "id": 62,
+    "word": "bury",
+    "phonetic": "/ˈberi/",
+    "summary": "把某物彻底埋进土里或深处，让它彻底消失不见。",
+    "unit": 2
+  },
+  {
+    "id": 63,
+    "word": "misunderstand",
+    "phonetic": "/ˌmɪsʌndərˈstænd/",
+    "summary": "频道没有对上，把别人的好意或话语彻底理解偏了。",
+    "unit": 2
+  },
+  {
+    "id": 64,
+    "word": "misunderstanding",
+    "phonetic": "/ˌmɪsʌndərˈstændɪŋ/",
+    "summary": "因为沟通不畅产生的小疙瘩或误会，导致了短暂的尴尬。",
+    "unit": 2
+  },
+  {
+    "id": 65,
+    "word": "screen",
+    "phonetic": "/skriːn/",
+    "summary": "中间隔着的一层发光屏幕或用来过滤、筛选的网。",
+    "unit": 2
+  },
+  {
+    "id": 66,
+    "word": "cover",
+    "phonetic": "/ˈkʌvər/",
+    "summary": "在上边严严实实地盖上一层，保护它不被暴露。",
+    "unit": 2
+  },
+  {
+    "id": 67,
+    "word": "discover",
+    "phonetic": "/dɪˈskʌvər/",
+    "summary": "把原本盖在上面的东西掀开，发现了新大陆。",
+    "unit": 2
+  },
+  {
+    "id": 68,
+    "word": "discovery",
+    "phonetic": "/dɪˈskʌvəri/",
+    "summary": "一个震撼人心的重大发现，让人对世界有了新认知。",
+    "unit": 2
+  },
+  {
+    "id": 69,
+    "word": "recover",
+    "phonetic": "/rɪˈkʌvər/",
+    "summary": "把失去的健康、财物或状态重新拿回来，满血复活。",
+    "unit": 2
+  },
+  {
+    "id": 70,
+    "word": "recovery",
+    "phonetic": "/rɪˈkʌvəri/",
+    "summary": "慢慢好起来的过程，无论是身体复原还是经济回暖。",
+    "unit": 2
+  },
+  {
+    "id": 71,
+    "word": "uncover",
+    "phonetic": "/ʌnˈkʌvə(r)/",
+    "summary": "揭开盖子见真相，把藏着的东西大白于天下。",
+    "unit": 2
+  },
+  {
+    "id": 72,
+    "word": "dare",
+    "phonetic": "/deə(r)/",
+    "summary": "心里有怯意却偏要硬刚，透着一股不服输的勇猛劲儿。",
+    "unit": 2
+  },
+  {
+    "id": 73,
+    "word": "admire",
+    "phonetic": "/ədˈmaɪə(r)/",
+    "summary": "满眼小星星地仰视对方，发自内心地赞美与折服。",
+    "unit": 2
+  },
+  {
+    "id": 74,
+    "word": "worship",
+    "phonetic": "/ˈwɜːʃɪp/",
+    "summary": "把对方奉若神明，顶礼膜拜到尘埃里去的狂热尊崇。",
+    "unit": 2
+  },
+  {
+    "id": 75,
+    "word": "wire",
+    "phonetic": "/ˈwaɪə(r)/",
+    "summary": "细细长长的金属丝，连网传电、暗中布控的科技纽带。",
+    "unit": 2
+  },
+  {
+    "id": 76,
+    "word": "resort",
+    "phonetic": "/rɪˈzɔːt/",
+    "summary": "走投无路时的最后救命稻草，或者面朝大海的度假圣地。",
+    "unit": 2
+  },
+  {
+    "id": 77,
+    "word": "sort",
+    "phonetic": "/sɔːt/",
+    "summary": "把乱七八糟的东西分门别类，或者指某种特定的类型。",
+    "unit": 2
+  },
+  {
+    "id": 78,
+    "word": "share",
+    "phonetic": "/ʃeə(r)/",
+    "summary": "好东西大家一起分着吃、共同拥有，或者在网上发动态。",
+    "unit": 2
+  },
+  {
+    "id": 79,
+    "word": "mere",
+    "phonetic": "/mɪə(r)/",
+    "summary": "只不过、仅仅，小到不值一提的冰山一角。",
+    "unit": 2
+  },
+  {
+    "id": 80,
+    "word": "merely",
+    "phonetic": "/ˈmɪəli/",
+    "summary": "副词版的‘仅仅、只不过’，用来给语气轻描淡写减负。",
+    "unit": 2
+  },
+  {
+    "id": 81,
+    "word": "sole",
+    "phonetic": "/soʊl/",
+    "summary": "单独的、唯一的，或者脚底板的那一块",
+    "unit": 2
+  },
+  {
+    "id": 82,
+    "word": "relax",
+    "phonetic": "/rɪˈlæks/",
+    "summary": "紧绷的弦松开，整个人彻底放松躺平",
+    "unit": 2
+  },
+  {
+    "id": 83,
+    "word": "complex",
+    "phonetic": "/ˈkɑːmpleks/",
+    "summary": "像一团乱麻一样错综复杂，让人头大",
+    "unit": 2
+  },
+  {
+    "id": 84,
+    "word": "complain",
+    "phonetic": "/kəmˈpleɪn/",
+    "summary": "心里不爽，嘴上开始不停地倒苦水发牢骚",
+    "unit": 2
+  },
+  {
+    "id": 85,
+    "word": "complaint",
+    "phonetic": "/kəmˈpleɪnt/",
+    "summary": "写在纸上或者说出口的正式抱怨与投诉",
+    "unit": 2
+  },
+  {
+    "id": 86,
+    "word": "complicate",
+    "phonetic": "/ˈkɑːmplɪkeɪt/",
+    "summary": "把原本简单的事情人为搞得复杂麻烦",
+    "unit": 2
+  },
+  {
+    "id": 87,
+    "word": "complicated",
+    "phonetic": "/ˈkɑːmplɪkeɪtɪd/",
+    "summary": "弯弯绕绕太多，脑回路不够用的复杂状态",
+    "unit": 2
+  },
+  {
+    "id": 88,
+    "word": "compound",
+    "phonetic": "/ˈkɑːmpaʊnd/",
+    "summary": "多种成分混在一起的大杂烩，或者带围墙的大院",
+    "unit": 2
+  },
+  {
+    "id": 89,
+    "word": "pound",
+    "phonetic": "/paʊnd/",
+    "summary": "重重地砸、猛击，或者英国的货币单位“镑”",
+    "unit": 2
+  },
+  {
+    "id": 90,
+    "word": "camp",
+    "phonetic": "/kæmp/",
+    "summary": "搭帐篷过夜的露营地，或者志同道合的阵营",
+    "unit": 2
+  },
+  {
+    "id": 91,
+    "word": "campaign",
+    "phonetic": "/kæmˈpeɪn/",
+    "summary": "为了某个明确目标而进行的有组织的一系列行动",
+    "unit": 2
+  },
+  {
+    "id": 92,
+    "word": "campus",
+    "phonetic": "/ˈkæmpəs/",
+    "summary": "大学里那一块充满青春气息的独立小天地",
+    "unit": 2
+  },
+  {
+    "id": 93,
+    "word": "curriculum",
+    "phonetic": "/kəˈrɪkjʊləm/",
+    "summary": "学校里所有科目的整体教学大纲和课程安排",
+    "unit": 2
+  },
+  {
+    "id": 94,
+    "word": "term",
+    "phonetic": "/tɜːm/",
+    "summary": "一段有头有尾的时间或者一个被限定死的专有名词",
+    "unit": 2
+  },
+  {
+    "id": 95,
+    "word": "educate",
+    "phonetic": "/ˈedʒu.keɪt/",
+    "summary": "通过学校或经验把一个人从小到大教导成材",
+    "unit": 2
+  },
+  {
+    "id": 96,
+    "word": "educator",
+    "phonetic": "/ˈedʒu.keɪ.tər/",
+    "summary": "把教书育人当成终身职业的专业教育工作者",
+    "unit": 2
+  },
+  {
+    "id": 97,
+    "word": "education",
+    "phonetic": "/ˌedʒuˈkeɪʃən/",
+    "summary": "一个人从学校和社会中获得的整体知识与修养",
+    "unit": 2
+  },
+  {
+    "id": 98,
+    "word": "educational",
+    "phonetic": "/ˌedʒuˈkeɪʃənl/",
+    "summary": "能够启迪心智、让人学到新东西的",
+    "unit": 2
+  },
+  {
+    "id": 99,
+    "word": "professor",
+    "phonetic": "/prəˈfesər/",
+    "summary": "大学里站在讲台最高学术级别的授课专家",
+    "unit": 2
+  },
+  {
+    "id": 100,
+    "word": "profession",
+    "phonetic": "/prəˈfeʃn/",
+    "summary": "需要长期专业训练、体面且靠脑力吃饭的高级职业",
+    "unit": 2
+  },
+  {
+    "id": 101,
+    "word": "professional",
+    "phonetic": "/prəˈfɛʃənəl/",
+    "summary": "举手投足间写满“我懂行、交给我放心”的靠谱专业感",
+    "unit": 3
+  },
+  {
+    "id": 102,
+    "word": "confess",
+    "phonetic": "/kənˈfɛs/",
+    "summary": "心里藏着大石头，终于咬牙全盘托出的坦白认罪",
+    "unit": 3
+  },
+  {
+    "id": 103,
+    "word": "expert",
+    "phonetic": "/ˈɛkspɜːrt/",
+    "summary": "闭着眼睛也能把这事搞定的扫地僧式行家里手",
+    "unit": 3
+  },
+  {
+    "id": 104,
+    "word": "expertise",
+    "phonetic": "/ˌɛkspɜːrˈtiːz/",
+    "summary": "脑子里装满别人花钱也买不到的硬核独家手艺",
+    "unit": 3
+  },
+  {
+    "id": 105,
+    "word": "academic",
+    "phonetic": "/ˌækəˈdɛmɪk/",
+    "summary": "带着浓浓象牙塔、图书馆和厚重论文味的学术范儿",
+    "unit": 3
+  },
+  {
+    "id": 106,
+    "word": "scholar",
+    "phonetic": "/ˈskɒlər/",
+    "summary": "把读书当饭吃、把钻研当乐趣的资深读书人",
+    "unit": 3
+  },
+  {
+    "id": 107,
+    "word": "scholarship",
+    "phonetic": "/ˈskɒlərʃɪp/",
+    "summary": "学霸用成绩换来的真金白银奖学金或深厚学问",
+    "unit": 3
+  },
+  {
+    "id": 108,
+    "word": "invite",
+    "phonetic": "/ɪnˈvaɪt/",
+    "summary": "笑意盈盈地把手一伸：来吧，这儿有你的位置",
+    "unit": 3
+  },
+  {
+    "id": 109,
+    "word": "invitation",
+    "phonetic": "/ˌɪnvɪˈteɪʃən/",
+    "summary": "那张烫金纸片或弹出的微信链接：这是专属入场券",
+    "unit": 3
+  },
+  {
+    "id": 110,
+    "word": "freshman",
+    "phonetic": "/ˈfrɛʃmən/",
+    "summary": "抱着地图在校园里狂转、满脸清澈愚蠢的大一新生",
+    "unit": 3
+  },
+  {
+    "id": 111,
+    "word": "veteran",
+    "phonetic": "/ˈvɛtərən/",
+    "summary": "饱经风霜的资深老油条，见过大风大浪的行业大牛。",
+    "unit": 3
+  },
+  {
+    "id": 112,
+    "word": "sophisticated",
+    "phonetic": "/səˈfɪstɪkeɪtɪd/",
+    "summary": "经历多、懂套路的高级货，既指人成熟懂世故，又指机器高端精细。",
+    "unit": 3
+  },
+  {
+    "id": 113,
+    "word": "junior",
+    "phonetic": "/ˈdʒuːniər/",
+    "summary": "资历浅、年纪小的初级菜鸟，但在学校里却代表大三学生。",
+    "unit": 3
+  },
+  {
+    "id": 114,
+    "word": "senior",
+    "phonetic": "/ˈsiːniər/",
+    "summary": "级别高、资历老的前辈，在学校里则指大四准毕业生。",
+    "unit": 3
+  },
+  {
+    "id": 115,
+    "word": "dormitory",
+    "phonetic": "/ˈdɔːrmətɔːri/",
+    "summary": "学生或员工住的大集体宿舍，充满烟火气和夜聊声。",
+    "unit": 3
+  },
+  {
+    "id": 116,
+    "word": "graduate",
+    "phonetic": "/ˈɡrædʒueɪt/",
+    "summary": "拿到学位毕业走人，或者指已经毕业的大学毕业生。",
+    "unit": 3
+  },
+  {
+    "id": 117,
+    "word": "graduation",
+    "phonetic": "/ˌɡrædʒuˈeɪʃn/",
+    "summary": "充满仪式感的毕业典礼，学生生涯的终点与成人礼。",
+    "unit": 3
+  },
+  {
+    "id": 118,
+    "word": "undergraduate",
+    "phonetic": "/ˌʌndərˈɡrædʒuət/",
+    "summary": "还没拿到学位的本科生，大学里最清纯也最迷茫的主力军。",
+    "unit": 3
+  },
+  {
+    "id": 119,
+    "word": "gradually",
+    "phonetic": "/ˈɡrædʒuəli/",
+    "summary": "一点一点地、温水煮青蛙般不知不觉地发生着改变。",
+    "unit": 3
+  },
+  {
+    "id": 120,
+    "word": "gradual",
+    "phonetic": "/ˈɡrædʒuəl/",
+    "summary": "循序渐进的、坡度缓和的，没有突变的。",
+    "unit": 3
+  },
+  {
+    "id": 121,
+    "word": "step",
+    "phonetic": "/stɛp/",
+    "summary": "脚底下的移动，每一次迈出都是改变现状的动作。",
+    "unit": 3
+  },
+  {
+    "id": 122,
+    "word": "thesis",
+    "phonetic": "/ˈθiːsɪs/",
+    "summary": "你要力证的核心观点，也就是你舌战群儒的底气所在。",
+    "unit": 3
+  },
+  {
+    "id": 123,
+    "word": "examine",
+    "phonetic": "/ɪɡˈzæmɪn/",
+    "summary": "用放大镜死死盯住看，绝不放过任何一个小细毛病。",
+    "unit": 3
+  },
+  {
+    "id": 124,
+    "word": "examination",
+    "phonetic": "/ɪɡˌzæmɪˈneɪʃən/",
+    "summary": "大检查大拷问的仪式，让人心跳加速的严肃时刻。",
+    "unit": 3
+  },
+  {
+    "id": 125,
+    "word": "check",
+    "phonetic": "/tʃɛk/",
+    "summary": "随手扫一眼、打个勾，确认一切正常就过。",
+    "unit": 3
+  },
+  {
+    "id": 126,
+    "word": "degree",
+    "phonetic": "/dɪˈɡriː/",
+    "summary": "楼梯上的一级，或者温度计上的刻度，标志着程度或身份的高低。",
+    "unit": 3
+  },
+  {
+    "id": 127,
+    "word": "level",
+    "phonetic": "/ˈlɛvəl/",
+    "summary": "水平面一样的平整，或者游戏里你打怪升级的段位。",
+    "unit": 3
+  },
+  {
+    "id": 128,
+    "word": "rank",
+    "phonetic": "/ræŋk/",
+    "summary": "军队里的军衔排排坐，谁高谁低一目了然。",
+    "unit": 3
+  },
+  {
+    "id": 129,
+    "word": "scale",
+    "phonetic": "/skeɪl/",
+    "summary": "大到顶天的规模，或者鱼身上一片片的细密鳞片。",
+    "unit": 3
+  },
+  {
+    "id": 130,
+    "word": "discipline",
+    "phonetic": "/ˈdɪsəplɪn/",
+    "summary": "铁律般的自律规矩，或者大学里的一个学术专业学科。",
+    "unit": 3
+  },
+  {
+    "id": 131,
+    "word": "disciplined",
+    "phonetic": "/ˈdɪsəplɪnd/",
+    "summary": "像军队一样高度自律，按规矩办事",
+    "unit": 3
+  },
+  {
+    "id": 132,
+    "word": "principle",
+    "phonetic": "/ˈprɪnsəpl/",
+    "summary": "做人底线和根本原则，碰不得的杠杠",
+    "unit": 3
+  },
+  {
+    "id": 133,
+    "word": "principal",
+    "phonetic": "/ˈprɪnsəpl/",
+    "summary": "老大、最重要的那个，不是校长就是本金",
+    "unit": 3
+  },
+  {
+    "id": 134,
+    "word": "course",
+    "phonetic": "/kɔːrs/",
+    "summary": "一条往前延伸的路，不管是课程、进程还是高尔夫球场",
+    "unit": 3
+  },
+  {
+    "id": 135,
+    "word": "case",
+    "phonetic": "/keɪs/",
+    "summary": "装东西的壳子，或者发生的事情、案例",
+    "unit": 3
+  },
+  {
+    "id": 136,
+    "word": "president",
+    "phonetic": "/ˈprezɪdənt/",
+    "summary": "坐在会议桌正前方主持大局的人，总统或大学校长",
+    "unit": 3
+  },
+  {
+    "id": 137,
+    "word": "resident",
+    "phonetic": "/ˈrezɪdənt/",
+    "summary": "在一个地方安家落户的常住居民",
+    "unit": 3
+  },
+  {
+    "id": 138,
+    "word": "residence",
+    "phonetic": "/ˈrezɪdəns/",
+    "summary": "气派的大宅子，官方认定的住所",
+    "unit": 3
+  },
+  {
+    "id": 139,
+    "word": "reside",
+    "phonetic": "/rɪˈzaɪd/",
+    "summary": "长期安营扎寨，住在某处",
+    "unit": 3
+  },
+  {
+    "id": 140,
+    "word": "inhabit",
+    "phonetic": "/ɪnˈhæbɪt/",
+    "summary": "生物大面积占领某地，在此繁衍生息",
+    "unit": 3
+  },
+  {
     "id": 275,
     "word": "restrain",
     "phonetic": "/rɪˈstreɪn/",

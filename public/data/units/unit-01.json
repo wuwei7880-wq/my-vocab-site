@@ -1682,5 +1682,425 @@
     ],
     "memory_hook": "cap（抓）+ ture（名词/动作后缀）= 像警察抓小偷或相机抓拍画面一样，一把捕获。",
     "pos": "v. / n."
+  },
+  {
+    "id": 41,
+    "word": "escape",
+    "phonetic": "/ɪˈskeɪp/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "从危险、监禁或令人窒息的环境中成功溜走或逃脱。",
+      "imagery": "想象一只被关在笼子里的野兽，趁看守不注意猛地撞开门，四蹄狂奔冲向自由的大自然。"
+    },
+    "usages": [
+      {
+        "chunk": "escape from prison",
+        "sentence": "He managed to escape from prison under the cover of darkness.",
+        "translation": "他趁着夜色设法从监狱里逃了出来。",
+        "role": "逃离物理禁锢"
+      },
+      {
+        "chunk": "escape notice",
+        "sentence": "Her minor mistake somehow managed to escape notice.",
+        "translation": "她那个小错误不知怎么居然没被注意到。",
+        "role": "逃过注意或惩罚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "excuse",
+        "tip": "字母 s 和 c 位置不同，excuse 是找借口，escape 是真逃跑。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "escape",
+        "scenario": "强调成功摆脱了某种具体的困境或束缚。"
+      },
+      {
+        "word": "flee",
+        "scenario": "强调因为害怕而仓皇逃跑，多用于战乱或灾难。"
+      }
+    ],
+    "memory_hook": "联想 \"e-\"（出）+ \"cape\"（披风），穿着披风从窗户跳出去逃跑。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 42,
+    "word": "evade",
+    "phonetic": "/ɪˈveɪd/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "像泥鳅一样滑不留手，巧妙地躲开追捕、税收或正面回答。",
+      "imagery": "面对迎面而来的拳头或紧追不舍的警察，身体像跳探戈一样灵活一扭，让对方扑了个空。"
+    },
+    "usages": [
+      {
+        "chunk": "evade taxes",
+        "sentence": "The wealthy businessman was arrested for trying to evade taxes.",
+        "translation": "那个富商因企图逃税而被捕。",
+        "role": "逃避法律或税务"
+      },
+      {
+        "chunk": "evade the question",
+        "sentence": "Don't evade the question; just give me a straight answer.",
+        "translation": "别绕弯子了，直接给我个痛快回答。",
+        "role": "闪烁其词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "invasion",
+        "tip": "invasion 是名词“入侵”，evade 是动词“逃避”，不要记混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "evade",
+        "scenario": "侧重用智谋或狡猾手段巧妙避开。"
+      },
+      {
+        "word": "dodge",
+        "scenario": "更偏向物理上的闪躲，或者口语中耍赖皮不干某事。"
+      }
+    ],
+    "memory_hook": "记成 \"e\"（出）+ \"wade\"（蹚水），水太深不好走，赶紧绕开或躲过去。",
+    "pos": "v."
+  },
+  {
+    "id": 43,
+    "word": "avoid",
+    "phonetic": "/əˈvɔɪd/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "提前预判风险，主动绕开不好的事情或不愿意见的人。",
+      "imagery": "走在路上看到前男友迎面走来，立马假装看手机并拐进旁边的小卖部。"
+    },
+    "usages": [
+      {
+        "chunk": "avoiding mistakes",
+        "sentence": "Double-check your work to avoid making careless mistakes.",
+        "translation": "再核对一遍你的工作，以免犯粗心的错误。",
+        "role": "预防不好的结果"
+      },
+      {
+        "chunk": "avoid someone",
+        "sentence": "I've been trying to avoid him all day.",
+        "translation": "我一整天都在极力躲着他。",
+        "role": "主动避开某人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "void",
+        "tip": "void 是名词/形容词“空白、无效”，avoid 多了前缀 a-"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "avoid",
+        "scenario": "最常用词，指刻意不接触或不发生某事。"
+      },
+      {
+        "word": "prevent",
+        "scenario": "强调采取措施阻止某事发生，侧重点在于“防范”。"
+      }
+    ],
+    "memory_hook": "a（不）+ void（空），让不好的事情变空，即“避免、避开”。",
+    "pos": "v."
+  },
+  {
+    "id": 44,
+    "word": "calm",
+    "phonetic": "/kɑːm/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "狂风暴雨中稳如老狗，内心毫无波澜的平静状态。",
+      "imagery": "暴风雨过后的湖面，水平如镜，没有一丝涟漪，连空气都透着安宁。"
+    },
+    "usages": [
+      {
+        "chunk": "stay calm",
+        "sentence": "It's important to stay calm during an emergency.",
+        "translation": "紧急情况下保持镇定至关重要。",
+        "role": "保持冷静"
+      },
+      {
+        "chunk": "calm down",
+        "sentence": "Take a deep breath and try to calm down.",
+        "translation": "深吸一口气，试着平静下来。",
+        "role": "情绪平复"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "qualm",
+        "tip": "q 开头的 qualm 是良心不安，而 calm 是风平浪静的平静。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "calm",
+        "scenario": "强调心平气和，不慌乱。"
+      },
+      {
+        "word": "peaceful",
+        "scenario": "侧重环境或氛围的和平、安详。"
+      }
+    ],
+    "memory_hook": "字母 l 不发音。联想：心如止水，palm（手掌）里握着平静。",
+    "pos": "adj. / v. / n."
+  },
+  {
+    "id": 45,
+    "word": "mature",
+    "phonetic": "/məˈtʃʊər/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "水果熟透了甘甜诱人，人经历风雨后变得稳重懂事。",
+      "imagery": "枝头金黄饱满的苹果，散发着成熟的果香，不再是当初青涩酸苦的小果子。"
+    },
+    "usages": [
+      {
+        "chunk": "mature enough",
+        "sentence": "He is mature enough to make his own decisions.",
+        "translation": "他已经足够成熟，可以自己做决定了。",
+        "role": "心智成熟"
+      },
+      {
+        "chunk": "mature market",
+        "sentence": "The smartphone has become a mature market.",
+        "translation": "智能手机已经成为了一个成熟的市场。",
+        "role": "行业或产品成熟"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nature",
+        "tip": "nature 是大自然，mature 是成熟，只差首字母 m。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mature",
+        "scenario": "指身心发育完全或事物发展到成熟阶段。"
+      },
+      {
+        "word": "adult",
+        "scenario": "更多指年龄或法律上的成年。"
+      }
+    ],
+    "memory_hook": "ma（妈妈）+ ture（真实），在妈妈眼里经历现实后真正长大了。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 46,
+    "word": "moral",
+    "phonetic": "/ˈmɒrəl/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "发自内心的道德良知，知道什么该做、什么为人不齿。",
+      "imagery": "一个胸口贴着正义徽章的人，在面对金钱诱惑时挺直腰板，坚守内心的底线。"
+    },
+    "usages": [
+      {
+        "chunk": "moral obligation",
+        "sentence": "We have a moral obligation to help those in need.",
+        "translation": "我们有帮助弱者的道义责任。",
+        "role": "道德责任"
+      },
+      {
+        "chunk": "moral support",
+        "sentence": "Thank you for giving me moral support during hard times.",
+        "translation": "谢谢你在艰难时期给予我精神支持。",
+        "role": "精神上的支持"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "morale",
+        "tip": "morale 词尾多了一个 e，读音也重音在后，意思是士气、斗志。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "moral",
+        "scenario": "强调符合社会公认的道德准则和良知。"
+      },
+      {
+        "word": "ethical",
+        "scenario": "更侧重于专业领域或行业规范中的对与错。"
+      }
+    ],
+    "memory_hook": "mo（摸）+ ral（良心），能摸到自己良心的人是很讲道德的。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 47,
+    "word": "morality",
+    "phonetic": "/məˈrælɪti/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "整个社会或个人坚守的道德标准和行为准则集合。",
+      "imagery": "法庭大厦顶部高高挂着的平衡天平，称量着人世间的善恶与曲直。"
+    },
+    "usages": [
+      {
+        "chunk": "public morality",
+        "sentence": "Spitting in public places goes against public morality.",
+        "translation": "在公共场所随地吐痰违背了公共道德。",
+        "role": "公众道德"
+      },
+      {
+        "chunk": "question the morality",
+        "sentence": "Many people question the morality of animal testing.",
+        "translation": "许多人对动物实验的道义性提出了质疑。",
+        "role": "行为的正当性"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mortality",
+        "tip": "只差一个字母 r/t，mortality 是死亡率，morality 是道德。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "morality",
+        "scenario": "抽象概念，指整体的道德规范或道义。"
+      },
+      {
+        "word": "ethics",
+        "scenario": "多指特定群体或职业的道德规范体系。"
+      }
+    ],
+    "memory_hook": "moral（道德的）+ -ity（名词后缀），合起来就是“道德、道德规范”。",
+    "pos": "n."
+  },
+  {
+    "id": 48,
+    "word": "ethic",
+    "phonetic": "/ˈeθɪk/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "行业圈子里或者骨子里的职业操守和行为准则。",
+      "imagery": "老工匠手里紧紧握着传承百年的工具，精益求精，绝不偷工减料。"
+    },
+    "usages": [
+      {
+        "chunk": "work ethic",
+        "sentence": "His strong work ethic earned him a promotion.",
+        "translation": "他极佳的敬业精神为他赢得了晋升。",
+        "role": "工作伦理/敬业精神"
+      },
+      {
+        "chunk": "medical ethics",
+        "sentence": "Doctors must strictly follow medical ethics.",
+        "translation": "医生必须严格遵守医学伦理。",
+        "role": "专业伦理"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ethnic",
+        "tip": "ethnic 讲的是民族的，ethic 讲的是道德和操守，别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ethics",
+        "scenario": "通常用复数形式，指一套系统的道德或行为准则。"
+      },
+      {
+        "word": "morals",
+        "scenario": "偏向个人私德和普遍的善恶观念。"
+      }
+    ],
+    "memory_hook": "e（额）+ thic（谐音：细心），对细节极其细心讲究，这就是职业操守。",
+    "pos": "n."
+  },
+  {
+    "id": 49,
+    "word": "alarm",
+    "phonetic": "/əˈlɑːm/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "刺耳的警报声突然响起，瞬间让人心惊肉跳的惊恐感。",
+      "imagery": "深夜厨房突然冒烟，烟雾报警器发出刺耳的尖叫，全家人一下子从床上惊醒狂奔。"
+    },
+    "usages": [
+      {
+        "chunk": "sound the alarm",
+        "sentence": "Environmentalists have sounded the alarm about climate change.",
+        "translation": "环保主义者已经对气候变化拉响了警报。",
+        "role": "发出警报"
+      },
+      {
+        "chunk": "cause alarm",
+        "sentence": "The sudden drop in sales caused alarm among executives.",
+        "translation": "销量骤降引起了高管们的恐慌。",
+        "role": "引起惊慌"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "arm",
+        "tip": "arm 是手臂，alarm 前面加了 al- 变成警报器。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "panic",
+        "scenario": "强调由于过度惊慌而失去理智的状态。"
+      },
+      {
+        "word": "fright",
+        "scenario": "指突然受到惊吓的那一下短暂感受。"
+      }
+    ],
+    "memory_hook": "al（啊！）+ arm（手臂），吓得双手挥舞大喊“啊！”—警报/惊恐。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 50,
+    "word": "loom",
+    "phonetic": "/luːm/",
+    "unit": 1,
+    "core_vibe": {
+      "summary": "不祥的阴影或巨大的危机在远方慢慢放大，压迫感十足。",
+      "imagery": "浓重的大雾中，一艘巨大的巨轮黑影缓缓逼近，带来让人喘不过气的压迫感。"
+    },
+    "usages": [
+      {
+        "chunk": "loom large",
+        "sentence": "The threat of job losses is looming large.",
+        "translation": "失业的威胁正一步步逼近且显得十分严重。",
+        "role": "危机逼近"
+      },
+      {
+        "chunk": "looming crisis",
+        "sentence": "The government is trying to deal with the looming crisis.",
+        "translation": "政府正试图应对迫在眉睫的危机。",
+        "role": "迫在眉睫的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "room",
+        "tip": "room 是房间，loom 是阴影逼近，首字母 r 和 l 的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "emerge",
+        "scenario": "指隐约显现，但不一定带有压迫感或危险色彩。"
+      },
+      {
+        "word": "impending",
+        "scenario": "形容暴风雨或灾难即将来临的紧张状态。"
+      }
+    ],
+    "memory_hook": "l（路）+ oom（乌云），路上压过来一大团乌云，灾难正在逼近。",
+    "pos": "v. / n."
   }
 ]
