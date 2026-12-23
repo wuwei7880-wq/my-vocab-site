@@ -1,5 +1,1481 @@
 [
   {
+    "id": 1601,
+    "word": "flavor",
+    "phonetic": "/ˈfleɪvər/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "食物在嘴里爆开的风味，或者一件事独特的调调。",
+      "imagery": "咬下一口草莓冰淇淋，那种酸甜冰凉直冲鼻腔的特殊滋味；或者走进老街闻到的烟火气。"
+    },
+    "usages": [
+      {
+        "chunk": "flavor of the month",
+        "sentence": "Vanilla is the classic flavor that never goes out of style.",
+        "translation": "香草味是永不过时的经典口味。",
+        "role": "口味"
+      },
+      {
+        "chunk": "add flavor",
+        "sentence": "A dash of lemon juice can really add flavor to the fish soup.",
+        "translation": "加一点点柠檬汁确实能给鱼汤提鲜增味。",
+        "role": "增加风味"
+      },
+      {
+        "chunk": "local flavor",
+        "sentence": "Walking through the night market gives you a true taste of local flavor.",
+        "translation": "逛夜市能让你真切感受到浓郁的地方风情。",
+        "role": "地方特色"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "favor",
+        "tip": "flavor 比 favor 多了一个字母 l。l 让人联想到 lemon（柠檬），有字母 l 的才是管味道的 flavor。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "taste",
+        "scenario": "侧重舌头尝到的基础酸甜苦辣咸味道。"
+      },
+      {
+        "word": "seasoning",
+        "scenario": "特指用来调味的佐料或调味品。"
+      }
+    ],
+    "memory_hook": "f（饭）l（来）avor：有饭吃就要有好的味道（flavor）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1602,
+    "word": "flour",
+    "phonetic": "/ˈflaʊər/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "白花花的、捏起来手感细腻的面粉。",
+      "imagery": "烘焙坊里，师傅双手在案板上一揉，扬起一阵白色的粉末，空气中都是麦芽的香气。"
+    },
+    "usages": [
+      {
+        "chunk": "wheat flour",
+        "sentence": "Make sure you use whole wheat flour for a healthier bread.",
+        "translation": "为了更健康的面包，请确保你用的是全麦面粉。",
+        "role": "小麦面粉"
+      },
+      {
+        "chunk": "dust with flour",
+        "sentence": "Dust the counter with flour so the dough doesn't stick.",
+        "translation": "在台面上撒上一层薄面粉，这样面团就不会粘住了。",
+        "role": "撒面粉"
+      },
+      {
+        "chunk": "bag of flour",
+        "sentence": "She bought a heavy 10-pound bag of flour from the grocery store.",
+        "translation": "她从杂货店买了一大袋重达10磅的面粉。",
+        "role": "一袋面粉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flower",
+        "tip": "发音完全一样（谐音梗发源地）！flower 是五颜六色的花朵，flour 是白色的面粉，千万别把面包烤成花。"
+      },
+      {
+        "word": "four",
+        "tip": "four 是数字 4，flour 是做包子的面粉。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "powder",
+        "scenario": "泛指所有粉末状物质，不如 flour 专指烘焙面粉。"
+      }
+    ],
+    "memory_hook": "flour 和 flower 读音一模一样！记住：鲜花（flower）开在土里，面粉（flour）长在麦田里。",
+    "pos": "n."
+  },
+  {
+    "id": 1603,
+    "word": "powder",
+    "phonetic": "/ˈpaʊdər/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把固体碾成极细的粉末，或轻轻扑一层干粉。",
+      "imagery": "想象你用石臼把干燥的药材细细地砸成一盘药粉，风一吹就扬起漫天的白烟，或者化妆时往脸上轻柔地拍上一层定妆粉。"
+    },
+    "usages": [
+      {
+        "chunk": "face powder",
+        "sentence": "She applied a light layer of face powder to reduce shine.",
+        "translation": "她轻轻拍了一层脸部粉饼来减少油光。",
+        "role": "日常妆容"
+      },
+      {
+        "chunk": "baking powder",
+        "sentence": "Don't forget to add baking powder to the flour for fluffy cakes.",
+        "translation": "别忘了在面粉里加泡打粉，这样蛋糕才能松软。",
+        "role": "烘焙材料"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "power",
+        "tip": "少了一个字母d，power表示力量、电力，而powder有d就像敲碎的粉末。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "powder",
+        "scenario": "指质地干燥、颗粒极细的粉末状态。"
+      },
+      {
+        "word": "dust",
+        "scenario": "侧重指落在家具表面的灰尘或极细腻的尘埃。"
+      }
+    ],
+    "memory_hook": "联想单词power（力量），当力量大到把石头砸碎，就变成了powder（粉末）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1604,
+    "word": "flow",
+    "phonetic": "/floʊ/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "液体、气流或思绪像水一样顺畅地往前流淌。",
+      "imagery": "就像山间的小溪，清澈的水流顺着卵石弯弯曲曲地欢快流向远方，完全没有阻碍，自然又丝滑。"
+    },
+    "usages": [
+      {
+        "chunk": "flow freely",
+        "sentence": "Tears began to flow freely down her cheeks.",
+        "translation": "泪水止不住地顺着她的脸颊流淌下来。",
+        "role": "情感表达"
+      },
+      {
+        "chunk": "cash flow",
+        "sentence": "The company is currently struggling with cash flow problems.",
+        "translation": "这家公司目前正苦于现金流问题。",
+        "role": "商业财务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flaw",
+        "tip": "字母o和a的区别。flaw是瑕疵、缺点，flow是流动。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "flow",
+        "scenario": "强调液体或资源的持续流动和畅通。"
+      },
+      {
+        "word": "stream",
+        "scenario": "多指大流量的涌出，如人流、数据流或溪流。"
+      }
+    ],
+    "memory_hook": "发音像“浮喽”，水流很顺畅的时候，落叶就在水面上浮喽飘走。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1605,
+    "word": "blow",
+    "phonetic": "/bloʊ/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "用力吹出一口气，或者突如其来的猛烈打击。",
+      "imagery": "画面一：你鼓起腮帮子一口气吹灭生日蛋糕上的所有蜡烛；画面二：狂风把树枝猛烈地吹断，或者生活给你迎头痛击。"
+    },
+    "usages": [
+      {
+        "chunk": "blow out",
+        "sentence": "Make a wish and blow out the candles.",
+        "translation": "许个愿，然后把蜡烛吹灭。",
+        "role": "生活动作"
+      },
+      {
+        "chunk": "a heavy blow",
+        "sentence": "The loss of his job came as a heavy blow.",
+        "translation": "失业对他是沉重的打击。",
+        "role": "抽象比喻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bowl",
+        "tip": "字母顺序完全相反。bowl是碗，blow是吹。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "blow",
+        "scenario": "指用嘴吹气或风吹，也可指重击。"
+      },
+      {
+        "word": "puff",
+        "scenario": "指短促地喷出一小口烟或气，比较轻柔。"
+      }
+    ],
+    "memory_hook": "不（b）老（l）哦（ow），风太大了吹得人老站不稳。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1606,
+    "word": "flood",
+    "phonetic": "/flʌd/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "河水暴涨漫过堤岸，或者人潮、信息像洪水般汹涌泛滥。",
+      "imagery": "夏日暴雨过后，浑浊的河水瞬间漫过马路，把整片农田和街道全部淹没，或者收件箱里突然涌入几百封未读邮件。"
+    },
+    "usages": [
+      {
+        "chunk": "be flooded with",
+        "sentence": "The office was flooded with complaints after the announcement.",
+        "translation": "公告发出后，办公室瞬间收到了雪片般的投诉。",
+        "role": "高频搭配"
+      },
+      {
+        "chunk": "cause a flood",
+        "sentence": "Continuous heavy rain might cause a severe flood.",
+        "translation": "持续的暴雨可能会引发严重的洪水。",
+        "role": "自然灾害"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "blood",
+        "tip": "仅首字母不同。blood是血，flood是水（洪水）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "flood",
+        "scenario": "指大水漫灌或蜂拥而至的压倒性数量。"
+      },
+      {
+        "word": "deluge",
+        "scenario": "更正式，指特大暴雨或铺天盖地的涌入。"
+      }
+    ],
+    "memory_hook": "f（飞）+ lood（谐音“路得”），大水飞快地漫过了路，这就是洪水。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1607,
+    "word": "pour",
+    "phonetic": "/pɔːr/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把壶或杯子倾斜，让液体哗啦啦地倒出来。",
+      "imagery": "深夜加班时，你拿起暖水壶往杯子里倒热水，水流急促地冲击着杯底，冒出滚烫的热气，或者外面正下着倾盆大雨。"
+    },
+    "usages": [
+      {
+        "chunk": "pour a cup of coffee",
+        "sentence": "Let me pour you a fresh cup of coffee.",
+        "translation": "我来为你倒一杯新鲜的咖啡吧。",
+        "role": "日常招待"
+      },
+      {
+        "chunk": "pour with rain",
+        "sentence": "It started to pour just as we stepped outside.",
+        "translation": "我们刚出门外面就下起了倾盆大雨。",
+        "role": "天气描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "poor",
+        "tip": "字母顺序微调。poor是贫穷的，pour是倒水。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pour",
+        "scenario": "强调液体大量且连续地倾倒或倾泻。"
+      },
+      {
+        "word": "tip",
+        "scenario": "指轻轻把容器倾斜倒出一点点内容物。"
+      }
+    ],
+    "memory_hook": "“泼儿”：端着水盆往外“泼儿”，就是把水倒（pour）出去。",
+    "pos": "v."
+  },
+  {
+    "id": 1608,
+    "word": "flat",
+    "phonetic": "/flæt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "表面平得像镜子，或者轮胎没气了、汽水跑气了。",
+      "imagery": "踩在平整无波的柏油马路上，或者看到自行车轮胎瘪得贴在地面上，再或者一罐打开太久、喝起来毫无气泡的百事可乐。"
+    },
+    "usages": [
+      {
+        "chunk": "a flat tire",
+        "sentence": "I was late for work because I got a flat tire.",
+        "translation": "我上班迟到了，因为我的车胎扎破瘪了。",
+        "role": "突发状况"
+      },
+      {
+        "chunk": "flat screen",
+        "sentence": "Most modern televisions have flat screens.",
+        "translation": "现在大多数现代电视都是平板屏幕的。",
+        "role": "科技数码"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fat",
+        "tip": "少了一个l。fat是胖的，flat是扁平的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "flat",
+        "scenario": "指绝对平坦的表面或完全瘪掉的状态。"
+      },
+      {
+        "word": "level",
+        "scenario": "侧重指水平高度一致、没有高低起伏。"
+      }
+    ],
+    "memory_hook": "f（飞）+ lat（谐音“栏他”），把凸起的东西压平，让它跟栏杆一样平整。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1609,
+    "word": "inflation",
+    "phonetic": "/ɪnˈfleɪʃn/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "钱包里的钱越来越不值钱，物价像气球一样呼呼往上涨。",
+      "imagery": "你拿着同样的钱去超市，以前能买满满一大车东西，现在只能买小半篮，感觉钞票在手里像吹气球一样不断膨胀贬值。"
+    },
+    "usages": [
+      {
+        "chunk": "fight inflation",
+        "sentence": "The government is taking measures to fight inflation.",
+        "translation": "政府正在采取措施对抗通货膨胀。",
+        "role": "经济话题"
+      },
+      {
+        "chunk": "rate of inflation",
+        "sentence": "The rate of inflation has risen steadily this year.",
+        "translation": "今年通货膨胀率一直在稳步上升。",
+        "role": "金融数据"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "infection",
+        "tip": "词形相似但意思完全不同。infection是感染，inflation是通胀。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inflation",
+        "scenario": "专指经济学上的通货膨胀、物价上涨。"
+      },
+      {
+        "word": "expansion",
+        "scenario": "泛指一般意义上的体积扩张或规模扩大。"
+      }
+    ],
+    "memory_hook": "in（往里）+ flate（吹气）+ ion（名词后缀），往气球里拼命吹气导致膨胀，引申为通货膨胀。",
+    "pos": "n."
+  },
+  {
+    "id": 1610,
+    "word": "plain",
+    "phonetic": "/pleɪn/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "朴素得毫无修饰，或者视野一眼望不到头的大平原。",
+      "imagery": "画面一：一件没有任何花纹、纯白棉质的普通T恤；画面二：车窗外一马平川、长满青草的内蒙古大草原平原。"
+    },
+    "usages": [
+      {
+        "chunk": "plain text",
+        "sentence": "Please send the document in plain text format.",
+        "translation": "请用纯文本格式发送这份文档。",
+        "role": "电脑办公"
+      },
+      {
+        "chunk": "make it plain",
+        "sentence": "I want to make my position plain to everyone.",
+        "translation": "我想向大家明确表达我的立场。",
+        "role": "表达观点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "plane",
+        "tip": "字母i和e的位置差异。plane是飞机或平面，plain是朴素的或平原。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "plain",
+        "scenario": "强调朴素无华、清晰易懂或一望无际。"
+      },
+      {
+        "word": "simple",
+        "scenario": "侧重结构或逻辑简单，不复杂。"
+      }
+    ],
+    "memory_hook": "p（朴）+ lain（连），连衣服花纹都没有，极其朴素（plain）。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1611,
+    "word": "simple",
+    "phonetic": "/ˈsɪmpl/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "一点也不绕弯子，脑子不用转弯就能轻易搞定。",
+      "imagery": "就像一道小学一年级的加法题（1+1=2），或者一个按钮就能控制的傻瓜式台灯，完全不需要说明书。"
+    },
+    "usages": [
+      {
+        "chunk": "keep it simple",
+        "sentence": "Don't overcomplicate the design; keep it simple.",
+        "translation": "别把设计搞得太复杂，简单点就好。",
+        "role": "职场建议"
+      },
+      {
+        "chunk": "a simple mistake",
+        "sentence": "It was just a simple oversight on my part.",
+        "translation": "这只是我这边一个不小心的简单疏忽。",
+        "role": "日常对话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ample",
+        "tip": "首字母不同。ample是充足的，simple是简单的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "simple",
+        "scenario": "指不费力气、不复杂的日常状态。"
+      },
+      {
+        "word": "easy",
+        "scenario": "更口语化，侧重于事情做起来不痛苦、没难度。"
+      }
+    ],
+    "memory_hook": "谐音“信破搂”：相信这题很简单，一肘子就能把它破搂（搞定）。",
+    "pos": "adj."
+  },
+  {
+    "id": 1612,
+    "word": "simply",
+    "phonetic": "/ˈsɪmpli/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "压根儿就是，或者极其纯粹、简单地去做好一件事。",
+      "imagery": "当别人问你为什么辞职时，你耸耸肩说：“我就是单纯不喜欢这份工作。”毫无掩饰，直白得不能再直白。"
+    },
+    "usages": [
+      {
+        "chunk": "simply put",
+        "sentence": "Simply put, we need to cut our costs immediately.",
+        "translation": "简而言之，我们必须立刻削减成本。",
+        "role": "总结发言"
+      },
+      {
+        "chunk": "simply amazing",
+        "sentence": "The view from the mountain top was simply amazing.",
+        "translation": "山顶的景色简直绝了（好得没话说）。",
+        "role": "强烈赞叹"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "supply",
+        "tip": "词尾与拼写相似度低，但容易在快速书写时眼花写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "simply",
+        "scenario": "用于强调程度（简直是）或方式（简单地）。"
+      },
+      {
+        "word": "just",
+        "scenario": "语气更口语、更轻描淡写，表示“仅仅、只是”。"
+      }
+    ],
+    "memory_hook": "在simple（简单的）后面加上副词后缀-ly，就变成了“简单地/简直就是”。",
+    "pos": "adv."
+  },
+  {
+    "id": 1613,
+    "word": "simplify",
+    "phonetic": "/ˈsɪmplɪfaɪ/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把复杂的、让人头大的东西化繁为简，理出头绪",
+      "imagery": "想象一团乱麻般的电线，你一把剪掉多余的纠缠，只留下最核心的两根，世界瞬间清爽了。"
+    },
+    "usages": [
+      {
+        "chunk": "simplify the process",
+        "sentence": "We need to simplify the process for our customers.",
+        "translation": "我们需要为客户简化这个流程。",
+        "role": "优化流程"
+      },
+      {
+        "chunk": "simplify things",
+        "sentence": "Let's not overthink it; let's simplify things.",
+        "translation": "别想太复杂了，咱们把事情简单化吧。",
+        "role": "简化思维"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sample",
+        "tip": "字母 m 和 p 换了位置。sample 是样品，simplify 是动词简化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "streamline",
+        "scenario": "指通过精简机构或流程来提高效率，偏职场和系统化。"
+      },
+      {
+        "word": "simplify",
+        "scenario": "最日常的词，指把任何复杂的事物变得通俗易懂。"
+      }
+    ],
+    "memory_hook": "simple（简单的）加上动词后缀 fy（使……），合起来就是“使简单化、简化”。",
+    "pos": "v."
+  },
+  {
+    "id": 1614,
+    "word": "freeze",
+    "phonetic": "/friːz/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "温度骤降成冰，或者人被吓得当场定格",
+      "imagery": "冬天往水里吹口气的瞬间水面结冰，或者警察大喊不许动，你整个人瞬间僵在原地不敢呼吸。"
+    },
+    "usages": [
+      {
+        "chunk": "freeze to death",
+        "sentence": "If we stay out here any longer, we'll freeze to death.",
+        "translation": "再在外面待下去，我们就要冻死了。",
+        "role": "极度寒冷"
+      },
+      {
+        "chunk": "price freeze",
+        "sentence": "The government announced a temporary price freeze.",
+        "translation": "政府宣布了临时的物价冻结政策。",
+        "role": "经济冻结"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fee",
+        "tip": "少了 rze，意思是费用。freeze 有 r 卷舌，像冷得发抖。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "freeze",
+        "scenario": "强调结冰或物理、动作上的绝对静止。"
+      },
+      {
+        "word": "paralyze",
+        "scenario": "指因为恐惧或疾病导致身体无法动弹，偏医学或严重状态。"
+      }
+    ],
+    "memory_hook": "发音听起来就像寒风吹过牙齿在打颤（free-ze），记住冰冻和定格的感觉。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1615,
+    "word": "frost",
+    "phonetic": "/frɒst/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "冬日清晨草叶上那一层亮晶晶的白霜",
+      "imagery": "深秋清晨推开窗，看到车窗玻璃和草尖上覆着一层薄薄的白冰晶，踩上去硬邦邦的。"
+    },
+    "usages": [
+      {
+        "chunk": "heavy frost",
+        "sentence": "A heavy frost killed the delicate flowers in the garden.",
+        "translation": "一场大霜冻把花园里娇嫩的花朵冻死了。",
+        "role": "严重霜冻"
+      },
+      {
+        "chunk": "white frost",
+        "sentence": "The grass was covered in white frost this morning.",
+        "translation": "今天早晨草地上覆盖着一层白霜。",
+        "role": "自然景观"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "forest",
+        "tip": "多了一个 e，是森林的意思。frost 是冷冰冰的霜。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "frost",
+        "scenario": "特指空气中的水汽凝结在物体表面的白色冰晶（霜）。"
+      },
+      {
+        "word": "rime",
+        "scenario": "指更厚、更粗糙的雾凇，多用于专业气象描写。"
+      }
+    ],
+    "memory_hook": "freeze（结冰）的名词变体，去掉 e 加上 st，就是结冰后附在表面的霜。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1616,
+    "word": "melt",
+    "phonetic": "/melt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "固体在热度下慢慢化成水的温柔过程",
+      "imagery": "把一块黄油扔进热锅里，它由硬变软、最后塌陷开来，变成一滩金黄的液体。"
+    },
+    "usages": [
+      {
+        "chunk": "melt away",
+        "sentence": "The snow began to melt away as the sun came out.",
+        "translation": "太阳出来后，雪开始慢慢融化消失了。",
+        "role": "消融不见"
+      },
+      {
+        "chunk": "melt in your mouth",
+        "sentence": "This chocolate is so rich; it just melts in your mouth.",
+        "translation": "这巧克力太醇厚了，入口即化。",
+        "role": "入口即化"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "metal",
+        "tip": "字母 t 和 l 颠倒了。metal 是金属，melt 是融化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "melt",
+        "scenario": "最基础的词，指冰雪、糖果等因受热由固态变液态。"
+      },
+      {
+        "word": "dissolve",
+        "scenario": "指固体（如盐、糖）在液体中化开溶解，看不见了。"
+      }
+    ],
+    "memory_hook": "巧克力在嘴里（mouth）没有了 t，就变成了融化（melt）。",
+    "pos": "v."
+  },
+  {
+    "id": 1617,
+    "word": "tame",
+    "phonetic": "/teɪm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把野性难驯的动物或脾气收拾得服服帖帖",
+      "imagery": "一个驯兽师拿着肉块，慢慢抚摸那只原本龇牙咧嘴的野兽，直到它温顺地把头蹭过来。"
+    },
+    "usages": [
+      {
+        "chunk": "tame a wild animal",
+        "sentence": "It takes patience to tame a wild animal.",
+        "translation": "驯服野生动物需要极大的耐心。",
+        "role": "驯服动物"
+      },
+      {
+        "chunk": "pretty tame",
+        "sentence": "Compared to the first movie, the sequel is pretty tame.",
+        "translation": "和第一部电影比起来，续集显得有点平淡无奇。",
+        "role": "温和乏味"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "time",
+        "tip": "中间的元音是 i 不是 a。time 是时间，tame 是温顺。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "domesticate",
+        "scenario": "指长期培育让动物变得家养化（如把狼变成狗），偏生物学。"
+      },
+      {
+        "word": "tame",
+        "scenario": "既可指让野兽温顺，也可形容事物或人变得不那么激烈、温和。"
+      }
+    ],
+    "memory_hook": "太（ta）没（me）野性了，所以被驯服（tame）得很温顺。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 1618,
+    "word": "wrap",
+    "phonetic": "/ræp/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "用纸或布一层层把东西包裹得严严实实",
+      "imagery": "生日那天，你兴奋地用彩纸把礼物盒子紧紧包起来，再系上一根漂亮的缎带。"
+    },
+    "usages": [
+      {
+        "chunk": "wrap a present",
+        "sentence": "I need to wrap a present before the party.",
+        "translation": "我得在派对前把礼物包装好。",
+        "role": "包装礼物"
+      },
+      {
+        "chunk": "wrap up",
+        "sentence": "Let's wrap up this meeting and go home.",
+        "translation": "咱们结束这个会议，回家吧。",
+        "role": "收尾总结"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rap",
+        "tip": "少了一个 w。rap 是说唱音乐，wrap（带w）是包裹。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wrap",
+        "scenario": "指用材料把物体包裹、缠绕起来。"
+      },
+      {
+        "word": "cover",
+        "scenario": "指把东西盖住、遮挡住，不一定是一层层缠绕。"
+      }
+    ],
+    "memory_hook": "W 像两只手，把礼物“往（w）里包裹（rap）”起来。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1619,
+    "word": "towel",
+    "phonetic": "/ˈtaʊəl/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "洗完澡用来擦干水珠的那块厚毛巾",
+      "imagery": "刚从游泳池出来，你浑身湿漉漉地裹上一条蓬松的大毛巾，把身上的水全吸干。"
+    },
+    "usages": [
+      {
+        "chunk": "bath towel",
+        "sentence": "Can you hand me a clean bath towel, please?",
+        "translation": "能递给我一条干净的浴巾吗？",
+        "role": "浴室用品"
+      },
+      {
+        "chunk": "throw in the towel",
+        "sentence": "It's too early to throw in the towel; we can still win.",
+        "translation": "现在认输还太早，我们依然能赢。",
+        "role": "甘拜下风"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "towel",
+        "tip": "注意结尾是 el 而不是 le，毛巾擦身很温和（el）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "towel",
+        "scenario": "专指毛巾、浴巾、擦手巾等吸水织物。"
+      },
+      {
+        "word": "rag",
+        "scenario": "指破布、抹布，通常用来擦脏东西或地板。"
+      }
+    ],
+    "memory_hook": "to + well（好）：为了让你感觉舒服（well），洗澡后得用毛巾（towel）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1620,
+    "word": "import",
+    "phonetic": "/ˈɪmpɔːt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把海外的好东西大老远运进自己国家",
+      "imagery": "海关码头上，巨大的货轮卸下了一箱箱从法国进口的红酒和德国的汽车零件。"
+    },
+    "usages": [
+      {
+        "chunk": "import goods",
+        "sentence": "The country imports most of its oil from overseas.",
+        "translation": "这个国家的大部分石油都从海外进口。",
+        "role": "贸易进口"
+      },
+      {
+        "chunk": "import and export",
+        "sentence": "He works for an import and export company.",
+        "translation": "他在一家进出口公司工作。",
+        "role": "进出口行业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "export",
+        "tip": "ex 是向外（出口），im 是向内（进口）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "import",
+        "scenario": "特指商品、物资从国外输入国内。"
+      },
+      {
+        "word": "bring in",
+        "scenario": "更日常的口语表达，指把人或物弄进来、引入。"
+      }
+    ],
+    "memory_hook": "im（进入）+ port（港口）= 货物从港口进入国内，即进口。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1621,
+    "word": "port",
+    "phonetic": "/pɔːt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "停靠巨轮、吞吐货物的海港大码头",
+      "imagery": "海鸥在蔚蓝的海面上盘旋，岸边一排巨大的起重机正忙碌地把货船上的集装箱吊到卡车上。"
+    },
+    "usages": [
+      {
+        "chunk": "busy port",
+        "sentence": "Shanghai is one of the busiest ports in the world.",
+        "translation": "上海是世界上最繁忙的港口之一。",
+        "role": "繁忙港口"
+      },
+      {
+        "chunk": "safe port",
+        "sentence": "The ship finally reached a safe port before the storm.",
+        "translation": "暴风雨来临前，船只终于驶入了一个安全港口。",
+        "role": "避难港口"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "post",
+        "tip": "s 是邮局信件，r 是港口轮船，字母差一点意思差千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "port",
+        "scenario": "指供船只停泊、上下货物的海港或河港。"
+      },
+      {
+        "word": "harbor",
+        "scenario": "侧重指天然的避风港湾，船只在这里躲避风浪。"
+      }
+    ],
+    "memory_hook": "船（boat）去掉 b 就是 port（港口），船开进港口。",
+    "pos": "n."
+  },
+  {
+    "id": 1622,
+    "word": "export",
+    "phonetic": "/ˈekspɔːt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把自家产的好东西打包卖到国外去赚外汇",
+      "imagery": "工厂里工人把印着“Made in China”的家电装进集装箱，运上大船发往世界各地。"
+    },
+    "usages": [
+      {
+        "chunk": "export products",
+        "sentence": "They export electronic products to over fifty countries.",
+        "translation": "他们向五十多个国家出口电子产品。",
+        "role": "商品出口"
+      },
+      {
+        "chunk": "export market",
+        "sentence": "The company is trying to expand its export market.",
+        "translation": "这家公司正在努力拓展其出口市场。",
+        "role": "海外市场"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "import",
+        "tip": "im 是买进来，ex 是卖出去，千万别搞反了方向。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "export",
+        "scenario": "特指本国产品销往国外市场。"
+      },
+      {
+        "word": "ship out",
+        "scenario": "口语中常说把货物装船运走、发货。"
+      }
+    ],
+    "memory_hook": "ex（向外）+ port（港口）= 把货物运出港口，即出口。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1623,
+    "word": "exportation",
+    "phonetic": "/ˌekspɔːˈteɪʃn/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把国内的好东西打包运往国外卖的大动作。",
+      "imagery": "想象码头上无数个集装箱被巨大的起重机高高吊起，缓缓放入远洋巨轮的船舱里，准备运往大洋彼岸。"
+    },
+    "usages": [
+      {
+        "chunk": "increase the exportation of",
+        "sentence": "The government plans to increase the exportation of local agricultural products.",
+        "translation": "政府计划增加当地农产品的出口量。",
+        "role": "主谓宾搭配"
+      },
+      {
+        "chunk": "restrictions on exportation",
+        "sentence": "There are strict restrictions on the exportation of high-tech equipment.",
+        "translation": "高科技设备的出口受到严格限制。",
+        "role": "名词复合结构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "importation",
+        "tip": "im- 是往里，ex- 是往外，一个是进口一个是出口。"
+      },
+      {
+        "word": "exploration",
+        "tip": "里面是 plore（探索）而不是 port（港口/搬运），不要看错字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "export",
+        "scenario": "动词或更常用的名词形式，日常商业交流中比 exportation 更简练地指代出口。"
+      },
+      {
+        "word": "shipment",
+        "scenario": "侧重指具体的货物装运和运输批次，范围不仅限于跨国出口。"
+      }
+    ],
+    "memory_hook": "ex（出）+ port（港口）+ ation（名词后缀），货物从港口出去了，就是出口。",
+    "pos": "n."
+  },
+  {
+    "id": 1624,
+    "word": "portable",
+    "phonetic": "/ˈpɔːtəbl/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "轻便得可以随身带着到处跑的。",
+      "imagery": "你手里轻松拎着一个可以折叠的小型充电宝，或者揣着一台轻薄的笔记本电脑，随时随地掏出来就能用。"
+    },
+    "usages": [
+      {
+        "chunk": "portable charger",
+        "sentence": "Always remember to pack a portable charger when traveling.",
+        "translation": "旅行时千万别忘带一个充电宝。",
+        "role": "高频日常搭配"
+      },
+      {
+        "chunk": "portable speaker",
+        "sentence": "We brought a portable speaker to the beach party.",
+        "translation": "我们带了一个便携式音箱去海滩派对。",
+        "role": "形容词修饰名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "potable",
+        "tip": "少了一个 r，变成 potable 意思是（水）可以喝的，千万别喝电脑。"
+      },
+      {
+        "word": "portal",
+        "tip": "结尾是 al 而不是 able，意思是入口或门户网站。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "handheld",
+        "scenario": "特指单手就能握持操作的小型电子设备，如手持游戏机。"
+      },
+      {
+        "word": "mobile",
+        "scenario": "强调可以在不同地方移动使用，如移动电话（mobile phone）。"
+      }
+    ],
+    "memory_hook": "port（搬运）+ able（能……的），能被你轻松搬着到处走的，就是便携的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1625,
+    "word": "support",
+    "phonetic": "/səˈpɔːt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "在下面稳稳托住，给你撑腰或提供给养。",
+      "imagery": "就像你累了时背后有一双手稳稳扶住你，或者一根粗壮的顶梁柱死死撑起整栋摇摇欲坠的房子。"
+    },
+    "usages": [
+      {
+        "chunk": "support a family",
+        "sentence": "He works two jobs to support his family.",
+        "translation": "他打两份工来养家糊口。",
+        "role": "经济负担场景"
+      },
+      {
+        "chunk": "emotional support",
+        "sentence": "Thank you for being my emotional support during hard times.",
+        "translation": "谢谢你在我困难时给我精神上的支持。",
+        "role": "心理陪伴场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "passport",
+        "tip": "词尾也有 port，但前面是 pass，组合起来是护照。"
+      },
+      {
+        "word": "transport",
+        "tip": "前面是 trans（跨越），意思是运输。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "back",
+        "scenario": "口语中常用作动词，表示公开支持某人或某观点（I got your back）。"
+      },
+      {
+        "word": "sustain",
+        "scenario": "书面语，强调从物质或能量上长久地维持、支撑下去。"
+      }
+    ],
+    "memory_hook": "sup（在……下方）+ port（搬运/承载），在下面帮你扛着，这就是支持与养家。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1626,
+    "word": "passport",
+    "phonetic": "/ˈpɑːspɔːt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "让你顺利通过国家大门的红本本。",
+      "imagery": "海关柜台前，你自信地把藏着全世界各个国家出入境印章的小本本递给边检人员，盖章放行。"
+    },
+    "usages": [
+      {
+        "chunk": "apply for a passport",
+        "sentence": "You need to apply for a passport several weeks before your flight.",
+        "translation": "你需要在航班起飞前几周申请护照。",
+        "role": "办事流程"
+      },
+      {
+        "chunk": "passport control",
+        "sentence": "There is a long queue at passport control.",
+        "translation": "护照查验处排起了长队。",
+        "role": "机场场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "airport",
+        "tip": "都有 port，但 airport 是飞机停的机场，passport 是人拿的护照。"
+      },
+      {
+        "word": "postpart",
+        "tip": "没有这个常见词，别和 postpartum（产后的）搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "travel document",
+        "scenario": "官方或正式用语，涵盖护照、通行证等所有出入境旅行证件。"
+      },
+      {
+        "word": "ID card",
+        "scenario": "指身份证，通常只能在境内使用或特定国家间通用，范围比护照小。"
+      }
+    ],
+    "memory_hook": "pass（通过）+ port（港口/口岸），能让你顺利通过口岸的证件就是护照。",
+    "pos": "n."
+  },
+  {
+    "id": 1627,
+    "word": "compass",
+    "phonetic": "/ˈkʌmpəs/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "深山迷路时指引方向的小磁针盘。",
+      "imagery": "你手里托着一个圆形小罗盘，看着红色的指针无论你怎么转身都坚定地指向正北，心里顿时有了底。"
+    },
+    "usages": [
+      {
+        "chunk": "moral compass",
+        "sentence": "A good leader must have a strong moral compass.",
+        "translation": "一个优秀的领导者必须具备强烈的道德准则。",
+        "role": "抽象比喻"
+      },
+      {
+        "chunk": "use a compass",
+        "sentence": "Do you know how to use a compass and a map for hiking?",
+        "translation": "你去徒步时知道怎么用指南针和地图吗？",
+        "role": "户外活动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "campus",
+        "tip": "字母 a 和 o 的位置差异，campus 是大学校园，compass 是指南针。"
+      },
+      {
+        "word": "bypass",
+        "tip": "意思是绕过、旁路，形状有点像但前缀是 by。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "guide",
+        "scenario": "可以引申为指导方向的事物或向导，比较抽象或指人。"
+      },
+      {
+        "word": "navigator",
+        "scenario": "通常指导航仪或领航员，现代多指电子导航设备。"
+      }
+    ],
+    "memory_hook": "com（共同）+ pass（走/步），大家一起走时用来校准方向的盘子，即指南针。",
+    "pos": "n."
+  },
+  {
+    "id": 1628,
+    "word": "passenger",
+    "phonetic": "/ˈpæsɪndʒə(r)/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "坐在车里或船里只管付钱、看着风景的普通赶路人。",
+      "imagery": "你舒舒服服地靠在高铁窗边的座位上，看着窗外的田野飞速倒退，自己完全不用操心怎么开动这列车。"
+    },
+    "usages": [
+      {
+        "chunk": "passenger train",
+        "sentence": "This railway line is used for both freight and passenger trains.",
+        "translation": "这条铁路线既跑货运列车也跑客运列车。",
+        "role": "交通工具分类"
+      },
+      {
+        "chunk": "car seat passenger",
+        "sentence": "He prefers being a passenger rather than driving in heavy traffic.",
+        "translation": "在拥堵路段，他宁愿当个乘客也不想自己开车。",
+        "role": "日常口语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "messenger",
+        "tip": "词尾很像，但它是 message（信息）变来的，意思是信使。"
+      },
+      {
+        "word": "manager",
+        "tip": "管理人员，别把车上的乘客（passenger）看成了公司经理。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "traveller",
+        "scenario": "更强调正在长途旅行的人，不一定局限于坐在车里。"
+      },
+      {
+        "word": "commuter",
+        "scenario": "特指每天两点一线上下班的通勤族。"
+      }
+    ],
+    "memory_hook": "pass（通过/走）+ senger（人），在路上走或坐车通过的人，就是乘客。",
+    "pos": "n."
+  },
+  {
+    "id": 1629,
+    "word": "passage",
+    "phonetic": "/ˈpæsɪdʒ/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "连接两个地方的狭窄走廊，或文章中的某一段落。",
+      "imagery": "你走在老式古堡昏暗的石头过道里，两侧是斑驳的墙壁；或者在英语试卷里划出一小段阅读文字。"
+    },
+    "usages": [
+      {
+        "chunk": "read the following passage",
+        "sentence": "Read the following passage and answer the questions below.",
+        "translation": "请阅读以下短文并回答后面的问题。",
+        "role": "考试指令"
+      },
+      {
+        "chunk": "secret passage",
+        "sentence": "The old house was rumored to have a secret passage behind the bookcase.",
+        "translation": "传闻这栋老房子的书柜后面有一条秘密通道。",
+        "role": "小说影视场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "message",
+        "tip": "前面多了一个 m，意思是短信或留言，别混淆。"
+      },
+      {
+        "word": "package",
+        "tip": "意思是包裹，拼写只差前两个字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "corridor",
+        "scenario": "特指建筑物内部连接各个房间的长走廊。"
+      },
+      {
+        "word": "excerpt",
+        "scenario": "指从文章或书中节选出来的一段话，比 passage 专指性更强。"
+      }
+    ],
+    "memory_hook": "pass（通过）+ age（名词后缀），供人走过去的空间或一段文字，就是过道或段落。",
+    "pos": "n."
+  },
+  {
+    "id": 1630,
+    "word": "comb",
+    "phonetic": "/kəʊm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "密密麻麻的小齿梳子，把乱蓬蓬的头发理顺。",
+      "imagery": "你拿起一把塑料细齿梳，从头顶轻轻往下梳理刚睡醒时杂乱如草窝的头发，瞬间变得整整齐齐。"
+    },
+    "usages": [
+      {
+        "chunk": "comb one's hair",
+        "sentence": "She stopped in front of the mirror to comb her hair.",
+        "translation": "她在镜子前停下来梳了梳头发。",
+        "role": "日常动作"
+      },
+      {
+        "chunk": "comb through",
+        "sentence": "Detectives will comb through all the evidence for clues.",
+        "translation": "侦探们将仔细搜寻所有证据以寻找线索。",
+        "role": "比喻用法（仔细搜查）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "come",
+        "tip": "少了一个 b，come 是来，comb 结尾有 b（不发音）是指梳子。"
+      },
+      {
+        "word": "bomb",
+        "tip": "同样是 omb 结尾，b 都不发音，一个是炸弹一个是梳子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "brush",
+        "scenario": "通常指刷子或大面积的毛刷、发刷，比 comb 的齿更密或刷面更大。"
+      },
+      {
+        "word": "search",
+        "scenario": "动词，对应 comb through 的含义，指彻底搜查。"
+      }
+    ],
+    "memory_hook": "记住词尾那个不发音的 b。拿梳子（comb）梳头，别和动词来的 come 搞混。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1631,
+    "word": "transport",
+    "phonetic": "/ˈtrænspɔːt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把货物或人从一个地方跨省过市运到另一个地方。",
+      "imagery": "巨大的货运卡车在高速公路上飞驰，车斗里满载着从工厂运往全国各地的电子产品。"
+    },
+    "usages": [
+      {
+        "chunk": "public transport",
+        "sentence": "It is cheaper and greener to use public transport in the city.",
+        "translation": "在市内乘坐公共交通工具更便宜也更环保。",
+        "role": "出行环保场景"
+      },
+      {
+        "chunk": "transport goods",
+        "sentence": "Trains are efficiently used to transport goods across the country.",
+        "translation": "火车被高效地用于在全国范围内运输货物。",
+        "role": "物流商业场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transplant",
+        "tip": "plant 是种植，transplant 是移植（如器官移植），别看错后半截。"
+      },
+      {
+        "word": "support",
+        "tip": "只有前缀不同，sup 是在下面托着，trans 是跨越。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transit",
+        "scenario": "常作为名词或动词短语（in transit），强调货物或旅客在途中的转运过程。"
+      },
+      {
+        "word": "convey",
+        "scenario": "书面语，既可指运送物品，也可指传达思想和情感。"
+      }
+    ],
+    "memory_hook": "trans（跨越）+ port（港口/搬运），跨越远距离去搬运，就是交通运输。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1632,
+    "word": "transportation",
+    "phonetic": "/ˌtrænspɔːˈteɪʃn/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "整个国家或城市的庞大交通运输系统和行业。",
+      "imagery": "俯瞰大都市夜空，纵横交错的高架桥上车灯闪烁，地铁、飞机和货轮织成一张巨大的物流人流网。"
+    },
+    "usages": [
+      {
+        "chunk": "means of transportation",
+        "sentence": "Bicycles are a cheap and healthy means of transportation.",
+        "translation": "自行车是一种廉价且健康的交通工具。",
+        "role": "科普议论文"
+      },
+      {
+        "chunk": "transportation system",
+        "sentence": "The city is investing heavily in its public transportation system.",
+        "translation": "这座城市正在大力投资其公共交通系统。",
+        "role": "城市建设"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transport",
+        "tip": "transport 是动词/短名词，transportation 是更宏大的名词体系。"
+      },
+      {
+        "word": "transformation",
+        "tip": "中间是 form（形状），意思是变形或彻底改造，别跟交通搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "traffic",
+        "scenario": "日常生活中更常用来指代马路上的车流和交通状况（堵车）。"
+      },
+      {
+        "word": "logistics",
+        "scenario": "侧重商业和供应链领域的物流管理与统筹规划。"
+      }
+    ],
+    "memory_hook": "在 transport（运输）后面加上ation，名词后缀一加，直接变成宏大的交通运输系统。",
+    "pos": "n."
+  },
+  {
+    "id": 1633,
+    "word": "translate",
+    "phonetic": "/trænzˈleɪt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把一种语言变成另一种语言，跨越沟通的鸿沟。",
+      "imagery": "想象你在联合国大会上，耳朵戴着耳机，嘴里飞快地把外宾的英语变成流利的中文，像搭起了一座无形的语言桥梁。"
+    },
+    "usages": [
+      {
+        "chunk": "translate into",
+        "sentence": "Can you translate this document into English?",
+        "translation": "你能把这份文件翻译成英文吗？",
+        "role": "转换结果"
+      },
+      {
+        "chunk": "translate theory into practice",
+        "sentence": "We need to translate theory into practice.",
+        "translation": "我们需要把理论转化为实践。",
+        "role": "抽象应用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transplant",
+        "tip": "plant是种植，transplant是移植；translate词尾是late，像是在语言上“迟到”转换。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "interpret",
+        "scenario": "强调口语上的同声传译，更侧重临场和口头表达。"
+      },
+      {
+        "word": "convert",
+        "scenario": "指性质、格式或货币单位的彻底转换，不限于语言。"
+      }
+    ],
+    "memory_hook": "trans（穿过）+ late（带到另一边），把意思穿过去带到另一门语言里。",
+    "pos": "v."
+  },
+  {
+    "id": 1634,
+    "word": "translation",
+    "phonetic": "/trænzˈleɪʃn/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "翻译动作的成果或语言转换后的文本。",
+      "imagery": "桌上摆着厚厚的一沓合同，旁边是一行行修改好的译文，这就是翻译工作最终落在纸面上的结晶。"
+    },
+    "usages": [
+      {
+        "chunk": "a faithful translation",
+        "sentence": "This poem is a very faithful translation of the original.",
+        "translation": "这首诗是对原作非常忠实的翻译。",
+        "role": "质量评价"
+      },
+      {
+        "chunk": "translation errors",
+        "sentence": "We should check the report for translation errors.",
+        "translation": "我们应该检查一下报告中的翻译错误。",
+        "role": "常见错误"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transition",
+        "tip": "sition像sit（坐下来过渡），lation像late（翻译出来的文字成果）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "version",
+        "scenario": "指某个文本的具体译本或版本。"
+      }
+    ],
+    "memory_hook": "translate去e加ion变成名词，专指“翻译出来的成品文本”。",
+    "pos": "n."
+  },
+  {
     "id": 1635,
     "word": "transit",
     "phonetic": "/ˈtrænzɪt/",
@@ -58,5 +1534,639 @@
     ],
     "memory_hook": "trans（穿过）+ it（走）= 穿行而过；包裹在路上是 in transit，人生阶段转型才用 transition。",
     "pos": "n. / v."
+  },
+  {
+    "id": 1636,
+    "word": "transplant",
+    "phonetic": "/trænzˈplɑːnt/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把生命或植物连根拔起，移到另一个地方种下。",
+      "imagery": "园丁小心翼翼地把一株幼苗从花盆里挖出来，种进肥沃的土壤里；或者医生在手术台上进行器官移植。"
+    },
+    "usages": [
+      {
+        "chunk": "heart transplant",
+        "sentence": "He successfully underwent a heart transplant surgery.",
+        "translation": "他成功地接受了心脏移植手术。",
+        "role": "医学应用"
+      },
+      {
+        "chunk": "transplant flowers",
+        "sentence": "It is time to transplant these young flowers into the garden.",
+        "translation": "是时候把这些幼花移栽到花园里了。",
+        "role": "园艺操作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transport",
+        "tip": "port是搬运货物，planti是种植，不要把移植和交通运输搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transfer",
+        "scenario": "transfer更宽泛，指人和物的转移，不一定涉及生命。"
+      }
+    ],
+    "memory_hook": "trans（跨越）+ plant（种植），把一棵植物挪到新地方去种。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1637,
+    "word": "transfer",
+    "phonetic": "/trænsˈfɜːr/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "挪窝，把人、钱、物或数据从一个地方转手到另一个地方。",
+      "imagery": "你在手机银行上点一下“转账”，钱瞬间从你的账户跳到了朋友的账户；或者坐地铁时换乘另一条线。"
+    },
+    "usages": [
+      {
+        "chunk": "transfer money",
+        "sentence": "I need to transfer some money to my savings account.",
+        "translation": "我需要把一些钱转到我的储蓄账户里。",
+        "role": "金融转账"
+      },
+      {
+        "chunk": "transfer to another department",
+        "sentence": "She plans to transfer to another department next month.",
+        "translation": "她计划下个月调到另一个部门。",
+        "role": "工作调动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transform",
+        "tip": "form是改变外形，fer是运送移动，注意后缀的不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shift",
+        "scenario": "多指位置、方向或重心的轻微移动或班次轮换。"
+      },
+      {
+        "word": "move",
+        "scenario": "最口语、最通用的移动。"
+      }
+    ],
+    "memory_hook": "trans（过去）+ fer（带来），把东西从这头搬运（fer）到那头。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1638,
+    "word": "transform",
+    "phonetic": "/trænsˈfɔːrm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "彻底改头换面，变成完全不同的新模样。",
+      "imagery": "汽车咔咔变形变成了电影里的巨型金刚，或者丑小鸭经过努力终于蜕变成了美丽的天鹅。"
+    },
+    "usages": [
+      {
+        "chunk": "transform someone's life",
+        "sentence": "This new technology will transform our daily lives.",
+        "translation": "这项新技术将彻底改变我们的日常生活。",
+        "role": "巨大改变"
+      },
+      {
+        "chunk": "transform into",
+        "sentence": "The caterpillar will eventually transform into a butterfly.",
+        "translation": "毛毛虫最终会蜕变成蝴蝶。",
+        "role": "形态蜕变"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transfer",
+        "tip": "form是形状，transform是改变形状；fer是移动，transfer是转移位置。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "change",
+        "scenario": "最基础的改变，程度可大可小。"
+      },
+      {
+        "word": "convert",
+        "scenario": "侧重于信仰、用途或功能的改变。"
+      }
+    ],
+    "memory_hook": "trans（跨越）+ form（形状），跨越旧形状，变成全新形态。",
+    "pos": "v."
+  },
+  {
+    "id": 1639,
+    "word": "transformer",
+    "phonetic": "/trænsˈfɔːrmər/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "能变身的东西，常指变形金刚或工业变压器。",
+      "imagery": "男孩子们童年梦寐以求的玩具汽车，一掰就能站立起来变成威风凛凛的机器人。"
+    },
+    "usages": [
+      {
+        "chunk": "Transformers",
+        "sentence": "My younger brother is a big fan of the movie Transformers.",
+        "translation": "我弟弟是电影《变形金刚》的超级粉丝。",
+        "role": "流行文化"
+      },
+      {
+        "chunk": "power transformer",
+        "sentence": "The neighborhood lost power because a transformer blew up.",
+        "translation": "由于一个变压器爆炸，附近区域停电了。",
+        "role": "电力设备"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transporter",
+        "tip": "transport是运输，transporter是运输工具；transformer带有form，是变形金刚。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "changer",
+        "scenario": "较为少用的通用变动者，不如transformer具象。"
+      }
+    ],
+    "memory_hook": "transform（变形）+ er（者），能变形的机器或大片里的变形金刚。",
+    "pos": "n."
+  },
+  {
+    "id": 1640,
+    "word": "transformation",
+    "phonetic": "/ˌtrænsfərˈmeɪʃn/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "脱胎换骨式的彻底改变或大转型。",
+      "imagery": "一个长期宅家不运动的人，经过一年魔鬼训练变成肌肉猛男，这种肉眼可见的剧烈改变就是transformation。"
+    },
+    "usages": [
+      {
+        "chunk": "digital transformation",
+        "sentence": "Many traditional companies are undergoing digital transformation.",
+        "translation": "许多传统企业正在经历数字化转型。",
+        "role": "商业巨变"
+      },
+      {
+        "chunk": "a dramatic transformation",
+        "sentence": "The old factory went through a dramatic transformation into an art gallery.",
+        "translation": "这座老旧工厂经历了一场戏剧性的改造，变成了一家美术馆。",
+        "role": "外观翻新"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "translation",
+        "tip": "注意中间是form（形状的变化）还是late（语言的翻译）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "metamorphosis",
+        "scenario": "多指生物学上的惊人蜕变，如昆虫变态。"
+      }
+    ],
+    "memory_hook": "transform变名词，记住核心是“形态的彻底大升级”。",
+    "pos": "n."
+  },
+  {
+    "id": 1641,
+    "word": "form",
+    "phonetic": "/fɔːrm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "形状、表格，或者万物成型的基础。",
+      "imagery": "陶艺师把手里松软的泥巴捏成一个漂亮的瓶子形状；或者手里拿着一张填满了个人信息的表格纸。"
+    },
+    "usages": [
+      {
+        "chunk": "fill out a form",
+        "sentence": "Please fill out this application form and sign your name.",
+        "translation": "请填写这张申请表并签名。",
+        "role": "表格填写"
+      },
+      {
+        "chunk": "in good form",
+        "sentence": "The soccer player is in great form this season.",
+        "translation": "这位足球运动员这个赛季状态正佳。",
+        "role": "竞技状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "from",
+        "tip": "高频拼写颠倒词！form是形状，from是来自，切记o和r的位置。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shape",
+        "scenario": "侧重具体的物理轮廓和外形。"
+      },
+      {
+        "word": "document",
+        "scenario": "作为名词时，侧重正式的文件，而form特指需要填空的表格。"
+      }
+    ],
+    "memory_hook": "最基础的零件词：有模（form）有样，还能用来填表。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1642,
+    "word": "formal",
+    "phonetic": "/ˈfɔːrml/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "穿西装打领带的，一板一眼、正式而规矩的。",
+      "imagery": "国宴大厅里，男士们穿着笔挺的黑色燕尾服，女士们穿着优雅的晚礼服，举止十分拘谨得体。"
+    },
+    "usages": [
+      {
+        "chunk": "formal wear",
+        "sentence": "Guests are required to wear formal clothing at the wedding.",
+        "translation": "来宾被要求在婚礼上穿正装。",
+        "role": "着装要求"
+      },
+      {
+        "chunk": "formal apology",
+        "sentence": "The company issued a formal apology for the mistake.",
+        "translation": "公司就这个错误发表了正式道歉。",
+        "role": "官方声明"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "former",
+        "tip": "former是前者的意思，少了一个字母l，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "official",
+        "scenario": "侧重带有官方背景、权威机构发布的属性。"
+      },
+      {
+        "word": "ceremonial",
+        "scenario": "侧重带有仪式感、隆重的场合。"
+      }
+    ],
+    "memory_hook": "form（形式/规矩）+ al（形容词后缀），按规矩办事，就是正规的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1643,
+    "word": "casual",
+    "phonetic": "/ˈkæʒuəl/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "随性、舒服、不拘小节的日常状态。",
+      "imagery": "周末窝在家里大沙发上，穿着宽松的T恤和卫衣，抱着一桶爆米花随意刷剧的放松样子。"
+    },
+    "usages": [
+      {
+        "chunk": "casual clothes",
+        "sentence": "You don't need a suit; just wear casual clothes.",
+        "translation": "你不需要穿西装，穿便服就行。",
+        "role": "日常着装"
+      },
+      {
+        "chunk": "casual conversation",
+        "sentence": "We just had a casual chat over coffee.",
+        "translation": "我们只是边喝咖啡边随性地聊了聊天。",
+        "role": "轻松交流"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "causal",
+        "tip": "caus（原因）+ al，和casual（随意）拼写只差一个字母s，但意思是因果的！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "informal",
+        "scenario": "非正式的，没有那么多繁文缛节的。"
+      },
+      {
+        "word": "relaxed",
+        "scenario": "强调精神状态上的轻松、无压力。"
+      }
+    ],
+    "memory_hook": "发音像“咖树儿”，想象在咖啡树下懒洋洋地喝咖啡，非常随意休闲。",
+    "pos": "adj."
+  },
+  {
+    "id": 1644,
+    "word": "platform",
+    "phonetic": "/ˈplætfɔːrm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "站着给人看的台子，既是物理站台也是发声舞台",
+      "imagery": "想象火车站高高隆起的水泥站台，列车靠站时人们在上面上下；或者演说家踩上去准备发表宏论的讲台。它的本质就是让你站得更高、被更多人看到的基座。"
+    },
+    "usages": [
+      {
+        "chunk": "launch a platform",
+        "sentence": "The company plans to launch a new digital platform next month.",
+        "translation": "该公司计划下个月推出一个新的数字平台。",
+        "role": "产品发布"
+      },
+      {
+        "chunk": "train platform",
+        "sentence": "Please stand behind the yellow line on the platform.",
+        "translation": "请站在站台的黄线后面。",
+        "role": "交通出行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "plantform",
+        "tip": "常见错误拼写，中间多了一个植物的 plant，记住是 plat（平地）加上 form（形状）。"
+      },
+      {
+        "word": "platfrom",
+        "tip": "字母顺序错误，f和o经常写反，认准 form 是名词“表格/形式”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stage",
+        "scenario": "更侧重于表演、演讲的实体舞台或活动空间。"
+      },
+      {
+        "word": "base",
+        "scenario": "侧重于底层的支撑和基础设施，不如 platform 显得高调或结构化。"
+      }
+    ],
+    "memory_hook": "plat（平的）+ form（形状/架子）= 平的架子 = 让你站上去的台子、平台。",
+    "pos": "n."
+  },
+  {
+    "id": 1645,
+    "word": "reform",
+    "phonetic": "/rɪˈfɔːrm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "打破旧规重塑新样，把变坏或过时的东西彻底整改",
+      "imagery": "一个破破烂烂、摇摇欲坠的旧房子，房主决定推倒重来，重新修整框架。这就是改革，把不对劲的地方掰回正道，让它焕然一新。"
+    },
+    "usages": [
+      {
+        "chunk": "economic reform",
+        "sentence": "The government is pushing forward with deep economic reform.",
+        "translation": "政府正在推进深度的经济改革。",
+        "role": "国家政策"
+      },
+      {
+        "chunk": "reform a system",
+        "sentence": "It is urgent to reform the healthcare system.",
+        "translation": "当务之急是改革医疗保健体系。",
+        "role": "系统整改"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "perform",
+        "tip": "前缀不同，per 是“彻底去演”，re 是“重新去整”。"
+      },
+      {
+        "word": "inform",
+        "tip": "in 是“装进脑子”，re 是“重塑纠错”，不要混淆词义。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overhaul",
+        "scenario": "多指对机械或系统进行彻底的检修和重组，力度极大。"
+      },
+      {
+        "word": "modify",
+        "scenario": "只是局部的、小范围的修改，没有 reform 那么彻底和宏大。"
+      }
+    ],
+    "memory_hook": "re（重新）+ form（成形）= 重新塑形 = 彻底改革、改过自新。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1646,
+    "word": "perform",
+    "phonetic": "/pərˈfɔːrm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "把脑子里的东西拿出来演或者做，交出一份表现",
+      "imagery": "演员站在聚光灯下把整台戏完美呈现出来；或者汽车在高速路上测试自己的加速性能。核心就是“把能力或任务完完整整地展现/执行出来”。"
+    },
+    "usages": [
+      {
+        "chunk": "perform well",
+        "sentence": "Our investment portfolio performed exceptionally well this year.",
+        "translation": "我们的投资组合今年表现极其出色。",
+        "role": "表现评价"
+      },
+      {
+        "chunk": "perform surgery",
+        "sentence": "The specialist is going to perform a complex surgery.",
+        "translation": "这位专家将要实施一场复杂的手术。",
+        "role": "专业动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reform",
+        "tip": "别把前缀 per（贯穿/彻底）写成 re（重新），一个是展现一个是改革。"
+      },
+      {
+        "word": "preform",
+        "tip": "pre 是提前，perform 的 per 是贯穿，字母顺序极易看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "execute",
+        "scenario": "偏向冷冰冰地执行命令或完成任务，不如 perform 那么生动。"
+      },
+      {
+        "word": "act",
+        "scenario": "专指演戏或行为举止，没有 perform 涵盖的“做任务、出业绩”那么广。"
+      }
+    ],
+    "memory_hook": "per（从头到尾）+ form（把形状做出来）= 把全套动作做完 = 表演、执行、表现。",
+    "pos": "v."
+  },
+  {
+    "id": 1647,
+    "word": "performance",
+    "phonetic": "/pərˈfɔːrməns/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "台上那场精彩的演出，或工作交出的亮眼成绩单",
+      "imagery": "周杰伦在演唱会上弹琴高歌的全过程；或者是你年底拿到的那份写满KPI达标情况的绩效考核表。"
+    },
+    "usages": [
+      {
+        "chunk": "give a performance",
+        "sentence": "The children gave a wonderful performance at the school festival.",
+        "translation": "孩子们在学校艺术节上奉献了一场精彩的演出。",
+        "role": "文艺演出"
+      },
+      {
+        "chunk": "job performance",
+        "sentence": "Her job performance has been outstanding over the past year.",
+        "translation": "过去一年里，她的工作表现一直非常出色。",
+        "role": "职场考核"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "permanence",
+        "tip": "形近词，但 permanence 来自 permanent（永久的），指的是长久性，别和表演混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "show",
+        "scenario": "更口语化，指一般的展览、秀或演出。"
+      },
+      {
+        "word": "achievement",
+        "scenario": "侧重于取得的伟大成就，performance 更强调整体表现和发挥。"
+      }
+    ],
+    "memory_hook": "perform（动词：表现/表演）+ ance（名词后缀）= 演出、表现、性能。",
+    "pos": "n."
+  },
+  {
+    "id": 1648,
+    "word": "inform",
+    "phonetic": "/ɪnˈfɔːrm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "给对方的大脑输入干货，把最新消息通报一声",
+      "imagery": "拍拍同事的肩膀说：“嘿，跟你说个内部消息……”这就是 inform，把信息精准地塞进别人的知识库里，让人知情。"
+    },
+    "usages": [
+      {
+        "chunk": "inform somebody of",
+        "sentence": "Please inform us of any changes to your schedule.",
+        "translation": "您的日程若有任何变动，请及时告知我们。",
+        "role": "正式通知"
+      },
+      {
+        "chunk": "keep someone informed",
+        "sentence": "We will keep you informed as the investigation proceeds.",
+        "translation": "随着调查的深入，我们会随时向您通报最新情况。",
+        "role": "保持联络"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reform",
+        "tip": "in 是“入”，re 是“回”，一个是灌输信息，一个是重新整顿。"
+      },
+      {
+        "word": "uniform",
+        "tip": "虽然都有 form，但 uniform 是“统一服装/标准的”，不要误认。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "notify",
+        "scenario": "多用于官方、书面或正式的通知布告。"
+      },
+      {
+        "word": "tell",
+        "scenario": "最口语、最万能的“告诉”，inform 显得更为正式和郑重。"
+      }
+    ],
+    "memory_hook": "in（进入）+ form（形成概念）= 把信息输入脑子 = 通知、告知。",
+    "pos": "v."
+  },
+  {
+    "id": 1649,
+    "word": "conform",
+    "phonetic": "/kənˈfɔːrm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "削足适履去合群，变成和大家一模一样的形状",
+      "imagery": "大家都在穿西装，你虽然喜欢拖鞋，但为了合群也只能乖乖换上皮鞋。这就是 conform，收起个性，去迎合集体的模具。"
+    },
+    "usages": [
+      {
+        "chunk": "conform to rules",
+        "sentence": "All products must conform to international safety standards.",
+        "translation": "所有产品都必须符合国际安全标准。",
+        "role": "合规标准"
+      },
+      {
+        "chunk": "pressure to conform",
+        "sentence": "Teenagers often feel a strong pressure to conform to their peers.",
+        "translation": "青少年常常感受到要与同龄人保持一致的巨大压力。",
+        "role": "群体压力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "confirm",
+        "tip": "长得极像！confirm 是 con + firm（坚定），意思是“确认”；conform 是 con + form（形状），意思是“遵守/顺从”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "comply",
+        "scenario": "多指遵守规章制度、法律法规。"
+      },
+      {
+        "word": "fit in",
+        "scenario": "口语常用短语，指融入集体、和大家打成一片。"
+      }
+    ],
+    "memory_hook": "con（共同）+ form（形状）= 捏成共同的形状 = 顺从、合群、符合。",
+    "pos": "v."
+  },
+  {
+    "id": 1650,
+    "word": "uniform",
+    "phonetic": "/ˈjuːnɪfɔːrm/",
+    "unit": 33,
+    "core_vibe": {
+      "summary": "大家穿得一模一样，或者整齐划一毫无二致",
+      "imagery": "一眼望去，操场上几千名学生穿着一模一样的蓝白校服；或者一排整整齐齐、大小完全相同的砖块。这就是 uniform，单调但极其统一。"
+    },
+    "usages": [
+      {
+        "chunk": "wear a uniform",
+        "sentence": "Police officers are required to wear a uniform on duty.",
+        "translation": "警察在执勤时必须穿制服。",
+        "role": "日常着装"
+      },
+      {
+        "chunk": "uniform distribution",
+        "sentence": "The rainfall was relatively uniform across the region.",
+        "translation": "该地区的降雨量相对均匀。",
+        "role": "状态描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unify",
+        "tip": "unify 是动词“统一”，uniform 则是名词“制服”或形容词“千篇一律的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "consistent",
+        "scenario": "多指表现、标准或品质始终如一、前后一致。"
+      },
+      {
+        "word": "alike",
+        "scenario": "单纯指外表相似，不如 uniform 那种成建制的、标准的统一。"
+      }
+    ],
+    "memory_hook": "uni（单一、一个）+ form（形状）= 只有一个形状 = 制服、千篇一律、均匀的。",
+    "pos": "n. / adj."
   }
 ]

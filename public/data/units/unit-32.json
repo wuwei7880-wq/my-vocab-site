@@ -974,5 +974,1315 @@
     ],
     "memory_hook": "c（看）+ hat（帽子），看着帽子闲聊，这就是 chat（唠嗑）。",
     "pos": "v. / n."
+  },
+  {
+    "id": 1573,
+    "word": "claim",
+    "phonetic": "/kleɪm/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "理直气壮地伸手要属于自己的东西或单方面大声宣布。",
+      "imagery": "就像在人满为患的行李转盘前，你一眼认出自己的箱子，一把按住并理直气壮地说：这是我的！"
+    },
+    "usages": [
+      {
+        "chunk": "claim responsibility",
+        "sentence": "The group decided to claim responsibility for the attack.",
+        "translation": "该组织决定对这起袭击事件负责。",
+        "role": "主动作出声明"
+      },
+      {
+        "chunk": "claim a prize",
+        "sentence": "You have thirty days to claim your lottery prize.",
+        "translation": "你有三十天的时间来领取你的彩票奖品。",
+        "role": "主张领取权利"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "climb",
+        "tip": "多了字母b，读音不发音，是爬山而不是宣称。"
+      },
+      {
+        "word": "clean",
+        "tip": "结尾是n不是m，意思是打扫干净而不是索要。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "claim",
+        "scenario": "强调理直气壮地索要或单方面认定事实。"
+      },
+      {
+        "word": "demand",
+        "scenario": "语气更强硬，带有不给不行、强行索取的命令意味。"
+      },
+      {
+        "word": "assert",
+        "scenario": "多用于书面或正式场合，强调坚定地维护某种观点。"
+      }
+    ],
+    "memory_hook": "买（buy）东西要花钱，克莱姆（claim）理直气壮把属于自己的东西拿过来。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1574,
+    "word": "exclaim",
+    "phonetic": "/ɪkˈskleɪm/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "情绪激动到极点，忍不住脱口而出、大声惊呼。",
+      "imagery": "就像你猛然拉开窗帘，看到外面居然下起了百年一遇的流星雨，情不自禁地双手抱头大叫：天呐！"
+    },
+    "usages": [
+      {
+        "chunk": "exclaim in surprise",
+        "sentence": "She could not help but exclaim in surprise at the view.",
+        "translation": "看到这景色，她忍不住惊呼出声。",
+        "role": "情绪爆发反应"
+      },
+      {
+        "chunk": "exclaim excitedly",
+        "sentence": "We won! they exclaimed excitedly.",
+        "translation": "我们赢了！他们兴奋地大叫起来。",
+        "role": "直接引语呐喊"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "explain",
+        "tip": "字母l后面是ain而不是claim，意思是解释而不是大喊。"
+      },
+      {
+        "word": "explore",
+        "tip": "拼写和词义都完全不同，不要和惊叹混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exclaim",
+        "scenario": "因为太激动或惊讶而脱口而出的短促呼喊。"
+      },
+      {
+        "word": "shout",
+        "scenario": "单纯为了让远处的听见而大声喊叫，不一定是因为情绪激动。"
+      },
+      {
+        "word": "crying out",
+        "scenario": "痛苦或悲伤时的号叫。"
+      }
+    ],
+    "memory_hook": "ex（往外）+ claim（大喊），把肚子里的情绪猛地往外大声吼出来，就是惊叹。",
+    "pos": "v."
+  },
+  {
+    "id": 1575,
+    "word": "proclaim",
+    "phonetic": "/prəˈkleɪm/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "官方或高高在上者庄严地向全世界大声宣告好消息。",
+      "imagery": "古代皇宫里，太监手持圣旨站在金銮殿前，用拉长的嗓音向全天下昭告：奉天承运，皇帝诏曰！"
+    },
+    "usages": [
+      {
+        "chunk": "proclaim victory",
+        "sentence": "The general gathered his troops to proclaim victory.",
+        "translation": "将军召集军队庄严宣告胜利。",
+        "role": "重大官方喜讯"
+      },
+      {
+        "chunk": "proclaim independence",
+        "sentence": "The nation voted to proclaim its independence.",
+        "translation": "该国投票决定宣告独立。",
+        "role": "国家层面声明"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "procure",
+        "tip": "词尾是cure而不是claim，意思是设法取得。"
+      },
+      {
+        "word": "proclaim",
+        "tip": "前缀pro表示向前公开，一定要注意不要写成前缀per。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "proclaim",
+        "scenario": "强调官方、公开、庄严地向大众宣告重大事件。"
+      },
+      {
+        "word": "declare",
+        "scenario": "通常用于政府或法律层面正式表态，范围很广。"
+      },
+      {
+        "word": "announce",
+        "scenario": "偏向日常或商业通告，通知大家一个新消息。"
+      }
+    ],
+    "memory_hook": "pro（向前、公开）+ claim（大声说），向前公开大声说，即庄严宣告。",
+    "pos": "v."
+  },
+  {
+    "id": 1576,
+    "word": "acclaim",
+    "phonetic": "/əˈkleɪm/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "全场观众起立鼓掌，给与狂热的高度赞誉和欢呼。",
+      "imagery": "就像男主角在话剧谢幕时，全场观众雷鸣般地起立疯狂鼓掌并大喊Bravo，将他捧上神坛。"
+    },
+    "usages": [
+      {
+        "chunk": "critical acclaim",
+        "sentence": "The indie film won widespread critical acclaim.",
+        "translation": "这部独立电影赢得了影评界的一致高度赞誉。",
+        "role": "专业口碑赞誉"
+      },
+      {
+        "chunk": "be universally acclaimed",
+        "sentence": "She is acclaimed as the best writer of her generation.",
+        "translation": "她被公认为她那一代最优秀的作家。",
+        "role": "被高度评价为"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "account",
+        "tip": "词尾是count而不是claim，意思是账户或账单。"
+      },
+      {
+        "word": "aim",
+        "tip": "少了很多字母，意思是瞄准或目标。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "acclaim",
+        "scenario": "强调热烈的欢呼、掌声和赞美，名誉极高。"
+      },
+      {
+        "word": "praise",
+        "scenario": "最基础的表扬，可以是长辈对晚辈的口头夸奖。"
+      },
+      {
+        "word": "applause",
+        "scenario": "纯粹指手掌拍出的掌声。"
+      }
+    ],
+    "memory_hook": "ac（加强）+ claim（大喊），大家一起冲着你大声叫好，这就是狂热的欢呼和赞誉。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1577,
+    "word": "announce",
+    "phonetic": "/əˈnaʊns/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "清清嗓子向大众公布一条新消息，让所有人都知道。",
+      "imagery": "就像机场广播里突然传来‘叮咚’一声，乘务员用甜美的声音向候机大厅通知航班延误的消息。"
+    },
+    "usages": [
+      {
+        "chunk": "announce a plan",
+        "sentence": "The CEO will announce a new company strategy tomorrow.",
+        "translation": "首席执行官明天将公布一项新的公司战略。",
+        "role": "发布重要计划"
+      },
+      {
+        "chunk": "announce the winner",
+        "sentence": "Please remain seated while we announce the winner.",
+        "translation": "在我们宣布获胜者时，请保持坐姿。",
+        "role": "揭晓比赛结果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pronounce",
+        "tip": "虽然都有nounce词根，但pronounce指发音，announce指通知。"
+      },
+      {
+        "word": "annoy",
+        "tip": "词尾是noy而不是nounce，意思是惹恼别人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "announce",
+        "scenario": "常规的通知、公布消息，不一定很庄重。"
+      },
+      {
+        "word": "notify",
+        "scenario": "强调点对点、针对特定人员的通知。"
+      },
+      {
+        "word": "reveal",
+        "scenario": "强调把原本隐藏或保密的秘密揭露出来。"
+      }
+    ],
+    "memory_hook": "an（往）+ nounce（说），把消息说给大家听，就是正式宣布。",
+    "pos": "v."
+  },
+  {
+    "id": 1578,
+    "word": "announcement",
+    "phonetic": "/əˈnaʊnsmənt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "那条被正式宣读出来的、大家洗耳恭听的好消息或通告。",
+      "imagery": "公司布告栏前贴出的红头文件，或者群里弹出的一条长长公告，全公司的人都围过去看。"
+    },
+    "usages": [
+      {
+        "chunk": "make an announcement",
+        "sentence": "I have an important announcement to make.",
+        "translation": "我有一个重要消息要宣布。",
+        "role": "发表公开通知"
+      },
+      {
+        "chunk": "public announcement",
+        "sentence": "A public announcement was broadcast on the radio.",
+        "translation": "收音机里广播了一条公共通告。",
+        "role": "社会公告广播"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "advertisement",
+        "tip": "指商业广告，而announcement是纯粹的消息通知。"
+      },
+      {
+        "word": "arrangement",
+        "tip": "拼写长得很像，但意思是安排或筹备。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "announcement",
+        "scenario": "一份成文或口头的公开通告、消息。"
+      },
+      {
+        "word": "bulletin",
+        "scenario": "简短的官方新闻简报或快讯。"
+      },
+      {
+        "word": "declaration",
+        "scenario": "正式的宣言、声明，比公告更严肃。"
+      }
+    ],
+    "memory_hook": "在动词 announce 后面加上名词后缀 ment，就变成了那条具体的通告。",
+    "pos": "n."
+  },
+  {
+    "id": 1579,
+    "word": "pronounce",
+    "phonetic": "/prəˈnaʊns/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "把嘴唇和舌头摆对位置，把一个单词的声音准确念出来。",
+      "imagery": "外教老师站在黑板前，把嘴张得极大，夸张地示范着每一个音节：跟我读，pro-nun-ci-a-tion！"
+    },
+    "usages": [
+      {
+        "chunk": "pronounce a word",
+        "sentence": "It is hard for non-native speakers to pronounce this word.",
+        "translation": "非母语者很难准确读出这个单词。",
+        "role": "语言发音动作"
+      },
+      {
+        "chunk": "pronounce sentence",
+        "sentence": "The judge will pronounce judgment tomorrow.",
+        "translation": "法官将于明天宣判。",
+        "role": "法律严肃宣告"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "announce",
+        "tip": "前缀不同，announce是通知，pronounce是发音。"
+      },
+      {
+        "word": "pronoun",
+        "tip": "少了ce，意思是代词（语法词汇）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pronounce",
+        "scenario": "准确发出字音，或在法庭上正式宣判。"
+      },
+      {
+        "word": "articulate",
+        "scenario": "清晰地吐字、表达思想，偏向口齿伶俐。"
+      },
+      {
+        "word": "sound out",
+        "scenario": "拼读出发音，一个音节一个音节地念。"
+      }
+    ],
+    "memory_hook": "pro（向前）+ nounce（说），把声音字正腔圆地向前说出来，就是发音。",
+    "pos": "v."
+  },
+  {
+    "id": 1580,
+    "word": "pronunciation",
+    "phonetic": "/prəˌnʌnsiˈeɪʃn/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "你嘴里蹦出来的那个词的语音、口音和发音标准度。",
+      "imagery": "手机英语App里的纠音评分条，你反复读了好几遍，它终于亮起绿灯：恭喜你，发音完美！"
+    },
+    "usages": [
+      {
+        "chunk": "improve pronunciation",
+        "sentence": "Listening to podcasts is a great way to improve your pronunciation.",
+        "translation": "听播客是提高发音的绝佳方法。",
+        "role": "语言学习目标"
+      },
+      {
+        "chunk": "native pronunciation",
+        "sentence": "She speaks English with a near-native pronunciation.",
+        "translation": "她讲英语带着近乎母语的发音。",
+        "role": "发音标准程度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pronouncement",
+        "tip": "词尾是ment（声明），而这里是ation（名词化后缀，特指发音）。"
+      },
+      {
+        "word": "punctuation",
+        "tip": "形近词，意思是标点符号，千万别弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pronunciation",
+        "scenario": "单词或语言的标准发音方式。"
+      },
+      {
+        "word": "accent",
+        "scenario": "带有地方或国家特色的口音。"
+      },
+      {
+        "word": "diction",
+        "scenario": "演员或歌唱家的吐字归音技巧。"
+      }
+    ],
+    "memory_hook": "它是 pronounce 的名词形式，注意把动词里的 ou 变成了 u，读音也有所变化。",
+    "pos": "n."
+  },
+  {
+    "id": 1581,
+    "word": "spell",
+    "phonetic": "/spel/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "按正确顺序把字母像串珠子一样串起来，或者是一段持续的魔咒。",
+      "imagery": "小学语文老师罚抄时说：把这个单词给我拼写十遍！同时西方传说中巫师正拿着魔杖念着一长串咒语。"
+    },
+    "usages": [
+      {
+        "chunk": "spell a word",
+        "sentence": "How do you spell your last name?",
+        "translation": "你的姓氏怎么拼写？",
+        "role": "询问字母拼写"
+      },
+      {
+        "chunk": "under a spell",
+        "sentence": "It felt like the audience was under a spell during the concert.",
+        "translation": "音乐会期间，观众感觉就像中了魔法一样沉醉。",
+        "role": "迷魂魔咒状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spill",
+        "tip": "中间是i不是e，意思是把水或液体洒出来。"
+      },
+      {
+        "word": "smell",
+        "tip": "首字母是sm，意思是闻到气味。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spell",
+        "scenario": "按字母顺序拼写单词，或指持续的一阵时间和魔咒。"
+      },
+      {
+        "word": "write out",
+        "scenario": "把单词完整写下来，不强调逐个拼字母。"
+      },
+      {
+        "word": "charm",
+        "scenario": "作魔咒、魅力解时与spell相通。"
+      }
+    ],
+    "memory_hook": "s-p-e-l-l，这四个字母的拼写本身就需要你亲自 spell 一遍。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1582,
+    "word": "spelling",
+    "phonetic": "/ˈspelɪŋ/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "字母有没有写对、有没有多写少写的拼写对错问题。",
+      "imagery": "英文试卷上满篇红叉，老师在某个单词下面画了一条重重的波浪线，写着：Spelling error（拼写错误）！"
+    },
+    "usages": [
+      {
+        "chunk": "spelling mistake",
+        "sentence": "Please check your essay for spelling mistakes before handing it in.",
+        "translation": "交文章前请检查一下有没有拼写错误。",
+        "role": "书面检查防错"
+      },
+      {
+        "chunk": "correct spelling",
+        "sentence": "I always forget the correct spelling of 'accommodation'.",
+        "translation": "我总是记不住 accommodation 的正确拼写。",
+        "role": "记忆拼写难点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spending",
+        "tip": "中间是nd而不是ll，意思是花钱、开销。"
+      },
+      {
+        "word": "smelling",
+        "tip": "首字母不同，意思是闻气味。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spelling",
+        "scenario": "专指文字中字母拼写的正确与否。"
+      },
+      {
+        "word": "orthography",
+        "scenario": "非常学术、书面语的正字法、拼字规则。"
+      },
+      {
+        "word": "form",
+        "scenario": "词语的形态。"
+      }
+    ],
+    "memory_hook": "在动词 spell 后面加上 ing，就成了名词“拼写、拼写规则”。",
+    "pos": "n."
+  },
+  {
+    "id": 1583,
+    "word": "dictionary",
+    "phonetic": "/ˈdɪkʃənəri/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "装满词汇规矩的厚重书本，查字辨义的老朋友。",
+      "imagery": "想象你手里捧着一本砖头般厚的牛津词典，遇到不认识的生词时，手指急切地翻页查阅，那是你语言学习路上的老向导。"
+    },
+    "usages": [
+      {
+        "chunk": "look up in a dictionary",
+        "sentence": "If you don't know the word, look it up in a dictionary.",
+        "translation": "如果你不认识这个单词，去查一下词典。",
+        "role": "查词典"
+      },
+      {
+        "chunk": "electronic dictionary",
+        "sentence": "Most students nowadays use an electronic dictionary on their phones.",
+        "translation": "现在的学生大多在手机上使用电子词典。",
+        "role": "电子词典"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "directory",
+        "tip": "字母t前一个是io而不是io-na-ry，directory通常指电话簿或名录。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lexicon",
+        "scenario": "多指某个学科或特定语言的全部词汇库，学术感更强。"
+      },
+      {
+        "word": "glossary",
+        "scenario": "指书本末尾附带的专业术语生词表。"
+      }
+    ],
+    "memory_hook": "dict（说）+ ionary（名词后缀），把说出口的话汇集成册，就是词典。",
+    "pos": "n."
+  },
+  {
+    "id": 1584,
+    "word": "index",
+    "phonetic": "/ˈɪndeks/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "快速指引位置的目录或指标，一目了然。",
+      "imagery": "想象你伸出食指（index finger）在一本书厚厚的索引页上飞快滑动，精准定位到你想找的页码或核心数据。"
+    },
+    "usages": [
+      {
+        "chunk": "price index",
+        "sentence": "The consumer price index rose by two percent this month.",
+        "translation": "本月消费者物价指数上涨了百分之二。",
+        "role": "价格指数"
+      },
+      {
+        "chunk": "look in the index",
+        "sentence": "Check the back of the book for the index.",
+        "translation": "查看书本后面的索引。",
+        "role": "查阅索引"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vertex",
+        "tip": "首字母不同，vertex是数学中的顶点，index是索引。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "indicator",
+        "scenario": "更侧重于反映某种趋势或状态的客观指标。"
+      },
+      {
+        "word": "directory",
+        "scenario": "指具体的名录或目录列表。"
+      }
+    ],
+    "memory_hook": "食指（index finger）用来指引方向，书本后面的目录（index）也起指引作用。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1585,
+    "word": "predict",
+    "phonetic": "/prɪˈdɪkt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "提前把未来要发生的事说出来，神预言。",
+      "imagery": "一个占卜师看着水晶球，在事情发生之前斩钉截铁地向大家预告结果，这就是预测未来的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "predict the future",
+        "sentence": "No one can accurately predict the future of the stock market.",
+        "translation": "没有人能准确预测股市的未来。",
+        "role": "预测未来"
+      },
+      {
+        "chunk": "hard to predict",
+        "sentence": "The outcome of the election is still hard to predict.",
+        "translation": "这次选举的结果依然很难预测。",
+        "role": "难以预测"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "project",
+        "tip": "project是投射或项目，predict前缀是pre（提前），指提前说。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "forecast",
+        "scenario": "常用于天气预报、经济数据等科学系统的趋势预测。"
+      },
+      {
+        "word": "anticipate",
+        "scenario": "指心中有预期并提前做好准备，带有主观期待感。"
+      }
+    ],
+    "memory_hook": "pre（提前）+ dict（说）= 提前说出来，即预测。",
+    "pos": "v."
+  },
+  {
+    "id": 1586,
+    "word": "prediction",
+    "phonetic": "/prɪˈdɪkʃn/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "针对未来的那一句神预言或推测结果。",
+      "imagery": "气象专家在白板上画出台风路径后，写下的那一句关于明天暴雨的最终预测结论。"
+    },
+    "usages": [
+      {
+        "chunk": "make a prediction",
+        "sentence": "It is too early to make a prediction about the sales.",
+        "translation": "现在对销量做出预测还为时过早。",
+        "role": "做出预测"
+      },
+      {
+        "chunk": "come true",
+        "sentence": "His gloomy prediction sadly came true.",
+        "translation": "他那悲观的预测不幸而言中了。",
+        "role": "预言成真"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "perfection",
+        "tip": "perfection是完美，prediction是predict的名词形式。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "forecast",
+        "scenario": "常指天气或经济等具体的数据预测结果。"
+      },
+      {
+        "word": "prophecy",
+        "scenario": "带有神圣色彩的、神秘的预言或神谕。"
+      }
+    ],
+    "memory_hook": "动词 predict 加上名词后缀 -ion，变成名词形式“预测、预言”。",
+    "pos": "n."
+  },
+  {
+    "id": 1587,
+    "word": "argue",
+    "phonetic": "/ˈɑːrɡjuː/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "面红耳赤地讲道理、争论不休。",
+      "imagery": "两个人在餐桌旁各执一词，声音越来越高，挥舞着手臂试图用逻辑说服对方，场面一度非常激烈。"
+    },
+    "usages": [
+      {
+        "chunk": "argue with someone",
+        "sentence": "There is no point in trying to argue with him.",
+        "translation": "试图跟他争论是没有意义的。",
+        "role": "与某人争论"
+      },
+      {
+        "chunk": "argue that",
+        "sentence": "The lawyer will argue that his client is innocent.",
+        "translation": "律师将辩称他的当事人是无辜的。",
+        "role": "主张/辩称"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "angle",
+        "tip": "angle是角度，argue是争吵争论，别看错字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "debate",
+        "scenario": "指有规则、正式的辩论，通常立场分明但不一定情绪激动。"
+      },
+      {
+        "word": "quarrel",
+        "scenario": "指纯粹因生气而发生的吵架，较少有理性探讨。"
+      }
+    ],
+    "memory_hook": "争论时大家都想证明自己（argu-），争着去讲道理。",
+    "pos": "v."
+  },
+  {
+    "id": 1588,
+    "word": "argument",
+    "phonetic": "/ˈɑːrɡjumənt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "摆事实讲道理的论点，或激烈的口角争执。",
+      "imagery": "议会大厅里代表们拍着桌子争辩不休的言论交锋，或者是朋友之间为了一点小事面红耳赤的拌嘴。"
+    },
+    "usages": [
+      {
+        "chunk": "strong argument",
+        "sentence": "She presented a very strong argument for changing the policy.",
+        "translation": "她为改变政策提出了非常有力的论据。",
+        "role": "有力论点"
+      },
+      {
+        "chunk": "get into an argument",
+        "sentence": "Try not to get into an argument over politics.",
+        "translation": "尽量不要因为政治话题而发生争吵。",
+        "role": "引发争执"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "agreement",
+        "tip": "agreement是意见一致，argument则是意见不合大吵或论点。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dispute",
+        "scenario": "多指严肃的争端、纠纷（如劳资或领土纠纷）。"
+      },
+      {
+        "word": "reasoning",
+        "scenario": "侧重于逻辑推理和论证的过程。"
+      }
+    ],
+    "memory_hook": "argue（争论）+ ment（名词后缀）= 争论的结果或论点。",
+    "pos": "n."
+  },
+  {
+    "id": 1589,
+    "word": "discuss",
+    "phonetic": "/dɪˈskʌs/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "围坐在一起平等交流、商量事情。",
+      "imagery": "几个人端着咖啡围坐在会议桌前，你一言我一语地交换各自的想法，气氛轻松而务实。"
+    },
+    "usages": [
+      {
+        "chunk": "discuss a matter",
+        "sentence": "We need to sit down and discuss this matter seriously.",
+        "translation": "我们需要坐下来认真讨论一下这件事。",
+        "role": "商讨事情"
+      },
+      {
+        "chunk": "discuss details",
+        "sentence": "Let's meet tomorrow to discuss the contract details.",
+        "translation": "我们明天见面商讨合同细节吧。",
+        "role": "讨论细节"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disgust",
+        "tip": "disgust是恶心厌恶，discuss是讨论，不要把s写成t。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "talk over",
+        "scenario": "口语常用，指非正式地商量、推心置腹地聊。"
+      },
+      {
+        "word": "consult",
+        "scenario": "带有向专业人士请教、商量的意思。"
+      }
+    ],
+    "memory_hook": "dis（彻底）+ cuss（敲打）= 把问题敲碎了揉碎了拿出来讨论。",
+    "pos": "v."
+  },
+  {
+    "id": 1590,
+    "word": "discussion",
+    "phonetic": "/dɪˈskʌʃn/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "热烈深入的思想碰撞与意见交流。",
+      "imagery": "会议室白板前写满了思维导图，大家各抒己见、热烈交流，空气中弥漫着灵感的火花。"
+    },
+    "usages": [
+      {
+        "chunk": "have a discussion",
+        "sentence": "The team had a long discussion about the new design.",
+        "translation": "团队就新设计进行了长时间的讨论。",
+        "role": "进行讨论"
+      },
+      {
+        "chunk": "open for discussion",
+        "sentence": "The proposal is still open for discussion.",
+        "translation": "该提案目前仍可商议。",
+        "role": "开放讨论"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "distortion",
+        "tip": "distortion是变形失真，discussion是discuss的名词形态。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "conversation",
+        "scenario": "随意的日常交谈，不一定有特定议题。"
+      },
+      {
+        "word": "deliberation",
+        "scenario": "深思熟虑、极其慎重的正式商讨过程。"
+      }
+    ],
+    "memory_hook": "discuss 的名词形式，把结尾的 ss 变成 sion 就是“讨论”。",
+    "pos": "n."
+  },
+  {
+    "id": 1591,
+    "word": "fierce",
+    "phonetic": "/fɪrs/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "凶猛、狂暴、竞争激烈得让人透不过气。",
+      "imagery": "非洲大草原上一只龇牙咧嘴、眼神犀利的雄狮准备扑向猎物，或者商场上如烈火烹油般残酷的龙争虎斗。"
+    },
+    "usages": [
+      {
+        "chunk": "fierce competition",
+        "sentence": "Many small companies struggle to survive in fierce competition.",
+        "translation": "许多小公司在激烈的竞争中艰难求生。",
+        "role": "竞争激烈"
+      },
+      {
+        "chunk": "fierce loyalty",
+        "sentence": "The dog showed fierce loyalty to its owner.",
+        "translation": "这只狗对主人表现出了极度忠诚。",
+        "role": "极其忠诚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "first",
+        "tip": "first是第一，fierce是凶猛激烈，拼写时ie和st要分清。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ferocious",
+        "scenario": "更偏向野兽般血腥、残暴的凶猛。"
+      },
+      {
+        "word": "intense",
+        "scenario": "强调程度强烈（如强烈的竞争、极度的专注）。"
+      }
+    ],
+    "memory_hook": "火（fire）的旁边加了个ce，像一团凶猛燃烧的烈火，形容极其激烈凶猛。",
+    "pos": "adj."
+  },
+  {
+    "id": 1592,
+    "word": "fear",
+    "phonetic": "/fɪr/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "面对未知或危险时，内心涌起的恐惧与害怕。",
+      "imagery": "深夜走在一条黑漆漆的小巷里，背后传来莫名的脚步声，你心跳加速、手心出汗的那种本能害怕。"
+    },
+    "usages": [
+      {
+        "chunk": "overcome fear",
+        "sentence": "You must learn to overcome your fear of failure.",
+        "translation": "你必须学会克服对失败的恐惧。",
+        "role": "克服恐惧"
+      },
+      {
+        "chunk": "for fear that",
+        "sentence": "She spoke quietly for fear that she might wake the baby.",
+        "translation": "她说话声音很轻，生怕吵醒了宝宝。",
+        "role": "唯恐/生怕"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fair",
+        "tip": "fair是公平或集市，fear是害怕，元音字母组合完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "afraid",
+        "scenario": "常用作形容词表害怕，而fear可作动词和名词。"
+      },
+      {
+        "word": "terror",
+        "scenario": "指极端强烈的、魂飞魄散的恐怖。"
+      }
+    ],
+    "memory_hook": "心里有一团让人不安的阴影（ea），那就是害怕（fear）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1593,
+    "word": "file",
+    "phonetic": "/faɪl/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "把杂乱的信息归类整理，或者像排队一样有条不紊地推进。",
+      "imagery": "想象你把一张张零散的纸按字母顺序塞进厚厚的老式档案夹里，或者像早晨排队买咖啡一样，大家一个挨着一个整齐地往前挪动。"
+    },
+    "usages": [
+      {
+        "chunk": "file a report",
+        "sentence": "I need to file my weekly expense report before the deadline.",
+        "translation": "我需要在截止日期前提交我的每周报销报告。",
+        "role": "提交文件"
+      },
+      {
+        "chunk": "in a file",
+        "sentence": "Keep all your important tax documents in one secure file.",
+        "translation": "把你所有重要的税务文件放在一个安全的文件夹里。",
+        "role": "文件夹中"
+      },
+      {
+        "chunk": "file out",
+        "sentence": "The students began to file out of the classroom one by one.",
+        "translation": "学生们开始一个接一个地排队走节教室。",
+        "role": "依次列队移动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fill",
+        "tip": "比 file 多了一个l，意思是“填满”。file 是档案夹，fill 是往里面倒水直到满。"
+      },
+      {
+        "word": "five",
+        "tip": "字母 v 和 l 的区别。five 是数字 5，file 是档案。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "document",
+        "scenario": "强调具体某一份纸质或电子的正式文件。"
+      },
+      {
+        "word": "folder",
+        "scenario": "侧重指装文件的实体文件夹或电脑里的文件夹图标。"
+      }
+    ],
+    "memory_hook": "文件（file）要分类（f），爱（i）整洁的（le）人，都会把资料塞进档案柜里。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1594,
+    "word": "pile",
+    "phonetic": "/paɪl/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "东西一件压一件，堆成一座小山。",
+      "imagery": "下班回家看到沙发上堆着像小山一样还没叠的衣服，或者秋天在院子里把扫成一堆的落叶，那种乱糟糟又高高隆起的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "a pile of",
+        "sentence": "There was a huge pile of laundry waiting for me on the bed.",
+        "translation": "床上有一大堆等着我去洗的衣服。",
+        "role": "一堆……"
+      },
+      {
+        "chunk": "pile up",
+        "sentence": "Work tends to pile up when you take a few days off.",
+        "translation": "当你请假几天后，工作往往会越堆越多。",
+        "role": "堆积起来"
+      },
+      {
+        "chunk": "pile into",
+        "sentence": "The kids eagerly pile into the car for the road trip.",
+        "translation": "孩子们争先恐后地挤进车里去进行公路旅行。",
+        "role": "蜂拥挤入"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pale",
+        "tip": "元音字母是 a 不是 i。pale 是苍白的，pile 是像山一样的堆积。"
+      },
+      {
+        "word": "pie",
+        "tip": "少了一个字母 l。pie 是派（食物），pile 是堆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stack",
+        "scenario": "强调整齐叠放的堆，比如一叠整齐的书。"
+      },
+      {
+        "word": "heap",
+        "scenario": "强调乱七八糟、毫无章法地堆成一团的堆。"
+      }
+    ],
+    "memory_hook": "p（屁）挨着 p（屁）堆在一起，就成了一座小山（pile）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1595,
+    "word": "document",
+    "phonetic": "/ˈdɑːkjumənt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "记录事实的铁证，或者把过程一五一十记录下来。",
+      "imagery": "法庭上呈交的那份盖了红章的合同，或者旅行博主拿着相机随时随地记录当地的风土人情。"
+    },
+    "usages": [
+      {
+        "chunk": "important document",
+        "sentence": "Make sure you don't lose this identity document.",
+        "translation": "确保你不要弄丢这份身份证件。",
+        "role": "重要文件"
+      },
+      {
+        "chunk": "documentary",
+        "sentence": "The photographer spent years trying to document wildlife in the Arctic.",
+        "translation": "这位摄影师花了多年时间试图记录北极的野生动物。",
+        "role": "动词：记录"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "monument",
+        "tip": "首字母不同。monument 是纪念碑，document 是文件。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "record",
+        "scenario": "侧重客观数据的记载或历史档案。"
+      },
+      {
+        "word": "paper",
+        "scenario": "口语中常泛指各种文件、论文或票据。"
+      }
+    ],
+    "memory_hook": "doc（医生）u（你）ment（门特）：医生给你开的门诊病历，就是一份重要的医疗文件。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1596,
+    "word": "log",
+    "phonetic": "/lɔːɡ/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "粗壮的木头，或者像打卡记账一样流水账式地记录。",
+      "imagery": "森林里被砍倒的巨大圆木头；或者船长在航海日志上每天一笔一划雷打不动地写下今天的天气和航行距离。"
+    },
+    "usages": [
+      {
+        "chunk": "log in",
+        "sentence": "You need a password to log in to your company email.",
+        "translation": "你需要密码才能登录公司的电子邮箱。",
+        "role": "登录"
+      },
+      {
+        "chunk": "log a complaint",
+        "sentence": "Customers can log a complaint on the official website.",
+        "translation": "顾客可以在官网上提交投诉记录。",
+        "role": "记录/登记"
+      },
+      {
+        "chunk": "on the log",
+        "sentence": "We sat around the campfire on a heavy wooden log.",
+        "translation": "我们坐在沉重的木头桩子旁围着篝火。",
+        "role": "原木"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "blog",
+        "tip": "多了一个 b。blog 是网络日志（从 weblog 缩写来的），log 是原木或原始记录。"
+      },
+      {
+        "word": "dog",
+        "tip": "首字母 d 和 l 的区别。dog 是狗，log 是木头。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "record",
+        "scenario": "正式或非正式的记录，侧重结果。"
+      },
+      {
+        "word": "register",
+        "scenario": "强调官方的、登记在册的记录。"
+      }
+    ],
+    "memory_hook": "伐木工（l）在森林里砍下一段圆木（og），并在上面刻字做记录。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1597,
+    "word": "film",
+    "phonetic": "/fɪlm/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "会讲故事的光影艺术，或者表面覆着的一层薄薄的水膜。",
+      "imagery": "电影院熄灯后大银幕上流动的光影；或者早晨洗脸时，水龙头里流出的水在皮肤上形成的那层滑溜溜的薄膜。"
+    },
+    "usages": [
+      {
+        "chunk": "make a film",
+        "sentence": "The director plans to make a film about local history.",
+        "translation": "这位导演计划拍一部关于当地历史的电影。",
+        "role": "拍电影"
+      },
+      {
+        "chunk": "a thin film",
+        "sentence": "There was a thin film of dust covering the old piano.",
+        "translation": "旧钢琴上覆盖着薄薄的一层灰尘。",
+        "role": "薄膜"
+      },
+      {
+        "chunk": "film crew",
+        "sentence": "A film crew was spotted shooting scenes in the downtown street.",
+        "translation": "有人看到一个摄制组在市中心街道拍摄镜头。",
+        "role": "电影摄制组"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "firm",
+        "tip": "字母 l 和 r 的区别。firm 是坚固的、公司；film 是电影、薄膜。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "movie",
+        "scenario": "美式英语中最常用、最日常的“电影”说法。"
+      },
+      {
+        "word": "cinema",
+        "scenario": "偏英式或文艺范，指电影艺术或电影院本身。"
+      }
+    ],
+    "memory_hook": "f（飞）i（爱）l（le）m（幕）：飞进爱里的大银幕，这就是电影。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1598,
+    "word": "favor",
+    "phonetic": "/ˈfeɪvər/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "帮个小忙，或者内心偏爱某一方。",
+      "imagery": "你搬家时请朋友来帮忙，朋友二话不说扛起箱子，这就是欠了人情；或者心里天平不由自主倾向长得好看的那个人。"
+    },
+    "usages": [
+      {
+        "chunk": "do me a favor",
+        "sentence": "Could you do me a big favor and pick up some milk?",
+        "translation": "能帮我个大忙，顺便带点牛奶回来吗？",
+        "role": "帮个忙"
+      },
+      {
+        "chunk": "in favor of",
+        "sentence": "Most employees voted in favor of the new flexible working hours.",
+        "translation": "大多数员工投票赞成新的弹性工作时间。",
+        "role": "赞同/支持"
+      },
+      {
+        "chunk": "ask a favor",
+        "sentence": "I hate to ask a favor, but could you drive me to the airport?",
+        "translation": "我讨厌求人帮忙，但你能开车送我去机场吗？",
+        "role": "请求帮忙"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flavor",
+        "tip": "多了一个字母 l。flavor 是食物的味道/风味，favor 是人情/偏爱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "help",
+        "scenario": "最基础的提供援助，不如 favor 强调人情往来。"
+      },
+      {
+        "word": "support",
+        "scenario": "侧重立场上的支持与拥护。"
+      }
+    ],
+    "memory_hook": "f-a-v-o-r：为了（for）发（fa）光（vo）的友情，我决定帮你这个忙。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1599,
+    "word": "favorable",
+    "phonetic": "/ˈfeɪvərəbl/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "顺风顺水的，让人觉得有戏、能成的。",
+      "imagery": "海员出海时遇到了大晴天和顺风，帆鼓得满满的，一切都朝着利于自己的方向发展。"
+    },
+    "usages": [
+      {
+        "chunk": "favorable review",
+        "sentence": "The new restaurant received favorable reviews from food critics.",
+        "translation": "这家新餐馆受到了美食评论家们的好评。",
+        "role": "好评的"
+      },
+      {
+        "chunk": "favorable conditions",
+        "sentence": "We are waiting for favorable weather conditions to set sail.",
+        "translation": "我们正在等待利于航行的天气条件起航。",
+        "role": "有利的条件"
+      },
+      {
+        "chunk": "favorable impression",
+        "sentence": "He made a very favorable impression during the job interview.",
+        "translation": "他在面试中留下了非常好的印象。",
+        "role": "赞许的/有好感的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "favorite",
+        "tip": "容易和表示“最喜欢的 favorite”搞混，favorable 是有利的、讨人喜欢的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "positive",
+        "scenario": "强调积极的、肯定的评价或态度。"
+      },
+      {
+        "word": "advantageous",
+        "scenario": "强调对自身发展有实际利益的、处于优势的。"
+      }
+    ],
+    "memory_hook": "favor（恩惠/偏爱）+ able（能够的）= 能给你带来恩惠的、顺心如意的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1600,
+    "word": "favorite",
+    "phonetic": "/ˈfeɪvərɪt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "心头好，闭着眼睛都会选的那个宝贝。",
+      "imagery": "面对满桌子的菜，你径直把那盘红烧肉拉到自己面前，这就是你无可替代的挚爱。"
+    },
+    "usages": [
+      {
+        "chunk": "favorite color",
+        "sentence": "Blue has been my favorite color ever since I was a little kid.",
+        "translation": "蓝色从我小时候起就是我最喜欢的颜色。",
+        "role": "最喜欢的……"
+      },
+      {
+        "chunk": "fan favorite",
+        "sentence": "The veteran player remains a fan favorite despite his age.",
+        "translation": "尽管年龄大了，这位老将依然是球迷们的最爱。",
+        "role": "粉丝最爱"
+      },
+      {
+        "chunk": "one's favorite",
+        "sentence": "This little café is an absolute favorite of mine.",
+        "translation": "这家小咖啡馆绝对是我的心头好。",
+        "role": "某人的最爱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "favorable",
+        "tip": "不要把 favorite 写成 favorable，一个是指最爱的，一个是指有利的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "preferred",
+        "scenario": "更偏爱的，商业和正式场合常用。"
+      },
+      {
+        "word": "beloved",
+        "scenario": "深爱的、挚爱的，多用于文学或深情表达。"
+      }
+    ],
+    "memory_hook": "favor（偏爱）+ it（它）：大家都偏爱它，它就是当之无愧的挚爱。",
+    "pos": "adj. / n."
   }
 ]

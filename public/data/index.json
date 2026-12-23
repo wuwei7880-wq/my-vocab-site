@@ -11004,11 +11004,711 @@
     "unit": 32
   },
   {
+    "id": 1573,
+    "word": "claim",
+    "phonetic": "/kleɪm/",
+    "summary": "理直气壮地伸手要属于自己的东西或单方面大声宣布。",
+    "unit": 32
+  },
+  {
+    "id": 1574,
+    "word": "exclaim",
+    "phonetic": "/ɪkˈskleɪm/",
+    "summary": "情绪激动到极点，忍不住脱口而出、大声惊呼。",
+    "unit": 32
+  },
+  {
+    "id": 1575,
+    "word": "proclaim",
+    "phonetic": "/prəˈkleɪm/",
+    "summary": "官方或高高在上者庄严地向全世界大声宣告好消息。",
+    "unit": 32
+  },
+  {
+    "id": 1576,
+    "word": "acclaim",
+    "phonetic": "/əˈkleɪm/",
+    "summary": "全场观众起立鼓掌，给与狂热的高度赞誉和欢呼。",
+    "unit": 32
+  },
+  {
+    "id": 1577,
+    "word": "announce",
+    "phonetic": "/əˈnaʊns/",
+    "summary": "清清嗓子向大众公布一条新消息，让所有人都知道。",
+    "unit": 32
+  },
+  {
+    "id": 1578,
+    "word": "announcement",
+    "phonetic": "/əˈnaʊnsmənt/",
+    "summary": "那条被正式宣读出来的、大家洗耳恭听的好消息或通告。",
+    "unit": 32
+  },
+  {
+    "id": 1579,
+    "word": "pronounce",
+    "phonetic": "/prəˈnaʊns/",
+    "summary": "把嘴唇和舌头摆对位置，把一个单词的声音准确念出来。",
+    "unit": 32
+  },
+  {
+    "id": 1580,
+    "word": "pronunciation",
+    "phonetic": "/prəˌnʌnsiˈeɪʃn/",
+    "summary": "你嘴里蹦出来的那个词的语音、口音和发音标准度。",
+    "unit": 32
+  },
+  {
+    "id": 1581,
+    "word": "spell",
+    "phonetic": "/spel/",
+    "summary": "按正确顺序把字母像串珠子一样串起来，或者是一段持续的魔咒。",
+    "unit": 32
+  },
+  {
+    "id": 1582,
+    "word": "spelling",
+    "phonetic": "/ˈspelɪŋ/",
+    "summary": "字母有没有写对、有没有多写少写的拼写对错问题。",
+    "unit": 32
+  },
+  {
+    "id": 1583,
+    "word": "dictionary",
+    "phonetic": "/ˈdɪkʃənəri/",
+    "summary": "装满词汇规矩的厚重书本，查字辨义的老朋友。",
+    "unit": 32
+  },
+  {
+    "id": 1584,
+    "word": "index",
+    "phonetic": "/ˈɪndeks/",
+    "summary": "快速指引位置的目录或指标，一目了然。",
+    "unit": 32
+  },
+  {
+    "id": 1585,
+    "word": "predict",
+    "phonetic": "/prɪˈdɪkt/",
+    "summary": "提前把未来要发生的事说出来，神预言。",
+    "unit": 32
+  },
+  {
+    "id": 1586,
+    "word": "prediction",
+    "phonetic": "/prɪˈdɪkʃn/",
+    "summary": "针对未来的那一句神预言或推测结果。",
+    "unit": 32
+  },
+  {
+    "id": 1587,
+    "word": "argue",
+    "phonetic": "/ˈɑːrɡjuː/",
+    "summary": "面红耳赤地讲道理、争论不休。",
+    "unit": 32
+  },
+  {
+    "id": 1588,
+    "word": "argument",
+    "phonetic": "/ˈɑːrɡjumənt/",
+    "summary": "摆事实讲道理的论点，或激烈的口角争执。",
+    "unit": 32
+  },
+  {
+    "id": 1589,
+    "word": "discuss",
+    "phonetic": "/dɪˈskʌs/",
+    "summary": "围坐在一起平等交流、商量事情。",
+    "unit": 32
+  },
+  {
+    "id": 1590,
+    "word": "discussion",
+    "phonetic": "/dɪˈskʌʃn/",
+    "summary": "热烈深入的思想碰撞与意见交流。",
+    "unit": 32
+  },
+  {
+    "id": 1591,
+    "word": "fierce",
+    "phonetic": "/fɪrs/",
+    "summary": "凶猛、狂暴、竞争激烈得让人透不过气。",
+    "unit": 32
+  },
+  {
+    "id": 1592,
+    "word": "fear",
+    "phonetic": "/fɪr/",
+    "summary": "面对未知或危险时，内心涌起的恐惧与害怕。",
+    "unit": 32
+  },
+  {
+    "id": 1593,
+    "word": "file",
+    "phonetic": "/faɪl/",
+    "summary": "把杂乱的信息归类整理，或者像排队一样有条不紊地推进。",
+    "unit": 32
+  },
+  {
+    "id": 1594,
+    "word": "pile",
+    "phonetic": "/paɪl/",
+    "summary": "东西一件压一件，堆成一座小山。",
+    "unit": 32
+  },
+  {
+    "id": 1595,
+    "word": "document",
+    "phonetic": "/ˈdɑːkjumənt/",
+    "summary": "记录事实的铁证，或者把过程一五一十记录下来。",
+    "unit": 32
+  },
+  {
+    "id": 1596,
+    "word": "log",
+    "phonetic": "/lɔːɡ/",
+    "summary": "粗壮的木头，或者像打卡记账一样流水账式地记录。",
+    "unit": 32
+  },
+  {
+    "id": 1597,
+    "word": "film",
+    "phonetic": "/fɪlm/",
+    "summary": "会讲故事的光影艺术，或者表面覆着的一层薄薄的水膜。",
+    "unit": 32
+  },
+  {
+    "id": 1598,
+    "word": "favor",
+    "phonetic": "/ˈfeɪvər/",
+    "summary": "帮个小忙，或者内心偏爱某一方。",
+    "unit": 32
+  },
+  {
+    "id": 1599,
+    "word": "favorable",
+    "phonetic": "/ˈfeɪvərəbl/",
+    "summary": "顺风顺水的，让人觉得有戏、能成的。",
+    "unit": 32
+  },
+  {
+    "id": 1600,
+    "word": "favorite",
+    "phonetic": "/ˈfeɪvərɪt/",
+    "summary": "心头好，闭着眼睛都会选的那个宝贝。",
+    "unit": 32
+  },
+  {
+    "id": 1601,
+    "word": "flavor",
+    "phonetic": "/ˈfleɪvər/",
+    "summary": "食物在嘴里爆开的风味，或者一件事独特的调调。",
+    "unit": 33
+  },
+  {
+    "id": 1602,
+    "word": "flour",
+    "phonetic": "/ˈflaʊər/",
+    "summary": "白花花的、捏起来手感细腻的面粉。",
+    "unit": 33
+  },
+  {
+    "id": 1603,
+    "word": "powder",
+    "phonetic": "/ˈpaʊdər/",
+    "summary": "把固体碾成极细的粉末，或轻轻扑一层干粉。",
+    "unit": 33
+  },
+  {
+    "id": 1604,
+    "word": "flow",
+    "phonetic": "/floʊ/",
+    "summary": "液体、气流或思绪像水一样顺畅地往前流淌。",
+    "unit": 33
+  },
+  {
+    "id": 1605,
+    "word": "blow",
+    "phonetic": "/bloʊ/",
+    "summary": "用力吹出一口气，或者突如其来的猛烈打击。",
+    "unit": 33
+  },
+  {
+    "id": 1606,
+    "word": "flood",
+    "phonetic": "/flʌd/",
+    "summary": "河水暴涨漫过堤岸，或者人潮、信息像洪水般汹涌泛滥。",
+    "unit": 33
+  },
+  {
+    "id": 1607,
+    "word": "pour",
+    "phonetic": "/pɔːr/",
+    "summary": "把壶或杯子倾斜，让液体哗啦啦地倒出来。",
+    "unit": 33
+  },
+  {
+    "id": 1608,
+    "word": "flat",
+    "phonetic": "/flæt/",
+    "summary": "表面平得像镜子，或者轮胎没气了、汽水跑气了。",
+    "unit": 33
+  },
+  {
+    "id": 1609,
+    "word": "inflation",
+    "phonetic": "/ɪnˈfleɪʃn/",
+    "summary": "钱包里的钱越来越不值钱，物价像气球一样呼呼往上涨。",
+    "unit": 33
+  },
+  {
+    "id": 1610,
+    "word": "plain",
+    "phonetic": "/pleɪn/",
+    "summary": "朴素得毫无修饰，或者视野一眼望不到头的大平原。",
+    "unit": 33
+  },
+  {
+    "id": 1611,
+    "word": "simple",
+    "phonetic": "/ˈsɪmpl/",
+    "summary": "一点也不绕弯子，脑子不用转弯就能轻易搞定。",
+    "unit": 33
+  },
+  {
+    "id": 1612,
+    "word": "simply",
+    "phonetic": "/ˈsɪmpli/",
+    "summary": "压根儿就是，或者极其纯粹、简单地去做好一件事。",
+    "unit": 33
+  },
+  {
+    "id": 1613,
+    "word": "simplify",
+    "phonetic": "/ˈsɪmplɪfaɪ/",
+    "summary": "把复杂的、让人头大的东西化繁为简，理出头绪",
+    "unit": 33
+  },
+  {
+    "id": 1614,
+    "word": "freeze",
+    "phonetic": "/friːz/",
+    "summary": "温度骤降成冰，或者人被吓得当场定格",
+    "unit": 33
+  },
+  {
+    "id": 1615,
+    "word": "frost",
+    "phonetic": "/frɒst/",
+    "summary": "冬日清晨草叶上那一层亮晶晶的白霜",
+    "unit": 33
+  },
+  {
+    "id": 1616,
+    "word": "melt",
+    "phonetic": "/melt/",
+    "summary": "固体在热度下慢慢化成水的温柔过程",
+    "unit": 33
+  },
+  {
+    "id": 1617,
+    "word": "tame",
+    "phonetic": "/teɪm/",
+    "summary": "把野性难驯的动物或脾气收拾得服服帖帖",
+    "unit": 33
+  },
+  {
+    "id": 1618,
+    "word": "wrap",
+    "phonetic": "/ræp/",
+    "summary": "用纸或布一层层把东西包裹得严严实实",
+    "unit": 33
+  },
+  {
+    "id": 1619,
+    "word": "towel",
+    "phonetic": "/ˈtaʊəl/",
+    "summary": "洗完澡用来擦干水珠的那块厚毛巾",
+    "unit": 33
+  },
+  {
+    "id": 1620,
+    "word": "import",
+    "phonetic": "/ˈɪmpɔːt/",
+    "summary": "把海外的好东西大老远运进自己国家",
+    "unit": 33
+  },
+  {
+    "id": 1621,
+    "word": "port",
+    "phonetic": "/pɔːt/",
+    "summary": "停靠巨轮、吞吐货物的海港大码头",
+    "unit": 33
+  },
+  {
+    "id": 1622,
+    "word": "export",
+    "phonetic": "/ˈekspɔːt/",
+    "summary": "把自家产的好东西打包卖到国外去赚外汇",
+    "unit": 33
+  },
+  {
+    "id": 1623,
+    "word": "exportation",
+    "phonetic": "/ˌekspɔːˈteɪʃn/",
+    "summary": "把国内的好东西打包运往国外卖的大动作。",
+    "unit": 33
+  },
+  {
+    "id": 1624,
+    "word": "portable",
+    "phonetic": "/ˈpɔːtəbl/",
+    "summary": "轻便得可以随身带着到处跑的。",
+    "unit": 33
+  },
+  {
+    "id": 1625,
+    "word": "support",
+    "phonetic": "/səˈpɔːt/",
+    "summary": "在下面稳稳托住，给你撑腰或提供给养。",
+    "unit": 33
+  },
+  {
+    "id": 1626,
+    "word": "passport",
+    "phonetic": "/ˈpɑːspɔːt/",
+    "summary": "让你顺利通过国家大门的红本本。",
+    "unit": 33
+  },
+  {
+    "id": 1627,
+    "word": "compass",
+    "phonetic": "/ˈkʌmpəs/",
+    "summary": "深山迷路时指引方向的小磁针盘。",
+    "unit": 33
+  },
+  {
+    "id": 1628,
+    "word": "passenger",
+    "phonetic": "/ˈpæsɪndʒə(r)/",
+    "summary": "坐在车里或船里只管付钱、看着风景的普通赶路人。",
+    "unit": 33
+  },
+  {
+    "id": 1629,
+    "word": "passage",
+    "phonetic": "/ˈpæsɪdʒ/",
+    "summary": "连接两个地方的狭窄走廊，或文章中的某一段落。",
+    "unit": 33
+  },
+  {
+    "id": 1630,
+    "word": "comb",
+    "phonetic": "/kəʊm/",
+    "summary": "密密麻麻的小齿梳子，把乱蓬蓬的头发理顺。",
+    "unit": 33
+  },
+  {
+    "id": 1631,
+    "word": "transport",
+    "phonetic": "/ˈtrænspɔːt/",
+    "summary": "把货物或人从一个地方跨省过市运到另一个地方。",
+    "unit": 33
+  },
+  {
+    "id": 1632,
+    "word": "transportation",
+    "phonetic": "/ˌtrænspɔːˈteɪʃn/",
+    "summary": "整个国家或城市的庞大交通运输系统和行业。",
+    "unit": 33
+  },
+  {
+    "id": 1633,
+    "word": "translate",
+    "phonetic": "/trænzˈleɪt/",
+    "summary": "把一种语言变成另一种语言，跨越沟通的鸿沟。",
+    "unit": 33
+  },
+  {
+    "id": 1634,
+    "word": "translation",
+    "phonetic": "/trænzˈleɪʃn/",
+    "summary": "翻译动作的成果或语言转换后的文本。",
+    "unit": 33
+  },
+  {
     "id": 1635,
     "word": "transit",
     "phonetic": "/ˈtrænzɪt/",
     "summary": "人或货正在“穿过去、在路上、中转中”的流动状态",
     "unit": 33
+  },
+  {
+    "id": 1636,
+    "word": "transplant",
+    "phonetic": "/trænzˈplɑːnt/",
+    "summary": "把生命或植物连根拔起，移到另一个地方种下。",
+    "unit": 33
+  },
+  {
+    "id": 1637,
+    "word": "transfer",
+    "phonetic": "/trænsˈfɜːr/",
+    "summary": "挪窝，把人、钱、物或数据从一个地方转手到另一个地方。",
+    "unit": 33
+  },
+  {
+    "id": 1638,
+    "word": "transform",
+    "phonetic": "/trænsˈfɔːrm/",
+    "summary": "彻底改头换面，变成完全不同的新模样。",
+    "unit": 33
+  },
+  {
+    "id": 1639,
+    "word": "transformer",
+    "phonetic": "/trænsˈfɔːrmər/",
+    "summary": "能变身的东西，常指变形金刚或工业变压器。",
+    "unit": 33
+  },
+  {
+    "id": 1640,
+    "word": "transformation",
+    "phonetic": "/ˌtrænsfərˈmeɪʃn/",
+    "summary": "脱胎换骨式的彻底改变或大转型。",
+    "unit": 33
+  },
+  {
+    "id": 1641,
+    "word": "form",
+    "phonetic": "/fɔːrm/",
+    "summary": "形状、表格，或者万物成型的基础。",
+    "unit": 33
+  },
+  {
+    "id": 1642,
+    "word": "formal",
+    "phonetic": "/ˈfɔːrml/",
+    "summary": "穿西装打领带的，一板一眼、正式而规矩的。",
+    "unit": 33
+  },
+  {
+    "id": 1643,
+    "word": "casual",
+    "phonetic": "/ˈkæʒuəl/",
+    "summary": "随性、舒服、不拘小节的日常状态。",
+    "unit": 33
+  },
+  {
+    "id": 1644,
+    "word": "platform",
+    "phonetic": "/ˈplætfɔːrm/",
+    "summary": "站着给人看的台子，既是物理站台也是发声舞台",
+    "unit": 33
+  },
+  {
+    "id": 1645,
+    "word": "reform",
+    "phonetic": "/rɪˈfɔːrm/",
+    "summary": "打破旧规重塑新样，把变坏或过时的东西彻底整改",
+    "unit": 33
+  },
+  {
+    "id": 1646,
+    "word": "perform",
+    "phonetic": "/pərˈfɔːrm/",
+    "summary": "把脑子里的东西拿出来演或者做，交出一份表现",
+    "unit": 33
+  },
+  {
+    "id": 1647,
+    "word": "performance",
+    "phonetic": "/pərˈfɔːrməns/",
+    "summary": "台上那场精彩的演出，或工作交出的亮眼成绩单",
+    "unit": 33
+  },
+  {
+    "id": 1648,
+    "word": "inform",
+    "phonetic": "/ɪnˈfɔːrm/",
+    "summary": "给对方的大脑输入干货，把最新消息通报一声",
+    "unit": 33
+  },
+  {
+    "id": 1649,
+    "word": "conform",
+    "phonetic": "/kənˈfɔːrm/",
+    "summary": "削足适履去合群，变成和大家一模一样的形状",
+    "unit": 33
+  },
+  {
+    "id": 1650,
+    "word": "uniform",
+    "phonetic": "/ˈjuːnɪfɔːrm/",
+    "summary": "大家穿得一模一样，或者整齐划一毫无二致",
+    "unit": 33
+  },
+  {
+    "id": 1651,
+    "word": "unite",
+    "phonetic": "/juˈnaɪt/",
+    "summary": "把散落的碎力气拧成一股绳，大家抱团干大事",
+    "unit": 34
+  },
+  {
+    "id": 1652,
+    "word": "united",
+    "phonetic": "/juˈnaɪtɪd/",
+    "summary": "心往一处想劲往一处使的，铁板一块的",
+    "unit": 34
+  },
+  {
+    "id": 1653,
+    "word": "unity",
+    "phonetic": "/ˈjuːnəti/",
+    "summary": "亲密无间、谁也拆不散的整体和谐感",
+    "unit": 34
+  },
+  {
+    "id": 1654,
+    "word": "unify",
+    "phonetic": "/ˈjuːnɪfaɪ/",
+    "summary": "把散装的各方捏合成一个整体，消除分裂。",
+    "unit": 34
+  },
+  {
+    "id": 1655,
+    "word": "union",
+    "phonetic": "/ˈjuːniən/",
+    "summary": "抱团形成的联盟或工会，主打一个团结就是力量。",
+    "unit": 34
+  },
+  {
+    "id": 1656,
+    "word": "unit",
+    "phonetic": "/ˈjuːnɪt/",
+    "summary": "标准尺寸的小格子或单一组件，哪儿需要往哪搬。",
+    "unit": 34
+  },
+  {
+    "id": 1657,
+    "word": "knot",
+    "phonetic": "/nɒt/",
+    "summary": "绳子打成的死结，越扯越紧，解不开理还乱。",
+    "unit": 34
+  },
+  {
+    "id": 1658,
+    "word": "request",
+    "phonetic": "/rɪˈkwest/",
+    "summary": "客客气气地提要求、递申请，姿态比demand温和。",
+    "unit": 34
+  },
+  {
+    "id": 1659,
+    "word": "appeal",
+    "phonetic": "/əˈpiːl/",
+    "summary": "走投无路的强力呼吁，或是戳中你心巴的无限吸引力。",
+    "unit": 34
+  },
+  {
+    "id": 1660,
+    "word": "demand",
+    "phonetic": "/dɪˈmɑːnd/",
+    "summary": "理直气壮、带有压迫感的索要或刚需市场。",
+    "unit": 34
+  },
+  {
+    "id": 1661,
+    "word": "require",
+    "phonetic": "/rɪˈkwaɪə(r)/",
+    "summary": "硬性规定、少不了、缺之不行的客观需要。",
+    "unit": 34
+  },
+  {
+    "id": 1662,
+    "word": "requirement",
+    "phonetic": "/rɪˈkwaɪəmənt/",
+    "summary": "招聘简章或入学条件里列出的一条条硬杠杠。",
+    "unit": 34
+  },
+  {
+    "id": 1663,
+    "word": "inquire",
+    "phonetic": "/ɪnˈkwaɪə(r)/",
+    "summary": "打破砂锅问到底的打听、查询，主打一个‘我想知道’。",
+    "unit": 34
+  },
+  {
+    "id": 1664,
+    "word": "inquiry",
+    "phonetic": "/ɪnˈkwaɪəri/",
+    "summary": "打破砂锅问到底的正式调查与打听",
+    "unit": 34
+  },
+  {
+    "id": 1665,
+    "word": "vain",
+    "phonetic": "/veɪn/",
+    "summary": "自恋得要命却又白忙一场的虚空感",
+    "unit": 34
+  },
+  {
+    "id": 1666,
+    "word": "acquire",
+    "phonetic": "/əˈkwaɪə(r)/",
+    "summary": "把好东西一点点搞到手据为己有",
+    "unit": 34
+  },
+  {
+    "id": 1667,
+    "word": "acquisition",
+    "phonetic": "/ˌækwɪˈzɪʃn/",
+    "summary": "把宝贝或大公司吞并到手的那种成就感",
+    "unit": 34
+  },
+  {
+    "id": 1668,
+    "word": "available",
+    "phonetic": "/əˈveɪləbl/",
+    "summary": "随叫随到、随时能用、货源充足的便利感",
+    "unit": 34
+  },
+  {
+    "id": 1669,
+    "word": "availability",
+    "phonetic": "/əˌveɪləˈbɪləti/",
+    "summary": "还能不能买到、人现在有没有空的存货状态",
+    "unit": 34
+  },
+  {
+    "id": 1670,
+    "word": "media",
+    "phonetic": "/ˈmiːdiə/",
+    "summary": "无处不在、带风向的各类大众传媒",
+    "unit": 34
+  },
+  {
+    "id": 1671,
+    "word": "immediate",
+    "phonetic": "/ɪˈmiːdiət/",
+    "summary": "一秒都不能等、当场就要兑现的急迫感",
+    "unit": 34
+  },
+  {
+    "id": 1672,
+    "word": "immediately",
+    "phonetic": "/ɪˈmiːdiətli/",
+    "summary": "脚底抹油、火速马上干完的动作感",
+    "unit": 34
+  },
+  {
+    "id": 1673,
+    "word": "intermediate",
+    "phonetic": "/ˌɪntəˈmiːdiət/",
+    "summary": "不上不下、卡在中间的过渡状态",
+    "unit": 34
   },
   {
     "id": 1847,
