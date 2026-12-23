@@ -1,0 +1,966 @@
+[
+  {
+    "id": 1451,
+    "word": "light",
+    "phonetic": "/laɪt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "照亮黑暗的光明，或者拿在手里像羽毛一样轻飘飘的重量",
+      "imagery": "清晨第一缕阳光（light）刺破窗帘照进房间；或者你手里拎着一个装满空气的纸盒，几乎感觉不到重量（light）。同一个词，兼顾『光』与『轻』两种治愈体验。"
+    },
+    "usages": [
+      {
+        "chunk": "turn off the light",
+        "sentence": "Don't forget to turn off the light before you leave the room.",
+        "translation": "离开房间前别忘了关灯。",
+        "role": "开关照明显"
+      },
+      {
+        "chunk": "light meal",
+        "sentence": "I prefer to have a light meal before going to the gym.",
+        "translation": "我更喜欢去健身房前吃一顿清淡的便餐。",
+        "role": "食物清淡好消化"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "like",
+        "tip": "like 是喜欢或像，light 带个 t 是光或轻，别漏写关键辅音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "light",
+        "scenario": "既可指物理光线，也可指羽毛般的轻量。"
+      },
+      {
+        "word": "easy",
+        "scenario": "当形容词时，light 也可以指工作轻松、没有压力。"
+      }
+    ],
+    "memory_hook": "既能当『光芒』让人看见，又能当『轻』让人轻松，记住这个词生活会很光明且轻快。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1452,
+    "word": "lightning",
+    "phonetic": "/ˈlaɪtnɪŋ/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "雷雨天撕裂夜空的夺目闪电",
+      "imagery": "夏日暴雨前夕，黑压压的云层中突然『轰』地闪过一道雪白、刺眼的树枝状电光，紧接着就是震耳欲聋的雷声，这就是 lightning。"
+    },
+    "usages": [
+      {
+        "chunk": "lightning bolt",
+        "sentence": "A massive lightning bolt struck the tall oak tree in the park.",
+        "translation": "一道巨大的闪电劈中了公园里那棵高大的橡树。",
+        "role": "电闪雷鸣瞬间"
+      },
+      {
+        "chunk": "lightning fast",
+        "sentence": "The professional gamer made a lightning fast move to win the match.",
+        "translation": "这位职业玩家做出了闪电般迅速的操作赢得了比赛。",
+        "role": "形容速度极快"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lightening",
+        "tip": "注意拼写！lightning 没中间的 e，是名词『闪电』；lightening 带 e，是动词 lighten 的现在分词『减轻、变亮』。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lightning",
+        "scenario": "专指暴风雨天气中从云层划过的自然闪电。"
+      },
+      {
+        "word": "flash",
+        "scenario": "泛指任何闪光，如闪光灯的闪，不如 lightning 专属震撼。"
+      }
+    ],
+    "memory_hook": "light（光）+ n + ing，光在天上疯狂连线，就是闪电 lightning（注意中间没有 e）。",
+    "pos": "n."
+  },
+  {
+    "id": 1453,
+    "word": "thunder",
+    "phonetic": "/ˈθʌndər/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "乌云背后的震天巨响，自带压迫感与闪电绝配",
+      "imagery": "夏日暴风雨来临前，天边突然传来沉闷而震撼的轰隆声，连窗户玻璃都跟着震动，空气瞬间变得压抑。"
+    },
+    "usages": [
+      {
+        "chunk": "thunder and lightning",
+        "sentence": "We heard loud thunder and saw bright lightning in the sky.",
+        "translation": "我们听到天空中雷声轰鸣，闪电耀眼。",
+        "role": "自然现象"
+      },
+      {
+        "chunk": "steal someone's thunder",
+        "sentence": "He arrived at the party in a flashy car and stole my thunder.",
+        "translation": "他开着一辆炫酷的车来到派对，抢了我的风头。",
+        "role": "抢风头"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tender",
+        "tip": "tender中间是e（温柔的肉），thunder中间是un（轰隆的雷），千万别写混。"
+      },
+      {
+        "word": "hunger",
+        "tip": "hunger是肚子饿，thunder是天上打雷，词尾都是unger但前缀大不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "boom",
+        "scenario": "指沉闷的轰鸣声，比thunder更具现代感，常用于描述爆炸或生意大好。"
+      },
+      {
+        "word": "rumble",
+        "scenario": "指持续低沉的隆隆声，比如远处的雷鸣或肚子饿时发出的咕噜声。"
+      }
+    ],
+    "memory_hook": "打雷（thunder）时，天空像在发脾气（anger），把首字母换成th就是轰隆隆的雷声。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1454,
+    "word": "highlight",
+    "phonetic": "/ˈhaɪlaɪt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "用荧光笔重重画出来的全场最亮高光时刻",
+      "imagery": "在一本厚厚的书里，用黄色荧光笔把最关键的一句金句涂亮，或者在一场球赛集锦里最精彩的进球瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "highlight the importance of",
+        "sentence": "The report highlights the importance of regular exercise.",
+        "translation": "该报告强调了定期锻炼的重要性。",
+        "role": "强调凸显"
+      },
+      {
+        "chunk": "the highlight of the trip",
+        "sentence": "Seeing the aurora was the absolute highlight of our trip.",
+        "translation": "看到极光绝对是我们这次旅行的最高光时刻。",
+        "role": "高光亮点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "daylight",
+        "tip": "daylight是白天的阳光，highlight是高亮重点，后半部分都是light。"
+      },
+      {
+        "word": "flashlight",
+        "tip": "flashlight是手电筒，别把highlight当成照亮工具了，它指抽象的高光点。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "emphasize",
+        "scenario": "强调、着重指出，多用于学术或正式发言中。"
+      },
+      {
+        "word": "spotlight",
+        "scenario": "聚光灯，比highlight更有舞台感，意为成为众人瞩目的焦点。"
+      }
+    ],
+    "memory_hook": "high（高的）+ light（光），把最顶上的光照下来，自然就是“高光亮点”或“强调”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1455,
+    "word": "delight",
+    "phonetic": "/dɪˈlaɪt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "心里乐开了花的纯粹狂喜与极致享受",
+      "imagery": "收到心心念念已久的礼物时，忍不住咧开嘴笑出声，那种从心底涌上来的快乐让人整个人都发光。"
+    },
+    "usages": [
+      {
+        "chunk": "to my great delight",
+        "sentence": "To my great delight, I passed the driving test on the first try.",
+        "translation": "令我无比高兴的是，我一次就通过了驾照考试。",
+        "role": "令人高兴的是"
+      },
+      {
+        "chunk": "take delight in",
+        "sentence": "She takes delight in helping stray animals find a home.",
+        "translation": "她以帮助流浪动物找到家为乐。",
+        "role": "以……为乐"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "daylight",
+        "tip": "长相有点像，但delight是快乐，中间是li不是day。"
+      },
+      {
+        "word": "delete",
+        "tip": "delete是删除，delight是快乐，千万别把快乐给删掉了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "joy",
+        "scenario": "最基础的快乐，泛指一切开心的情绪。"
+      },
+      {
+        "word": "pleasure",
+        "scenario": "偏向愉悦感、满足感，常用于礼貌客套（It's a pleasure）。"
+      }
+    ],
+    "memory_hook": "de（向下）+ light（光），乌云散开阳光照进心里，瞬间充满了“喜悦与快乐”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1456,
+    "word": "delighted",
+    "phonetic": "/dɪˈlaɪtɪd/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "脸上带着灿烂笑容的超级开心与欣喜",
+      "imagery": "面试官微笑着对你说“你被录用了”，你挂掉电话那一刻激动得直搓手，浑身轻松又充满喜悦。"
+    },
+    "usages": [
+      {
+        "chunk": "delighted to meet you",
+        "sentence": "I am absolutely delighted to meet you in person.",
+        "translation": "很高兴能亲自见到你。",
+        "role": "客套寒暄"
+      },
+      {
+        "chunk": "delighted with the result",
+        "sentence": "She was delighted with her new haircut.",
+        "translation": "她对自己的新发型非常满意高兴。",
+        "role": "感到高兴"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "delighting",
+        "tip": "delighting是动词ing形式（令人高兴的），delighted通常形容人感到高兴。"
+      },
+      {
+        "word": "deleted",
+        "tip": "千万别跟delete的过去分词弄混，一个是高兴一个是删掉。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "glad",
+        "scenario": "普通的开心、高兴，语气比较家常。"
+      },
+      {
+        "word": "thrilled",
+        "scenario": "极度兴奋、狂喜，比delighted情绪更激昂。"
+      }
+    ],
+    "memory_hook": "在delight（快乐）后面加个ed，变成形容词，专门用来形容人心里“感到高兴的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1457,
+    "word": "sorrow",
+    "phonetic": "/ˈsɑːroʊ/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "心里空落落的、沉甸甸的深切悲伤与哀痛",
+      "imagery": "深夜独自坐在窗前看着落雨，心里涌起一股无法排解的惆怅与苦涩，眼泪在眼眶里打转。"
+    },
+    "usages": [
+      {
+        "chunk": "deep sorrow",
+        "sentence": "He expressed his deep sorrow over the tragic loss.",
+        "translation": "他对这一悲惨的损失表达了深深的悲痛。",
+        "role": "深切悲痛"
+      },
+      {
+        "chunk": "turn sorrow into strength",
+        "sentence": "We must turn our sorrow into strength to rebuild our town.",
+        "translation": "我们必须把悲伤化为力量来重建小镇。",
+        "role": "化悲痛为力量"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "borrow",
+        "tip": "borrow是借，sorrow是悲伤，仅仅把b换成s，意思天差地别。"
+      },
+      {
+        "word": "narrow",
+        "tip": "narrow是狭窄的，sorrow是悲伤，不要把r和s记混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grief",
+        "scenario": "通常指经历重大打击（如生离死别）带来的剧烈悲痛。"
+      },
+      {
+        "word": "sadness",
+        "scenario": "最日常、最普通的难过和悲伤情绪。"
+      }
+    ],
+    "memory_hook": "借（borrow）东西不还让人头疼，心里充满“sorrow（悲伤）”。",
+    "pos": "n."
+  },
+  {
+    "id": 1458,
+    "word": "sorrowful",
+    "phonetic": "/ˈsɑːroʊfl/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "挂着泪痕、满脸写着悲伤与凄凉的模样",
+      "imagery": "电影里主角看着离去的背影，眼神黯淡无光，嘴角向下垂着，散发着一股让人心碎的哀伤气息。"
+    },
+    "usages": [
+      {
+        "chunk": "sorrowful eyes",
+        "sentence": "The stray dog looked at me with sorrowful eyes.",
+        "translation": "那只流浪狗用悲伤的眼神看着我。",
+        "role": "悲伤的眼神"
+      },
+      {
+        "chunk": "sorrowful news",
+        "sentence": "We were shocked to hear the sorrowful news.",
+        "translation": "听到这个令人悲伤的消息，我们都震惊了。",
+        "role": "令人悲伤的消息"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sorrow",
+        "tip": "sorrow是名词（悲伤），sorrowful加了ful变成形容词（悲伤的）。"
+      },
+      {
+        "word": "doubtful",
+        "tip": "doubtful是怀疑的，sorrowful是悲伤的，后缀都是ful。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tragic",
+        "scenario": "偏向悲剧性的、惨烈的，语气更重。"
+      },
+      {
+        "word": "mournful",
+        "scenario": "带有哀悼、悲痛欲绝意味的悲伤，常用于葬礼或极其伤感的氛围。"
+      }
+    ],
+    "memory_hook": "sorrow（悲伤）+ ful（充满的），满脑子、满眼睛都是悲伤，就是“sorrowful”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1459,
+    "word": "pray",
+    "phonetic": "/preɪ/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "双手合十、虔诚地向老天爷或神明默默祈祷",
+      "imagery": "考场外焦急等待的家长，或者面对流星闭上双眼暗暗许愿，把所有的希望寄托于虚空中的保佑。"
+    },
+    "usages": [
+      {
+        "chunk": "pray for",
+        "sentence": "Let's pray for peace and safety in the world.",
+        "translation": "让我们为世界的和平与安全祈祷吧。",
+        "role": "祈祷求福"
+      },
+      {
+        "chunk": "pray that",
+        "sentence": "I pray that everything goes well with your surgery.",
+        "translation": "我祈祷你的手术一切顺利。",
+        "role": "祈愿希望"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "play",
+        "tip": "play是玩，pray多了一个r（代表river或right），千万别把祈祷写成玩耍。"
+      },
+      {
+        "word": "prey",
+        "tip": "prey是猎物，发音完全一样，但意义天差地别，祈祷用pray。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beg",
+        "scenario": "乞求、恳求，语气比pray更卑微、更急切。"
+      },
+      {
+        "word": "wish",
+        "scenario": "心愿、祝愿，不一定带有宗教或极其虔诚的色彩。"
+      }
+    ],
+    "memory_hook": "把play（玩）中间的l换成r，就变成了双手合十“祈祷（pray）”。",
+    "pos": "v."
+  },
+  {
+    "id": 1460,
+    "word": "depend",
+    "phonetic": "/dɪˈpend/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "把自己的身家性命或决定权完全挂在别人身上",
+      "imagery": "就像攀岩时整个人悬挂在安全绳上，绳子那头的人稳不稳，决定了你的生死存亡。"
+    },
+    "usages": [
+      {
+        "chunk": "depend on",
+        "sentence": "Success depends heavily on your hard work and attitude.",
+        "translation": "成功在很大程度上取决于你的努力和态度。",
+        "role": "取决于"
+      },
+      {
+        "chunk": "you can depend on me",
+        "sentence": "Don't worry, you can always depend on me.",
+        "translation": "别担心，你永远可以信任我（靠得住我）。",
+        "role": "依靠信任"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "defend",
+        "tip": "defend是防守，depend是依赖，首字母一样，中间f和p要分清。"
+      },
+      {
+        "word": "append",
+        "tip": "append是附加，depend是依赖，字形极像但意思不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rely",
+        "scenario": "依赖、指望，通常与on连用，与depend几乎可以完美互换。"
+      },
+      {
+        "word": "count",
+        "scenario": "指望（count on），口语中非常常用，很地道。"
+      }
+    ],
+    "memory_hook": "de（向下）+ pend（悬挂），像挂在藤蔓上一样，必须“依靠（depend）”外力支撑。",
+    "pos": "v."
+  },
+  {
+    "id": 1461,
+    "word": "dependent",
+    "phonetic": "/dɪˈpendənt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "离了别人就活不下去的依附状态",
+      "imagery": "刚出生的小袋鼠必须紧紧扒拉着妈妈的育儿袋，吃喝拉撒全靠妈妈，一点也独立不了。"
+    },
+    "usages": [
+      {
+        "chunk": "dependent on parents",
+        "sentence": "College students should not remain financially dependent on their parents.",
+        "translation": "大学生不应该在经济上继续依赖父母。",
+        "role": "经济依赖"
+      },
+      {
+        "chunk": "be heavily dependent on",
+        "sentence": "Many industries are heavily dependent on fossil fuels.",
+        "translation": "许多行业高度依赖化石燃料。",
+        "role": "高度依赖"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "independent",
+        "tip": "加了否定前缀in就是独立，不加in就是dependent（依赖的），千万看清首字母。"
+      },
+      {
+        "word": "defendant",
+        "tip": "法庭上的被告，别把dependent（依赖的）当成法律词汇了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reliant",
+        "scenario": "依赖的，常用于技术、能源或经济对某事物的过度依赖。"
+      },
+      {
+        "word": "hooked",
+        "scenario": "上瘾的、离不开的（口语化表达）。"
+      }
+    ],
+    "memory_hook": "depend（依靠）+ ent（形容词后缀），变成“依赖的、从属的”，反义词加in即可。",
+    "pos": "adj."
+  },
+  {
+    "id": 1462,
+    "word": "independent",
+    "phonetic": "/ˌɪndɪˈpendənt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "大路朝天各走一边，老子经济精神全自主的酷飒感",
+      "imagery": "年轻人毕业后第一天搬进自己的小公寓，房租水电全靠自己双手赚来，再也不用听爸妈唠叨。"
+    },
+    "usages": [
+      {
+        "chunk": "independent woman",
+        "sentence": "She is a financially independent woman who loves her career.",
+        "translation": "她是一位热爱事业、经济独立的女性。",
+        "role": "独立女性"
+      },
+      {
+        "chunk": "become independent",
+        "sentence": "Children eventually grow up and become independent.",
+        "translation": "孩子们最终会长大并变得独立。",
+        "role": "变得独立"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dependent",
+        "tip": "少了个in，意思直接从“独立”变成“依赖”，考试时千万别漏写前缀。"
+      },
+      {
+        "word": "intendent",
+        "tip": "冷门词，意为主管，极易和independent混淆拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "autonomous",
+        "scenario": "自治的、自主的，多用于地区、机构或高科技系统。"
+      },
+      {
+        "word": "self-reliant",
+        "scenario": "自力更生的，强调不求他人、自己搞定一切的硬汉精神。"
+      }
+    ],
+    "memory_hook": "in（不）+ dependent（依赖的），“不依赖别人的”就是“独立的（independent）”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1463,
+    "word": "independence",
+    "phonetic": "/ˌɪndɪˈpendəns/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "自己能当家作主、不再依附别人的自由状态",
+      "imagery": "小鸟终于扇动翅膀飞出父母筑的温暖巢穴，自己在狂风中展翅高飞，双脚踏在属于自己的土地上，再也不用看别人的脸色吃饭。"
+    },
+    "usages": [
+      {
+        "chunk": "gain independence",
+        "sentence": "The country fought hard to gain independence from colonial rule.",
+        "translation": "这个国家为赢得脱离殖民统治的独立进行了坚决的斗争。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "financial independence",
+        "sentence": "She achieved financial independence by starting her own business at twenty-five.",
+        "translation": "她通过在二十五岁时创业，实现了经济独立。",
+        "role": "高频场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dependent",
+        "tip": "后缀不同。dependent（末尾是ent）是形容词‘依赖的’，而independence（末尾是ence）是其名词形式‘独立’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "freedom",
+        "scenario": "强调无拘无束、行动不受限制的广泛自由。"
+      },
+      {
+        "word": "autonomy",
+        "scenario": "更偏向政治、机构或个人的‘自治、自主权’，学术或正式场合常用。"
+      }
+    ],
+    "memory_hook": "in（不）+ depend（依靠）+ ence（名词后缀），连起来就是‘不再靠别人，自己顶天立地’。",
+    "pos": "n."
+  },
+  {
+    "id": 1464,
+    "word": "rely",
+    "phonetic": "/rɪˈlaɪ/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "把重担托付给别人，心里才踏实的依靠感",
+      "imagery": "你走累了直接往一张舒服的大沙发上一瘫，全身重量都交托出去；或者背后有兄弟撑腰，你心里特别有底气。"
+    },
+    "usages": [
+      {
+        "chunk": "rely on someone",
+        "sentence": "You can always rely on him when things get tough.",
+        "translation": "遇到困难时，你总可以指望他。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "rely heavily on",
+        "sentence": "Modern businesses rely heavily on cloud computing.",
+        "translation": "现代企业高度依赖云计算。",
+        "role": "商务高频"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reply",
+        "tip": "拼写很像但多了一个p。reply是‘回复’，rely是‘依靠’，千万别写成‘依靠邮件’变成‘回复邮件’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "depend",
+        "scenario": "最常用的近义词，通常结构也是 depend on，口语中可完全互换。"
+      },
+      {
+        "word": "count on",
+        "scenario": "更口语化，像是在数着指望某人，很有温度和人情味。"
+      }
+    ],
+    "memory_hook": "re（反复）+ ly（连线），反复和某人连在一起，因为你习惯‘依赖’他。",
+    "pos": "v."
+  },
+  {
+    "id": 1465,
+    "word": "reliable",
+    "phonetic": "/rɪˈlaɪəbl/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "靠得住、掉链子时永远能找到的踏实感",
+      "imagery": "一把用了十年的老雨伞，无论外面怎么狂风暴雨，它撑开就从不漏水；或者一个答应你八点到，七点五十就准时出现的靠谱朋友。"
+    },
+    "usages": [
+      {
+        "chunk": "reliable source",
+        "sentence": "I heard this news from a very reliable source.",
+        "translation": "我是从一个非常可靠的渠道听到这个消息的。",
+        "role": "高频搭配"
+      },
+      {
+        "chunk": "a reliable car",
+        "sentence": "My old car is not fancy, but it is extremely reliable.",
+        "translation": "我的旧车虽然不豪华，但极为皮实耐用。",
+        "role": "生活场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reliant",
+        "tip": "reliant 是‘依赖别人的’（贬义或中性），reliable 是‘值得你依赖的’（褒义）。一字之差，立场相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dependable",
+        "scenario": "意思几乎一样，强调无论何时何地都值得信赖。"
+      },
+      {
+        "word": "trustworthy",
+        "scenario": "偏向人品或数据‘值得信任、诚实正直’。"
+      }
+    ],
+    "memory_hook": "rely（依靠）+ able（能……的），能让人放心去靠的，就是‘靠谱的、可信赖的’。",
+    "pos": "adj."
+  },
+  {
+    "id": 1466,
+    "word": "compensate",
+    "phonetic": "/ˈkɒmpenseɪt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "亏欠了就去填平，用别的好处把损失补回来",
+      "imagery": "天平的一头因为失误往下沉了，你赶紧在另一头猛加筹码，让它重新恢复平衡；或者加班太累了，周末狂吃一顿大餐来‘补偿’自己。"
+    },
+    "usages": [
+      {
+        "chunk": "compensate for",
+        "sentence": "Hard work can compensate for a lack of natural talent.",
+        "translation": "勤奋可以弥补天资的不足。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "compensate victims",
+        "sentence": "The airline refused to compensate passengers for the delayed flight.",
+        "translation": "航空公司拒绝就航班延误向乘客进行赔偿。",
+        "role": "商务场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "complain",
+        "tip": "虽然开头都是 comp，但 complain 是‘抱怨’，compensate 是‘补偿/赔偿’，行动派和牢骚王的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "make up for",
+        "scenario": "最地道的日常口语表达，意思是‘弥补、补救’。"
+      },
+      {
+        "word": "offset",
+        "scenario": "多用于商业或数据上‘抵消、平衡’负面影响。"
+      }
+    ],
+    "memory_hook": "com（全部）+ pens（称重、悬挂）+ ate（动词后缀），把两头放在秤上称平，进行‘补偿’。",
+    "pos": "v."
+  },
+  {
+    "id": 1467,
+    "word": "compensation",
+    "phonetic": "/ˌkɒmpenˈseɪʃn/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "受了委屈或损失后，拿到的实打头补偿金",
+      "imagery": "工伤工人拿到的一厚沓现金支票，或者因航班取消而收到的高额代金券，抚平了受损的心灵。"
+    },
+    "usages": [
+      {
+        "chunk": "ask for compensation",
+        "sentence": "The injured worker demanded compensation from the company.",
+        "translation": "受伤的工人要求公司给予赔偿。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "compensation package",
+        "sentence": "They offered a very attractive salary and compensation package.",
+        "translation": "他们提供了一份极具吸引力的薪酬福利待遇。",
+        "role": "职场高频"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conversation",
+        "tip": "形近易混。conversation 是‘谈话、聊天’，而 compensation 是‘赔偿、薪酬’，聊天可不能当赔偿金。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reparations",
+        "scenario": "通常指国家或战争层面的巨额‘战争赔款、官方赔偿’。"
+      },
+      {
+        "word": "severance",
+        "scenario": "专门指员工被解雇时拿到的‘遣散费、离职补偿’。"
+      }
+    ],
+    "memory_hook": "由动词 compensate 变来的名词，把 -ate 改成 -ation，表示‘补偿、赔偿金’的结果。",
+    "pos": "n."
+  },
+  {
+    "id": 1468,
+    "word": "desert",
+    "phonetic": "/ˈdezət/ (n.) /dɪˈzɜːt/ (v.)",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "沙子连天的死寂荒漠，或是关键时刻狠心抛弃队友",
+      "imagery": "名词时是滚烫无垠、不见水源的撒哈拉大沙漠；动词时是一个人在危急关头丢下同伴，自己一个人偷偷溜之大吉。"
+    },
+    "usages": [
+      {
+        "chunk": "sahara desert",
+        "sentence": "It is extremely difficult to survive in the desert without water.",
+        "translation": "没有水，在沙漠里生存极其艰难。",
+        "role": "名词场景"
+      },
+      {
+        "chunk": "deserted streets",
+        "sentence": "He chose to desert his family when they needed him most.",
+        "translation": "当家人最需要他的时候，他却选择抛弃了他们。",
+        "role": "动词场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dessert",
+        "tip": "双s的 dessert 是饭后甜点（s多一点，所以你想多吃一口甜品），单s的 desert 是沙漠或抛弃。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "abandon",
+        "scenario": "作为动词时与 desert 意思高度重合，指‘无情抛弃、丢弃’。"
+      },
+      {
+        "word": "wasteland",
+        "scenario": "强调一片荒芜、寸草不生的废土荒原。"
+      }
+    ],
+    "memory_hook": "注意它有两个音标。重音在前（desert）是干旱的‘沙漠’；重音在后（desert）是‘抛弃、开小差’。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1469,
+    "word": "insert",
+    "phonetic": "/ɪnˈsɜːt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "咔哒一声，严丝合缝地塞进去",
+      "imagery": "把U盘精准对准电脑USB接口，用力一推，‘咔哒’完美插入；或者把钥匙插进门锁孔里准备转动。"
+    },
+    "usages": [
+      {
+        "chunk": "insert the coin",
+        "sentence": "Please insert your card and enter your PIN.",
+        "translation": "请插入您的卡并输入密码。",
+        "role": "生活高频"
+      },
+      {
+        "chunk": "insert a picture",
+        "sentence": "You can easily insert images into this document.",
+        "translation": "你可以轻松地在这个文档里插入图片。",
+        "role": "办公场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expert",
+        "tip": "虽然尾巴都是 ert，但 expert 是‘专家’，insert 是动词‘插入’，别把专家塞进电脑里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "put in",
+        "scenario": "最朴素的日常说法，就是‘放进去、塞进去’。"
+      },
+      {
+        "word": "introduce",
+        "scenario": "抽象或正式地指‘引入、插入（观点、章节）’。"
+      }
+    ],
+    "memory_hook": "in（里面）+ sert（放置），放进里面去，就是‘插入、嵌入’。",
+    "pos": "v."
+  },
+  {
+    "id": 1470,
+    "word": "section",
+    "phonetic": "/ˈsekʃn/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "用刀切开后，整整齐齐的一个个小区域",
+      "imagery": "橙子被横切开后露出的一瓣一瓣果肉，或者超市里分门别类的‘生鲜区’、‘零食区’货架。"
+    },
+    "usages": [
+      {
+        "chunk": "a VIP section",
+        "sentence": "We booked seats in the VIP section of the stadium.",
+        "translation": "我们在体育场的贵宾区预订了座位。",
+        "role": "高频搭配"
+      },
+      {
+        "chunk": "business section",
+        "sentence": "I always read the business section of the newspaper first.",
+        "translation": "我总是先看报纸的商业版块。",
+        "role": "阅读场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "season",
+        "tip": "容易在拼写上眼花。season 是‘季节’，section 是‘部分、部门、版块’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "part",
+        "scenario": "最通用的大白话，指任何整体中的‘一部分’。"
+      },
+      {
+        "word": "segment",
+        "scenario": "强调像切香肠一样被清晰划分出来的‘片段、区段’。"
+      }
+    ],
+    "memory_hook": "sect（切割）+ ion（名词后缀），像切西瓜一样切成的一小块，就是‘部分、部门’。",
+    "pos": "n."
+  },
+  {
+    "id": 1471,
+    "word": "detect",
+    "phonetic": "/dɪˈtekt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "火眼金睛，把藏得很深的小秘密揪出来",
+      "imagery": "福尔摩斯拿着放大镜在放大镜下寻找微小的指纹，或者空气净化器突然亮起红灯，敏锐地捕捉到了屋里的二手烟。"
+    },
+    "usages": [
+      {
+        "chunk": "detect a change",
+        "sentence": "The sensor can detect even the slightest change in temperature.",
+        "translation": "这个传感器能够检测到温度哪怕最微小的变化。",
+        "role": "科技场景"
+      },
+      {
+        "chunk": "detect early signs",
+        "sentence": "Regular checkups help to detect diseases early.",
+        "translation": "定期体检有助于早期发现疾病。",
+        "role": "健康搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "protect",
+        "tip": "protect 是‘保护’（把危险挡在外面），detect 是‘侦测、发现’（把隐藏的揪出来），字母只差首字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "discover",
+        "scenario": "泛指‘发现’新大陆或新东西，不一定带有侦破隐蔽事物的意味。"
+      },
+      {
+        "word": "spot",
+        "scenario": "口语中常说‘一眼认出、瞄准发现’，强调眼尖。"
+      }
+    ],
+    "memory_hook": "de（向下、去掉）+ tect（遮盖），把遮盖的东西揭开，‘侦测、发现’真相。",
+    "pos": "v."
+  },
+  {
+    "id": 1472,
+    "word": "detection",
+    "phonetic": "/dɪˈtekʃn/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "雷达扫描般的精准捕捉与排查过程",
+      "imagery": "机场安检门发出‘滴——’的警报声，瞬间揪出了夹带的金属，整个‘揪出、探测’的过程就是 detection。"
+    },
+    "usages": [
+      {
+        "chunk": "early detection",
+        "sentence": "Early detection of cancer saves thousands of lives every year.",
+        "translation": "癌症的早期筛查每年挽救了成千上万人的生命。",
+        "role": "医疗场景"
+      },
+      {
+        "chunk": "metal detection",
+        "sentence": "Metal detection is required at all airport security gates.",
+        "translation": "所有机场安检门都必须进行金属探测。",
+        "role": "安全场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "direction",
+        "tip": "direction 是‘方向’（指导你去哪），detection 是‘侦测、检测’（检查有没有问题），千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "screening",
+        "scenario": "多用于大规模的‘筛查、初检’（如机场安检或医学普查）。"
+      },
+      {
+        "word": "discovery",
+        "scenario": "偏向‘新发现’的结果，而 detection 更强调技术手段的‘侦测过程’。"
+      }
+    ],
+    "memory_hook": "由动词 detect 衍生出的名词，-tion 结尾，表示‘侦测、探测、检测’的动作结果。",
+    "pos": "n."
+  }
+]
