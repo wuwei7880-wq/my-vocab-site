@@ -1,0 +1,892 @@
+[
+  {
+    "id": 951,
+    "word": "resist",
+    "phonetic": "/rɪˈzɪst/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "双脚死死蹬地，拼命抵抗外来的诱惑或压力。",
+      "imagery": "减肥期间深夜面对诱人的炸鸡，你咽着口水把外卖软件关掉，这就是在抵抗诱惑。"
+    },
+    "usages": [
+      {
+        "chunk": "resist temptation",
+        "sentence": "It is hard to resist temptation when shopping on sale.",
+        "translation": "大促打折时很难抵挡住购物的诱惑。",
+        "role": "抵抗诱惑"
+      },
+      {
+        "chunk": "resist arrest",
+        "sentence": "The suspect tried to resist arrest and was tackled.",
+        "translation": "嫌疑人试图抗拒拘捕而被扑倒制服。",
+        "role": "抗拒执法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assist",
+        "tip": "re- 是反向抵抗，as- 是协助，前缀决定了它们完全相反的方向。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "resist",
+        "scenario": "指本能地抗拒外力、诱惑或攻击。"
+      },
+      {
+        "word": "withstand",
+        "scenario": "强调经受住、顶住巨大压力或考验而不崩溃。"
+      }
+    ],
+    "memory_hook": "re（往回）+ sist（站立）-> 顶着外力往回站，死守阵地，这就是“抵抗、忍住”。",
+    "pos": "v."
+  },
+  {
+    "id": 952,
+    "word": "resistant",
+    "phonetic": "/rɪˈzɪstənt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "身上像长了盾牌，对外界的攻击、病菌或压力死扛不买账。",
+      "imagery": "想象你手里拿一块防刮手机膜，或者一个防摔的军工级手机壳，任凭外力怎么划怎么砸，表面就是不留一点痕迹，这就是抗造、抗拒的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "water-resistant",
+        "sentence": "This outdoor jacket is highly water-resistant and windproof.",
+        "translation": "这件户外夹克防水防风性能极佳。",
+        "role": "复合形容词"
+      },
+      {
+        "chunk": "remain resistant to change",
+        "sentence": "Older employees often remain resistant to new management policies.",
+        "translation": "老员工往往对新的管理政策抱有抗拒心理。",
+        "role": "状态描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "instance",
+        "tip": "后缀不同，resistant以ant结尾（形容词，抗拒的），instance以ce结尾（名词，例子）。"
+      },
+      {
+        "word": "consistent",
+        "tip": "前缀虽都有sist，但resistant强调对抗（re-往回顶），consistent强调始终一致（con-聚在一起）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "immune",
+        "scenario": "强调像打了疫苗一样天然免疫，常用于医学或不受外界侵害。"
+      },
+      {
+        "word": "defiant",
+        "scenario": "强调公开的挑衅和反叛，带有一点叛逆的刺头色彩。"
+      }
+    ],
+    "memory_hook": "re（往回）+ sist（站立）= 往后一站死活不听指挥，妥妥的抗拒、不买账。",
+    "pos": "adj."
+  },
+  {
+    "id": 953,
+    "word": "resistance",
+    "phonetic": "/rɪˈzɪstəns/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "横在中间的那股硬抗的阻力和推不开的墙。",
+      "imagery": "推一扇生锈的铁门，你使多大劲，门就回弹多大劲。这股顶着你、不让你轻松推进的力量，就是阻力和反抗情绪。"
+    },
+    "usages": [
+      {
+        "chunk": "face strong resistance",
+        "sentence": "The new tax reform faced fierce resistance from the public.",
+        "translation": "这项新的税制改革遭到公众的强烈反对。",
+        "role": "遭遇阻力"
+      },
+      {
+        "chunk": "the path of least resistance",
+        "sentence": "People naturally tend to choose the path of least resistance.",
+        "translation": "人们天生倾向于选择阻力最小的道路。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assistance",
+        "tip": "长得极像，但as-开头是帮忙（帮助），re-开头是阻拦（阻力）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "opposition",
+        "scenario": "多用于政治或立场上的反对、对抗力量。"
+      },
+      {
+        "word": "friction",
+        "scenario": "强调人际或行动中产生的摩擦力和阻碍感。"
+      }
+    ],
+    "memory_hook": "resistant去掉t换成ce，形容词变名词，直接指代那股挡路的阻力。",
+    "pos": "n."
+  },
+  {
+    "id": 954,
+    "word": "consist",
+    "phonetic": "/kənˈsɪst/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "一堆东西聚在一块儿，共同搭起这个完整骨架。",
+      "imagery": "就像拼乐高积木，大城堡是由成百上千个小塑料块‘立’在一起组成的。这就是‘由……组成’的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "consist of",
+        "sentence": "A balanced diet should consist of various fresh vegetables and fruits.",
+        "translation": "均衡的饮食应该包含各种新鲜蔬菜和水果。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "consist in",
+        "sentence": "True happiness does not consist in wealth, but in peace of mind.",
+        "translation": "真正的幸福不在于财富，而在于内心安宁。",
+        "role": "本质在于"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exist",
+        "tip": "ex-（存在）长得很像，但consist强调由啥组成（内部结构），exist只管活着（客观存在）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "be composed of",
+        "scenario": "最地道的被动结构替代，强调成分构成。"
+      },
+      {
+        "word": "make up",
+        "scenario": "口语常用，但主谓顺序正好相反（成分 make up 整体）。"
+      }
+    ],
+    "memory_hook": "con（共同）+ sist（站立）= 大家伙站在一起，撑起了一个整体。",
+    "pos": "v."
+  },
+  {
+    "id": 955,
+    "word": "consistent",
+    "phonetic": "/kənˈsɪstənt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "步调从头到尾稳如老狗，绝不搞偷工减料或三心二意。",
+      "imagery": "就像老字号的葱油面，你去年吃是这个味，今年吃还是这个味，出品极其稳定，这就是靠谱、前后一致。"
+    },
+    "usages": [
+      {
+        "chunk": "consistent quality",
+        "sentence": "The cafe is famous for its warm service and consistent coffee quality.",
+        "translation": "这家咖啡馆以热情的服务和始终如一的咖啡品质闻名。",
+        "role": "品质稳定"
+      },
+      {
+        "chunk": "consistent with",
+        "sentence": "His latest action is not consistent with his previous promise.",
+        "translation": "他最近的举动和之前的承诺前后矛盾（不一致）。",
+        "role": "与……相符"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "istant",
+        "tip": "无此单词，切勿把consistent当成instant的变体，中间多了一个sist。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "constant",
+        "scenario": "强调一成不变或持续不断，不如consistent侧重‘逻辑或标准的始终如一’。"
+      },
+      {
+        "word": "steady",
+        "scenario": "侧重物理或状态上的平稳，不晃荡。"
+      }
+    ],
+    "memory_hook": "consist（组成）+ ent（形容词后缀）= 每个部分都站得整整齐齐，前后标准始终如一。",
+    "pos": "adj."
+  },
+  {
+    "id": 956,
+    "word": "consistently",
+    "phonetic": "/kənˈsɪstəntli/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "一次又一次、雷打不动地老样子输出。",
+      "imagery": "就像公司里那个从来不迟到、每天早晨9点准时打卡的同事，持续数月如一日，这就是‘一贯地、总是’。"
+    },
+    "usages": [
+      {
+        "chunk": "consistently perform well",
+        "sentence": "She has consistently performed well in all major exams.",
+        "translation": "她在所有期末大考中一直保持着优秀的发挥。",
+        "role": "持续优秀"
+      },
+      {
+        "chunk": "consistently exceed expectations",
+        "sentence": "Our team consistently exceeds sales targets every quarter.",
+        "translation": "我们团队每个季度都稳稳地超额完成销售目标。",
+        "role": "稳定超常"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "constantly",
+        "tip": "constantly是频繁、老是（有点烦人）；consistently是稳定、一贯（靠谱褒义）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "invariably",
+        "scenario": "毫无例外地，每次都这样，语气更绝对。"
+      },
+      {
+        "word": "always",
+        "scenario": "普通副词，但没有consistently强调‘历经时间考验的稳定性’。"
+      }
+    ],
+    "memory_hook": "consistent把t变成cy再加ly，副词形式，专门形容动作的‘雷打不动、一贯如此’。",
+    "pos": "adv."
+  },
+  {
+    "id": 957,
+    "word": "inconsistent",
+    "phonetic": "/ˌɪnkənˈsɪstənt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "前言不搭后语，今天一套明天一套，极其不靠谱。",
+      "imagery": "就像天气预报说大晴天结果出门暴雨，或者男朋友答应得好好的转头就忘，主打一个‘反复无常、对不上号’。"
+    },
+    "usages": [
+      {
+        "chunk": "inconsistent results",
+        "sentence": "The lab experiment failed because of inconsistent data.",
+        "translation": "实验室实验失败了，因为数据前后矛盾、不稳定。",
+        "role": "数据混乱"
+      },
+      {
+        "chunk": "inconsistent behavior",
+        "sentence": "His inconsistent behavior makes it hard for others to trust him.",
+        "translation": "他反复无常的言行让别人很难信任他。",
+        "role": "性格缺陷"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "insistent",
+        "tip": "长得像双胞胎，in-sistent是死缠烂打非要（坚持的），in-con-sistent是前后矛盾（不一致的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "erratic",
+        "scenario": "形容轨迹像喝醉酒一样飘忽不定、无法预测。"
+      },
+      {
+        "word": "patchy",
+        "scenario": "形容水平时好时坏、参差不齐。"
+      }
+    ],
+    "memory_hook": "in（不）+ consistent（一致的）= 脑回路左右摇摆，完全对不上号，前后矛盾。",
+    "pos": "adj."
+  },
+  {
+    "id": 958,
+    "word": "ongoing",
+    "phonetic": "/ˈɒnɡəʊɪŋ/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "车子正开在路上没停，事情还在轰轰烈烈进行中。",
+      "imagery": "就像高速路上正在修路的施工现场，锥形桶摆着，机器轰鸣，虽然还没完工，但它正在发生、正在推进。"
+    },
+    "usages": [
+      {
+        "chunk": "ongoing project",
+        "sentence": "We are currently recruiting volunteers for an ongoing research project.",
+        "translation": "我们目前正在为一个正在进行中的研究项目招募志愿者。",
+        "role": "进行中的项目"
+      },
+      {
+        "chunk": "ongoing debate",
+        "sentence": "There is an ongoing debate about the ethics of artificial intelligence.",
+        "translation": "关于人工智能的伦理问题，目前正展开激烈的讨论（讨论仍在持续）。",
+        "role": "持续的争论"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "outgoing",
+        "tip": "out-going是性格外向、爱往外跑的；on-going是事情正在进行、没结束的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "current",
+        "scenario": "当前正发生的，但不如ongoing强调‘动态的持续推进感’。"
+      },
+      {
+        "word": "continuing",
+        "scenario": "持续不断的，侧重时间上的延续。"
+      }
+    ],
+    "memory_hook": "on（在上面/向前）+ going（走着）= 车轱辘还在往前滚，事情正在进行中。",
+    "pos": "adj."
+  },
+  {
+    "id": 959,
+    "word": "instant",
+    "phonetic": "/ˈɪnstənt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "眨眼功夫，连一秒钟都不带等的极速快感。",
+      "imagery": "想象深夜加班泡一桶康师傅红烧牛肉面，开水冲进去，3分钟泡好，或者直接捏碎干吃。这种无需等待、立刻兑现的快乐就是instant。"
+    },
+    "usages": [
+      {
+        "chunk": "instant noodles",
+        "sentence": "College students love eating instant noodles during late-night study sessions.",
+        "translation": "大学生喜欢在深夜学习时吃方便面。",
+        "role": "方便面"
+      },
+      {
+        "chunk": "instant success",
+        "sentence": "Nobody expected the small startup to become an instant hit overnight.",
+        "translation": "谁也没想到这家小初创公司会一夜爆红（获得即时成功）。",
+        "role": "瞬间成功"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "instance",
+        "tip": "instant以t结尾（形容词，即刻的），instance以ce结尾（名词，例子）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "immediate",
+        "scenario": "立刻、马上采取行动，语气正式一些。"
+      },
+      {
+        "word": "prompt",
+        "scenario": "动作迅速、敏捷，常形容回复或服务很及时。"
+      }
+    ],
+    "memory_hook": "in（进入）+ stant（站着）= 一秒钟都没挪窝，事情立刻就发生了（即刻的）。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 960,
+    "word": "instantly",
+    "phonetic": "/ˈɪnstəntli/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "手指刚按下去，屏幕瞬间点亮，没有一毫秒的卡顿。",
+      "imagery": "就像你在手机键盘上发微信，点击发送的瞬间‘咻’的一声消息就飞出去了，这叫秒回、当场见效。"
+    },
+    "usages": [
+      {
+        "chunk": "recognize instantly",
+        "sentence": "I recognized her instantly even though we hadn't met for ten years.",
+        "translation": "尽管我们十年没见，我还是一眼就（立刻）认出了她。",
+        "role": "一眼认出"
+      },
+      {
+        "chunk": "instantly fall in love with",
+        "sentence": "He tasted the homemade cake and instantly fell in love with it.",
+        "translation": "他尝了一口自制蛋糕，瞬间就爱上了这个味道。",
+        "role": "秒被圈粉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "constantly",
+        "tip": "容易因词尾像而混淆。constantly是经常、老是；instantly是立刻、马上。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "immediately",
+        "scenario": "最常用的‘马上/立刻’，多用于指令或紧迫情况。"
+      },
+      {
+        "word": "right away",
+        "scenario": "口语感极强，手头活儿立刻停下马上去办。"
+      }
+    ],
+    "memory_hook": "instant（即刻的）+ ly（副词后缀）= 以闪电般的速度发生，秒级响应。",
+    "pos": "adv."
+  },
+  {
+    "id": 961,
+    "word": "instance",
+    "phonetic": "/ˈɪnstəns/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "大道理听累了？来个活生生的现成例子砸向你。",
+      "imagery": "老师在讲台上讲抽象的语法规则，台下学生一脸懵。老师一拍大桌子说：‘来，我举个栗子！’这个被随手抓出来的典型案例就是instance。"
+    },
+    "usages": [
+      {
+        "chunk": "for instance",
+        "sentence": "Many big tech companies, for instance, Google and Apple, offer great perks.",
+        "translation": "许多大型科技公司，比如谷歌和苹果，提供极好的福利。",
+        "role": "黄金短语（例如）"
+      },
+      {
+        "chunk": "in this instance",
+        "sentence": "We can make an exception in this instance, but not next time.",
+        "translation": "这次（在这种情况下）我们可以破例一次，但下不为例。",
+        "role": "在此情况下"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "instant",
+        "tip": "结尾一个写t（形容词，即时的），一个写ce（名词，例子），千万别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "example",
+        "scenario": "最基础的例子，日常通用。"
+      },
+      {
+        "word": "case",
+        "scenario": "侧重具体事件、真实案件或特定情况下的实例。"
+      }
+    ],
+    "memory_hook": "in（在里面）+ stance（站立）= 把抽象理论拉到现实中站定，这就是‘例子、实例’。",
+    "pos": "n."
+  },
+  {
+    "id": 962,
+    "word": "sample",
+    "phonetic": "/ˈsɑːmpl/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "通过拿一小块来感受整体的品质",
+      "imagery": "想象你在超市的试吃摊前，用牙签扎起一小块刚出炉的烤肠放进嘴里。这一小口，就是决定你买不买整包的样本。"
+    },
+    "usages": [
+      {
+        "chunk": "a free sample",
+        "sentence": "They are handing out free samples of the new coffee outside the station.",
+        "translation": "他们正在车站外免费派发新咖啡的试饮。",
+        "role": "免费试用"
+      },
+      {
+        "chunk": "take a sample",
+        "sentence": "The doctor needs to take a blood sample for testing.",
+        "translation": "医生需要提取一份血液样本进行化验。",
+        "role": "提取样本"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "simple",
+        "tip": "字母 a 变成了 i。simple 是简单的，sample 是抽样、样品。"
+      },
+      {
+        "word": "example",
+        "tip": "example 带个前缀 ex（向外），指作为例子的实物，比 sample 更强调示范性。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "specimen",
+        "scenario": "多用于科学研究或医学检验的标本，带点实验室的严谨感。"
+      },
+      {
+        "word": "example",
+        "scenario": "指具体的例子或范例，常用于说明某个道理或规则。"
+      }
+    ],
+    "memory_hook": "买东西前先吃一口试用，san（三）个苹果里挑 p(品) 一品，这就是 sample（样品）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 963,
+    "word": "quote",
+    "phonetic": "/kwəʊt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "把别人的金句原封不动地搬出来",
+      "imagery": "想象你在写文章时，把名人说的话用双引号原封不动地框起来，就像在合同里直接标出报价一样明确。"
+    },
+    "usages": [
+      {
+        "chunk": "quote a famous saying",
+        "sentence": "He likes to quote Shakespeare during casual conversations.",
+        "translation": "他喜欢在闲聊时引用莎士比亚的名言。",
+        "role": "引用名言"
+      },
+      {
+        "chunk": "get a quote",
+        "sentence": "Call the plumber to get a quote before fixing the pipe.",
+        "translation": "修理水管前先给水管工打电话问个报价。",
+        "role": "获取报价"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "quite",
+        "tip": "字母位置大变。quite 是“相当”，quote 是“引用或报价”，别看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cite",
+        "scenario": "学术论文中更常用于“引用/文献出处”，而 quote 可以用在任何口语引述中。"
+      },
+      {
+        "word": "estimate",
+        "scenario": "当表示报价和估算时，estimate 更正式，quote 在商业生活中极常用。"
+      }
+    ],
+    "memory_hook": "快（qu）去套（ote）用别人的原话，这就是 quote（引用/报价）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 964,
+    "word": "quotation",
+    "phonetic": "/kwəʊˈteɪʃn/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "被引用的金句原文或商家给出的具体报价单",
+      "imagery": "论文开头那句带有精美引号的名人格言，或者装修公司发来的一张密密麻麻的报价单明细。"
+    },
+    "usages": [
+      {
+        "chunk": "quotation marks",
+        "sentence": "Remember to put direct speech inside quotation marks.",
+        "translation": "记得把直接引语放在引号里面。",
+        "role": "引号"
+      },
+      {
+        "chunk": "price quotation",
+        "sentence": "Please send us a formal price quotation by Friday.",
+        "translation": "请在周五前给我们发送一份正式的报价单。",
+        "role": "价格报价单"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "question",
+        "tip": "长得太像了。quotation 是引用/报价，question 是问题。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "quote",
+        "scenario": "quotation 是 quote 的名词全称，语气更正式、书面化。"
+      },
+      {
+        "word": "estimate",
+        "scenario": "指详细的预算报价，常用于商业文件。"
+      }
+    ],
+    "memory_hook": "由 quote 延伸出来的名词后缀 tion，专门指“被引用的金句”或“书面报价”。",
+    "pos": "n."
+  },
+  {
+    "id": 965,
+    "word": "constant",
+    "phonetic": "/ˈkɒnstənt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "像闹钟秒针一样，一刻不停、永远如此的状态",
+      "imagery": "脑海中浮现水龙头坏了，水滴“啪嗒、啪嗒”不间断地往下掉，这种烦人的高频重复就是 constant。"
+    },
+    "usages": [
+      {
+        "chunk": "constant pressure",
+        "sentence": "She works under constant pressure to meet deadlines.",
+        "translation": "为了赶截止日期，她一直在持续的压力下工作。",
+        "role": "持续的压力"
+      },
+      {
+        "chunk": "constant temperature",
+        "sentence": "Wine must be stored at a constant temperature.",
+        "translation": "红酒必须在恒温下保存。",
+        "role": "恒定温度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "confident",
+        "tip": "fident 是自信，stant 是站得稳、不变的，注意结尾拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "continuous",
+        "scenario": "物理上不间断的，中间没有停顿。"
+      },
+      {
+        "word": "perpetual",
+        "scenario": "永久的、无休止的，多带有一点文学色彩或抱怨语气。"
+      }
+    ],
+    "memory_hook": "con（共同）+ stant（站立），大家一起稳稳站着不动，永远不变，这就是 constant。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 966,
+    "word": "constantly",
+    "phonetic": "/ˈkɒnstəntli/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "三天两头、隔三差五甚至一刻不停地老样子",
+      "imagery": "手机弹窗提醒响个没完，你刚划掉一个，另一个又弹出，这种高频发生的烦人状态。"
+    },
+    "usages": [
+      {
+        "chunk": "constantly changing",
+        "sentence": "The fashion industry is constantly changing.",
+        "translation": "时尚行业总是在不断变化。",
+        "role": "不断变化"
+      },
+      {
+        "chunk": "constantly check",
+        "sentence": "He is constantly checking his phone for new messages.",
+        "translation": "他不停地查看手机有没有新消息。",
+        "role": "不停检查"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "consistently",
+        "tip": "consistently 是“一贯地、表现稳定”，constantly 是“频繁地、老是这样”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "continually",
+        "scenario": "动作经常重复发生，中间可能会有短暂停顿。"
+      },
+      {
+        "word": "always",
+        "scenario": "语气最强，表示百分之百的时间都如此。"
+      }
+    ],
+    "memory_hook": "constant 加上副词后缀 -ly，变成“总是、不断地”，形容动作频繁发生。",
+    "pos": "adv."
+  },
+  {
+    "id": 967,
+    "word": "distant",
+    "phonetic": "/ˈdɪstənt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "远在天边、看过去模模糊糊的空间或时间距离",
+      "imagery": "站在山顶眺望远处隐约可见的群山，或者回忆起童年时那遥远模糊的夏天，有种距离感。"
+    },
+    "usages": [
+      {
+        "chunk": "in the distant future",
+        "sentence": "Humans might live on Mars in the distant future.",
+        "translation": "在遥远的未来，人类可能会住在火星上。",
+        "role": "遥远的未来"
+      },
+      {
+        "chunk": "distant relative",
+        "sentence": "He is just a distant cousin of mine.",
+        "translation": "他只是我的一个远房表亲。",
+        "role": "远房亲戚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "instant",
+        "tip": "instant 是“立刻、速溶的”，distant 是“遥远的”，开头字母不同意思差千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "faraway",
+        "scenario": "更口语化，常用来形容遥远的地方或眼神飘忽的状态。"
+      },
+      {
+        "word": "remote",
+        "scenario": "偏远的、人迹罕至的，强调与世隔绝。"
+      }
+    ],
+    "memory_hook": "dis（往两边分开）+ tant（站立），站得远远的，两边拉开距离，即 distant（遥远的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 968,
+    "word": "distance",
+    "phonetic": "/ˈdɪstəns/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "两个物体或两颗心之间拉开的实际空间或心理距离",
+      "imagery": "跑步比赛时，终点线和起点之间隔着的四百米塑胶跑道，这就是实实在在的 distance。"
+    },
+    "usages": [
+      {
+        "chunk": "in the distance",
+        "sentence": "We saw the lights of the city shining in the distance.",
+        "translation": "我们看到城市灯光在远方闪烁。",
+        "role": "在远处"
+      },
+      {
+        "chunk": "keep one's distance",
+        "sentence": "It is wise to keep your distance from wild animals.",
+        "translation": "与野生动物保持距离是明智的。",
+        "role": "保持距离"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "instance",
+        "tip": "instance 是“例子、场合”，distance 是“距离”，不要看错词根。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gap",
+        "scenario": "通常指狭窄的缺口、代沟或短距离的差距。"
+      },
+      {
+        "word": "space",
+        "scenario": "侧重物理上占用的空间或留白。"
+      }
+    ],
+    "memory_hook": "distant 的名词形式，去掉 t 改成 ce，表示“距离、远方”。",
+    "pos": "n."
+  },
+  {
+    "id": 969,
+    "word": "substance",
+    "phonetic": "/ˈsʌbstəns/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "看得见摸得着的干货物质或事情的核心本质",
+      "imagery": "捏在手里沉甸甸的一块铁块，或者一篇长篇大论里真正有价值的核心观点（干货），都叫 substance。"
+    },
+    "usages": [
+      {
+        "chunk": "chemical substance",
+        "sentence": "The lab tests identified a dangerous chemical substance.",
+        "translation": "实验室化验出了一种危险的化学物质。",
+        "role": "化学物质"
+      },
+      {
+        "chunk": "full of substance",
+        "sentence": "His speech was long, but lacked real substance.",
+        "translation": "他的演讲很长，但缺乏真正的干货。",
+        "role": "缺乏实质内容"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "instance",
+        "tip": "sub-（下面）出来的实质，别和 instance（例子）混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "matter",
+        "scenario": "最通用的“物质”，指构成世界的一切实体。"
+      },
+      {
+        "word": "content",
+        "scenario": "偏向文章或讲话里包含的内容、实质。"
+      }
+    ],
+    "memory_hook": "sub（在底下）+ stance（站立），底层撑起大局的东西，就是实质、物质、干货。",
+    "pos": "n."
+  },
+  {
+    "id": 970,
+    "word": "substantial",
+    "phonetic": "/səbˈstænʃl/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "分量极重、大得让人无法忽视的实在感",
+      "imagery": "餐馆端上来一块厚厚实实的战斧牛排，拿在手里沉甸甸的，分量绝对足，这就是 substantial。"
+    },
+    "usages": [
+      {
+        "chunk": "substantial amount",
+        "sentence": "They raised a substantial amount of money for charity.",
+        "translation": "他们为慈善事业筹集了相当大的一笔资金。",
+        "role": "大量资金"
+      },
+      {
+        "chunk": "substantial progress",
+        "sentence": "The team has made substantial progress this month.",
+        "translation": "团队这个月取得了实质性的进展。",
+        "role": "实质性进展"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "substitute",
+        "tip": "substitute 是“代替品”，substantial 是“大量的、重大的”，长得像但意思不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "considerable",
+        "scenario": "数量相当可观的、相当大的，常修饰抽象或具体名词。"
+      },
+      {
+        "word": "significant",
+        "scenario": "强调意义重大或影响深远。"
+      }
+    ],
+    "memory_hook": "substance（物质/干货）变身形容词，意思是“货真价实、分量极重的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 971,
+    "word": "standard",
+    "phonetic": "/ˈstændəd/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "大家都得服气的硬杠杠和评判好坏的标准",
+      "imagery": "古代军队打仗时高高竖在中间的旗帜，所有士兵都看着它整队对齐。这个旗帜就是标准的基准。"
+    },
+    "usages": [
+      {
+        "chunk": "high standards",
+        "sentence": "The school is famous for its high academic standards.",
+        "translation": "这所学校以其高学术标准而闻名。",
+        "role": "高标准"
+      },
+      {
+        "chunk": "standard procedure",
+        "sentence": "Checking ID is standard procedure at the airport.",
+        "translation": "查验身份证件是机场的标准程序。",
+        "role": "标准程序"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stare",
+        "tip": "stare 是“盯着看”，standard 是“标准”，千万别看错词尾。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "criterion",
+        "scenario": "多用于评判、选拔时的具体标准（复数是 criteria）。"
+      },
+      {
+        "word": "benchmark",
+        "scenario": "用来对标的行业基准、标杆。"
+      }
+    ],
+    "memory_hook": "stan（站得住）+ dard（旗帜），能竖起来让人服气的旗帜，就是标准（standard）。",
+    "pos": "n. / adj."
+  }
+]

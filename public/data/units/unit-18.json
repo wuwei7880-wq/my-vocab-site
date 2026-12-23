@@ -896,5 +896,1299 @@
     ],
     "memory_hook": "nurse（护士/照顾）+ ery（场所）-> 专门去照顾小生命（婴儿或植物）的地方。",
     "pos": "n."
+  },
+  {
+    "id": 872,
+    "word": "gallery",
+    "phonetic": "/ˈɡæləri/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "挂满艺术品的静谧大厅或看台空间",
+      "imagery": "想象你走在一个高挑明亮的艺术馆里，四周雪白的墙上挂满了油画，脚下踩着木质地板发出轻微的咯吱声，空气中弥漫着高级又安静的艺术气息。"
+    },
+    "usages": [
+      {
+        "chunk": "art gallery",
+        "sentence": "We spent the whole afternoon browsing the local art gallery.",
+        "translation": "我们花了一整个下午浏览当地的艺术画廊。",
+        "role": "艺术画廊"
+      },
+      {
+        "chunk": "gallery opening",
+        "sentence": "She was invited to showcase her photography at a gallery opening.",
+        "translation": "她应邀在一个画廊开幕展上展示她的摄影作品。",
+        "role": "画廊开幕"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "salary",
+        "tip": "虽然结尾都是 -alery，但 salary 是薪水，gallery 是画廊，别把看艺术和发工资搞混了。"
+      },
+      {
+        "word": "battery",
+        "tip": "结尾同为 -ery，battery 是电池，gallery 是展廊。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exhibition",
+        "scenario": "侧重指具体的展览活动，而 gallery 更强调固定的展馆场所。"
+      },
+      {
+        "word": "museum",
+        "scenario": "museum 范围更大，通常收藏历史文物，gallery 常用于现代艺术和摄影作品展示。"
+      }
+    ],
+    "memory_hook": "联想记忆：加里（gal）在画廊（gallery）里看画，gal-lery 谐音“盖楼的里”，在艺术大厦里看展。",
+    "pos": "n."
+  },
+  {
+    "id": 873,
+    "word": "scenery",
+    "phonetic": "/ˈsiːnəri/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "大自然呈现的一幅幅活生生的风景画",
+      "imagery": "摇下车窗，扑面而来的是连绵起伏的青山、金黄的麦田和波光粼粼的湖面，这些映入眼帘的整个大自然风光就是 scenery。"
+    },
+    "usages": [
+      {
+        "chunk": "beautiful scenery",
+        "sentence": "The train journey offered breathtaking views of the mountain scenery.",
+        "translation": "这段火车旅程提供了令人叹为观止的高山风景。",
+        "role": "壮丽风景"
+      },
+      {
+        "chunk": "change of scenery",
+        "sentence": "I need a complete change of scenery after working in the office for months.",
+        "translation": "在办公室闷了几个月后，我需要彻底换个环境散散心。",
+        "role": "换个环境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "scene",
+        "tip": "scene 是单幅场景或犯罪现场，scenery 加上 -ery 后变成集合名词，指整体大风光。"
+      },
+      {
+        "word": "scenic",
+        "tip": "scenic 是形容词（风景优美的），scenery 是名词（风景）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "landscape",
+        "scenario": "landscape 侧重地表广阔的自然地貌景色，scenery 强调整体的美丽风光。"
+      },
+      {
+        "word": "view",
+        "scenario": "view 通常指从特定角度（如酒店窗户）看出去的局部风景。"
+      }
+    ],
+    "memory_hook": "scene（场景）加上后缀 -ery 变成集合名词，指所有的场景连在一起，也就是大自然的美丽风景。",
+    "pos": "n."
+  },
+  {
+    "id": 874,
+    "word": "scene",
+    "phonetic": "/siːn/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "故事里的一个片断、事故现场或热闹圈子",
+      "imagery": "电影导演喊“Action!”的那一幕，或者马路上车祸发生后的围观现场，甚至是某个圈子里的人气聚会，都是 scene。"
+    },
+    "usages": [
+      {
+        "chunk": "crime scene",
+        "sentence": "The police arrived at the crime scene within minutes.",
+        "translation": "警察在几分钟内赶到了犯罪现场。",
+        "role": "犯罪现场"
+      },
+      {
+        "chunk": "make a scene",
+        "sentence": "Please don't make a scene in the middle of the restaurant.",
+        "translation": "请不要在餐厅中央大吵大闹出洋相。",
+        "role": "大闹一场"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "seen",
+        "tip": "与 see 的过去分词同音，但含义完全无关，千万别把“seen（看过的）”写成“scene（现场）”。"
+      },
+      {
+        "word": "scenery",
+        "tip": "scene 是小片断或现场，scenery 是大范围的风景。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "setting",
+        "scenario": "setting 指故事发生的背景环境，scene 指具体的戏剧场面。"
+      },
+      {
+        "word": "location",
+        "scenario": "location 纯粹指地点位置，scene 带有事件发生的动态画面感。"
+      }
+    ],
+    "memory_hook": "看电影时，每一个 scene（镜头/场景）都是演出来的，如果是车祸，那就是现场（scene）。",
+    "pos": "n."
+  },
+  {
+    "id": 875,
+    "word": "scenic",
+    "phonetic": "/ˈsiːnɪk/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "美得像风景画一样值得打卡游玩的地方",
+      "imagery": "开车行驶在海边盘山公路或落日余晖下的乡间小路，路边立着“Scenic Route（景观路线）”的牌子，暗示这里风景极佳。"
+    },
+    "usages": [
+      {
+        "chunk": "scenic spot",
+        "sentence": "The West Lake is a famous scenic spot attracting millions of tourists.",
+        "translation": "西湖是一个吸引数百万游客的著名风景名胜区。",
+        "role": "风景名胜"
+      },
+      {
+        "chunk": "scenic view",
+        "sentence": "Our hotel room has a truly scenic view of the ocean.",
+        "translation": "我们的酒店房间拥有无敌的海景视野。",
+        "role": "优美景观"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "science",
+        "tip": "字母组合相似，但 science 是科学，scenic 是风景优美的，风马牛不相及。"
+      },
+      {
+        "word": "scene",
+        "tip": "scene 是名词（风景/现场），scenic 是它的形容词形式。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "picturesque",
+        "scenario": "picturesque 形容美得像明信片里的风景画，scenic 更常用于旅游地理概念。"
+      },
+      {
+        "word": "beautiful",
+        "scenario": "beautiful 是泛指的美，scenic 特指具有自然风光美感的。"
+      }
+    ],
+    "memory_hook": "来自 scene（风景），加上后缀 -ic 变成形容词，专门用来形容那些风景如画、适合自驾游的地方。",
+    "pos": "adj."
+  },
+  {
+    "id": 876,
+    "word": "wander",
+    "phonetic": "/ˈwɒndə(r)/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "漫无目的地东走西逛，让思绪或脚步随风飘荡",
+      "imagery": "下午没课时，一个人揣着双手在古镇的小巷子里瞎晃悠，走到哪算哪，脑子里甚至也在胡思乱想。"
+    },
+    "usages": [
+      {
+        "chunk": "wander around",
+        "sentence": "We liked to wander around the old town without a map.",
+        "translation": "我们喜欢不带地图在老城里瞎逛。",
+        "role": "四处闲逛"
+      },
+      {
+        "chunk": "mind wanders",
+        "sentence": "During the long lecture, my mind began to wander.",
+        "translation": "在漫长的讲座中，我的思绪开始开小差了。",
+        "role": "思绪飘走"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wonder",
+        "tip": "把字母 a 改成 o 的 wonder 意思是“想知道/惊奇”，wander 是“漫步/走神”，差一个字母差之千里。"
+      },
+      {
+        "word": "water",
+        "tip": "不要把 wander 错看成 water（水），虽然长得很像。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "roam",
+        "scenario": "roam 强调大范围、无拘无束地漫游，wander 更偏向随性闲逛。"
+      },
+      {
+        "word": "stroll",
+        "scenario": "stroll 带有悠闲散步、享受惬意时光的意味。"
+      }
+    ],
+    "memory_hook": "记忆口诀：Wander（漫步）走丢了就要 Wonder（纳闷/好奇），a 代表漫步乱晃，o 代表惊讶思考。",
+    "pos": "v."
+  },
+  {
+    "id": 877,
+    "word": "idle",
+    "phonetic": "/ˈaɪdl/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "闲着没事干、机器空转或虚度光阴的懒散状态",
+      "imagery": "周日下午躺在沙发上刷手机，啥也不干；或者汽车停在路边没熄火，发动机在那里空转轰鸣。"
+    },
+    "usages": [
+      {
+        "chunk": "idle time",
+        "sentence": "He spent his idle time playing video games.",
+        "translation": "他把闲暇时间都用来打电子游戏了。",
+        "role": "闲暇时间"
+      },
+      {
+        "chunk": "engine idling",
+        "sentence": "Don't leave the engine idling for too long while parked.",
+        "translation": "停车时不要让发动机长时间空转。",
+        "role": "发动机空转"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "idol",
+        "tip": "发音完全相同（/ˈaɪdl/），但 idol 是偶像，idle 是懒散闲置。"
+      },
+      {
+        "word": "ideal",
+        "tip": "ideal 是理想的，idle 是闲置懒惰的，千万别拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inactive",
+        "scenario": "inactive 纯粹指不活动，idle 往往带有一种“本该做事却在偷懒”的意味。"
+      },
+      {
+        "word": "lazy",
+        "scenario": "lazy 形容人的懒惰性格，idle 可以形容人懒散，也可以形容机器闲置。"
+      }
+    ],
+    "memory_hook": "我得（ide）了懒癌，所以只能天天闲着（idle）什么也不干。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 878,
+    "word": "rise",
+    "phonetic": "/raɪz/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "靠自己的力量往上升起、太阳出来或价格上涨",
+      "imagery": "清晨太阳从地平线上一点点爬上来，或者气温上升、水面上涨，那种自下而上的整体抬升过程。"
+    },
+    "usages": [
+      {
+        "chunk": "rise and shine",
+        "sentence": "Rise and shine! It is time to get ready for school.",
+        "translation": "起床啦！该准备去上学了。",
+        "role": "早起口语"
+      },
+      {
+        "chunk": "prices rise",
+        "sentence": "Consumers are worried as food prices continue to rise.",
+        "translation": "随着食品价格不断上涨，消费者感到很担忧。",
+        "role": "价格上涨"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "raise",
+        "tip": "raise 是及物动词（需要你动手去“抬起”某物），rise 是不及物动词（自己往上升，不需要宾语）。"
+      },
+      {
+        "word": "rice",
+        "tip": "把 s 改成 c 就是大米 rice，注意别把“米饭”当成“上升”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ascend",
+        "scenario": "ascend 正式书面用语，多指飞机攀升或登山向上。"
+      },
+      {
+        "word": "increase",
+        "scenario": "increase 用于数量、价格等抽象概念的上升增长。"
+      }
+    ],
+    "memory_hook": "太阳每天东升（rise），自己就能升起来，是不及物动词，不需要别人帮忙。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 879,
+    "word": "arise",
+    "phonetic": "/əˈraɪz/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "问题、机会或状况像冒烟一样突然凭空出现",
+      "imagery": "原本平静的计划进行到一半，突然“蹦出”几个意想不到的麻烦或新情况，需要你立刻去处理。"
+    },
+    "usages": [
+      {
+        "chunk": "problems arise",
+        "sentence": "Please let me know if any unexpected problems arise.",
+        "translation": "如果出现任何意外的问题，请随时告诉我。",
+        "role": "问题出现"
+      },
+      {
+        "chunk": "opportunity arises",
+        "sentence": "We will take action as soon as the right opportunity arises.",
+        "translation": "一旦合适的机会出现，我们就会采取行动。",
+        "role": "机会出现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rise",
+        "tip": "rise 是物理上的上升（如太阳、气温），arise 多用于抽象事物（如问题、冲突）的发生、产生。"
+      },
+      {
+        "word": "arouse",
+        "tip": "arise 是自动发生（不带宾语），arouse 是激发、唤醒（后面常接感情或兴趣）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "occur",
+        "scenario": "occur 指事件的发生，arise 强调从无到有、冒头出现的状态。"
+      },
+      {
+        "word": "stem",
+        "scenario": "stem from 强调起源于什么，arise 侧重突发冒出。"
+      }
+    ],
+    "memory_hook": "前缀 a- 加上 rise（升起），就像问题从水底“冒泡升起”一样，专门指抽象问题或状况的发生。",
+    "pos": "v."
+  },
+  {
+    "id": 880,
+    "word": "arouse",
+    "phonetic": "/əˈraʊz/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "撩拨起某人的兴趣、好奇心或强烈情绪",
+      "imagery": "老师講了一个极其惊悚悬疑的开头，全班同学的瞌睡虫瞬间被赶跑，一个个瞪大眼睛竖起耳朵，好奇心被彻底勾起来了。"
+    },
+    "usages": [
+      {
+        "chunk": "arouse suspicion",
+        "sentence": "His strange behavior began to arouse suspicion among the staff.",
+        "translation": "他奇怪的举动开始引起员工们的怀疑。",
+        "role": "引起怀疑"
+      },
+      {
+        "chunk": "arouse interest",
+        "sentence": "The new marketing campaign successfully aroused public interest.",
+        "translation": "这项新的营销活动成功唤起了公众的兴趣。",
+        "role": "激发兴趣"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "arise",
+        "tip": "arise 是自己冒出来（不及物），arouse 是去撩拨、唤醒别人（及物动词，后面接兴趣、怀疑等宾语）。"
+      },
+      {
+        "word": "abuse",
+        "tip": "形近但意思完全不同，abuse 是虐待或滥用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "provoke",
+        "scenario": "provoke 偏向挑起负面情绪（如愤怒），arouse 常用于激发好奇心、兴趣或同情心。"
+      },
+      {
+        "word": "stimulate",
+        "scenario": "stimulate 强调刺激促使活跃，arouse 侧重唤醒某种沉睡的感受。"
+      }
+    ],
+    "memory_hook": "arouse 里面藏着 rouse（唤醒），前面加个 a，就是去唤醒、勾起别人的兴趣或怀疑。",
+    "pos": "v."
+  },
+  {
+    "id": 881,
+    "word": "raise",
+    "phonetic": "/reɪz/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "必须伸出手去把某物举高、养大或者筹集资金",
+      "imagery": "上课积极发言时高高“举起”右手；或者农民辛辛苦苦“养大”牲畜；或者老板给你“加薪”那幸福的一幕。"
+    },
+    "usages": [
+      {
+        "chunk": "raise your hand",
+        "sentence": "If you have any questions, please raise your hand.",
+        "translation": "如果你有任何问题，请举手。",
+        "role": "举手"
+      },
+      {
+        "chunk": "raise money",
+        "sentence": "The charity event helped raise money for homeless children.",
+        "translation": "这次慈善活动帮助为无家可归的儿童筹集了资金。",
+        "role": "筹款"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rise",
+        "tip": "rise 是自动升起（太阳自己升起），raise 是靠外力去“抬起、抚养、筹集”（必须有人去操作它）。"
+      },
+      {
+        "word": "razor",
+        "tip": "razor 是剃须刀，不要和 raise 搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lift",
+        "scenario": "lift 侧重纯粹的物理向上举起，raise 用法更广（可用于筹款、抚养、提问等）。"
+      },
+      {
+        "word": "collect",
+        "scenario": "collect 指收集，raise money 特指通过努力筹集资金。"
+      }
+    ],
+    "memory_hook": "rAise 里面有个大写字母 A（像一座山），要想把山抬高，必须得自己动手去 raise（举起/抚养/筹集）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 882,
+    "word": "set",
+    "phonetic": "/set/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "把什么东西稳稳安顿、固定或设定在某个位置上",
+      "imagery": "就像你端着一盆水，找准一个平整的桌台，稳稳地把它放下、固定好；或者太阳慢慢落山，把自己卡在地平线上一样。"
+    },
+    "usages": [
+      {
+        "chunk": "set a goal",
+        "sentence": "We need to set a clear goal for this project.",
+        "translation": "我们需要为这个项目设定一个清晰的目标。",
+        "role": "设定目标"
+      },
+      {
+        "chunk": "set the table",
+        "sentence": "Can you help me set the table for dinner?",
+        "translation": "你能帮我摆好晚餐的碗筷吗？",
+        "role": "摆放餐具"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sat",
+        "tip": "sat 是 sit 的过去式，而 set 是原形，元音字母 a 和 e 的区别。"
+      },
+      {
+        "word": "get",
+        "tip": "get 是得到，set 是放置，首字母 g 和 s 的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "place",
+        "scenario": "更侧重物理层面的放置，而 set 范围更广，可用于抽象概念。"
+      },
+      {
+        "word": "fix",
+        "scenario": "强调固定和修理，而 set 强调初始的安置或设定。"
+      }
+    ],
+    "memory_hook": "百变小金刚 set，字虽短但无所不在，记住它“安顿、安置”的核心动作就全通了。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 883,
+    "word": "dawn",
+    "phonetic": "/dɔːn/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "黑夜过去、天刚蒙蒙亮的那一抹曙光和开始",
+      "imagery": "夜色像浓重的墨水，东方天际却悄悄裂开一道缝隙，挤进第一缕淡金色的晨光，万物在这一刻苏醒。"
+    },
+    "usages": [
+      {
+        "chunk": "at dawn",
+        "sentence": "They started their journey at dawn.",
+        "translation": "他们在破晓时分开始了旅程。",
+        "role": "时间状语"
+      },
+      {
+        "chunk": "dawn on someone",
+        "sentence": "The truth finally dawned on me.",
+        "translation": "我终于恍然大悟了。",
+        "role": "某人突然明白"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "down",
+        "tip": "down 是向下，dawn 是黎明，中间字母 a 和 o 的天壤之别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "daybreak",
+        "scenario": "最地道的同义词，完全指破晓的那一瞬间。"
+      },
+      {
+        "word": "sunrise",
+        "scenario": "侧重太阳升起的那一物理现象，dawn 更具文学和初始感。"
+      }
+    ],
+    "memory_hook": "向下 down 的反面是向上升起，在天黑前迎来 dawn（黎明）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 884,
+    "word": "evoke",
+    "phonetic": "/ɪˈvəʊk/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "像隔空勾魂一样，唤起心底的记忆或情感",
+      "imagery": "老唱片里流淌出泛黄的旋律，瞬间把你的思绪拉回了十年前的夏天，鼻尖仿佛还能闻到当年的冰棒味。"
+    },
+    "usages": [
+      {
+        "chunk": "evoke memories",
+        "sentence": "Old photos can evoke strong childhood memories.",
+        "translation": "老照片能唤起强烈的童年记忆。",
+        "role": "唤起记忆"
+      },
+      {
+        "chunk": "evoke a response",
+        "sentence": "The speech failed to evoke any emotional response.",
+        "translation": "这场演讲没能激起任何情感共鸣。",
+        "role": "引起反应"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "invoke",
+        "tip": "invoke 是祈求、援引法律，evoke 是唤起情感、记忆。"
+      },
+      {
+        "word": "revoke",
+        "tip": "revoke 是撤销、吊销，不要和 evoke 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "trigger",
+        "scenario": "偏向像扣动扳机一样迅速引发，evoke 偏向情感和回忆的自然勾起。"
+      },
+      {
+        "word": "call up",
+        "scenario": "口语常用短语，意思就是把记忆叫醒。"
+      }
+    ],
+    "memory_hook": "e（出来）+ voke（喊叫），把沉睡在心底的东西“喊出来”，就是唤起。",
+    "pos": "v."
+  },
+  {
+    "id": 885,
+    "word": "foster",
+    "phonetic": "/ˈfɒstə(r)/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "像养育自家小动物或照料小植物一样，精心培植某种关系或精神",
+      "imagery": "农夫用双捧着一株刚发芽的小树苗，细心浇水除草，看着它慢慢在风雨中长成大树。"
+    },
+    "usages": [
+      {
+        "chunk": "foster innovation",
+        "sentence": "The company aims to foster innovation among employees.",
+        "translation": "公司旨在培养员工的创新意识。",
+        "role": "培养创新"
+      },
+      {
+        "chunk": "foster care",
+        "sentence": "The child was placed in foster care.",
+        "translation": "这个孩子被送到了寄养家庭。",
+        "role": "寄养照顾"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "faster",
+        "tip": "faster 是更快，foster 是培养，字母 a 和 o 决定了速度还是养育。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nurture",
+        "scenario": "强调细致地滋养和培育，常用于生命体或核心能力。"
+      },
+      {
+        "word": "promote",
+        "scenario": "偏向推广和促进，而 foster 更有温度和过程感。"
+      }
+    ],
+    "memory_hook": "foster 听起来像“福星特”，给它特殊的照顾和福气，自然就能培养长大。",
+    "pos": "v."
+  },
+  {
+    "id": 886,
+    "word": "breed",
+    "phonetic": "/briːd/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "动物生崽繁殖，或者某种环境滋生出某种结果",
+      "imagery": "温暖潮湿的阴暗角落里，霉菌和蚊虫成群结队地冒出来；或者是母兽在窝里产下一窝可爱的小毛球。"
+    },
+    "usages": [
+      {
+        "chunk": "breed success",
+        "sentence": "Success breeds success in business.",
+        "translation": "商业上成功会滋生更多的成功。",
+        "role": "孕育成功"
+      },
+      {
+        "chunk": "breed dogs",
+        "sentence": "He makes a living by breeding golden retrievers.",
+        "translation": "他靠繁育金毛寻回犬为生。",
+        "role": "繁育动物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bread",
+        "tip": "bread 是吃的面包，breed 是繁育，ee 和 ea 发音完全不同。"
+      },
+      {
+        "word": "bleed",
+        "tip": "bleed 是流血，breed 是繁育，r 和 l 的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reproduce",
+        "scenario": "生物学上的正式繁殖，breed 更偏向动物养殖或抽象滋生。"
+      },
+      {
+        "word": "generate",
+        "scenario": "侧重产生结果，而 breed 带有一种“孵化、滋生”的暗黑或自然意味。"
+      }
+    ],
+    "memory_hook": "b + reed（芦苇），想象鸟儿在密密的芦苇荡里繁衍后代。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 887,
+    "word": "feed",
+    "phonetic": "/fiːd/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "往空着的嘴里或系统中塞食物、数据以维持生命或运作",
+      "imagery": "你手里端着一把玉米粒，往鸡群里一撒，成群的鸡争先恐后地低头猛啄，吃得津津有味。"
+    },
+    "usages": [
+      {
+        "chunk": "feed the baby",
+        "sentence": "It is time to feed the baby.",
+        "translation": "到给小宝宝喂奶的时间了。",
+        "role": "喂养婴儿"
+      },
+      {
+        "chunk": "feed data",
+        "sentence": "We need to feed more data into the AI model.",
+        "translation": "我们需要向人工智能模型输入更多数据。",
+        "role": "输入数据"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fee",
+        "tip": "fee 是费用，feed 多了一个 d，变成喂养。"
+      },
+      {
+        "word": "weed",
+        "tip": "weed 是杂草，feed 是喂养，首字母 f 和 w 的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nourish",
+        "scenario": "强调提供营养，比较正式和温情，feed 则非常接地气。"
+      }
+    ],
+    "memory_hook": "food（食物）变个元音就是 feed（喂食），把食物送到嘴里去。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 888,
+    "word": "feedback",
+    "phonetic": "/ˈfiːdbæk/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "干完活后别人给你的意见反馈和回音",
+      "imagery": "你对着麦克风说话，音响里立刻传出刺耳的回音；或者你交了作业，老师批改后写上的评语和修改意见。"
+    },
+    "usages": [
+      {
+        "chunk": "give feedback",
+        "sentence": "Thank you for taking the time to give feedback.",
+        "translation": "谢谢你抽空给出反馈意见。",
+        "role": "提供反馈"
+      },
+      {
+        "chunk": "positive feedback",
+        "sentence": "We received a lot of positive feedback from customers.",
+        "translation": "我们收到了很多来自客户的正面评价。",
+        "role": "好评"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fallback",
+        "tip": "fallback 是后备方案，feedback 是反馈，back 相同，前缀 feed 和 fall 不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "response",
+        "scenario": "广义的反应或回答，feedback 特指针对表现或产品的专业评价。"
+      },
+      {
+        "word": "comment",
+        "scenario": "侧重具体的评论，feedback 强调双向互动后的回音。"
+      }
+    ],
+    "memory_hook": "feed（喂）+ back（回），把意见再“喂”回给你，就是反馈。",
+    "pos": "n."
+  },
+  {
+    "id": 889,
+    "word": "cultivate",
+    "phonetic": "/ˈkʌltɪveɪt/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "像老农在泥地里精耕细作一样，培养好习惯或技能",
+      "imagery": "烈日下，老农挥舞着锄头把干硬的黄土翻松，撒下种子，精心松土施肥，等待庄稼破土。"
+    },
+    "usages": [
+      {
+        "chunk": "cultivate a habit",
+        "sentence": "Reading every day helps cultivate a good habit.",
+        "translation": "每天阅读有助于培养一个好习惯。",
+        "role": "养成习惯"
+      },
+      {
+        "chunk": "cultivate relationships",
+        "sentence": "In business, it's crucial to cultivate good relationships.",
+        "translation": "在商界，培养良好的人际关系至关重要。",
+        "role": "建立关系"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "captive",
+        "tip": "captive 是俘虏，cultivate 是耕耘培养，拼写长相有迷惑性。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "develop",
+        "scenario": "开发和发展，范围很广，cultivate 更有“从无到有、深耕细作”的画面感。"
+      },
+      {
+        "word": "foster",
+        "scenario": "两者常通用，但 cultivate 更有“付出辛勤汗水翻土播种”的劳作感。"
+      }
+    ],
+    "memory_hook": "cult（文化、土地）+ tivate，在心田这块地上辛勤耕作，培养优秀品质。",
+    "pos": "v."
+  },
+  {
+    "id": 890,
+    "word": "praise",
+    "phonetic": "/preɪz/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "竖起大拇指对人疯狂夸奖、表扬和歌颂",
+      "imagery": "台上的小演员刚演完节目，台下的家长激动得带头拼命鼓掌，眼神里全是骄傲和赞许。"
+    },
+    "usages": [
+      {
+        "chunk": "high praise",
+        "sentence": "His novel received high praise from critics.",
+        "translation": "他的小说受到了评论界的高度赞扬。",
+        "role": "高度评价"
+      },
+      {
+        "chunk": "praise someone for",
+        "sentence": "The teacher praised him for his hard work.",
+        "translation": "老师表扬他工作努力。",
+        "role": "因…而表扬"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "price",
+        "tip": "price 是价格，praise 是表扬，元音 ai 和 ei 的细微区别。"
+      },
+      {
+        "word": "pray",
+        "tip": "pray 是祈祷，praise 多了 se 结尾，变成表扬。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "compliment",
+        "scenario": "侧重客套的、针对外表或细节的赞美，praise 可以是公开的、隆重的表扬。"
+      },
+      {
+        "word": "applaud",
+        "scenario": "字面指鼓掌叫好，引申为赞赏。"
+      }
+    ],
+    "memory_hook": "praise 听起来像“泼锐丝”，把热情的赞美像水一样“泼”向优秀的人。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 891,
+    "word": "comprise",
+    "phonetic": "/kəmˈpraɪz/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "整个大拼盘是由这些小部分一块儿拼出来的",
+      "imagery": "一个精密的机械手表打开后，里面大大小小几百个齿轮和零件严丝合缝地组合成了这块表。"
+    },
+    "usages": [
+      {
+        "chunk": "be comprised of",
+        "sentence": "The committee is comprised of five members.",
+        "translation": "委员会由五名成员组成。",
+        "role": "由…组成"
+      },
+      {
+        "chunk": "comprise a large portion",
+        "sentence": "These products comprise a large portion of our sales.",
+        "translation": "这些产品占了我们销售额很大的一部分。",
+        "role": "构成大部分"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "compromise",
+        "tip": "compromise 是妥协，比 comprise 多了 omro，千万别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "consist of",
+        "scenario": "最常用的组成短语，comprise 显得更为书面和正式。"
+      },
+      {
+        "word": "make up",
+        "scenario": "口语中超级常用，表示构成整体。"
+      }
+    ],
+    "memory_hook": "com（共同）+ prise（抓取），把所有部件抓在一起，拼成一个完整的整体。",
+    "pos": "v."
+  },
+  {
+    "id": 892,
+    "word": "applause",
+    "phonetic": "/əˈplɔːz/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "众人齐刷刷拍手，给台上的高光时刻疯狂打Call。",
+      "imagery": "想象你演完话剧谢幕那一秒，台下瞬间全场雷动，无数双手掌重重击打在一起，热烈的掌声像潮水一样涌上来，空气里都是对你的认可。"
+    },
+    "usages": [
+      {
+        "chunk": "warm applause",
+        "sentence": "The speech was met with warm applause from the audience.",
+        "translation": "这场演讲赢得了观众的热烈掌声。",
+        "role": "主谓搭配"
+      },
+      {
+        "chunk": "round of applause",
+        "sentence": "Let's give a big round of applause to our team leader.",
+        "translation": "让我们把热烈的掌声送给我们的团队组长。",
+        "role": "常用习惯表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "appliance",
+        "tip": "多了个i变成电器。applause是鼓掌，appliance是冰箱洗衣机。"
+      },
+      {
+        "word": "apples",
+        "tip": "单复数无关，形似而已。千万别把鼓掌听成了吃苹果。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "applause",
+        "scenario": "指集体性的、热烈的鼓掌喝彩声。"
+      },
+      {
+        "word": "cheering",
+        "scenario": "更偏向于大声呐喊助威，动静比单纯鼓掌更大。"
+      }
+    ],
+    "memory_hook": "联想：拍手（applaud）的名词形式。手掌（paws）拍得啪啪响，就是满堂彩的applause。",
+    "pos": "n."
+  },
+  {
+    "id": 893,
+    "word": "prize",
+    "phonetic": "/praɪz/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "靠实力拼到手的硬核战利品，或者把某宝贝看得比啥都重。",
+      "imagery": "赛跑第一个冲过终点线，裁判把沉甸甸的金牌挂在你脖子上，那一刻闪闪发光的实物奖励就是prize，全场的目光都在它上面。"
+    },
+    "usages": [
+      {
+        "chunk": "win a prize",
+        "sentence": "She managed to win first prize in the national writing competition.",
+        "translation": "她设法在全国写作比赛中赢得了头奖。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "prize possession",
+        "sentence": "This old guitar is his most prized possession.",
+        "translation": "这把老吉他是他最珍爱的宝贝。",
+        "role": "形容词作定语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "price",
+        "tip": "z变成c。price是商品价格多少钱，prize是比赛赢取的奖品。"
+      },
+      {
+        "word": "pride",
+        "tip": "z变成d。pride是内心的骄傲自豪，prize是拿到的奖杯奖品。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "prize",
+        "scenario": "指通过竞争、抽奖等赢取的具体奖品或奖金。"
+      },
+      {
+        "word": "award",
+        "scenario": "更偏向于官方颁发的荣誉、奖章或称号。"
+      }
+    ],
+    "memory_hook": "价格（price）很高才能当奖品（prize），Z代表终极目标，拿到手笑呵呵。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 894,
+    "word": "enterprise",
+    "phonetic": "/ˈentərpraɪz/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "搞事情的商业公司，或者敢于带头搞大项目的魄力。",
+      "imagery": "一群年轻人雄心勃勃地租下写字楼，开门营业，搞出了一个充满风险但也可能暴富的商业合资项目，这就是企业与魄力的合体。"
+    },
+    "usages": [
+      {
+        "chunk": "private enterprise",
+        "sentence": "Private enterprises are the main engine of job creation.",
+        "translation": "民营企业是创造就业岗位的主要引擎。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "commercial enterprise",
+        "sentence": "The venture started as a small commercial enterprise.",
+        "translation": "这家风险投资最初是一家小型商业企业。",
+        "role": "行业表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "entertain",
+        "tip": "动词表示娱乐招待，别跟enterprise（企业）搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "company",
+        "scenario": "最日常的、通用的公司说法。"
+      },
+      {
+        "word": "enterprise",
+        "scenario": "偏正式、大气的词汇，常指大型企业或具有开拓性的事业。"
+      }
+    ],
+    "memory_hook": "enter（进入）+ prise（抓取），大家一起冲进去抓商机，这就是搞企业办事业。",
+    "pos": "n."
+  },
+  {
+    "id": 895,
+    "word": "enterprising",
+    "phonetic": "/ˈentərpraɪzɪŋ/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "满脑子骚主意、敢闯敢拼、总能把商机捞到手的人。",
+      "imagery": "朋友都在躺平，就他一个人背着包到处跑，一会倒腾二手车，一会搞自媒体，眼里闪烁着搞钱的光芒，这就叫极具进取心。"
+    },
+    "usages": [
+      {
+        "chunk": "enterprising spirit",
+        "sentence": "Young people need an enterprising spirit to succeed in the market.",
+        "translation": "年轻人要在市场上成功，需要有一种开拓进取的精神。",
+        "role": "主干搭配"
+      },
+      {
+        "chunk": "enterprising young man",
+        "sentence": "He is an enterprising young man who started his own tech firm.",
+        "translation": "他是个有魄力的年轻人，自己创办了一家科技公司。",
+        "role": "人物修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "entertaining",
+        "tip": "只差几个字母但天差地远。entertaining是搞笑好玩的，enterprising是有商业头脑的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ambitious",
+        "scenario": "指野心勃勃、渴望宏大成就的。"
+      },
+      {
+        "word": "enterprising",
+        "scenario": "强调实干、有商业头脑和主动开拓精神。"
+      }
+    ],
+    "memory_hook": "enterprise（企业）加ing变成形容词，形容一个人浑身都是开公司的干劲和灵气。",
+    "pos": "adj."
+  },
+  {
+    "id": 896,
+    "word": "medal",
+    "phonetic": "/ˈmedl/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "挂在胸前沉甸甸的金银铜奖牌，那是荣耀的铁证。",
+      "imagery": "奥运健将站在领奖台上，金灿灿的奖牌挂在脖子上，用牙齿轻轻一咬——冰凉的金属质感，这就是实打实的荣耀象征。"
+    },
+    "usages": [
+      {
+        "chunk": "gold medal",
+        "sentence": "She won a gold medal in the 100-meter sprint.",
+        "translation": "她在100米短跑中赢得了一枚金牌。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "win a medal",
+        "sentence": "It takes years of sweat and tears to win an Olympic medal.",
+        "translation": "赢得奥林匹克奖牌需要多年的汗水和泪水。",
+        "role": "动宾组合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "metal",
+        "tip": "d换成t。metal是制作奖牌的金属材质，medal是具体的奖牌。"
+      },
+      {
+        "word": "model",
+        "tip": "o换e。model是模特或模型，medal是奖章。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "medal",
+        "scenario": "特指体育比赛或军事行动中颁发的金属奖章、奖牌。"
+      },
+      {
+        "word": "badge",
+        "scenario": "指胸章、徽章，通常是身份或标志的证明。"
+      }
+    ],
+    "memory_hook": "美得（me-dal）发光的金属牌子，挂在胸前闪闪发亮，就是奖牌。",
+    "pos": "n."
+  },
+  {
+    "id": 897,
+    "word": "award",
+    "phonetic": "/əˈwɔːd/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "官方盖戳认证的大奖，或是组织颁发的奖金、荣誉证书。",
+      "imagery": "镁光灯下，主持人郑重宣读你的名字，你走上红毯接过那座沉甸甸的奥斯卡小金人或科研大奖，这是官方对你业绩的最高背书。"
+    },
+    "usages": [
+      {
+        "chunk": "win an award",
+        "sentence": "The movie went on to win several major awards.",
+        "translation": "这部电影后来赢得了好几个重量级大奖。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "award a contract",
+        "sentence": "The city council awarded the construction contract to a local firm.",
+        "translation": "市议会将建筑合同授予了一家当地公司。",
+        "role": "商务用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reward",
+        "tip": "多一个r，含义大不同。award是官方颁发的荣誉奖项，reward是你努力后得到的报酬回报。"
+      },
+      {
+        "word": "aware",
+        "tip": "少d。aware是意识到的，award是奖项。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "award",
+        "scenario": "强调官方、仪式感颁发的奖项、荣誉或奖金。"
+      },
+      {
+        "word": "prize",
+        "scenario": "偏向于竞争、比赛、抽奖中赢得的实体奖品。"
+      }
+    ],
+    "memory_hook": "a+ward（走向守护），为了荣誉而走向领奖台，这就是官方授予的大奖（award）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 898,
+    "word": "reward",
+    "phonetic": "/rɪˈwɔːd/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "付出努力后应得的甜头、报酬，或是对好行为的物质奖励。",
+      "imagery": "狗狗听话做完动作，主人立刻掏出一块香喷喷的肉干塞进它嘴里；或者你加班一个月，发工资时多了一笔丰厚奖金，这就是实打实的reward。"
+    },
+    "usages": [
+      {
+        "chunk": "as a reward",
+        "sentence": "He gave his son a new bike as a reward for passing the exam.",
+        "translation": "他给儿子买了一辆新自行车，作为通过考试的奖励。",
+        "role": "介词短语"
+      },
+      {
+        "chunk": "rich reward",
+        "sentence": "Hard work usually brings rich rewards.",
+        "translation": "努力工作通常会带来丰厚的回报。",
+        "role": "形容词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "award",
+        "tip": "award是比赛拿的奖杯奖章，reward是你干活拿的报酬或奖励。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reward",
+        "scenario": "因付出劳动、帮助或良好表现而获得的金钱或物质回报。"
+      },
+      {
+        "word": "compensation",
+        "scenario": "偏向于因受伤、损失或工作劳累得到的经济补偿。"
+      }
+    ],
+    "memory_hook": "re（回）+ ward（报答），你付出多少，生活就回馈你多少甜头（reward）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 899,
+    "word": "blame",
+    "phonetic": "/bleɪm/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "把黑锅结结实实扣在别人头上，指责都是你的错。",
+      "imagery": "项目搞砸了，老板黑着脸在办公室发飙，手指着你质问：“是不是你干的好事！”全办公室的目光都聚焦过来，这种甩锅和指责就是blame。"
+    },
+    "usages": [
+      {
+        "chunk": "blame someone for something",
+        "sentence": "Don't blame me for the failure; I warned you beforehand.",
+        "translation": "别把失败怪在我头上，我事先警告过你的。",
+        "role": "核心句型"
+      },
+      {
+        "chunk": "take the blame",
+        "sentence": "As the manager, he had to take the blame for the team's mistake.",
+        "translation": "作为经理，他不得不为团队的失误承担责任（背黑锅）。",
+        "role": "习惯搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flame",
+        "tip": "b换成f。flame是熊熊火焰，blame是指责怪罪。"
+      },
+      {
+        "word": "game",
+        "tip": "b换成g。game是游戏，blame是怪罪。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "blame",
+        "scenario": "最口语、最高频的“怪罪、把责任推给某人”。"
+      },
+      {
+        "word": "accuse",
+        "scenario": "更偏向法律或正式场合的“指控、控告”。"
+      }
+    ],
+    "memory_hook": "不冷（b-lame）却让人背后发凉，因为有人正在指责你、把黑锅扣给你。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 900,
+    "word": "quarrel",
+    "phonetic": "/ˈkwɒrəl/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "面红耳赤地当街争吵，为了一点破事互不相让。",
+      "imagery": "两辆车在窄巷里谁也不让谁，车主摇下车窗，扯着嗓子面红耳赤地对骂，唾沫星子横飞，旁边围了一群看热闹的人，这就是激烈的口角之争。"
+    },
+    "usages": [
+      {
+        "chunk": "have a quarrel",
+        "sentence": "The couple had a bitter quarrel over money matters.",
+        "translation": "这对夫妻因为金钱问题大吵了一架。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "pick a quarrel",
+        "sentence": "He was drunk and trying to pick a quarrel with everyone in the bar.",
+        "translation": "他喝醉了，试图在酒吧里跟所有人找茬吵架。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "squirrel",
+        "tip": "尾巴很像，但s-quirrel是松鼠，q-uarrel是吵架。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "quarrel",
+        "scenario": "指日常生活中因琐事发生的激烈争吵、拌嘴。"
+      },
+      {
+        "word": "argue",
+        "scenario": "可以指理性的辩论、讲道理，也可以指吵架。"
+      }
+    ],
+    "memory_hook": "快（quar）热（rel）得像火烧一样，两个人的脾气一碰就炸，当街大吵（quarrel）。",
+    "pos": "n. / v."
   }
 ]
