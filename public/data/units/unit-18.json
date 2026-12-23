@@ -1,0 +1,900 @@
+[
+  {
+    "id": 851,
+    "word": "per cent",
+    "phonetic": "/pər ˈsent/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "数学课上那个带百分号 % 的符号背后的数值。",
+      "imagery": "你去商场看衣服打折促销，大大的红色海报上写着“50% off”，你脑子里立刻换算出“半价”的概念，这就是 per cent。"
+    },
+    "usages": [
+      {
+        "chunk": "ten per cent",
+        "sentence": "Prices have increased by ten per cent this year.",
+        "translation": "今年物价已经上涨了百分之十。",
+        "role": "百分之十"
+      },
+      {
+        "chunk": "one hundred per cent",
+        "sentence": "I am one hundred per cent sure about this.",
+        "translation": "我对这件事百分之百确信。",
+        "role": "百分之百"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "percent",
+        "tip": "常写成一个词 percent，也可以分开写成 per cent，意思完全一样。"
+      },
+      {
+        "word": "centage",
+        "tip": "没有这个词，通常说 percentage（百分比）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "percentage",
+        "scenario": "作为名词“百分率、百分比”时可替换使用。"
+      }
+    ],
+    "memory_hook": "per（每一个）+ cent（百），每一个百里面占多少，即百分之……。",
+    "pos": "n. / adv."
+  },
+  {
+    "id": 852,
+    "word": "percentage",
+    "phonetic": "/pərˈsentɪdʒ/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "把总量切成一百份后，你占了其中几份",
+      "imagery": "想象一个披萨饼被切成了绝对均等的100块，数一数你盘子里分到了几块，这个数字就是百分比，专门用来衡量相对比例。"
+    },
+    "usages": [
+      {
+        "chunk": "a high percentage of",
+        "sentence": "A high percentage of students passed the final exam.",
+        "translation": "很大一部分学生通过了期末考试。",
+        "role": "表示高比例"
+      },
+      {
+        "chunk": "calculate the percentage",
+        "sentence": "You can easily calculate the percentage using this formula.",
+        "translation": "你可以用这个公式轻松算出百分比。",
+        "role": "计算比例"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "percent",
+        "tip": "percent 后面可以直接跟数字（如 50%），而 percentage 是一个抽象名词，前面通常要加 the 或形容词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "proportion",
+        "scenario": "强调整体中各部分所占的份额，常用于更正式或学术的语境中。"
+      },
+      {
+        "word": "share",
+        "scenario": "更偏口语，指某人分到的“份额”或“股份”。"
+      }
+    ],
+    "memory_hook": "前缀 per（每一）加上 cent（百），字面意思就是“每一百个里面占多少”，也就是百分比。",
+    "pos": "n."
+  },
+  {
+    "id": 853,
+    "word": "million",
+    "phonetic": "/ˈmɪljən/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "一眼望不到头的一百万巨额数字",
+      "imagery": "想象一下银行账户里突然多出了1,000,000块钱，那一长串的零瞬间让人眼花缭乱，这就是百万级富翁的钞票视觉感。"
+    },
+    "usages": [
+      {
+        "chunk": "millions of",
+        "sentence": "Millions of people watched the live stream last night.",
+        "translation": "昨晚有数百万人在观看这场直播。",
+        "role": "表示数以百万计"
+      },
+      {
+        "chunk": "a multi-million dollar",
+        "sentence": "They signed a multi-million dollar contract.",
+        "translation": "他们签了一份价值数百万美元的合同。",
+        "role": "形容高价值"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "billion",
+        "tip": "千万别把 million（百万）和 billion（十亿）搞混，两者在零的个数上差了整整三个。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "million",
+        "scenario": "精确或概数表示10的6次方数量级。"
+      },
+      {
+        "word": "zillion",
+        "scenario": "夸张的非正式说法，指极其巨大的、数不清的数量。"
+      }
+    ],
+    "memory_hook": "百万富翁（millionaire）的根基就是 million，记住一个亿万富翁的梦想从第一个 million 开始。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 854,
+    "word": "billion",
+    "phonetic": "/ˈbɪljən/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "现代商业和国家人口常说的十亿大数",
+      "imagery": "站在地球人口的宏大视角下，全球人口已经突破了80亿，这个数量级已经超越了普通人的直观想象，必须用十亿来计量。"
+    },
+    "usages": [
+      {
+        "chunk": "billions of dollars",
+        "sentence": "The tech company is worth billions of dollars.",
+        "translation": "这家科技公司的市值高达数十亿美元。",
+        "role": "巨额资金"
+      },
+      {
+        "chunk": "global population of eight billion",
+        "sentence": "The global population has reached eight billion.",
+        "translation": "全球人口已达到八十亿。",
+        "role": "人口统计"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "million",
+        "tip": "million 是六个零（百万），billion 是九个零（十亿），别看错位数买错单。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "billion",
+        "scenario": "现代英语中标准的十亿计量单位。"
+      }
+    ],
+    "memory_hook": "bi 在英文里常有“双”的意思，比 million 听起来更霸气、体积更大的就是 billion（十亿）。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 855,
+    "word": "gene",
+    "phonetic": "/dʒiːn/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "决定你长相脾气的身体总密码本",
+      "imagery": "就像打游戏时出厂自带的初始天赋树，你长得像爸妈、脾气有点急，都是因为身体里藏着这些看不见的神秘代码。"
+    },
+    "usages": [
+      {
+        "chunk": "genetic gene",
+        "sentence": "Scientists have successfully mapped the human gene.",
+        "translation": "科学家们已经成功绘制了人类基因图谱。",
+        "role": "科学研究"
+      },
+      {
+        "chunk": "share the same genes",
+        "sentence": "Identical twins share the exact same genes.",
+        "translation": "同卵双胞胎拥有完全相同的基因。",
+        "role": "生物特征"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "jean",
+        "tip": "发音完全一样，但 jean 是牛仔裤，gene 是基因，可别穿错了“基因”出门。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "DNA",
+        "scenario": "指基因的具体物质载体，而 gene 偏向于功能单元。"
+      },
+      {
+        "word": "heredity",
+        "scenario": "指遗传的整体过程或属性。"
+      }
+    ],
+    "memory_hook": "短小精悍的四个字母，就像一条微缩的DNA双螺旋缠绕在一起，直译就是基因。",
+    "pos": "n."
+  },
+  {
+    "id": 856,
+    "word": "genetic",
+    "phonetic": "/dʒəˈnetɪk/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "祖传的、刻在老DNA里的出厂设置",
+      "imagery": "不管是家族遗传的卷发还是某种天生体质，只要是老祖宗代代相传、写在血脉里的特征，都属于这个形容词的范畴。"
+    },
+    "usages": [
+      {
+        "chunk": "genetic code",
+        "sentence": "The genetic code is the set of rules used by living cells.",
+        "translation": "遗传密码是活细胞使用的一套规则。",
+        "role": "生物学搭配"
+      },
+      {
+        "chunk": "genetic disorder",
+        "sentence": "He was born with a rare genetic disorder.",
+        "translation": "他出生时就患有一种罕见的遗传性疾病。",
+        "role": "医学表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "generative",
+        "tip": "generative 指“具有生成力的”（如生成式AI），千万别和 genetic（遗传的）混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hereditary",
+        "scenario": "更偏向于指家族世代相传的疾病或特征。"
+      },
+      {
+        "word": "inherited",
+        "scenario": "强调从上一代继承而来的状态。"
+      }
+    ],
+    "memory_hook": "gene（基因）加上形容词后缀 tic，直接变成基因的、遗传的，逻辑严丝合缝。",
+    "pos": "adj."
+  },
+  {
+    "id": 857,
+    "word": "general",
+    "phonetic": "/ˈdʒenrəl/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "不抠细节的大概、全体和总指挥官",
+      "imagery": "站在山头俯瞰整个战场，看不到每个士兵的脸，只能看到整体的宏观态势；或者是指挥千军万马的“将军”，统领全盘。"
+    },
+    "usages": [
+      {
+        "chunk": "in general",
+        "sentence": "In general, cats are cleaner than dogs.",
+        "translation": "总的来说，猫比狗更爱干净。",
+        "role": "大体而言"
+      },
+      {
+        "chunk": "general public",
+        "sentence": "The museum is open to the general public.",
+        "translation": "这家博物馆对广大普通公众开放。",
+        "role": "普通大众"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gentle",
+        "tip": "gentle 是温柔的，general 是广泛的、一般的，字母顺序略有交叉，注意区分。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overall",
+        "scenario": "强调全面的、总体的概念。"
+      },
+      {
+        "word": "common",
+        "scenario": "强调常见、普遍的现象。"
+      }
+    ],
+    "memory_hook": "将军（general）管全盘，所以 general 的意思就是“全体的、总的、一般的”。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 858,
+    "word": "generally",
+    "phonetic": "/ˈdʒenrəli/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "平时大多数时候、八九不离十的那种情况",
+      "imagery": "说话留三分余地，不把话说绝对。比如“一般来说，早起让人精神好”，偶尔有例外也没关系。"
+    },
+    "usages": [
+      {
+        "chunk": "generally speaking",
+        "sentence": "Generally speaking, the project went very well.",
+        "translation": "一般来说，这个项目进展得很顺利。",
+        "role": "一般来说"
+      },
+      {
+        "chunk": "generally considered",
+        "sentence": "She is generally considered the best candidate.",
+        "translation": "她普遍被认为是最佳人选。",
+        "role": "普遍认为"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "generously",
+        "tip": "generously 来自 generous（慷慨的），别和表示“通常”的 generally 搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "usually",
+        "scenario": "最日常的副词，表示平常习惯性的状态。"
+      },
+      {
+        "word": "typically",
+        "scenario": "强调符合典型特征的通常情况。"
+      }
+    ],
+    "memory_hook": "general（一般）后面加 ly 变成副词，妥妥的“通常地、一般而言”。",
+    "pos": "adv."
+  },
+  {
+    "id": 859,
+    "word": "average",
+    "phonetic": "/ˈævərɪdʒ/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "不高不低、泯然众人的中等水平",
+      "imagery": "班里考试成绩的平均分，既不是学霸也不是学渣，稳稳当当卡在中间的那条基准线，最普通也最常见。"
+    },
+    "usages": [
+      {
+        "chunk": "on average",
+        "sentence": "On average, I sleep seven hours a night.",
+        "translation": "我平均每晚睡七个小时。",
+        "role": "平均来看"
+      },
+      {
+        "chunk": "average person",
+        "sentence": "An average person cannot lift this heavy stone.",
+        "translation": "普通人是抬不动这块重石头的。",
+        "role": "普通人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "advantage",
+        "tip": "advantage 是优势，average 是平均，长相有点像但含义完全风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "medium",
+        "scenario": "强调尺寸或程度处于中间档次。"
+      },
+      {
+        "word": "ordinary",
+        "scenario": "强调平平无奇、没有什么特别之处。"
+      }
+    ],
+    "memory_hook": "“阿维拉奇”谐音梗：阿维拉奇（average）考试总是拿班级平均分。",
+    "pos": "adj. / n. / v."
+  },
+  {
+    "id": 860,
+    "word": "common",
+    "phonetic": "/ˈkɑːmən/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "大街上随处可见、烂大街的稀松平常",
+      "imagery": "走在路上人手一杯的奶茶，或者随处可见的共享单车，因为大家都有、经常发生，所以一点都不稀奇。"
+    },
+    "usages": [
+      {
+        "chunk": "common sense",
+        "sentence": "It is just common sense to look both ways before crossing.",
+        "translation": "过马路前左右看看只是常识。",
+        "role": "常识"
+      },
+      {
+        "chunk": "common mistake",
+        "sentence": "This is a very common mistake among beginners.",
+        "translation": "这是初学者非常容易犯的常见错误。",
+        "role": "常见现象"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cannon",
+        "tip": "cannon 是大炮，common 是共同的、常见的，双m和双n一字之差，火力大不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "frequent",
+        "scenario": "强调发生频率很高。"
+      },
+      {
+        "word": "shared",
+        "scenario": "强调双方或多方共同拥有的（如共同利益 common interests）。"
+      }
+    ],
+    "memory_hook": "大家共同（com-）有的东西，自然就是最常见、最普遍（common）的。",
+    "pos": "adj."
+  },
+  {
+    "id": 861,
+    "word": "ordinary",
+    "phonetic": "/ˈɔːrdnəri/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "没有主角光环、过着平淡日子的普通过日子状态",
+      "imagery": "日复一日的上班下班、柴米油盐，没有惊天动地的波澜，这就是每一个平凡人最真实的 ordinary life（寻常生活）。"
+    },
+    "usages": [
+      {
+        "chunk": "out of the ordinary",
+        "sentence": "Nothing out of the ordinary happened today.",
+        "translation": "今天没发生什么不寻常的事。",
+        "role": "非同寻常"
+      },
+      {
+        "chunk": "ordinary people",
+        "sentence": "Heroes often come from ordinary people.",
+        "translation": "英雄往往出自普通人。",
+        "role": "普通百姓"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "orderly",
+        "tip": "orderly 是井井有条的，ordinary 是普通的，别把有秩序看成了平庸。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "normal",
+        "scenario": "强调符合常规、正常的标准。"
+      },
+      {
+        "word": "plain",
+        "scenario": "强调朴素、不加修饰的。"
+      }
+    ],
+    "memory_hook": "order（顺序、常规）延伸出来的 ordinary，意思是按部就班、平平常常的。",
+    "pos": "adj."
+  },
+  {
+    "id": 862,
+    "word": "coordinate",
+    "phonetic": "/koʊˈɔːrdɪneɪt/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "把不同的人和事像跳舞一样步调一致地配合起来。",
+      "imagery": "就像交响乐团指挥挥舞指挥棒，让小提琴、大提琴和打击乐在同一个拍子上发声，做到步调一致、有条不紊。"
+    },
+    "usages": [
+      {
+        "chunk": "coordinate a project",
+        "sentence": "She was hired to coordinate the marketing campaign across three countries.",
+        "translation": "她被雇来统筹三个国家的市场营销活动。",
+        "role": "统筹项目"
+      },
+      {
+        "chunk": "coordinate with someone",
+        "sentence": "I need to coordinate with the logistics team before confirming the delivery date.",
+        "translation": "在确认交货日期之前，我需要和物流团队对接一下。",
+        "role": "对接配合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cardinal",
+        "tip": "虽然都有cor/car开头，但cardinal意思是核心的、红衣主教，而coordinate是动词统筹、坐标。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "coordinate",
+        "scenario": "强调多方力量的整体统筹与步调配合。"
+      },
+      {
+        "word": "organize",
+        "scenario": "侧重于把一团乱麻的事物进行归类和组织。"
+      },
+      {
+        "word": "collaborate",
+        "scenario": "强调并肩合作、共同完成某个任务。"
+      }
+    ],
+    "memory_hook": "联想 co（共同）+ ord（顺序/命令）-> 大家都听从共同的顺序，把步伐协同好。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 863,
+    "word": "generate",
+    "phonetic": "/ˈdʒenəreɪt/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "从无到有地凭空创造、生产出能量或利润。",
+      "imagery": "就像手摇发电机，你用力摇晃把手，电流就滋滋地凭空冒出来，源源不断地产生能量或效益。"
+    },
+    "usages": [
+      {
+        "chunk": "generate revenue",
+        "sentence": "The new website is designed to generate more online sales and leads.",
+        "translation": "这个新网站旨在创造更多的在线销售额和潜在客户。",
+        "role": "创造收益"
+      },
+      {
+        "chunk": "generate ideas",
+        "sentence": "We had a brainstorming session to generate fresh marketing concepts.",
+        "translation": "我们开了一场头脑风暴会议来碰撞出新鲜的市场营销创意。",
+        "role": "激发创意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "general",
+        "tip": "general是将军或总体的，generate尾巴多了一个ate变成动词生产。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "generate",
+        "scenario": "最常用于电、热、收入、想法等无中生有的产出。"
+      },
+      {
+        "word": "produce",
+        "scenario": "多指工厂流水线生产出来的具体物品。"
+      },
+      {
+        "word": "create",
+        "scenario": "侧重艺术或抽象层面的创作发明。"
+      }
+    ],
+    "memory_hook": "gene（基因/产生）+ ate（动词后缀）-> 像基因繁衍一样，不断地产出新东西。",
+    "pos": "v."
+  },
+  {
+    "id": 864,
+    "word": "generation",
+    "phonetic": "/ˌdʒenəˈreɪʃn/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "同一时期出生、带着相似时代烙印的一拨人。",
+      "imagery": "就像竹子一节一节地生长，每一节代表着相隔二十年左右、思想和生活方式完全不同的人群。"
+    },
+    "usages": [
+      {
+        "chunk": "younger generation",
+        "sentence": "The younger generation tends to consume news primarily through social media.",
+        "translation": "年轻一代倾向于主要通过社交媒体获取新闻。",
+        "role": "年轻一代"
+      },
+      {
+        "chunk": "generation gap",
+        "sentence": "Open communication helps to bridge the generation gap between parents and teens.",
+        "translation": "坦诚的沟通有助于弥合父母与青少年之间的代沟。",
+        "role": "代沟"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "generalization",
+        "tip": "长得像但意思是归纳、泛指，不要把代沟说成generalization gap。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "generation",
+        "scenario": "特指年龄相仿、生活在同一时代的人群。"
+      },
+      {
+        "word": "age group",
+        "scenario": "更偏向统计学上的年龄段划分。"
+      }
+    ],
+    "memory_hook": "由 generate 延伸而来，一波人被创造并延续下去，就是一代人。",
+    "pos": "n."
+  },
+  {
+    "id": 865,
+    "word": "inherit",
+    "phonetic": "/ɪnˈherɪt/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "不费吹灰之力地把前人留下的财产、基因或麻烦接过来。",
+      "imagery": "就像站在巨人的肩膀上，长辈把祖传的古董或巨额遗产直接塞进你手里，你天然地就拥有了它。"
+    },
+    "usages": [
+      {
+        "chunk": "inherit a fortune",
+        "sentence": "He managed to squander the fortune he inherited from his grandfather.",
+        "translation": "他把他从祖父那里继承的一大笔财产给挥霍光了。",
+        "role": "继承财产"
+      },
+      {
+        "chunk": "inherit the traits",
+        "sentence": "Children often inherit physical traits and personality quirks from their parents.",
+        "translation": "孩子们经常从父母那里遗传身体特征和性格怪癖。",
+        "role": "遗传特质"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "inhibit",
+        "tip": "inhibit中间是h-i-b（阻止），inherit中间是h-e-r（继承），千万别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inherit",
+        "scenario": "侧重法律或生物学上的无条件接收遗产或基因。"
+      },
+      {
+        "word": "take over",
+        "scenario": "侧重主动接手工作、公司或权力。"
+      }
+    ],
+    "memory_hook": "in（进入）+ her（她/遗产）-> 把别人的东西弄进自己名下，就是继承。",
+    "pos": "v."
+  },
+  {
+    "id": 866,
+    "word": "inherent",
+    "phonetic": "/ɪnˈhɪrənt/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "刻在骨子里的、怎么甩也甩不掉的天然属性。",
+      "imagery": "就像钻石天然自带的坚硬和光泽，不是后天贴上去的镀层，而是它从娘胎里带出来的本质。"
+    },
+    "usages": [
+      {
+        "chunk": "inherent risk",
+        "sentence": "Every stock market investment carries an inherent risk of financial loss.",
+        "translation": "每一笔股市投资都带有天生固有的财务亏损风险。",
+        "role": "固有风险"
+      },
+      {
+        "chunk": "inherent quality",
+        "sentence": "Curiosity is an inherent quality of young children exploring the world.",
+        "translation": "好奇心是幼儿探索世界时天生具有的特质。",
+        "role": "内在品质"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "different",
+        "tip": "词尾都是rent，但inherent表示内生的，different表示不同的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inherent",
+        "scenario": "强调事物本身不可分离的内在属性。"
+      },
+      {
+        "word": "intrinsic",
+        "scenario": "多用于学术或经济语境，指本质的价值。"
+      },
+      {
+        "word": "innate",
+        "scenario": "多用于形容天赋、能力等与生俱来。"
+      }
+    ],
+    "memory_hook": "inherit（继承）的形容词版，继承来的东西就像刻在骨子里的，是固有属性。",
+    "pos": "adj."
+  },
+  {
+    "id": 867,
+    "word": "heritage",
+    "phonetic": "/ˈherɪtɪdʒ/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "祖祖辈辈流传下来的无价文化瑰宝或历史遗产。",
+      "imagery": "就像老家族谱里夹着的泛黄地契，或者是故宫里历经沧桑的龙袍，承载着一个国家或家族的根。"
+    },
+    "usages": [
+      {
+        "chunk": "cultural heritage",
+        "sentence": "The old town was designated as a UNESCO World Heritage site for its cultural heritage.",
+        "translation": "这座古镇因其文化遗产被联合国教科文组织指定为世界遗产地。",
+        "role": "文化遗产"
+      },
+      {
+        "chunk": "proud of one's heritage",
+        "sentence": "It is important for immigrants to stay connected to their cultural heritage.",
+        "translation": "对于移民来说，保持与自身文化根源的联系非常重要。",
+        "role": "文化传承"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hostel",
+        "tip": "heritage是遗产，不要和hostel（青年旅舍）搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "heritage",
+        "scenario": "侧重历史、传统、建筑等集体文化遗产。"
+      },
+      {
+        "word": "inheritance",
+        "scenario": "侧重具体的个人财产或金钱继承。"
+      }
+    ],
+    "memory_hook": "inherit（继承）+ age（名词后缀）-> 祖辈传下来的财产和文化，统称为遗产。",
+    "pos": "n."
+  },
+  {
+    "id": 868,
+    "word": "generous",
+    "phonetic": "/ˈdʒenərəs/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "出手阔绰、给钱给物毫不吝啬的大方性格。",
+      "imagery": "就像路边摆摊的老板，不仅面条给得满满当当，临走还塞你两个茶叶蛋，满脸写着‘拿去吃，别客气’。"
+    },
+    "usages": [
+      {
+        "chunk": "generous donation",
+        "sentence": "The billionaire made a generous donation to the local children's hospital.",
+        "translation": "这位亿万富翁向当地儿童医院慷慨解囊，捐了一大笔钱。",
+        "role": "慷慨捐赠"
+      },
+      {
+        "chunk": "generous portion",
+        "sentence": "The restaurant is famous for its exceptionally generous portions of steak.",
+        "translation": "这家餐厅以分量极其扎实的牛排而闻名。",
+        "role": "分量十足"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "general",
+        "tip": "形近但意思完全不同，general是普遍的/将军，generous是大方的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "generous",
+        "scenario": "形容人很大方，或尺寸、数量非常宽裕。"
+      },
+      {
+        "word": "charitable",
+        "scenario": "专指对慈善事业的慷慨仁慈。"
+      },
+      {
+        "word": "bountiful",
+        "scenario": "多用来形容大自然物产丰富。"
+      }
+    ],
+    "memory_hook": "gene（基因）里自带 nobility（高贵），出手特大方，绝对是个慷慨的人。",
+    "pos": "adj."
+  },
+  {
+    "id": 869,
+    "word": "grocery",
+    "phonetic": "/ˈɡroʊsəri/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "柴米油盐酱醋茶等日常生活要买的菜和杂货。",
+      "imagery": "周末推着大购物车在超市生鲜区穿梭，里面塞满了新鲜蔬菜、牛奶、鸡蛋和各种生活日用品。"
+    },
+    "usages": [
+      {
+        "chunk": "do the groceries",
+        "sentence": "I usually do the groceries on Saturday mornings at the local supermarket.",
+        "translation": "我通常在周六早上去当地超市采购生活杂货。",
+        "role": "买菜/采购"
+      },
+      {
+        "chunk": "grocery store",
+        "sentence": "Can you stop by the grocery store and pick up some milk on your way home?",
+        "translation": "你回家路上能顺便去杂货铺买点牛奶吗？",
+        "role": "杂货店"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "greasy",
+        "tip": "greasy是油腻的，grocery是杂货，发音和拼写都要仔细分辨。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grocery",
+        "scenario": "美式英语中常用复数 groceries 指代日常买的菜和食物。"
+      },
+      {
+        "word": "supermarket",
+        "scenario": "指代卖这些东西的具体大型商超场所。"
+      }
+    ],
+    "memory_hook": "来自 gross（大宗），过去指成批买卖的日用杂货，现在专指买菜的地方。",
+    "pos": "n."
+  },
+  {
+    "id": 870,
+    "word": "territory",
+    "phonetic": "/ˈterɪtɔːri/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "插上旗子宣示主权的领土、地盘或业务范围。",
+      "imagery": "就像雄狮在自己地盘的边界树桩上撒尿标记，大喊‘闲杂人等退散，这是我的地盘’。"
+    },
+    "usages": [
+      {
+        "chunk": "sales territory",
+        "sentence": "He is in charge of expanding our sales territory into Eastern Europe.",
+        "translation": "他负责将我们的销售业务版图拓展到东欧地区。",
+        "role": "销售区域"
+      },
+      {
+        "chunk": "disputed territory",
+        "sentence": "The two neighboring countries have been fighting over this disputed territory for decades.",
+        "translation": "这两个邻国为了这片争议领土已经打了几十年仗。",
+        "role": "争议领土"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "temporary",
+        "tip": "结尾虽然都是 -ory，但 temporary 是暂时的，territory 是领土。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "territory",
+        "scenario": "侧重地理上的国家领土或动物/商业势力范围。"
+      },
+      {
+        "word": "domain",
+        "scenario": "多用于抽象领域、学术范围或网络域名。"
+      },
+      {
+        "word": "region",
+        "scenario": "单纯指某一个地理区域，没有主权争夺的含义。"
+      }
+    ],
+    "memory_hook": "terra（土地，比如 extraterrestrial 外星人）+ tory -> 属于某人的土地，即领土。",
+    "pos": "n."
+  },
+  {
+    "id": 871,
+    "word": "nursery",
+    "phonetic": "/ˈnɜːrsəri/",
+    "unit": 18,
+    "core_vibe": {
+      "summary": "专门用来呵护小宝宝或培育娇嫩幼苗的温室基地。",
+      "imagery": "就像家里贴满卡通壁纸的婴儿房，或者种满绿油油小树苗的育苗温室，充满了新生与细心呵护。"
+    },
+    "usages": [
+      {
+        "chunk": "daycare nursery",
+        "sentence": "Many working parents rely on a local nursery to look after their toddlers.",
+        "translation": "许多双职工父母依靠当地的托儿所来照顾他们蹒跚学步的孩子。",
+        "role": "托儿所"
+      },
+      {
+        "chunk": "plant nursery",
+        "sentence": "We bought some gorgeous rose bushes from the plant nursery down the street.",
+        "translation": "我们从街那头的苗圃买了几株漂亮的玫瑰灌木。",
+        "role": "植物苗圃"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nurse",
+        "tip": "nurse是护士，nursery加了ery后缀变成了托儿所或苗圃（像护士照顾人一样的地方）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nursery",
+        "scenario": "专指婴儿托管所或植物育苗的温室。"
+      },
+      {
+        "word": "kindergarten",
+        "scenario": "指稍微大一点的孩子去的幼儿园。"
+      }
+    ],
+    "memory_hook": "nurse（护士/照顾）+ ery（场所）-> 专门去照顾小生命（婴儿或植物）的地方。",
+    "pos": "n."
+  }
+]

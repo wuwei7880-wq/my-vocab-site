@@ -5397,6 +5397,706 @@
     "unit": 16
   },
   {
+    "id": 772,
+    "word": "phase",
+    "phonetic": "/feɪz/",
+    "summary": "事物发展或人生旅途中的一个一个独立阶段",
+    "unit": 16
+  },
+  {
+    "id": 773,
+    "word": "damage",
+    "phonetic": "/ˈdæmɪdʒ/",
+    "summary": "有形的破坏、损伤，或者无形的利益损失",
+    "unit": 16
+  },
+  {
+    "id": 774,
+    "word": "wet",
+    "phonetic": "/wet/",
+    "summary": "表面或内部吸附了水分的潮湿、湿润状态",
+    "unit": 16
+  },
+  {
+    "id": 775,
+    "word": "moisture",
+    "phonetic": "/ˈmɔɪstʃə(r)/",
+    "summary": "空气或物体中微量、润泽的水分与湿气",
+    "unit": 16
+  },
+  {
+    "id": 776,
+    "word": "moist",
+    "phonetic": "/mɔɪst/",
+    "summary": "恰到好处的湿润、不干也不湿的状态",
+    "unit": 16
+  },
+  {
+    "id": 777,
+    "word": "dry",
+    "phonetic": "/draɪ/",
+    "summary": "水分被完全抽干的干燥、枯燥状态",
+    "unit": 16
+  },
+  {
+    "id": 778,
+    "word": "drought",
+    "phonetic": "/draʊt/",
+    "summary": "长时间滴雨未下的严重干旱与旱灾",
+    "unit": 16
+  },
+  {
+    "id": 779,
+    "word": "image",
+    "phonetic": "/ˈɪmɪdʒ/",
+    "summary": "眼睛看到的图像、照片，或人们心中的公众形象",
+    "unit": 16
+  },
+  {
+    "id": 780,
+    "word": "imaging",
+    "phonetic": "/ˈɪmɪdʒɪŋ/",
+    "summary": "医学或高科技领域的成像技术与扫描过程",
+    "unit": 16
+  },
+  {
+    "id": 781,
+    "word": "imagine",
+    "phonetic": "/ɪˈmædʒɪn/",
+    "summary": "在脑海中凭空构想、幻想着某种情景",
+    "unit": 16
+  },
+  {
+    "id": 782,
+    "word": "imagination",
+    "phonetic": "/ɪˌmædʒɪˈneɪʃn/",
+    "summary": "脑洞大开的超能力，在脑子里凭空捏造不存在的世界。",
+    "unit": 16
+  },
+  {
+    "id": 783,
+    "word": "imaginary",
+    "phonetic": "/ɪˈmædʒɪnəri/",
+    "summary": "纯属虚构的、假想出来的，现实中根本不存在。",
+    "unit": 16
+  },
+  {
+    "id": 784,
+    "word": "mend",
+    "phonetic": "/mend/",
+    "summary": "给破损的东西打补丁或缝补，让它重归好状态。",
+    "unit": 16
+  },
+  {
+    "id": 785,
+    "word": "cotton",
+    "phonetic": "/ˈkɒtn/",
+    "summary": "摸起来软乎乎、透气吸汗的纯棉面料或棉花。",
+    "unit": 16
+  },
+  {
+    "id": 786,
+    "word": "silk",
+    "phonetic": "/sɪlk/",
+    "summary": "贵气又丝滑的高级真丝面料，自带低调奢华的光泽。",
+    "unit": 16
+  },
+  {
+    "id": 787,
+    "word": "fur",
+    "phonetic": "/fɜː(r)/",
+    "summary": "动物身上那层毛茸茸、保暖度满分的皮毛。",
+    "unit": 16
+  },
+  {
+    "id": 788,
+    "word": "furniture",
+    "phonetic": "/ˈfɜːnɪtʃə(r)/",
+    "summary": "家里大大小小的桌椅板凳等固定家具总称。",
+    "unit": 16
+  },
+  {
+    "id": 789,
+    "word": "gold",
+    "phonetic": "/ɡəʊld/",
+    "summary": "闪闪发光、价值连城的黄金或金灿灿的颜色。",
+    "unit": 16
+  },
+  {
+    "id": 790,
+    "word": "golden",
+    "phonetic": "/ˈɡəʊldən/",
+    "summary": "金光灿灿的，或者比喻黄金般宝贵、绝佳的。",
+    "unit": 16
+  },
+  {
+    "id": 791,
+    "word": "metal",
+    "phonetic": "/ˈmetl/",
+    "summary": "坚硬、冰冷、敲击时咣咣作响的金属材料。",
+    "unit": 16
+  },
+  {
+    "id": 792,
+    "word": "china",
+    "phonetic": "/ˈtʃaɪnə/",
+    "summary": "不只是中国，它还是那个贵重、一碰就碎的陶瓷器皿。",
+    "unit": 16
+  },
+  {
+    "id": 793,
+    "word": "error",
+    "phonetic": "/ˈerər/",
+    "summary": "偏离了正确轨道的失误，系统报错或人为粗心惹的祸。",
+    "unit": 16
+  },
+  {
+    "id": 794,
+    "word": "bug",
+    "phonetic": "/bʌɡ/",
+    "summary": "钻进系统或脑子里的讨厌小虫子，导致程序崩溃或心烦意乱。",
+    "unit": 16
+  },
+  {
+    "id": 795,
+    "word": "insect",
+    "phonetic": "/ˈɪnsekt/",
+    "summary": "身体被切成一节一节的各类爬虫、昆虫总称。",
+    "unit": 16
+  },
+  {
+    "id": 796,
+    "word": "fault",
+    "phonetic": "/fɔːlt/",
+    "summary": "某人该承担的责任、过错，或者地质上的断层。",
+    "unit": 16
+  },
+  {
+    "id": 797,
+    "word": "comfort",
+    "phonetic": "/ˈkʌmfərt/",
+    "summary": "身体陷进沙发里的那种暖洋洋、被安抚的舒适感。",
+    "unit": 16
+  },
+  {
+    "id": 798,
+    "word": "comfortable",
+    "phonetic": "/ˈkʌmftəbl/",
+    "summary": "穿上旧运动鞋或躺进大床时那般身心自在的舒服状态。",
+    "unit": 16
+  },
+  {
+    "id": 799,
+    "word": "uncomfortable",
+    "phonetic": "/ʌnˈkʌmftəbl/",
+    "summary": "坐立难安、浑身不对劲的尴尬或难受感。",
+    "unit": 16
+  },
+  {
+    "id": 800,
+    "word": "effort",
+    "phonetic": "/ˈefərt/",
+    "summary": "咬牙切齿、使劲出力的拼搏与尝试。",
+    "unit": 16
+  },
+  {
+    "id": 801,
+    "word": "trial",
+    "phonetic": "/ˈtraɪəl/",
+    "summary": "通往成功前的一次次摸着石头过河、法院开庭或新品试用。",
+    "unit": 17
+  },
+  {
+    "id": 802,
+    "word": "lab",
+    "phonetic": "/læb/",
+    "summary": "科学家做实验的小房间，充满瓶瓶罐罐和未知。",
+    "unit": 17
+  },
+  {
+    "id": 803,
+    "word": "accomplish",
+    "phonetic": "/əˈkʌm.plɪʃ/",
+    "summary": "历经千辛万苦，终于把一件大任务顺利搞定。",
+    "unit": 17
+  },
+  {
+    "id": 804,
+    "word": "accomplishment",
+    "phonetic": "/əˈkʌm.plɪʃ.mənt/",
+    "summary": "大功告成后的那份沉甸甸的成就感与自豪。",
+    "unit": 17
+  },
+  {
+    "id": 805,
+    "word": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "summary": "历经汗水和拼搏，终于够到了梦寐以求的成果。",
+    "unit": 17
+  },
+  {
+    "id": 806,
+    "word": "achievement",
+    "phonetic": "/əˈtʃiːv.mənt/",
+    "summary": "白纸黑字写在简历上的高光战绩与荣誉。",
+    "unit": 17
+  },
+  {
+    "id": 807,
+    "word": "fulfill",
+    "phonetic": "/fʊlˈfɪl/",
+    "summary": "把心里的愿望或承诺‘填满’并兑现，不再留遗憾。",
+    "unit": 17
+  },
+  {
+    "id": 808,
+    "word": "fulfillment",
+    "phonetic": "/fʊlˈfɪl.mənt/",
+    "summary": "梦想兑现或承诺履行后，内心深处的极大满足与安宁。",
+    "unit": 17
+  },
+  {
+    "id": 809,
+    "word": "full",
+    "phonetic": "/fʊl/",
+    "summary": "装得满满当当，再也塞不进任何东西了。",
+    "unit": 17
+  },
+  {
+    "id": 810,
+    "word": "fill",
+    "phonetic": "/fɪl/",
+    "summary": "把空着的容器注满水、填满沙子或者塞满东西。",
+    "unit": 17
+  },
+  {
+    "id": 811,
+    "word": "empty",
+    "phonetic": "/ˈemp.ti/",
+    "summary": "里面空空如也，什么也没有，风一吹过直晃荡。",
+    "unit": 17
+  },
+  {
+    "id": 812,
+    "word": "gain",
+    "phonetic": "/ɡeɪn/",
+    "summary": "通过努力把好东西捞进自己兜里",
+    "unit": 17
+  },
+  {
+    "id": 813,
+    "word": "pain",
+    "phonetic": "/peɪn/",
+    "summary": "肉体或精神上甩不掉的揪心刺痛",
+    "unit": 17
+  },
+  {
+    "id": 814,
+    "word": "painful",
+    "phonetic": "/ˈpeɪnfl/",
+    "summary": "让人直皱眉头的痛彻心扉或费劲",
+    "unit": 17
+  },
+  {
+    "id": 815,
+    "word": "ache",
+    "phonetic": "/eɪk/",
+    "summary": "赶不走也揉不散的闷闷钝痛",
+    "unit": 17
+  },
+  {
+    "id": 816,
+    "word": "ambition",
+    "phonetic": "/æmˈbɪʃn/",
+    "summary": "熊熊燃烧、想干大事的野心与宏图",
+    "unit": 17
+  },
+  {
+    "id": 817,
+    "word": "ambitious",
+    "phonetic": "/æmˈbɪʃəs/",
+    "summary": "眼神发亮、不甘平庸的野心勃勃",
+    "unit": 17
+  },
+  {
+    "id": 818,
+    "word": "dream",
+    "phonetic": "/driːm/",
+    "summary": "闭上眼的光怪陆离或醒着时的白日憧憬",
+    "unit": 17
+  },
+  {
+    "id": 819,
+    "word": "realize",
+    "phonetic": "/ˈriːəlaɪz/",
+    "summary": "脑子里灯泡突然一亮“原来如此”或把幻想变现实",
+    "unit": 17
+  },
+  {
+    "id": 820,
+    "word": "realization",
+    "phonetic": "/ˌriːəlaɪˈzeɪʃn/",
+    "summary": "大梦初醒般的突然大悟或梦想落地成真",
+    "unit": 17
+  },
+  {
+    "id": 821,
+    "word": "realistic",
+    "phonetic": "/ˌriːəˈlɪstɪk/",
+    "summary": "不扯淡、不画饼、脚踏实地的务实作风",
+    "unit": 17
+  },
+  {
+    "id": 822,
+    "word": "reality",
+    "phonetic": "/riˈæl.ə.ti/",
+    "summary": "冷酷又真实的客观现实，不是白日做梦",
+    "unit": 17
+  },
+  {
+    "id": 823,
+    "word": "pursue",
+    "phonetic": "/pəˈsjuː/",
+    "summary": "眼神发光、死死咬住不放地去追求目标",
+    "unit": 17
+  },
+  {
+    "id": 824,
+    "word": "pursuit",
+    "phonetic": "/pəˈsjuːt/",
+    "summary": "执着追逐的行动过程或追求的事业",
+    "unit": 17
+  },
+  {
+    "id": 825,
+    "word": "purchase",
+    "phonetic": "/ˈpɜːr.tʃəs/",
+    "summary": "掏钱把心仪的东西买下来的快乐买买买动作",
+    "unit": 17
+  },
+  {
+    "id": 826,
+    "word": "equal",
+    "phonetic": "/ˈiː.kwəl/",
+    "summary": "两边天平稳稳当当、谁也不多谁也不少的平起平坐",
+    "unit": 17
+  },
+  {
+    "id": 827,
+    "word": "equally",
+    "phonetic": "/ˈiː.kwəl.i/",
+    "summary": "不偏不倚、同样地、毫无偏心地对待每一个人",
+    "unit": 17
+  },
+  {
+    "id": 828,
+    "word": "equality",
+    "phonetic": "/iˈkwɑː.lə.ti/",
+    "summary": "大家手拉手、权利地位完全一样的社会公平",
+    "unit": 17
+  },
+  {
+    "id": 829,
+    "word": "adequate",
+    "phonetic": "/ˈæd.ə.kwət/",
+    "summary": "不多不少、刚刚好够用的“及格线”状态",
+    "unit": 17
+  },
+  {
+    "id": 830,
+    "word": "inadequate",
+    "phonetic": "/ɪnˈæd.ə.kwət/",
+    "summary": "捉襟见肘、严重不够用的匮乏与力不从心",
+    "unit": 17
+  },
+  {
+    "id": 831,
+    "word": "equivalent",
+    "phonetic": "/ɪˈkwɪv.ə.lənt/",
+    "summary": "虽然长相不同但价值和效果完全相等的等价物",
+    "unit": 17
+  },
+  {
+    "id": 832,
+    "word": "part",
+    "phonetic": "/pɑːt/",
+    "summary": "整体里面分出来的一部分或一个零件",
+    "unit": 17
+  },
+  {
+    "id": 833,
+    "word": "party",
+    "phonetic": "/ˈpɑːti/",
+    "summary": "大家凑在一起聚会狂欢，或者搞事情的乌合之众",
+    "unit": 17
+  },
+  {
+    "id": 834,
+    "word": "partial",
+    "phonetic": "/ˈpɑːʃl/",
+    "summary": "只占了一部分，或者心里偏向某一方不够公正",
+    "unit": 17
+  },
+  {
+    "id": 835,
+    "word": "impartial",
+    "phonetic": "/ɪmˈpɑːʃl/",
+    "summary": "不偏不倚，一碗水端平的绝对公正",
+    "unit": 17
+  },
+  {
+    "id": 836,
+    "word": "neutral",
+    "phonetic": "/ˈnjuːtrəl/",
+    "summary": "两边都不帮，中立吃瓜看戏的状态",
+    "unit": 17
+  },
+  {
+    "id": 837,
+    "word": "neutralize",
+    "phonetic": "/ˈnjuːtrəlaɪz/",
+    "summary": "用相反的力量把危害或效果抵消掉",
+    "unit": 17
+  },
+  {
+    "id": 838,
+    "word": "apart",
+    "phonetic": "/əˈpɑːt/",
+    "summary": "本来在一起的两个东西，现在散开了、分开了",
+    "unit": 17
+  },
+  {
+    "id": 839,
+    "word": "apartment",
+    "phonetic": "/əˈpɑːrtmənt/",
+    "summary": "大楼里面被隔开的一间间公寓住宅",
+    "unit": 17
+  },
+  {
+    "id": 840,
+    "word": "department",
+    "phonetic": "/dɪˈpɑːrtmənt/",
+    "summary": "大公司或大机构里的各个职能部门",
+    "unit": 17
+  },
+  {
+    "id": 841,
+    "word": "depart",
+    "phonetic": "/dɪˈpɑːrt/",
+    "summary": "挥挥手离开，大部队启程出发了",
+    "unit": 17
+  },
+  {
+    "id": 842,
+    "word": "departure",
+    "phonetic": "/dɪˈpɑːtʃər/",
+    "summary": "挥挥手说再见，飞机起飞或火车开出的那一刻。",
+    "unit": 17
+  },
+  {
+    "id": 843,
+    "word": "quit",
+    "phonetic": "/kwɪt/",
+    "summary": "老子不干了！甩手走人的果断和决绝。",
+    "unit": 17
+  },
+  {
+    "id": 844,
+    "word": "leave",
+    "phonetic": "/liːv/",
+    "summary": "把某人或某物留在原地，自己抽身走开。",
+    "unit": 17
+  },
+  {
+    "id": 845,
+    "word": "leaf",
+    "phonetic": "/liːf/",
+    "summary": "秋风中瑟瑟发抖、从树枝上飘落的绿叶或枯叶。",
+    "unit": 17
+  },
+  {
+    "id": 846,
+    "word": "fall",
+    "phonetic": "/fɔːl/",
+    "summary": "重力加速度，啪嗒一下失去平衡摔倒或坠落。",
+    "unit": 17
+  },
+  {
+    "id": 847,
+    "word": "hall",
+    "phonetic": "/hɔːl/",
+    "summary": "宽敞空旷的大厅、走廊或礼堂。",
+    "unit": 17
+  },
+  {
+    "id": 848,
+    "word": "portion",
+    "phonetic": "/ˈpɔːrʃn/",
+    "summary": "切蛋糕时分到的一块，整体中的一部分。",
+    "unit": 17
+  },
+  {
+    "id": 849,
+    "word": "proportion",
+    "phonetic": "/prəˈpɔːrʃn/",
+    "summary": "局部与整体的黄金比例、占比多少。",
+    "unit": 17
+  },
+  {
+    "id": 850,
+    "word": "quarter",
+    "phonetic": "/ˈkwɔːrtər/",
+    "summary": "切成四等份后的其中一块，或者四分之一小时（15分钟）。",
+    "unit": 17
+  },
+  {
+    "id": 851,
+    "word": "per cent",
+    "phonetic": "/pər ˈsent/",
+    "summary": "数学课上那个带百分号 % 的符号背后的数值。",
+    "unit": 18
+  },
+  {
+    "id": 852,
+    "word": "percentage",
+    "phonetic": "/pərˈsentɪdʒ/",
+    "summary": "把总量切成一百份后，你占了其中几份",
+    "unit": 18
+  },
+  {
+    "id": 853,
+    "word": "million",
+    "phonetic": "/ˈmɪljən/",
+    "summary": "一眼望不到头的一百万巨额数字",
+    "unit": 18
+  },
+  {
+    "id": 854,
+    "word": "billion",
+    "phonetic": "/ˈbɪljən/",
+    "summary": "现代商业和国家人口常说的十亿大数",
+    "unit": 18
+  },
+  {
+    "id": 855,
+    "word": "gene",
+    "phonetic": "/dʒiːn/",
+    "summary": "决定你长相脾气的身体总密码本",
+    "unit": 18
+  },
+  {
+    "id": 856,
+    "word": "genetic",
+    "phonetic": "/dʒəˈnetɪk/",
+    "summary": "祖传的、刻在老DNA里的出厂设置",
+    "unit": 18
+  },
+  {
+    "id": 857,
+    "word": "general",
+    "phonetic": "/ˈdʒenrəl/",
+    "summary": "不抠细节的大概、全体和总指挥官",
+    "unit": 18
+  },
+  {
+    "id": 858,
+    "word": "generally",
+    "phonetic": "/ˈdʒenrəli/",
+    "summary": "平时大多数时候、八九不离十的那种情况",
+    "unit": 18
+  },
+  {
+    "id": 859,
+    "word": "average",
+    "phonetic": "/ˈævərɪdʒ/",
+    "summary": "不高不低、泯然众人的中等水平",
+    "unit": 18
+  },
+  {
+    "id": 860,
+    "word": "common",
+    "phonetic": "/ˈkɑːmən/",
+    "summary": "大街上随处可见、烂大街的稀松平常",
+    "unit": 18
+  },
+  {
+    "id": 861,
+    "word": "ordinary",
+    "phonetic": "/ˈɔːrdnəri/",
+    "summary": "没有主角光环、过着平淡日子的普通过日子状态",
+    "unit": 18
+  },
+  {
+    "id": 862,
+    "word": "coordinate",
+    "phonetic": "/koʊˈɔːrdɪneɪt/",
+    "summary": "把不同的人和事像跳舞一样步调一致地配合起来。",
+    "unit": 18
+  },
+  {
+    "id": 863,
+    "word": "generate",
+    "phonetic": "/ˈdʒenəreɪt/",
+    "summary": "从无到有地凭空创造、生产出能量或利润。",
+    "unit": 18
+  },
+  {
+    "id": 864,
+    "word": "generation",
+    "phonetic": "/ˌdʒenəˈreɪʃn/",
+    "summary": "同一时期出生、带着相似时代烙印的一拨人。",
+    "unit": 18
+  },
+  {
+    "id": 865,
+    "word": "inherit",
+    "phonetic": "/ɪnˈherɪt/",
+    "summary": "不费吹灰之力地把前人留下的财产、基因或麻烦接过来。",
+    "unit": 18
+  },
+  {
+    "id": 866,
+    "word": "inherent",
+    "phonetic": "/ɪnˈhɪrənt/",
+    "summary": "刻在骨子里的、怎么甩也甩不掉的天然属性。",
+    "unit": 18
+  },
+  {
+    "id": 867,
+    "word": "heritage",
+    "phonetic": "/ˈherɪtɪdʒ/",
+    "summary": "祖祖辈辈流传下来的无价文化瑰宝或历史遗产。",
+    "unit": 18
+  },
+  {
+    "id": 868,
+    "word": "generous",
+    "phonetic": "/ˈdʒenərəs/",
+    "summary": "出手阔绰、给钱给物毫不吝啬的大方性格。",
+    "unit": 18
+  },
+  {
+    "id": 869,
+    "word": "grocery",
+    "phonetic": "/ˈɡroʊsəri/",
+    "summary": "柴米油盐酱醋茶等日常生活要买的菜和杂货。",
+    "unit": 18
+  },
+  {
+    "id": 870,
+    "word": "territory",
+    "phonetic": "/ˈterɪtɔːri/",
+    "summary": "插上旗子宣示主权的领土、地盘或业务范围。",
+    "unit": 18
+  },
+  {
+    "id": 871,
+    "word": "nursery",
+    "phonetic": "/ˈnɜːrsəri/",
+    "summary": "专门用来呵护小宝宝或培育娇嫩幼苗的温室基地。",
+    "unit": 18
+  },
+  {
     "id": 1195,
     "word": "margin",
     "phonetic": "/ˈmɑːrdʒɪn/",
