@@ -182,5 +182,465 @@
     ],
     "memory_hook": "联想大叔（d-u-s-t）在老屋子里扫地，扫出一堆厚厚的灰尘。",
     "pos": "n. / v."
+  },
+  {
+    "id": 1855,
+    "word": "dustbin",
+    "phonetic": "/ˈdʌst.bɪn/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "专门用来装灰尘和生活垃圾的大桶",
+      "imagery": "厨房角落里那个沉甸甸的、每次倒垃圾都要踢开盖子的塑料大垃圾桶，里面装满了果皮纸屑。"
+    },
+    "usages": [
+      {
+        "chunk": "throw into the dustbin",
+        "sentence": "Throw the empty box straight into the dustbin.",
+        "translation": "把空盒子直接扔进垃圾桶里。",
+        "role": "动作搭配"
+      },
+      {
+        "chunk": "empty the dustbin",
+        "sentence": "It is your turn to empty the dustbin tonight.",
+        "translation": "今晚轮到你倒垃圾桶了。",
+        "role": "日常任务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dustpan",
+        "tip": "后缀是 pan（平底锅/铲子），指扫地时用的“簸箕”，别和装垃圾的 bin 搞混。"
+      },
+      {
+        "word": "desktop",
+        "tip": "前缀完全不同，但长相有点像。dustbin 是名词，注意 bin 的双写t。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dustbin",
+        "scenario": "英式英语中非常经典的“垃圾桶”说法，偏向户外或固定大垃圾箱。"
+      },
+      {
+        "word": "trash can",
+        "scenario": "美式英语中最常用的室内垃圾桶叫法。"
+      }
+    ],
+    "memory_hook": "dust（灰尘）加上 bin（容器），装灰尘的桶就是垃圾桶，英式英语最爱用。",
+    "pos": "n."
+  },
+  {
+    "id": 1856,
+    "word": "mud",
+    "phonetic": "/mʌd/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "下雨过后黏糊糊湿漉漉的稀泥巴",
+      "imagery": "乡村土路被暴雨冲刷后，一脚踩下去鞋子陷进深褐色的稀泥里拔不出来，甩都甩不掉的糟糕触感。"
+    },
+    "usages": [
+      {
+        "chunk": "caked in mud",
+        "sentence": "His football boots were caked in mud after the match.",
+        "translation": "比赛结束后，他的足球鞋上结满了厚厚的泥巴。",
+        "role": "状态描写"
+      },
+      {
+        "chunk": "slip in the mud",
+        "sentence": "Be careful not to slip in the mud on the hiking trail.",
+        "translation": "在徒步小径上小心别在泥地里滑倒了。",
+        "role": "动作提醒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mad",
+        "tip": "元音字母一个是 u 一个是 a。mad 是发疯、生气，mud 是泥巴，踩泥巴容易让人 mad。"
+      },
+      {
+        "word": "mug",
+        "tip": "g 和 d 的区别。mug 是马克杯，mud 是稀泥，别把杯子写成泥巴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mud",
+        "scenario": "指土壤和水混合后形成的稀泥、泥浆。"
+      },
+      {
+        "word": "sludge",
+        "scenario": "指工业或下水道里那种黏稠、肮脏的厚淤泥。"
+      }
+    ],
+    "memory_hook": "m加ud，下雨天走山路，一脚踩进mud（泥巴），鞋子彻底报废。",
+    "pos": "n."
+  },
+  {
+    "id": 1857,
+    "word": "dirty",
+    "phonetic": "/ˈdɜː.ti/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "表面沾满污垢需要清洗的肮脏状态",
+      "imagery": "小男孩在泥地里打滚回来，脸上黑一道白一道、衣服全是不明污渍的嫌弃画面。"
+    },
+    "usages": [
+      {
+        "chunk": "dirty hands",
+        "sentence": "Wash your dirty hands before sitting at the dinner table.",
+        "translation": "坐在饭桌前之前，先把你的脏手洗干净。",
+        "role": "生活习惯"
+      },
+      {
+        "chunk": "dirty look",
+        "sentence": "She gave him a dirty look when he interrupted her.",
+        "translation": "当他打断她说话时，她狠狠地瞪了他一眼。",
+        "role": "表情意图"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ditty",
+        "tip": "tt 代替了 rt。ditty 是小曲子，dirty 是脏的，别看错字母。"
+      },
+      {
+        "word": "thirty",
+        "tip": "仅仅差了一个首字母 d 和 th，thirty 是数字三十，dirty 是脏。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dirty",
+        "scenario": "最日常、最口语化的“脏”，人、物、环境都能用。"
+      },
+      {
+        "word": "filthy",
+        "scenario": "程度更深，指极其肮脏、发臭、让人作呕的极度恶劣环境。"
+      }
+    ],
+    "memory_hook": "dirt（泥土）变形容词加上 y，满身是土就是 dirty（脏的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 1858,
+    "word": "dirt",
+    "phonetic": "/dɜːt/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "地上的泥土灰尘或让人难堪的丑闻",
+      "imagery": "花盆里干燥的黑土，或者八卦杂志到处搜集的那些见不得光的明星黑料。"
+    },
+    "usages": [
+      {
+        "chunk": "sweep under the dirt",
+        "sentence": "They tried to hide the mistake, but the dirt came out anyway.",
+        "translation": "他们试图掩盖错误，但黑料最后还是曝光了。",
+        "role": "比喻用法"
+      },
+      {
+        "chunk": "cover with dirt",
+        "sentence": "Plant the seeds and cover them lightly with dirt.",
+        "translation": "把种子种下，然后轻轻盖上一层泥土。",
+        "role": "园艺动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dart",
+        "tip": "元音由 ir 变成 ar。dart 是飞镖，dirt 是泥土，飞镖可不能扎进土里。"
+      },
+      {
+        "word": "shirt",
+        "tip": "押韵词，shirt 是衬衫，dirt 是泥土，衬衫掉进 dirt 里就得洗了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dirt",
+        "scenario": "泛指泥土、尘土，或口语中的隐私丑闻。"
+      },
+      {
+        "word": "soil",
+        "scenario": "指适合植物生长的正常土壤、土地。"
+      }
+    ],
+    "memory_hook": "把 shirt（衬衫）弄脏的罪魁祸首就是 dirt（泥土）。",
+    "pos": "n."
+  },
+  {
+    "id": 1859,
+    "word": "rubbish",
+    "phonetic": "/ˈrʌb.ɪʃ/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "不值钱的破烂货或荒谬无稽的废话",
+      "imagery": "把家里早就过时、坏掉的杂物一股脑儿扫进大纸箱准备扔掉的那个杂乱场面。"
+    },
+    "usages": [
+      {
+        "chunk": "talk rubbish",
+        "sentence": "Don't listen to him; he is just talking rubbish.",
+        "translation": "别听他的，他就是在胡说八道。",
+        "role": "口语批驳"
+      },
+      {
+        "chunk": "a load of rubbish",
+        "sentence": "Most of the movie was just a load of rubbish.",
+        "translation": "这部电影大部分剧情简直就是一堆烂片垃圾。",
+        "role": "强烈吐槽"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rabbit",
+        "tip": "长相极易眼花。rabbit 是小兔子，rubbish 是垃圾，千万别把兔子当垃圾扔了。"
+      },
+      {
+        "word": "radish",
+        "tip": "radish 是小萝卜，rubbish 是垃圾，字母 b 和 d 要分清。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rubbish",
+        "scenario": "英式英语中最常用的“垃圾、废话”表达。"
+      },
+      {
+        "word": "nonsense",
+        "scenario": "专门用来指毫无逻辑的废话、胡言乱语。"
+      }
+    ],
+    "memory_hook": "r-u-b-b-i-s-h，满嘴跑火车说的话像 rubbish（垃圾）一样毫无价值。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1860,
+    "word": "garbage",
+    "phonetic": "/ˈɡɑː.bɪdʒ/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "厨房里发酵变质的厨余和生活废弃物",
+      "imagery": "夏天闷热的厨房水槽旁，塑料袋里装着散发酸臭味的鱼骨头和剩菜残羹。"
+    },
+    "usages": [
+      {
+        "chunk": "take out the garbage",
+        "sentence": "It is freezing outside, but someone still has to take out the garbage.",
+        "translation": "外面冻得要命，但总得有人去倒垃圾。",
+        "role": "家务分工"
+      },
+      {
+        "chunk": "garbage collection",
+        "sentence": "What day of the week is garbage collection here?",
+        "translation": "这里每周哪几天收垃圾？",
+        "role": "社区生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "garage",
+        "tip": "拼写非常容易颠倒。garage 是车库，garbage 是垃圾，车库里可不能堆满垃圾。"
+      },
+      {
+        "word": "cabbage",
+        "tip": "尾缀都是 abage。cabbage 是卷心菜，garbage 是垃圾，买回来的菜剥掉叶子就成了 garbage。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "garbage",
+        "scenario": "美式英语中常用词，尤指厨房湿垃圾、厨余废物。"
+      },
+      {
+        "word": "trash",
+        "scenario": "美式英语中更广泛的干垃圾、废纸等杂物统称。"
+      }
+    ],
+    "memory_hook": "garage（车库）少写了个 r 变成了 garbage（垃圾），车库变垃圾场。",
+    "pos": "n."
+  },
+  {
+    "id": 1861,
+    "word": "awful",
+    "phonetic": "/ˈɔː.fəl/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "让人心情跌到谷底的糟糕和极其恶劣",
+      "imagery": "咬了一口发现彻底变质发酸的外卖，那一瞬间胃里翻江倒海的极度嫌弃感。"
+    },
+    "usages": [
+      {
+        "chunk": "have an awful day",
+        "sentence": "I had such an awful day at the office that I just want to sleep.",
+        "translation": "我在办公室度过了糟糕透顶的一天，只想倒头大睡。",
+        "role": "情绪宣泄"
+      },
+      {
+        "chunk": "awful weather",
+        "sentence": "We had to cancel the trip because of the awful weather.",
+        "translation": "因为天气实在太糟糕，我们不得不取消了旅行。",
+        "role": "客观描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lawful",
+        "tip": "前缀 law（法律）加 ful，意思是合法的，跟 awful（糟糕的）完全反义。"
+      },
+      {
+        "word": "armful",
+        "tip": "arm（手臂）加 ful，指满怀的量，别和形容词 awful 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "awful",
+        "scenario": "口语中极其常用的“糟糕透顶、极坏的”。"
+      },
+      {
+        "word": "dreadful",
+        "scenario": "语气更正式、更沉重，带有可怕、让人揪心的意味。"
+      }
+    ],
+    "memory_hook": "awe（敬畏/惊恐）加 ful，本意是可怕的，现在用来形容任何让人抓狂的糟糕事物。",
+    "pos": "adj."
+  },
+  {
+    "id": 1862,
+    "word": "terrible",
+    "phonetic": "/ˈter.ə.bəl/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "让人感到恐怖、极其恶劣的糟糕情况",
+      "imagery": "期末考试成绩单发下来那一刻，看着鲜红的不及格分数，脑子里轰的一声觉得全完了的惊恐。"
+    },
+    "usages": [
+      {
+        "chunk": "make a terrible mistake",
+        "sentence": "I realized I had made a terrible mistake signing that contract.",
+        "translation": "我意识到自己签那个合同犯了个极其严重的错误。",
+        "role": "严重失误"
+      },
+      {
+        "chunk": "terrible pain",
+        "sentence": "He woke up with a terrible pain in his lower back.",
+        "translation": "他醒来时，下背部一阵剧痛难忍。",
+        "role": "身体状况"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "terrible",
+        "tip": "双写 r 的拼写陷阱。千万别写成单 r 的 terible。"
+      },
+      {
+        "word": "portable",
+        "tip": "后缀都是 ible。portable 是便携的，terrible 是可怕的，便携音箱坏了可不能叫 terrible。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "terrible",
+        "scenario": "比 bad 强烈的多，广泛用于形容极度糟糕或痛苦。"
+      },
+      {
+        "word": "horrible",
+        "scenario": "字面带 horror（恐怖），更偏向令人毛骨悚然或极度反感的恶劣。"
+      }
+    ],
+    "memory_hook": "terror（恐怖）的变形，带给人 terror（恐怖）感觉的事情绝对是 terrible（糟糕的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 1863,
+    "word": "fashion",
+    "phonetic": "/ˈfæʃ.ən/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "当前最受追捧的流行风尚与穿搭潮流",
+      "imagery": "巴黎时装周T台上模特们穿着当季最新款、设计奇异但备受瞩目的高定服装闪亮登场。"
+    },
+    "usages": [
+      {
+        "chunk": "in fashion",
+        "sentence": "Vintage styles are back in fashion this year.",
+        "translation": "复古风格今年又重新流行起来了。",
+        "role": "潮流趋势"
+      },
+      {
+        "chunk": "follow fashion",
+        "sentence": "You don't always have to follow fashion blindly; be yourself.",
+        "translation": "你没必要盲目追随潮流，做你自己就好。",
+        "role": "生活态度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "passion",
+        "tip": "首字母把 f 换成 p。passion 是激情、热爱，fashion 是时尚，对时尚要有 passion。"
+      },
+      {
+        "word": "fraction",
+        "tip": "长相相似。fraction 是数学里的分数，fashion 是时装潮流。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fashion",
+        "scenario": "主流的时尚、服装款式或社会风尚。"
+      },
+      {
+        "word": "trend",
+        "scenario": "更广泛的发展趋势，不单指衣服，也包括科技、生活方式等。"
+      }
+    ],
+    "memory_hook": "发（fa）型（shion）要赶时髦，记住 fashion 就是指走在潮流尖端的时尚。",
+    "pos": "n."
+  },
+  {
+    "id": 1864,
+    "word": "fashionable",
+    "phonetic": "/ˈfæʃ.ən.ə.bəl/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "走在潮流前沿、时髦且高档的装扮",
+      "imagery": "时尚博主精心搭配了一身当季最新大牌衣服，手里拎着爆款包包走在市中心街头自信凹造型。"
+    },
+    "usages": [
+      {
+        "chunk": "fashionable restaurant",
+        "sentence": "They had dinner at a very fashionable restaurant downtown.",
+        "translation": "他们在市中心一家非常时髦高级的餐厅吃了晚饭。",
+        "role": "场所形容"
+      },
+      {
+        "chunk": "fashionable clothes",
+        "sentence": "She always wears the most fashionable clothes.",
+        "translation": "她总是穿着最时髦潮流的衣服。",
+        "role": "衣着打扮"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unfashionable",
+        "tip": "加了否定前缀 un-，意思瞬间变成过时的、不时髦的。"
+      },
+      {
+        "word": "comfortable",
+        "tip": "后缀都是 able，容易把中间拼错。comfortable 是舒适的，fashionable 是时髦的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fashionable",
+        "scenario": "指符合当前流行趋势、体面又时髦的。"
+      },
+      {
+        "word": "stylish",
+        "scenario": "强调有独特的个人品味和风格，不一定非要随大流。"
+      }
+    ],
+    "memory_hook": "fashion（时尚）+ able（能够），能够驾驭时尚的人自然就是 fashionable（时髦的）。",
+    "pos": "adj."
   }
 ]
