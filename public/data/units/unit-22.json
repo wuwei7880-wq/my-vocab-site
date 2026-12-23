@@ -916,5 +916,1223 @@
     ],
     "memory_hook": "extend（延伸）变过来的形容词 = 延伸得很远、铺开面积很大的，即广泛的、大规模的。",
     "pos": "adj."
+  },
+  {
+    "id": 1072,
+    "word": "extension",
+    "phonetic": "/ɪkˈstɛnʃən/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "把原本不够长或不够大的东西往外再拉长、扩充一下",
+      "imagery": "想象你租的房子合同快到期了，房东答应让你多住三个月；或者给电脑插线板接上一个更长的插座。"
+    },
+    "usages": [
+      {
+        "chunk": "file extension",
+        "sentence": "Check the file extension before opening the downloaded document.",
+        "translation": "打开下载的文件之前，先检查一下文件扩展名。",
+        "role": "电脑文件"
+      },
+      {
+        "chunk": "by extension",
+        "sentence": "She loves science, and by extension, she enjoys solving complex puzzles.",
+        "translation": "她热爱科学，进而也喜欢解开复杂的谜题。",
+        "role": "逻辑推论"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tension",
+        "tip": "少了个前缀ex-。tension意思是紧绷、紧张，而extension是向外延伸。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expansion",
+        "scenario": "指体积极、地盘或规模的变大，如商业扩张。"
+      },
+      {
+        "word": "extension",
+        "scenario": "指长度、时间或期限的延长与拉伸。"
+      }
+    ],
+    "memory_hook": "ex（往外）+ tens（拉伸）+ ion（名词后缀）= 把原本的界限往外拉，就是延期或扩展。",
+    "pos": "n."
+  },
+  {
+    "id": 1073,
+    "word": "extended",
+    "phonetic": "/ɪkˈstɛndɪd/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "形容时间拖得很长、范围比平时大很多的",
+      "imagery": "就像原本只放七天假的黄金周，突然被拉长成了十五天超长假期，让你觉得怎么还没上班。"
+    },
+    "usages": [
+      {
+        "chunk": "extended family",
+        "sentence": "All my extended family gathered for the Spring Festival dinner.",
+        "translation": "我所有的大家庭成员都聚在一起吃年夜饭。",
+        "role": "家族亲戚"
+      },
+      {
+        "chunk": "extended period",
+        "sentence": "Plants cannot survive without water for an extended period.",
+        "translation": "植物在没有水的情况下无法存活很长时间。",
+        "role": "时间跨度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "intended",
+        "tip": "intended意思是计划好的，不要跟extended（延长的）混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "extended",
+        "scenario": "强调时间和范围被拉长了。"
+      },
+      {
+        "word": "prolonged",
+        "scenario": "多用于不好的事拖得太久，比如长时间的病痛或沉默。"
+      }
+    ],
+    "memory_hook": "extension加了ed变形容词，专门用来形容被拉长、放宽的时间或亲戚关系。",
+    "pos": "adj."
+  },
+  {
+    "id": 1074,
+    "word": "extent",
+    "phonetic": "/ɪkˈstɛnt/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "事情严重或到达了哪个地步、范围有多大",
+      "imagery": "你在森林里迷路，爬到山顶往下看，用手比划着测量森林到底有多大、波及了多远。"
+    },
+    "usages": [
+      {
+        "chunk": "to some extent",
+        "sentence": "I agree with your proposal to some extent.",
+        "translation": "在某种程度上，我同意你的提议。",
+        "role": "程度限定"
+      },
+      {
+        "chunk": "full extent",
+        "sentence": "We don't yet know the full extent of the damage.",
+        "translation": "我们目前还不知道破坏的全部程度。",
+        "role": "程度范围"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "existant",
+        "tip": "这是拼写容易误写的假词，注意extent结尾是-ent，意为程度。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "degree",
+        "scenario": "强调数量或程度上的深浅。"
+      },
+      {
+        "word": "extent",
+        "scenario": "强调空间范围或抽象地步有多大。"
+      }
+    ],
+    "memory_hook": "ex（向外）+ tent（拉伸的疆域）= 势力范围伸展到了什么地步。",
+    "pos": "n."
+  },
+  {
+    "id": 1075,
+    "word": "stretch",
+    "phonetic": "/strɛtʃ/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "像皮筋或懒腰一样，用力把它拉长或撑开",
+      "imagery": "早上刚睡醒时在床上大大地伸个懒腰，把身体每个关节都拉开；或者把紧身衣用力往两边扯。"
+    },
+    "usages": [
+      {
+        "chunk": "stretch your legs",
+        "sentence": "Let's get out of the car and stretch our legs.",
+        "translation": "我们下车活动活动腿吧。",
+        "role": "日常活动"
+      },
+      {
+        "chunk": "stretch the truth",
+        "sentence": "He likes to stretch the truth when telling fish stories.",
+        "translation": "他讲钓鱼故事时喜欢夸大其词。",
+        "role": "夸大事实"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sketch",
+        "tip": "sketch是画素描，t变成k意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stretch",
+        "scenario": "指实物或身体的拉伸、伸展。"
+      },
+      {
+        "word": "extend",
+        "scenario": "多用于抽象的期限或范围的延长。"
+      }
+    ],
+    "memory_hook": "发音就像“死拽吃”，用力把皮筋死拽着吃劲拉长，就是stretch。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1076,
+    "word": "intend",
+    "phonetic": "/ɪnˈtɛnd/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "心里盘算着、打定主意要去做某事",
+      "imagery": "你脑子里闪过一个想法：“今晚我一定要背完50个单词！”这就是你内心的意图和打算。"
+    },
+    "usages": [
+      {
+        "chunk": "intend to do",
+        "sentence": "How long do you intend to stay in this city?",
+        "translation": "你打算在这个城市呆多久？",
+        "role": "计划打算"
+      },
+      {
+        "chunk": "be intended for",
+        "sentence": "This book is intended for beginners.",
+        "translation": "这本书是为初学者编写的。",
+        "role": "目标对象"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attend",
+        "tip": "把in换成at，意思从“心里打算”变成“出席参加”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "plan",
+        "scenario": "强调具体的步骤安排。"
+      },
+      {
+        "word": "intend",
+        "scenario": "强调内心的动机和打算。"
+      }
+    ],
+    "memory_hook": "in（往里）+ tend（倾向）= 心里倾向于往某个方向走，就是打算、意欲。",
+    "pos": "v."
+  },
+  {
+    "id": 1077,
+    "word": "intention",
+    "phonetic": "/ɪnˈtɛnʃən/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "脑子里的真实目的或蓄意的小心思",
+      "imagery": "“我不是故意的，我是好意啊！”这里的“意”就是intention，指背后的动机。"
+    },
+    "usages": [
+      {
+        "chunk": "good intentions",
+        "sentence": "He had good intentions, but his help made things worse.",
+        "translation": "他本意是好的，但他的帮忙却把事情弄得更糟了。",
+        "role": "动机好坏"
+      },
+      {
+        "chunk": "no intention of",
+        "sentence": "I have no intention of resigning.",
+        "translation": "我根本没有辞职的打算。",
+        "role": "坚决态度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "invention",
+        "tip": "invention是发明创造，t变成v，别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "purpose",
+        "scenario": "指明确要达到的目标。"
+      },
+      {
+        "word": "intention",
+        "scenario": "指心里想做某事的意图或动机。"
+      }
+    ],
+    "memory_hook": "intend的名词形式。心里存着那个想法（tend），落地成名词就是intention（意图）。",
+    "pos": "n."
+  },
+  {
+    "id": 1078,
+    "word": "pretend",
+    "phonetic": "/prɪˈtɛnd/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "心里明明不是这样，嘴上或动作上偏要装作是",
+      "imagery": "小时候上学肚子疼不想考试，躺在床上假装发烧，等妈妈一摸额头就赶紧龇牙咧嘴。"
+    },
+    "usages": [
+      {
+        "chunk": "pretend to be",
+        "sentence": "She tried to pretend to be happy when she saw her ex.",
+        "translation": "看到前任时，她努力装作很开心的样子。",
+        "role": "伪装状态"
+      },
+      {
+        "chunk": "pretend nothing happened",
+        "sentence": "He acted as if nothing had happened.",
+        "translation": "他表现得好像什么都没发生过一样。",
+        "role": "假装无事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "prolong",
+        "tip": "毫无相似处，但常和tend系列词汇在视觉上混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fake",
+        "scenario": "强调动作或东西是造假的。"
+      },
+      {
+        "word": "pretend",
+        "scenario": "强调行为上的假装、演戏。"
+      }
+    ],
+    "memory_hook": "pre（提前）+ tend（企图）= 提前装出某种样子来蒙蔽别人，就是假装。",
+    "pos": "v."
+  },
+  {
+    "id": 1079,
+    "word": "attend",
+    "phonetic": "/əˈtɛnd/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "人到场去参加、出席，或者专心照顾某事",
+      "imagery": "你坐在婚礼的观众席上，或者空乘人员微笑着走过来听取你的呼唤并为你服务。"
+    },
+    "usages": [
+      {
+        "chunk": "attend a meeting",
+        "sentence": "All managers must attend the strategic meeting tomorrow.",
+        "translation": "所有经理明天都必须参加战略会议。",
+        "role": "出席会议"
+      },
+      {
+        "chunk": "attend to",
+        "sentence": "I have some urgent business to attend to.",
+        "translation": "我有些急事需要去处理。",
+        "role": "处理事务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attention",
+        "tip": "attention是名词“注意力”，由attend变来，注意词尾变化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "participate",
+        "scenario": "强调深度参与和互动。"
+      },
+      {
+        "word": "attend",
+        "scenario": "仅仅强调人去现场露面、出勤。"
+      }
+    ],
+    "memory_hook": "at（去）+ tend（照顾/面对）= 人去到现场并把心意放在那里，即出席、照料。",
+    "pos": "v."
+  },
+  {
+    "id": 1080,
+    "word": "attendant",
+    "phonetic": "/əˈtɛndənt/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "在旁边随时伺候、提供服务的随从或服务人员",
+      "imagery": "飞机上推着餐车问你需要喝什么的空姐，或者停车场里帮你指挥倒车的引导员。"
+    },
+    "usages": [
+      {
+        "chunk": "flight attendant",
+        "sentence": "The flight attendant brought me a glass of warm water.",
+        "translation": "乘务员给我拿了一杯温水。",
+        "role": "航空服务"
+      },
+      {
+        "chunk": "parking attendant",
+        "sentence": "The parking attendant helped me find a space.",
+        "translation": "停车场管理员帮我找了个车位。",
+        "role": "地面服务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attendance",
+        "tip": "attendant指“人”（服务员），attendance指“人数/出勤率”，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "assistant",
+        "scenario": "偏向文职和日常协助。"
+      },
+      {
+        "word": "attendant",
+        "scenario": "偏向特定场所（如航班、车库、酒店）的服务人员。"
+      }
+    ],
+    "memory_hook": "attend（服务/出席）+ ant（人）= 负责在现场服务的人，即服务员、随从。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1081,
+    "word": "attendance",
+    "phonetic": "/əˈtɛndəns/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "大家到场的人数或者出勤情况",
+      "imagery": "老师上课前拿着点名册喊名字，查今天到底来了多少人，看谁旷课了。"
+    },
+    "usages": [
+      {
+        "chunk": "take attendance",
+        "sentence": "The teacher took attendance before starting the lecture.",
+        "translation": "老师在上课前点了名。",
+        "role": "课堂点名"
+      },
+      {
+        "chunk": "poor attendance",
+        "sentence": "Poor attendance at meetings led to a drop in productivity.",
+        "translation": "开会出勤率低导致生产力下降。",
+        "role": "出勤状况"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attendant",
+        "tip": "结尾是-ance的是名词（出勤），结尾是-ant的是人（服务员）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "presence",
+        "scenario": "侧重某人在场的抽象状态。"
+      },
+      {
+        "word": "attendance",
+        "scenario": "侧重具体的到场人数和出勤率。"
+      }
+    ],
+    "memory_hook": "attend（出席）+ ance（名词后缀）= 到场的整体人数和出勤率。",
+    "pos": "n."
+  },
+  {
+    "id": 1082,
+    "word": "participate",
+    "phonetic": "/pɑːˈtɪsɪpeɪt/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "拿自己的一份去参与其中，绝不当局外人。",
+      "imagery": "想象你在一个大型派对里，手里抓着一盘蛋糕，兴高采烈地凑进人群一起切蛋糕、分蛋糕，这种把你的份额加入进去的动作就是 participate。"
+    },
+    "usages": [
+      {
+        "chunk": "participate in",
+        "sentence": "Employees are encouraged to participate in the company's annual sports day.",
+        "translation": "公司鼓励员工参加年度运动会。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "actively participate",
+        "sentence": "Students must actively participate in class discussions to get a good grade.",
+        "translation": "学生必须积极参与课堂讨论才能拿到好成绩。",
+        "role": "高频修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "anticipate",
+        "tip": "前缀 anti- 表示提前，不要和 parti（部分）混淆，anticipate 是预料。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "take part",
+        "scenario": "最口语、最常用的“参加”表达。"
+      },
+      {
+        "word": "join",
+        "scenario": "强调加入某个组织或活动。"
+      }
+    ],
+    "memory_hook": "parti（部分）+ cip（拿）+ ate（动词后缀），把自己当作一部分拿进活动里，就是参与。",
+    "pos": "v."
+  },
+  {
+    "id": 1083,
+    "word": "participant",
+    "phonetic": "/pɑːˈtɪsɪpənt/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "活动里的局中人、亲历者，而不是冷眼旁观的吃瓜群众。",
+      "imagery": "马拉松赛道上绑着号码牌、大汗淋漓奔跑的选手，他不是路边鼓掌的观众，而是实实在在的参与者。"
+    },
+    "usages": [
+      {
+        "chunk": "all participants",
+        "sentence": "All participants will receive a certificate of completion after the workshop.",
+        "translation": "所有参与者将在工作坊结束后获得结业证书。",
+        "role": "常用组合"
+      },
+      {
+        "chunk": "study participant",
+        "sentence": "The researchers interviewed every study participant to gather reliable data.",
+        "translation": "研究人员采访了每位研究参与者以收集可靠的数据。",
+        "role": "学术场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "participate",
+        "tip": "结尾是 -ant 的是名词（人），结尾是 -ate 的是动词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "attendee",
+        "scenario": "侧重指出席会议或活动的人。"
+      },
+      {
+        "word": "contributor",
+        "scenario": "侧重指做出贡献的参与者。"
+      }
+    ],
+    "memory_hook": "participate 去 e 加 nt，动词变名词，指那个去参与的人。",
+    "pos": "n."
+  },
+  {
+    "id": 1084,
+    "word": "participation",
+    "phonetic": "/pɑːˌtɪsɪˈpeɪʃn/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "大家的齐心参与度，热闹的氛围全靠它。",
+      "imagery": "老师在讲台上看着台下高高举起的一片手臂，露出了欣慰的笑容，这就是高水平的课堂 participation（参与度）。"
+    },
+    "usages": [
+      {
+        "chunk": "class participation",
+        "sentence": "Class participation accounts for twenty percent of your final grade.",
+        "translation": "课堂参与度占你期末总成绩的百分之二十。",
+        "role": "教学常用"
+      },
+      {
+        "chunk": "active participation",
+        "sentence": "We appreciate your active participation in this community project.",
+        "translation": "我们感谢您对这个社区项目的大力支持与参与。",
+        "role": "商务与正式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "anticipation",
+        "tip": "长得极像，但 anti 是在前头盼着，parti 是在中间掺和。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "involvement",
+        "scenario": "强调卷入和投入的程度。"
+      }
+    ],
+    "memory_hook": "动词 participate 变成名词后缀 -ion，表示参与这个动作和状态。",
+    "pos": "n."
+  },
+  {
+    "id": 1085,
+    "word": "anticipate",
+    "phonetic": "/ænˈtɪsɪpeɪt/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "提前把未来的事儿抓在手里盘算，心里有数。",
+      "imagery": "小女孩在日历上数着日子，手里紧紧攥着圣诞礼物盒，满眼放光地提前预想着拆礼物的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "anticipate needs",
+        "sentence": "Good customer service means you can anticipate what the client wants before they ask.",
+        "translation": "优质的客户服务意味着在客户开口之前，你就能预料到他们的需求。",
+        "role": "职场高频"
+      },
+      {
+        "chunk": "anticipate problems",
+        "sentence": "We need to anticipate potential problems before launching the new product.",
+        "translation": "我们在推出新产品前必须预料到潜在的问题。",
+        "role": "规划防范"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "participate",
+        "tip": "前缀不同，anti- 是提前，parti- 是部分，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "foresee",
+        "scenario": "强调凭理智或直觉预见到未来。"
+      },
+      {
+        "word": "expect",
+        "scenario": "单纯地期待或预料某事发生。"
+      }
+    ],
+    "memory_hook": "anti（反/前）+ cip（拿）+ ate，把后面的事提前拿到前面来想，就是预料、预期。",
+    "pos": "v."
+  },
+  {
+    "id": 1086,
+    "word": "anticipation",
+    "phonetic": "/ænˌtɪsɪˈpeɪʃn/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "那种心痒难耐、翘首以盼的期待感。",
+      "imagery": "周五下午下班前最后十分钟，你盯着电脑屏幕，心里充满了对周末疯狂玩耍的兴奋与期待。"
+    },
+    "usages": [
+      {
+        "chunk": "in anticipation of",
+        "sentence": "They stocked up on bottled water in anticipation of the approaching typhoon.",
+        "translation": "他们囤积了瓶装水，以防即将到来的台风。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "breathless anticipation",
+        "sentence": "The crowd waited in breathless anticipation for the concert to start.",
+        "translation": "人群屏住呼吸，满怀期待地等待演唱会开始。",
+        "role": "生动描绘"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "participation",
+        "tip": "都有 -cipation，但词根前缀 anti- 和 parti- 完全不同意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expectation",
+        "scenario": "更为中性、客观的期望。"
+      },
+      {
+        "word": "excitement",
+        "scenario": "强调带有兴奋情绪的等待。"
+      }
+    ],
+    "memory_hook": "anticipate 的名词形式，把期待的心情变成一个名词概念。",
+    "pos": "n."
+  },
+  {
+    "id": 1087,
+    "word": "posture",
+    "phonetic": "/ˈpɒstʃə(r)/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "身体摆出的架势和姿态，站有站相坐有坐相。",
+      "imagery": "瑜伽老师站在镜子前纠正你的动作：“把背挺直，肩膀下沉！”你摆出的这个身体形态就是 posture。"
+    },
+    "usages": [
+      {
+        "chunk": "good posture",
+        "sentence": "Yoga and swimming are great ways to maintain good posture and prevent back pain.",
+        "translation": "瑜伽和游泳是保持良好体态、预防背痛的好方法。",
+        "role": "健康日常"
+      },
+      {
+        "chunk": "body posture",
+        "sentence": "His closed body posture showed that he was feeling defensive during the meeting.",
+        "translation": "他紧闭的双臂姿势表明他在会议中感到戒备。",
+        "role": "肢体语言"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "position",
+        "tip": "position 是空间位置，posture 是身体姿势或态度架势。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pose",
+        "scenario": "多指摆拍或短暂的特定姿势。"
+      },
+      {
+        "word": "stance",
+        "scenario": "常用于抽象的立场、态度架势。"
+      }
+    ],
+    "memory_hook": "pos（放）+ ture，把身体“放置”成什么样，就是你的体态、姿势。",
+    "pos": "n."
+  },
+  {
+    "id": 1088,
+    "word": "position",
+    "phonetic": "/pəˈzɪʃn/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "稳稳当当落在这个位置上，职位、地点或立场。",
+      "imagery": "GPS 导航上那个闪烁的小红点，精确标出了你此时此刻所在的地理位置或你在棋局中的格子。"
+    },
+    "usages": [
+      {
+        "chunk": "in a position to",
+        "sentence": "I am not in a position to lend you money right now.",
+        "translation": "我现在没有能力（或立场）借给你钱。",
+        "role": "高频句型"
+      },
+      {
+        "chunk": "apply for a position",
+        "sentence": "She decided to apply for an engineering position at the tech giant.",
+        "translation": "她决定在那家科技巨头公司申请一个工程岗位。",
+        "role": "职场求职"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "posture",
+        "tip": "不要把 position（位置/职位）和 posture（姿势）弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "location",
+        "scenario": "特指具体的地理方位。"
+      },
+      {
+        "word": "job",
+        "scenario": "指具体的工作岗位，比 position 更口语。"
+      }
+    ],
+    "memory_hook": "pos（放）+ ition，东西被放置在哪个地方，就是位置。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1089,
+    "word": "expose",
+    "phonetic": "/ɪkˈspəʊz/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "揭开遮羞布，把藏在里面的秘密或隐私曝在光天化日之下。",
+      "imagery": "狗仔队猛地拉开明星房车厚重的黑色窗帘，刺眼的闪光灯瞬间把车内惊慌失措的脸暴露给全世界。"
+    },
+    "usages": [
+      {
+        "chunk": "expose to",
+        "sentence": "Children should not be exposed to violent television programs at a young age.",
+        "translation": "不应该让幼小的儿童接触到充满暴力的电视节目。",
+        "role": "常见搭配"
+      },
+      {
+        "chunk": "expose a secret",
+        "sentence": "The investigative journalist threatened to expose the politician's corruption.",
+        "translation": "这位调查记者威胁要揭露这名政治家的腐败行为。",
+        "role": "新闻揭秘"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "impose",
+        "tip": "im- 是压上去（强加），ex- 是翻开露出来（暴露）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reveal",
+        "scenario": "揭示真相或秘密，语气相对客观。"
+      },
+      {
+        "word": "uncover",
+        "scenario": "像掀开盖子一样发现隐藏的东西。"
+      }
+    ],
+    "memory_hook": "ex（出）+ pose（放），把藏在里面的东西放出来见光，就是暴露、揭发。",
+    "pos": "v."
+  },
+  {
+    "id": 1090,
+    "word": "exposure",
+    "phonetic": "/ɪkˈspəʊʒə(r)/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "赤裸裸地暴露在某种环境或风口浪尖中。",
+      "imagery": "大冬天只穿着一件单衣站在呼呼刮着大风的雪地里，那种身体直接暴露在寒冷环境中的刺激感。"
+    },
+    "usages": [
+      {
+        "chunk": "exposure to the sun",
+        "sentence": "Too much exposure to the sun can cause premature skin aging.",
+        "translation": "过多地暴露在阳光下会导致皮肤过早老化。",
+        "role": "健康生活"
+      },
+      {
+        "chunk": "get exposure",
+        "sentence": "Independent artists need social media to get more exposure for their music.",
+        "translation": "独立音乐人需要社交媒体来为他们的音乐获得更多的曝光度。",
+        "role": "媒体商业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expose",
+        "tip": "expose 是动词，exposure 是把动词变成了名词状态。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contact",
+        "scenario": "接触某种事物的状态。"
+      },
+      {
+        "word": "visibility",
+        "scenario": "在公众视野中的曝光率、可见度。"
+      }
+    ],
+    "memory_hook": "expose 去 e 加 -ure 变成名词，表示暴露在外的状态或曝光度。",
+    "pos": "n."
+  },
+  {
+    "id": 1091,
+    "word": "compose",
+    "phonetic": "/kəmˈpəʊz/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "东拼西凑把零散部件组装好，或者写出一首动听的曲子。",
+      "imagery": "周杰伦坐在钢琴前，眉头微蹙，把一个个散落的音符、一段段灵感像拼图一样组合在一起，谱写出一首新歌。"
+    },
+    "usages": [
+      {
+        "chunk": "compose a song",
+        "sentence": "Mozart began to compose music when he was only five years old.",
+        "translation": "莫扎特五岁的时候就开始创作音乐了。",
+        "role": "艺术创作"
+      },
+      {
+        "chunk": "be composed of",
+        "sentence": "Water is composed of two hydrogen atoms and one oxygen atom.",
+        "translation": "水由两个氢原子和一个氧原子组成。",
+        "role": "科学常识"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "compost",
+        "tip": "compost 是堆肥，compose 是创作或组成，别把末尾字母搞错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "write",
+        "scenario": "写文章或音乐的通用词。"
+      },
+      {
+        "word": "constitute",
+        "scenario": "强调构成、组成整体。"
+      }
+    ],
+    "memory_hook": "com（共同）+ pose（放），把各种东西放在一起组合成一个整体，或是谱曲。",
+    "pos": "v."
+  },
+  {
+    "id": 1092,
+    "word": "composer",
+    "phonetic": "/kəmˈpəʊzər/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "把零散音符捏合为宏大交响乐的幕后操盘手",
+      "imagery": "一个穿着黑色呢大衣的男人深夜坐在钢琴前，眉头紧锁，把散落满桌的纸条一张张粘起来，最终汇成震撼人心的乐章。"
+    },
+    "usages": [
+      {
+        "chunk": "classical composer",
+        "sentence": "Beethoven is widely regarded as one of the greatest classical composers in history.",
+        "translation": "贝多芬被公认为是历史上最伟大的古典音乐作曲家之一。",
+        "role": "经典搭配"
+      },
+      {
+        "chunk": "film composer",
+        "sentence": "The film composer won an Oscar for the emotional background music.",
+        "translation": "这位电影配乐师因感人的背景音乐而获得奥斯卡奖。",
+        "role": "职业场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "competes",
+        "tip": "少了一个r，compete是竞争，composer是作曲家"
+      },
+      {
+        "word": "composter",
+        "tip": "多了一个t，composter是堆肥箱，切勿把音乐和垃圾混为一谈"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "songwriter",
+        "scenario": "多指流行乐、摇滚乐里写词曲的歌手或创作者"
+      },
+      {
+        "word": "maestro",
+        "scenario": "指音乐大师、大指挥家，比单纯的composer更带敬意"
+      }
+    ],
+    "memory_hook": "com（全部）+ pos（放置）+ er（人）= 把音符摆放整齐的人，就是作曲家。",
+    "pos": "n."
+  },
+  {
+    "id": 1093,
+    "word": "component",
+    "phonetic": "/kəmˈpəʊnənt/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "拼好一台机器或一个大系统不可或缺的零件",
+      "imagery": "拆开一台坏掉的电脑主机，里面密密麻麻的芯片、风扇、硬盘，每一个独立的螺丝和零件就是它的component。"
+    },
+    "usages": [
+      {
+        "chunk": "key component",
+        "sentence": "Trust is a key component of any healthy relationship.",
+        "translation": "信任是任何健康关系的关键组成部分。",
+        "role": "抽象引申"
+      },
+      {
+        "chunk": "electronic component",
+        "sentence": "The factory manufactures high-quality electronic components.",
+        "translation": "这家工厂制造高质量的电子元器件。",
+        "role": "工业制造"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "opponent",
+        "tip": "开头是op而不是com，opponent是对手，component是零件"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "part",
+        "scenario": "最日常的词，指任何大小的零件或部分"
+      },
+      {
+        "word": "ingredient",
+        "scenario": "多用于指做菜或配方里的材料、成分"
+      }
+    ],
+    "memory_hook": "com（共同）+ pon（放置）+ ent（名词后缀）= 放在一起组成大东西的零部件。",
+    "pos": "n."
+  },
+  {
+    "id": 1094,
+    "word": "composition",
+    "phonetic": "/ˌkɒmpəˈzɪʃn/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "把一堆材料煞费苦心地拼凑组合出的最终成品",
+      "imagery": "美术课上，老师正指导学生如何把苹果、盘子和布在画纸上摆出最好看的构图（composition），同时这也是一篇合格的英语作文。"
+    },
+    "usages": [
+      {
+        "chunk": "chemical composition",
+        "sentence": "Scientists are still analyzing the chemical composition of the rock.",
+        "translation": "科学家们仍在分析这块岩石的化学成分。",
+        "role": "科学实验"
+      },
+      {
+        "chunk": "write a composition",
+        "sentence": "The teacher asked us to write a short composition about our holiday.",
+        "translation": "老师要求我们写一篇关于假期的短文。",
+        "role": "学校教育"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "competition",
+        "tip": "中间是peti（竞争）而不是posi（放置），千万别把作文写成比赛"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "essay",
+        "scenario": "专指学校或学术里的文章、短文"
+      },
+      {
+        "word": "structure",
+        "scenario": "侧重整体的结构和构成方式"
+      }
+    ],
+    "memory_hook": "compose（组成）的名词形态。脑子里有东西在摆放、组合，组合出来的就是作品或作文。",
+    "pos": "n."
+  },
+  {
+    "id": 1095,
+    "word": "dispose",
+    "phonetic": "/dɪˈspəʊz/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "眼不见心不烦，彻底扔掉或者把麻烦处理掉",
+      "imagery": "吃完外卖，你把油腻的塑料盒子团一团，快步走到门外毫不留情地扔进大垃圾桶里，长舒了一口气。"
+    },
+    "usages": [
+      {
+        "chunk": "dispose of",
+        "sentence": "Please dispose of your trash properly before leaving the cinema.",
+        "translation": "离开电影院前请妥善处理好你的垃圾。",
+        "role": "高频搭配"
+      },
+      {
+        "chunk": "dispose waste",
+        "sentence": "Factories are banned from disposing toxic waste into the river.",
+        "translation": "工厂被禁止向河里倾倒有毒废物。",
+        "role": "环保场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expose",
+        "tip": "ex是暴露，dis是拿开、处理，虽然长得像但意思完全相反"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "get rid of",
+        "scenario": "最地道的口语表达，甩掉、扔掉烦人东西"
+      },
+      {
+        "word": "discard",
+        "scenario": "书面语，指正式丢弃不需要的东西"
+      }
+    ],
+    "memory_hook": "dis（向下、彻底）+ pose（放）= 彻底放手、扔掉不管。",
+    "pos": "v."
+  },
+  {
+    "id": 1096,
+    "word": "deposit",
+    "phonetic": "/dɪˈpɒzɪt/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "把钱或东西郑重地放进安全的地方存起来",
+      "imagery": "你拿着厚厚一沓现金走到银行柜台前，亲手递给柜员，看着存款数字瞬间加上了一串零。"
+    },
+    "usages": [
+      {
+        "chunk": "make a deposit",
+        "sentence": "I need to go to the ATM to make a deposit.",
+        "translation": "我需要去自动取款机存点钱。",
+        "role": "银行金融"
+      },
+      {
+        "chunk": "security deposit",
+        "sentence": "We had to pay a two-month security deposit when renting the apartment.",
+        "translation": "我们租这套公寓时不得不交了两个月的押金。",
+        "role": "租房场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "depose",
+        "tip": "少了it，depose是废黜、罢免，deposit则是存钱或沉淀"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "save",
+        "scenario": "日常储蓄的意思，更通俗口语化"
+      },
+      {
+        "word": "lodgement",
+        "scenario": "偏英式法律或金融词汇，指寄存或缴存"
+      }
+    ],
+    "memory_hook": "de（向下）+ posit（放置）= 把宝贝往下放、存进银行保险箱。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1097,
+    "word": "suppose",
+    "phonetic": "/səˈpəʊz/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "在脑子里无中生有地假设一种情况",
+      "imagery": "两个朋友坐在路边喝奶茶，一个人突然摸着下巴说：“假设外星人明天突然降落地球，你会怎么办？”"
+    },
+    "usages": [
+      {
+        "chunk": "be supposed to",
+        "sentence": "You are supposed to wear a mask in the hospital.",
+        "translation": "你应该（按规定）在医院戴口罩。",
+        "role": "黄金句型"
+      },
+      {
+        "chunk": "suppose that",
+        "sentence": "Suppose that we miss the last train, how will we get home?",
+        "translation": "假设我们赶不上末班车，怎么回家呢？",
+        "role": "假设推导"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "propose",
+        "tip": "pro是向前（求婚/提议），sup是在下面假设，千万别搞混"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "assume",
+        "scenario": "偏学术或逻辑推断的“假设、认为”"
+      },
+      {
+        "word": "guess",
+        "scenario": "日常随意的猜想，不如suppose严肃"
+      }
+    ],
+    "memory_hook": "sup（在……下面）+ pose（放置想法）= 把一个观点先垫在底下作为假设。",
+    "pos": "v."
+  },
+  {
+    "id": 1098,
+    "word": "oppose",
+    "phonetic": "/əˈpəʊz/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "两脚叉开死死挡在前面，坚决反对到底",
+      "imagery": "开会时老板提出一个极其离谱的加班方案，你猛地站起来，双手抱胸，怒目圆睁表示坚决反对。"
+    },
+    "usages": [
+      {
+        "chunk": "strongly oppose",
+        "sentence": "Local residents strongly oppose the construction of the new factory.",
+        "translation": "当地居民强烈反对建设新工厂。",
+        "role": "态度表态"
+      },
+      {
+        "chunk": "oppose the plan",
+        "sentence": "Anyone who dares to oppose the plan will be fired.",
+        "translation": "任何敢反对这个计划的人都会被解雇。",
+        "role": "职场博弈"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "appose",
+        "tip": "ap是靠拢并列，op是迎头对抗，差一个字母意思相反"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fight against",
+        "scenario": "更具动作感和抗争意味的词组"
+      },
+      {
+        "word": "object",
+        "scenario": "通常用在正式场合（如法庭或会议）提出异议"
+      }
+    ],
+    "memory_hook": "op（对抗）+ pose（摆姿势）= 摆出对抗的架势，就是反对。",
+    "pos": "v."
+  },
+  {
+    "id": 1099,
+    "word": "opposition",
+    "phonetic": "/ˌɒpəˈzɪʃn/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "针锋相对的反对派势力或唱反调的氛围",
+      "imagery": "议会大厅里，身穿西装的执政党和反对党（the opposition）隔着桌子互相指责，唾沫横飞。"
+    },
+    "usages": [
+      {
+        "chunk": "face opposition",
+        "sentence": "The new tax policy faced fierce opposition from the public.",
+        "translation": "这项新税收政策遭到公众的激烈反对。",
+        "role": "民意反馈"
+      },
+      {
+        "chunk": "the opposition party",
+        "sentence": "The opposition party is trying to win the upcoming election.",
+        "translation": "反对党正试图赢得即将到来的选举。",
+        "role": "政治专有名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "apposition",
+        "tip": "语法术语“同位语”，和政治反对派毫无关系"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "resistance",
+        "scenario": "侧重实体层面的抵抗或阻力"
+      },
+      {
+        "word": "hostility",
+        "scenario": "强调敌意和不友好情绪"
+      }
+    ],
+    "memory_hook": "oppose的名词形式。站对立面的人聚在一起，就成了“反对派”。",
+    "pos": "n."
+  },
+  {
+    "id": 1100,
+    "word": "opponent",
+    "phonetic": "/əˈpəʊnənt/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "赛场或辩论台上恨不得把你干掉的直接对手",
+      "imagery": "拳击擂台上，你满脸是汗，死死盯着对面那个肌肉虬结、正准备给你致命一击的劲敌。"
+    },
+    "usages": [
+      {
+        "chunk": "formidable opponent",
+        "sentence": "Chess grandmaster Garry Kasparov faced a formidable opponent in the computer Deep Blue.",
+        "translation": "国际象棋大师加里·卡斯帕罗夫遇到了一个强大到可怕的对手——电脑“深蓝”。",
+        "role": "高能搭配"
+      },
+      {
+        "chunk": "political opponent",
+        "sentence": "The politician refused to debate his main political opponent on TV.",
+        "translation": "这位政治家拒绝在电视上与他的主要政治对手辩论。",
+        "role": "政坛博弈"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "component",
+        "tip": "别和零件搞混，opponent带有人的对抗感"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rival",
+        "scenario": "常用于商业竞争、体育或感情中的长期竞争对手"
+      },
+      {
+        "word": "enemy",
+        "scenario": "敌意更深、上升到生死仇敌或战争层面"
+      }
+    ],
+    "memory_hook": "op（对抗）+ pon（放）+ ent（人）= 摆在对面要跟你干一架的人。",
+    "pos": "n."
   }
 ]

@@ -1,5 +1,891 @@
 [
   {
+    "id": 1151,
+    "word": "ripe",
+    "phonetic": "/raɪp/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "果子红透发香、火候刚刚到可以采摘品尝的成熟状态",
+      "imagery": "秋天的果园里，枝头挂满了沉甸甸的金黄色大苹果，散发着诱人的果香，用手一捏微微有些软。"
+    },
+    "usages": [
+      {
+        "chunk": "ripe fruit",
+        "sentence": "The bananas are finally ripe enough to eat.",
+        "translation": "香蕉终于熟得可以吃了。",
+        "role": "熟透的水果"
+      },
+      {
+        "chunk": "time is ripe",
+        "sentence": "The time is ripe for us to launch our new product.",
+        "translation": "我们推出新产品的时机已经成熟了。",
+        "role": "时机成熟"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pipe",
+        "tip": "pipe 是管道，ripe 是成熟，换个辅音字母瞬间从工业风变农场风"
+      },
+      {
+        "word": "wipe",
+        "tip": "wipe 是擦拭，ripe 是成熟，注意首字母的摩擦"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mature",
+        "scenario": "多用于人心理成熟、生物发育完全或项目条件成熟"
+      },
+      {
+        "word": "ready",
+        "scenario": "通用准备就绪，侧重人为的主动筹备"
+      }
+    ],
+    "memory_hook": "大米（rice）没熟不能吃，果子要 ripe（成熟）了才能摘下来大快朵颐。",
+    "pos": "adj."
+  },
+  {
+    "id": 1152,
+    "word": "challenge",
+    "phonetic": "/ˈtʃælɪndʒ/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "主动挑起事端或者面对高难度任务",
+      "imagery": "就像古代武士把手套往地上一扔，对着对手大喊‘你敢不敢接招’，那种迎难而上或发起挑衅的带劲儿感。"
+    },
+    "usages": [
+      {
+        "chunk": "face a challenge",
+        "sentence": "Every new job brings a different challenge.",
+        "translation": "每一份新工作都会带来不同的挑战。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "challenge the status quo",
+        "sentence": "She is not afraid to challenge the status quo.",
+        "translation": "她不怕去挑战现状。",
+        "role": "进阶用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chance",
+        "tip": "少了个l和enge，chance是机会，challenge是挑战，别把机会当挑战。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "challenge",
+        "scenario": "强调需要付出努力去克服的困难或挑衅。"
+      },
+      {
+        "word": "difficulty",
+        "scenario": "单纯指事情难办、有阻碍，没有挑战里的那种主动迎战的热血感。"
+      }
+    ],
+    "memory_hook": "联想‘拆来恩吉(challenge)’，把困难拆开来，因为有天使(angel)在帮你，勇敢迎接挑战！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1153,
+    "word": "gesture",
+    "phonetic": "/ˈdʒestʃər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "用手势说话，或做个暖心表态",
+      "imagery": "说话时手舞足蹈比划的动作，或者在别人失落时默默递上一杯热奶茶的那种贴心‘表示’。"
+    },
+    "usages": [
+      {
+        "chunk": "make a gesture",
+        "sentence": "He made a rude gesture from the car window.",
+        "translation": "他从车窗里比了个粗鲁的手势。",
+        "role": "动作手势"
+      },
+      {
+        "chunk": "a nice gesture",
+        "sentence": "Sending her flowers was a really nice gesture.",
+        "translation": "送她花真是一个非常贴心的举动。",
+        "role": "情感表态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "iture",
+        "tip": "虽然没这个词，但别和guest(客人)搞混，gesture是手势/表态，跟客人没直接关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gesture",
+        "scenario": "侧重于肢体动作或具有象征意义的友好举动。"
+      },
+      {
+        "word": "action",
+        "scenario": "泛指一切具体行动，没有gesture那么强调‘传达心意或用手比划’的意味。"
+      }
+    ],
+    "memory_hook": "‘结死图(gesture)’——为了结下深厚友谊而比划出的手势图，这动作真够意思。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1154,
+    "word": "digest",
+    "phonetic": "/daɪˈdʒest/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "吃下去慢慢吸收，不管是食物还是知识",
+      "imagery": "刚吃完火锅瘫在沙发上，胃在卖力蠕动分解食物；或者看完一本大部头书后，脑子慢慢琢磨、彻底回味过来。"
+    },
+    "usages": [
+      {
+        "chunk": "digest food",
+        "sentence": "Take a walk to help digest your food.",
+        "translation": "去散散步有助于消化食物。",
+        "role": "生理消化"
+      },
+      {
+        "chunk": "digest information",
+        "sentence": "Give me some time to digest this news.",
+        "translation": "给我点时间消化一下这个消息。",
+        "role": "吸收理解"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "digital",
+        "tip": "前缀都是dig开头的，但digital是数码的，digest是消化/文摘。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "digest",
+        "scenario": "强调彻底吸收、转化为自身养分或理解的过程。"
+      },
+      {
+        "word": "understand",
+        "scenario": "指明白、懂得，但没有digest那种‘需要时间慢慢揉碎吸收’的画面感。"
+      }
+    ],
+    "memory_hook": "‘di(弟) + gest(结石)’：弟弟肚子有结石，吃啥都难消化(digest)，得慢慢调理。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1155,
+    "word": "lag",
+    "phonetic": "/læɡ/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "掉队了，慢半拍，网络卡顿",
+      "imagery": "打游戏时突然画面定格、人物瞬移，或者跑步时落在队伍最后面、气喘吁吁跟不上的那种‘卡壳、滞后’状态。"
+    },
+    "usages": [
+      {
+        "chunk": "time lag",
+        "sentence": "There is a slight time lag in the video call.",
+        "translation": "视频通话有点轻微的延迟。",
+        "role": "延迟滞后"
+      },
+      {
+        "chunk": "lag behind",
+        "sentence": "We cannot afford to lag behind our competitors.",
+        "translation": "我们承担不起落后于竞争对手的代价。",
+        "role": "落后掉队"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "leg",
+        "tip": "元音换成e就成了腿(leg)，走路拖后腿(lag)的时候最需要好腿(leg)。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lag",
+        "scenario": "强调速度上慢一步、有延迟或落后于平均水平。"
+      },
+      {
+        "word": "delay",
+        "scenario": "侧重于事情被推迟、耽误了，主语通常是计划或航班。"
+      }
+    ],
+    "memory_hook": "‘拉格(lag)’——网速太卡，像拉了一个沉重的格子，导致严重滞后。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1156,
+    "word": "glory",
+    "phonetic": "/ˈɡlɔːri/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "金光闪闪的荣耀与高光时刻",
+      "imagery": "奥运冠军站在最高领奖台上，国歌奏响，全场聚光灯打在身上，那种无上的骄傲和高高在上的辉煌感。"
+    },
+    "usages": [
+      {
+        "chunk": "former glory",
+        "sentence": "The old castle was restored to its former glory.",
+        "translation": "这座古城堡恢复了昔日的辉煌。",
+        "role": "往日辉煌"
+      },
+      {
+        "chunk": "bask in glory",
+        "sentence": "He likes to bask in the glory of his past success.",
+        "translation": "他喜欢沉浸在过去成功的荣耀中。",
+        "role": "享受荣誉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gory",
+        "tip": "少了个l，gory是血腥的，glory带l像发光的灯泡，代表荣耀。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "glory",
+        "scenario": "带有神圣、崇高色彩的巨大荣誉与辉煌。"
+      },
+      {
+        "word": "fame",
+        "scenario": "泛指名气、出名，不一定像glory那样带有崇高的赞誉。"
+      }
+    ],
+    "memory_hook": "‘哥啰哩(glory)’——英雄赢了比赛，哥几个在台下啰哩啰嗦地称赞他的无上荣耀。",
+    "pos": "n."
+  },
+  {
+    "id": 1157,
+    "word": "glorious",
+    "phonetic": "/ˈɡlɔːriəs/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "太辉煌了，美得冒泡，无与伦比",
+      "imagery": "不仅是天气晴空万里、阳光刺眼得让人心情大好，也形容那种大获全胜、光芒万丈的震撼美感。"
+    },
+    "usages": [
+      {
+        "chunk": "glorious sunshine",
+        "sentence": "We spent a glorious day at the beach.",
+        "translation": "我们在海滩度过了美好而灿烂的一天。",
+        "role": "美好灿烂"
+      },
+      {
+        "chunk": "glorious victory",
+        "sentence": "The team achieved a glorious victory.",
+        "translation": "球队取得了辉煌的胜利。",
+        "role": "辉煌胜利"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "various",
+        "tip": "尾缀都是orious/arious，但various是各种各样的，glorious是辉煌壮丽的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "glorious",
+        "scenario": "形容事物极其宏大、辉煌或天气极好、令人赞叹。"
+      },
+      {
+        "word": "splendid",
+        "scenario": "指富丽堂皇或极其优秀，侧重视觉上的华丽。"
+      }
+    ],
+    "memory_hook": "glory(荣耀)变形容词，加ous变成‘glorious’，代表那场胜利简直闪闪发光太辉煌了。",
+    "pos": "adj."
+  },
+  {
+    "id": 1158,
+    "word": "honor",
+    "phonetic": "/ˈɒnər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "极大的尊严、面子，或者说到做到",
+      "imagery": "胸前佩戴着沉甸甸的勋章，全村人都向你投来敬佩的目光；或者拍着胸脯向关公发誓‘我绝对一诺千金’。"
+    },
+    "usages": [
+      {
+        "chunk": "it's an honor",
+        "sentence": "It is a great honor to meet you.",
+        "translation": "很荣幸能见到您。",
+        "role": "礼貌客套"
+      },
+      {
+        "chunk": "honor a promise",
+        "sentence": "A good person always honors their word.",
+        "translation": "好人总是说话算话。",
+        "role": "践行承诺"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "humor",
+        "tip": "形状有点像，但humor是幽默，h代表honor的荣誉，千万别搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "honor",
+        "scenario": "强调道德层面的名誉、尊重，或履行承诺的品德。"
+      },
+      {
+        "word": "respect",
+        "scenario": "侧重于对他人表现出的敬意或重视。"
+      }
+    ],
+    "memory_hook": "‘奥特曼(h)or(或) 诺(nor)’——奥特曼和诺亚都有崇高的荣誉(honor)，顶天立地。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1159,
+    "word": "honorable",
+    "phonetic": "/ˈɒnərəbl/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "光明磊落的，值得竖大拇指的",
+      "imagery": "古代电影里那种一身正气、宁死不屈、绝不暗箭伤人的正派侠客，浑身散发着令人信服的正义感。"
+    },
+    "usages": [
+      {
+        "chunk": "honorable mention",
+        "sentence": "The project received an honorable mention in the contest.",
+        "translation": "这个项目在比赛中获得了荣誉提名奖。",
+        "role": "荣誉表彰"
+      },
+      {
+        "chunk": "an honorable man",
+        "sentence": "He is an honorable man who never cheats.",
+        "translation": "他是一个从不作弊的正派男人。",
+        "role": "品格高尚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "horrible",
+        "tip": "只差中间几个字母，horrible是可怕的灾难，honorable是高尚的，意思完全相反！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "honorable",
+        "scenario": "强调行为正派、符合道德规范、受人尊敬。"
+      },
+      {
+        "word": "noble",
+        "scenario": "侧重高贵的高风亮节，有时带有一点出身或精神上的贵族气。"
+      }
+    ],
+    "memory_hook": "honor(荣誉) + able(能够的) = 能够配得上荣誉的，自然是高尚光荣(honorable)的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1160,
+    "word": "finger",
+    "phonetic": "/ˈfɪŋɡər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "手上的五根指头，或者动手去指指点点",
+      "imagery": "用食指敲键盘、数数，或者生气的家长伸出手指头隔空点着不听话的小孩训话。"
+    },
+    "usages": [
+      {
+        "chunk": "index finger",
+        "sentence": "Point at the screen with your index finger.",
+        "translation": "用你的食指指向屏幕。",
+        "role": "身体部位"
+      },
+      {
+        "chunk": "lift a finger",
+        "sentence": "He didn't lift a finger to help me clean up.",
+        "translation": "他连根手指头都没动来帮我打扫。",
+        "role": "袖手旁观"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "singer",
+        "tip": "把最前面的f换成s就成了歌手(singer)，手指(finger)用来弹琴，歌手(singer)用嘴唱歌。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "finger",
+        "scenario": "专指手上的手指（不含大拇指的狭义区分，但日常泛指）。"
+      },
+      {
+        "word": "toe",
+        "scenario": "指的是脚趾头，千万别用错部位。"
+      }
+    ],
+    "memory_hook": "‘芬(fin) + 格(ger)’：芬妮格格纤细的手指(finger)上戴满了宝石戒指。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1161,
+    "word": "heel",
+    "phonetic": "/hiːl/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "脚后跟，或者鞋跟，高跟鞋的灵魂",
+      "imagery": "穿高跟鞋走路时鞋跟‘咔哒咔哒’砸在地面的声音，或者运动时脚后跟落地的那一下缓冲。"
+    },
+    "usages": [
+      {
+        "chunk": "high heels",
+        "sentence": "She broke the heel of her shoe.",
+        "translation": "她把鞋跟给折断了。",
+        "role": "鞋跟"
+      },
+      {
+        "chunk": "Achilles' heel",
+        "sentence": "Pride is his Achilles' heel.",
+        "translation": "傲慢是他的致命弱点。",
+        "role": "致命弱点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "heal",
+        "tip": "同音词！heal是治愈伤口，heel是脚后跟，脚后跟受伤要找医生heal。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "heel",
+        "scenario": "专门指脚掌后方或鞋子的后跟部位。"
+      },
+      {
+        "word": "foot",
+        "scenario": "泛指整个脚部，范围比heel大得多。"
+      }
+    ],
+    "memory_hook": "‘希腊(he) + 尔(el)’：希腊神话里阿喀琉斯的致命弱点就在脚后跟(heel)。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1162,
+    "word": "kneel",
+    "phonetic": "/niːl/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "单膝或双膝着地，下跪的动作",
+      "imagery": "想象求婚或者古代骑士受封时，双腿弯曲、膝盖重重地跪在冰冷地上的那一幕。"
+    },
+    "usages": [
+      {
+        "chunk": "kneel down",
+        "sentence": "He had to kneel down to look under the bed.",
+        "translation": "他不得不跪下来查看床底下。",
+        "role": "下跪动作"
+      },
+      {
+        "chunk": "kneel before",
+        "sentence": "The knight decided to kneel before the king.",
+        "translation": "骑士决定在国王面前下跪。",
+        "role": "臣服表态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "knee",
+        "tip": "少了个l，指身体的“膝盖”部位，而kneel是动词“跪下”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kneel",
+        "scenario": "强调身体下沉、膝盖触地的动作本身"
+      },
+      {
+        "word": "bow",
+        "scenario": "强调弯腰鞠躬，不一定膝盖着地"
+      }
+    ],
+    "memory_hook": "膝盖（knee）加上l就变成了动词“跪下”，用膝盖着地就是kneel。",
+    "pos": "v."
+  },
+  {
+    "id": 1163,
+    "word": "knee",
+    "phonetic": "/niː/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "连接大腿和小腿的关节，也就是膝盖",
+      "imagery": "坐在椅子上时，腿部中间高高拱起、可以活动的那个圆骨头部位。"
+    },
+    "usages": [
+      {
+        "chunk": "on one's knees",
+        "sentence": "She was scrubbing the floor on her knees.",
+        "translation": "她跪在地上擦地板。",
+        "role": "姿势状态"
+      },
+      {
+        "chunk": "knee-high",
+        "sentence": "The snow was knee-high after the storm.",
+        "translation": "暴风雪过后，雪积得有一人膝盖那么深。",
+        "role": "高度形容"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "kneel",
+        "tip": "多了一个l，是动词“下跪”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "knee",
+        "scenario": "人体的下肢关节部位"
+      },
+      {
+        "word": "joint",
+        "scenario": "泛指身体的各种关节（如手肘、膝盖等）"
+      }
+    ],
+    "memory_hook": "开头k不发音，记住它是支撑我们走路的重要关节“膝盖”。",
+    "pos": "n."
+  },
+  {
+    "id": 1164,
+    "word": "figure",
+    "phonetic": "/ˈfɪɡər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "外形轮廓、数字或重要人物",
+      "imagery": "既可以指身材曲线，也可以指纸上的具体数字，或者在暗中琢磨搞清楚某事。"
+    },
+    "usages": [
+      {
+        "chunk": "figure out",
+        "sentence": "I need to figure out how this machine works.",
+        "translation": "我得弄清楚这台机器是怎么运作的。",
+        "role": "琢磨透"
+      },
+      {
+        "chunk": "public figure",
+        "sentence": "She is a well-known public figure.",
+        "translation": "她是个知名公众人物。",
+        "role": "知名人物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "finger",
+        "tip": "多了一个n，是“手指”，不要把figure写成手指头"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "number",
+        "scenario": "单纯指数学上的数字"
+      },
+      {
+        "word": "shape",
+        "scenario": "强调身体或物体的形状轮廓"
+      }
+    ],
+    "memory_hook": "既能代表“身材/数字”，又能当动词“琢磨明白”，是个百搭多面手。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1165,
+    "word": "dig",
+    "phonetic": "/dɪɡ/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "用铲子或手用力往地下挖洞",
+      "imagery": "小狗在泥土里疯狂刨坑，或者工人在沙地里用铁锹一下下深挖的动作。"
+    },
+    "usages": [
+      {
+        "chunk": "dig a hole",
+        "sentence": "The dog started to dig a hole in the garden.",
+        "translation": "那只狗开始在花园里挖洞。",
+        "role": "挖坑动作"
+      },
+      {
+        "chunk": "dig deep",
+        "sentence": "We need to dig deep to solve this problem.",
+        "translation": "我们需要深入挖掘来解决这个问题。",
+        "role": "深入探究"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dog",
+        "tip": "元音字母不同，dog是狗，dig是狗在做的事——挖土"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "excavate",
+        "scenario": "专业或考古性质的大规模挖掘"
+      },
+      {
+        "word": "shovel",
+        "scenario": "强调使用铲子这个工具来铲土"
+      }
+    ],
+    "memory_hook": "短促有力的小词，像铁锹铲土的声音，记住“向下挖”。",
+    "pos": "v."
+  },
+  {
+    "id": 1166,
+    "word": "condition",
+    "phonetic": "/kənˈdɪʃn/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "事物当前的状态、环境或前提条件",
+      "imagery": "二手车保养得好不好（状态），或者是买房时合同里写的必须满足的要求（条件）。"
+    },
+    "usages": [
+      {
+        "chunk": "in good condition",
+        "sentence": "The old car is still in good condition.",
+        "translation": "这辆旧车车况依然很好。",
+        "role": "健康完好"
+      },
+      {
+        "chunk": "on condition that",
+        "sentence": "I will go on condition that you pay.",
+        "translation": "我去的条件是你来买单。",
+        "role": "前提条件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "position",
+        "tip": "结尾虽然相似，但position指位置或职位，condition指状况"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "state",
+        "scenario": "单纯指人或物的当前状况"
+      },
+      {
+        "word": "requirement",
+        "scenario": "强调规则或合同中的具体要求"
+      }
+    ],
+    "memory_hook": "前缀con大家一起，dition像决定，大家共同决定的就是“前提条件”或“状况”。",
+    "pos": "n."
+  },
+  {
+    "id": 1167,
+    "word": "air conditioner",
+    "phonetic": "/ˈer kənˌdɪʃənər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "调节室内温度和湿度的空调设备",
+      "imagery": "炎热的夏天走进屋子，头顶上的空调吹出阵阵凉爽清风，瞬间让人活过来。"
+    },
+    "usages": [
+      {
+        "chunk": "turn on the air conditioner",
+        "sentence": "It is too hot, please turn on the air conditioner.",
+        "translation": "太热了，请把空调打开。",
+        "role": "开启设备"
+      },
+      {
+        "chunk": "air conditioner broke down",
+        "sentence": "The air conditioner broke down in this heat.",
+        "translation": "偏偏在这大热天空调坏了。",
+        "role": "设备故障"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "air condition",
+        "tip": "少了一个er，air condition是动词“给…装空调”，air conditioner才是名词“空调”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "AC",
+        "scenario": "口语中最常用的空调缩写"
+      },
+      {
+        "word": "cooler",
+        "scenario": "指简单的制冷机或降温设备"
+      }
+    ],
+    "memory_hook": "air（空气）+ conditioner（调节器），组合起来就是调节空气温度的“空调”。",
+    "pos": "n."
+  },
+  {
+    "id": 1168,
+    "word": "glance",
+    "phonetic": "/ɡlæns/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "快速、顺便地扫视一眼",
+      "imagery": "上课时偷偷瞄一眼手表，或者等红灯时飞快地看一眼后视镜。"
+    },
+    "usages": [
+      {
+        "chunk": "glance at",
+        "sentence": "He glanced at his watch to check the time.",
+        "translation": "他飞快地看了一眼手表确认时间。",
+        "role": "快速扫一眼"
+      },
+      {
+        "chunk": "at a glance",
+        "sentence": "She knew the answer at a glance.",
+        "translation": "她一眼就看出了答案。",
+        "role": "一眼看出"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dance",
+        "tip": "把gl换成d就是跳舞，不要把glance当成跳舞"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "glance",
+        "scenario": "无意或快速地瞄一眼，时间很短"
+      },
+      {
+        "word": "stare",
+        "scenario": "带着好奇或生气的长时间死死盯着"
+      }
+    ],
+    "memory_hook": "g像眼睛，lance像长矛，用眼睛飞快地刺探一下，就是“匆匆一瞥”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1169,
+    "word": "stare",
+    "phonetic": "/ster/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "睁大眼睛、长时间死死盯着",
+      "imagery": "在地铁里目不转睛地盯着一个陌生人看，直到对方觉得不好意思而移开视线。"
+    },
+    "usages": [
+      {
+        "chunk": "stare at",
+        "sentence": "It is rude to stare at people.",
+        "translation": "盯着别人看是不礼貌的。",
+        "role": "死死盯住"
+      },
+      {
+        "chunk": "blank stare",
+        "sentence": "He gave me a blank stare when I asked.",
+        "translation": "当我问起时，他一脸茫然地看着我。",
+        "role": "茫然凝视"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "start",
+        "tip": "中间的字母r位置不同，stare是瞪眼，start是开始"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stare",
+        "scenario": "吃惊或无礼地睁大眼睛死盯"
+      },
+      {
+        "word": "glance",
+        "scenario": "蜻蜓点水般地快速扫一眼"
+      }
+    ],
+    "memory_hook": "st（死死地）+ are（是），死死停在那里看，就是“盯着看”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1170,
+    "word": "glimpse",
+    "phonetic": "/ɡlɪmps/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "偶然间惊鸿一瞥、看了一眼",
+      "imagery": "在拥挤的人群中突然瞥见偶像的侧脸，车窗外风景一闪而过的那种瞬间视觉捕捉。"
+    },
+    "usages": [
+      {
+        "chunk": "catch a glimpse of",
+        "sentence": "I managed to catch a glimpse of the star.",
+        "translation": "我勉强瞥见了那位明星一眼。",
+        "role": "偶然瞥见"
+      },
+      {
+        "chunk": "a fleeting glimpse",
+        "sentence": "It was just a fleeting glimpse.",
+        "translation": "那只是惊鸿一瞥。",
+        "role": "短暂一瞥"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "glance",
+        "tip": "glance是主动去瞄一眼，glimpse更强调“偶然间”看到"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "glimpse",
+        "scenario": "强调机缘巧合下短暂看到"
+      },
+      {
+        "word": "spot",
+        "scenario": "强调在远处突然发现了某个目标"
+      }
+    ],
+    "memory_hook": "gl（光）+ imp（小鬼），像小精灵一闪而过，抓住了就是“惊鸿一瞥”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1171,
+    "word": "scan",
+    "phonetic": "/skæn/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "像机器一样快速扫视、粗略浏览",
+      "imagery": "去超市结账时条形码被红外线“嘀”一下扫过去，或者考试前快速翻看考卷抓重点。"
+    },
+    "usages": [
+      {
+        "chunk": "scan the text",
+        "sentence": "Please scan the text for key information.",
+        "translation": "请快速浏览课文寻找关键信息。",
+        "role": "快速扫读"
+      },
+      {
+        "chunk": "scan a document",
+        "sentence": "I need to scan this paper into my computer.",
+        "translation": "我需要把这份文件扫描进电脑里。",
+        "role": "机器扫描"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "skin",
+        "tip": "中间元音a变i，skin是皮肤，scan是扫描"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "skim",
+        "scenario": "像撇浮沫一样快速略读文章大意"
+      },
+      {
+        "word": "read",
+        "scenario": "逐字逐句地正常阅读"
+      }
+    ],
+    "memory_hook": "发音像“死看”，但其实是“快速粗看”，像激光扫描仪一样迅速扫过。",
+    "pos": "v. / n."
+  },
+  {
     "id": 1195,
     "word": "margin",
     "phonetic": "/ˈmɑːrdʒɪn/",
