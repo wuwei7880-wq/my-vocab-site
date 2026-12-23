@@ -1,0 +1,920 @@
+[
+  {
+    "id": 1051,
+    "word": "affordable",
+    "phonetic": "/əˈfɔːrdəbl/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "价格亲民、普通老百姓看了直呼买得起的平价好物",
+      "imagery": "你走进一家服装店，看到标签上的价格只要几十块钱，质量还不错，心里暗爽：“这波血赚，完全不肉痛！”这就是物美价廉。"
+    },
+    "usages": [
+      {
+        "chunk": "affordable housing",
+        "sentence": "The government is trying to build more affordable housing.",
+        "translation": "政府正试图建造更多买得起的可负担住房。",
+        "role": "民生经济场景"
+      },
+      {
+        "chunk": "affordable price",
+        "sentence": "You can get good food here at an affordable price.",
+        "translation": "你可以在这里以实惠的价格吃到美味的食物。",
+        "role": "描述价格亲民"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "adorable",
+        "tip": "adorable 是可爱的，affordable 是买得起的，千万别弄混。"
+      },
+      {
+        "word": "available",
+        "tip": "available 是有空的、可用的，别跟 affordable 的价格便宜搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "affordable",
+        "scenario": "价格适中、普通人消费得起。"
+      },
+      {
+        "word": "reasonable",
+        "scenario": "价格公道、合情合理。"
+      },
+      {
+        "word": "cheap",
+        "scenario": "有时含贬义（便宜没好货），而 affordable 则是褒义的物美价廉。"
+      }
+    ],
+    "memory_hook": "afford（买得起）+ able（能……的）= 价格很亲民、大众消费得起的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1052,
+    "word": "expense",
+    "phonetic": "/ɪkˈspens/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "花出去的真金白银，钱包肉疼的实体开销。",
+      "imagery": "想象你每个月底看着信用卡账单，上面列着房租、水电、外卖各种费用，每一笔都在无情地掏空你的钱包，让你感到肉疼。"
+    },
+    "usages": [
+      {
+        "chunk": "at the expense of",
+        "sentence": "He worked all night at the expense of his health.",
+        "translation": "他熬夜工作，代价是牺牲了健康。",
+        "role": "付出代价"
+      },
+      {
+        "chunk": "travel expenses",
+        "sentence": "The company will reimburse your travel expenses.",
+        "translation": "公司会报销你的差旅费。",
+        "role": "报销开支"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expensive",
+        "tip": "多了一个 ive 后缀，变成形容词“昂贵的”，而 expense 是名词“费用”。"
+      },
+      {
+        "word": "experience",
+        "tip": "长得很像，但中间有 peri，意思是“经验”，不要把花钱和经历混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cost",
+        "scenario": "泛指任何成本或代价，不一定表现为付钱。"
+      },
+      {
+        "word": "expenditure",
+        "scenario": "更正式、更官方的大额支出，常用于政府或公司预算。"
+      }
+    ],
+    "memory_hook": "ex（往外）+ pense（悬挂/秤筹），钱像从天平上挂着的地方掉落出去，就是开销。",
+    "pos": "n."
+  },
+  {
+    "id": 1053,
+    "word": "expensive",
+    "phonetic": "/ɪkˈspensɪv/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "价格高得让人直咂舌，买完钱包大出血的。",
+      "imagery": "你走进奢侈品店，看中了一件心仪的外套，翻开标牌一看上面的价格零多得让人眼晕，心里默默念叨：太贵了，买不起买不起。"
+    },
+    "usages": [
+      {
+        "chunk": "expensive taste",
+        "sentence": "She has very expensive taste in clothes.",
+        "translation": "她在衣着方面很有昂贵的品味（只挑贵的买）。",
+        "role": "喜好高端"
+      },
+      {
+        "chunk": "too expensive",
+        "sentence": "I'd love to buy it, but it's too expensive.",
+        "translation": "我很想买它，但实在太贵了。",
+        "role": "价格高昂"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expense",
+        "tip": "这是名词“费用”，而 expensive 是形容词“昂贵的”，别词性乱用。"
+      },
+      {
+        "word": "expansive",
+        "tip": "只差一个字母 s 和 n 的顺序，但 expansive 表示“广阔的、豪爽的”，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "costly",
+        "scenario": "既可指金钱昂贵，也可指代价惨重。"
+      },
+      {
+        "word": "pricey",
+        "scenario": "口语常用，指价格偏高、略贵但还能接受。"
+      }
+    ],
+    "memory_hook": "expense（花钱）加 ive 形容词后缀，花钱很多的自然就是“昂贵的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1054,
+    "word": "expenditure",
+    "phonetic": "/ɪkˈspendɪtʃə(r)/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "政府或大机构一本正经的花销、消耗大账目。",
+      "imagery": "财政部长戴着老花镜，坐在厚重的文件堆前，拿着计算器一项项核对今年国家在医疗和基建上的巨额资金支出。"
+    },
+    "usages": [
+      {
+        "chunk": "public expenditure",
+        "sentence": "The government plans to cut public expenditure.",
+        "translation": "政府计划削减公共开支。",
+        "role": "政府财政"
+      },
+      {
+        "chunk": "energy expenditure",
+        "sentence": "Exercise increases the body's energy expenditure.",
+        "translation": "运动会增加身体的能量消耗。",
+        "role": "能量消耗"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expense",
+        "tip": "expense 常用在个人日常开销，expenditure 更倾向于国家、企业的大笔投入。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spending",
+        "scenario": "更日常、更口语化的花钱总额。"
+      },
+      {
+        "word": "outlay",
+        "scenario": "指开办事业或项目的初期大笔投资和 outlay。"
+      }
+    ],
+    "memory_hook": "expend（花费）加 iture 后缀变成名词，专指大项目或国家的宏观花销。",
+    "pos": "n."
+  },
+  {
+    "id": 1055,
+    "word": "expend",
+    "phonetic": "/ɪkˈspend/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "把精力、时间或金钱像倒水一样狠狠消耗掉。",
+      "imagery": "马拉松运动员在最后冲刺阶段，把体内最后一丝力气和能量全部榨干、用尽，瘫倒在终点线上。"
+    },
+    "usages": [
+      {
+        "chunk": "expend effort",
+        "sentence": "Don't expend too much effort on this minor task.",
+        "translation": "别在这个小任务上花太多精力。",
+        "role": "消耗精力"
+      },
+      {
+        "chunk": "expend energy",
+        "sentence": "Running helps you expend extra calories.",
+        "translation": "跑步帮你消耗多余的卡路里。",
+        "role": "消耗体力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expand",
+        "tip": "expend 是花光、用尽，expand 是向外扩张、变大，中间一个是 e 一个是 a，意义完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "consume",
+        "scenario": "强调像吃东西或燃烧一样彻底用光资源。"
+      },
+      {
+        "word": "use up",
+        "scenario": "最口语化的“用光、耗尽”。"
+      }
+    ],
+    "memory_hook": "ex（向外）+ pend（花费），把体内的东西往外花光，就是“消耗、耗尽”。",
+    "pos": "v."
+  },
+  {
+    "id": 1056,
+    "word": "spend",
+    "phonetic": "/spend/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "痛快地花钱或者把宝贵时间消磨在某事上。",
+      "imagery": "周末你躺在沙发上刷手机，或者高高兴兴去商场买买买，不知不觉一下午的时间和卡里的余额就这么愉快地溜走了。"
+    },
+    "usages": [
+      {
+        "chunk": "spend time",
+        "sentence": "I like to spend time with my family.",
+        "translation": "我喜欢和家人共度时光。",
+        "role": "消磨时间"
+      },
+      {
+        "chunk": "spend money",
+        "sentence": "She spent a lot of money on shoes.",
+        "translation": "她在鞋子上面花了好多钱。",
+        "role": "花钱购物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sent",
+        "tip": "send（发送）的过去式，长得很像但中间是 n 而不是 p，别弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pay",
+        "scenario": "特指为了某件商品付钱，不如 spend 范围广（spend 还能花时间）。"
+      },
+      {
+        "word": "waste",
+        "scenario": "指毫无意义地挥霍金钱或时间。"
+      }
+    ],
+    "memory_hook": "最基础的词，记住 s-pend，花钱花时间就用它，闭眼都不会错。",
+    "pos": "v."
+  },
+  {
+    "id": 1057,
+    "word": "spending",
+    "phonetic": "/ˈspendɪŋ/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "全社会或个人整体的“花钱流水账”总额。",
+      "imagery": "新闻里经济学家正指着大盘折线图分析：今年老百姓的消费总额（spending）是涨了还是跌了。"
+    },
+    "usages": [
+      {
+        "chunk": "consumer spending",
+        "sentence": "Consumer spending has dropped significantly this month.",
+        "translation": "这个月消费者的支出大幅下降了。",
+        "role": "消费总额"
+      },
+      {
+        "chunk": "government spending",
+        "sentence": "The bill aims to boost infrastructure spending.",
+        "translation": "该法案旨在促进基建支出。",
+        "role": "政府开支"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spend",
+        "tip": "spend 是动词，spending 是动名词，专指花钱的动作或数额本身。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expenditure",
+        "scenario": "书面语或官方语境下的支出，spending 更接地气。"
+      },
+      {
+        "word": "outflow",
+        "scenario": "指资金流出的专业统称。"
+      }
+    ],
+    "memory_hook": "spend 加 ing 变成名词，就像正在发生的“花钱潮”或“支出总额”。",
+    "pos": "n."
+  },
+  {
+    "id": 1058,
+    "word": "expand",
+    "phonetic": "/ɪkˈspænd/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "像吹气球一样，向四周撑大、扩张、变胖。",
+      "imagery": "你把一个小小的气球吹气，它慢慢变大、鼓起来，占据了越来越多的空间；或者公司生意做大了，开辟了更多分公司。"
+    },
+    "usages": [
+      {
+        "chunk": "expand business",
+        "sentence": "Our company plans to expand into overseas markets.",
+        "translation": "我们公司计划向海外市场扩张。",
+        "role": "业务扩张"
+      },
+      {
+        "chunk": "expand horizons",
+        "sentence": "Traveling helps to expand your horizons.",
+        "translation": "旅行有助于开阔眼界。",
+        "role": "开阔视野"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expend",
+        "tip": "expand 是变大、扩张（带 a），expend 是花光、消耗（带 e），别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grow",
+        "scenario": "强调自然生长、变大。"
+      },
+      {
+        "word": "enlarge",
+        "scenario": "多用于尺寸、面积或照片等物理层面的放大。"
+      }
+    ],
+    "memory_hook": "ex（向外）+ pand（张开），双手向两边用力一扯，自然就“扩大、扩张”了。",
+    "pos": "v."
+  },
+  {
+    "id": 1059,
+    "word": "expansion",
+    "phonetic": "/ɪkˈspænʃn/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "地盘变大、规模膨胀的整个过程。",
+      "imagery": "老牌连锁咖啡店从最初的一家街角小店，历经多年全国扩张，变成了到处都能看到的商业帝国（expansion）。"
+    },
+    "usages": [
+      {
+        "chunk": "economic expansion",
+        "sentence": "The country is experiencing rapid economic expansion.",
+        "translation": "这个国家正在经历经济的快速增长。",
+        "role": "经济扩张"
+      },
+      {
+        "chunk": "rapid expansion",
+        "sentence": "Rapid expansion can sometimes lead to quality issues.",
+        "translation": "快速扩张有时会导致质量问题。",
+        "role": "急速扩张"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expensive",
+        "tip": "长得巨像，但一个是名词“扩张”（nsion结尾），一个是形容词“贵的”（nsive结尾）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "growth",
+        "scenario": "更为通用的增长、发展。"
+      },
+      {
+        "word": "extension",
+        "scenario": "指长度、期限的延长或建筑的扩建。"
+      }
+    ],
+    "memory_hook": "expand 把 d 改成 sion 变回名词，意思是“膨胀、扩张”。",
+    "pos": "n."
+  },
+  {
+    "id": 1060,
+    "word": "expansive",
+    "phonetic": "/ɪkˈspænsɪv/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "心胸豁达、豪爽健谈，或者空间极其广阔无垠。",
+      "imagery": "老板喝了点小酒后，突然变得特别健谈、手舞足蹈、豪情万丈，跟平时严肃的模样判若两人；或者站在大草原上感到视野极其开阔。"
+    },
+    "usages": [
+      {
+        "chunk": "expansive mood",
+        "sentence": "He was in an expansive mood and talked about his dreams.",
+        "translation": "他当时兴高采烈、谈兴正浓，畅谈了自己的梦想。",
+        "role": "兴致勃勃"
+      },
+      {
+        "chunk": "expansive landscape",
+        "sentence": "They admired the expansive views of the valley.",
+        "translation": "他们赞叹山谷那开阔无垠的景色。",
+        "role": "开阔宏大"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expensive",
+        "tip": "仅仅是 a 和 e 的区别！expansive 是豪爽/广阔，expensive 是贵，千万别把“大方”写成“好贵”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "communicative",
+        "scenario": "指人愿意沟通、敞开心扉。"
+      },
+      {
+        "word": "vast",
+        "scenario": "形容空间或范围极其巨大广阔。"
+      }
+    ],
+    "memory_hook": "expand（扩张）加 sive，心胸或视野像能无限向外扩张一样，既能形容人开朗豪爽，也能形容视野开阔。",
+    "pos": "adj."
+  },
+  {
+    "id": 1061,
+    "word": "worth",
+    "phonetic": "/wɜːθ/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "物有所值，这钱/这时间花得绝对不亏！",
+      "imagery": "你排了一个小时的队终于买到网红冰淇淋，咬下去第一口惊为天人，心里瞬间觉得：值了！这队伍没白排。"
+    },
+    "usages": [
+      {
+        "chunk": "be worth it",
+        "sentence": "The climb is hard, but the view at the top is worth it.",
+        "translation": "爬山很辛苦，但山顶的风景绝对值这个累。",
+        "role": "物有所值"
+      },
+      {
+        "chunk": "well worth",
+        "sentence": "This book is well worth reading.",
+        "translation": "这本书非常值得一读。",
+        "role": "非常值得"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "worse",
+        "tip": "bad 的比较级“更糟的”，和 worth（值得）发音和意思完全不同，别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "valuable",
+        "scenario": "指物品本身很有价值，而 worth 常用于结构“be worth doing（值得做）”。"
+      },
+      {
+        "word": "deserving",
+        "scenario": "指人或事配得上某种对待。"
+      }
+    ],
+    "memory_hook": "记住“be worth + doing”黄金结构，看到它就条件反射想到“……很值得做”。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1062,
+    "word": "worthy",
+    "phonetic": "/ˈwɜːði/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "配得上，有资格，说明人或物很有价值。",
+      "imagery": "就像在颁奖典礼上，一个人站在聚光灯下，拿出了实打实的成绩，全场都觉得他完全配得上这座沉甸甸的奖杯。"
+    },
+    "usages": [
+      {
+        "chunk": "worthy of",
+        "sentence": "This achievement is truly worthy of our highest praise.",
+        "translation": "这一成就绝对配得上我们最高的赞誉。",
+        "role": "配得上……"
+      },
+      {
+        "chunk": "a worthy opponent",
+        "sentence": "He finally met a worthy opponent in the championship final.",
+        "translation": "他在冠军决赛中终于遇到了一个旗鼓相当的对手。",
+        "role": "势均力敌的对手"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "worthwhile",
+        "tip": "worthwhile通常指事情值得做，而worthy常指人或物本身值得/有资格。"
+      },
+      {
+        "word": "worthless",
+        "tip": "拼写只差在词尾，worthless意思是毫无价值的，是worthy的反义词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deserving",
+        "scenario": "强调因为付出了努力或表现好而理应获得奖励。"
+      },
+      {
+        "word": "meritorious",
+        "scenario": "书面用语，多指功绩显著、值得表扬的行为。"
+      }
+    ],
+    "memory_hook": "worth（价值）+ y（形容词后缀）= 有价值的、配得上的。记住你付出的努力让这一切变得 worthy。",
+    "pos": "adj."
+  },
+  {
+    "id": 1063,
+    "word": "worthless",
+    "phonetic": "/ˈwɜːθləs/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "一文不值，毫无用处，像扔掉的废品。",
+      "imagery": "就像在钱包里翻出了一张旧时代的废币，或者手里握着一张过期的假彩票，明知它再也换不回任何东西，只能随手扔进垃圾桶。"
+    },
+    "usages": [
+      {
+        "chunk": "feel worthless",
+        "sentence": "Constant criticism made her feel completely worthless.",
+        "translation": "不断的批评让她觉得自己一文不值。",
+        "role": "感到毫无价值"
+      },
+      {
+        "chunk": "worthless piece of junk",
+        "sentence": "The cheap blender broke on the first use and proved to be a worthless piece of junk.",
+        "translation": "这个便宜的搅拌机第一次用就坏了，证明是个毫无用处的破烂货。",
+        "role": "毫无价值的废品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "worthy",
+        "tip": "词尾完全相反，worthy是有价值、配得上的，worthless是一文不值的。"
+      },
+      {
+        "word": "priceless",
+        "tip": "字面看似是不值钱，实际上意思是无价之宝、极其珍贵，千万别望文生义。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "useless",
+        "scenario": "侧重于物品没有实际功能或用处。"
+      },
+      {
+        "word": "valueless",
+        "scenario": "侧重于没有任何经济价值或意义。"
+      }
+    ],
+    "memory_hook": "worth（价值）+ less（没有）= 没有价值的、一文不值的垃圾。",
+    "pos": "adj."
+  },
+  {
+    "id": 1064,
+    "word": "worthwhile",
+    "phonetic": "/ˌwɜːθˈwaɪl/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "花时间和精力去做是值得的，有意义的。",
+      "imagery": "就像在暴雨天爬了两个小时山，最后在山顶刚好看到云海日出的那一刻，你擦擦汗觉得：这一趟，值了！"
+    },
+    "usages": [
+      {
+        "chunk": "make it worthwhile",
+        "sentence": "I will pay you extra to make it worthwhile for your trouble.",
+        "translation": "我会多付你一些钱，算是对你麻烦的补偿。",
+        "role": "让付出有回报"
+      },
+      {
+        "chunk": "a worthwhile investment",
+        "sentence": "Learning a second language is always a worthwhile investment.",
+        "translation": "学习第二语言永远是一笔值得的投资。",
+        "role": "值得的投资"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "worthwhile vs worth",
+        "tip": "worth后面常接名词或doing，而worthwhile可以直接作定语修饰名词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rewarding",
+        "scenario": "强调能给人带来精神满足感或丰厚回报。"
+      },
+      {
+        "word": "valuable",
+        "scenario": "强调事物本身具有很高价值或重要性。"
+      }
+    ],
+    "memory_hook": "worth（值得）+ while（一段时间）= 花时间去做是值得的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1065,
+    "word": "cost",
+    "phonetic": "/kɒst/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "代价，花费，得到一样东西所必须付出的牺牲。",
+      "imagery": "就像在超市收银台前，看着屏幕上跳出来的数字，或者在人生选择时，心里清楚为了追求梦想必须舍弃安逸的生活。"
+    },
+    "usages": [
+      {
+        "chunk": "at all costs",
+        "sentence": "We must protect the company's reputation at all costs.",
+        "translation": "我们必须不惜一切代价保护公司的声誉。",
+        "role": "不惜一切代价"
+      },
+      {
+        "chunk": "cost a fortune",
+        "sentence": "Buying a brand new sports car would cost a fortune.",
+        "translation": "买一辆全新的跑车会花掉一大笔钱。",
+        "role": "花一大笔钱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cast",
+        "tip": "cast是投掷、演员阵容，中间字母是a，而cost是花费，中间字母是o。"
+      },
+      {
+        "word": "coast",
+        "tip": "coast多了一个字母a，意思是海岸，读音也略有不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expense",
+        "scenario": "多指金钱上的开销、花费。"
+      },
+      {
+        "word": "price",
+        "scenario": "侧重指商品标价或为达成目标付出的代价。"
+      }
+    ],
+    "memory_hook": "买东西要花钱，付出努力要付出代价，记住 cost 就是你口袋里的钱和内心的代价。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1066,
+    "word": "costly",
+    "phonetic": "/ˈkɒstli/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "昂贵的，代价惨重的，让人肉疼的。",
+      "imagery": "就像在开车时一时走神闯了红灯，不仅车撞坏了还面临巨额罚单，那一刻深刻体会到什么叫“代价极其惨重”。"
+    },
+    "usages": [
+      {
+        "chunk": "a costly mistake",
+        "sentence": "Failing to back up the data was a costly mistake.",
+        "translation": "没有备份数据是一个代价惨重的错误。",
+        "role": "代价惨重的错误"
+      },
+      {
+        "chunk": "costly lifestyle",
+        "sentence": "He struggled to maintain such a costly lifestyle on a modest salary.",
+        "translation": "他靠着不高的薪水，很难维持如此奢侈的生活方式。",
+        "role": "昂贵的生活方式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "costless",
+        "tip": "虽然形似但较少用，字面意思是免费的、不需要代价的，与costly相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expensive",
+        "scenario": "最常用的“昂贵的”，主要指商品价格高。"
+      },
+      {
+        "word": "disastrous",
+        "scenario": "指错误带来的灾难性后果，比costly更严重。"
+      }
+    ],
+    "memory_hook": "cost（代价/花钱）+ ly（形容词后缀）= 花钱很多的、代价惨重的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1067,
+    "word": "tend",
+    "phonetic": "/tend/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "倾向于，往往会，像植物一样朝某个方向生长。",
+      "imagery": "就像向日葵总是习惯性地把花盘转向太阳，人遇到压力时也往往倾向于选择逃避，这是一种惯性或自然倾向。"
+    },
+    "usages": [
+      {
+        "chunk": "tend to do",
+        "sentence": "People tend to make more mistakes when they are tired.",
+        "translation": "人在疲惫的时候往往更容易犯错。",
+        "role": "往往会做某事"
+      },
+      {
+        "chunk": "tend to the sick",
+        "sentence": "The nurse stayed up all night to tend to the sick patients.",
+        "translation": "护士熬夜照顾生病的患者。",
+        "role": "照料、护理"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tent",
+        "tip": "tent是露营的帐篷，tend是动词倾向于或照顾，别把d写成t。"
+      },
+      {
+        "word": "attend",
+        "tip": "attend是出席、参加，虽然都有end结尾，但意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "be prone to",
+        "scenario": "多指倾向于遭遇某种不好的事情或习惯。"
+      },
+      {
+        "word": "incline",
+        "scenario": "书面语，指思想或性格上倾向于某种观点。"
+      }
+    ],
+    "memory_hook": "心里总是‘惦记’（tend）着某件事，身体就会不自觉地倾向于去做它。",
+    "pos": "v."
+  },
+  {
+    "id": 1068,
+    "word": "tendency",
+    "phonetic": "/ˈtendsənsi/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "趋势，癖好，某种行为或事物发展的固定苗头。",
+      "imagery": "就像你发现最近小区的年轻人都在周末去露营，这种集体表现出来的习惯，就是一种正在形成的流行趋势。"
+    },
+    "usages": [
+      {
+        "chunk": "a tendency to",
+        "sentence": "There is a growing tendency for people to work from home.",
+        "translation": "人们在家办公的倾向越来越明显。",
+        "role": "……的趋势"
+      },
+      {
+        "chunk": "artistic tendency",
+        "sentence": "She showed a strong artistic tendency from an early age.",
+        "translation": "她从小就表现出强烈的艺术倾向。",
+        "role": "艺术倾向"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trend",
+        "tip": "trend通常指宏观的大潮流、时尚风向，tendency更侧重个人或群体的行为习惯倾向。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "trend",
+        "scenario": "侧重社会、市场或科技发展的流行大趋势。"
+      },
+      {
+        "word": "inclination",
+        "scenario": "侧重个人的兴趣爱好或心理倾向。"
+      }
+    ],
+    "memory_hook": "tend（倾向于）+ ency（名词后缀）= 这种倾向变成了一种趋势或癖好。",
+    "pos": "n."
+  },
+  {
+    "id": 1069,
+    "word": "trend",
+    "phonetic": "/trend/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "潮流，风尚，大环境发展的走势。",
+      "imagery": "就像站在海滩上，看着巨浪一波一波地涌来，整个时代都在朝着这个方向往前走，这就是挡也挡不住的行业大trend。"
+    },
+    "usages": [
+      {
+        "chunk": "current trend",
+        "sentence": "We need to adapt our business strategy to the current market trend.",
+        "translation": "我们需要调整商业策略来适应当前的市场趋势。",
+        "role": "当前趋势"
+      },
+      {
+        "chunk": "trend upward",
+        "sentence": "House prices continue to trend upward in major cities.",
+        "translation": "大城市的房价继续呈上升趋势。",
+        "role": "呈上升趋势"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tend",
+        "tip": "tend是动词“倾向于”，而trend是名词或动词“潮流、走势”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fashion",
+        "scenario": "主要指服装、生活方式等领域的流行时尚。"
+      },
+      {
+        "word": "movement",
+        "scenario": "侧重社会思潮或长期的运动方向。"
+      }
+    ],
+    "memory_hook": "字母 r 代表 right（正确的方向），跟着时代走，就能抓住最火的 trend（潮流）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1070,
+    "word": "extend",
+    "phonetic": "/ɪkˈstend/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "延伸，延长，把范围或距离拉长变大。",
+      "imagery": "就像早晨醒来在被窝里狠狠伸了个懒腰，把手臂和双腿尽量往外伸展；或者把餐桌中间的抽拉板拉开，让桌子变得更长。"
+    },
+    "usages": [
+      {
+        "chunk": "extend the deadline",
+        "sentence": "The manager agreed to extend the project deadline by two days.",
+        "translation": "经理同意把项目截止日期延长两天。",
+        "role": "延长截止日期"
+      },
+      {
+        "chunk": "extend a warm welcome",
+        "sentence": "I would like to extend a warm welcome to all our guests.",
+        "translation": "我谨向所有的来宾致以热烈的欢迎。",
+        "role": "致以/表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expense",
+        "tip": "不要把后缀搞混，extend是动词延伸，expense是名词费用。"
+      },
+      {
+        "word": "expand",
+        "tip": "expand指面积、体积或规模的膨胀变大，extend侧重长度、时间或范围的拉长、延伸。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "prolong",
+        "scenario": "专门指在时间上的延长（如延长假期、生命等）。"
+      },
+      {
+        "word": "stretch",
+        "scenario": "侧重物理上的拉伸、伸展动作。"
+      }
+    ],
+    "memory_hook": "ex（往外）+ tend（拉伸）= 把手脚或期限往外拉长，也就是延长、延伸。",
+    "pos": "v."
+  },
+  {
+    "id": 1071,
+    "word": "extensive",
+    "phonetic": "/ɪkˈstensɪv/",
+    "unit": 22,
+    "core_vibe": {
+      "summary": "广泛的，大规模的，面积或范围大得惊人。",
+      "imagery": "就像飞过一片一望无际的大草原，或者一个人博览群书后脑子里装满了各个领域的知识，那种铺开面积很大的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "extensive knowledge",
+        "sentence": "The professor has extensive knowledge of ancient history.",
+        "translation": "这位教授对古代历史有着渊博的知识。",
+        "role": "广博的知识"
+      },
+      {
+        "chunk": "extensive damage",
+        "sentence": "The earthquake caused extensive damage to the city.",
+        "translation": "地震对这座城市造成了广泛而严重的破坏。",
+        "role": "大面积破坏"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expensive",
+        "tip": "拼写极像！expensive中间有p是昂贵的，extensive中间有ns是广泛的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "widespread",
+        "scenario": "强调某种现象或影响在多处普遍存在。"
+      },
+      {
+        "word": "comprehensive",
+        "scenario": "强调内容全面、无所不包。"
+      }
+    ],
+    "memory_hook": "extend（延伸）变过来的形容词 = 延伸得很远、铺开面积很大的，即广泛的、大规模的。",
+    "pos": "adj."
+  }
+]

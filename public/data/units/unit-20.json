@@ -888,5 +888,1295 @@
     ],
     "memory_hook": "stan（站得住）+ dard（旗帜），能竖起来让人服气的旗帜，就是标准（standard）。",
     "pos": "n. / adj."
+  },
+  {
+    "id": 972,
+    "word": "standardize",
+    "phonetic": "/ˈstændədaɪz/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "定规矩、统一标准，让大家按同一个模子做事。",
+      "imagery": "想象工厂里的模具，把形状各异的零件全都塞进同一个标准模子里，出来时个个一模一样，整整齐齐。"
+    },
+    "usages": [
+      {
+        "chunk": "standardize the process",
+        "sentence": "We need to standardize the production process across all factories.",
+        "translation": "我们需要在所有工厂统一生产流程。",
+        "role": "业务流程统一"
+      },
+      {
+        "chunk": "standardize test formats",
+        "sentence": "The school decided to standardize the test formats for fairness.",
+        "translation": "学校决定统一考试形式以确保公平。",
+        "role": "规则与格式统一"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "standard",
+        "tip": "standard 是名词或形容词“标准”，而 standardize 结尾是 -ize，代表动作“使标准化”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "standardize",
+        "scenario": "强调把混乱变统一，制定共同遵守的标准"
+      },
+      {
+        "word": "uniform",
+        "scenario": "更强调形态上的完全一致，像穿制服一样"
+      }
+    ],
+    "memory_hook": "standard（标准）加上动词后缀 -ize（使……），字面意思就是“使之符合标准”，一秒锁定义意。",
+    "pos": "v."
+  },
+  {
+    "id": 973,
+    "word": "standardization",
+    "phonetic": "/ˌstændədaɪˈzeɪʃn/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "把一切变得有标可循、整齐划一的整个过程或状态。",
+      "imagery": "看着混乱的杂牌军穿上统一军装、用上统一武器，从乌合之众变成正规军的过程，这就是标准化的落地。"
+    },
+    "usages": [
+      {
+        "chunk": "drive standardization",
+        "sentence": "Our main goal this year is to drive standardization in software development.",
+        "translation": "我们今年的主要目标是推动软件开发的标准化。",
+        "role": "推动规范"
+      },
+      {
+        "chunk": "benefit from standardization",
+        "sentence": "Small businesses can benefit greatly from operation standardization.",
+        "translation": "小企业能从运营标准化中获得巨大收益。",
+        "role": "规范带来的好处"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "standardize",
+        "tip": "standardize 是动词，而 standardization 结尾是 -ation 名词后缀，表示“……化”的结果或动作"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "standardization",
+        "scenario": "强调推行标准的系统化进程"
+      },
+      {
+        "word": "normalization",
+        "scenario": "侧重于回到正常、常规的状态"
+      }
+    ],
+    "memory_hook": "由 standardize 变来，长长的词尾 -ization 专职把动词变成“……化”的名词。",
+    "pos": "n."
+  },
+  {
+    "id": 974,
+    "word": "substitute",
+    "phonetic": "/ˈsʌbstɪtuːt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "顶替、替代品，板凳队员临危受命上场救火。",
+      "imagery": "足球比赛中主力受伤下场，替补队员（substitute）抱着球急忙跑上草坪，完美顶上空缺的位置。"
+    },
+    "usages": [
+      {
+        "chunk": "substitute for",
+        "sentence": "Nothing can substitute for real-world experience.",
+        "translation": "没有什么能替代真实世界的经验。",
+        "role": "无可替代"
+      },
+      {
+        "chunk": "find a substitute",
+        "sentence": "We need to find a substitute for the missing ingredient immediately.",
+        "translation": "我们必须马上为主料找个替代品。",
+        "role": "寻找替代物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "institute",
+        "tip": "前缀不同，sub- 是在底下、候补，in- 是往里、建立，千万别看错字母"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "substitute",
+        "scenario": "最常用的“替代、替补”，人和物皆可"
+      },
+      {
+        "word": "replace",
+        "scenario": "强调彻底替换掉旧的，往往不回头"
+      }
+    ],
+    "memory_hook": "sub（在下面、候补）+ stitute（站立），在下面随时准备站上去的人就是“替补”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 975,
+    "word": "institute",
+    "phonetic": "/ˈɪnstɪtuːt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "搞个正经研究机构，或者立下规矩推行新政。",
+      "imagery": "一帮科学家或学者聚在一起，在一栋挂着严肃牌匾的大楼（研究所）里，正式宣布一条新规矩或成立一个学会。"
+    },
+    "usages": [
+      {
+        "chunk": "research institute",
+        "sentence": "She works as a senior researcher at a famous tech institute.",
+        "translation": "她在一家著名的科技研究院担任高级研究员。",
+        "role": "研究机构"
+      },
+      {
+        "chunk": "institute new policies",
+        "sentence": "The company plans to institute new policies to improve work-life balance.",
+        "translation": "公司计划制定新政策以改善工作与生活的平衡。",
+        "role": "推行新规"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "institution",
+        "tip": "institute 是动词或基础机构，institution 是其名词形式，多指规模宏大的社会机构或制度"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "institute",
+        "scenario": "指专门的研究或教育机构，或创立、制定（政策）"
+      },
+      {
+        "word": "establish",
+        "scenario": "更广义的建立、创立公司或制度"
+      }
+    ],
+    "memory_hook": "in（深入）+ stitute（建立），深入扎根建立起来的机构或制定的规矩。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 976,
+    "word": "institution",
+    "phonetic": "/ˌɪnstɪˈtuːʃn/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "社会里盘根错节的大机构、老字号，或者根深蒂固的老规矩。",
+      "imagery": "像银行、大学、医院这种矗立几十年的巍峨建筑，或者社会传承下来的老习俗，它们稳如泰山、不可撼动。"
+    },
+    "usages": [
+      {
+        "chunk": "financial institution",
+        "sentence": "Banks and credit unions are major financial institutions.",
+        "translation": "银行和信用合作社是主要的金融机构。",
+        "role": "金融巨头"
+      },
+      {
+        "chunk": "educational institution",
+        "sentence": "Every educational institution must prioritize student safety.",
+        "translation": "每个教育机构都必须把学生安全放在首位。",
+        "role": "教育机构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "constitution",
+        "tip": "虽然结尾都是 -itution，但 con- 是组合、根本，指宪法或体质；in- 是机构"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "institution",
+        "scenario": "指大型公共机构、金融机构或社会习俗"
+      },
+      {
+        "word": "organization",
+        "scenario": "更偏向普通组织、公司、民间团体"
+      }
+    ],
+    "memory_hook": "institute 变来的名门望族，指那些有历史、有规模的大型社会机构或老制度。",
+    "pos": "n."
+  },
+  {
+    "id": 977,
+    "word": "constitution",
+    "phonetic": "/ˌkɒnstɪˈtjuːʃn/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "国家的最高大法（宪法），或者个人杠杠的身体底子（体质）。",
+      "imagery": "一本厚重且庄严的国家宪法，压制着所有权力的边界；或者一个人大冬天只穿单衣却生龙活虎的强健体魄。"
+    },
+    "usages": [
+      {
+        "chunk": "the US Constitution",
+        "sentence": "Citizens' rights are protected by the US Constitution.",
+        "translation": "公民权利受到美国宪法的保护。",
+        "role": "国家宪法"
+      },
+      {
+        "chunk": "have a strong constitution",
+        "sentence": "My grandfather has a strong constitution and rarely gets sick.",
+        "translation": "我爷爷身体底子很好，很少生病。",
+        "role": "身体体质"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "institution",
+        "tip": "首字母不同，con- 拼的是宪法/体质，in- 拼的是社会机构"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "constitution",
+        "scenario": "专指国家最高宪法，或指人天生的体质状况"
+      },
+      {
+        "word": "physical strength",
+        "scenario": "侧重后天锻炼出来的体力"
+      }
+    ],
+    "memory_hook": "con（共同）+ stitute（建立），把大家聚在一起共同立下的根本规矩就是“宪法”。",
+    "pos": "n."
+  },
+  {
+    "id": 978,
+    "word": "constitute",
+    "phonetic": "/ˈkɒnstɪtjuːt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "东拼西凑、组合成一个整体，这就是它的构成。",
+      "imagery": "拼图碎片一块块卡紧，最后严丝合缝地拼成了一幅完整的风景画，这些碎片就 constitute 了这幅画。"
+    },
+    "usages": [
+      {
+        "chunk": "constitute a threat",
+        "sentence": "These illegal activities constitute a serious threat to national security.",
+        "translation": "这些非法活动构成了对国家安全的严重威胁。",
+        "role": "构成威胁"
+      },
+      {
+        "chunk": "make up and constitute",
+        "sentence": "Women constitute over fifty percent of the total workforce here.",
+        "translation": "女性占了这里全部劳动力的百分之五十以上。",
+        "role": "组成比例"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "substitute",
+        "tip": "别把 con- 和 sub- 搞混，constitute 是“组成”，substitute 是“替换”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "constitute",
+        "scenario": "正式表达“由……组成”或“构成某种情况”"
+      },
+      {
+        "word": "make up",
+        "scenario": "口语中更常用的“组成、构成”"
+      }
+    ],
+    "memory_hook": "con（共同）+ stitute（站立），大家聚在一起站稳脚跟，组合成了一个大集体。",
+    "pos": "v."
+  },
+  {
+    "id": 979,
+    "word": "situation",
+    "phonetic": "/ˌsɪtʃuˈeɪʃn/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "当前所处的情境、局势，也就是“这烂摊子/好局面”。",
+      "imagery": "你站在高处俯瞰整个战场或派对现场，所有人处在怎样的位置、局面如何，一眼看过去的全貌就是 situation。"
+    },
+    "usages": [
+      {
+        "chunk": "handle the situation",
+        "sentence": "Don't panic; I know how to handle this difficult situation.",
+        "translation": "别慌，我知道怎么处理这个棘手的局面。",
+        "role": "应对局势"
+      },
+      {
+        "chunk": "get out of hand",
+        "sentence": "The traffic situation in the city center is getting out of hand.",
+        "translation": "市中心的交通状况正变得越来越失控。",
+        "role": "交通/客观状况"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "station",
+        "tip": "situation 比 station 多了前缀 si-，station 是车站，situation 是宏观局势"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "situation",
+        "scenario": "强调客观存在的整体局势、处境"
+      },
+      {
+        "word": "condition",
+        "scenario": "偏向具体的状况、健康状况或条件"
+      }
+    ],
+    "memory_hook": "sit（坐）+ uation，大家在大环境里“怎么坐的、处于什么位置”，引申为“处境、局势”。",
+    "pos": "n."
+  },
+  {
+    "id": 980,
+    "word": "object",
+    "phonetic": "/ˈɒbdʒɪkt/ (n.), /əbˈdʒekt/ (v.)",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "名词是看得见的物体、目标；动词是拍案大喊“我反对！”",
+      "imagery": "前方路中间横着一个不明物体（object），你心里极度不爽，当场指着它大声提出反对（object）。"
+    },
+    "usages": [
+      {
+        "chunk": "object to the plan",
+        "sentence": "Many local residents strongly object to the new building project.",
+        "translation": "许多当地居民强烈反对这个新建筑项目。",
+        "role": "坚决反对"
+      },
+      {
+        "chunk": "lose object",
+        "sentence": "We should never lose sight of our main goal and object.",
+        "translation": "我们绝不能忽视我们的核心目标和宗旨。",
+        "role": "目标宗旨"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "objection",
+        "tip": "object 是动词/物体，-ion 是名词后缀，变成“反对意见”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "object",
+        "scenario": "动词，在法庭或会议上公开提出异议"
+      },
+      {
+        "word": "oppose",
+        "scenario": "更正式、更强烈的正面抗衡与反对"
+      }
+    ],
+    "memory_hook": "ob（对着）+ ject（抛出），把不满的话迎面抛向对方，这就是“反对”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 981,
+    "word": "objection",
+    "phonetic": "/əbˈdʒekʃn/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "法庭上律师大喊的“反对！”或者生活中的挑刺、异议。",
+      "imagery": "法官正在听陈述，律师突然腾地站起来，右手一挥大喊：“Objection!（我反对！）”，全场目光瞬间聚焦。"
+    },
+    "usages": [
+      {
+        "chunk": "raise an objection",
+        "sentence": "If anyone has any objection, please speak up now.",
+        "translation": "如果任何人有异议，请现在说出来。",
+        "role": "提出异议"
+      },
+      {
+        "chunk": "overrule an objection",
+        "sentence": "The judge chose to overrule the defense lawyer's objection.",
+        "translation": "法官选择驳回辩护律师的反对意见。",
+        "role": "驳回异议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "objective",
+        "tip": "objection 是反对的名词，objective 则是“客观的”或“目标”，极易混淆"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "objection",
+        "scenario": "专指对某种观点或做法提出的反对意见、异议"
+      },
+      {
+        "word": "protest",
+        "scenario": "通常指更大规模的抗议、示威活动"
+      }
+    ],
+    "memory_hook": "object（反对）加名词后缀 -ion，就变成了那个气势汹汹的“反对意见”。",
+    "pos": "n."
+  },
+  {
+    "id": 982,
+    "word": "objective",
+    "phonetic": "/əbˈdʒektɪv/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "把枪口对准靶心，不带个人情绪的真实目标。",
+      "imagery": "你趴在狙击镜前，透过十字准星死死盯住远处的红心，抛开风向和个人好恶，只看那块铁板是不是客观存在。"
+    },
+    "usages": [
+      {
+        "chunk": "achieve an objective",
+        "sentence": "Our main objective this quarter is to increase user retention.",
+        "translation": "我们这季度的主要目标是提高用户留存率。",
+        "role": "核心目标"
+      },
+      {
+        "chunk": "objective analysis",
+        "sentence": "We need an objective analysis of the market data before making decisions.",
+        "translation": "在做决定前，我们需要对市场数据进行客观的分析。",
+        "role": "客观公正"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "objection",
+        "tip": "词尾是 -ion（名词），意思是反驳、异议，别跟表目标的 objective 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "goal",
+        "scenario": "泛指比较宏大或长远的人生奋斗目标。"
+      },
+      {
+        "word": "target",
+        "scenario": "更强调具体、精确且带数字指标的靶子任务。"
+      }
+    ],
+    "memory_hook": "ob（向着）+ ject（抛、投）+ ive（的）= 把东西抛向同一个落点，这就是目标。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 983,
+    "word": "inject",
+    "phonetic": "/ɪnˈdʒekt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "像拿针管猛地扎进去，注入能量或液体。",
+      "imagery": "护士把冰冷的针尖对准你的胳膊肌肉，伴随着推柄下压，冰凉的液体瞬间融进血液，浑身精神一振。"
+    },
+    "usages": [
+      {
+        "chunk": "inject funds into",
+        "sentence": "The government decided to inject funds into the local economy.",
+        "translation": "政府决定向当地经济注入资金。",
+        "role": "注入资金"
+      },
+      {
+        "chunk": "inject new life into",
+        "sentence": "The new manager wants to inject new life into the tired team.",
+        "translation": "新经理想要给疲惫的团队注入新的活力。",
+        "role": "注入活力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "inspect",
+        "tip": "spect 是看，inspect 是检查、视察；inject 是投射、注射。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "introduce",
+        "scenario": "温和地引入新方法或新想法。"
+      },
+      {
+        "word": "infuse",
+        "scenario": "像泡茶一样慢慢渗透、灌输某种情感或特质。"
+      }
+    ],
+    "memory_hook": "in（往里）+ ject（扔、扎）= 拿针往肉里扔，就是注射、注入。",
+    "pos": "v."
+  },
+  {
+    "id": 984,
+    "word": "injection",
+    "phonetic": "/ɪnˈdʒekʃn/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "打针那一下的痛感，或者大笔资金砸下去的刺激。",
+      "imagery": "儿时坐在诊所长椅上，看着医生熟练地把针管里的空气推掉一小截，空气中弥漫着酒精棉球的味道。"
+    },
+    "usages": [
+      {
+        "chunk": "get an injection",
+        "sentence": "Children usually cry when they need to get an injection.",
+        "translation": "孩子们需要打针时通常会哭。",
+        "role": "打针"
+      },
+      {
+        "chunk": "financial injection",
+        "sentence": "The startup desperately needs a financial injection to survive.",
+        "translation": "这家初创公司迫切需要资金注入来维持生存。",
+        "role": "资金注入"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "infection",
+        "tip": "来自fect（感染），别把 injection（打针）和 infection（感染）拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shot",
+        "scenario": "口语中最常用的打针说法，像开枪一样痛快。"
+      },
+      {
+        "word": "booster",
+        "scenario": "特指强化针、加强免疫力的注射。"
+      }
+    ],
+    "memory_hook": "动词 inject 变名词，尾巴加上 -ion，画面直接从动作变成了打针这件事情。",
+    "pos": "n."
+  },
+  {
+    "id": 985,
+    "word": "against",
+    "phonetic": "/əˈɡenst/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "身体顶着墙，或者两股力量死死硬扛、唱反调。",
+      "imagery": "你后背紧紧贴着冰凉的墙壁，双手推着迎面扑上来的狂风，或者两支足球队在绿茵场上死磕对抗。"
+    },
+    "usages": [
+      {
+        "chunk": "against the law",
+        "sentence": "Driving without a seatbelt is against the law.",
+        "translation": "不系安全带开车是违法的。",
+        "role": "违反"
+      },
+      {
+        "chunk": "lean against",
+        "sentence": "He was tired and leaned against the wooden fence.",
+        "translation": "他累了，靠在木栅栏上休息。",
+        "role": "倚靠"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "again",
+        "tip": "again 是再次，against 比它多个 st，表示对抗、逆着。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "opposed to",
+        "scenario": "正式表达反对某种观点或政策。"
+      },
+      {
+        "word": "versus",
+        "scenario": "常缩写为 vs，多用于比赛或法律诉讼中的对决。"
+      }
+    ],
+    "memory_hook": "a（去）+ gainst（抗衡）= 顶着、逆着、反方向，记住顶风作案的感觉。",
+    "pos": "prep."
+  },
+  {
+    "id": 986,
+    "word": "subject",
+    "phonetic": "/ˈsʌbdʒekt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "脚底下的臣民，或者被摆上实验台任人研究的标本。",
+      "imagery": "古时候国王脚下乌压压跪着的子民，或者实验室里关在笼子里、不得不配合测试的小白鼠。"
+    },
+    "usages": [
+      {
+        "chunk": "change the subject",
+        "sentence": "Let's change the subject; this is getting awkward.",
+        "translation": "我们换个话题吧，这气氛越来越尴尬了。",
+        "role": "转换话题"
+      },
+      {
+        "chunk": "subject to",
+        "sentence": "All flights are subject to weather conditions.",
+        "translation": "所有航班均受天气条件影响（视情况而定）。",
+        "role": "受制于"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "object",
+        "tip": "sub- 是在下面，ob- 是对着，subject 处于从属地位，object 是外部客观事物。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "topic",
+        "scenario": "纯粹指聊天、文章或讨论的主题。"
+      },
+      {
+        "word": "citizen",
+        "scenario": "指现代社会的合法公民，不再带有封建臣民的色彩。"
+      }
+    ],
+    "memory_hook": "sub（在下面）+ ject（抛、压）= 被压在权力底下的人（臣民/实验对象），后来引申为话题、科目。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 987,
+    "word": "project",
+    "phonetic": "/prəˈdʒekt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "把脑子里构思的蓝图，像放电影一样狠狠投射到现实中。",
+      "imagery": "你站在巨大的白板前，把手里密密麻麻的策划案拆解成一个个具体的项目任务，推向未来的时间线。"
+    },
+    "usages": [
+      {
+        "chunk": "work on a project",
+        "sentence": "Our team is working on a new marketing project.",
+        "translation": "我们团队正在做一个新的营销项目。",
+        "role": "做项目"
+      },
+      {
+        "chunk": "project an image",
+        "sentence": "He tries to project an image of confidence during interviews.",
+        "translation": "他在面试时极力展现出自信的形象。",
+        "role": "投射形象"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "protect",
+        "tip": "protect 是保护，project 是往前投射、项目，注意中间辅音群的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "plan",
+        "scenario": "泛指日常的计划或安排，没有 project 那么大阵仗。"
+      },
+      {
+        "word": "venture",
+        "scenario": "带有冒险性质、可能赚钱也可能赔本的商业项目。"
+      }
+    ],
+    "memory_hook": "pro（向前）+ ject（抛）= 把想法往前抛出去，落实为项目或投影。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 988,
+    "word": "reject",
+    "phonetic": "/rɪˈdʒekt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "冷酷地把对方递过来的东西原封不动地推回去。",
+      "imagery": "你递出精心准备的求职简历，面试官看都没看一眼，冷冷地推回桌面，吐出两个字：不合适。"
+    },
+    "usages": [
+      {
+        "chunk": "reject an offer",
+        "sentence": "She had to reject the job offer due to low salary.",
+        "translation": "由于薪水太低，她不得不拒绝了这份工作邀约。",
+        "role": "拒绝录用"
+      },
+      {
+        "chunk": "reject a proposal",
+        "sentence": "The board voted to reject the merger proposal.",
+        "translation": "董事会投票否决了合并提议。",
+        "role": "否决提议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "deject",
+        "tip": "de- 是向下，dejected 意思是沮丧、情绪低落，别跟 reject 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "refuse",
+        "scenario": "直接且明确地对某人要求或邀请说“不”。"
+      },
+      {
+        "word": "turn down",
+        "scenario": "非常口语化的表达，委婉或直接地拒绝。"
+      }
+    ],
+    "memory_hook": "re（向后、反方向）+ ject（抛）= 狠狠往后扔，理都不理，就是拒绝、排斥。",
+    "pos": "v."
+  },
+  {
+    "id": 989,
+    "word": "refuse",
+    "phonetic": "/rɪˈfjuːz/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "黑着脸把手缩回来，坚决不答应。",
+      "imagery": "朋友借钱时你把双手揣进口袋里，脑袋摇得像拨浪鼓，嘴里硬邦邦地吐出：这忙我真帮不了。"
+    },
+    "usages": [
+      {
+        "chunk": "refuse to comment",
+        "sentence": "The celebrity refused to comment on the scandal.",
+        "translation": "这位名人拒绝就这起丑闻发表评论。",
+        "role": "拒绝置评"
+      },
+      {
+        "chunk": "refuse to cooperate",
+        "sentence": "The suspect refused to cooperate with the police.",
+        "translation": "嫌疑人拒绝配合警方调查。",
+        "role": "拒绝合作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reduce",
+        "tip": "reduce 是减少，refuse 是拒绝，词形很像但完全是两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "decline",
+        "scenario": "非常客气、有礼貌地婉拒邀请或好意。"
+      },
+      {
+        "word": "reject",
+        "scenario": "带有主动推开、嫌弃意味的严词拒绝。"
+      }
+    ],
+    "memory_hook": "re（往回）+ fuse（流、涌）= 情绪往回缩，不让它流向你，坚决拒绝。",
+    "pos": "v."
+  },
+  {
+    "id": 990,
+    "word": "deny",
+    "phonetic": "/dɪˈnaɪ/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "死鸭子嘴硬，坚决不承认自己干过这事。",
+      "imagery": "你被抓包偷吃了冰箱里的蛋糕，脸上还沾着奶油，却一边擦嘴一边理直气壮地大喊：真不是我干的！"
+    },
+    "usages": [
+      {
+        "chunk": "deny all allegations",
+        "sentence": "The politician strongly denied all allegations of corruption.",
+        "translation": "这位政治家强烈否认了所有关于腐败的指控。",
+        "role": "否认指控"
+      },
+      {
+        "chunk": "deny access to",
+        "sentence": "Security guards denied access to unauthorized visitors.",
+        "translation": "保安拒绝未授权的访客进入。",
+        "role": "拒绝进入"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "define",
+        "tip": "define 是下定义，deny 是否认，拼写只差几个字母但意思天差地远。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disclaim",
+        "scenario": "公开声明与某事无关，撇清责任。"
+      },
+      {
+        "word": "contradict",
+        "scenario": "用事实或言论直接反驳、顶撞别人的话。"
+      }
+    ],
+    "memory_hook": "de（向下、否定）+ ny（谐音“赖”）= 抵赖到底，死不承认。",
+    "pos": "v."
+  },
+  {
+    "id": 991,
+    "word": "confuse",
+    "phonetic": "/kənˈfjuːz/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "把线团搅得一团乱麻，让人脑子彻底转不过弯来。",
+      "imagery": "你看着高数试卷上天书一般的公式，眼睛直发直，大脑瞬间短路，完全分不清东南西北。"
+    },
+    "usages": [
+      {
+        "chunk": "get confused",
+        "sentence": "It is easy to get confused by all these similar street names.",
+        "translation": "这些相似的街道名字很容易让人搞混。",
+        "role": "感到困惑"
+      },
+      {
+        "chunk": "confuse A with B",
+        "sentence": "Don't confuse price with quality; expensive items aren't always best.",
+        "translation": "别把价格和质量混为一谈，贵的东西不一定最好。",
+        "role": "混淆"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "refuse",
+        "tip": "后缀都是 -fuse，但 con- 是混在一起（困惑），re- 是往回缩（拒绝）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "puzzle",
+        "scenario": "指某个问题太难，把人难住、百思不得其解。"
+      },
+      {
+        "word": "baffle",
+        "scenario": "使人彻底晕菜、完全摸不着头脑的困惑。"
+      }
+    ],
+    "memory_hook": "con（共同、全部）+ fuse（融化、混杂）= 把各种思绪全融成一锅粥，彻底搞懵圈。",
+    "pos": "v."
+  },
+  {
+    "id": 992,
+    "word": "confusion",
+    "phonetic": "/kənˈfjuːʒn/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "大脑短路浆糊般理不清的混乱状态",
+      "imagery": "像一团扯不开的乱麻，又像刚进大城市时被四通八达的立交桥绕晕的迷茫感，脑子里全问号。"
+    },
+    "usages": [
+      {
+        "chunk": "cause a lot of confusion",
+        "sentence": "The new rules caused a lot of confusion among employees.",
+        "translation": "新规定在员工中引起了很多混乱。",
+        "role": "引发混乱"
+      },
+      {
+        "chunk": "in total confusion",
+        "sentence": "The meeting ended in total confusion with no decision made.",
+        "translation": "会议在一片彻底的混乱中结束，没有做出任何决定。",
+        "role": "处于混乱中"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fusion",
+        "tip": "少了个前缀con-，fusion是融合、核聚变，像聚在一起，别跟混淆弄混。"
+      },
+      {
+        "word": "infusion",
+        "tip": "多了一个in-，意思是灌输或注入，像输液一样把液体或思想注入。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "confusion",
+        "scenario": "指因为复杂或突发状况导致的脑回路打结、不知所措。"
+      },
+      {
+        "word": "chaos",
+        "scenario": "强调毫无秩序、彻底失控的混乱局面（如房间乱得像遭贼）。"
+      },
+      {
+        "word": "mess",
+        "scenario": "口语常用，指一团糟的事态或脏乱的环境。"
+      }
+    ],
+    "memory_hook": "con（全部）+ fuse（融化/电路熔断）→ 全都融在一起烧短路了，可不就是“混乱、迷茫”嘛！",
+    "pos": "n."
+  },
+  {
+    "id": 993,
+    "word": "cast",
+    "phonetic": "/kɑːst/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "向外用力扔出或投射某种东西的干脆动作",
+      "imagery": "像渔夫用力把渔网‘甩’进水里，或者演员被‘安排’进剧组分到一个角色，又或者是手电筒光柱‘投射’在墙上。"
+    },
+    "usages": [
+      {
+        "chunk": "cast a shadow",
+        "sentence": "The tall buildings cast a long shadow over the street.",
+        "translation": "高楼在街道上投射出长长的影子。",
+        "role": "投射阴影"
+      },
+      {
+        "chunk": "cast a vote",
+        "sentence": "Citizens went to the polling station to cast their votes.",
+        "translation": "公民们前往投票站投出他们的选票。",
+        "role": "投票"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cost",
+        "tip": "元音字母是o，意思是花费多少钱，别跟甩出去的cast搞混。"
+      },
+      {
+        "word": "cat",
+        "tip": "少了一个字母s，意思是猫，别把小动物当成投掷动作。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cast",
+        "scenario": "多用于投射光影、撒网、抛鱼竿或演员选角。"
+      },
+      {
+        "word": "throw",
+        "scenario": "最普通的扔、抛，动作更日常、更直接。"
+      },
+      {
+        "word": "fling",
+        "scenario": "强调带着愤怒或情绪用力猛甩、狠狠扔出。"
+      }
+    ],
+    "memory_hook": "联想‘烤翅（cast音似）’太烫手，赶紧一把‘扔出去’！",
+    "pos": "v. / n."
+  },
+  {
+    "id": 994,
+    "word": "suffer",
+    "phonetic": "/ˈsʌfə(r)/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "默默承受痛苦或遭受不好的事情降临",
+      "imagery": "像一个人在暴雨中没带伞，任由冰冷的雨水打在身上，咬着牙默默忍受身体或心灵的折磨。"
+    },
+    "usages": [
+      {
+        "chunk": "suffer from headache",
+        "sentence": "She often suffers from severe headaches after working late.",
+        "translation": "她经常在熬夜工作后遭受剧烈头痛的折磨。",
+        "role": "遭受病痛"
+      },
+      {
+        "chunk": "suffer losses",
+        "sentence": "The company suffered heavy losses during the economic crisis.",
+        "translation": "该公司在经济危机期间遭受了惨重损失。",
+        "role": "遭受损失"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "buffer",
+        "tip": "首字母是b，意思是缓冲区、缓冲垫，用来减震的，别跟suffer受苦搞混。"
+      },
+      {
+        "word": "offer",
+        "tip": "首字母是o，意思是提供工作或机会，跟受苦完全两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suffer",
+        "scenario": "强调经历痛苦、疾病或打击，带有被动承受的意味。"
+      },
+      {
+        "word": "experience",
+        "scenario": "中性词，指经历某事（可以是好事也可以是坏事）。"
+      },
+      {
+        "word": "endure",
+        "scenario": "强调咬牙坚持、顽强抵抗住痛苦的折磨。"
+      }
+    ],
+    "memory_hook": "sub（在下面）+ fer（拿）→ 被压在最底下拿重担，天天‘遭受痛苦’。",
+    "pos": "v."
+  },
+  {
+    "id": 995,
+    "word": "suffering",
+    "phonetic": "/ˈsʌfərɪŋ/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "肉体或精神上正在经历的具体痛苦状态",
+      "imagery": "像战乱灾荒中难民无助的眼神，那种大片大片看得见的苦难和煎熬。"
+    },
+    "usages": [
+      {
+        "chunk": "end human suffering",
+        "sentence": "Doctors without Borders work hard to end human suffering.",
+        "translation": "无国界医生努力终结人类的苦难。",
+        "role": "终结苦难"
+      },
+      {
+        "chunk": "relieve suffering",
+        "sentence": "Painkillers are used to relieve the suffering of patients.",
+        "translation": "止痛药被用来减轻病人的痛苦。",
+        "role": "减轻痛苦"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stuffer",
+        "tip": "多了一个t，指填充物或塞满东西的人，形近意远。"
+      },
+      {
+        "word": "suffering",
+        "tip": "注意双写ff，不要漏掉f。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suffering",
+        "scenario": "统称各种肉体或精神上的痛苦、灾难。"
+      },
+      {
+        "word": "misery",
+        "scenario": "强调极度悲惨、贫困或痛苦的生活状态。"
+      },
+      {
+        "word": "pain",
+        "scenario": "更常指局部的肉体疼痛或心理刺痛。"
+      }
+    ],
+    "memory_hook": "suffer（受苦）加上名词后缀-ing，变成名词‘痛苦、苦难’。",
+    "pos": "n."
+  },
+  {
+    "id": 996,
+    "word": "endure",
+    "phonetic": "/ɪnˈdjʊə(r)/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "硬着头皮把难熬的逆境死扛到底",
+      "imagery": "像马拉松运动员在极点时双腿灌铅，但依然咬紧牙关、一步一步死扛着冲过终点线。"
+    },
+    "usages": [
+      {
+        "chunk": "endure hardships",
+        "sentence": "Early pioneers had to endure extreme hardships.",
+        "translation": "早期的开拓者们不得不忍受极端的艰难困苦。",
+        "role": "忍受艰难"
+      },
+      {
+        "chunk": "hard to endure",
+        "sentence": "The summer heat in this city is hard to endure.",
+        "translation": "这座城市的夏日酷暑实在让人难以忍受。",
+        "role": "难以忍受"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ensure",
+        "tip": "拼写只差一个字母d，ensure是确保、保证，endure是忍耐，千万别混淆。"
+      },
+      {
+        "word": "mature",
+        "tip": "尾缀都是-ure，但mature意思是成熟，不要看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "endure",
+        "scenario": "强调漫长、痛苦过程中的精神忍耐与死扛到底。"
+      },
+      {
+        "word": "tolerate",
+        "scenario": "强调虽然看不惯、不舒服，但勉强能容忍、不发火。"
+      },
+      {
+        "word": "put up with",
+        "scenario": "口语常用，指无可奈何地迁就或忍受某人某事。"
+      }
+    ],
+    "memory_hook": "en（使……）+ dure（硬/持久）→ 让自己变得硬邦邦的，从而能够‘忍耐、持久’。",
+    "pos": "v."
+  },
+  {
+    "id": 997,
+    "word": "endurance",
+    "phonetic": "/ɪnˈdjʊərəns/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "像电池一样源源不断的超长耐力和抗压续航力",
+      "imagery": "像沙漠里的骆驼，顶着烈日连续走几天几夜不喝水，靠的就是极其恐怖的体能耐力。"
+    },
+    "usages": [
+      {
+        "chunk": "test of endurance",
+        "sentence": "Running a marathon is the ultimate test of physical endurance.",
+        "translation": "跑马拉松是对体能耐力的终极考验。",
+        "role": "耐力考验"
+      },
+      {
+        "chunk": "build endurance",
+        "sentence": "Swimming is a great way to build up your endurance.",
+        "translation": "游泳是增强耐力的绝佳方式。",
+        "role": "增强耐力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "entrance",
+        "tip": "长得很像，但entrance是入口、大门，读音和意思完全不同。"
+      },
+      {
+        "word": "insurance",
+        "tip": "词尾都是-ance，但insurance是保险，别把耐力买成保险了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "endurance",
+        "scenario": "指长时间承受体力或精神消耗的持久耐力。"
+      },
+      {
+        "word": "stamina",
+        "scenario": "多指充沛的精力、体力和持久作战的干劲。"
+      },
+      {
+        "word": "perseverance",
+        "scenario": "指面对困难不放弃的坚韧毅力和百折不挠的精神。"
+      }
+    ],
+    "memory_hook": "endure（忍耐）的名词形式-ance，把耐力槽拉满，就是“耐力、持久力”。",
+    "pos": "n."
+  },
+  {
+    "id": 998,
+    "word": "tolerate",
+    "phonetic": "/ˈtɒləreɪt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "心里直翻白眼但表面上依然选择容忍克制",
+      "imagery": "像开会时同事在旁边一直抖腿制造噪音，你虽然烦得要命，但为了大局只能深吸一口气‘睁一只眼闭一只眼’。"
+    },
+    "usages": [
+      {
+        "chunk": "not tolerate behavior",
+        "sentence": "The school will not tolerate any form of bullying.",
+        "translation": "学校绝不容忍任何形式的霸凌行为。",
+        "role": "决不容忍"
+      },
+      {
+        "chunk": "tolerate the noise",
+        "sentence": "How can you tolerate the noise from the construction site?",
+        "translation": "你怎么能忍受得了工地的噪音？",
+        "role": "容忍噪音"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "decorate",
+        "tip": "尾缀都是-ate，但decorate是装修、装饰房间，意思风马牛不相及。"
+      },
+      {
+        "word": "translate",
+        "tip": "长相有点像，但translate是翻译语言，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tolerate",
+        "scenario": "指对于讨厌的事物不公开对抗、选择克制包容。"
+      },
+      {
+        "word": "stand",
+        "scenario": "口语常用（常用于否定句），表示“实在受不了、顶不住”。"
+      },
+      {
+        "word": "permit",
+        "scenario": "指官方或主观上的允许、准许，比容忍积极得多。"
+      }
+    ],
+    "memory_hook": "谐音“拖累他”→ 这种人太拖累我了，但我只能咬牙“容忍”他。",
+    "pos": "v."
+  },
+  {
+    "id": 999,
+    "word": "tolerant",
+    "phonetic": "/ˈtɒlərənt/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "心胸宽广、对不同观点或生活方式不搞歧视的包容心态",
+      "imagery": "像一个慈祥的长辈，无论年轻人穿多么奇装异服，他都微笑着拍拍肩膀说‘挺个性，我理解’。"
+    },
+    "usages": [
+      {
+        "chunk": "tolerant of different views",
+        "sentence": "A healthy society should be tolerant of different opinions.",
+        "translation": "一个健康的社会应该对不同的观点保持包容。",
+        "role": "包容不同观点"
+      },
+      {
+        "chunk": "tolerant society",
+        "sentence": "We are striving to build a more tolerant and inclusive community.",
+        "translation": "我们正致力于建立一个更加宽容和包容的社区。",
+        "role": "宽容的社会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tolerance",
+        "tip": "词尾是-ance的是名词（宽容度），别把形容词和名词搞混了。"
+      },
+      {
+        "word": "talent",
+        "tip": "少了一个ol，talent是天才、天赋，切莫张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tolerant",
+        "scenario": "形容人思想开明、能包容异己。"
+      },
+      {
+        "word": "broad-minded",
+        "scenario": "强调思想开放、心胸极其开阔、不保守。"
+      },
+      {
+        "word": "understanding",
+        "scenario": "强调善解人意、能够体谅和理解他人难处。"
+      }
+    ],
+    "memory_hook": "tolerate（容忍）变形容词-ant，变成一个特别“宽容的、包容的”人。",
+    "pos": "adj."
+  },
+  {
+    "id": 1000,
+    "word": "tolerance",
+    "phonetic": "/ˈtɒlərəns/",
+    "unit": 20,
+    "core_vibe": {
+      "summary": "对异见或痛苦底线的最大包容度和承受额度",
+      "imagery": "像工业上机器零件允许的‘误差范围’，或者身体对药物产生的‘耐药性阈值’，超过这个格就要出事。"
+    },
+    "usages": [
+      {
+        "chunk": "zero tolerance",
+        "sentence": "The company has a zero tolerance policy towards corruption.",
+        "translation": "该公司对腐败采取零容忍政策。",
+        "role": "零容忍"
+      },
+      {
+        "chunk": "build up tolerance",
+        "sentence": "Regular exercise helps build up your pain tolerance.",
+        "translation": "经常锻炼有助于提高你的痛觉忍耐力。",
+        "role": "提高耐受力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tolerant",
+        "tip": "词尾是-nt的是形容词，别在填空时词性用错。"
+      },
+      {
+        "word": "temperance",
+        "tip": "长得很像，但temperance意思是戒酒、节制，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tolerance",
+        "scenario": "强调容忍的广度、耐受度或政策上的容忍度。"
+      },
+      {
+        "word": "patience",
+        "scenario": "强调面对繁琐事物时的耐心和克制力。"
+      },
+      {
+        "word": "endurance",
+        "scenario": "更侧重于对苦难、体能消耗的持久耐力。"
+      }
+    ],
+    "memory_hook": "tolerate的后缀换成-ance，化身名词“宽容度、耐受力”。",
+    "pos": "n."
   }
 ]

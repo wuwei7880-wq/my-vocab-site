@@ -1,0 +1,2182 @@
+[
+  {
+    "id": 1001,
+    "word": "infer",
+    "phonetic": "/ɪnˈfɜː(r)/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "根据蛛丝马迹像侦探一样合情合理地推断出结论",
+      "imagery": "像福尔摩斯看到地上的湿脚印和一把湿雨伞，立马‘推断’外面刚刚下过大雨一样。"
+    },
+    "usages": [
+      {
+        "chunk": "infer from data",
+        "sentence": "What can you infer from these survey results?",
+        "translation": "从这些调查结果中你能推断出什么？",
+        "role": "从数据推断"
+      },
+      {
+        "chunk": "infer a conclusion",
+        "sentence": "The detective inferred the thief's identity from the clues.",
+        "translation": "侦探根据线索推断出了小偷的身份。",
+        "role": "推断结论"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "imply",
+        "tip": "极其容易混淆！imply是说话人“暗示”，infer是听众/读者“推断”，方向完全相反。"
+      },
+      {
+        "word": "inter",
+        "tip": "少了一个f，意思是埋葬，别把逻辑推理变成掩埋尸体。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "infer",
+        "scenario": "基于现有证据进行严密的逻辑推导。"
+      },
+      {
+        "word": "deduce",
+        "scenario": "从一般原理或大前提演绎、推理出具体结论。"
+      },
+      {
+        "word": "conclude",
+        "scenario": "经过思考后拍板下结论、得出最终判断。"
+      }
+    ],
+    "memory_hook": "in（往里）+ fer（拿）→ 把线索往大脑里拿、聚拢起来，从而“推断”出真相。",
+    "pos": "v."
+  },
+  {
+    "id": 1002,
+    "word": "inference",
+    "phonetic": "/ˈɪnfərəns/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "根据蛛丝马迹推测出真相，脑洞大开但有理有据",
+      "imagery": "柯南盯着现场散落的烟头和脚印，脑子里像开了加速器一样，迅速把线索拼凑起来，得出凶手是谁的结论。"
+    },
+    "usages": [
+      {
+        "chunk": "draw an inference",
+        "sentence": "From these facts, we can draw a logical inference.",
+        "translation": "从这些事实中，我们可以得出合乎逻辑的推论。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "make an inference",
+        "sentence": "It is unfair to make an inference without enough evidence.",
+        "translation": "在没有足够证据的情况下下结论是不公平的。",
+        "role": "日常表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interference",
+        "tip": "多了ter，是干扰干涉的意思，别和推理搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deduction",
+        "scenario": "强调从一般原理推导出具体结果，比inference更严密。"
+      },
+      {
+        "word": "conclusion",
+        "scenario": "强调最终拍板的结论，而inference是推导过程。"
+      }
+    ],
+    "memory_hook": "in（往里）+ fer（搬运）+ ence，把各种线索都搬进脑子里，自然就推断出结果了。",
+    "pos": "n."
+  },
+  {
+    "id": 1003,
+    "word": "differ",
+    "phonetic": "/ˈdɪfər/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "骨子里不一样，各有各的样，意见不合各执一词",
+      "imagery": "两盘菜看着都是炒青菜，但一盘放了蒜蓉，一盘加了辣椒，两者的味道和风格完全不同。"
+    },
+    "usages": [
+      {
+        "chunk": "differ from",
+        "sentence": "My opinion tends to differ from yours on this matter.",
+        "translation": "在这件事上，我的观点往往和你的不同。",
+        "role": "观点不同"
+      },
+      {
+        "chunk": "differ in opinion",
+        "sentence": "Experts often differ in opinion regarding market trends.",
+        "translation": "专家们在市场趋势上经常意见不一。",
+        "role": "意见分歧"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "difficult",
+        "tip": "长相有点像，但这是困难的意思，别把differ当成困难。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "differ",
+        "scenario": "最基础的动词形式，表示有差异或意见相左。"
+      },
+      {
+        "word": "disagree",
+        "scenario": "侧重于人与人之间吵架或意见不合，针对性更强。"
+      }
+    ],
+    "memory_hook": "dif（向下、散开）+ fer（带走），各走各的路，自然就变得不一样了。",
+    "pos": "v."
+  },
+  {
+    "id": 1004,
+    "word": "different",
+    "phonetic": "/ˈdɪfrənt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "画风完全不一样，特立独行，不是一路人",
+      "imagery": "一群穿着清一色黑白灰的人群里，突然走出一个穿着荧光绿大棉袄的人，超级显眼，完全不一样。"
+    },
+    "usages": [
+      {
+        "chunk": "different from",
+        "sentence": "This year's plan is completely different from last year's.",
+        "translation": "今年的计划和去年的完全不同。",
+        "role": "横向对比"
+      },
+      {
+        "chunk": "in a different way",
+        "sentence": "Try to solve this math puzzle in a different way.",
+        "translation": "试着用另一种方法来解这个数学谜题。",
+        "role": "换个方式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "differently",
+        "tip": "这是副词形式，后面加了ently，用来修饰动作。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "different",
+        "scenario": "最常用的形容词，表示不一样的、各种各样的。"
+      },
+      {
+        "word": "various",
+        "scenario": "强调种类繁多、各式各样，不单指两者的不同。"
+      }
+    ],
+    "memory_hook": "differ的形容词版，看到ent结尾，秒认是个形容词。",
+    "pos": "adj."
+  },
+  {
+    "id": 1005,
+    "word": "difference",
+    "phonetic": "/ˈdɪfrəns/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "中间隔着差距，有鸿沟、有分歧、也有不同点",
+      "imagery": "拿一把尺子去量两座山的高度，高出来的那个数值就是它们之间的差距和不同之处。"
+    },
+    "usages": [
+      {
+        "chunk": "make a difference",
+        "sentence": "Small daily habits can really make a difference in your health.",
+        "translation": "每天的小习惯确实能对你的健康产生重大影响。",
+        "role": "产生影响"
+      },
+      {
+        "chunk": "tell the difference",
+        "sentence": "It is hard to tell the difference between these two twins.",
+        "translation": "很难分辨出这两位双胞胎的区别。",
+        "role": "分辨差异"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "different",
+        "tip": "结尾是ence（名词）和ent（形容词）的区别，注意词性转换。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "difference",
+        "scenario": "既能指客观的不同，也能指人与人之间的矛盾。"
+      },
+      {
+        "word": "gap",
+        "scenario": "更侧重于代沟、水平差距或物理上的空隙。"
+      }
+    ],
+    "memory_hook": "differ变身名词ence，专门用来指代两个事物之间的不同和差距。",
+    "pos": "n."
+  },
+  {
+    "id": 1006,
+    "word": "conference",
+    "phonetic": "/ˈkɒnfərəns/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "大家齐聚一堂开大会，严肃正经地切磋交流",
+      "imagery": "一个豪华大会议室里，长长的桌子两边坐满了西装革履的行业大咖，正襟危坐地开着年度峰会。"
+    },
+    "usages": [
+      {
+        "chunk": "attend a conference",
+        "sentence": "She flew to New York to attend an international tech conference.",
+        "translation": "她飞去纽约参加一个国际科技大会。",
+        "role": "参会高频"
+      },
+      {
+        "chunk": "conference call",
+        "sentence": "We will have a quick conference call with the client at ten.",
+        "translation": "我们十点钟会和客户开一个电话会议。",
+        "role": "电话会议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reference",
+        "tip": "长得像但开头是re，意思是参考、推荐信，不要混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "conference",
+        "scenario": "通常指规模较大、较为正式的学术或行业会议。"
+      },
+      {
+        "word": "meeting",
+        "scenario": "最口语化、最普通的开会，公司内部小会随时用。"
+      }
+    ],
+    "memory_hook": "con（共同）+ fer（带来）+ ence，把大家聚在一起开会，各抒己见。",
+    "pos": "n."
+  },
+  {
+    "id": 1007,
+    "word": "fertile",
+    "phonetic": "/ˈfɜːtaɪl/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "土地肥得冒油，脑子聪明到爆，生啥像啥",
+      "imagery": "黑得发亮、踩上去直冒油的黑土地，庄稼长得密密麻麻，或者形容一个作家脑子里全是好点子。"
+    },
+    "usages": [
+      {
+        "chunk": "fertile soil",
+        "sentence": "Farmers need fertile soil to grow healthy crops.",
+        "translation": "农民需要肥沃的土壤来种植健康的庄稼。",
+        "role": "肥沃土地"
+      },
+      {
+        "chunk": "fertile imagination",
+        "sentence": "Children usually have a very fertile imagination.",
+        "translation": "孩子们通常有着极其丰富的想象力。",
+        "role": "思维活跃"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "futile",
+        "tip": "只差一个字母，但futile是徒劳无功的意思，注意拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fertile",
+        "scenario": "既可指土地肥沃，也可指人或头脑多产、富有创造力。"
+      },
+      {
+        "word": "productive",
+        "scenario": "侧重于产出高、效率高，偏向工作和成效。"
+      }
+    ],
+    "memory_hook": "fer（带来产出）+ tile（后缀），能不断产出好东西的，自然就是肥沃富饶的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1008,
+    "word": "fertilizer",
+    "phonetic": "/ˈfɜːtəlaɪzər/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "给庄稼狂补营养的肥料，让植物疯狂生长",
+      "imagery": "农夫拉着满满一车农家肥或化肥撒在地里，原本蔫蔫的菜苗闻到后蹭蹭地往上长。"
+    },
+    "usages": [
+      {
+        "chunk": "chemical fertilizer",
+        "sentence": "Overusing chemical fertilizer can ruin the soil over time.",
+        "translation": "长期过度使用化肥会毁掉土壤。",
+        "role": "化肥"
+      },
+      {
+        "chunk": "organic fertilizer",
+        "sentence": "Using organic fertilizer makes the vegetables taste better.",
+        "translation": "使用有机肥能让蔬菜吃起来更香。",
+        "role": "有机肥"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "finalize",
+        "tip": "长得有点像，但这是敲定、完成的意思，别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fertilizer",
+        "scenario": "标准的农用化肥或肥料泛称。"
+      },
+      {
+        "word": "compost",
+        "scenario": "特指用厨余垃圾或落叶自制的堆肥、有机肥。"
+      }
+    ],
+    "memory_hook": "fertile（肥沃的）+ izer（造物者），让土地变肥沃的那个东西就是肥料。",
+    "pos": "n."
+  },
+  {
+    "id": 1009,
+    "word": "field",
+    "phonetic": "/fiːld/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "一眼望不到头的大草坪，或者你深耕的专业领域",
+      "imagery": "金灿灿的麦浪在微风中翻滚，或者科学家穿着白大褂在自己专攻的科学研究领域里大展身手。"
+    },
+    "usages": [
+      {
+        "chunk": "in the field of",
+        "sentence": "She is a leading expert in the field of AI.",
+        "translation": "她是人工智能领域的顶尖专家。",
+        "role": "专业领域"
+      },
+      {
+        "chunk": "playing field",
+        "sentence": "We need to ensure a level playing field for all startups.",
+        "translation": "我们需要为所有初创公司确保一个公平竞争的环境。",
+        "role": "竞争环境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yield",
+        "tip": "押韵但意思是产量、屈服，别把field和yield记混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "field",
+        "scenario": "既指现实中的田野，也广泛指学术、职业的“领域”。"
+      },
+      {
+        "word": "domain",
+        "scenario": "通常带点科技感、网络感或高端专业领域的色彩。"
+      }
+    ],
+    "memory_hook": "广阔的田野，就像你在职场或学术上要开辟的广阔天地一样。",
+    "pos": "n."
+  },
+  {
+    "id": 1010,
+    "word": "prefer",
+    "phonetic": "/prɪˈfɜːr/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "心里偷偷更喜欢这个，毫不犹豫地站队它",
+      "imagery": "菜单上有咖啡和奶茶，你连菜单都不用看，直接拍板说我只要奶茶，这就是你的首选。"
+    },
+    "usages": [
+      {
+        "chunk": "prefer A to B",
+        "sentence": "I prefer working from home to commuting every day.",
+        "translation": "比起天天通勤，我更喜欢在家办公。",
+        "role": "比起A更喜欢B"
+      },
+      {
+        "chunk": "prefer to do",
+        "sentence": "She would prefer to stay home rather than go to the party.",
+        "translation": "她宁愿呆在家也不想去派对。",
+        "role": "更愿意做某事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "prepare",
+        "tip": "长得像双胞胎，但prepare是准备，prefer是更喜欢，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "prefer",
+        "scenario": "日常生活中表达“更喜欢、偏爱”的最地道用词。"
+      },
+      {
+        "word": "favour",
+        "scenario": "英式英语中也常用作偏爱，但prefer用得更广泛自然。"
+      }
+    ],
+    "memory_hook": "pre（在前面）+ fer（拿），把心仪的东西拿到前面来，说明你更喜欢它。",
+    "pos": "v."
+  },
+  {
+    "id": 1011,
+    "word": "preferable",
+    "phonetic": "/ˈprɛfrəbl/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "这个方案更好、更香、更值得被选为首选",
+      "imagery": "有两个方案摆在老板桌上，方案B虽然贵一点但绝对不出错，明眼人一看就知道这个方案更可取。"
+    },
+    "usages": [
+      {
+        "chunk": "preferable to",
+        "sentence": "A bad peace is always preferable to a bloody war.",
+        "translation": "不流血的糟糕和平总比血腥的战争要好得多。",
+        "role": "比……更好"
+      },
+      {
+        "chunk": "it is preferable",
+        "sentence": "It is preferable to book your tickets well in advance.",
+        "translation": "最好还是提前把票订好。",
+        "role": "更可取的是"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "preferred",
+        "tip": "这是动词prefer的过去分词作形容词，指“首选的”，而preferable指“更可取的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "preferable",
+        "scenario": "强调权衡利弊后，这个选择明显更好、更明智。"
+      },
+      {
+        "word": "better",
+        "scenario": "大白话，直接说更好，不如preferable显得高级。"
+      }
+    ],
+    "memory_hook": "prefer（更喜欢）+ able（能……的），意思是“更值得被挑选的、更合意的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1012,
+    "word": "preference",
+    "phonetic": "/ˈpref(ə)rəns/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "内心的偏爱与首选，我的菜单听我的",
+      "imagery": "一群人去餐厅点菜，大家都在纠结时，你毫不犹豫指着菜单说我就要这个，这种自带偏心的选择就是preference。"
+    },
+    "usages": [
+      {
+        "chunk": "have a preference for",
+        "sentence": "I have a strong preference for working remotely.",
+        "translation": "我对远程办公有强烈的偏好。",
+        "role": "表达偏好"
+      },
+      {
+        "chunk": "in preference to",
+        "sentence": "She chose tea in preference to coffee.",
+        "translation": "她选了茶而不是咖啡。",
+        "role": "优先于"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reference",
+        "tip": "首字母前缀不同，reference是re开头的参考，preference是pre开头的偏爱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "preference",
+        "scenario": "强调个人的主观偏好与倾向。"
+      },
+      {
+        "word": "favorite",
+        "scenario": "更日常口语，指具体某一个最爱的人或物。"
+      }
+    ],
+    "memory_hook": "前缀pre（提前）+ fer（拿）+ ence，提前拿好的东西，当然是你的心头好偏爱。",
+    "pos": "n."
+  },
+  {
+    "id": 1013,
+    "word": "refer",
+    "phonetic": "/rɪˈfɜːr/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "手指往哪指，目光就往哪看，暗示或提及",
+      "imagery": "开会时老板突然说起某事，手指顺势指向墙上的业绩图表，这个把视线或话头引向某处的动作就是refer。"
+    },
+    "usages": [
+      {
+        "chunk": "refer to",
+        "sentence": "Please refer to the manual for instructions.",
+        "translation": "请参考说明书了解操作方法。",
+        "role": "查阅参考"
+      },
+      {
+        "chunk": "refer to... as...",
+        "sentence": "Don't refer to him as a boss; he hates it.",
+        "translation": "别把他说成是老板，他讨厌这个称呼。",
+        "role": "称呼为"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "defer",
+        "tip": "de开头是推迟，re开头是提及或参考，不要傻傻分不清。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "refer",
+        "scenario": "正式书面或口头中提及、指向某事。"
+      },
+      {
+        "word": "mention",
+        "scenario": "随口带到、顺便提一句。"
+      }
+    ],
+    "memory_hook": "re（反复）+ fer（拿），反复拿出来说的事，就是在提及或参考。",
+    "pos": "v."
+  },
+  {
+    "id": 1014,
+    "word": "reference",
+    "phonetic": "/ˈrefrəns/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "遇到不懂时去翻翻的参考与出处",
+      "imagery": "写论文卡壳时，手忙脚乱地翻开厚厚的专业书找依据，这个被翻烂的文献和页码就是你的reference。"
+    },
+    "usages": [
+      {
+        "chunk": "reference book",
+        "sentence": "Keep a good reference book on your desk.",
+        "translation": "在桌上放一本好的参考书。",
+        "role": "参考书"
+      },
+      {
+        "chunk": "make reference to",
+        "sentence": "He made reference to his notes during the speech.",
+        "translation": "他在演讲时参考了笔记。",
+        "role": "提及/参考"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "preference",
+        "tip": "一个是预先喜好（pre），一个是回头查看（re）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reference",
+        "scenario": "侧重学术或正式场景中的参考和文献出处。"
+      },
+      {
+        "word": "source",
+        "scenario": "指信息的源头。"
+      }
+    ],
+    "memory_hook": "动词refer加ence变成名词，就是指你提到的那个参考资料。",
+    "pos": "n."
+  },
+  {
+    "id": 1015,
+    "word": "consult",
+    "phonetic": "/kənˈsʌlt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "遇到拿不准的事，赶紧花钱或找人商量",
+      "imagery": "生病了不敢瞎吃药，赶紧去医院挂号找医生面谈，或者遇到法律问题找律师，这种郑重的请教就是consult。"
+    },
+    "usages": [
+      {
+        "chunk": "consult with",
+        "sentence": "I need to consult with my team before deciding.",
+        "translation": "做决定前我需要和团队商量一下。",
+        "role": "商讨"
+      },
+      {
+        "chunk": "consult a doctor",
+        "sentence": "You should consult a doctor about that cough.",
+        "translation": "你得为那个咳嗽去看个医生。",
+        "role": "咨询专业人士"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "result",
+        "tip": "re是结果，con是商量，词根完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "consult",
+        "scenario": "向专业人士或长辈寻求专业意见。"
+      },
+      {
+        "word": "discuss",
+        "scenario": "平级之间的讨论和交流。"
+      }
+    ],
+    "memory_hook": "con（共同）+ sult（跳跃），大家跳到一块商量对策，就是咨询。",
+    "pos": "v."
+  },
+  {
+    "id": 1016,
+    "word": "consultant",
+    "phonetic": "/kənˈsʌltənt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "拿钱指点迷津的外部专家顾问",
+      "imagery": "公司遇到大麻烦自己解决不了，花大价钱请来西装革履的行业大咖来开药方，这就是consultant。"
+    },
+    "usages": [
+      {
+        "chunk": "management consultant",
+        "sentence": "She works as a management consultant for tech firms.",
+        "translation": "她在科技公司担任管理顾问。",
+        "role": "管理顾问"
+      },
+      {
+        "chunk": "hire a consultant",
+        "sentence": "We decided to hire a financial consultant.",
+        "translation": "我们决定聘请一位财务顾问。",
+        "role": "聘请专家"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "constant",
+        "tip": "constant是恒定不变的，consultant是顾问。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "consultant",
+        "scenario": "提供专业咨询服务的外部顾问。"
+      },
+      {
+        "word": "advisor",
+        "scenario": "长期陪伴并给出建议的内部顾问。"
+      }
+    ],
+    "memory_hook": "在动词consult后面加ant（人），指专门出谋划策的那个人。",
+    "pos": "n."
+  },
+  {
+    "id": 1017,
+    "word": "insult",
+    "phonetic": "/ɪnˈsʌlt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "当众扇人面子的羞辱与恶劣挑衅",
+      "imagery": "有人在大庭广众之下指着你的鼻子说你不行，这种让人尊严扫地的言行就是狠狠地insult你。"
+    },
+    "usages": [
+      {
+        "chunk": "feel insulted",
+        "sentence": "I felt insulted by his rude comments.",
+        "translation": "我觉得他的无礼评论是对我的侮辱。",
+        "role": "感到被侮辱"
+      },
+      {
+        "chunk": "add insult to injury",
+        "sentence": "He was late, and to add insult to injury, he forgot his wallet.",
+        "translation": "他迟到了，更糟糕的是还忘带了钱包。",
+        "role": "雪上加霜"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "result",
+        "tip": "in前缀是往里跳，sult是跳，踩到痛处就是侮辱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "insult",
+        "scenario": "言语或行为上的直接侮辱与冒犯。"
+      },
+      {
+        "word": "offend",
+        "scenario": "冒犯、惹人生气，程度较轻。"
+      }
+    ],
+    "memory_hook": "in（往里）+ sult（跳），直接跳到别人尊严的头上踩一脚，就是侮辱。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1018,
+    "word": "mention",
+    "phonetic": "/ˈmenʃn/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "随口提一嘴，顺便说一下",
+      "imagery": "聊天时漫不经心地说：‘哦对了，顺便提一下……’这种轻轻带过的话题就是mention。"
+    },
+    "usages": [
+      {
+        "chunk": "not to mention",
+        "sentence": "She speaks three languages, not to mention a bit of French.",
+        "translation": "她会说三种语言，更不用说还会一点法语了。",
+        "role": "更不用说"
+      },
+      {
+        "chunk": "mentioning it",
+        "sentence": "Thanks for mentioning it; I almost forgot.",
+        "translation": "多亏你提了一嘴，我差点忘了。",
+        "role": "提起此事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tension",
+        "tip": "men是提及，ten是紧张，长相略像但意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mention",
+        "scenario": "随口轻描淡写地提及。"
+      },
+      {
+        "word": "bring up",
+        "scenario": "刻意挑起一个话题开始讨论。"
+      }
+    ],
+    "memory_hook": "源自mind（脑子），从脑子里顺便勾出来说一下，就是提及。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1019,
+    "word": "dimension",
+    "phonetic": "/daɪˈmenʃn/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "看待事物的维度、空间长宽高",
+      "imagery": "科幻片里的多维空间，或者我们常说的三维世界，从不同角度看问题就是不同的dimension。"
+    },
+    "usages": [
+      {
+        "chunk": "add a new dimension",
+        "sentence": "Virtual reality adds a new dimension to gaming.",
+        "translation": "虚拟现实给游戏增添了全新的维度。",
+        "role": "增添新维度"
+      },
+      {
+        "chunk": "fourth dimension",
+        "sentence": "Time is often considered the fourth dimension.",
+        "translation": "时间通常被认为是第四维度。",
+        "role": "第四维度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mention",
+        "tip": "dimension长得像mention前面加了di，注意别看漏字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dimension",
+        "scenario": "多维空间的“维”或抽象层面的“角度”。"
+      },
+      {
+        "word": "aspect",
+        "scenario": "侧重事物的某个具体侧面。"
+      }
+    ],
+    "memory_hook": "di（彻底）+ mens（测量）+ ion，能被彻底测量长宽高和层面的东西，就是维度。",
+    "pos": "n."
+  },
+  {
+    "id": 1020,
+    "word": "column",
+    "phonetic": "/ˈkɑːləm/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "竖着排的列、报纸专栏或大殿石柱",
+      "imagery": "古希腊神庙里顶天立地的粗大石柱，或者Excel表格里竖直向下的一整列数据，都是column。"
+    },
+    "usages": [
+      {
+        "chunk": "newspaper column",
+        "sentence": "He writes a weekly column for the local newspaper.",
+        "translation": "他为当地报纸写每周专栏。",
+        "role": "报纸专栏"
+      },
+      {
+        "chunk": "in columns",
+        "sentence": "Arrange the data in three columns.",
+        "translation": "把数据按三列排布。",
+        "role": "分列排布"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "autumn",
+        "tip": "结尾都有mn不发音，但column是竖列，autumn是秋天。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "column",
+        "scenario": "竖向的列或建筑上的圆柱。"
+      },
+      {
+        "word": "row",
+        "scenario": "横向的行。"
+      }
+    ],
+    "memory_hook": "想象一根笔直的柱子（column），顶着天花板，稳稳立在表格或大厅里。",
+    "pos": "n."
+  },
+  {
+    "id": 1021,
+    "word": "dim",
+    "phonetic": "/dɪm/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "光线昏暗、视线模糊或前途渺茫",
+      "imagery": "夜里走在路灯快坏掉的小巷里，昏黄摇曳的光把影子拉得模模糊糊，这种感觉就是dim。"
+    },
+    "usages": [
+      {
+        "chunk": "dim light",
+        "sentence": "Reading in dim light hurts your eyes.",
+        "translation": "在昏暗的光线下看书伤眼睛。",
+        "role": "昏暗的光线"
+      },
+      {
+        "chunk": "dim the lights",
+        "sentence": "Please dim the lights for the movie.",
+        "translation": "看电影请把灯光调暗。",
+        "role": "把灯调暗"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dam",
+        "tip": "a是水坝，i是昏暗，元音字母决定了命运。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dim",
+        "scenario": "光线暗淡，或记忆、希望变得模糊。"
+      },
+      {
+        "word": "dark",
+        "scenario": "完全黑下来，没有光。"
+      }
+    ],
+    "memory_hook": "短小精悍的词，i就像一根微弱发光的烛火，在黑夜里显得很dim（昏暗）。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 1022,
+    "word": "district",
+    "phonetic": "/ˈdɪstrɪkt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "指划定范围的行政或功能区域，通常有明确边界。",
+      "imagery": "想象城市里被警察局或政府划分开的一个个管辖片区，每个片区有自己的邮编、边界和管理规则，就像大蛋糕被切成的小块。"
+    },
+    "usages": [
+      {
+        "chunk": "financial district",
+        "sentence": "The new bank headquarters are located in the financial district.",
+        "translation": "这家新银行的总部位于金融区。",
+        "role": "商务职场"
+      },
+      {
+        "chunk": "school district",
+        "sentence": "Families often move to find a better school district.",
+        "translation": "为了找到更好的学区，许多家庭会搬家。",
+        "role": "日常生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "strict",
+        "tip": "少了一个前缀 dis-，意思是严厉的、严格的，不要把管理区域看成严格。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "district",
+        "scenario": "强调行政划分、管辖区或特定功能区。"
+      },
+      {
+        "word": "area",
+        "scenario": "最日常、最广泛的泛指，指任何一块地方或空间。"
+      }
+    ],
+    "memory_hook": "联想 dis（分开）+ strict（严格的边界）——被严格划分开的行政片区就是行政区。",
+    "pos": "n."
+  },
+  {
+    "id": 1023,
+    "word": "area",
+    "phonetic": "/ˈeəriə/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "不设防的泛指区域，可以是地理空间也可以是专业领域。",
+      "imagery": "就像你在白纸上随意画一个圈，圈内所有的面子都是 area。它可以是具体的一个社区，也可以是抽象的“研究领域”这片地盘。"
+    },
+    "usages": [
+      {
+        "chunk": "in this area",
+        "sentence": "Are there any good restaurants in this area?",
+        "translation": "这附近有什么好吃的餐馆吗？",
+        "role": "日常问路"
+      },
+      {
+        "chunk": "area of expertise",
+        "sentence": "Marketing is not really my area of expertise.",
+        "translation": "市场营销其实并不是我的专业领域。",
+        "role": "职场对话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "arena",
+        "tip": "多了一个字母 n，指竞技场、活动中心，不要和泛指区域 area 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "area",
+        "scenario": "泛指任何空间或领域，最百搭。"
+      },
+      {
+        "word": "region",
+        "scenario": "通常指面积更大、有自然或政治特征的大区域（如华东地区）。"
+      }
+    ],
+    "memory_hook": "元音字母开头的常用词，指一块“地面、面积、区域”，随处可用。",
+    "pos": "n."
+  },
+  {
+    "id": 1024,
+    "word": "goal",
+    "phonetic": "/ɡəʊl/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "人生或长远规划的目标，充满奋斗的宏大感。",
+      "imagery": "足球场上那两个白色的球门。踢球时所有人拼尽全力，就是为了把球送进那个网里。引申为我们长期的奋斗目标。"
+    },
+    "usages": [
+      {
+        "chunk": "achieve a goal",
+        "sentence": "Hard work is the only way to achieve your goal.",
+        "translation": "努力工作是实现你目标的唯一途径。",
+        "role": "励志表达"
+      },
+      {
+        "chunk": "set a goal",
+        "sentence": "It is important to set realistic goals for yourself.",
+        "translation": "为自己设定切合实际的目标是很重要的。",
+        "role": "个人成长"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gold",
+        "tip": "把字母 l 和 d 调换一下就成了黄金，别把 goal（目标）当成金子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "goal",
+        "scenario": "偏向宏大的、长期的、人生或阶段性的宏伟目标。"
+      },
+      {
+        "word": "target",
+        "scenario": "偏向具体的、数字化的、要精确打击的靶子或指标。"
+      }
+    ],
+    "memory_hook": "球场上进球（goal）那一瞬间的呐喊，就是你达成目标时的成就感。",
+    "pos": "n."
+  },
+  {
+    "id": 1025,
+    "word": "target",
+    "phonetic": "/ˈtɑːɡɪt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "带同心圆的射击靶子，引申为具体的KPI或打击对象。",
+      "imagery": "靶场上那个红心正对的靶盘。弓箭手拉满弓，眼睛死死盯着那个圆心，这就是 target，带着强烈的瞄准感和指标性。"
+    },
+    "usages": [
+      {
+        "chunk": "sales target",
+        "sentence": "Our team managed to hit the sales target this month.",
+        "translation": "我们团队本月设法完成了销售指标。",
+        "role": "职场业绩"
+      },
+      {
+        "chunk": "target audience",
+        "sentence": "We need to identify our target audience before launching the ad.",
+        "translation": "在投放广告前，我们需要明确我们的目标受众。",
+        "role": "商业营销"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "1. budget",
+        "tip": "后缀虽同为 -get，但 budget 是预算，target 是靶子/指标。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "target",
+        "scenario": "强调有具体数据、明确瞄准方向的指标或靶子。"
+      },
+      {
+        "word": "aim",
+        "scenario": "更侧重于意图、打算，或者瞄准的动作本身。"
+      }
+    ],
+    "memory_hook": "tar（焦油）+ get（得到）——要想得到想要的结果，先瞄准靶子（target）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1026,
+    "word": "aim",
+    "phonetic": "/eɪm/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "端起枪眼瞄准的那个动作，或心底隐隐的意图。",
+      "imagery": "你手里拿一把水枪或者猎枪，闭上一只眼，枪口顺着准星对准前方的小鸟。那个“对准”的动作和“打算”的心思，就是 aim。"
+    },
+    "usages": [
+      {
+        "chunk": "aim at",
+        "sentence": "This policy is aimed at helping small businesses.",
+        "translation": "这项政策旨在帮助小型企业。",
+        "role": "政策公文"
+      },
+      {
+        "chunk": "take aim",
+        "sentence": "Take aim before you throw the ball.",
+        "translation": "扔球之前先瞄准目标。",
+        "role": "运动场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "arm",
+        "tip": "把 i 换成 r 就变成了手臂，aim 是用眼睛去瞄准。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "aim",
+        "scenario": "强调“把矛头指向……”的意图或动作，常作动词。"
+      },
+      {
+        "word": "goal",
+        "scenario": "强调最终要拿到的终点或宏大理想。"
+      }
+    ],
+    "memory_hook": "AI（人工智能）时代，我们要 aim（瞄准）最高科技的方向。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1027,
+    "word": "destination",
+    "phonetic": "/ˌdestɪˈneɪʃn/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "长途跋涉最终要抵达的那个终点站。",
+      "imagery": "你坐上长途大巴，车票上印着的名字就是 destination。管你中间转了多少车，最后下车的那座城市或度假村就是你的目的地。"
+    },
+    "usages": [
+      {
+        "chunk": "popular destination",
+        "sentence": "Bali is a popular destination for summer vacations.",
+        "translation": "巴厘岛是暑假热门的旅游目的地。",
+        "role": "旅游出行"
+      },
+      {
+        "chunk": "reach your destination",
+        "sentence": "It took us five hours to reach our destination.",
+        "translation": "我们花了五个小时才到达目的地。",
+        "role": "行程描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "determination",
+        "tip": "长相极其相似（都有 -nation），但 determination 是决心，destination 是目的地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "destination",
+        "scenario": "专指旅行或物流运输的最终目的地、终点站。"
+      },
+      {
+        "word": "terminal",
+        "scenario": "指机场航站楼或交通枢纽终点。"
+      }
+    ],
+    "memory_hook": "词根 destiny（命运）的亲戚，到达命中注定的那个最终终点（destination）。",
+    "pos": "n."
+  },
+  {
+    "id": 1028,
+    "word": "post",
+    "phonetic": "/pəʊst/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "既指快递邮政和岗位，也指在网上发帖子的动作。",
+      "imagery": "古代立在路边传递消息的驿站木桩（post），演变成现在的邮局、邮件、岗位，再到互联网上“贴”出一篇动态。核心都有“发布、传递、固定”的意思。"
+    },
+    "usages": [
+      {
+        "chunk": "post a message",
+        "sentence": "She likes to post pictures of her cat on social media.",
+        "translation": "她喜欢在社交媒体上发她猫咪的照片。",
+        "role": "社交网络"
+      },
+      {
+        "chunk": "apply for a post",
+        "sentence": "He decided to apply for the managerial post.",
+        "translation": "他决定申请那个管理岗位。",
+        "role": "职场求职"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "past",
+        "tip": "元音字母是 a 而非 o，past 是过去，post 是邮政/发帖。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "post",
+        "scenario": "互联网语境下的发帖，或传统职场中的职位、邮政。"
+      },
+      {
+        "word": "publish",
+        "scenario": "更正式的出版、公开发布（如书籍、文章）。"
+      }
+    ],
+    "memory_hook": "在树桩（post）上钉告示，就是“发帖/公告”；把信件送到驿站，就是“邮寄”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1029,
+    "word": "poster",
+    "phonetic": "/ˈpəʊstə(r)/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "贴在墙上显眼处的海报、宣传画。",
+      "imagery": "电影院门口或大街公告栏上，那些用浆糊贴上去、画着大明星的海报（poster）。它因为要被“贴（post）”在墙上，所以叫 poster。"
+    },
+    "usages": [
+      {
+        "chunk": "movie poster",
+        "sentence": "He has a huge collection of vintage movie posters.",
+        "translation": "他收藏了大量复古电影海报。",
+        "role": "爱好收藏"
+      },
+      {
+        "chunk": "put up a poster",
+        "sentence": "We need to put up posters around the campus to promote the club.",
+        "translation": "我们需要在校园四周贴海报来宣传社团。",
+        "role": "校园活动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pasta",
+        "tip": "末尾是 -ta 而非 -ter，pasta 是意大利面，poster 是海报。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "poster",
+        "scenario": "指印刷精美、用于张贴宣传的大幅海报。"
+      },
+      {
+        "word": "banner",
+        "scenario": "通常指横幅、条幅或网页上的横幅广告。"
+      }
+    ],
+    "memory_hook": "post（张贴）+ er（者/物）——用来贴在墙上供人看的大幅海报。",
+    "pos": "n."
+  },
+  {
+    "id": 1030,
+    "word": "postman",
+    "phonetic": "/ˈpəʊstmən/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "风雨无阻挨家挨户送信的邮递员叔叔。",
+      "imagery": "穿着制服、骑着绿皮自行车或开着邮政车的叔叔，手里拿着一叠信件往你家信箱里塞。这就是经典的邮递员（postman）。"
+    },
+    "usages": [
+      {
+        "chunk": "wait for the postman",
+        "sentence": "The little boy waited by the window for the postman.",
+        "translation": "小男孩趴在窗边等邮递员送信来。",
+        "role": "日常生活"
+      },
+      {
+        "chunk": "friendly postman",
+        "sentence": "Our local postman always delivers packages with a smile.",
+        "translation": "我们当地的邮递员每次送信都带着微笑。",
+        "role": "社区生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "policeman",
+        "tip": "前半截是 police（警察），而 postman 是送信的 post，别看错字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "postman",
+        "scenario": "英式英语中常用的传统词汇，指送信的邮递员。"
+      },
+      {
+        "word": "mailman",
+        "scenario": "美式英语中更常用的同义词。"
+      }
+    ],
+    "memory_hook": "post（邮政）+ man（男人）——专门负责送信的邮递员叔叔。",
+    "pos": "n."
+  },
+  {
+    "id": 1031,
+    "word": "postage",
+    "phonetic": "/ˈpəʊstɪdʒ/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "寄信或寄快递时需要支付的邮资、邮费。",
+      "imagery": "你去邮局寄信，柜台大叔把信称重后说：“需要付这么多邮资。”你贴在信封右上角的那些邮票钱，就是 postage。"
+    },
+    "usages": [
+      {
+        "chunk": "include postage",
+        "sentence": "The total price is 20 dollars, including postage.",
+        "translation": "总价是20美元，包含邮费在内。",
+        "role": "网购交易"
+      },
+      {
+        "chunk": "pay the postage",
+        "sentence": "Do I need to pay the postage for returning this item?",
+        "translation": "退回这个商品我需要自己付邮费吗？",
+        "role": "售后咨询"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "passage",
+        "tip": "长得很像（-sage 结尾），但 passage 是通道/文章段落，postage 是邮资。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "postage",
+        "scenario": "专门指信件或包裹的邮寄费用、邮资。"
+      },
+      {
+        "word": "shipping fee",
+        "scenario": "现代网购中更常用于快递的运费。"
+      }
+    ],
+    "memory_hook": "post（邮政）+ -age（费用后缀）——寄信要交的邮资费。",
+    "pos": "n."
+  },
+  {
+    "id": 1032,
+    "word": "postcard",
+    "phonetic": "/ˈpoʊstkɑːrd/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "写着简短问候、不用信封直接寄出的风景明信片。",
+      "imagery": "在海边度假时，你买了一张印着落日的硬纸片，背面写着‘速归，勿念’，直接贴上邮票丢进绿色邮筒。"
+    },
+    "usages": [
+      {
+        "chunk": "send a postcard",
+        "sentence": "I always send a postcard to my parents when I travel.",
+        "translation": "我旅行时总是给父母寄一张明信片。",
+        "role": "日常动作"
+      },
+      {
+        "chunk": "picture postcard",
+        "sentence": "The town looks just like a picture postcard.",
+        "translation": "这座小镇看起来就像明信片上的风景一样美。",
+        "role": "形容风景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "postcode",
+        "tip": "后缀是 code（邮政编码）而不是 card（卡片），别混淆了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "card",
+        "scenario": "泛指卡片，范围更广，不一定是寄信用的明信片。"
+      },
+      {
+        "word": "note",
+        "scenario": "更随意的便签，通常是手写留给身边人的。"
+      }
+    ],
+    "memory_hook": "由 post（邮政）加 card（卡片）组合而成，就是邮局寄的卡片——明信片。",
+    "pos": "n."
+  },
+  {
+    "id": 1033,
+    "word": "terminal",
+    "phonetic": "/ˈtɜːrmɪnl/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "旅程的终点站，或者无法回头的末期状态。",
+      "imagery": "站在机场巨大的航站楼里，广播正播报着登机口信息；或者在电脑黑底白字的命令行里，等待光标闪烁。"
+    },
+    "usages": [
+      {
+        "chunk": "airport terminal",
+        "sentence": "Flight UA920 departs from Terminal 2.",
+        "translation": "UA920航班从2号航站楼起飞。",
+        "role": "交通场景"
+      },
+      {
+        "chunk": "terminal illness",
+        "sentence": "He was diagnosed with a terminal illness.",
+        "translation": "他被诊断出患有绝症。",
+        "role": "医学严肃场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "determine",
+        "tip": "虽然都有 -ermin-，但 determine 是动词‘决定’，terminal 是名词/形容词‘终点/末期’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "station",
+        "scenario": "指普通的车站，而 terminal 常指大型交通枢纽的终点站。"
+      },
+      {
+        "word": "deadline",
+        "scenario": "指时间的最后期限，terminal 更偏向空间终点或严重状态。"
+      }
+    ],
+    "memory_hook": "词根 term 是界限，走到界限（termin）的尽头（al），就是终点站或晚期。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1034,
+    "word": "terminate",
+    "phonetic": "/ˈtɜːrmɪneɪt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "强行按下面暂停或结束键，彻底终止合同、生命或进程。",
+      "imagery": "电影里杀手接到命令‘终止’行动，合同到期后公司一纸通知‘终止’雇佣关系，咔哒一声彻底掐断。"
+    },
+    "usages": [
+      {
+        "chunk": "terminate a contract",
+        "sentence": "Either party can terminate the contract with written notice.",
+        "translation": "任何一方都可以通过书面通知终止合同。",
+        "role": "商务法律"
+      },
+      {
+        "chunk": "terminate the pregnancy",
+        "sentence": "She decided to terminate the pregnancy.",
+        "translation": "她决定终止妊娠。",
+        "role": "医疗决策"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "eliminate",
+        "tip": "拼写长得很像，但 eliminate 是‘消除、淘汰’，terminate 是‘终止、结束’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "end",
+        "scenario": "最普通的结束，可以是自然结束，而 terminate 多指人为强行终止。"
+      },
+      {
+        "word": "stop",
+        "scenario": "指动作的暂停或停止，terminate 更正式、更彻底。"
+      }
+    ],
+    "memory_hook": "终点（termin）加上动词后缀 -ate，就是‘让它到达终点’，即终止。",
+    "pos": "v."
+  },
+  {
+    "id": 1035,
+    "word": "attempt",
+    "phonetic": "/əˈtempt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "不管成功与否，先硬着头皮去试一把、冲刺一下。",
+      "imagery": "攀岩运动员面对高耸的绝壁，深吸一口气，双脚蹬地向上跃起，发起今天的第一次艰难尝试。"
+    },
+    "usages": [
+      {
+        "chunk": "make an attempt",
+        "sentence": "Don't give up on your first attempt.",
+        "translation": "不要在第一次尝试时就放弃。",
+        "role": "鼓励打气"
+      },
+      {
+        "chunk": "attempt to do",
+        "sentence": "He attempted to escape through the window.",
+        "translation": "他试图从窗户逃跑。",
+        "role": "行动企图"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attend",
+        "tip": "attend 是‘参加、出席’，里面没有 p，不要和 attempt（尝试）搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "try",
+        "scenario": "最口语的尝试，attempt 则显得稍微正式或强调‘发起冲击’。"
+      },
+      {
+        "word": "effort",
+        "scenario": "侧重付出的‘努力’，attempt 侧重‘尝试的动作’。"
+      }
+    ],
+    "memory_hook": "谐音‘阿汤哥（at-tempt）’，阿汤哥拍高危动作戏时，总是一次次勇敢地 attempt。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1036,
+    "word": "temptation",
+    "phonetic": "/tempˈteɪʃn/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "让人心里长草、疯狂勾引你犯戒的致命诱惑。",
+      "imagery": "减肥深夜面对桌上滋滋冒油的炸鸡，大脑理智在尖叫，但体内的渴望像小爪子一样挠你，这就是诱惑。"
+    },
+    "usages": [
+      {
+        "chunk": "resist temptation",
+        "sentence": "It's hard to resist the temptation of chocolate.",
+        "translation": "很难抗拒巧克力的诱惑。",
+        "role": "日常克制"
+      },
+      {
+        "chunk": "fall into temptation",
+        "sentence": "He fell into temptation and spent all his savings.",
+        "translation": "他经受不住诱惑，花光了所有积蓄。",
+        "role": "失控场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "temporary",
+        "tip": "虽然前缀像，但 temporary 是‘临时的’，temptation 是名词‘诱惑’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "allure",
+        "scenario": "偏向美感、神秘感带来的吸引力，temptation 更接地气、常指对欲望的勾引。"
+      },
+      {
+        "word": "bait",
+        "scenario": "原意是钓鱼的诱饵，比喻引诱人的事物。"
+      }
+    ],
+    "memory_hook": "动词 tempt（引诱）加上名词后缀 -ation，专门指‘把人带沟里去的诱惑’。",
+    "pos": "n."
+  },
+  {
+    "id": 1037,
+    "word": "tempt",
+    "phonetic": "/tempt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "拿着胡萝卜在眼前晃，用甜头勾引别人上钩。",
+      "imagery": "恶魔在亚当夏娃耳边低语，或者你在减肥时朋友拿冰淇淋在你眼前晃悠，这就是在 tempt 你。"
+    },
+    "usages": [
+      {
+        "chunk": "tempt sb to do",
+        "sentence": "The low price tempted me to buy the jacket.",
+        "translation": "低廉的价格诱使我买下了这件夹克。",
+        "role": "购物冲动"
+      },
+      {
+        "chunk": "be tempted to",
+        "sentence": "I was tempted to quit my job on the spot.",
+        "translation": "我当时真想冲动之下直接辞职。",
+        "role": "心理活动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attempt",
+        "tip": "attempt 比 tempt 多了一个前缀 at-，意思是‘尝试’而不是‘诱惑’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "entice",
+        "scenario": "用极其诱人的条件引诱，语气比 tempt 更正式、更有蓄谋感。"
+      },
+      {
+        "word": "lure",
+        "scenario": "像诱饵诱惑猎物一样，侧重把人引入陷阱。"
+      }
+    ],
+    "memory_hook": "记住 tempt 是罪恶的源头，加上 -ation 就是诱惑，常用短语 be tempted to 表示‘好想做某事’。",
+    "pos": "v."
+  },
+  {
+    "id": 1038,
+    "word": "delay",
+    "phonetic": "/dɪˈleɪ/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "原本计划好的事情被硬生生往后拖延了。",
+      "imagery": "机场大屏上原本准点的航班号旁边，突然闪烁起红色的‘DELAYED’，你只能无奈地坐在椅子上刷手机。"
+    },
+    "usages": [
+      {
+        "chunk": "without delay",
+        "sentence": "Please reply to this email without delay.",
+        "translation": "请立刻回复这封邮件，不要拖延。",
+        "role": "职场高效"
+      },
+      {
+        "chunk": "flight delay",
+        "sentence": "Passengers are angry about the flight delay.",
+        "translation": "乘客们对航班延误感到愤怒。",
+        "role": "出行投诉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "decay",
+        "tip": "decay 是‘腐烂、衰退’（c 代表腐烂 decay），delay 是‘拖延’（l 代表拉长 delay）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "postpone",
+        "scenario": "通常指经过商量后‘主动延期’到某天，delay 往往指‘由于突发状况造成的被动耽误’。"
+      },
+      {
+        "word": "wait",
+        "scenario": "强调人在那儿等着，delay 强调动作或时间被耽误了。"
+      }
+    ],
+    "memory_hook": "de（向下、离开）+ lay（放置），把计划‘放下、搁置’，就是延迟。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1039,
+    "word": "postpone",
+    "phonetic": "/poʊˈspoʊn/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "开会前临时通知：活动取消，改期再办。",
+      "imagery": "会议室里大家正准备开会，老板突然推门说‘雨太大，会议 postpone 到下周二吧’，日历上的日程被划掉重写。"
+    },
+    "usages": [
+      {
+        "chunk": "postpone the meeting",
+        "sentence": "We have to postpone the meeting until next week.",
+        "translation": "我们不得不把会议推迟到下周。",
+        "role": "工作安排"
+      },
+      {
+        "chunk": "postpone a decision",
+        "sentence": "It is unwise to postpone making a decision.",
+        "translation": "拖延做决定是不明智的。",
+        "role": "职场建议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "postage",
+        "tip": "postage 是‘邮资’，postpone 是‘推迟’，不要看前缀一样就混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "delay",
+        "scenario": "delay 偏向客观原因导致的‘耽误’，postpone 则是主观决定的‘推迟到以后’。"
+      },
+      {
+        "word": "put off",
+        "scenario": "口语中极常用的‘推迟’，和 postpone 意思基本一致。"
+      }
+    ],
+    "memory_hook": "post（在……之后）+ pone（放置），意思是‘放到以后再去处理’，即推迟。",
+    "pos": "v."
+  },
+  {
+    "id": 1040,
+    "word": "price",
+    "phonetic": "/praɪs/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "商品上贴的价签，或者为成功付出的巨大代价。",
+      "imagery": "你在超市货架前拿起一盒车厘子，翻过来看到上面刺眼的标价，心里默默感叹：‘这价格真让人肉疼。’"
+    },
+    "usages": [
+      {
+        "chunk": "at a high price",
+        "sentence": "Success usually comes at a high price.",
+        "translation": "成功通常需要付出高昂的代价。",
+        "role": "人生哲理"
+      },
+      {
+        "chunk": "reasonable price",
+        "sentence": "They offer good quality goods at a reasonable price.",
+        "translation": "他们以合理的价格提供优质商品。",
+        "role": "日常消费"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "prize",
+        "tip": "z 发浊音，意思是‘奖品、珍视’；c 发清音，意思是‘价格’。别写错字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cost",
+        "scenario": "侧重成本或付出的代价，price 侧重标明的价格或抽象代价。"
+      },
+      {
+        "word": "value",
+        "scenario": "指物品的‘价值’，不一定直接等于标出来的 price。"
+      }
+    ],
+    "memory_hook": "买东西要看 price（价格），千万别把 prize（奖品）当成价格。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1041,
+    "word": "precious",
+    "phonetic": "/ˈpreʃəs/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "宝贝得不得了、失去了会心疼死的珍贵东西。",
+      "imagery": "电影《指环王》里的咕噜盯着魔戒，双眼放光，嘴里嘶哑地喊着‘My precious...’，恨不得把它揉进身体里。"
+    },
+    "usages": [
+      {
+        "chunk": "precious time",
+        "sentence": "Don't waste your precious time on meaningless things.",
+        "translation": "不要把宝贵的时间浪费在无意义的事情上。",
+        "role": "劝诫提醒"
+      },
+      {
+        "chunk": "precious memories",
+        "sentence": "These photos capture our most precious memories.",
+        "translation": "这些照片记录了我们最珍贵的记忆。",
+        "role": "情感表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "previous",
+        "tip": "previous 是‘先前的、以前的’，字母 i 和 o 的位置不同，千万别看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "valuable",
+        "scenario": "强调经济价值高或很有用，precious 强调情感上的珍贵、无可替代。"
+      },
+      {
+        "word": "dear",
+        "scenario": "亲爱的、宝贵的，多用于称呼或主观感受。"
+      }
+    ],
+    "memory_hook": "price（价格）的高配版——价格高到无法估量的，就是 precious（珍贵的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 1042,
+    "word": "appreciate",
+    "phonetic": "/əˈpriːʃieɪt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "从心里真正看懂好东西的价值并由衷感恩",
+      "imagery": "你端着一杯手冲咖啡坐在窗前，品着每一丝香气，心里直呼：懂了，这钱花得太值了！这就是最纯正的欣赏与感激。"
+    },
+    "usages": [
+      {
+        "chunk": "truly appreciate",
+        "sentence": "I truly appreciate your help during this tough week.",
+        "translation": "我真心感激你在这一周艰难时给我的帮助。",
+        "role": "表达由衷感谢"
+      },
+      {
+        "chunk": "appreciate the art",
+        "sentence": "It takes time to appreciate modern art.",
+        "translation": "欣赏现代艺术需要时间去体会。",
+        "role": "表示鉴赏品味"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "appropriate",
+        "tip": "字母 p 和 r 位置完全不同；appropriate 是合适的，appreciate 是欣赏感谢。"
+      },
+      {
+        "word": "associate",
+        "tip": "前半部分都是 a-p-p 结尾不同，associate 是联想交往，不要混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "appreciate",
+        "scenario": "强调打心底里的领会、欣赏和感激。"
+      },
+      {
+        "word": "value",
+        "scenario": "更偏向客观评估某事物的价值或珍视。"
+      },
+      {
+        "word": "grateful",
+        "scenario": "多作形容词，表示对某人的直接感谢。"
+      }
+    ],
+    "memory_hook": "联想前缀 ap（加强）+ precious（珍贵的），把好东西当成宝贝去感受，就是 appreciation。",
+    "pos": "v."
+  },
+  {
+    "id": 1043,
+    "word": "appreciation",
+    "phonetic": "/əˌpriːʃiˈeɪʃn/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "由衷的感谢、懂行的欣赏或是资产的增值",
+      "imagery": "老板突然在群里发了一大笔年终奖感谢大家的付出（这是感谢），或者你买的房子悄悄涨价了（这是增值），双重惊喜都在里面。"
+    },
+    "usages": [
+      {
+        "chunk": "in appreciation of",
+        "sentence": "We bought this gift in appreciation of your hard work.",
+        "translation": "我们买这个礼物是为了感谢你的辛勤工作。",
+        "role": "表示感激"
+      },
+      {
+        "chunk": "price appreciation",
+        "sentence": "Real estate offers steady capital appreciation.",
+        "translation": "房地产能提供稳定的资本增值。",
+        "role": "金融经济场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "application",
+        "tip": "长得很像但意思风马牛不相及，application 是申请或应用。"
+      },
+      {
+        "word": "apprehension",
+        "tip": "拼写长尾巴，apprehension 指担忧或逮捕，不要看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "appreciation",
+        "scenario": "既能指精神上的感谢欣赏，也能指物质上的升值。"
+      },
+      {
+        "word": "gratitude",
+        "scenario": "纯粹指内心深处的感恩之情。"
+      },
+      {
+        "word": "growth",
+        "scenario": "用于资产时指普通的增长。"
+      }
+    ],
+    "memory_hook": "动词 appreciate 后面加 -ion 变名词，既指感谢也指升值，一石二鸟。",
+    "pos": "n."
+  },
+  {
+    "id": 1044,
+    "word": "treasure",
+    "phonetic": "/ˈtreʒər/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "当成传家宝一样藏在心底去极度珍视",
+      "imagery": "海盗把金银珠宝锁进沉重的木头箱子，埋在孤岛的沙滩下，眼睛放光——那就是被你奉为至宝、舍不得弄丢的东西。"
+    },
+    "usages": [
+      {
+        "chunk": "treasure the moment",
+        "sentence": "We should always treasure every moment with family.",
+        "translation": "我们应该永远珍视和家人在一起的每一个时刻。",
+        "role": "动词：珍惜"
+      },
+      {
+        "chunk": "hidden treasure",
+        "sentence": "This quiet café is a hidden treasure in the city.",
+        "translation": "这家安静的咖啡馆是城市里的宝藏好去处。",
+        "role": "名词：宝藏"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pleasure",
+        "tip": "押韵兄弟，pleasure 是快乐，treasure 是宝藏或珍视。"
+      },
+      {
+        "word": "measure",
+        "tip": "字尾都是 -easure，measure 是测量，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "treasure",
+        "scenario": "极有感情色彩地去爱护、珍藏某人某物。"
+      },
+      {
+        "word": "cherish",
+        "scenario": "像呵护小生命或感情一样去百般疼爱、珍惜。"
+      },
+      {
+        "word": "value",
+        "scenario": "偏向理性的觉得有价值、看重。"
+      }
+    ],
+    "memory_hook": "海盗把金子（trea）藏在身（sure）边，这就是 treasure（宝藏、珍爱）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1045,
+    "word": "value",
+    "phonetic": "/ˈvæluː/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "骨子里的分量、性价比或对它的看重程度",
+      "imagery": "你去菜市场买大葱，掂量着一把葱够不够分量，心里盘算着这笔买卖划不划算。这就是性价比和价值的底色。"
+    },
+    "usages": [
+      {
+        "chunk": "value for money",
+        "sentence": "This phone offers great value for money.",
+        "translation": "这款手机性价比极高。",
+        "role": "形容物超所值"
+      },
+      {
+        "chunk": "core values",
+        "sentence": "Integrity is one of our company's core values.",
+        "translation": "诚信是我们公司的核心价值观之一。",
+        "role": "名词复数：价值观"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "valve",
+        "tip": "只差一个字母 e，valve 是机械里的阀门，value 是价值。"
+      },
+      {
+        "word": "volume",
+        "tip": "体积或音量，别跟 value 搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "value",
+        "scenario": "最日常、最通用的价值与重视。"
+      },
+      {
+        "word": "worth",
+        "scenario": "常放在be worth结构里，指具体值多少钱。"
+      },
+      {
+        "word": "importance",
+        "scenario": "抽象强调某事的重要性。"
+      }
+    ],
+    "memory_hook": "发音像“法律”，法律对社会最重要，它有极高的 value（价值）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1046,
+    "word": "valuable",
+    "phonetic": "/ˈvæljuəbl/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "浑身是宝、丢了会让人心疼肉跳的很有价值",
+      "imagery": "小偷潜入房间，直奔抽屉里那块百达翡丽手表和金条——这些闪闪发光、能换成大钱的东西，就是最值钱的宝贝。"
+    },
+    "usages": [
+      {
+        "chunk": "valuable advice",
+        "sentence": "Thank you for sharing such valuable advice.",
+        "translation": "谢谢你分享这么宝贵的建议。",
+        "role": "形容抽象事物珍贵"
+      },
+      {
+        "chunk": "valuables",
+        "sentence": "Please keep your valuables in the hotel safe.",
+        "translation": "请将您的贵重物品放在酒店保险箱里。",
+        "role": "名词：贵重物品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "available",
+        "tip": "后缀虽然都是 -able，但 available 是有空的、可得到的，千万别认错。"
+      },
+      {
+        "word": "invaluable",
+        "tip": "千万注意！invaluable 不是没价值，而是无价之宝、极其珍贵！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "valuable",
+        "scenario": "指有相当高的经济价值或重要实用价值。"
+      },
+      {
+        "word": "precious",
+        "scenario": "指情感上或稀缺性上无比珍贵（如钻石、时间）。"
+      },
+      {
+        "word": "costly",
+        "scenario": "侧重价格昂贵、代价大。"
+      }
+    ],
+    "memory_hook": "value（价值）+ able（能……的）= 能够体现出大价值的，即贵重的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1047,
+    "word": "invaluable",
+    "phonetic": "/ɪnˈvæljuəbl/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "好到无法用金钱衡量、根本买不到的无价之宝",
+      "imagery": "老中医临终前传给你一本祖传绝密医书，给多少亿都不卖。这就是 invaluable，比 valuable 还要高好几个华丽等级！"
+    },
+    "usages": [
+      {
+        "chunk": "invaluable experience",
+        "sentence": "Studying abroad gives you invaluable life experience.",
+        "translation": "出国留学能给你带来无价的人生经验。",
+        "role": "形容经历极其宝贵"
+      },
+      {
+        "chunk": "invaluable asset",
+        "sentence": "A good team is an invaluable asset to a company.",
+        "translation": "一个优秀的团队是公司无价的资产。",
+        "role": "形容资源至关重要"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "valuable",
+        "tip": "雷区！invaluable 不是没价值，反而是价值高到无法估量！"
+      },
+      {
+        "word": "invalid",
+        "tip": "invalid 是无效的、残疾的，长得像但毫无关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "invaluable",
+        "scenario": "好到无法估价、极度珍贵。"
+      },
+      {
+        "word": "priceless",
+        "scenario": "字面意思“无价的”，常用于艺术品或极端珍贵的时刻。"
+      },
+      {
+        "word": "indispensable",
+        "scenario": "强调不可或缺、缺一不可。"
+      }
+    ],
+    "memory_hook": "反常识易错点：in- 作为否定前缀在这里失效了！invaluable = 价值大到“无法估价”（无价之宝）。",
+    "pos": "adj."
+  },
+  {
+    "id": 1048,
+    "word": "evaluate",
+    "phonetic": "/ɪˈvæljueɪt/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "拿出一把尺子上下打量、严格打分出个高低",
+      "imagery": "考官坐在面试席上，手里拿着简历，一边听你自我介绍一边在评分表上狂勾：口语80分，逻辑90分。这就是评估考核。"
+    },
+    "usages": [
+      {
+        "chunk": "carefully evaluate",
+        "sentence": "We need to carefully evaluate the risks before investing.",
+        "translation": "我们在投资前需要仔细评估风险。",
+        "role": "理性决策场景"
+      },
+      {
+        "chunk": "evaluate performance",
+        "sentence": "Managers evaluate employee performance every year.",
+        "translation": "经理们每年都会评估员工的绩效表现。",
+        "role": "职场考核场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "evolve",
+        "tip": "evolve 是进化发展，evaluate 是打分评估，不要眼花。"
+      },
+      {
+        "word": "estimate",
+        "tip": "estimate 是大致估算，evaluate 是专业综合评估。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "evaluate",
+        "scenario": "系统、全面地评判人或事物的水平与好坏。"
+      },
+      {
+        "word": "assess",
+        "scenario": "常用于对损失、能力、状况进行专业评估。"
+      },
+      {
+        "word": "judge",
+        "scenario": "带有较为主观的裁决或评判色彩。"
+      }
+    ],
+    "memory_hook": "e（出）+ value（价值）+ ate（动词后缀），把内在的价值“掏出来”过秤打分，即 evaluate（评估）。",
+    "pos": "v."
+  },
+  {
+    "id": 1049,
+    "word": "evaluation",
+    "phonetic": "/ɪˌvæljuˈeɪʃn/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "发到手里的那张写满分数和评语的年终考核表",
+      "imagery": "你战战兢兢地打开HR发来的邮件，里面是一份长达五页的年度工作绩效评估报告。这就是 evaluation。"
+    },
+    "usages": [
+      {
+        "chunk": "performance evaluation",
+        "sentence": "My annual performance evaluation is coming up next week.",
+        "translation": "我的年度绩效考核下周就要到了。",
+        "role": "职场常用搭配"
+      },
+      {
+        "chunk": "under evaluation",
+        "sentence": "The new policy is currently under evaluation.",
+        "translation": "这项新政策目前正在接受评估。",
+        "role": "处于评审状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "evolution",
+        "tip": "evolution 是生物进化，evaluation 是打分评估，极易看错。"
+      },
+      {
+        "word": "equation",
+        "tip": "equation 是数学方程式，不要跟评估混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "evaluation",
+        "scenario": "客观的全面打分、测评与总结。"
+      },
+      {
+        "word": "assessment",
+        "scenario": "侧重针对某一特定情况的专业诊断评估。"
+      },
+      {
+        "word": "review",
+        "scenario": "更口语化，指复盘、回顾或影评、测评。"
+      }
+    ],
+    "memory_hook": "动词 evaluate 变名词，去掉 e 加 -ion，就是最终那份让人又爱又恨的评估报告。",
+    "pos": "n."
+  },
+  {
+    "id": 1050,
+    "word": "afford",
+    "phonetic": "/əˈfɔːrd/",
+    "unit": 21,
+    "core_vibe": {
+      "summary": "钱包挺得直、底气十足地买得起或担得起后果",
+      "imagery": "你站在豪车4S店里，拍拍鼓囊囊的口袋对销售说：“全款，拿下！”这就是经济上的完全买得起；或者说“我担得起这个责任”。"
+    },
+    "usages": [
+      {
+        "chunk": "can afford",
+        "sentence": "I can't afford to buy a new house right now.",
+        "translation": "我现在买不起新房子。",
+        "role": "买不起（经济承受力）"
+      },
+      {
+        "chunk": "can't afford to lose",
+        "sentence": "We can't afford to make any mistakes this time.",
+        "translation": "我们这次绝对经不起任何失误了。",
+        "role": "担不起（后果承受力）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "afford",
+        "tip": "前面常跟 can 或 can't 连用，注意不要漏掉字母 o 和 rr。"
+      },
+      {
+        "word": "effort",
+        "tip": "effort 是努力，afford 是买得起，千万别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "afford",
+        "scenario": "强调经济上支付得起，或局面上有能力承担代价。"
+      },
+      {
+        "word": "bear",
+        "scenario": "偏向默默承受痛苦或重压。"
+      },
+      {
+        "word": "manage",
+        "scenario": "指勉强对付过去或设法办到。"
+      }
+    ],
+    "memory_hook": "谐音“阿福买得起”，阿福发财了，什么豪车豪宅都 afford 得起。",
+    "pos": "v."
+  }
+]
