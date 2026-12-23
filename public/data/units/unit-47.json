@@ -1,0 +1,2146 @@
+[
+  {
+    "id": 2301,
+    "word": "circuit",
+    "phonetic": "/ˈsɜːrkɪt/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "电流跑的闭环，或者赛车绕圈跑的赛道。",
+      "imagery": "电流在密密麻麻的电路板上绕圈子回家，或者F1赛车在固定的环形赛道上一圈圈飞驰。"
+    },
+    "usages": [
+      {
+        "chunk": "short circuit",
+        "sentence": "The old toaster caused a short circuit.",
+        "translation": "那个旧烤面包机导致了短路。",
+        "role": "科技生活"
+      },
+      {
+        "chunk": "racing circuit",
+        "sentence": "He is a famous driver on the international circuit.",
+        "translation": "他是国际赛车圈里的一名知名车手。",
+        "role": "体育领域"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "circle",
+        "tip": "circle是单纯的圆圈，circuit是带有一路通电或巡回跑圈功能的回路/赛道。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lap",
+        "scenario": "侧重体育运动中的一整圈跑道。"
+      },
+      {
+        "word": "network",
+        "scenario": "强调网状的系统连接。"
+      }
+    ],
+    "memory_hook": "circ（圆）+ cuit，像电流在里面兜圈子的完整回路。",
+    "pos": "n."
+  },
+  {
+    "id": 2302,
+    "word": "climate",
+    "phonetic": "/ˈklaɪmət/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "一个地方长期的气候特征，或大环境的社会风气。",
+      "imagery": "热带雨林那种常年闷热潮湿、动不动就下暴雨的大气脾气，或者公司里紧张敏感的办公室政治氛围。"
+    },
+    "usages": [
+      {
+        "chunk": "climate change",
+        "sentence": "Climate change is a global crisis.",
+        "translation": "气候变化是一场全球危机。",
+        "role": "热点议题"
+      },
+      {
+        "chunk": "economic climate",
+        "sentence": "It is hard to start a business in this economic climate.",
+        "translation": "在目前的经济大环境下很难创业。",
+        "role": "商业经济"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "climb",
+        "tip": "climb是爬山，climate是气候，千万别把爬山联想成气候变化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weather",
+        "scenario": "指今天或明天的阴晴冷暖等短期天气。"
+      },
+      {
+        "word": "atmosphere",
+        "scenario": "更侧重短期的室内或局部情感氛围。"
+      }
+    ],
+    "memory_hook": "cli（倾斜）+ mate，地球倾斜着转动，决定了不同地方的长久气候。",
+    "pos": "n."
+  },
+  {
+    "id": 2303,
+    "word": "atmosphere",
+    "phonetic": "/ˈætməsfɪr/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "空气层，或者房间里弥漫的浪漫/紧张气氛。",
+      "imagery": "走进一家深夜爵士酒吧，灯光昏暗，空气中弥漫着萨克斯风和咖啡香气，整个人瞬间被这种微醺的格调包围。"
+    },
+    "usages": [
+      {
+        "chunk": "relaxing atmosphere",
+        "sentence": "The cafe has a warm and relaxing atmosphere.",
+        "translation": "这家咖啡馆有一种温暖且令人放松的氛围。",
+        "role": "场所评价"
+      },
+      {
+        "chunk": "Earth's atmosphere",
+        "sentence": "Oxygen is a key gas in Earth's atmosphere.",
+        "translation": "氧气是地球大气层中的关键气体。",
+        "role": "科学常识"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hemisphere",
+        "tip": "hemis是半边，hemisphere是半球，后缀一样但前半部分不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vibe",
+        "scenario": "超级口语化的“氛围、赶脚”。"
+      },
+      {
+        "word": "mood",
+        "scenario": "偏向某一个具体的人或环境传达出的心境。"
+      }
+    ],
+    "memory_hook": "atmo（蒸汽/气体）+ sphere（球体），包围地球的空气球层，引申为聚会时的空气氛围。",
+    "pos": "n."
+  },
+  {
+    "id": 2304,
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "包裹着你的一切自然生态或工作生活大环境。",
+      "imagery": "你走进原始大森林，四周全都是参天大树、泥土芬芳和野生动物，这就是大自然对你的绝对包围圈。"
+    },
+    "usages": [
+      {
+        "chunk": "protect the environment",
+        "sentence": "We should all do our part to protect the environment.",
+        "translation": "我们都应该尽自己的一份力去保护环境。",
+        "role": "环保口号"
+      },
+      {
+        "chunk": "working environment",
+        "sentence": "A toxic working environment can drain your energy.",
+        "translation": "有毒的工作环境会消耗你的精力。",
+        "role": "职场生存"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ironment",
+        "tip": "无此单词，切忌把en误拼成iron（铁）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "surroundings",
+        "scenario": "更侧重肉眼可见的物理四周实体。"
+      },
+      {
+        "word": "habitat",
+        "scenario": "特指野生动物赖以生存的自然栖息地。"
+      }
+    ],
+    "memory_hook": "en（使...）+ environ（环绕）+ ment（名词后缀），被四周层层环绕的外部生态环境。",
+    "pos": "n."
+  },
+  {
+    "id": 2305,
+    "word": "environmental",
+    "phonetic": "/ɪnˌvaɪrənˈmentl/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "和我们头顶的天、脚下的地、周围的自然环境息息相关的。",
+      "imagery": "想象你站在荒野中央，环顾四周森林、河流和空气，凡是和这整个地球生态圈有关的事物，都是environmental。"
+    },
+    "usages": [
+      {
+        "chunk": "environmental protection",
+        "sentence": "Government policies should focus more on environmental protection.",
+        "translation": "政府政策应该更多地关注环境保护。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "environmental issues",
+        "sentence": "Climate change is one of the most pressing environmental issues today.",
+        "translation": "气候变化是当今最紧迫的环境问题之一。",
+        "role": "高频话题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "environment",
+        "tip": "去掉尾巴 -al 就是它的名词形式“环境”，别弄混词性。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ecological",
+        "scenario": "更侧重于生物与环境相互关系的生态层面。"
+      },
+      {
+        "word": "green",
+        "scenario": "口语和日常生活中更常用，指环保的、绿色的。"
+      }
+    ],
+    "memory_hook": "environment（环境）后面加上形容词后缀 -al，就变成了“环境的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2306,
+    "word": "pollute",
+    "phonetic": "/pəˈluːt/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "往干净的东西里倒脏东西，给弄脏了、污染了。",
+      "imagery": "想象一瓶清澈见底的山泉水，有人往里面倒了一滴墨水或者黑油漆，原本干净的水瞬间就被 pollute 了。"
+    },
+    "usages": [
+      {
+        "chunk": "pollute the air",
+        "sentence": "Factories that pollute the air should face heavy fines.",
+        "translation": "污染空气的工厂应该面临巨额罚款。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "pollute the ocean",
+        "sentence": "Plastic waste continues to pollute the ocean globally.",
+        "translation": "塑料垃圾继续在全球范围内污染海洋。",
+        "role": "常见语境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pot",
+        "tip": "形状有点像，但 pot 是锅，千万别把做饭的锅当成污染。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contaminate",
+        "scenario": "常用于食物、水源或化学物质、辐射等微观层面的污染。"
+      },
+      {
+        "word": "dirty",
+        "scenario": "日常口语中表示弄脏，程度比 pollute 轻得多。"
+      }
+    ],
+    "memory_hook": "联想中文谐音“泼露它”，把脏水泼露在干净的土地上，这就是污染。",
+    "pos": "v."
+  },
+  {
+    "id": 2307,
+    "word": "pollution",
+    "phonetic": "/pəˈluːʃn/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "乌烟瘴气、脏兮兮的污染状态或现象。",
+      "imagery": "走在大城市的雾霾天里，四周灰蒙蒙全是汽车尾气和工厂浓烟，这种肉眼可见或看不见的脏乱差就是 pollution。"
+    },
+    "usages": [
+      {
+        "chunk": "air pollution",
+        "sentence": "Air pollution in big cities can cause serious health problems.",
+        "translation": "大城市的空气污染会导致严重的健康问题。",
+        "role": "高频组合"
+      },
+      {
+        "chunk": "reduce pollution",
+        "sentence": "We must take action to reduce pollution immediately.",
+        "translation": "我们必须立即采取行动减少污染。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "population",
+        "tip": "长得极像！population 是人口，里面有 people 的影子，别把“人口”和“污染”搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contamination",
+        "scenario": "指具体某处被毒素或污染物侵蚀的状态。"
+      }
+    ],
+    "memory_hook": "动词 pollute 遇到后缀 -tion 变成了名词，表示“污染”这件事或现象。",
+    "pos": "n."
+  },
+  {
+    "id": 2308,
+    "word": "greenhouse",
+    "phonetic": "/ˈɡriːnhaʊs/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "暖融融的玻璃房，能锁住热量催生植物生长。",
+      "imagery": "大冬天的农田外面结着冰，但那个透明的玻璃大棚里面却温暖如春，绿油油的蔬菜长得正欢，这就是 greenhouse。"
+    },
+    "usages": [
+      {
+        "chunk": "greenhouse gases",
+        "sentence": "Carbon dioxide is one of the main greenhouse gases.",
+        "translation": "二氧化碳是主要的温室气体之一。",
+        "role": "科学常识"
+      },
+      {
+        "chunk": "greenhouse effect",
+        "sentence": "The greenhouse effect is causing global temperatures to rise.",
+        "translation": "温室效应正导致全球气温上升。",
+        "role": "核心搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "warehouse",
+        "tip": "warehouse 是仓库，别把种花的温室当成堆货物的仓库。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "glasshouse",
+        "scenario": "字面意思也是玻璃温室，英式英语中常用。"
+      }
+    ],
+    "memory_hook": "green（绿色的）+ house（房子）= 绿房子，也就是让植物长得绿油油的“温室”。",
+    "pos": "n."
+  },
+  {
+    "id": 2309,
+    "word": "recycle",
+    "phonetic": "/ˌriːˈsaɪkl/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "废物利用，让旧东西转世轮回再发光。",
+      "imagery": "你把喝完的可乐空罐子扔进蓝色的回收箱，它被送进工厂重新熔化，变成了一个新的易拉罐，这就叫 recycle。"
+    },
+    "usages": [
+      {
+        "chunk": "recycle waste",
+        "sentence": "It is important to sort and recycle waste.",
+        "translation": "分类并回收垃圾是很重要的。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "recyclable materials",
+        "sentence": "Please put all recyclable materials in this bin.",
+        "translation": "请把所有可回收材料放进这个垃圾桶里。",
+        "role": "形容词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bicycle",
+        "tip": "都有 -cycle 这个词尾（表示圆圈、循环），但 bicycle 是自行车，recycle 是循环利用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reuse",
+        "scenario": "指直接重复使用，不需要像 recycle 那样回厂重新加工。"
+      },
+      {
+        "word": "recover",
+        "scenario": "侧重于从废弃物中提取有用成分或恢复资源。"
+      }
+    ],
+    "memory_hook": "re-（重新）+ cycle（循环、圈）= 让它重新转起来，也就是“循环利用、回收”。",
+    "pos": "v."
+  },
+  {
+    "id": 2310,
+    "word": "fog",
+    "phonetic": "/fɒɡ/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "大自然开的白毛滤镜，把世界变得白茫茫一片。",
+      "imagery": "清晨推开窗户，外面白气腾腾，十米开外人畜不分，连路灯都像隔了一层厚纱，这就是浓重的 fog。"
+    },
+    "usages": [
+      {
+        "chunk": "thick fog",
+        "sentence": "A thick fog delayed all morning flights.",
+        "translation": "大雾耽误了所有早晨的航班。",
+        "role": "形容词+名词"
+      },
+      {
+        "chunk": "drive in the fog",
+        "sentence": "It is dangerous to drive in the fog without lights.",
+        "translation": "不开车灯在雾里开车是很危险的。",
+        "role": "场景搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dog",
+        "tip": "只把首字母 d 改成 f 就成了 fog，但一个是狗，一个是雾。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mist",
+        "scenario": "指比较轻、比较薄的雾，通常在山间或清晨很美幻。"
+      },
+      {
+        "word": "smog",
+        "scenario": "烟（smoke）和雾（fog）结合的产物，也就是恶心的雾霾。"
+      }
+    ],
+    "memory_hook": "想象大雾就像一块巨大的白色抹布（f开头发音），把视线全抹模糊了。",
+    "pos": "n."
+  },
+  {
+    "id": 2311,
+    "word": "foggy",
+    "phonetic": "/ˈfɒɡi/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "到处都是白雾，模模糊糊看不清路的。",
+      "imagery": "你开车出门，打开雨刮器都无济于事，因为周围全是水汽，窗外白茫茫一片，今天的天气就是十足的 foggy。"
+    },
+    "usages": [
+      {
+        "chunk": "foggy morning",
+        "sentence": "We took a walk on a cold, foggy morning.",
+        "translation": "我们在一个寒冷的大雾早晨散了步。",
+        "role": "常见搭配"
+      },
+      {
+        "chunk": "foggy weather",
+        "sentence": "Flights were cancelled due to foggy weather.",
+        "translation": "由于大雾天气，航班被取消了。",
+        "role": "名词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "froggy",
+        "tip": "多了一个 r，变成“青蛙似的”，别跟天气大雾搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "misty",
+        "scenario": "指像仙境一样薄雾蒙蒙的，多带有一点诗意。"
+      },
+      {
+        "word": "hazy",
+        "scenario": "形容因烟尘或热气导致的视线模糊、朦胧。"
+      }
+    ],
+    "memory_hook": "名词 fog 双写 g 加 y，摇身一变就成了形容词“有雾的、雾蒙蒙的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2312,
+    "word": "cigarette",
+    "phonetic": "/ˌsɪɡəˈret/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "夹在手指间、燃起一缕青烟的小纸卷儿香烟。",
+      "imagery": "一个老烟枪熟练地从烟盒里抽出一支细长的烟卷，叼在嘴里点燃，烟头一明一暗，这就是 cigarette。"
+    },
+    "usages": [
+      {
+        "chunk": "smoke a cigarette",
+        "sentence": "He went outside to smoke a cigarette.",
+        "translation": "他走到外面去抽根烟。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "cigarette butt",
+        "sentence": "Please do not throw cigarette butts on the ground.",
+        "translation": "请不要把烟头扔在地上。",
+        "role": "生活搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cigar",
+        "tip": "cigar 是又粗又大的雪茄，而 cigarette 尾巴带 ette（表示小），是指细细的纸烟。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fag",
+        "scenario": "英式口语中对香烟的非正式说法（注意美式中含义不同需谨慎）。"
+      }
+    ],
+    "memory_hook": "cigar（雪茄）后面加个小尾巴 -ette，意思是“小雪茄”，即我们常抽的香烟。",
+    "pos": "n."
+  },
+  {
+    "id": 2313,
+    "word": "alcohol",
+    "phonetic": "/ˈælkəhɒl/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "能让人上头、微醺甚至酒精中毒的液体狠角色。",
+      "imagery": "无论是聚会时干杯的啤酒红酒，还是医务室用来消毒刺鼻的酒精棉球，它们的灵魂成分都是 alcohol。"
+    },
+    "usages": [
+      {
+        "chunk": "drink alcohol",
+        "sentence": "He does not drink alcohol for health reasons.",
+        "translation": "出于健康原因，他不喝酒。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "alcohol content",
+        "sentence": "Check the alcohol content on the wine label before buying.",
+        "translation": "购买前看一下酒标上的酒精含量。",
+        "role": "专业搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "algebra",
+        "tip": "开头都是 al-，但 algebra 是数学代数，千万别把代数当酒喝了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "booze",
+        "scenario": "极其口语化的说法，指酒水、烈酒。"
+      },
+      {
+        "word": "liquor",
+        "scenario": "特指蒸馏烈酒，如白酒、威士忌等。"
+      }
+    ],
+    "memory_hook": "源自阿拉伯语，老外常说这词既能消毒杀菌，又能让人飘飘欲仙。",
+    "pos": "n."
+  },
+  {
+    "id": 2314,
+    "word": "joke",
+    "phonetic": "/dʒəʊk/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "逗大家哈哈一笑的俏皮话或好笑的事。",
+      "imagery": "聚会上某人一本正经地抛出一个包袱，全桌人瞬间哄堂大笑，拍着桌子说“你太逗了”，这就是一个成功的 joke。"
+    },
+    "usages": [
+      {
+        "chunk": "tell a joke",
+        "sentence": "Grandpa loves to tell jokes to his grandchildren.",
+        "translation": "爷爷喜欢给孙子孙女讲笑话。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "just a joke",
+        "sentence": "Don't get angry, I was only joking!",
+        "translation": "别生气，我只是开个玩笑！",
+        "role": "高频口语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yoke",
+        "tip": "把 j 改成 y 成了 yoke（牛轭），虽然发音一样，但一个是开玩笑，一个是套在牛脖子上的木架子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gag",
+        "scenario": "常指演员或喜剧里的滑稽动作、现挂包袱。"
+      },
+      {
+        "word": "prank",
+        "scenario": "指捉弄人的恶作剧，不只是动嘴皮子。"
+      }
+    ],
+    "memory_hook": "发音谐音“捉客”，开玩笑就是为了“捉”弄“客”人开心一下。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2315,
+    "word": "revive",
+    "phonetic": "/rɪˈvaɪv/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "快要熄灭的东西重新燃起生机与活力",
+      "imagery": "想象一株快要渴死、叶子全耷拉下来的绿植，突然被你浇了一大杯透心凉的水，几分钟后它神奇地一片片重新挺立起来、绿意盎然。"
+    },
+    "usages": [
+      {
+        "chunk": "revive the economy",
+        "sentence": "The government is trying to revive the sluggish economy through new policies.",
+        "translation": "政府正试图通过新政策来复苏疲软的经济。",
+        "role": "经济复苏"
+      },
+      {
+        "chunk": "revive a tradition",
+        "sentence": "Local people are working hard to revive this ancient folk tradition.",
+        "translation": "当地人正在努力复苏这一古老的民间传统。",
+        "role": "恢复传统"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "arrive",
+        "tip": "少了一个前缀 re-。arrive 是到达某地，revive 是让生命或状态再次(re)活过来(vive)。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "revive",
+        "scenario": "强调让原本死气沉沉或奄奄一息的事物重新焕发活力。"
+      },
+      {
+        "word": "restore",
+        "scenario": "侧重于把损坏、破旧的东西恢复到原来的好状态。"
+      },
+      {
+        "word": "recover",
+        "scenario": "多用于人从生病、疲劳中恢复健康，或失物找回。"
+      }
+    ],
+    "memory_hook": "re（再次）+ vive（活，源自life）。让生命再次绽放，就是复活、使复苏。",
+    "pos": "v."
+  },
+  {
+    "id": 2316,
+    "word": "revival",
+    "phonetic": "/rɪˈvaɪvəl/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "某种沉睡或过时的东西再度流行起来的大潮",
+      "imagery": "就像几十年前的喇叭裤和复古胶片机突然又在大街小巷火了起来，年轻人人手一件，这就是一种潮流的强势复兴。"
+    },
+    "usages": [
+      {
+        "chunk": "a revival of interest",
+        "sentence": "We are seeing a revival of interest in vinyl records among teenagers.",
+        "translation": "我们看到青少年中对黑胶唱片的兴趣正在复苏。",
+        "role": "兴趣复苏"
+      },
+      {
+        "chunk": "economic revival",
+        "sentence": "Everyone hopes for a swift economic revival after the pandemic.",
+        "translation": "每个人都期盼疫情后经济能迅速复苏。",
+        "role": "经济复兴"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "arrival",
+        "tip": "把 v 换成 rr。arrival 是到达，revival 是复兴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "revival",
+        "scenario": "强调消沉已久的事物、文化或经济重新抬头。"
+      },
+      {
+        "word": "renaissance",
+        "scenario": "更常用于艺术、思想或文化领域的大规模文艺复兴式繁荣。"
+      }
+    ],
+    "memory_hook": "动词 revive 加上名词后缀 -al，直接变成名词“复苏、复兴”。",
+    "pos": "n."
+  },
+  {
+    "id": 2317,
+    "word": "vivid",
+    "phonetic": "/ˈvɪvɪd/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "像高清大片一样历历在目、色彩鲜艳的感觉",
+      "imagery": "闭上眼，脑海里浮现出小时候夏天傍晚那场暴雨：空气里泥土的腥味、闪电瞬间撕裂天空的刺眼白光，清晰得就像昨天刚发生过一样。"
+    },
+    "usages": [
+      {
+        "chunk": "vivid memory",
+        "sentence": "I still have a vivid memory of my first day at school.",
+        "translation": "我对开学第一天依然有着鲜活清晰的记忆。",
+        "role": "清晰记忆"
+      },
+      {
+        "chunk": "vivid colors",
+        "sentence": "The artist used vivid colors to paint the tropical sunset.",
+        "translation": "艺术家用了极其鲜艳的色彩来描绘热带的日落。",
+        "role": "色彩鲜艳"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "valid",
+        "tip": "只差一个字母（d 变 l）。valid 是有效的、合法的，vivid 是生动的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vivid",
+        "scenario": "形容记忆、描述或色彩极其生动、鲜明、有画面感。"
+      },
+      {
+        "word": "graphic",
+        "scenario": "多指描写或画面极其直观、逼真，有时偏向生动或赤裸。"
+      }
+    ],
+    "memory_hook": "vi-vi 重复两次，就像生动的画面在眼前不断闪现，充满生命力。",
+    "pos": "adj."
+  },
+  {
+    "id": 2318,
+    "word": "survive",
+    "phonetic": "/sərˈvaɪv/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "在恶劣困境或灾难中硬扛下来、活到最后",
+      "imagery": "荒岛求风暴过后，周围一片狼藉，只有你一个人从树洞里钻出来，拍拍身上的泥土，虽然狼狈但大口喘气，成功活了下来。"
+    },
+    "usages": [
+      {
+        "chunk": "survive a crash",
+        "sentence": "Miraculously, all the passengers survived the plane crash.",
+        "translation": "奇迹般的是，所有乘客都在空难中幸存了下来。",
+        "role": "幸免于难"
+      },
+      {
+        "chunk": "survive on coffee",
+        "sentence": "During exam week, college students survive on coffee and instant noodles.",
+        "translation": "考试周期间，大学生靠咖啡和方便面苦苦支撑。",
+        "role": "勉强维持"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "servant",
+        "tip": "词根完全不同。servant 是仆人，survive 是活下来。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "survive",
+        "scenario": "强调在危险、灾难或极端困境中保全性命。"
+      },
+      {
+        "word": "outlive",
+        "scenario": "指活得比某人或某事更久。"
+      }
+    ],
+    "memory_hook": "sur（在……上面、超越）+ vive（活）。凌驾于危险之上活着，就是“幸存、活下来”。",
+    "pos": "v."
+  },
+  {
+    "id": 2319,
+    "word": "survival",
+    "phonetic": "/sərˈvaɪvəl/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "为了活下去而进行的生死拼搏与较量",
+      "imagery": "动物世界里，羚羊为了不在狮子口中丧生而疯狂奔跑，这不是为了赢，而纯粹是为了“生存”这两个沉甸甸的字。"
+    },
+    "usages": [
+      {
+        "chunk": "struggle for survival",
+        "sentence": "Many small businesses are in a desperate struggle for survival.",
+        "translation": "许多小企业正在进行绝望的生存挣扎。",
+        "role": "生存挣扎"
+      },
+      {
+        "chunk": "survival skills",
+        "sentence": "Learning wilderness survival skills is essential for campers.",
+        "translation": "学习野外生存技能对露营者至关重要。",
+        "role": "生存技能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "arrival",
+        "tip": "形近但前缀不同。survival 和 survive 同源，指生存状态。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "survival",
+        "scenario": "侧重保全生命或维持存在的状态。"
+      },
+      {
+        "word": "existence",
+        "scenario": "更偏向单纯的客观“存在”，不一定伴随激烈的生存斗争。"
+      }
+    ],
+    "memory_hook": "survive 变名词加上 -al，就是“生存、幸存”。",
+    "pos": "n."
+  },
+  {
+    "id": 2320,
+    "word": "survivor",
+    "phonetic": "/sərˈvaɪvər/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "历经劫难、从废墟或灾难中走出来的幸存者",
+      "imagery": "灾难救援现场，一个浑身是灰但眼神坚定的伤者被抬上救护车，他转头看了一眼灾后废墟，他是这场灾难的亲历幸存者。"
+    },
+    "usages": [
+      {
+        "chunk": "sole survivor",
+        "sentence": "He was the sole survivor of the tragic shipwreck.",
+        "translation": "他是那场海难中唯一的幸存者。",
+        "role": "唯一幸存者"
+      },
+      {
+        "chunk": "cancer survivor",
+        "sentence": "She gives inspirational speeches as a breast cancer survivor.",
+        "translation": "作为一名乳腺癌幸存者，她经常做鼓舞人心的演讲。",
+        "role": "病后幸存者"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "supervisor",
+        "tip": "不要把 survivor 认成主管（supervisor）。supervisor 是盯着你干活的人，survivor 是活下来的人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "survivor",
+        "scenario": "指在事故、灾难或重病中活下来的人。"
+      },
+      {
+        "word": "fighter",
+        "scenario": "偏向形容在逆境中不屈不挠抗争的人。"
+      }
+    ],
+    "memory_hook": "survive（活下来）+ -or（人），字面意思就是“活下来的人，幸存者”。",
+    "pos": "n."
+  },
+  {
+    "id": 2321,
+    "word": "death",
+    "phonetic": "/deθ/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "生命彻底终止、万籁俱寂的终点站",
+      "imagery": "一根燃烧到尽头的蜡烛，火苗最后闪烁了一下，彻底熄灭，只剩一缕青烟和冷掉的烛台，代表着生命的彻底消逝。"
+    },
+    "usages": [
+      {
+        "chunk": "sentence to death",
+        "sentence": "The brutal criminal was sentenced to death.",
+        "translation": "这个残忍的罪犯被判处死刑。",
+        "role": "被判死刑"
+      },
+      {
+        "chunk": "a matter of life and death",
+        "sentence": "For the rescue team, every minute is a matter of life and death.",
+        "translation": "对于救援队来说，每一分钟都是生死攸关的大事。",
+        "role": "生死攸关"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "deaf",
+        "tip": "deaf 是聋的，death 是死亡。别把 th 的发音和 f 搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "death",
+        "scenario": "生命终止的客观事实或概念。"
+      },
+      {
+        "word": "passing",
+        "scenario": "委婉语，通常指人的离世、过世。"
+      }
+    ],
+    "memory_hook": "动词 die 的名词形式，变个模样就成了名词“死、死亡”。",
+    "pos": "n."
+  },
+  {
+    "id": 2322,
+    "word": "breath",
+    "phonetic": "/breθ/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "胸口那一股一呼一吸间的微弱气流",
+      "imagery": "冬天清晨走到户外，你哈出一口气，嘴里立刻冒出一团白色的雾气，这就是你生命体征最直观的流动空气。"
+    },
+    "usages": [
+      {
+        "chunk": "take a deep breath",
+        "sentence": "Take a deep breath and try to calm your nerves before the interview.",
+        "translation": "面试前深吸一口气，尽量平复一下紧张的情绪。",
+        "role": "深吸一口气"
+      },
+      {
+        "chunk": "out of breath",
+        "sentence": "Running up the stairs left her completely out of breath.",
+        "translation": "跑着上楼让她累得喘不过气来。",
+        "role": "喘不过气"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "breathe",
+        "tip": "带 e 的是动词（呼吸），不带 e 的 breath 是名词（气息）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "breath",
+        "scenario": "指吸入或呼出的一口空气、气息。"
+      },
+      {
+        "word": "air",
+        "scenario": "泛指空间的空气，没有呼出吸入的生命动感。"
+      }
+    ],
+    "memory_hook": "名词结尾通常发清辅音 /θ/（不带e），就像叹出的一口气。",
+    "pos": "n."
+  },
+  {
+    "id": 2323,
+    "word": "breathe",
+    "phonetic": "/briːð/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "胸口起伏、进行吸气与呼气的活人动作",
+      "imagery": "做瑜伽时，教练大声提示：“吸气……呼气……”你闭上眼睛，感受新鲜氧气顺着鼻腔进入肺部，再缓缓吐出浊气。"
+    },
+    "usages": [
+      {
+        "chunk": "breathe in and out",
+        "sentence": "Lie on your back, relax, and breathe in and out slowly.",
+        "translation": "仰面躺下，放松，慢慢地一吸一呼。",
+        "role": "呼吸动作"
+      },
+      {
+        "chunk": "hard to breathe",
+        "sentence": "The air pollution was so severe that it was hard to breathe.",
+        "translation": "空气污染太严重了，让人觉得呼吸困难。",
+        "role": "呼吸困难"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "breath",
+        "tip": "尾巴多了一个字母 e。有 e 是动词（呼吸），没 e 是名词（气息）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "breathe",
+        "scenario": "强调肺部进行气体交换的动作。"
+      },
+      {
+        "word": "gasp",
+        "scenario": "指因为惊恐、缺氧而大口喘粗气或倒吸气。"
+      }
+    ],
+    "memory_hook": "breathe 尾巴带了个 e，就像张大嘴巴呼出最后一口气（e 代表 exercise/exhale 的动作）。",
+    "pos": "v."
+  },
+  {
+    "id": 2324,
+    "word": "live",
+    "phonetic": "/lɪv/ 或 /laɪv/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "真真切切地活着，或者正在现场热烈直播",
+      "imagery": "电视机屏幕上跳出一个红色圆点写着“LIVE”，歌手正站在万人体育场的舞台中央声嘶力竭地清唱，全场观众都在为之尖叫。"
+    },
+    "usages": [
+      {
+        "chunk": "live a happy life",
+        "sentence": "She decided to leave the city and live a quiet life in the countryside.",
+        "translation": "她决定离开城市，去乡下过平静的生活。",
+        "role": "过日子"
+      },
+      {
+        "chunk": "live broadcast",
+        "sentence": "Millions of fans tuned in to watch the live concert online.",
+        "translation": "数百万粉丝在线收看了这场演唱会的现场直播。",
+        "role": "现场直播"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "life",
+        "tip": "life 是名词（生命），live 是动词或形容词（居住、现场的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "live",
+        "scenario": "作动词表示生存/居住，作形容词表示现场直播。"
+      },
+      {
+        "word": "reside",
+        "scenario": "书面用语，正式指“居住在某地”。"
+      }
+    ],
+    "memory_hook": "最基础的高频词，作动词读 /lɪv/（生活），作形容词读 /laɪv/（现场的）。",
+    "pos": "v. / adj."
+  },
+  {
+    "id": 2325,
+    "word": "living",
+    "phonetic": "/ˈlɪvɪŋ/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "保持着呼吸和跳动，活生生地存在着",
+      "imagery": "就像你深夜摸着宠物猫，能清晰感受到它肚皮一起一伏的温热心跳，那种此刻正鲜活存在于世间的真实感。"
+    },
+    "usages": [
+      {
+        "chunk": "living conditions",
+        "sentence": "They are fighting for better living conditions in the city.",
+        "translation": "他们正在为争取更好的城市居住条件而战。",
+        "role": "生活/生存状态"
+      },
+      {
+        "chunk": "make a living",
+        "sentence": "It is hard to make a living as a freelance writer.",
+        "translation": "作为一个自由撰稿人，谋生是很艰难的。",
+        "role": "谋生手段"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lively",
+        "tip": "带有 -ly 反而变形容词，意思是“活泼的”，而 living 是“活着的”。"
+      },
+      {
+        "word": "alive",
+        "tip": "通常只作表语（放be动词后面），而 living 可以直接放名词前面当定语。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "living",
+        "scenario": "强调生命状态或生计，比如 living standard（生活水平）。"
+      },
+      {
+        "word": "alive",
+        "scenario": "强调大难不死或依然活着，如 stay alive（活着/挺过去）。"
+      }
+    ],
+    "memory_hook": "live（居住/生活）加 -ing，变成正在过日子的“活生生的”状态，谋生或活着都需要它。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2326,
+    "word": "lively",
+    "phonetic": "/ˈlaɪvli/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "像一团燃烧的篝火，充满欢声笑语和干劲",
+      "imagery": "周末朋友聚会时客厅里此起彼伏的笑声、杯盏交错的热闹气氛，每个人眼里都有光，空气都跟着跳动。"
+    },
+    "usages": [
+      {
+        "chunk": "lively discussion",
+        "sentence": "The meeting ended with a lively discussion about the new project.",
+        "translation": "会议在关于新项目的一场热烈讨论中结束了。",
+        "role": "形容气氛热烈"
+      },
+      {
+        "chunk": "lively music",
+        "sentence": "The bar was playing lively music to get people in a good mood.",
+        "translation": "酒吧正放着欢快的音乐，好让大家有个好心情。",
+        "role": "形容音乐欢快"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "living",
+        "tip": "living 是客观活着，lively 则是主观上“生机勃勃、热闹”。"
+      },
+      {
+        "word": "lovely",
+        "tip": "长得像但意思是“可爱的”，lively 带有动感与活力。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lively",
+        "scenario": "侧重气氛、讨论或性格的欢快热烈。"
+      },
+      {
+        "word": "active",
+        "scenario": "侧重经常参与行动、积极主动，少了一些热闹感。"
+      }
+    ],
+    "memory_hook": "live（活着）加上表示特质的 -ly，就像人活着就要蹦蹦跳跳，自然是“活泼热闹的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2327,
+    "word": "alive",
+    "phonetic": "/əˈlaɪv/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "大难不死或者生机勃勃，顽强地存在着",
+      "imagery": "登山队员在暴风雪后终于钻出雪洞，大口喘着粗气，向营地大喊“我还活着！”的那种劫后余生的震撼。"
+    },
+    "usages": [
+      {
+        "chunk": "stay alive",
+        "sentence": "Animals need water and food to stay alive in the desert.",
+        "translation": "动物在沙漠中需要水和食物才能存活下去。",
+        "role": "维持生存"
+      },
+      {
+        "chunk": "keep the memory alive",
+        "sentence": "We should keep the memory of our ancestors alive.",
+        "translation": "我们应该让祖先的记忆永远流传下去。",
+        "role": "使某事保持活力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "live",
+        "tip": "live 是动词或前置定语，alive 专职做表语放在系动词后面。"
+      },
+      {
+        "word": "life",
+        "tip": "life 是名词“生命”，alive 是以 a- 开头的形容词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "alive",
+        "scenario": "侧重未死、有生命体征，多用于句尾或做表语。"
+      },
+      {
+        "word": "living",
+        "scenario": "既可做表语也可做定语，泛指活着的或生计。"
+      }
+    ],
+    "memory_hook": "前缀 a- 有“在…状态中”的意思，live 是活，合起来就是“处于活着的状态中的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2328,
+    "word": "evil",
+    "phonetic": "/ˈiːvl/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "骨子里烂透的坏，纯粹的邪恶与祸害",
+      "imagery": "童话里巫婆狞笑着在沸腾的黑锅里搅拌剧毒药水，那种让人脊背发凉、纯粹想毁灭一切的黑暗恶意。"
+    },
+    "usages": [
+      {
+        "chunk": "evil intentions",
+        "sentence": "I could see the evil intentions hidden behind his fake smile.",
+        "translation": "我能看出他虚伪微笑背后隐藏的险恶用心。",
+        "role": "形容居心叵测"
+      },
+      {
+        "chunk": "fight against evil",
+        "sentence": "Superheroes always fight against evil to save the world.",
+        "translation": "超级英雄总是与邪恶势力战斗以拯救世界。",
+        "role": "指代邪恶力量"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vile",
+        "tip": "字母大调换，vile 意为“卑鄙的、极讨厌的”，evil 则是宏观的“邪恶”。"
+      },
+      {
+        "word": "veil",
+        "tip": "veil 是“面纱”，别把 e 和 i 的位置弄混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "evil",
+        "scenario": "道德或人性上极度邪恶、反人类的坏。"
+      },
+      {
+        "word": "bad",
+        "scenario": "日常犯错或质量不好的“坏”，程度比 evil 轻得多。"
+      }
+    ],
+    "memory_hook": "把 lve 倒过来联想，就像 live（生活）被彻底颠倒黑暗化了，变成了“邪恶”。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2329,
+    "word": "terror",
+    "phonetic": "/ˈterər/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "双腿发软、大脑空白的极度恐惧与惊骇",
+      "imagery": "深夜独自走在阴暗小巷，突然听到身后传来急促逼近的脚步声，那一瞬间心脏骤停、冷汗直冒的绝望惊恐。"
+    },
+    "usages": [
+      {
+        "chunk": "in terror",
+        "sentence": "The children cried in terror as the thunder shook the house.",
+        "translation": "雷声震动房屋时，孩子们吓得惊恐大哭。",
+        "role": "描述恐惧状态"
+      },
+      {
+        "chunk": "reign of terror",
+        "sentence": "The gang's reign of terror finally ended when the boss was caught.",
+        "translation": "随着头目落网，这个帮派制造的恐怖统治终于结束了。",
+        "role": "恐怖统治"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "error",
+        "tip": "error 是“错误/失误”，前面加上 t 就变成了让人害怕的“恐慌”。"
+      },
+      {
+        "word": "tar",
+        "tip": "tar 是柏油，注意 terror 的双 r 拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "terror",
+        "scenario": "强调极端的、导致无法动弹的恐惧感。"
+      },
+      {
+        "word": "fear",
+        "scenario": "普通的害怕或担心，是人类正常的本能情绪。"
+      }
+    ],
+    "memory_hook": "太（ter）让人痛苦（ror）了，这种恐惧感直击灵魂，让人陷入巨大的 terror。",
+    "pos": "n."
+  },
+  {
+    "id": 2330,
+    "word": "terrorist",
+    "phonetic": "/ˈterərɪst/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "制造血腥与恐慌的恐怖分子",
+      "imagery": "新闻里那些蒙着脸、手持危险武器、妄图通过暴力袭击摧毁社会安全与秩序的极端暴徒。"
+    },
+    "usages": [
+      {
+        "chunk": "terrorist attack",
+        "sentence": "The government took strict measures to prevent any terrorist attack.",
+        "translation": "政府采取了严厉措施以防范任何恐怖袭击。",
+        "role": "恐怖袭击"
+      },
+      {
+        "chunk": "suspected terrorist",
+        "sentence": "Police arrested a suspected terrorist at the airport yesterday.",
+        "translation": "警方昨天在机场逮捕了一名疑似恐怖分子。",
+        "role": "嫌疑恐怖分子"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tourist",
+        "tip": "千万别把 terrorist 看成 tourist（游客），差了十万八千里！"
+      },
+      {
+        "word": "terror",
+        "tip": "terror 是名词恐怖，加 -ist 变成专门干这事的人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "terrorist",
+        "scenario": "特指通过恐怖手段达到政治或暴力目的的恐怖分子。"
+      },
+      {
+        "word": "criminal",
+        "scenario": "泛指一般触犯法律的罪犯（如小偷、杀人犯等）。"
+      }
+    ],
+    "memory_hook": "terror（恐怖）+ -ist（…分子），专门制造 terror 的人自然就是“恐怖分子”。",
+    "pos": "n."
+  },
+  {
+    "id": 2331,
+    "word": "terrorism",
+    "phonetic": "/ˈterərɪzəm/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "用暴力和恐惧来搞破坏的恐怖主义",
+      "imagery": "把“制造恐慌”作为一种手段的意识形态或组织化犯罪，通过连环爆炸和袭击在人群中播撒不安全感。"
+    },
+    "usages": [
+      {
+        "chunk": "fight against terrorism",
+        "sentence": "All nations must unite to fight against international terrorism.",
+        "translation": "所有国家必须团结起来打击国际恐怖主义。",
+        "role": "打击恐怖主义"
+      },
+      {
+        "chunk": "act of terrorism",
+        "sentence": "The bombing was condemned as a cowardly act of terrorism.",
+        "translation": "这起爆炸案被谴责为一种怯懦的恐怖主义行径。",
+        "role": "恐怖主义行径"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tourism",
+        "tip": "tourism 是旅游业，长得极像，切勿把国际反恐说成打击国际旅游业。"
+      },
+      {
+        "word": "terrorist",
+        "tip": "terrorist 是人（恐怖分子），terrorism 是主义/现象（恐怖主义）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "terrorism",
+        "scenario": "专指恐怖主义、恐怖活动这一社会现象。"
+      },
+      {
+        "word": "violence",
+        "scenario": "泛指一切暴力行为，范围更广。"
+      }
+    ],
+    "memory_hook": "terror（恐怖）+ -ism（主义/现象），专门指代“恐怖主义”这种社会毒瘤。",
+    "pos": "n."
+  },
+  {
+    "id": 2332,
+    "word": "horror",
+    "phonetic": "/ˈhɔːrər/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "毛骨悚然、恶心反胃的恐怖与震惊",
+      "imagery": "深夜看恐怖片时突然蹦出来的血腥怪物，或者是看到极其残忍恶劣的新闻时，浑身起鸡皮疙瘩的强烈不适感。"
+    },
+    "usages": [
+      {
+        "chunk": "in horror",
+        "sentence": "She stared in horror as the car crashed into the wall.",
+        "translation": "她惊恐万状地盯着汽车撞向墙壁。",
+        "role": "惊恐地"
+      },
+      {
+        "chunk": "horror movie",
+        "sentence": "I am too scared to watch a horror movie before going to bed.",
+        "translation": "我可不敢在睡觉前看恐怖电影，太吓人了。",
+        "role": "恐怖电影"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "terror",
+        "tip": "terror 偏向被吓得动弹不得的惊慌，horror 偏向让人恶心、毛骨悚然的恐怖。"
+      },
+      {
+        "word": "honor",
+        "tip": "honor 是荣誉，horror 是惊悚，中间字母大有不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "horror",
+        "scenario": "强调感官上的惊悚、厌恶与恐惧，如 horror film。"
+      },
+      {
+        "word": "dread",
+        "scenario": "侧重对未来要发生坏事的深深忧虑和畏惧。"
+      }
+    ],
+    "memory_hook": "发音像“好热噢”，在恐怖片里被僵尸追时吓得满头大汗，感觉“好热噢（horror）”。",
+    "pos": "n."
+  },
+  {
+    "id": 2333,
+    "word": "horrible",
+    "phonetic": "/ˈhɔːrəbl/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "糟糕透顶、让人极其难受的恶劣",
+      "imagery": "咬了一大口汉堡却发现里面有一只虫子，或者闻到难以名状的恶臭时，胃里一阵翻江倒海脱口而出的“太恶心/太糟糕了”。"
+    },
+    "usages": [
+      {
+        "chunk": "horrible weather",
+        "sentence": "We had to cancel the picnic because of the horrible weather.",
+        "translation": "因为这鬼天气糟透了，我们不得不取消野餐。",
+        "role": "天气极差"
+      },
+      {
+        "chunk": "make a horrible mistake",
+        "sentence": "I realized I had made a horrible mistake in the report.",
+        "translation": "我意识到自己在报告里犯了个极其严重的错误。",
+        "role": "严重的错误"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "horrid",
+        "tip": "horrid 也是形容词“可怕的”，但 horrible 更常用在口语表达“糟透了”。"
+      },
+      {
+        "word": "hospital",
+        "tip": "别眼花看成医院，horrible 是令人发指的坏。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "horrible",
+        "scenario": "口语中形容事物糟糕透顶或吓人（如天气、错误、气味）。"
+      },
+      {
+        "word": "terrible",
+        "scenario": "意思高度重合，也可以指非常糟糕或严重。"
+      }
+    ],
+    "memory_hook": "horror（恐怖/恶心）+ -ible（能…的），让人觉得恐怖恶心到不行的，就是“糟糕透顶的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2334,
+    "word": "trap",
+    "phonetic": "/træp/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "暗藏杀机、让人插翅难逃的圈套",
+      "imagery": "猎人在树林里铺满枯叶的隐蔽深坑，或者老鼠闻到奶酪香味踩上去瞬间合拢的铁夹子，一旦进去就彻底动弹不得。"
+    },
+    "usages": [
+      {
+        "chunk": "fall into a trap",
+        "sentence": "The clever detective knew it was a trap, but he went anyway.",
+        "translation": "聪明的侦探明知是个陷阱，但他还是去了。",
+        "role": "掉入陷阱"
+      },
+      {
+        "chunk": "trapped in",
+        "sentence": "Many office workers feel trapped in their boring daily routines.",
+        "translation": "许多白领觉得被困在枯燥的日常琐事中动弹不得。",
+        "role": "被困在…"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trip",
+        "tip": "trip 是“绊倒/旅行”，trap 是“陷阱”，元音 i 和 a 不要搞混。"
+      },
+      {
+        "word": "strap",
+        "tip": "strap 是带子，比 trap 多了一个 s。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "trap",
+        "scenario": "侧重刻意设下的圈套或把人困住的绝境。"
+      },
+      {
+        "word": "snare",
+        "scenario": "多指捕猎用的索套或隐蔽的诱捕陷阱，偏书面。"
+      }
+    ],
+    "memory_hook": "联想“踏破（trap）”铁鞋掉进坑里，一踩上去就被“陷阱”给死死卡住了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2335,
+    "word": "dilemma",
+    "phonetic": "/daɪˈlemə/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "进退维谷的两难境地，怎么选都头疼。",
+      "imagery": "站在十字路口，两条路都通向未知且充满风险，无论选哪边都会失去重要东西，急得直冒汗。"
+    },
+    "usages": [
+      {
+        "chunk": "face a dilemma",
+        "sentence": "She faced the dilemma of choosing between her career and family.",
+        "translation": "她面临着在事业和家庭之间抉择的两难境地。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "ethical dilemma",
+        "sentence": "AI development brings up a huge ethical dilemma.",
+        "translation": "人工智能的发展带来了巨大的伦理困境。",
+        "role": "专业场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lemma",
+        "tip": "少了一个di，lemma指数学上的辅助定理，别混淆了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dilemma",
+        "scenario": "指两个都不想选但必须二选一的困境。"
+      },
+      {
+        "word": "predicament",
+        "scenario": "指一种不好脱身的尴尬或困难处境。"
+      }
+    ],
+    "memory_hook": "di（二）+ lemma（前提），面临两个前提都很难办的‘两难’。",
+    "pos": "n."
+  },
+  {
+    "id": 2336,
+    "word": "trace",
+    "phonetic": "/treɪs/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "顺藤摸瓜的痕迹，或是把线索找出来。",
+      "imagery": "在雪地里顺着脚印寻找动物去向，或者用手指轻轻抚过桌面上残留的一层薄灰。"
+    },
+    "usages": [
+      {
+        "chunk": "leave no trace",
+        "sentence": "The thief vanished, leaving no trace behind.",
+        "translation": "小偷消失得无影无踪，没留下一点痕迹。",
+        "role": "常用短语"
+      },
+      {
+        "chunk": "trace the origin",
+        "sentence": "Scientists can trace the origin of the virus.",
+        "translation": "科学家们可以追踪这种病毒的起源。",
+        "role": "动作搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "track",
+        "tip": "track是实体轨道或足迹，trace更偏向抽象的‘痕迹、追踪’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "trace",
+        "scenario": "强调顺着线索一点点往回找源头。"
+      },
+      {
+        "word": "track",
+        "scenario": "强调实时追踪移动目标的轨迹。"
+      }
+    ],
+    "memory_hook": "联想‘追溯’，像侦探顺着微弱的痕迹（trace）破案。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2337,
+    "word": "race",
+    "phonetic": "/reɪs/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "争分夺秒的竞赛，或者是无法选择的族群血统。",
+      "imagery": "发令枪响后百米冲刺的身影，心跳加速，所有人都在疯狂往前赶；或者是人类大群体。"
+    },
+    "usages": [
+      {
+        "chunk": "race against time",
+        "sentence": "Rescue workers are in a race against time to save survivors.",
+        "translation": "救援人员正在跟时间赛跑以拯救幸存者。",
+        "role": "高频习语"
+      },
+      {
+        "chunk": "human race",
+        "sentence": "We need to protect the future of the human race.",
+        "translation": "我们需要保护人类的未来。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "face",
+        "tip": "首字母f和r的区别，face是脸，race是比赛。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "race",
+        "scenario": "侧重速度快慢、分秒必争的竞技或人种。"
+      },
+      {
+        "word": "competition",
+        "scenario": "泛指更广泛、更长期的商业或体育竞争。"
+      }
+    ],
+    "memory_hook": "‘热死’(race)了还要跑步比赛，太拼了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2338,
+    "word": "racial",
+    "phonetic": "/ˈreɪʃl/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "跟人种、种族紧密相关的标签。",
+      "imagery": "不同肤色的人群交织在一起，涉及文化、历史以及不可避免的社会敏感话题。"
+    },
+    "usages": [
+      {
+        "chunk": "racial discrimination",
+        "sentence": "Society must work hard to end racial discrimination.",
+        "translation": "社会必须努力消除种族歧视。",
+        "role": "社会议题"
+      },
+      {
+        "chunk": "racial tension",
+        "sentence": "The incident caused rising racial tension in the city.",
+        "translation": "这一事件导致该市种族紧张局势加剧。",
+        "role": "新闻常用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "radial",
+        "tip": "radial指放射状的，千万别把c看成d。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "racial",
+        "scenario": "纯粹指由种族（race）划分出来的属性。"
+      },
+      {
+        "word": "ethnic",
+        "scenario": "更多涉及共同文化、习俗的少数族裔或民族。"
+      }
+    ],
+    "memory_hook": "race（种族）变形容词 racial，加上 ial 变成‘种族的’。",
+    "pos": "adj."
+  },
+  {
+    "id": 2339,
+    "word": "hunt",
+    "phonetic": "/hʌnt/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "带着目的到处搜寻、捕猎的动作。",
+      "imagery": "猎人手持弓箭在茂密森林里搜寻猎物的踪迹，眼神锐利，不放过任何风吹草动。"
+    },
+    "usages": [
+      {
+        "chunk": "go on a hunt",
+        "sentence": "I am on a hunt for a new apartment.",
+        "translation": "我正在到处找一间新公寓。",
+        "role": "日常口语"
+      },
+      {
+        "chunk": "treasure hunt",
+        "sentence": "The kids loved the treasure hunt game at the party.",
+        "translation": "孩子们很喜欢派对上的寻宝游戏。",
+        "role": "趣味搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hand",
+        "tip": "hand是手，hunt中间是u和n，指捕猎。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hunt",
+        "scenario": "带着攻击性或强烈渴望去搜寻获取。"
+      },
+      {
+        "word": "search",
+        "scenario": "普通的寻找、搜查，不一定带捕猎性质。"
+      }
+    ],
+    "memory_hook": "韩特(hunt)特工为了任务到处搜寻目标。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2340,
+    "word": "hunter",
+    "phonetic": "/ˈhʌntə(r)/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "专门在暗处寻找猎物的人。",
+      "imagery": "身穿迷彩服、背着枪在雪地里潜行的猎人，或者商场里寻找商机的猎头。"
+    },
+    "usages": [
+      {
+        "chunk": "head hunter",
+        "sentence": "A head hunter called me about a high-paying job.",
+        "translation": "有个猎头打电话找我谈一份高薪工作。",
+        "role": "职场常用"
+      },
+      {
+        "chunk": "experienced hunter",
+        "sentence": "An experienced hunter knows how to read the woods.",
+        "translation": "经验丰富的猎人懂得如何解读树林的信息。",
+        "role": "描述性格"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hundred",
+        "tip": "千万别把hunter当成数字百(hundred)的变体。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hunter",
+        "scenario": "具体指捕猎者或现代职场猎头。"
+      },
+      {
+        "word": "seeker",
+        "scenario": "指更温和的求索者、寻找真理的人。"
+      }
+    ],
+    "memory_hook": "hunt（打猎）+ er（人）= 猎人。",
+    "pos": "n."
+  },
+  {
+    "id": 2341,
+    "word": "seek",
+    "phonetic": "/siːk/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "发自内心地寻求、寻找某样东西。",
+      "imagery": "闭上眼睛向上苍祈求庇佑，或者年轻人背起行囊去远方寻求梦想与真理。"
+    },
+    "usages": [
+      {
+        "chunk": "seek help",
+        "sentence": "If you feel depressed, please seek professional help.",
+        "translation": "如果你感到抑郁，请寻求专业帮助。",
+        "role": "实用建议"
+      },
+      {
+        "chunk": "seek truth",
+        "sentence": "Scientists always seek truth from facts.",
+        "translation": "科学家总是实事求是地探寻真理。",
+        "role": "学术表述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "see",
+        "tip": "see是看见（结果），seek是去寻找（过程）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "seek",
+        "scenario": "书面或正式用语，常用于寻求帮助、庇护或真理。"
+      },
+      {
+        "word": "look for",
+        "scenario": "口语中最日常、最通用的寻找。"
+      }
+    ],
+    "memory_hook": "谐音‘寻客’，到处寻找需要帮助的客官。",
+    "pos": "v."
+  },
+  {
+    "id": 2342,
+    "word": "trail",
+    "phonetic": "/treɪl/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "弯弯曲曲的小路，或是拖在后面的长尾巴。",
+      "imagery": "深山里踩出来的小径，两旁是灌木丛；或者是婚纱长长的裙裾拖曳在地面上。"
+    },
+    "usages": [
+      {
+        "chunk": "hiking trail",
+        "sentence": "We followed a muddy hiking trail into the mountains.",
+        "translation": "我们顺着一条泥泞的远足小径进了山。",
+        "role": "户外场景"
+      },
+      {
+        "chunk": "leave a trail",
+        "sentence": "The wet shoes left a trail of mud on the floor.",
+        "translation": "湿鞋子在地板上留下一串泥印子。",
+        "role": "生活动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trial",
+        "tip": "trial是审判或测试，i和a的位置极易写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "trail",
+        "scenario": "自然形成的乡间小路或长长的痕迹。"
+      },
+      {
+        "word": "path",
+        "scenario": "人工铺设的、通常较短的小路。"
+      }
+    ],
+    "memory_hook": "特雷尔(trail)在森林的小径上散步。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2343,
+    "word": "railway",
+    "phonetic": "/ˈreɪlweɪ/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "钢铁铸就的铁路网，连通远方。",
+      "imagery": "两条长长的铁轨向远方延伸，伴随着轰鸣的汽笛声，绿皮火车哐当哐当地驶过。"
+    },
+    "usages": [
+      {
+        "chunk": "railway station",
+        "sentence": "Meet me at the central railway station tomorrow.",
+        "translation": "明天在中央火车站碰面。",
+        "role": "出行场景"
+      },
+      {
+        "chunk": "by railway",
+        "sentence": "It is cheaper to travel across the country by railway.",
+        "translation": "坐火车横跨全国更便宜一些。",
+        "role": "交通方式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "highway",
+        "tip": "highway是公路，railway是铁路，rail指铁轨。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "railway",
+        "scenario": "英式英语常用词，指铁路线路系统。"
+      },
+      {
+        "word": "railroad",
+        "scenario": "美式英语中最常用的铁路说法。"
+      }
+    ],
+    "memory_hook": "rail（铁轨）+ way（路）= 铁轨之路（铁路）。",
+    "pos": "n."
+  },
+  {
+    "id": 2344,
+    "word": "route",
+    "phonetic": "/ruːt/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "从A点到B点规划好的路线、行程。",
+      "imagery": "打开导航软件，地图上高亮显示的从家到公司的最优通行路线。"
+    },
+    "usages": [
+      {
+        "chunk": "escape route",
+        "sentence": "Always check the emergency escape route in a hotel.",
+        "translation": "住酒店时一定要查看紧急逃生路线。",
+        "role": "安全常识"
+      },
+      {
+        "chunk": "change the route",
+        "sentence": "Traffic is heavy, so let us change the route.",
+        "translation": "交通挺堵的，我们换条路线吧。",
+        "role": "日常出行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "root",
+        "tip": "root是植物的根，route是行车路线，发音也不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "route",
+        "scenario": "强调固定的交通行驶路线或航线。"
+      },
+      {
+        "word": "direction",
+        "scenario": "指方向、方位，不如route具体。"
+      }
+    ],
+    "memory_hook": "路透(route)社记者每天奔波在采访的路线图上。",
+    "pos": "n."
+  },
+  {
+    "id": 2345,
+    "word": "track",
+    "phonetic": "/træk/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "顺着留下的痕迹去追踪，寻找去向",
+      "imagery": "泥地里留下一串深深的车辙印，猎人顺着这行脚印一步步往前找，锁定动物的藏身之处。"
+    },
+    "usages": [
+      {
+        "chunk": "keep track of",
+        "sentence": "It is hard to keep track of all the new tech updates.",
+        "translation": "要随时掌握所有最新的科技更新挺难的。",
+        "role": "了解动向"
+      },
+      {
+        "chunk": "track down",
+        "sentence": "The police managed to track down the stolen car.",
+        "translation": "警察设法找到了那辆被盗的汽车。",
+        "role": "搜寻查明"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "truck",
+        "tip": "字母 a 变成 u。track 是轨道/痕迹，truck 是大卡车。"
+      },
+      {
+        "word": "crack",
+        "tip": "首字母从 tr 换成 cr。track 是轨迹，crack 是裂缝。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "follow",
+        "scenario": "泛指跟着某人走，而 track 强调死死咬住痕迹进行追踪。"
+      },
+      {
+        "word": "trace",
+        "scenario": "强调顺藤摸瓜寻找源头，和 track 在查案时意思很接近。"
+      }
+    ],
+    "memory_hook": "联想开着拖拉机（tractor）在泥地上压出长长的 track（轨道、痕迹）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2346,
+    "word": "lane",
+    "phonetic": "/leɪn/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "一条窄窄的规定通道，各走各的",
+      "imagery": "高速公路上被白色虚线隔开的各个车道，或者是乡间两边长满野草的小胡同。"
+    },
+    "usages": [
+      {
+        "chunk": "change lanes",
+        "sentence": "Always check your mirrors before you change lanes.",
+        "translation": "变道之前一定要看后视镜。",
+        "role": "交通驾驶"
+      },
+      {
+        "chunk": "memory lane",
+        "sentence": "Looking at old photos always takes me down memory lane.",
+        "translation": "看老照片总是让我陷入回忆。",
+        "role": "情感回忆"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "line",
+        "tip": "中间是 an 还是 ine 的区别。lane 是特定的小路或车道，line 是普通的直线或排。"
+      },
+      {
+        "word": "lame",
+        "tip": "n 变成了 m。lane 是道路，lame 是瘸的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "path",
+        "scenario": "指公园或山间的小路，不一定有车道那样规范。"
+      },
+      {
+        "word": "alley",
+        "scenario": "多指城市里高楼之间又深又窄的胡同或小巷。"
+      }
+    ],
+    "memory_hook": "把 l 换成 pl 就是 plane（飞机），飞机在跑道（runway/lane）上起飞。",
+    "pos": "n."
+  },
+  {
+    "id": 2347,
+    "word": "normal",
+    "phonetic": "/ˈnɔːrml/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "不偏不倚，合乎大家期望的平常状态",
+      "imagery": "尺子上的标准刻度，不多也不少，一切都在意料之中，没有惊喜也没有惊吓。"
+    },
+    "usages": [
+      {
+        "chunk": "return to normal",
+        "sentence": "Life is slowly starting to return to normal.",
+        "translation": "生活正在慢慢开始恢复正常。",
+        "role": "状态恢复"
+      },
+      {
+        "chunk": "it is completely normal",
+        "sentence": "It is completely normal to feel nervous before a big test.",
+        "translation": "在大考前感到紧张是完全正常的。",
+        "role": "安慰心理"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "formal",
+        "tip": "首字母 f 代替 n。formal 是正规的、正式的，normal 是正常的。"
+      },
+      {
+        "word": "formula",
+        "tip": "多了一个 ula 后缀。formula 是公式，normal 是正常的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "usual",
+        "scenario": "侧重于平常习惯那样，而 normal 强调符合标准或常理。"
+      },
+      {
+        "word": "ordinary",
+        "scenario": "强调平平无奇、平庸，没有特殊之处。"
+      }
+    ],
+    "memory_hook": "词根 norm（规范、标准）+ al，合乎规范标准的那就是 normal（正常的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2348,
+    "word": "normally",
+    "phonetic": "/ˈnɔːrməli/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "在绝大多数平常情况下，一般会这样",
+      "imagery": "打工人周一到周五按部就班上下班，如果没有突发状况，这就是生活的常态。"
+    },
+    "usages": [
+      {
+        "chunk": "normally speaking",
+        "sentence": "Normally speaking, this project takes about two weeks.",
+        "translation": "一般来说，这个项目大约需要两周时间。",
+        "role": "一般而言"
+      },
+      {
+        "chunk": "act normally",
+        "sentence": "Just act normally so nobody suspects anything.",
+        "translation": "表现得自然正常一点，这样就不会有人起疑心了。",
+        "role": "行为表现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "formalely",
+        "tip": "注意没有这个词，正式地是 formally，不要把 normal 的副词写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "usually",
+        "scenario": "最日常的副词，意思基本等同于 normally，指通常情况。"
+      },
+      {
+        "word": "generally",
+        "scenario": "偏向大体上、整体来看，范围稍微宏观一些。"
+      }
+    ],
+    "memory_hook": "在 normal 后面直接加副词后缀 -ly，变成 normally（正常地、通常）。",
+    "pos": "adv."
+  },
+  {
+    "id": 2349,
+    "word": "abnormal",
+    "phonetic": "/æbˈnɔːrml/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "偏离了正常轨道，有点反常或诡异",
+      "imagery": "晴空万里突然打雷下暴雪，或者体检报告上出现一个刺眼的红色箭头，这就是不正常。"
+    },
+    "usages": [
+      {
+        "chunk": "abnormal behavior",
+        "sentence": "The dog showed abnormal behavior before the earthquake.",
+        "translation": "地震前这只狗表现出了反常的行为。",
+        "role": "异常表现"
+      },
+      {
+        "chunk": "abnormal levels",
+        "sentence": "The blood test showed abnormal levels of sugar.",
+        "translation": "血液检测显示糖分水平异常。",
+        "role": "检测结果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "aboard",
+        "tip": "ab- 前缀开头的词很多，aboard 是上船/飞机，abnormal 是不正常的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unusual",
+        "scenario": "指不寻常，语气相对温和，而 abnormal 有时带有一点病态或危险的意味。"
+      },
+      {
+        "word": "weird",
+        "scenario": "指古怪、让人摸不着头脑，偏口语化。"
+      }
+    ],
+    "memory_hook": "前缀 ab- 表示“离开、相反”，离开 normal（正常）就是 abnormal（异常的、变态的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2350,
+    "word": "abandon",
+    "phonetic": "/əˈbændən/",
+    "unit": 47,
+    "core_vibe": {
+      "summary": "狠心扔下不管了，彻底甩手走人",
+      "imagery": "一个人在荒岛求生时，眼看船要沉了，只好忍痛把心爱的老旧皮箱直接扔进海里不管了。"
+    },
+    "usages": [
+      {
+        "chunk": "abandon ship",
+        "sentence": "The captain gave the order to abandon ship.",
+        "translation": "船长下达了弃船的命令。",
+        "role": "生死关头"
+      },
+      {
+        "chunk": "abandon a plan",
+        "sentence": "We had to abandon the plan due to bad weather.",
+        "translation": "由于天气不好，我们不得不放弃这个计划。",
+        "role": "被迫放弃"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "addon",
+        "tip": "addon 是附加组件，abandon 是抛弃，完全风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "give up",
+        "scenario": "最口语的放弃，而 abandon 往往带有抛弃、不再负责任的沉重感。"
+      },
+      {
+        "word": "desert",
+        "scenario": "强调背弃本应承担的责任（如抛弃家庭或战友）。"
+      }
+    ],
+    "memory_hook": "谐音“啊！绑定！”本来绑定的东西不要了，直接 abandon（抛弃、放弃）。",
+    "pos": "v. / n."
+  }
+]

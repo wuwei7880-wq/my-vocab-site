@@ -182,5 +182,2041 @@
     ],
     "memory_hook": "读音像‘死拼不退’？不对，是 sp（分开）+ lit（点亮），像木柴被劈开两半。",
     "pos": "v. / n."
+  },
+  {
+    "id": 2255,
+    "word": "slip",
+    "phonetic": "/slɪp/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "脚底一滑失去平衡，或者悄无声息地溜走。",
+      "imagery": "想象你在刚擦过水的瓷砖地上走路，突然脚底打滑往前冲了一下；或者像手里抓着一条活鱼，一不小心从指缝里溜掉了。"
+    },
+    "usages": [
+      {
+        "chunk": "slip on ice",
+        "sentence": "Be careful not to slip on the icy pavement this morning.",
+        "translation": "今天早上小心别在结冰的人行道上滑倒了。",
+        "role": "物理滑倒"
+      },
+      {
+        "chunk": "slip one's mind",
+        "sentence": "I meant to call him back, but it completely slipped my mind.",
+        "translation": "我本打算给他回电话的，但完全给忘得精光了。",
+        "role": "记忆溜走"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sleep",
+        "tip": "中间是双e表示睡觉，单i是slip表示滑倒，千万别把睡觉写成滑倒。"
+      },
+      {
+        "word": "slap",
+        "tip": "a代表巴掌，i代表滑倒，一个是扇耳光一个是脚底抹油。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "slide",
+        "scenario": "强调在表面平稳地滑动，比如滑滑梯。"
+      },
+      {
+        "word": "creep",
+        "scenario": "强调悄悄地、鬼祟地移动，通常速度很慢。"
+      }
+    ],
+    "memory_hook": "小偷（s）在嘴唇（lip）边滑了一下，结果把秘密给说漏嘴了，轻松记住slip。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2256,
+    "word": "slippery",
+    "phonetic": "/ˈslɪpəri/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "滑得站不住脚，或者指人圆滑得像泥鳅一样抓不住。",
+      "imagery": "光脚踩在长满青苔的石头上，或者试图去抓一条刚捞上来的活泥鳅，怎么都捏不住，心里直发慌。"
+    },
+    "usages": [
+      {
+        "chunk": "slippery road",
+        "sentence": "Drive slowly because the rain has made the roads very slippery.",
+        "translation": "开慢点，因为下雨让道路变得非常滑。",
+        "role": "路面湿滑"
+      },
+      {
+        "chunk": "slippery person",
+        "sentence": "He is a slippery character who never gives a straight answer.",
+        "translation": "他是个圆滑的家伙，从来不给正面痛快的回答。",
+        "role": "为人狡猾"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sleepy",
+        "tip": "带e的是想睡觉的，带i的是滑溜溜的，差一个字母意思天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "slick",
+        "scenario": "常用来形容表面过于光滑，或者指人油腔滑调。"
+      },
+      {
+        "word": "tricky",
+        "scenario": "形容情况棘手、像泥鳅一样难以搞定。"
+      }
+    ],
+    "memory_hook": "slip（滑）加上ery就变成形容词“滑溜溜的”，路面滑或者人狡猾都可以用它。",
+    "pos": "adj."
+  },
+  {
+    "id": 2257,
+    "word": "incline",
+    "phonetic": "/ɪnˈklaɪn/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "身体往前倾，或者心里倾向于某种想法和选择。",
+      "imagery": "就像你听到一个八卦时，身体会不由自主地把耳朵凑过去前倾；或者你在天平的一侧默默加上了砝码，心开始偏向这一边。"
+    },
+    "usages": [
+      {
+        "chunk": "incline to do",
+        "sentence": "I incline to think that we should wait for more data.",
+        "translation": "我倾向于认为我们应该等待更多的数据。",
+        "role": "倾向观点"
+      },
+      {
+        "chunk": "steep incline",
+        "sentence": "The car struggled to climb the steep incline of the hill.",
+        "translation": "汽车费力地爬上了那座陡峭的斜坡。",
+        "role": "地理斜坡"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "include",
+        "tip": "clude是包含，cline是倾斜，别把包含和倾斜的词根搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tend",
+        "scenario": "最常用的“倾向于”，后接to do结构。"
+      },
+      {
+        "word": "slope",
+        "scenario": "纯物理层面的斜坡，不用于心理倾向。"
+      }
+    ],
+    "memory_hook": "in（往内）+ cline（弯曲），身子往里一弯，就是“倾向于”或者“斜坡”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2258,
+    "word": "inclined",
+    "phonetic": "/ɪnˈklaɪnd/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "心里直犯嘀咕，对某事挺感兴趣或者很有可能去做。",
+      "imagery": "就像一棵树在长期单侧大风的作用下，整棵树干已经明显向河面倾斜过去了，随时准备倒下去。"
+    },
+    "usages": [
+      {
+        "chunk": "be inclined to",
+        "sentence": "Parents are usually inclined to spoil their only child.",
+        "translation": "父母通常倾向于溺爱他们的独生子女。",
+        "role": "惯常倾向"
+      },
+      {
+        "chunk": "not inclined to",
+        "sentence": "I am not inclined to argue about this trivial matter.",
+        "translation": "我可没心思为这种琐事争论不休。",
+        "role": "不愿做某事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "declined",
+        "tip": "de是往下走（拒绝/下降），in是往里倾（倾向），方向完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disposed",
+        "scenario": "更正式的书面用语，表示有某种意向或倾向。"
+      },
+      {
+        "word": "likely",
+        "scenario": "指发生的可能性很高，侧重点略有不同。"
+      }
+    ],
+    "memory_hook": "incline加了d变成形容词，表示“有…倾向的”，多用于“be inclined to do”黄金结构。",
+    "pos": "adj."
+  },
+  {
+    "id": 2259,
+    "word": "decline",
+    "phonetic": "/dɪˈklaɪn/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "一路走下坡路，或者冷酷无情地把邀请直接拒绝掉。",
+      "imagery": "就像你骑自行车上山没劲了，车子开始不由自主地倒退往下滑；或者别人递来一杯酒，你把手往下坚决一挥：不喝，谢了。"
+    },
+    "usages": [
+      {
+        "chunk": "decline an invitation",
+        "sentence": "She had to politely decline the invitation due to a prior engagement.",
+        "translation": "由于已有安排，她不得不礼貌地拒绝了邀请。",
+        "role": "礼貌拒绝"
+      },
+      {
+        "chunk": "decline in sales",
+        "sentence": "The company reported a sharp decline in profits this quarter.",
+        "translation": "公司报告称本季度利润出现暴跌。",
+        "role": "数值下降"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "define",
+        "tip": "fn和cl长相有点像，但define是下定义，decline是下降或拒绝。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "refuse",
+        "scenario": "语气较强硬的拒绝，直接不给面子。"
+      },
+      {
+        "word": "decrease",
+        "scenario": "单纯指数量或程度的减少、下降。"
+      }
+    ],
+    "memory_hook": "de（向下）+ cline（倾斜），一路向下倾斜，既代表数值暴跌，也代表把手势往下摆表示拒绝。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2260,
+    "word": "slope",
+    "phonetic": "/sləʊp/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "不上不下的斜坡，山势或路面往一边歪。",
+      "imagery": "站在滑雪场的最高点往下看，那条白雪皑皑、倾斜向下的雪道，就是标准的 slope。"
+    },
+    "usages": [
+      {
+        "chunk": "ski slope",
+        "sentence": "Beginners should practice on a gentle slope before trying the main trail.",
+        "translation": "初学者在挑战主雪道前，应该先在平缓的斜坡上练习。",
+        "role": "滑雪斜坡"
+      },
+      {
+        "chunk": "gentle slope",
+        "sentence": "The roof has a gentle slope to help rain water run off easily.",
+        "translation": "屋顶有一个缓坡，好让雨水能顺利流走。",
+        "role": "缓坡设计"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sleep",
+        "tip": "千万别把slope（斜坡）和sleep（睡觉）看混，滑雪可不能在斜坡上睡大觉。"
+      },
+      {
+        "word": "soap",
+        "tip": "oa发ou音是肥皂，o-e发ou音但中间多了个l，是斜坡。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hillside",
+        "scenario": "专指山腰或山坡的地带。"
+      },
+      {
+        "word": "ramp",
+        "scenario": "人工建造的斜坡通道，如无障碍通道。"
+      }
+    ],
+    "memory_hook": "s + lope（慢跑），在斜坡（slope）上慢跑，一不小心容易摔跟头。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2261,
+    "word": "steep",
+    "phonetic": "/stiːp/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "陡得像垂直悬崖一样，爬起来让人双腿发软。",
+      "imagery": "抬头一看，眼前的山路几乎快跟地面垂直了，爬两步就得大喘气，价格或者指数暴涨时也常用它形容“直线飙升”。"
+    },
+    "usages": [
+      {
+        "chunk": "steep hill",
+        "sentence": "It took us an hour of hard hiking to reach the top of the steep hill.",
+        "translation": "我们艰难徒步了一个小时才到达那座陡峭山峰的顶端。",
+        "role": "山势陡峭"
+      },
+      {
+        "chunk": "steep increase",
+        "sentence": "There has been a steep increase in housing prices recently.",
+        "translation": "最近房价出现了暴涨式的飙升。",
+        "role": "价格暴涨"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sleep",
+        "tip": "t和l的区别，steep是陡峭的，sleep是睡觉。"
+      },
+      {
+        "word": "step",
+        "tip": "少了一个e，step是台阶，steep是陡峭的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sheer",
+        "scenario": "形容悬崖峭壁垂直得没有任何缓冲。"
+      },
+      {
+        "word": "abrupt",
+        "scenario": "多形容变化又快又猛烈，如价格陡升。"
+      }
+    ],
+    "memory_hook": "st（石头）+ eep（谐音“益平”），石头太陡峭了，一点都不平（eep）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2262,
+    "word": "attract",
+    "phonetic": "/əˈtrækt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "像磁铁一样把眼球和注意力死死吸过去。",
+      "imagery": "夜市里一个摊位正炸着滋滋冒油的鸡排，那浓郁的香味化作一只无形的手，把路过行人的鼻子和脚步全给拽了过去。"
+    },
+    "usages": [
+      {
+        "chunk": "attract attention",
+        "sentence": "She wore a bright red dress to attract attention at the party.",
+        "translation": "她在派对上穿了一条鲜红的裙子来吸引眼球。",
+        "role": "吸引注意"
+      },
+      {
+        "chunk": "attract investment",
+        "sentence": "The city is launching new policies to attract foreign investment.",
+        "translation": "该市正推出新政策以吸引外资。",
+        "role": "吸引投资"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attack",
+        "tip": "ttack是拿着武器攻击，tract是吸引，千万别把“吸引人”听成“遭到袭击”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "draw",
+        "scenario": "最日常的词，像画画一样把人吸引或拉拢过来。"
+      },
+      {
+        "word": "appeal",
+        "scenario": "强调通过某种魅力或特色来打动人心。"
+      }
+    ],
+    "memory_hook": "at（去）+ tract（拉），走过去拼命拉住别人的目光，这就是“吸引”。",
+    "pos": "v."
+  },
+  {
+    "id": 2263,
+    "word": "attractive",
+    "phonetic": "/əˈtræktɪv/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "让人看了心动、挪不开眼的有致命吸引力的。",
+      "imagery": "橱窗里摆着那个限量款的包包，颜值高到让你路过时忍不住回头行注目礼，心里直痒痒想要拥有它。"
+    },
+    "usages": [
+      {
+        "chunk": "attractive offer",
+        "sentence": "The company made an attractive offer that he couldn't refuse.",
+        "translation": "公司开出了一个让他无法拒绝的诱人薪酬条件。",
+        "role": "条件诱人"
+      },
+      {
+        "chunk": "highly attractive",
+        "sentence": "Her warm smile and confidence make her highly attractive.",
+        "translation": "她温暖的笑容和自信让她极具个人魅力。",
+        "role": "外表/人格迷人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "active",
+        "tip": "active是活跃的，attractive是迷人的，长得很像但意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "appealing",
+        "scenario": "强调某种事物或提议让人觉得很有吸引力、很讨喜。"
+      },
+      {
+        "word": "charm",
+        "scenario": "通常作名词，其形容词charming也可以替换迷人的意思。"
+      }
+    ],
+    "memory_hook": "attract（吸引）加上形容词后缀ive，专用来夸人或事物“很有迷人吸引力的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2264,
+    "word": "attraction",
+    "phonetic": "/əˈtrækʃn/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "让人蜂拥而至的网红打卡点，或者无形的磁场吸引力。",
+      "imagery": "迪士尼乐园里那个高高耸立的城堡，周围围满了拿着自拍杆、满脸兴奋的游客，它就是全场最大的吸睛磁石。"
+    },
+    "usages": [
+      {
+        "chunk": "tourist attraction",
+        "sentence": "The Eiffel Tower is the most famous tourist attraction in Paris.",
+        "translation": "埃菲尔铁塔是巴黎最著名的旅游胜地。",
+        "role": "旅游景点"
+      },
+      {
+        "chunk": "mutual attraction",
+        "sentence": "There was an instant mutual attraction between them.",
+        "translation": "他们俩之间有一种一见钟情的相互吸引力。",
+        "role": "相互吸引"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "abstraction",
+        "tip": "ab是抽象，attract是吸引，首字母不同，抽象和吸引差得十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "magnet",
+        "scenario": "比喻能像磁铁一样把人吸引过来的事物。"
+      },
+      {
+        "word": "allure",
+        "scenario": "侧重指神秘、高级的诱惑力或吸引力。"
+      }
+    ],
+    "memory_hook": "attract（吸引）变名词后缀tion，既可以指“吸引”这个动作，也可以指让人想去的“旅游景点”。",
+    "pos": "n."
+  },
+  {
+    "id": 2265,
+    "word": "distract",
+    "phonetic": "/dɪˈstrækt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "心思被外面的妖艳贱货勾走，注意力跑偏。",
+      "imagery": "就像你正聚精会神写作业，突然窗外飘来一阵烤红薯的香气，你的魂儿一下子就被勾出去了，注意力被生生拽跑。"
+    },
+    "usages": [
+      {
+        "chunk": "distract sb from",
+        "sentence": "Nothing could distract her from her studies.",
+        "translation": "没有什么能分散她学习的注意力。",
+        "role": "防干扰"
+      },
+      {
+        "chunk": "distract attention",
+        "sentence": "The noise outside tried to distract attention.",
+        "translation": "外面的噪音试图转移人们的注意力。",
+        "role": "转移视线"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "detract",
+        "tip": "de-是向下，减损价值；dis-是向四面八方拉开，分散注意力。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "distract",
+        "scenario": "最日常的被动分心，如噪音或杂事打扰。"
+      },
+      {
+        "word": "divert",
+        "scenario": "主动或物理上的改变方向，如转移视线或疏导交通。"
+      }
+    ],
+    "memory_hook": "dis（向四面八方）+ tract（拉）。注意力被向四周疯狂乱拉，彻底分心了。",
+    "pos": "v."
+  },
+  {
+    "id": 2266,
+    "word": "fascinate",
+    "phonetic": "/ˈfæsɪneɪt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "被迷得神魂颠倒，像被下了降头一样移不开眼。",
+      "imagery": "就像一只小虫子被强光手电筒死死吸住，完全动弹不得，满眼都是着迷和惊叹。"
+    },
+    "usages": [
+      {
+        "chunk": "be fascinated by",
+        "sentence": "I was totally fascinated by her stories.",
+        "translation": "我完全被她的故事迷住了。",
+        "role": "着迷"
+      },
+      {
+        "chunk": "fascinate the audience",
+        "sentence": "The magic trick will fascinate the audience.",
+        "translation": "这个魔术会深深迷住观众。",
+        "role": "吸引眼球"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "facilitate",
+        "tip": "facil是容易，表示促进；fascinate有sc，像猫科动物闪光的眼睛，表示迷住。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fascinate",
+        "scenario": "强调像磁铁般强大的吸引力，让人着迷。"
+      },
+      {
+        "word": "captivate",
+        "scenario": "像被俘虏一样，强调魅力把心彻底俘获。"
+      }
+    ],
+    "memory_hook": "发丝（fasci）像蛇妖的美发一样能定住人，看一眼就被彻底迷住了。",
+    "pos": "v."
+  },
+  {
+    "id": 2267,
+    "word": "obsess",
+    "phonetic": "/əbˈses/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "脑子里天天单曲循环某件事，魔怔了。",
+      "imagery": "就像半夜失眠时，脑子里疯狂播放自己刚才说错的一句话，翻来覆去怎么也挥之不去，整个人被死死缠住。"
+    },
+    "usages": [
+      {
+        "chunk": "obsess about",
+        "sentence": "Don't obsess about your mistakes.",
+        "translation": "别总纠结于你的错误不放。",
+        "role": "钻牛角尖"
+      },
+      {
+        "chunk": "be obsessed with",
+        "sentence": "He is obsessed with video games.",
+        "translation": "他沉迷于电子游戏无法自拔。",
+        "role": "疯狂痴迷"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assess",
+        "tip": "as-是去评估；ob-是死死对着，脑子卡壳在上面，表示痴迷。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "obsess",
+        "scenario": "带有心理负担的、挥之不去的执念和魔怔。"
+      },
+      {
+        "word": "fixate",
+        "scenario": "像焊枪一样死死固定在某一点上的偏执。"
+      }
+    ],
+    "memory_hook": "ob（对着）+ sess（坐）。像一尊雕像死死坐在你的大脑皮层里，挥之不去。",
+    "pos": "v."
+  },
+  {
+    "id": 2268,
+    "word": "obsession",
+    "phonetic": "/əbˈseʃn/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "挥之不去的执念，让人走火入魔的爱好。",
+      "imagery": "就像对某个人或者某种集邮癖好达到疯狂的程度，甚至影响了正常生活，心里眼里只有它。"
+    },
+    "usages": [
+      {
+        "chunk": "become an obsession",
+        "sentence": "Winning has become an obsession for him.",
+        "translation": "对赢的渴望已经成了他的一种执念。",
+        "role": "心头执念"
+      },
+      {
+        "chunk": "lifelong obsession",
+        "sentence": "Art was her lifelong obsession.",
+        "translation": "艺术是她一生的挚爱与痴迷。",
+        "role": "一生热爱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "procession",
+        "tip": "pro向前 + cession行走，指游行队伍；obsession是名词形式的痴迷。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "obsession",
+        "scenario": "偏向病态或强迫性的狂热追求。"
+      },
+      {
+        "word": "passion",
+        "scenario": "正能量的、充满热血的爱好。"
+      }
+    ],
+    "memory_hook": "动词 obsess 把尾巴改写为 sion 就成了名词，指那种甩不掉的魔怔执念。",
+    "pos": "n."
+  },
+  {
+    "id": 2269,
+    "word": "absorb",
+    "phonetic": "/əbˈsɔːrb/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "海绵吸水一样，把知识、液体或打击全盘接收。",
+      "imagery": "干海绵掉进水里，咕咚咕咚把水全部吃进肚子里，连一滴都不剩，完美消化吸收。"
+    },
+    "usages": [
+      {
+        "chunk": "absorb information",
+        "sentence": "It is hard to absorb so much information at once.",
+        "translation": "一下子吸收这么多信息太难了。",
+        "role": "吸收知识"
+      },
+      {
+        "chunk": "absorb the cost",
+        "sentence": "The company will absorb the extra cost.",
+        "translation": "公司将自行承担这笔额外费用。",
+        "role": "默默承受"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "adsorb",
+        "tip": "d是附着在表面（吸附）；b是吸到肚子里（吸收）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "absorb",
+        "scenario": "全面吸收，像海绵或大脑消化内容。"
+      },
+      {
+        "word": "soak up",
+        "scenario": "口语感更强，像晒太阳或狂看书般尽情享受。"
+      }
+    ],
+    "memory_hook": "ab（加强）+ sorb（吸汤喝）。像喝汤一样把营养统统吸进肚子里。",
+    "pos": "v."
+  },
+  {
+    "id": 2270,
+    "word": "straw",
+    "phonetic": "/strɔː/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "吸管，或者压死骆驼的那根稻草。",
+      "imagery": "夏天喝奶茶时手里那根细细的塑料管，或者农场里成堆的干草，极其轻飘飘却用途多样。"
+    },
+    "usages": [
+      {
+        "chunk": "drinking straw",
+        "sentence": "Can I have a plastic straw for my juice?",
+        "translation": "我的果汁能给我一根吸管吗？",
+        "role": "吸管工具"
+      },
+      {
+        "chunk": "the last straw",
+        "sentence": "His rude remark was the last straw.",
+        "translation": "他粗鲁的话成了压垮我的最后一根稻草。",
+        "role": "崩溃边缘"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "strawberry",
+        "tip": "straw是稻草，berry是浆果，连起来是草莓（跟稻草没直接关系哦）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "straw",
+        "scenario": "特指饮用吸管或干稻草。"
+      },
+      {
+        "word": "hay",
+        "scenario": "专指用来喂牲口的高质量干草。"
+      }
+    ],
+    "memory_hook": "用 straw（吸管）喝 drink，瞬间脑补肥宅快乐水。",
+    "pos": "n."
+  },
+  {
+    "id": 2271,
+    "word": "occupy",
+    "phonetic": "/ˈɑːkjupaɪ/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "强占地盘，把时间、空间或坑位全占满。",
+      "imagery": "就像假期高速服务区里唯一的空车位，你一脚油门把车停进去，这个坑位就被你稳稳霸占了。"
+    },
+    "usages": [
+      {
+        "chunk": "occupy time",
+        "sentence": "Reading can occupy your free time.",
+        "translation": "阅读可以填满你的闲暇时间。",
+        "role": "打发时间"
+      },
+      {
+        "chunk": "occupy a position",
+        "sentence": "She occupies a leading role in the company.",
+        "translation": "她在公司里占据着领导地位。",
+        "role": "占据地位"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "occupant",
+        "tip": "结尾变ant指占用者（如房屋住户、车内乘客）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "occupy",
+        "scenario": "物理或时间上的占据、霸占。"
+      },
+      {
+        "word": "take up",
+        "scenario": "日常占用（空间或时间），更生活化。"
+      }
+    ],
+    "memory_hook": "oc（对着）+ cupy（抓）。像爪子一样抓牢一个地盘，把位子占住。",
+    "pos": "v."
+  },
+  {
+    "id": 2272,
+    "word": "occupation",
+    "phonetic": "/ˌɑːkjuˈpeɪʃn/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "你的正职工作，或者把你时间占满的消遣。",
+      "imagery": "一份能稳稳占据你周一到周五黄金时间的职业，不仅能养家糊口，还撑起了你的社会身份。"
+    },
+    "usages": [
+      {
+        "chunk": "state one's occupation",
+        "sentence": "Please state your name and occupation.",
+        "translation": "请报出你的姓名和职业。",
+        "role": "表格必填"
+      },
+      {
+        "chunk": "chosen occupation",
+        "sentence": "He loves his chosen occupation.",
+        "translation": "他热爱自己选择的这份职业。",
+        "role": "热爱工作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cooperation",
+        "tip": "co-是合作，occupation是占用/职业，千万别看眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "occupation",
+        "scenario": "偏正式的书面用语，常用于表格登记职业。"
+      },
+      {
+        "word": "profession",
+        "scenario": "需要专业资质的高级白领职业（如医生、律师）。"
+      }
+    ],
+    "memory_hook": "occupy（占据）的名词版，每天被它占走八小时的，就是你的职业。",
+    "pos": "n."
+  },
+  {
+    "id": 2273,
+    "word": "abstract",
+    "phonetic": "/ˈæbstrækt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "云里雾里的抽象概念，看不见摸不着。",
+      "imagery": "就像现代艺术馆里一幅只有乱七八糟线条和颜料的画，导游说它代表了宇宙洪荒，你却满脸问号。"
+    },
+    "usages": [
+      {
+        "chunk": "abstract concept",
+        "sentence": "Justice is an abstract concept.",
+        "translation": "正义是一个抽象的概念。",
+        "role": "抽象概念"
+      },
+      {
+        "chunk": "abstract art",
+        "sentence": "I don't really understand abstract art.",
+        "translation": "我其实太懂抽象艺术。",
+        "role": "抽象艺术"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attract",
+        "tip": "ab是抽离（抽象），at是吸过来（吸引），中间差了一个字母t和r的位置变动。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "abstract",
+        "scenario": "纯理论的、脱离具体实物的抽象形态。"
+      },
+      {
+        "word": "theoretical",
+        "scenario": "偏向学术或逻辑推导的理论层面。"
+      }
+    ],
+    "memory_hook": "ab（从...离开）+ tract（拉）。把具体事物的外表全抽走，只剩架子，变得抽象了。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2274,
+    "word": "contract",
+    "phonetic": "/ˈkɑːntrækt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "白纸黑字的合同，或者遇冷缩水的体积。",
+      "imagery": "两边签字画押、具有法律效力的合同，或者毛衣洗完后缩水变小的那种向内紧缩感。"
+    },
+    "usages": [
+      {
+        "chunk": "sign a contract",
+        "sentence": "They decided to sign a contract.",
+        "translation": "他们决定签一份合同。",
+        "role": "签约办事的"
+      },
+      {
+        "chunk": "contract a disease",
+        "sentence": "He managed to contract a rare virus.",
+        "translation": "他不幸感染了一种罕见的病毒。",
+        "role": "感染疾病"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contact",
+        "tip": "con-tact是互相接触；con-tract是往里拉缩，指合同或收缩。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contract",
+        "scenario": "正式的合同文书，或体积肌肉的收缩。"
+      },
+      {
+        "word": "agreement",
+        "scenario": "口头或非正式的协议、共识。"
+      }
+    ],
+    "memory_hook": "con（共同）+ tract（拉）。两伙人把条款往各自手里拉拢，最后定下合同；也可指往回缩。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2275,
+    "word": "drag",
+    "phonetic": "/dræɡ/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "像个重物一样在地上沉重地拖拽，动作慢吞吞且费劲",
+      "imagery": "想象你在泥地里拖着一口装满砖头的大皮箱，每走一步都要用尽全身力气，箱子底部在地面上划出一道深深的痕迹，走得极其费劲且让人厌烦。"
+    },
+    "usages": [
+      {
+        "chunk": "drag and drop",
+        "sentence": "You can easily drag and drop files into the folder.",
+        "translation": "你可以轻松地把文件拖放到文件夹里。",
+        "role": "电脑操作"
+      },
+      {
+        "chunk": "drag your feet",
+        "sentence": "Stop dragging your feet and get the work done.",
+        "translation": "别磨磨蹭蹭的了，赶紧把活干完。",
+        "role": "消极怠工"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "drug",
+        "tip": "字母u变a。drug是药物或毒品，drag是拖拽。"
+      },
+      {
+        "word": "draw",
+        "tip": "结尾是w不是g。draw是画画，drag是拖。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pull",
+        "scenario": "普通地拉，不一定费力，而 drag 强调沉重地在地上拖。"
+      },
+      {
+        "word": "trail",
+        "scenario": "指长而柔软的东西在后面拖着，比如婚纱拖尾。"
+      }
+    ],
+    "memory_hook": "联想“拽个”，干活磨磨“拽个”（drag）半天不走，像在地上拖大石头。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2276,
+    "word": "subtract",
+    "phonetic": "/səbˈtrækt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "从整体里面往下抽走一部分，数学上的减法",
+      "imagery": "想象桌子上有十个苹果，你伸手拿走三个藏到身后。这个“往下抽、拿走”的动作就是 subtract，也就是做减法把数量变少。"
+    },
+    "usages": [
+      {
+        "chunk": "subtract from",
+        "sentence": "If you subtract tax from the total, you get the net income.",
+        "translation": "如果你从总额中扣除税款，就能得到净收入。",
+        "role": "计算扣除"
+      },
+      {
+        "chunk": "subtract a number",
+        "sentence": "Children learn how to add and subtract in primary school.",
+        "translation": "孩子们在小学学习如何做加减法。",
+        "role": "数学基础"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contract",
+        "tip": "前缀不同。sub-是向下/减，con-是共同/合同，千万别混淆。"
+      },
+      {
+        "word": "attract",
+        "tip": "前缀at-表示吸引，subtract的sub-表示抽走扣除。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deduct",
+        "scenario": "多用于金钱、分数或税收的扣除。"
+      },
+      {
+        "word": "minus",
+        "scenario": "偏口语和数学公式运算中的减。"
+      }
+    ],
+    "memory_hook": "sub（在下面）+ tract（拉）。在下面往外拉走，不就是减掉、扣除吗！",
+    "pos": "v."
+  },
+  {
+    "id": 2277,
+    "word": "inferior",
+    "phonetic": "/ɪnˈfɪəriər/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "位置或品质在人家的底下，低人一等或质量太差",
+      "imagery": "想象你去买地摊货，拿到的皮夹子做工粗糙、线头乱飞，摸起来明显比商场的正品次得多。这种“矮人一截、质量很次”的感觉就是 inferior。"
+    },
+    "usages": [
+      {
+        "chunk": "feel inferior",
+        "sentence": "He never lets anyone make him feel inferior.",
+        "translation": "他从不让任何人让他觉得自己低人一等。",
+        "role": "心理状态"
+      },
+      {
+        "chunk": "inferior quality",
+        "sentence": "The product failed because of its inferior materials.",
+        "translation": "这个产品因为材料劣质而坏了。",
+        "role": "品质低劣"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interior",
+        "tip": "中间是t不是f。interior是内部，inferior是劣质的/下级的。"
+      },
+      {
+        "word": "superior",
+        "tip": "这是一对反义词。super-是高级，inferior的in-在这里表向下。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "poorer",
+        "scenario": "指质量更差、更劣质。"
+      },
+      {
+        "word": "subordinate",
+        "scenario": "多用于职位或等级上下级中的下属。"
+      }
+    ],
+    "memory_hook": "inferior 谐音“硬飞赖欧”，死赖在下面不走，当然是低人一等、质量次。",
+    "pos": "adj."
+  },
+  {
+    "id": 2278,
+    "word": "super",
+    "phonetic": "/ˈsuːpər/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "超越普通水平的超级棒，好得没话说",
+      "imagery": "想象超人胸前大大的‘S’标志，代表着无敌、飞檐走壁。在日常生活中，凡是遇到让人拍手叫绝、好到极致的事物，都可以用 super 来夸。"
+    },
+    "usages": [
+      {
+        "chunk": "super excited",
+        "sentence": "I am super excited about the upcoming trip.",
+        "translation": "我对即将到来的旅行超级兴奋。",
+        "role": "极度兴奋"
+      },
+      {
+        "chunk": "do a super job",
+        "sentence": "You did a super job on this presentation.",
+        "translation": "你这次演示做得太棒了。",
+        "role": "夸奖肯定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "supper",
+        "tip": "多了一个p。supper是晚餐，super是超级。"
+      },
+      {
+        "word": "superior",
+        "tip": "super是词根，superior是它的延伸形容词（更优秀的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "awesome",
+        "scenario": "口语中表示极好、太棒了。"
+      },
+      {
+        "word": "extremely",
+        "scenario": "作为副词时，和 extremely 意思相近，表示极其。"
+      }
+    ],
+    "memory_hook": "这就是最耳熟能详的“超级（super）”大英雄，闭眼都能记住。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 2279,
+    "word": "supermarket",
+    "phonetic": "/ˈsuːpərmɑːrkɪt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "超级大卖场，吃的穿的一应俱全的现代大超市",
+      "imagery": "周末推着巨大购物车，在灯光明亮的货架间穿梭，左边是蔬菜水果，右边是零食饮料，应有尽有的大型购物场所。"
+    },
+    "usages": [
+      {
+        "chunk": "go to the supermarket",
+        "sentence": "I need to pop out to the supermarket to buy some milk.",
+        "translation": "我得去一趟超市买点牛奶。",
+        "role": "日常出行"
+      },
+      {
+        "chunk": "supermarket sweep",
+        "sentence": "Shopping at the local supermarket is quite convenient.",
+        "translation": "在当地的超级市场买东西挺方便的。",
+        "role": "日常购物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hypermarket",
+        "tip": "把 super 换成 hyper，指体量比 supermarket 更巨大的仓储式大卖场。"
+      },
+      {
+        "word": "market",
+        "tip": "market 是普通露天集市，supermarket 是超级大超市。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grocery store",
+        "scenario": "美式英语中常指规模较小的杂货铺或食品店。"
+      },
+      {
+        "word": "store",
+        "scenario": "泛指各种店铺。"
+      }
+    ],
+    "memory_hook": "super（超级）+ market（集市），合起来就是超级大集市——超市。",
+    "pos": "n."
+  },
+  {
+    "id": 2280,
+    "word": "superior",
+    "phonetic": "/suːˈpɪəriər/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "高高在上或者各方面都优秀得多，妥妥的行业顶配",
+      "imagery": "站在山顶俯视云海，或者看着自己精雕细琢的作品碾压竞争对手。那种“各方面都比别人强一大截、高人一等”的优越感就是 superior。"
+    },
+    "usages": [
+      {
+        "chunk": "superior to",
+        "sentence": "This new model is far superior to the previous one.",
+        "translation": "这个新型号比上一代优秀得多。",
+        "role": "性能优越"
+      },
+      {
+        "chunk": "report to your superior",
+        "sentence": "If you have issues, talk to your direct superior.",
+        "translation": "如果你有问题，去找你的直属上级谈谈。",
+        "role": "职场上司"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "inferior",
+        "tip": "死对头词。superior 是优于，inferior 是劣于。"
+      },
+      {
+        "word": "exterior",
+        "tip": "别把尾缀搞错，exterior 是外部。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "better",
+        "scenario": "普通的更好，而 superior 带有明显的压倒性优秀。"
+      },
+      {
+        "word": "boss",
+        "scenario": "作为名词时，比 boss 听起来更正式，指上司、长官。"
+      }
+    ],
+    "memory_hook": "super（超级）+ ior（形容词后缀），超级棒的人或物，自然是更优秀的、上级。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2281,
+    "word": "supreme",
+    "phonetic": "/suːˈpriːm/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "站在世界之巅的最高级别，至高无上无可匹敌",
+      "imagery": "想象那块标志性的红底白字潮牌 Supreme，或者一个国家至高无上的最高法院。没有任何东西能超越它，它就是王座上的第一名。"
+    },
+    "usages": [
+      {
+        "chunk": "supreme court",
+        "sentence": "The case was finally taken to the Supreme Court.",
+        "translation": "这个案件最终被送到了最高法院。",
+        "role": "法律机构"
+      },
+      {
+        "chunk": "supreme confidence",
+        "sentence": "She walked onto the stage with supreme confidence.",
+        "translation": "她带着无与伦比的自信走上了舞台。",
+        "role": "极致状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "summary",
+        "tip": "长相有点像但意思完全不同，summary 是总结，supreme 是至高无上的。"
+      },
+      {
+        "word": "extreme",
+        "tip": "extreme 是极端的，supreme 是至高的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ultimate",
+        "scenario": "指最终极的、最彻底的。"
+      },
+      {
+        "word": "highest",
+        "scenario": "最直接的最高级表达。"
+      }
+    ],
+    "memory_hook": "潮牌 Supreme 创始人起这个名字，就是为了表达“至高无上、独一无二”的地位。",
+    "pos": "adj."
+  },
+  {
+    "id": 2282,
+    "word": "supervise",
+    "phonetic": "/ˈsuːpərvaɪz/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "站在高处向下盯着别人干活，负起监督管理的责任",
+      "imagery": "包工头背着手站在工地二楼的脚手架上，眼睛死死盯着下面干活的工人，防止偷懒出岔子。这种“居高临下地看管、监督”就是 supervise。"
+    },
+    "usages": [
+      {
+        "chunk": "supervise the work",
+        "sentence": "An experienced manager was sent to supervise the project.",
+        "translation": "派了一位经验丰富的经理来监督这个项目。",
+        "role": "工作管理"
+      },
+      {
+        "chunk": "closely supervise",
+        "sentence": "Interns need to be closely supervised during training.",
+        "translation": "实习生在培训期间需要被严密监督。",
+        "role": "严格把关"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "survive",
+        "tip": "字母完全不同，survive 是幸存，supervise 是监督。"
+      },
+      {
+        "word": "surprise",
+        "tip": "不要把 supervise 拼成带有 surprise 的样子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "oversee",
+        "scenario": "常用于职场，指从上往下统筹监管整个过程。"
+      },
+      {
+        "word": "monitor",
+        "scenario": "更偏向默默地监视、监测数据或情况。"
+      }
+    ],
+    "memory_hook": "super（在上面）+ vise（看，来自vision）。站在上面看着，不就是监督、管理吗！",
+    "pos": "v."
+  },
+  {
+    "id": 2283,
+    "word": "supervision",
+    "phonetic": "/ˌsuːpərˈvɪʒn/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "上面有人盯着、管着的状态，监督与管理的名词形式",
+      "imagery": "考场里前后各站着一个监考老师，全场鸦雀无声。你在这种目光注视下答题，这种无处不在的“监管和庇护”就是 supervision。"
+    },
+    "usages": [
+      {
+        "chunk": "under the supervision of",
+        "sentence": "The experiment must be done under the supervision of a professor.",
+        "translation": "这项实验必须在教授的监督下进行。",
+        "role": "导师指导"
+      },
+      {
+        "chunk": "parental supervision",
+        "sentence": "Some movies require parental supervision for kids.",
+        "translation": "有些电影需要家长陪同观看（监护）。",
+        "role": "家长度量"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "supervise",
+        "tip": "supervision 是它的名词形式，结尾是 -sion 而不是动词的 -se。"
+      },
+      {
+        "word": "television",
+        "tip": "都有 vision 的词根，但前缀不同，television 是电视。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "oversight",
+        "scenario": "偏管理和监管层面的监督。"
+      },
+      {
+        "word": "management",
+        "scenario": "更广泛的管理和运营。"
+      }
+    ],
+    "memory_hook": "把 supervise 的动词尾巴变成 -sion，就成了大名鼎鼎的名词“监督、管理”。",
+    "pos": "n."
+  },
+  {
+    "id": 2284,
+    "word": "monitor",
+    "phonetic": "/ˈmɑːnɪtər/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "像个电子眼一样在后台时刻盯着、监测着风吹草动",
+      "imagery": "机房大屏幕前闪烁着密密麻麻的数据曲线，网管坐在椅子上时刻盯着服务器的运行状态。这种“全天候盯紧、随时捕捉异常”的动作就是 monitor。"
+    },
+    "usages": [
+      {
+        "chunk": "monitor progress",
+        "sentence": "We need to closely monitor the progress of the task.",
+        "translation": "我们需要密切监测这项任务的进展情况。",
+        "role": "动态跟进"
+      },
+      {
+        "chunk": "heart monitor",
+        "sentence": "The patient was hooked up to a heart monitor.",
+        "translation": "病人身上连接着心电监护仪。",
+        "role": "医疗设备"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mentor",
+        "tip": "字母n和t的位置微调。mentor是人生导师，monitor是监视器/班长。"
+      },
+      {
+        "word": "motor",
+        "tip": "motor是发动机，monitor是显示器/监测。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "track",
+        "scenario": "指追踪其轨迹或变化过程。"
+      },
+      {
+        "word": "observe",
+        "scenario": "更偏向用眼睛去观察，而 monitor 常带有科技、数据监测的意味。"
+      }
+    ],
+    "memory_hook": "电脑显示器（monitor）放在桌上，不就是用来时刻“监视、监测”屏幕画面的吗！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2285,
+    "word": "visit",
+    "phonetic": "/ˈvɪzɪt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "去看望某人或某个地方，带有一种亲自到场的亲近感。",
+      "imagery": "想象你手里拿着水果，兴冲冲地敲响朋友家的门，门一开你笑着走进去。这就是visit的画面，强调人与人、人与地点的真实相见。"
+    },
+    "usages": [
+      {
+        "chunk": "visit a friend",
+        "sentence": "I plan to visit a friend in the countryside this weekend.",
+        "translation": "我计划这个周末去乡下看望一位朋友。",
+        "role": "拜访亲友"
+      },
+      {
+        "chunk": "visit a website",
+        "sentence": "You can visit our official website for more information.",
+        "translation": "你可以访问我们的官方网站获取更多信息。",
+        "role": "浏览网站"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "visor",
+        "tip": "少了个it，多了一个or。visor指遮阳板或面罩，别和动词visit搞混了。"
+      },
+      {
+        "word": "vista",
+        "tip": "结尾是-ta而不是-it。vista意思是远景、壮丽的景色，多用于风景。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "visit",
+        "scenario": "最常用的日常用语，口语和书面都很自然，指一般的拜访或参观。"
+      },
+      {
+        "word": "call on",
+        "scenario": "偏正式或老派的说法，常指短时间拜访某人的家或办公室。"
+      },
+      {
+        "word": "drop in",
+        "scenario": "非常口语化，指顺便串门、不打招呼地突然拜访。"
+      }
+    ],
+    "memory_hook": "谐音“微丝记”——想去微丝（网店）看一看，这就是visit（拜访、参观）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2286,
+    "word": "visitor",
+    "phonetic": "/ˈvɪzɪtər/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "来到这里做客、参观或游玩的人，也就是访客或游客。",
+      "imagery": "景区检票口排着长长的队伍，大家拿着门票好奇地向里张望。这些从外地赶来、手里拿地图的人，全都是visitor。"
+    },
+    "usages": [
+      {
+        "chunk": "foreign visitor",
+        "sentence": "The museum welcomes thousands of foreign visitors every year.",
+        "translation": "这家博物馆每年欢迎数以千计的外国游客。",
+        "role": "外地游客"
+      },
+      {
+        "chunk": "unexpected visitor",
+        "sentence": "We had an unexpected visitor at the door last night.",
+        "translation": "昨晚我们家门来了一位意想不到的访客。",
+        "role": "不速之客"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "visor",
+        "tip": "拼写很像但少了很多字母，visor是头盔面罩，而visitor是带-or后缀的人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "visitor",
+        "scenario": "最通用的词，涵盖游客、参观者、访客等所有临时到来的人。"
+      },
+      {
+        "word": "tourist",
+        "scenario": "特指为了观光、度假而到处游玩的游客，带有明显的旅游度假色彩。"
+      },
+      {
+        "word": "guest",
+        "scenario": "指受到邀请、被当成贵宾或客人对待的人，更强调主人和客人的关系。"
+      }
+    ],
+    "memory_hook": "visit（参观、拜访）加上表示人的后缀 -or，合起来就是“来参观的人”，即游客或访客。",
+    "pos": "n."
+  },
+  {
+    "id": 2287,
+    "word": "superficial",
+    "phonetic": "/ˌsuːpərˈfɪʃl/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "只停留在表面，没有深入了解，显得很肤浅。",
+      "imagery": "想象水面上漂着的一层薄薄的油膜，风一吹就散了，根本没有沉到水底。形容人看问题只看表面，或者伤口只擦破了皮。"
+    },
+    "usages": [
+      {
+        "chunk": "superficial knowledge",
+        "sentence": "He only has superficial knowledge of the subject.",
+        "translation": "他对这个学科只有一知半解的肤浅了解。",
+        "role": "肤浅的知识"
+      },
+      {
+        "chunk": "superficial wound",
+        "sentence": "Fortunately, the cut on his arm was only superficial.",
+        "translation": "幸好他手臂上的伤口只是表皮轻伤。",
+        "role": "表皮轻伤"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "superficiality",
+        "tip": "这是它的名词形式，结尾变成了-ity，指“肤浅、表面化”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "superficial",
+        "scenario": "强调只看表面、不求甚解，既可指人肤浅，也可指伤口表浅。"
+      },
+      {
+        "word": "shallow",
+        "scenario": "既可以指水很浅（实指），也可以指人思想空洞、头脑简单（虚指）。"
+      },
+      {
+        "word": "skin-deep",
+        "scenario": "形象地表示“仅到皮肤深”，通常形容美貌或伤口只是暂时的、表面的。"
+      }
+    ],
+    "memory_hook": "super（超级）+fici（面孔）+al，整天在超级表面晃悠，自然是“肤浅的、表面的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2288,
+    "word": "visible",
+    "phonetic": "/ˈvɪzəbl/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "肉眼看得见的，清清楚楚摆在明面上的。",
+      "imagery": "雨后初晴，远处的雪山突然穿破云层，在阳光下白得发光，所有人抬眼都能看得清清楚楚。这就是visible的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "visible to the naked eye",
+        "sentence": "Some tiny particles are not visible to the naked eye.",
+        "translation": "有些微小的颗粒是肉眼看不见的。",
+        "role": "肉眼可见"
+      },
+      {
+        "chunk": "visible progress",
+        "sentence": "She has made visible progress in her English pronunciation.",
+        "translation": "她在英语发音上取得了看得见的进步。",
+        "role": "明显的进步"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "visual",
+        "tip": "容易和visible混淆，visual是形容词“视觉的”，而visible是“看得见的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "visible",
+        "scenario": "强调客观上能被眼睛看到，或者迹象非常明显。"
+      },
+      {
+        "word": "apparent",
+        "scenario": "指显而易见的、一眼就能看穿的（不一定非得是物理上的看见）。"
+      },
+      {
+        "word": "obvious",
+        "scenario": "指显而易见的，傻子都能看出来的道理或事实。"
+      }
+    ],
+    "memory_hook": "vis（看）+ ible（能……的），能被看见的，就是visible（可见的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2289,
+    "word": "invisible",
+    "phonetic": "/ɪnˈvɪzəbl/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "藏得严严实实，肉眼根本看不到的隐形状态。",
+      "imagery": "哈利波特披上了隐形斗篷，站在人群中央，别人从他身边走过却毫无察觉。这种凭空“消失”在视野里的感觉就是invisible。"
+    },
+    "usages": [
+      {
+        "chunk": "invisible ink",
+        "sentence": "He wrote a secret message using invisible ink.",
+        "translation": "他用隐形墨水写下了一条秘密信息。",
+        "role": "隐形墨水"
+      },
+      {
+        "chunk": "invisible to the eye",
+        "sentence": "Bacteria are mostly invisible to the human eye.",
+        "translation": "细菌大多是人眼看不见的。",
+        "role": "肉眼不可见"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "invincible",
+        "tip": "中间只差一个字母（s变成c），invincible是“不可战胜的、无敌的”，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "invisible",
+        "scenario": "最标准的“看不见的、隐形的”物理或抽象状态。"
+      },
+      {
+        "word": "unseen",
+        "scenario": "侧重于“未被看见的、隐蔽的”，不一定完全看不到，只是此时此刻没被发现。"
+      },
+      {
+        "word": "imperceptible",
+        "scenario": "极其微小或缓慢，以至于感官几乎察觉不到的。"
+      }
+    ],
+    "memory_hook": "in（不）+ visible（可见的），合起来就是“看不见的、隐形的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2290,
+    "word": "vision",
+    "phonetic": "/ˈvɪʒn/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "既指肉眼的视力，也指脑海里的宏大愿景或远见。",
+      "imagery": "你站在山顶眺望远方，不仅眼睛把风景尽收眼底，脑子里也突然迸发出对未来的无限畅想。这就是vision的双重画面。"
+    },
+    "usages": [
+      {
+        "chunk": "blurred vision",
+        "sentence": "Too much screen time can cause blurred vision.",
+        "translation": "看屏幕时间太长会导致视力模糊。",
+        "role": "视力模糊"
+      },
+      {
+        "chunk": "a man of vision",
+        "sentence": "The founder of the company was a man of great vision.",
+        "translation": "这家公司的创始人是一位极具远见卓识的人。",
+        "role": "有远见的人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "version",
+        "tip": "发音有点像，但version是“版本、说法”，vision是“视力、愿景”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vision",
+        "scenario": "多义词，可指视力，也可指宏大的战略眼光和未来构想。"
+      },
+      {
+        "word": "sight",
+        "scenario": "更偏向日常的“视力”或“看到的景象”。"
+      },
+      {
+        "word": "foresight",
+        "scenario": "特指对未来的先见之明和未雨绸缪的能力。"
+      }
+    ],
+    "memory_hook": "vis（看）+ ion（名词后缀），用眼睛看叫视力，用心看叫愿景、远见。",
+    "pos": "n."
+  },
+  {
+    "id": 2291,
+    "word": "video",
+    "phonetic": "/ˈvɪdiəʊ/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "把动态的画面和声音记录或播放出来的视频。",
+      "imagery": "手机屏幕上正在自动播放一段搞笑短视频，画面在动，声音在响，手指还能上下滑动切换。这就是大家天天刷的video。"
+    },
+    "usages": [
+      {
+        "chunk": "upload a video",
+        "sentence": "She likes to edit and upload videos to social media.",
+        "translation": "她喜欢剪辑视频并上传到社交媒体上。",
+        "role": "上传视频"
+      },
+      {
+        "chunk": "video call",
+        "sentence": "Let us have a video call tonight to catch up.",
+        "translation": "我们今晚视频通话聊聊天吧。",
+        "role": "视频通话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "audio",
+        "tip": "audio是“音频、声音”，video是“视频、画面”，两者是一对好兄弟。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "video",
+        "scenario": "泛指所有的动态影像文件，短视频、Vlog都可以叫video。"
+      },
+      {
+        "word": "footage",
+        "scenario": "多指新闻、电影里拍摄的未经剪辑的原始影视素材片段。"
+      },
+      {
+        "word": "clip",
+        "scenario": "指从长视频或电影里截取出来的一小段视频片段。"
+      }
+    ],
+    "memory_hook": "拉丁语词根vis（看）的变体，意为“我看见（动态影像）”，现代人秒懂的“视频”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2292,
+    "word": "devise",
+    "phonetic": "/dɪˈvaɪz/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "开动脑筋，想出一个新点子、新方案或新工具。",
+      "imagery": "诸葛亮摇着羽毛扇，在屋里踱步，突然眼睛一亮，想出了一条锦囊妙计。这种在脑子里琢磨并策划出来的动作就是devise。"
+    },
+    "usages": [
+      {
+        "chunk": "devise a plan",
+        "sentence": "The team needs to devise a new marketing plan by Friday.",
+        "translation": "团队需要在周五前设计出一个新的营销方案。",
+        "role": "设计方案"
+      },
+      {
+        "chunk": "devise a method",
+        "sentence": "Scientists devised a way to recycle plastic more efficiently.",
+        "translation": "科学家们发明了一种更高效回收塑料的方法。",
+        "role": "发明方法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "device",
+        "tip": "结尾是-ce的是名词（设备、装置），结尾是-se的是动词（设计、想出）。注意区分！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "devise",
+        "scenario": "强调通过周密思考、策划，发明或设计出具体的方案、系统。"
+      },
+      {
+        "word": "invent",
+        "scenario": "强调创造出以前世界上没有的科技产品或实物发明。"
+      },
+      {
+        "word": "create",
+        "scenario": "范围最大，指凭创造力创作出任何艺术、思想或实体成果。"
+      }
+    ],
+    "memory_hook": "动词devise尾音是z（声带振动），名词device尾音是s（清辅音），“动想(se)静设(ce)”记清它们。",
+    "pos": "v."
+  },
+  {
+    "id": 2293,
+    "word": "revise",
+    "phonetic": "/rɪˈvaɪz/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "重新看一遍并加以修改、订正，或者为了考试温习功课。",
+      "imagery": "你写完了一篇论文，重新从头到尾读了一遍，拿着红笔把写错的词划掉、把不够完美的句子重新改顺。这就是revise的场景。"
+    },
+    "usages": [
+      {
+        "chunk": "revise a plan",
+        "sentence": "We had to revise our travel plan due to the bad weather.",
+        "translation": "由于天气不好，我们不得不修改了旅行计划。",
+        "role": "修改计划"
+      },
+      {
+        "chunk": "revise for exams",
+        "sentence": "Students are busy revising for their final exams.",
+        "translation": "学生们正忙着复习准备期末考试。",
+        "role": "复习考试"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "review",
+        "tip": "review侧重于回顾、检查、写书评；而revise侧重于为了更好而做出“修改”或“系统温习”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "revise",
+        "scenario": "尤指对文章、计划进行修改润色，英式英语中也常指复习考试。"
+      },
+      {
+        "word": "amend",
+        "scenario": "多用于正式法律、条文、规章制度的修改和修正。"
+      },
+      {
+        "word": "modify",
+        "scenario": "指对物品、结构或计划做出局部的改动和调整。"
+      }
+    ],
+    "memory_hook": "re（重新）+ vis（看），重新再看一遍，不是为了挑刺就是为了“修改”或“复习”。",
+    "pos": "v."
+  },
+  {
+    "id": 2294,
+    "word": "revision",
+    "phonetic": "/rɪˈvɪʒn/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "对草稿、计划、法律等的重新修改，或考试前的复习温书。",
+      "imagery": "桌上堆满了划满红道道的复习资料和修改了好几遍的合同草案，四周散落着咖啡杯。这就是经历过revision之后的战场。"
+    },
+    "usages": [
+      {
+        "chunk": "make revisions",
+        "sentence": "The editor suggested a few revisions to my article.",
+        "translation": "编辑对我的文章提出了一些修改建议。",
+        "role": "进行修改"
+      },
+      {
+        "chunk": "revision notes",
+        "sentence": "She spent the whole weekend writing revision notes.",
+        "translation": "她整个周末都在整理复习笔记。",
+        "role": "复习笔记"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "television",
+        "tip": "虽然都带vision这个词根，但television是电视机，revision是修改/复习。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "revision",
+        "scenario": "revise的名词形式，指修改动作或考试复习过程。"
+      },
+      {
+        "word": "modification",
+        "scenario": "强调对原貌进行的局部改造、调整或变动。"
+      },
+      {
+        "word": "amendment",
+        "scenario": "专指对官方文件、法律条文的修正案或修改条目。"
+      }
+    ],
+    "memory_hook": "revise去e加ion变成名词revision，意思是“修改”或“复习”。",
+    "pos": "n."
+  },
+  {
+    "id": 2295,
+    "word": "review",
+    "phonetic": "/rɪˈvjuː/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "重新回头看一眼，查漏补缺或做出评价。",
+      "imagery": "就像看完电影后，坐在咖啡馆里重新复盘刚才的剧情，或者就像老师拿着红笔再次翻看你的作业本。"
+    },
+    "usages": [
+      {
+        "chunk": "review the document",
+        "sentence": "Please review the document before our meeting tomorrow.",
+        "translation": "请在明天开会前过一遍这份文件。",
+        "role": "职场常用搭配"
+      },
+      {
+        "chunk": "a product review",
+        "sentence": "I always read customer reviews before buying online.",
+        "translation": "我网购前总会看买家评价。",
+        "role": "日常消费搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "preview",
+        "tip": "pre 是提前，preview 是预告片或预览；re 是重新，review 是复习或回顾。"
+      },
+      {
+        "word": "renew",
+        "tip": "re-new 是让旧东西重新变新，比如续签合同或续办会员。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "check",
+        "scenario": "泛指检查，语气更日常随意。"
+      },
+      {
+        "word": "examine",
+        "scenario": "侧重非常仔细、像医生或专家般的严格检查。"
+      }
+    ],
+    "memory_hook": "re（重新）+ view（看），重新再看一遍，就是在复习、回顾和检查。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2296,
+    "word": "view",
+    "phonetic": "/vjuː/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "眼睛看到的风景，或者脑子里看待事物的视角。",
+      "imagery": "站在高层酒店的落地窗前，俯瞰繁华的城市夜景，视野无比开阔；或者戴上一副有色眼镜去看待世界。"
+    },
+    "usages": [
+      {
+        "chunk": "have a great view",
+        "sentence": "Our hotel room had a great view of the ocean.",
+        "translation": "我们的酒店房间能看到极佳的海景。",
+        "role": "旅游描述"
+      },
+      {
+        "chunk": "in my view",
+        "sentence": "In my view, this is the best solution.",
+        "translation": "依我看，这是最好的解决方案。",
+        "role": "表达个人观点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "few",
+        "tip": "仅仅把 v 换成 f，意思就从风景变成了“几乎没有”。"
+      },
+      {
+        "word": "vein",
+        "tip": "拼写很像但多了个n，指的是身体里的静脉血管。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "opinion",
+        "scenario": "侧重对某事的具体看法或主张。"
+      },
+      {
+        "word": "scenery",
+        "scenario": "纯粹指大自然的自然风光。"
+      }
+    ],
+    "memory_hook": "v像一个张开的望远镜筒，透过它你看到了远方的风景和内心的视线。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2297,
+    "word": "surround",
+    "phonetic": "/səˈraʊnd/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "从四面八方围起来，像众星捧月般包围着。",
+      "imagery": "一群小粉丝激动地把大明星围在正中间，水泄不通，让你无处可逃。"
+    },
+    "usages": [
+      {
+        "chunk": "surround by nature",
+        "sentence": "I want to live in a house surrounded by trees.",
+        "translation": "我想住在被树木环绕的房子里。",
+        "role": "环境描述"
+      },
+      {
+        "chunk": "be surrounded",
+        "sentence": "The police surrounded the suspect's house.",
+        "translation": "警察包围了嫌疑人的房子。",
+        "role": "动作场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sound",
+        "tip": "少了一个r，意思是声音，千万别把包围听成了发声。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "encircle",
+        "scenario": "画一个圈把它围住，多用于军事或地理包围。"
+      },
+      {
+        "word": "encompass",
+        "scenario": "范围上的包围和包含，偏抽象或宏大。"
+      }
+    ],
+    "memory_hook": "sur（在...上面/四周）+ round（圆），在四周画一个圆，就是把东西给包围起来了。",
+    "pos": "v."
+  },
+  {
+    "id": 2298,
+    "word": "surroundings",
+    "phonetic": "/səˈraʊndɪŋz/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "你身体周围的整个环境、布局和氛围。",
+      "imagery": "你刚被蒙着眼带到一个陌生地方，摘下眼罩后，打量四周的建筑、树木和街道构成的整体画面。"
+    },
+    "usages": [
+      {
+        "chunk": "unfamiliar surroundings",
+        "sentence": "It takes time to adapt to new surroundings.",
+        "translation": "适应新环境需要时间。",
+        "role": "心理适应"
+      },
+      {
+        "chunk": "take in the surroundings",
+        "sentence": "She paused to take in her quiet surroundings.",
+        "translation": "她停下脚步，打量着周围安静的环境。",
+        "role": "动作描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "surround",
+        "tip": "surround是动词“包围”，加上ings后变成了名词“周围环境”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "environment",
+        "scenario": "更常指大自然或大范围的社会生态环境。"
+      },
+      {
+        "word": "setting",
+        "scenario": "多指故事发生的背景或特定场景布置。"
+      }
+    ],
+    "memory_hook": "在 surround（包围）后面加了 -ings 变成复数名词，专指你周围那一大圈环境。",
+    "pos": "n."
+  },
+  {
+    "id": 2299,
+    "word": "circumstance",
+    "phonetic": "/ˈsɜːrkəmstæns/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "围绕在你身边的客观情况、境地或条件。",
+      "imagery": "你像是一个棋子，被周围发生的一系列突发事件、经济压力和时间限制共同推着走，这就是大环境。"
+    },
+    "usages": [
+      {
+        "chunk": "under no circumstances",
+        "sentence": "Under no circumstances should you open this door.",
+        "translation": "无论在什么情况下你都绝不能打开这扇门。",
+        "role": "高级倒装句型"
+      },
+      {
+        "chunk": "financial circumstances",
+        "sentence": "His financial circumstances improved last year.",
+        "translation": "他去年的经济状况有所改善。",
+        "role": "生活状态描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ceremony",
+        "tip": "前缀虽像但后缀完全不同，ceremony 是庆典仪式。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "situation",
+        "scenario": "泛指眼前的局势或状况，更口语化。"
+      },
+      {
+        "word": "condition",
+        "scenario": "多指具体的前提条件或健康、物理状态。"
+      }
+    ],
+    "memory_hook": "circum（环绕）+ stance（站立），站在你周围的一堆事儿，就是你的处境与情况。",
+    "pos": "n."
+  },
+  {
+    "id": 2300,
+    "word": "circle",
+    "phonetic": "/ˈsɜːrkl/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "画一个圆，或者围坐在一起的社交圈子。",
+      "imagery": "小学的操场上，大家手拉手围成一个大大的圆圈，或者在朋友圈子里大家志同道合。"
+    },
+    "usages": [
+      {
+        "chunk": "in a circle",
+        "sentence": "The children sat in a circle on the floor.",
+        "translation": "孩子们在地板上围坐成一圈。",
+        "role": "空间位置"
+      },
+      {
+        "chunk": "social circle",
+        "sentence": "He likes to expand his social circle.",
+        "translation": "他喜欢扩大自己的社交圈子。",
+        "role": "社交表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cycle",
+        "tip": "把r换成y，circle是圆圈，cycle是循环往复的周期。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ring",
+        "scenario": "指具体的指环、戒指或环形跑道。"
+      },
+      {
+        "word": "group",
+        "scenario": "泛指群体，不一定非得排成圆形。"
+      }
+    ],
+    "memory_hook": "circ（圆）+ le（小后缀），圆溜溜的小圈圈，闭合的圆形。",
+    "pos": "n. / v."
   }
 ]

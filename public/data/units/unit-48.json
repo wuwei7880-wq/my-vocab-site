@@ -1,0 +1,170 @@
+[
+  {
+    "id": 2351,
+    "word": "abolish",
+    "phonetic": "/əˈbɑːlɪʃ/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "从根儿上彻底废除某个老旧制度或法律",
+      "imagery": "新上台的领导拿起红头大印，在一份延续了数百年的陈旧奴隶法案文件上重重盖下一个“作废”章。"
+    },
+    "usages": [
+      {
+        "chunk": "abolish a law",
+        "sentence": "The government decided to abolish the outdated tax law.",
+        "translation": "政府决定废除那条过时的税法。",
+        "role": "法律改革"
+      },
+      {
+        "chunk": "abolish slavery",
+        "sentence": "Lincoln played a key role to abolish slavery.",
+        "translation": "林肯在废除奴隶制方面发挥了关键作用。",
+        "role": "历史事件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "polish",
+        "tip": "只差开头的 a。polish 是擦亮，abolish 是废除坏制度。"
+      },
+      {
+        "word": "publish",
+        "tip": "长得很像。publish 是出版发表，abolish 是废除。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cancel",
+        "scenario": "多指取消某次预定、合同或活动，而 abolish 专指废除法律、制度等大块头事务。"
+      },
+      {
+        "word": "terminate",
+        "scenario": "强调终止合同、契约或生命进程。"
+      }
+    ],
+    "memory_hook": "联想“啊！不来死休！”为了废除（abolish）这个坏制度，大家誓死抗争到底。",
+    "pos": "v."
+  },
+  {
+    "id": 2352,
+    "word": "abolition",
+    "phonetic": "/ˌæbəˈlɪʃn/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "废除法律或制度的那场历史性行动",
+      "imagery": "广场上成千上万的人举着标语游行，欢呼着庆祝某个压迫性法令终于被正式宣告成为历史。"
+    },
+    "usages": [
+      {
+        "chunk": "the abolition of",
+        "sentence": "Many activists fought hard for the abolition of the death penalty.",
+        "translation": "许多活动人士为废除死刑进行了坚苦卓绝的斗争。",
+        "role": "社会运动"
+      },
+      {
+        "chunk": "call for abolition",
+        "sentence": "The group called for the immediate abolition of unfair fees.",
+        "translation": "该组织呼吁立即废除不合理的收费。",
+        "role": "公开诉求"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "abolish",
+        "tip": "abolish 是动词（废除），abolition 是名词（废除这一行为/事件）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "eradication",
+        "scenario": "强调连根拔起、彻底根除（如根除疾病或贫困）。"
+      }
+    ],
+    "memory_hook": "动词 abolish 后面把 h 改成 tion，就变成了名词 abolition（废除、革除）。",
+    "pos": "n."
+  },
+  {
+    "id": 2353,
+    "word": "abuse",
+    "phonetic": "/əˈbjuːs/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "手里握着权力或好东西，却狠狠糟蹋、虐待",
+      "imagery": "一个暴躁的主人把忠诚的小狗当沙包拳打脚踢，或者有人明明手里握着公权力，却天天贪污受贿胡乱挥霍。"
+    },
+    "usages": [
+      {
+        "chunk": "power abuse",
+        "sentence": "He was accused of serious power abuse during his term.",
+        "translation": "他被指控在任期间严重滥用职权。",
+        "role": "职场官场"
+      },
+      {
+        "chunk": "verbal abuse",
+        "sentence": "Online trolls often cause severe mental stress through verbal abuse.",
+        "translation": "网络喷子经常通过言语辱骂造成严重的心理压力。",
+        "role": "言语攻击"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "amuse",
+        "tip": "m 代替 b。amuse 是逗乐、娱乐，abuse 是虐待、滥用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "misuse",
+        "scenario": "偏向于“错用、误用”（如把工具用错了地方），而 abuse 常常带有恶意或虐待性质。"
+      },
+      {
+        "word": "mistreat",
+        "scenario": "专门指虐待人和动物，动作画面感极强。"
+      }
+    ],
+    "memory_hook": "ab（坏的）+ use（使用），也就是“用坏了”、“恶劣使用”，即 abuse（虐待、滥用）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2354,
+    "word": "abusive",
+    "phonetic": "/əˈbjuːsɪv/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "满嘴脏话、出口伤人，或者带有虐待倾向的",
+      "imagery": "一个脾气暴躁的人只要一开口，全都是恶毒的诅咒和侮辱性词汇，让人听了浑身不舒服。"
+    },
+    "usages": [
+      {
+        "chunk": "abusive language",
+        "sentence": "The referee gave him a red card for using abusive language.",
+        "translation": "裁判因为他使用侮辱性语言而向他出示了红牌。",
+        "role": "体育赛场"
+      },
+      {
+        "chunk": "abusive relationship",
+        "sentence": "She finally found the courage to leave an abusive relationship.",
+        "translation": "她终于鼓起勇气离开了一段充满虐待的恋爱关系。",
+        "role": "情感警示"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "active",
+        "tip": "拼写有相似字母，但 active 是积极活跃的，abusive 是暴力的、恶言相向的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "offensive",
+        "scenario": "指冒犯人的、让人听了生气的，比 abusive 稍微轻一点。"
+      },
+      {
+        "word": "hurtful",
+        "scenario": "强调语言或行为十分伤人。"
+      }
+    ],
+    "memory_hook": "abuse（虐待、骂人）+ ive（形容词后缀），变成 abusive（辱骂的、虐待的）。",
+    "pos": "adj."
+  }
+]
