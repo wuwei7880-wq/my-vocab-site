@@ -642,5 +642,445 @@
     ],
     "memory_hook": "fashion（时尚）+ able（能够），能够驾驭时尚的人自然就是 fashionable（时髦的）。",
     "pos": "adj."
+  },
+  {
+    "id": 1865,
+    "word": "style",
+    "phonetic": "/staɪl/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "你做事的独特范儿，行事或审美的调调",
+      "imagery": "想象一个人走在大街上，风吹起他的衣角，走路带风，连说话的语调都透着一股独特的自信与品味，这就是他的style。"
+    },
+    "usages": [
+      {
+        "chunk": "in style",
+        "sentence": "They celebrated their victory in style with a massive party.",
+        "translation": "他们办了一场盛大的派对，气派地庆祝了胜利。",
+        "role": "气派地"
+      },
+      {
+        "chunk": "personal style",
+        "sentence": "Her personal style is a mix of vintage and modern.",
+        "translation": "她的个人穿搭风格融合了复古与现代。",
+        "role": "个人风格"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "smile",
+        "tip": "少了个t，smile是微笑，style是风格。"
+      },
+      {
+        "word": "stale",
+        "tip": "元音字母把y换成了a，stale意思是陈旧的、不新鲜的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "style",
+        "scenario": "强调个人的独特审美、衣着或行事做派。"
+      },
+      {
+        "word": "fashion",
+        "scenario": "更偏向大众流行、当下的时尚趋势。"
+      }
+    ],
+    "memory_hook": "联想买衣服时常问“What's my style?”，记住它是刻在骨子里的个人调调与范儿。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1866,
+    "word": "stylish",
+    "phonetic": "/ˈstaɪlɪʃ/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "很有设计感、时髦洋气的，看着就很高级",
+      "imagery": "你走进一家咖啡馆，看到角落里坐着一个人，戴着墨镜，手里的皮包和风衣搭配得天衣无缝，你脑子里立刻蹦出两个字：洋气、时髦。"
+    },
+    "usages": [
+      {
+        "chunk": "stylish outfit",
+        "sentence": "She always wears such a stylish outfit to the office.",
+        "translation": "她去办公室总是穿着一身时髦的行头。",
+        "role": "时髦的穿搭"
+      },
+      {
+        "chunk": "stylish design",
+        "sentence": "The new smartphone features a sleek and stylish design.",
+        "translation": "这款新智能手机拥有流畅且时尚的外观设计。",
+        "role": "时尚的设计"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stiff",
+        "tip": "f结尾且双f，意思是呆板僵硬的，和stylish的时髦完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stylish",
+        "scenario": "指人或物很有设计感、时髦且有品位。"
+      },
+      {
+        "word": "trendy",
+        "scenario": "强调紧跟当前网络或潮流风向，可能过时得也快。"
+      }
+    ],
+    "memory_hook": "style（风格）加上后缀ish（有点……的），那就是“很有范儿的、时髦的”的意思。",
+    "pos": "adj."
+  },
+  {
+    "id": 1867,
+    "word": "type",
+    "phonetic": "/taɪp/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "把一类东西归到一个模子里，也就是类型或打字",
+      "imagery": "就像电脑键盘上有各种按键，你敲击（type）键盘；或者在茫茫人海中，你终于找到了你喜欢的“那一款（type）”人。"
+    },
+    "usages": [
+      {
+        "chunk": "not my type",
+        "sentence": "Sorry, horror movies are really not my type.",
+        "translation": "抱歉，恐怖片真不是我的菜。",
+        "role": "不是我的类型"
+      },
+      {
+        "chunk": "type of person",
+        "sentence": "He is not the type of person to break a promise.",
+        "translation": "他不是那种会违背承诺的人。",
+        "role": "……类型的人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ripe",
+        "tip": "把t换成r，ripe是成熟的（水果等）。"
+      },
+      {
+        "word": "pipe",
+        "tip": "把t换成p，pipe是管道、烟斗。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "type",
+        "scenario": "最日常的类别、种类或喜欢的对象类型。"
+      },
+      {
+        "word": "category",
+        "scenario": "更正式、行政或网购分类中的“品类”。"
+      }
+    ],
+    "memory_hook": "交友软件常说“what's your type?”（你喜欢哪款？），键盘打字也是用type，一词多用很核心。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1868,
+    "word": "typical",
+    "phonetic": "/ˈtɪpɪkl/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "太典型了，完美踩中某一类的所有刻板特征",
+      "imagery": "说到英国人就会想到阴雨天和红茶，说到程序员就会想到格子衫和双肩包，这就是教科书般的典型代表，闭着眼睛都能猜到。"
+    },
+    "usages": [
+      {
+        "chunk": "typical example",
+        "sentence": "This painting is a typical example of his early work.",
+        "translation": "这幅画是他早期作品的典型代表。",
+        "role": "典型例子"
+      },
+      {
+        "chunk": "typical of",
+        "sentence": "It is typical of him to forget important dates.",
+        "translation": "他这人老是忘掉重要日子，太符合他的作风了。",
+        "role": "某人一贯的作风"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "topical",
+        "tip": "把i换成o，topical意思是热门话题的、时事局部的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "typical",
+        "scenario": "某人或某物最具代表性的特征、惯常表现。"
+      },
+      {
+        "word": "representative",
+        "scenario": "更能代表某种群体或立面的正式代表性。"
+      }
+    ],
+    "memory_hook": "type（类型）延伸出 typical，代表着“完美符合该类型特征的典型”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1869,
+    "word": "typically",
+    "phonetic": "/ˈtɪpɪkli/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "平时一般都这样，十有八九、通常情况下",
+      "imagery": "你问同事几点下班，他回答“我一般（typically）六点走”。这就不是百分之百绝对，但绝对是日常最大概率发生的情况。"
+    },
+    "usages": [
+      {
+        "chunk": "typically takes",
+        "sentence": "The repair work typically takes about two hours.",
+        "translation": "这个维修工作通常需要大约两个小时。",
+        "role": "通常需要"
+      },
+      {
+        "chunk": "typically found",
+        "sentence": "This plant is typically found in damp forests.",
+        "translation": "这种植物通常生长在潮湿的森林里。",
+        "role": "通常被发现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "topically",
+        "tip": "形近词topical的副词形式，指话题性地或局部外用涂抹地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "typically",
+        "scenario": "符合常理和惯例的“通常、一般”。"
+      },
+      {
+        "word": "usually",
+        "scenario": "最口语、最高频的“通常”。"
+      }
+    ],
+    "memory_hook": "typical加了副词后缀ly，意思就是“通常地、典型地”。",
+    "pos": "adv."
+  },
+  {
+    "id": 1870,
+    "word": "pattern",
+    "phonetic": "/ˈpætn/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "规律、花纹或反复出现的套路",
+      "imagery": "奶奶织毛衣时不断重复的格子花纹，或者你连续三个月周五晚上都点同一家外卖形成的规律生活轨迹，都是pattern。"
+    },
+    "usages": [
+      {
+        "chunk": "behavior pattern",
+        "sentence": "We need to analyze the customer's shopping behavior pattern.",
+        "translation": "我们需要分析客户的购物行为模式。",
+        "role": "行为模式"
+      },
+      {
+        "chunk": "weather pattern",
+        "sentence": "Climate change is altering global weather patterns.",
+        "translation": "气候变化正在改变全球的天气规律。",
+        "role": "天气规律"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "partner",
+        "tip": "字母t和n调换了位置，partner是搭档、伙伴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pattern",
+        "scenario": "强调有规律可循的图形、行为习惯或套路。"
+      },
+      {
+        "word": "design",
+        "scenario": "侧重视觉上的图案设计或构思。"
+      }
+    ],
+    "memory_hook": "“怕疼（pattern）”规律：生活总有规律地让你偶尔受挫，记住pattern是规律和花纹。",
+    "pos": "n."
+  },
+  {
+    "id": 1871,
+    "word": "version",
+    "phonetic": "/ˈvɜːʃn/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "同一个东西的不同迭代版本或不同视角说法",
+      "imagery": "手机软件升级到2.0版；或者同一场车祸，肇事司机和路人甲说出来的“故事版本”完全不一样，这就是version。"
+    },
+    "usages": [
+      {
+        "chunk": "latest version",
+        "sentence": "Make sure you download the latest version of the app.",
+        "translation": "确保你下载了这款软件的最新版本。",
+        "role": "最新版本"
+      },
+      {
+        "chunk": "his version of events",
+        "sentence": "The police listened carefully to his version of the events.",
+        "translation": "警察仔细听取了他对事件经过的描述。",
+        "role": "他的一面之词/描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vision",
+        "tip": "中间辅导字母s发音不同，vision是视力、愿景，version是版本。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "version",
+        "scenario": "软件迭代版本、故事的叙述版本。"
+      },
+      {
+        "word": "edition",
+        "scenario": "多用于书籍、报刊或限定版商品的“版次、刊物”。"
+      }
+    ],
+    "memory_hook": "联想手机App的Version升级，软件每次更新换代就是换了一个version。",
+    "pos": "n."
+  },
+  {
+    "id": 1872,
+    "word": "model",
+    "phonetic": "/ˈmɒdl/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "模型、模范或带货模特，一切供人参考的样本",
+      "imagery": "建筑系学生熬夜做出来的摩天大楼微缩模型，或者是T台上身材魔鬼的时尚模特，她们都是完美的“样板”。"
+    },
+    "usages": [
+      {
+        "chunk": "role model",
+        "sentence": "My father has always been my greatest role model.",
+        "translation": "我父亲一直是我最伟大的榜样。",
+        "role": "榜样"
+      },
+      {
+        "chunk": "business model",
+        "sentence": "The startup company is looking for a sustainable business model.",
+        "translation": "这家初创公司正在寻找一个可持续的商业模式。",
+        "role": "商业模式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "medal",
+        "tip": "把o换成a，medal是奖牌、勋章。"
+      },
+      {
+        "word": "middle",
+        "tip": "字母长得很像，middle中间。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "model",
+        "scenario": "指微缩模型、商业模式、榜样或产品型号。"
+      },
+      {
+        "word": "template",
+        "scenario": "更偏向于文档、表格的空白现成模板。"
+      }
+    ],
+    "memory_hook": "“模”的音译（模子/模特），记住model就是各种模版、模型和榜样。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1873,
+    "word": "mode",
+    "phonetic": "/məʊd/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "机器或系统的运行模式、状态",
+      "imagery": "手机一键开启“飞行模式（airplane mode）”或“静音模式”，瞬间改变了设备的工作状态，这就是mode。"
+    },
+    "usages": [
+      {
+        "chunk": "mode of transport",
+        "sentence": "Walking is a healthy and eco-friendly mode of transport.",
+        "translation": "步行是一种健康且环保的交通方式。",
+        "role": "交通方式"
+      },
+      {
+        "chunk": "survival mode",
+        "sentence": "During the crisis, the team shifted into survival mode.",
+        "translation": "危机期间，团队转入了求生模式。",
+        "role": "求生模式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "node",
+        "tip": "把m换成n，node是网络节点、根部结节。"
+      },
+      {
+        "word": "mood",
+        "tip": "双o拼写，mood是心情、情绪。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mode",
+        "scenario": "强调设备运行状态、运作模式或生活交通方式。"
+      },
+      {
+        "word": "method",
+        "scenario": "更侧重解决问题时采用的具体方法、步骤。"
+      }
+    ],
+    "memory_hook": "打游戏或手机调settings时常看到的“Dark Mode（暗黑模式）”，指的就是mode状态。",
+    "pos": "n."
+  },
+  {
+    "id": 1874,
+    "word": "modify",
+    "phonetic": "/ˈmɒdɪfaɪ/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "稍微改改、微调优化，让它更合心意",
+      "imagery": "你买了一件新裙子，但觉得袖子有点长，于是拿起针线稍微修改（modify）了一下，让它变得更完美合身。"
+    },
+    "usages": [
+      {
+        "chunk": "modify the plan",
+        "sentence": "We need to modify our marketing plan based on the feedback.",
+        "translation": "我们需要根据反馈调整营销计划。",
+        "role": "修改计划"
+      },
+      {
+        "chunk": "modify behavior",
+        "sentence": "The program is designed to help children modify bad habits.",
+        "translation": "这个项目旨在帮助儿童纠正坏习惯。",
+        "role": "改变/修正行为"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "notify",
+        "tip": "把mod换成not，notify是通知、告知。"
+      },
+      {
+        "word": "codify",
+        "tip": "把m换成c，codify是编纂成册、法典化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "modify",
+        "scenario": "对现有设计、计划或行为进行局部的小幅修改。"
+      },
+      {
+        "word": "alter",
+        "scenario": "多指衣服尺寸的改动或本质上的改变。"
+      }
+    ],
+    "memory_hook": "model（模型）去e加ify（使……），变成动词modify，意思是“修改模型、微调优化”。",
+    "pos": "v."
   }
 ]
