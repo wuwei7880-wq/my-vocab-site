@@ -962,5 +962,1205 @@
     ],
     "memory_hook": "由动词 detect 衍生出的名词，-tion 结尾，表示‘侦测、探测、检测’的动作结果。",
     "pos": "n."
+  },
+  {
+    "id": 1473,
+    "word": "detective",
+    "phonetic": "/dɪˈtektɪv/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "专门揪出隐藏真相的侦探",
+      "imagery": "一个穿着风衣的男人正蹲在阴暗的巷子里，用放大镜仔细端详地上的半个脚印，不放过任何蛛丝马迹。"
+    },
+    "usages": [
+      {
+        "chunk": "private detective",
+        "sentence": "She hired a private detective to track down her missing cat.",
+        "translation": "她雇了一个私家侦探来寻找她失踪的猫。",
+        "role": "寻人寻物"
+      },
+      {
+        "chunk": "detective novel",
+        "sentence": "He loves reading thrilling detective novels before going to bed.",
+        "translation": "他喜欢在睡前读惊险的侦探小说。",
+        "role": "阅读题材"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "effective",
+        "tip": "别把前缀 de-（向下/揭露）看成 ef-（使生效），一个是指查案的侦探，一个是指管用的办法。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "investigator",
+        "scenario": "通常指官方或专业的调查人员，带有严肃的官方色彩。"
+      },
+      {
+        "word": "sleuth",
+        "scenario": "偏向小说或影视作品中聪明敏锐的侦探形象。"
+      }
+    ],
+    "memory_hook": "de（向下、剥开）+ tect（覆盖、隐藏）= 把盖住的东西剥开的人，就是侦探。",
+    "pos": "n."
+  },
+  {
+    "id": 1474,
+    "word": "protect",
+    "phonetic": "/prəˈtekt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "张开双臂挡在前面的保护",
+      "imagery": "母鸡突然伸长翅膀把小鸡仔全护在身底下，凶巴巴地瞪着外面的老鹰，这就是最纯粹的保护。"
+    },
+    "usages": [
+      {
+        "chunk": "protect against",
+        "sentence": "Wear a hat to protect your face against the harsh sunlight.",
+        "translation": "戴顶帽子来保护你的脸免受烈日晒伤。",
+        "role": "防范危害"
+      },
+      {
+        "chunk": "protect the environment",
+        "sentence": "We all have a duty to protect the environment.",
+        "translation": "我们所有人都有保护环境的责任。",
+        "role": "宏大议题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "protest",
+        "tip": "protect 中间是 -tect（盖住保护），protest 中间是 -test（测试抗议），千万别写串了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shield",
+        "scenario": "强调像盾牌一样挡住外部的物理攻击或伤害。"
+      },
+      {
+        "word": "defend",
+        "scenario": "多用于受到攻击后的反抗防守，带有对抗意味。"
+      }
+    ],
+    "memory_hook": "pro（向前）+ tect（遮盖）= 挡在前面帮你把风雨遮住，这就是保护。",
+    "pos": "v."
+  },
+  {
+    "id": 1475,
+    "word": "protection",
+    "phonetic": "/prəˈtekʃn/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "撑起的一把安全保护伞",
+      "imagery": "暴雨天里有人给你递过来一把大伞，头上不再淋雨的那种踏实感和安全感。"
+    },
+    "usages": [
+      {
+        "chunk": "under the protection of",
+        "sentence": "The rare birds are now under strict government protection.",
+        "translation": "这些珍稀鸟类目前受到政府的严格保护。",
+        "role": "受庇护状态"
+      },
+      {
+        "chunk": "sun protection",
+        "sentence": "Don't forget to use sun protection when you go to the beach.",
+        "translation": "去海滩时别忘了做好防晒措施。",
+        "role": "日常防护"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "production",
+        "tip": "把 te 换成 du 就是生产。保护（protect）和生产（produce）词根完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shelter",
+        "scenario": "侧重于提供遮风挡雨的庇护所或物理空间。"
+      },
+      {
+        "word": "security",
+        "scenario": "侧重于宏观的、系统性的安全和防范措施。"
+      }
+    ],
+    "memory_hook": "动词 protect 加上名词后缀 -ion，就变成了保护这个动作或状态本身。",
+    "pos": "n."
+  },
+  {
+    "id": 1476,
+    "word": "protective",
+    "phonetic": "/prəˈtektɪv/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "浑身带刺、极具防御性的保护欲",
+      "imagery": "大狗在吃肉时旁边有人靠近，它立刻低吼着把肉压在爪子底，眼神充满警惕和护食。"
+    },
+    "usages": [
+      {
+        "chunk": "protective gear",
+        "sentence": "Workers must wear protective gear on the construction site.",
+        "translation": "工人们在建筑工地上必须穿戴防护装备。",
+        "role": "安全装备"
+      },
+      {
+        "chunk": "protective parents",
+        "sentence": "Some teenagers feel their parents are overly protective.",
+        "translation": "有些青少年觉得他们的父母保护欲过强了。",
+        "role": "性格态度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "productive",
+        "tip": "一个管防守保护（protective），一个管进攻出货（productive高产的），形近意远。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "defensive",
+        "scenario": "带有防御性的，有时指人过于敏感、爱自我辩解。"
+      },
+      {
+        "word": "guarding",
+        "scenario": "像守卫一样在一旁看守的。"
+      }
+    ],
+    "memory_hook": "protect + 形容词后缀 -ive = 充满保护欲的、起防护作用的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1477,
+    "word": "protest",
+    "phonetic": "/ˈprəʊtest/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "高举标语大声说不的抗议",
+      "imagery": "黑压压的人群聚在广场上，每个人手里举着抗议的牌子，齐声高喊着反对口号，气势汹汹。"
+    },
+    "usages": [
+      {
+        "chunk": "protest against",
+        "sentence": "Thousands of citizens took to the streets to protest against high taxes.",
+        "translation": "成千上万的市民走上街头抗议高额税收。",
+        "role": "游行抗议"
+      },
+      {
+        "chunk": "under protest",
+        "sentence": "He signed the unfair contract under protest.",
+        "translation": "他很不情愿地在不平等合同上签字了（表示抗议）。",
+        "role": "被迫无奈"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "protect",
+        "tip": "一个是保护（-tect），一个是抗议（-test）。抗议是要经过大众“测试/检验（test）”不合理政策的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "demonstrate",
+        "scenario": "指通过集会游行等公开方式表达政治诉求或抗议。"
+      },
+      {
+        "word": "object",
+        "scenario": "更日常、更口语化的“反对、不赞同”。"
+      }
+    ],
+    "memory_hook": "pro（向前、公开）+ test（测试、表态）= 公开站出来对不公大声表态，这就是抗议。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1478,
+    "word": "contest",
+    "phonetic": "/ˈkɒntest/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "互不相让、争夺高下的比赛",
+      "imagery": "两个辩手在台上面红耳赤地反驳对方，台下评委死死盯着计分板，看谁能笑到最后。"
+    },
+    "usages": [
+      {
+        "chunk": "singing contest",
+        "sentence": "She won first prize in the national singing contest.",
+        "translation": "她在全国歌唱比赛中获得了第一名。",
+        "role": "文体赛事"
+      },
+      {
+        "chunk": "contest the results",
+        "sentence": "The losing candidate decided to contest the election results.",
+        "translation": "落选候选人决定对选举结果提出异议和质疑。",
+        "role": "提出质疑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "context",
+        "tip": "contest 是比赛争夺，context 是上下文语境，别把 s 和 x 搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "competition",
+        "scenario": "最常用的通用词，指各种规模的竞争或比赛。"
+      },
+      {
+        "word": "tournament",
+        "scenario": "指多轮淘汰赛构成的体育锦标赛。"
+      }
+    ],
+    "memory_hook": "con（共同）+ test（测试、较量）= 大家聚在一起互相较量，这就是竞赛。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1479,
+    "word": "context",
+    "phonetic": "/ˈkɒntekst/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "决定话里有话的前后语境",
+      "imagery": "一句话单独拿出来像是在骂人，但一看前面聊的是笑话，立刻就知道是在开玩笑了，这就是上下文带来的语境。"
+    },
+    "usages": [
+      {
+        "chunk": "out of context",
+        "sentence": "His speech was taken out of context by the media.",
+        "translation": "他的发言被媒体断章取义了。",
+        "role": "断章取义"
+      },
+      {
+        "chunk": "in the context of",
+        "sentence": "We must view this event in the context of modern history.",
+        "translation": "我们必须把这个事件放在现代历史的大背景下来看。",
+        "role": "大背景下"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contest",
+        "tip": "context 有个 x 像织布的经纬线，代表上下文交织在一起的网，别跟比赛弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "background",
+        "scenario": "指事件发生或文字背后的背景情况。"
+      },
+      {
+        "word": "framework",
+        "scenario": "侧重于系统或理论的框架结构。"
+      }
+    ],
+    "memory_hook": "con（共同）+ text（文本）= 许多文字编织在一块的周围环境，就是上下文/语境。",
+    "pos": "n."
+  },
+  {
+    "id": 1480,
+    "word": "point",
+    "phonetic": "/pɔɪnt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "直奔主题的那个点或手指头",
+      "imagery": "你伸出食指狠狠指向天空中的那颗最亮的星星，嘴里喊着“看那儿！”，那个落脚点就是 point。"
+    },
+    "usages": [
+      {
+        "chunk": "make a point",
+        "sentence": "He made a very good point during the meeting.",
+        "translation": "他在会议上提出了一个非常精彩的观点。",
+        "role": "发表观点"
+      },
+      {
+        "chunk": "point at",
+        "sentence": "It is rude to point at people with your finger.",
+        "translation": "用手指着别人是不礼貌的。",
+        "role": "手指方向"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "joint",
+        "tip": "把 p 换成 j 就是关节。手指点（point）连着骨关节（joint）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dot",
+        "scenario": "单纯指纸面或屏幕上的小圆点。"
+      },
+      {
+        "word": "argument",
+        "scenario": "作为名词时，可指阐述的核心论点或理由。"
+      }
+    ],
+    "memory_hook": "尖端、核心观点、分数、指方向，万物皆可用“点（point）”来串联。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1481,
+    "word": "appoint",
+    "phonetic": "/əˈpɔɪnt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "盖棺定论的官方委任和任命",
+      "imagery": "老板把一份红头任命书拍在桌上，指着你说：“从今天起，你就是新部门经理了！”"
+    },
+    "usages": [
+      {
+        "chunk": "appoint someone as",
+        "sentence": "They appointed him as the new CEO of the company.",
+        "translation": "他们任命他为公司的新任首席执行官。",
+        "role": "人事任命"
+      },
+      {
+        "chunk": "at the appointed time",
+        "sentence": "We met at the appointed time and place.",
+        "translation": "我们在约定的时间和地点见面了。",
+        "role": "约定时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disappoint",
+        "tip": "appoint 是委任，前面加个 dis-（否定）变成让人下台、泄气，即失望。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "assign",
+        "scenario": "侧重于分派具体的任务、工作或岗位。"
+      },
+      {
+        "word": "name",
+        "scenario": "较口语化，指点名道姓地指定某人担当某职。"
+      }
+    ],
+    "memory_hook": "ap（去）+ point（指定）= 用手指头明确指定你来干这个差事，即任命。",
+    "pos": "v."
+  },
+  {
+    "id": 1482,
+    "word": "disappoint",
+    "phonetic": "/ˌdɪsəˈpɔɪnt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "期待落空后心里的凉凉失落感",
+      "imagery": "你兴高采烈端着满分试卷回家想邀功，结果爸妈看了一眼叹了口气，那一瞬间你心里哇凉哇凉的。"
+    },
+    "usages": [
+      {
+        "chunk": "let down",
+        "sentence": "I'm sorry to disappoint you, but I can't come tonight.",
+        "translation": "很抱歉让你失望了，我今晚去不了。",
+        "role": "表达抱歉"
+      },
+      {
+        "chunk": "disappointing results",
+        "sentence": "The team's performance brought disappointing results.",
+        "translation": "这支队伍的表现带来了令人失望的结果。",
+        "role": "形容结果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "appoint",
+        "tip": "把开心的任命（appoint）给取消了（dis-），自然就变成让人失望了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "let down",
+        "scenario": "非常地道的高频短语，指辜负了某人的信任或期望。"
+      },
+      {
+        "word": "frustrate",
+        "scenario": "侧重于因计划受阻、努力白费而产生挫败感。"
+      }
+    ],
+    "memory_hook": "dis（否定、取消）+ appoint（委任、指望）= 连指望都没了，彻底让人失望透顶。",
+    "pos": "v."
+  },
+  {
+    "id": 1483,
+    "word": "disappointing",
+    "phonetic": "/ˌdɪsəˈpɔɪntɪŋ/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "形容事情让人大失所望，戳破了原本美好的期待",
+      "imagery": "你兴冲冲买了一张电影票，满心以为是神作，结果全程都在烂尾。走出影院时那种“真白花冤枉钱”的扫兴感，就是它。"
+    },
+    "usages": [
+      {
+        "chunk": "a disappointing result",
+        "sentence": "The test scores were quite disappointing for everyone.",
+        "translation": "这次考试成绩对每个人来说都相当令人失望。",
+        "role": "形容结果"
+      },
+      {
+        "chunk": "rather disappointing",
+        "sentence": "His performance tonight was rather disappointing.",
+        "translation": "他今晚的表现相当让人扫兴。",
+        "role": "形容表现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disappointed",
+        "tip": "以-ed结尾修饰“人”感到失望，以-ing结尾修饰“事”本身很令人失望。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disappointing",
+        "scenario": "客观描述事物本身表现不佳，令人扫兴。"
+      },
+      {
+        "word": "underwhelming",
+        "scenario": "比预期差得远，反响平平，雷声大雨点小。"
+      }
+    ],
+    "memory_hook": "dis（否定）+ appoint（约定），原本约好的美好期待泡汤了，这事儿太令人disappointing了。",
+    "pos": "adj."
+  },
+  {
+    "id": 1484,
+    "word": "disappointed",
+    "phonetic": "/ˌdɪsəˈpɔɪntɪd/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "形容人心里凉了一截，感到失望和沮丧",
+      "imagery": "你满怀期待地等妈妈带蛋糕回家，结果她两手空空走进门，你那一瞬间耷拉下来的嘴角和无奈的眼神，就是这个词。"
+    },
+    "usages": [
+      {
+        "chunk": "feel disappointed",
+        "sentence": "Don't be disappointed if you don't win the first time.",
+        "translation": "如果第一次没赢，也不要感到失望。",
+        "role": "感到失望"
+      },
+      {
+        "chunk": "disappointed with",
+        "sentence": "She was deeply disappointed with her exam grades.",
+        "translation": "她对自己的考试成绩感到深深的失望。",
+        "role": "对...感到失望"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disappointing",
+        "tip": "带-ed的是受挫的人，带-ing的是制造失望的事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disappointed",
+        "scenario": "因期待落空而产生的普通失望情绪。"
+      },
+      {
+        "word": "let down",
+        "scenario": "更偏口语，常说feel let down，强调被人辜负信任。"
+      }
+    ],
+    "memory_hook": "人（-ed）心里像被泼了一盆冷水，垂头丧气地感到disappointed。",
+    "pos": "adj."
+  },
+  {
+    "id": 1485,
+    "word": "disgust",
+    "phonetic": "/dɪsˈɡʌst/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "胃里翻江倒海的极度恶心与深深嫌弃",
+      "imagery": "夏天打开外卖盒，发现里面爬满了小虫子，那一瞬间胃里一阵酸水涌上来，五官扭曲、浑身起鸡皮疙瘩的厌恶感。"
+    },
+    "usages": [
+      {
+        "chunk": "in disgust",
+        "sentence": "He looked at the rotten food in disgust and threw it away.",
+        "translation": "他一脸嫌弃地看着那盘烂掉的食物，然后扔掉了。",
+        "role": "嫌弃地"
+      },
+      {
+        "chunk": "to my disgust",
+        "sentence": "To my disgust, I found a hair in my soup.",
+        "translation": "让我恶心的是，我在汤里发现了一根头发。",
+        "role": "令我作呕的是"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "discuss",
+        "tip": "ss结尾是大家坐下来开会‘讨论’；st结尾是恶心得想吐，千万别把讨论说成恶心。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disgust",
+        "scenario": "强烈反胃和精神上的鄙视、厌恶。"
+      },
+      {
+        "word": "revulsion",
+        "scenario": "极其强烈的生理反感和作呕感。"
+      }
+    ],
+    "memory_hook": "dis（否定）+ gust（品尝），这东西难吃得根本无法下咽，让人恶心到想吐。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1486,
+    "word": "disgusting",
+    "phonetic": "/dɪsˈɡʌstɪŋ/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "让人直呼“救命、太恶心了”的劣质或脏乱状态",
+      "imagery": "光是看一眼或者闻一下就让人直犯恶心，恨不得立刻洗眼睛的极度不卫生或极度卑劣的行为。"
+    },
+    "usages": [
+      {
+        "chunk": "disgusting behavior",
+        "sentence": "Chewing with your mouth open is just disgusting.",
+        "translation": "咂着嘴吃饭这种行为实在是太让人倒胃口了。",
+        "role": "恶劣行为"
+      },
+      {
+        "chunk": "absolutely disgusting",
+        "sentence": "The condition of this public restroom is absolutely disgusting.",
+        "translation": "这个公共厕所的卫生状况简直恶心透顶。",
+        "role": "极其恶心"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "discussing",
+        "tip": "discuss（讨论）的动名词，中间没有g，注意不要和disgusting混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disgusting",
+        "scenario": "日常生活里最常用的“恶心、倒胃口”。"
+      },
+      {
+        "word": "gross",
+        "scenario": "美式口语中更常用、更轻量级的“真埋汰、太恶心了”。"
+      }
+    ],
+    "memory_hook": "disgust（恶心）后面加ing变成形容词，形容那东西恶心得让人立刻退避三舍。",
+    "pos": "adj."
+  },
+  {
+    "id": 1487,
+    "word": "transmit",
+    "phonetic": "/trænzˈmɪt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "像无线电波一样，把信号、疾病或消息隔空发出去",
+      "imagery": "一座巨大的电视塔矗立在山顶，向四周密密麻麻的千家万户发射无线电视信号，屏幕瞬间亮起画面。"
+    },
+    "usages": [
+      {
+        "chunk": "transmit data",
+        "sentence": "Satellites are used to transmit data around the world.",
+        "translation": "卫星被用来向全球传输数据。",
+        "role": "传输数据"
+      },
+      {
+        "chunk": "transmit a disease",
+        "sentence": "Mosquitoes can transmit various diseases to humans.",
+        "translation": "蚊子能够将各种疾病传播给人类。",
+        "role": "传染疾病"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "transient",
+        "tip": "transient指短暂的过客，transmit是动词表示发射传播，别看错词尾。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transmit",
+        "scenario": "专业偏正式，常用于数据信号或病毒的传播。"
+      },
+      {
+        "word": "transfer",
+        "scenario": "侧重物理上的“转移、换手”，比如转账或转机。"
+      }
+    ],
+    "memory_hook": "trans（穿梭）+ mit（送出），像信号弹一样穿梭着送出去，就是发射和传输。",
+    "pos": "v."
+  },
+  {
+    "id": 1488,
+    "word": "transmission",
+    "phonetic": "/trænzˈmɪʃn/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "看不见的信号大发射，或者汽车里传递动力的变速箱",
+      "imagery": "收音机里沙沙作响后突然清晰的广播信号，或者赛车手轰一脚油门时，汽车变速箱精准传递强大扭矩的瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "automatic transmission",
+        "sentence": "Most modern cars come with an automatic transmission.",
+        "translation": "现代大多数汽车都配备了自动变速箱。",
+        "role": "自动变速箱"
+      },
+      {
+        "chunk": "transmission of virus",
+        "sentence": "Masks can effectively slow down the transmission of the virus.",
+        "translation": "口罩能有效减缓病毒的传播。",
+        "role": "病毒传播"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "permission",
+        "tip": "虽然都有-mission后缀，但transmit变来的名词是transmission（发射/变速箱）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transmission",
+        "scenario": "信号传输、疾病传染、汽车变速箱。"
+      },
+      {
+        "word": "broadcast",
+        "scenario": "偏向广播电视节目的无线播放。"
+      }
+    ],
+    "memory_hook": "transmit的名词形态，动词末尾的t变成ssion，化身为传输过程和汽车变速箱。",
+    "pos": "n."
+  },
+  {
+    "id": 1489,
+    "word": "send",
+    "phonetic": "/send/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "日常中最简单粗暴的“把东西发给别人”",
+      "imagery": "你在手机微信上飞快打下一行字，点击小飞机图标，信息“咻”的一下飞向对方的手机屏幕。"
+    },
+    "usages": [
+      {
+        "chunk": "send an email",
+        "sentence": "I forgot to send the report to my boss this morning.",
+        "translation": "我今天早上忘把报告发给老板了。",
+        "role": "发送邮件"
+      },
+      {
+        "chunk": "send someone help",
+        "sentence": "We need to send help to the mountain immediately.",
+        "translation": "我们必须立刻向山区派去救援。",
+        "role": "派遣救援"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spent",
+        "tip": "spent是花钱或度过时间的过去式，send则是送出，字母d和t要分清。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "send",
+        "scenario": "最日常、全能的“发送、寄信、派人”。"
+      },
+      {
+        "word": "dispatch",
+        "scenario": "偏正式或紧急，指“派遣、调遣”救援队伍或快递。"
+      }
+    ],
+    "memory_hook": "最基础的高频词，闪电般地send（发送）出去，动词过去式是sent。",
+    "pos": "v."
+  },
+  {
+    "id": 1490,
+    "word": "omit",
+    "phonetic": "/əˈmɪt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "故意或不小心把某项给漏掉、删掉了",
+      "imagery": "你辛辛苦苦列了一长串购物清单，去结账时才发现最核心的“牛奶”压根没写上去，这就是被你漏掉了。"
+    },
+    "usages": [
+      {
+        "chunk": "omit details",
+        "sentence": "You can omit minor details in your summary.",
+        "translation": "你在总结时可以省略掉一些次要细节。",
+        "role": "省略细节"
+      },
+      {
+        "chunk": "be omitted from",
+        "sentence": "His name was accidentally omitted from the guest list.",
+        "translation": "他的名字不小心被漏在了宾客名单之外。",
+        "role": "被漏掉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "commit",
+        "tip": "commit是犯错或承诺，omit是漏掉，前缀不同意思天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "omit",
+        "scenario": "书面或正式用语中指遗漏、删去。"
+      },
+      {
+        "word": "leave out",
+        "scenario": "口语常用，指把某人或某物漏掉、不包括在内。"
+      }
+    ],
+    "memory_hook": "o（哦）+ mit（送），本该送到的东西漏掉了，发出了“哦？”的疑问。",
+    "pos": "v."
+  },
+  {
+    "id": 1491,
+    "word": "summit",
+    "phonetic": "/ˈsʌmɪt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "爬到了山的最顶峰，或是各国首脑开的高峰会",
+      "imagery": "你气喘吁吁终于登上了珠穆朗玛峰的最高点，脚下踩着白雪皑皑的山尖，四周云海翻腾，一览众山小。"
+    },
+    "usages": [
+      {
+        "chunk": "reach the summit",
+        "sentence": "It took them five hours to reach the summit.",
+        "translation": "他们花了五个小时才登顶。",
+        "role": "登顶"
+      },
+      {
+        "chunk": "a global summit",
+        "sentence": "Leaders from around the world are attending the climate summit.",
+        "translation": "世界各国领导人正在参加气候峰会。",
+        "role": "气候峰会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "submit",
+        "tip": "submit是乖乖交上去，summit是山顶或首脑峰会，双m和单m要看仔细。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "summit",
+        "scenario": "既指实体山峰的最高点，也指国家元首的高峰会议。"
+      },
+      {
+        "word": "peak",
+        "scenario": "最常用来指山峰顶点或事业、人生的巅峰期。"
+      }
+    ],
+    "memory_hook": "sum（总数/高处）+ mit，站在最高处集合，这就是山顶和高峰会（summit）。",
+    "pos": "n."
+  },
+  {
+    "id": 1492,
+    "word": "submit",
+    "phonetic": "/səbˈmɪt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "乖乖把作业、方案交上去，或者在强权下无奈认输",
+      "imagery": "深夜赶完论文，你怀着忐忑的心情在网页上点击“提交（Submit）”按钮，看着进度条加载成功，终于松了一口气。"
+    },
+    "usages": [
+      {
+        "chunk": "submit an assignment",
+        "sentence": "Students must submit their essays before Friday.",
+        "translation": "学生必须在周五之前提交论文。",
+        "role": "提交作业"
+      },
+      {
+        "chunk": "submit to authority",
+        "sentence": "He refused to submit to unfair pressure.",
+        "translation": "他拒绝向不公正的压力低头屈服。",
+        "role": "屈服于"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "summit",
+        "tip": "submit是交作业或屈服，summit是山顶，拼写只差一个字母m或b。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "submit",
+        "scenario": "正式交作业、交报告，或者无奈妥协屈服。"
+      },
+      {
+        "word": "hand in",
+        "scenario": "非常日常口语化的“上交（作业、表格）”。"
+      }
+    ],
+    "memory_hook": "sub（在…下面）+ mit（送），把东西恭恭敬敬送到上面领导的手里，即提交、顺从。",
+    "pos": "v."
+  },
+  {
+    "id": 1493,
+    "word": "submission",
+    "phonetic": "/səbˈmɪʃn/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "彻底低头认输，乖乖听别人摆布。",
+      "imagery": "就像一只原本桀骜不驯的小狗，被主人摸着头慢慢趴在地上，交出自己的肚皮，完全放弃了抵抗。"
+    },
+    "usages": [
+      {
+        "chunk": "force someone into submission",
+        "sentence": "The harsh interrogation forced the spy into total submission.",
+        "translation": "严厉的审讯迫使那个间谍彻底屈服了。",
+        "role": "逼迫屈服"
+      },
+      {
+        "chunk": "sign a document of submission",
+        "sentence": "They signed the treaty of submission after losing the war.",
+        "translation": "战败后，他们签署了臣服条约。",
+        "role": "签署降书"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "permission",
+        "tip": "虽然都有 -mission，但 submission 是交出自己（屈服），permission 是送出通行证（允许）。"
+      },
+      {
+        "word": "admission",
+        "tip": "admission 是把人放进去或承认错误，submission 是向下提交自己。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "submission",
+        "scenario": "强调精神上的完全臣服与顺从。"
+      },
+      {
+        "word": "surrender",
+        "scenario": "多指战场上放下武器的投降。"
+      },
+      {
+        "word": "compliance",
+        "scenario": "指因为害怕惩罚或为了合规而勉强照做。"
+      }
+    ],
+    "memory_hook": "sub（在下面）+ miss（送）+ ion，把底线送下去，不就是向命运低头认输吗？",
+    "pos": "n."
+  },
+  {
+    "id": 1494,
+    "word": "dismiss",
+    "phonetic": "/dɪsˈmɪs/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "不耐烦地挥挥手：滚蛋，别烦我！",
+      "imagery": "老板在开会时听到不靠谱的提议，直接不耐烦地挥挥手让员工散会，或者把这个愚蠢的想法从脑子里一脚踢开。"
+    },
+    "usages": [
+      {
+        "chunk": "dismiss an employee",
+        "sentence": "The manager decided to dismiss him for constant lateness.",
+        "translation": "经理决定因为他经常迟到而解雇他。",
+        "role": "开除员工"
+      },
+      {
+        "chunk": "dismiss an idea",
+        "sentence": "It is foolish to dismiss his proposal without reading it.",
+        "translation": "连看都不看就把他的提议否定掉，实在是太愚蠢了。",
+        "role": "不予考虑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "discus",
+        "tip": "拼写只差一个字母，discus 是铁饼，dismiss 是把人轰走。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dismiss",
+        "scenario": "口语常用，指解雇某人或把某种想法抛之脑后。"
+      },
+      {
+        "word": "fire",
+        "scenario": "更日常的解雇，带有一种被炒鱿鱼的火辣味。"
+      },
+      {
+        "word": "reject",
+        "scenario": "强调正式地拒绝或通不过审核。"
+      }
+    ],
+    "memory_hook": "dis（向四面八方）+ miss（送走），把人往四面八方送走，就是解雇、解散的意思。",
+    "pos": "v."
+  },
+  {
+    "id": 1495,
+    "word": "dismissal",
+    "phonetic": "/dɪsˈmɪsl/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "吃了一纸炒鱿鱼通知，被无情赶走。",
+      "imagery": "你手里捏着人事部刚发给你的解雇通知书，灰溜溜地收拾办公桌，看着大家异样的目光走出公司大门。"
+    },
+    "usages": [
+      {
+        "chunk": "face unfair dismissal",
+        "sentence": "He threatened to sue the company for unfair dismissal.",
+        "translation": "他威胁要起诉公司遭遇不公正解雇。",
+        "role": "不公解雇"
+      },
+      {
+        "chunk": "swift dismissal",
+        "sentence": "The judge ordered the swift dismissal of the weak lawsuit.",
+        "translation": "法官下令迅速驳回这个证据不足的诉讼。",
+        "role": "迅速驳回"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disposal",
+        "tip": "disposal 是扔垃圾（处理掉），dismissal 是炒人鱿鱼或驳回官司。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dismissal",
+        "scenario": "正式文书或口头中的解雇、开除或驳回。"
+      },
+      {
+        "word": "sacking",
+        "scenario": "非正式的被炒鱿鱼，极具画面感。"
+      }
+    ],
+    "memory_hook": "在动词 dismiss 后面加上名词后缀 -al，就成了被解雇或被驳回的名词结果。",
+    "pos": "n."
+  },
+  {
+    "id": 1496,
+    "word": "mission",
+    "phonetic": "/ˈmɪʃn/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "背负着组织的秘密使命去冲锋陷阵。",
+      "imagery": "阿汤哥在电影里接听自毁录音：‘你的任务是潜入敌后窃取情报’，伴随着倒计时，他义无反顾地推开了大门。"
+    },
+    "usages": [
+      {
+        "chunk": "on a mission",
+        "sentence": "She is on a secret mission to find the lost document.",
+        "translation": "她正背负着寻找失踪文件的秘密任务。",
+        "role": "执行任务"
+      },
+      {
+        "chunk": "accomplish a mission",
+        "sentence": "The special forces team accomplished the mission safely.",
+        "translation": "特种部队安全完成了使命。",
+        "role": "完成使命"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mention",
+        "tip": "mention 是顺口提一句，mission 是郑重其事的任务。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mission",
+        "scenario": "强调带有使命感、长途跋涉去完成的重要任务。"
+      },
+      {
+        "word": "task",
+        "scenario": "指日常生活中具体的小活儿或作业。"
+      },
+      {
+        "word": "assignment",
+        "scenario": "老师布置的作业或老板指派的具体工作。"
+      }
+    ],
+    "memory_hook": "miss（送）+ ion，被派送出去要完成的特殊差事，就是你的 mission（任务）。",
+    "pos": "n."
+  },
+  {
+    "id": 1497,
+    "word": "emission",
+    "phonetic": "/iˈmɪʃn/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "工厂烟囱和汽车屁股后面狂喷废气。",
+      "imagery": "清晨的工业园区里，无数根粗大的烟囱正轰隆隆地向湛蓝的天空中喷吐着黑乎乎的浓烟和有害气体。"
+    },
+    "usages": [
+      {
+        "chunk": "carbon emission",
+        "sentence": "Countries around the world are trying to reduce carbon emissions.",
+        "translation": "世界各国都在努力减少碳排放量。",
+        "role": "碳排放"
+      },
+      {
+        "chunk": "zero emission",
+        "sentence": "Electric vehicles are famous for having zero tailpipe emissions.",
+        "translation": "电动汽车以尾气零排放而闻名。",
+        "role": "零排放"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "omission",
+        "tip": "omission 是把东西漏掉了（漏网之鱼），emission 是向外喷射气体。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "emission",
+        "scenario": "科学和环保语境下的废气、光、热等能量的发射或释放。"
+      },
+      {
+        "word": "discharge",
+        "scenario": "多指液体或气体的倾倒、排出。"
+      }
+    ],
+    "memory_hook": "e（向外）+ miss（送）+ ion，把废气和热量向外喷送，这就是让人头疼的 emission（排放）。",
+    "pos": "n."
+  },
+  {
+    "id": 1498,
+    "word": "permit",
+    "phonetic": "/pəˈmɪt/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "亮起绿灯：行，这事儿我批准了。",
+      "imagery": "你拿着申请表走到门卫大爷面前，大爷慢悠悠盖了个红戳：‘行，进去吧’，手里那张盖了章的纸就是 permit。"
+    },
+    "usages": [
+      {
+        "chunk": "weather permitting",
+        "sentence": "We will have a barbecue tomorrow, weather permitting.",
+        "translation": "如果天气允许的话，我们明天去烧烤。",
+        "role": "条件允许"
+      },
+      {
+        "chunk": "parking permit",
+        "sentence": "You need a parking permit to leave your car here.",
+        "translation": "你需要一张停车许可证才能把车停在这儿。",
+        "role": "停车证"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "submit",
+        "tip": "submit 是向上递交，permit 是官方点头允许。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "permit",
+        "scenario": "正式、官方地允许某人做某事。"
+      },
+      {
+        "word": "allow",
+        "scenario": "最基础的允许，口语中更为常见。"
+      },
+      {
+        "word": "let",
+        "scenario": "极其随意的口语表达，听起来像‘让、随他去’。"
+      }
+    ],
+    "memory_hook": "per（完全地）+ mit（送、穿过），完全放行通过，就是批准、允许。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1499,
+    "word": "permission",
+    "phonetic": "/pəˈmɪʃn/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "办事前得先向大佬摇尾乞怜拿个尚方宝剑。",
+      "imagery": "你在偷偷摸摸准备拿桌上的蛋糕前，转头弱弱地问妈妈：‘我可以吃一块吗？’妈妈点头的那一瞬间，你才拿到了 permission。"
+    },
+    "usages": [
+      {
+        "chunk": "ask for permission",
+        "sentence": "You should always ask for permission before using my computer.",
+        "translation": "你用我电脑前应该先征得我的同意。",
+        "role": "征求同意"
+      },
+      {
+        "chunk": "without permission",
+        "sentence": "He entered the building without permission.",
+        "translation": "他未经允许擅自闯入了这栋建筑。",
+        "role": "擅自、违规"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "submission",
+        "tip": "permission 是要到许可（拿尚方宝剑），submission 是彻底低头认输。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "permission",
+        "scenario": "正式或礼貌规矩中获得的授权与批准。"
+      },
+      {
+        "word": "consent",
+        "scenario": "多用于法律、医疗或严肃契约中的知情同意。"
+      }
+    ],
+    "memory_hook": "permit（动词：允许）变来的名词形式，手里握着这张允许的纸条就是 permission（许可）。",
+    "pos": "n."
+  },
+  {
+    "id": 1500,
+    "word": "allow",
+    "phonetic": "/əˈlaʊ/",
+    "unit": 30,
+    "core_vibe": {
+      "summary": "好啦好啦，随你的便，我不拦着。",
+      "imagery": "小男孩在客厅里把玩具拆得满地都是，妈妈叹了口气，在旁边翻书：‘行吧行吧，随你玩吧’，这就是默默的允许。"
+    },
+    "usages": [
+      {
+        "chunk": "allow someone to do",
+        "sentence": "My parents don’t allow me to stay out late.",
+        "translation": "我父母不允许我在外面待到很晚。",
+        "role": "允许某人做"
+      },
+      {
+        "chunk": "allow for something",
+        "sentence": "We must allow for traffic delays during rush hour.",
+        "translation": "我们必须把早高峰的交通延误考虑进去。",
+        "role": "考虑到、留出余地"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "alloy",
+        "tip": "alloy 是金属合金，allow 是开口放行的动词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "allow",
+        "scenario": "通用性最强的允许，大人小孩日常都在用。"
+      },
+      {
+        "word": "permit",
+        "scenario": "稍微带点规章制度、正式批准的意味。"
+      },
+      {
+        "word": "let",
+        "scenario": "最省事、最短的口语表达（比如 let me try）。"
+      }
+    ],
+    "memory_hook": "al + low（低），放低姿态不再阻拦，也就是点头同意你这么干了。",
+    "pos": "v."
   }
 ]

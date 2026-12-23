@@ -1,0 +1,978 @@
+[
+  {
+    "id": 1551,
+    "word": "idealistic",
+    "phonetic": "/ˌaɪdɪəˈlɪstɪk/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "满脑子崇高理想，甚至有点脱离现实的纯真狂热。",
+      "imagery": "就像大学刚毕业的年轻人，揣着改变世界的宏大梦想去创业，完全不管账上只有两百块钱，眼里闪烁着单纯却不切实际的光芒。"
+    },
+    "usages": [
+      {
+        "chunk": "idealistic view",
+        "sentence": "His idealistic view of the music industry soon faded away.",
+        "translation": "他对音乐行业不切实际的幻想很快就破灭了。",
+        "role": "理想主义的观点"
+      },
+      {
+        "chunk": "too idealistic",
+        "sentence": "Your business plan is good, but a bit too idealistic.",
+        "translation": "你的商业计划很好，但稍微有点过于理想化了。",
+        "role": "过于理想主义"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "realistic",
+        "tip": "idealistic 是空想理想派，realistic 是脚踏实地现实派，反义词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "visionary",
+        "scenario": "褒义，形容有远见、有宏大愿景的。"
+      },
+      {
+        "word": "impractical",
+        "scenario": "贬义，形容不切实际、无法落地的。"
+      }
+    ],
+    "memory_hook": "ideal（理想）+ ist（人）+ ic（……的），像个理想主义者一样，满脑子不着边际的宏大理想。",
+    "pos": "adj."
+  },
+  {
+    "id": 1552,
+    "word": "idea",
+    "phonetic": "/aɪˈdɪə/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "灯泡突然一亮的那个绝妙好点子。",
+      "imagery": "黑夜里你在房间抓耳挠腮想不出策划案，突然脑袋里‘叮’的一声，头顶亮起一个亮晶晶的小灯泡，好主意来啦！"
+    },
+    "usages": [
+      {
+        "chunk": "have no idea",
+        "sentence": "I have no idea where I left my car keys.",
+        "translation": "我根本不知道把车钥匙落在哪儿了。",
+        "role": "完全不知道"
+      },
+      {
+        "chunk": "good idea",
+        "sentence": "Going out for a hike this weekend sounds like a good idea.",
+        "translation": "这周末出去远足听起来是个好主意。",
+        "role": "好主意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ideal",
+        "tip": "idea 是名词‘主意’，ideal 是形容词‘理想的’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thought",
+        "scenario": "指大脑里泛起的一般想法或思考。"
+      },
+      {
+        "word": "concept",
+        "scenario": "偏学术或抽象的概念、构思。"
+      }
+    ],
+    "memory_hook": "音标谐音‘挨迪呀’，快挨到敌人时，你大叫‘迪呀，我有个绝妙的好点子！’",
+    "pos": "n."
+  },
+  {
+    "id": 1553,
+    "word": "balance",
+    "phonetic": "/ˈbæləns/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "稳住重心不摔倒，两边分量要对等。",
+      "imagery": "想象你手里拿着一个托盘，上面放着热腾腾的咖啡，为了不让它泼出来，你的双手必须时刻微调，保持左右两边的绝对平衡。"
+    },
+    "usages": [
+      {
+        "chunk": "keep your balance",
+        "sentence": "It is hard to keep your balance on the icy sidewalk.",
+        "translation": "在结冰的人行道上很难保持平衡。",
+        "role": "身体平衡"
+      },
+      {
+        "chunk": "work-life balance",
+        "sentence": "Many young people strive for a better work-life balance.",
+        "translation": "许多年轻人在争取更好的工作与生活平衡。",
+        "role": "生活状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bullet",
+        "tip": "字母l和t的位置变化，bullet是子弹，而balance中间有al。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "equilibrium",
+        "scenario": "多用于科学或物理化学领域的绝对平衡状态。"
+      },
+      {
+        "word": "stability",
+        "scenario": "强调长期稳固、不易动摇的状态。"
+      }
+    ],
+    "memory_hook": "bal（跳舞）+ance，跳舞的人最讲究平衡，单脚立定不摔倒就是balance。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1554,
+    "word": "parallel",
+    "phonetic": "/ˈpærəlel/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "两条铁轨永不相交，永远并肩往前跑。",
+      "imagery": "想象火车的两条铁轨，无论延伸到天边的哪个角落，它们始终保持着固定的间距，既不靠近也不疏远，永远平行向前。"
+    },
+    "usages": [
+      {
+        "chunk": "parallel lines",
+        "sentence": "Parallel lines never meet each other.",
+        "translation": "平行线永远不会相交。",
+        "role": "几何概念"
+      },
+      {
+        "chunk": "run parallel to",
+        "sentence": "The bike path runs parallel to the main road.",
+        "translation": "这条自行车道与主干道平行延伸。",
+        "role": "空间位置"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "parent",
+        "tip": "前半部分像，但parallel有双写l，代表两条平行线。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "matching",
+        "scenario": "强调两件事物在特征上相互对应。"
+      },
+      {
+        "word": "comparable",
+        "scenario": "指可以放在一起进行对照的同类事物。"
+      }
+    ],
+    "memory_hook": "两个l就像两条永远平行的铁轨，中间的a是连接它们的枕木。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1555,
+    "word": "parade",
+    "phonetic": "/pəˈreɪd/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "大马路上敲锣打鼓，成群结队显摆过节。",
+      "imagery": "国庆节那天，整条大街被封锁，身穿盛装的乐队、花车和游行队伍迈着整齐的步伐从你面前缓缓走过，所有人都在围观喝彩。"
+    },
+    "usages": [
+      {
+        "chunk": "A is having a parade",
+        "sentence": "Downtown is having a big parade for the champions.",
+        "translation": "市中心正在为冠军们举行盛大的游行。",
+        "role": "大型活动"
+      },
+      {
+        "chunk": "on parade",
+        "sentence": "The soldiers stood on parade in the morning sun.",
+        "translation": "士兵们在晨光中列队接受检阅。",
+        "role": "队列展示"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "paradise",
+        "tip": "parade结尾是de（游行），paradise结尾是se（天堂），不要混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "procession",
+        "scenario": "庄严缓慢的队伍行进，宗教或仪式感更强。"
+      },
+      {
+        "word": "march",
+        "scenario": "强调有节奏、整齐划一的行军或游行。"
+      }
+    ],
+    "memory_hook": "para（挨着）+ de（的），大家挨着排列在大街上，这就是游行队伍。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1556,
+    "word": "efficient",
+    "phonetic": "/ɪˈfɪʃnt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "办事快狠准不墨迹，花最少力气办大事。",
+      "imagery": "办公室里那个打字如飞、井井有条的同事，五分钟就把老板交代的复杂报表做完，而且挑不出一丝毛病，这就是高效。"
+    },
+    "usages": [
+      {
+        "chunk": "efficient way",
+        "sentence": "This is a highly efficient way to learn vocabulary.",
+        "translation": "这是一种高效背单词的方法。",
+        "role": "高效方式"
+      },
+      {
+        "chunk": "more efficient",
+        "sentence": "Electric cars are much more efficient than gas cars.",
+        "translation": "电动车比燃油车能源利用率高得多。",
+        "role": "性能对比"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "effective",
+        "tip": "effective指管用、有成效，efficient指高效、省时省力。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "productive",
+        "scenario": "强调产出高，干出了很多实际成果。"
+      },
+      {
+        "word": "streamlined",
+        "scenario": "指流程被精简优化后变得非常高效。"
+      }
+    ],
+    "memory_hook": "ef（向外）+ fici（做）+ ent，把事情利索地做出来，又快又好。",
+    "pos": "adj."
+  },
+  {
+    "id": 1557,
+    "word": "efficiency",
+    "phonetic": "/ɪˈfɪʃnsi/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "做事的效率高低，生产力的含金量。",
+      "imagery": "工厂里的大屏幕上实时跳动着今天产出的产品数量曲线，数值越高代表消耗的电量和时间越少，这就是效率的具象化。"
+    },
+    "usages": [
+      {
+        "chunk": "improve efficiency",
+        "sentence": "We need new software to improve work efficiency.",
+        "translation": "我们需要新软件来提高工作效率。",
+        "role": "提升效率"
+      },
+      {
+        "chunk": "fuel efficiency",
+        "sentence": "The new hybrid car boasts great fuel efficiency.",
+        "translation": "这款新型混合动力车以极佳的燃油经济性著称。",
+        "role": "燃油效能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "deficiency",
+        "tip": "de开头代表不足或缺陷，efficiency则是优秀的效能。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "effectiveness",
+        "scenario": "侧重于方案是否切实达到了预期目标。"
+      },
+      {
+        "word": "output",
+        "scenario": "侧重单位时间内的产出总量。"
+      }
+    ],
+    "memory_hook": "把efficient词尾的t变成cy就成了名词形式效率，专指这种高效的属性。",
+    "pos": "n."
+  },
+  {
+    "id": 1558,
+    "word": "sufficient",
+    "phonetic": "/səˈfɪʃnt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "要多少给多少，完全够用不用愁。",
+      "imagery": "你去吃自助餐，盘子里堆满了各种肉类和水果，服务员还端来满满一盘，你心里踏实了：这些绝对够吃了。"
+    },
+    "usages": [
+      {
+        "chunk": "sufficient time",
+        "sentence": "You have sufficient time to finish the test.",
+        "translation": "你有充足的时间完成这项测试。",
+        "role": "时间充足"
+      },
+      {
+        "chunk": "sufficient evidence",
+        "sentence": "The police do not have sufficient evidence to arrest him.",
+        "translation": "警方没有足够的证据逮捕他。",
+        "role": "证据确凿"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "efficient",
+        "tip": "suf前缀代表足够，eff前缀代表高效，形近但意思不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enough",
+        "scenario": "最口语化、最常用的“够了”。"
+      },
+      {
+        "word": "adequate",
+        "scenario": "勉强达到标准或刚刚够用的水平。"
+      }
+    ],
+    "memory_hook": "suf（在下面垫满）+ ficient（做），垫得满满当当，说明分量绝对足够了。",
+    "pos": "adj."
+  },
+  {
+    "id": 1559,
+    "word": "artificial",
+    "phonetic": "/ˌɑːrtɪˈfɪʃl/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "不是地里长出来的，是人类山寨仿造的。",
+      "imagery": "超市货架上颜色极其鲜艳的塑料水果，摸起来硬邦邦的、没有天然果香，这就是人类用化学原料人工合成的假货。"
+    },
+    "usages": [
+      {
+        "chunk": "artificial intelligence",
+        "sentence": "Artificial intelligence is changing the way we live.",
+        "translation": "人工智能正在改变我们的生活方式。",
+        "role": "人工智能"
+      },
+      {
+        "chunk": "artificial flavors",
+        "sentence": "This juice contains no artificial colors or flavors.",
+        "translation": "这款果汁不含任何人造色素或香精。",
+        "role": "人造添加"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "official",
+        "tip": "official是官方的，artificial是人造的，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "synthetic",
+        "scenario": "多指通过化学手段人工合成的织物或材料。"
+      },
+      {
+        "word": "man-made",
+        "scenario": "最通俗的“人造的、非天然的”表达。"
+      }
+    ],
+    "memory_hook": "arti（技巧）+ ficial（做出来的），靠着人类的小技巧做出来的东西，就是人造的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1560,
+    "word": "proficient",
+    "phonetic": "/prəˈfɪʃnt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "练到闭着眼睛也能秀操作的段位高手。",
+      "imagery": "游戏里的大神玩某个英雄已经上千场了，技能连招行云流水、闭着眼都能盲操击杀对手，这就是真正的精通熟练。"
+    },
+    "usages": [
+      {
+        "chunk": "proficient in",
+        "sentence": "She is proficient in three different languages.",
+        "translation": "她精通三门不同的语言。",
+        "role": "精通某事"
+      },
+      {
+        "chunk": "become proficient",
+        "sentence": "It takes years of practice to become proficient at the piano.",
+        "translation": "弹好钢琴需要多年的练习才能达到熟练水平。",
+        "role": "熟练掌握"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "efficient",
+        "tip": "pro代表向前达到高阶，eff代表高效，注意前缀的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fluent",
+        "scenario": "专指语言表达流利、毫无磕绊。"
+      },
+      {
+        "word": "skilled",
+        "scenario": "指拥有某种手艺或技能的熟练工。"
+      }
+    ],
+    "memory_hook": "pro（向前冲到专业水平）+ ficient（做），一路打怪升级，最终练成了熟练精通的段位。",
+    "pos": "adj."
+  },
+  {
+    "id": 1561,
+    "word": "plastic",
+    "phonetic": "/ˈplæstɪk/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "轻便防水到处都是，能捏成各种形状的塑料。",
+      "imagery": "你喝奶茶时用的吸管、外卖打包盒，以及各种廉价的小玩具，捏上去有点韧性、摔不坏也化不掉，这就是塑料制品。"
+    },
+    "usages": [
+      {
+        "chunk": "plastic bags",
+        "sentence": "Many cities have banned single-use plastic bags.",
+        "translation": "许多城市已经禁止使用一次性塑料袋。",
+        "role": "塑料制品"
+      },
+      {
+        "chunk": "plastic surgery",
+        "sentence": "She decided to get plastic surgery to change her nose.",
+        "translation": "她决定去做整容手术来改变鼻子。",
+        "role": "医美整形"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "elastic",
+        "tip": "elastic是皮筋那样有弹性的，plastic是塑料那种可塑型的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "synthetic",
+        "scenario": "偏向书面语，指人工合成的高分子材料。"
+      },
+      {
+        "word": "artificial",
+        "scenario": "侧重人造的、非天然属性。"
+      }
+    ],
+    "memory_hook": "plast（可塑造的）+ ic，加热后可以随意捏成各种形状的材料就是塑料。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1562,
+    "word": "facility",
+    "phonetic": "/fəˈsɪləti/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "出门就能用的配套设施，让人生活变方便。",
+      "imagery": "小区楼下的健身房、恒温游泳池和24小时便利店，这些供大家日常休闲和生活使用的现成场馆设备，就是各种配套设施。"
+    },
+    "usages": [
+      {
+        "chunk": "sports facilities",
+        "sentence": "The university has excellent sports facilities.",
+        "translation": "这所大学拥有极佳的体育设施。",
+        "role": "体育设施"
+      },
+      {
+        "chunk": "medical facility",
+        "sentence": "The remote village lacks basic medical facilities.",
+        "translation": "这个偏远村庄缺乏基本的医疗设施。",
+        "role": "医疗设施"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "faculty",
+        "tip": "faculty是大学全体教员或才能，facility是硬件设施。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "amenity",
+        "scenario": "指能带来生活便利与舒适享受的配套设施。"
+      },
+      {
+        "word": "installation",
+        "scenario": "偏向大型机械设备或工业装置的安装场地。"
+      }
+    ],
+    "memory_hook": "fac（做）+ il(e) + ity（名词后缀），把做事情的各种硬件设备和场所建好，方便大家使用。",
+    "pos": "n."
+  },
+  {
+    "id": 1563,
+    "word": "function",
+    "phonetic": "/ˈfʌŋkʃn/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "某人或某物正经在运转的职责、功能和作用。",
+      "imagery": "想象一台精密咖啡机，按钮一按，内部齿轮转动，顺利煮出香浓咖啡，这干活、起作用的过程就是它在 function。"
+    },
+    "usages": [
+      {
+        "chunk": "serve a function",
+        "sentence": "Every button on the remote control serves a specific function.",
+        "translation": "遥控器上的每个按扭都有特定的作用。",
+        "role": "表发挥作用"
+      },
+      {
+        "chunk": "function properly",
+        "sentence": "The computer cannot function properly without the latest updates.",
+        "translation": "没有最新更新，这台电脑无法正常运行。",
+        "role": "表正常运转"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "faction",
+        "tip": "字母 u 变 a。faction 指党派或小集团，不要和功能搞混。"
+      },
+      {
+        "word": "friction",
+        "tip": "多了个 r。friction 是摩擦力，function 是功能。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "function",
+        "scenario": "强调机器正常运转或事物的实际功能。"
+      },
+      {
+        "word": "purpose",
+        "scenario": "侧重做事的目标、意图和为什么要做。"
+      },
+      {
+        "word": "role",
+        "scenario": "侧重人在团队或事物中扮演的角色和职责。"
+      }
+    ],
+    "memory_hook": "联想 function = “房客煮”咖啡，房客煮咖啡展现了他的生存功能。记住有 fun 有 action，就是好玩又在干活。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1564,
+    "word": "role",
+    "phonetic": "/roʊl/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "一个人在戏里、团队或社会中扮演的特定角色与分工。",
+      "imagery": "想象演员在片场穿上戏服，拿着剧本，在镜头前演好自己的角色。这就是每个人在生活舞台上的 role。"
+    },
+    "usages": [
+      {
+        "chunk": "play a role",
+        "sentence": "Good communication plays a vital role in any relationship.",
+        "translation": "良好的沟通在任何关系中都扮演着至关重要的角色。",
+        "role": "表起重要作用"
+      },
+      {
+        "chunk": "take on a role",
+        "sentence": "She is ready to take on a leadership role in the project.",
+        "translation": "她准备在这个项目中承担领导角色。",
+        "role": "表承担职责"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "roll",
+        "tip": "末尾多一个 l。roll 是滚动，role 是角色。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "role",
+        "scenario": "侧重社会角色、分工或演员饰演的角色。"
+      },
+      {
+        "word": "part",
+        "scenario": "较口语化，指某人在事件或戏剧中分担的一部分。"
+      },
+      {
+        "word": "function",
+        "scenario": "偏向机械、器官或系统的功能和作用。"
+      }
+    ],
+    "memory_hook": "读音像“肉”。为了演好这个 role，演员连夜背台词练到吃肉都觉得香。",
+    "pos": "n."
+  },
+  {
+    "id": 1565,
+    "word": "equip",
+    "phonetic": "/ɪˈkwɪp/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "给某人或某物配齐出发打怪所需的装备与技能。",
+      "imagery": "想象 RPG 游戏里，英雄出征前打开背包，把最强宝剑和护甲一件件往身上穿戴停当，这就叫 equip。"
+    },
+    "usages": [
+      {
+        "chunk": "be equipped with",
+        "sentence": "The new lab is equipped with state-of-the-art computers.",
+        "translation": "这间新实验室配备了最先进的电脑。",
+        "role": "表配备有"
+      },
+      {
+        "chunk": "equip for",
+        "sentence": "Education helps equip children for the future.",
+        "translation": "教育有助于为孩子们装备好应对未来的能力。",
+        "role": "表使具备能力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "equal",
+        "tip": "equal 是相等的，equip 末尾是 p，表示装备。"
+      },
+      {
+        "word": "escape",
+        "tip": "形近但完全不同，escape 是逃跑。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "equip",
+        "scenario": "强调实打实地配发硬件装备或技能训练。"
+      },
+      {
+        "word": "provide",
+        "scenario": "侧重提供、供给所需的东西，不一定是一套装备。"
+      },
+      {
+        "word": "furnish",
+        "scenario": "多用于给房间、房屋添置家具设备。"
+      }
+    ],
+    "memory_hook": "音似“椅快披”。快给椅子披上战袍，把装备 equip 好！",
+    "pos": "v."
+  },
+  {
+    "id": 1566,
+    "word": "equipment",
+    "phonetic": "/ɪˈkwɪpmənt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "干活、运动或搞科研时用的一整套大大小小设备、器材。",
+      "imagery": "走进消防局，整齐挂着的头盔、氧气瓶、高压水枪等一堆大件专业工具，合起来就是 equipment（注意是不可数名词）。"
+    },
+    "usages": [
+      {
+        "chunk": "heavy equipment",
+        "sentence": "The construction site is full of heavy equipment.",
+        "translation": "建筑工地上到处都是重型机械设备。",
+        "role": "表重型设备"
+      },
+      {
+        "chunk": "sports equipment",
+        "sentence": "Always check your safety equipment before rock climbing.",
+        "translation": "岩降前务必检查你的安全装备。",
+        "role": "表运动器材"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "instrument",
+        "tip": "instrument 指精密仪器或乐器，equipment 是整体的一堆设备。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "equipment",
+        "scenario": "总称各种机械、器材或设施，不可数。"
+      },
+      {
+        "word": "gear",
+        "scenario": "更日常、更酷，常指户外或运动装备（如 climbing gear）。"
+      },
+      {
+        "word": "tool",
+        "scenario": "指拿在手里干活的具体小工具。"
+      }
+    ],
+    "memory_hook": "equip 的名词版（加 ment），装备变装备集合，且记住它没有复数形式 s。",
+    "pos": "n."
+  },
+  {
+    "id": 1567,
+    "word": "tool",
+    "phonetic": "/tuːl/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "手里拿得动、用来修理或干粗活的各种具体小工具。",
+      "imagery": "打开电工师傅的工具箱，扳手、老虎钳、螺丝刀各就各位，这些握在手里能干活的家伙什就是 tool。"
+    },
+    "usages": [
+      {
+        "chunk": "a useful tool",
+        "sentence": "Language is a powerful tool for communication.",
+        "translation": "语言是交流的强大工具。",
+        "role": "表有用工具"
+      },
+      {
+        "chunk": "tools of the trade",
+        "sentence": "A good photographer always takes care of the tools of the trade.",
+        "translation": "优秀的摄影师总是爱护自己的吃饭家伙（专业工具）。",
+        "role": "表行当工具"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pool",
+        "tip": "把 t 改成 p 就是 pool（水池），注意区分。"
+      },
+      {
+        "word": "fool",
+        "tip": "把 t 改成 f 就是 fool（傻瓜），不要拿工具当傻瓜。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tool",
+        "scenario": "泛指手持的手工工具或抽象的办事手段。"
+      },
+      {
+        "word": "instrument",
+        "scenario": "偏向高精尖的科学仪器或音乐家手中的乐器。"
+      },
+      {
+        "word": "equipment",
+        "scenario": "指规模较大、成套的机械设备。"
+      }
+    ],
+    "memory_hook": "音似“图儿”。修东西时，先看图儿，再拿 tool（工具）。",
+    "pos": "n."
+  },
+  {
+    "id": 1568,
+    "word": "instrument",
+    "phonetic": "/ˈɪnstrəmənt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "需要精细操作的高档精密仪器或能奏出美妙音乐的乐器。",
+      "imagery": "想象实验室里科学家用显微镜观察细胞，或者音乐家闭眼拉小提琴，这种需要精细手艺和高精度造诣的器械就是 instrument。"
+    },
+    "usages": [
+      {
+        "chunk": "musical instrument",
+        "sentence": "Can you play any musical instrument?",
+        "translation": "你会弹奏任何乐器吗？",
+        "role": "表乐器"
+      },
+      {
+        "chunk": "surgical instruments",
+        "sentence": "The surgeon sterilized all the surgical instruments before the operation.",
+        "translation": "外科医生在手术前对所有手术器械进行了消毒。",
+        "role": "表精密器械"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "equipment",
+        "tip": "equipment 是大批量的设备，instrument 是精密的单一仪器或乐器。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "instrument",
+        "scenario": "指乐器或科学、医疗用的精密仪器。"
+      },
+      {
+        "word": "tool",
+        "scenario": "指日常用的普通手工具，不够高级。"
+      },
+      {
+        "word": "device",
+        "scenario": "偏向电子类或机械类的装置、小发明。"
+      }
+    ],
+    "memory_hook": "in（里面）+ stru（建造）+ ment，在内部精细建造的精密仪器/乐器。",
+    "pos": "n."
+  },
+  {
+    "id": 1569,
+    "word": "violinist",
+    "phonetic": "/ˌvaɪəˈlɪnɪst/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "专门拉小提琴的专业演奏家。",
+      "imagery": "音乐厅聚光灯下，一位燕尾服乐手把小提琴优雅地夹在下巴底下，弓弦摩擦流淌出悠扬乐声，他就是 violinist。"
+    },
+    "usages": [
+      {
+        "chunk": "lead violinist",
+        "sentence": "She works as the lead violinist in the city orchestra.",
+        "translation": "她是城市交响乐团的首席小提琴手。",
+        "role": "表首席提琴手"
+      },
+      {
+        "chunk": "talented violinist",
+        "sentence": "The young violinist received a standing ovation.",
+        "translation": "这位年轻的小提琴手赢得了全场起立鼓掌。",
+        "role": "表青年小提琴家"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pianist",
+        "tip": "弹钢琴的人是 pianist，拉小提琴的是 violinist。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "violinist",
+        "scenario": "特指拉小提琴的音乐家。"
+      },
+      {
+        "word": "musician",
+        "scenario": "泛指音乐家，范围更大，不限定某种乐器。"
+      }
+    ],
+    "memory_hook": "violin（小提琴）+ ist（…家/者），小提琴手就是 violinist。",
+    "pos": "n."
+  },
+  {
+    "id": 1570,
+    "word": "material",
+    "phonetic": "/məˈtɪriəl/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "造东西用的原材料，或者学习、开会要用的文字材料。",
+      "imagery": "裁缝面前成匹的丝绸布料，或是书桌上堆成小山的复习讲义，这些看得见摸得着的实体东西就是 material。"
+    },
+    "usages": [
+      {
+        "chunk": "raw material",
+        "sentence": "The factory imports raw materials from overseas.",
+        "translation": "这家工厂从海外进口原材料。",
+        "role": "表原材料"
+      },
+      {
+        "chunk": "study material",
+        "sentence": "All study materials will be provided on the first day.",
+        "translation": "所有学习资料将在第一天发给你们。",
+        "role": "表学习资料"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "maternal",
+        "tip": "maternal 是母亲的，material 是物质或材料，别看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "material",
+        "scenario": "既指物理材料，又指泛泛的文字阅读、研究资料。"
+      },
+      {
+        "word": "substance",
+        "scenario": "侧重物质的实体成分或本质内容。"
+      },
+      {
+        "word": "document",
+        "scenario": "特指正式的官方文件、文档档案。"
+      }
+    ],
+    "memory_hook": "mater（母亲）+ ial，大地母亲孕育出的万物，就是最原始的 material（材料）。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1571,
+    "word": "hammer",
+    "phonetic": "/ˈhæmər/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "重重砸钉子或敲打东西的铁锤（名词），或狠命敲打（动词）。",
+      "imagery": "装修时工长举起沉甸甸的铁锤，“砰、砰”两下把长钉子砸进墙里，这砸的动作和工具就是 hammer。"
+    },
+    "usages": [
+      {
+        "chunk": "hammer and nail",
+        "sentence": "He used a hammer to secure the loose wooden board.",
+        "translation": "他用锤子把松动的木板固定好了。",
+        "role": "表用锤子"
+      },
+      {
+        "chunk": "hammer out",
+        "sentence": "The two countries finally hammered out a trade agreement.",
+        "translation": "两国经过艰难谈判终于敲定了一项贸易协议。",
+        "role": "表反复磋商敲定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "humor",
+        "tip": "humor 是幽默，hammer 是大铁锤。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hammer",
+        "scenario": "指用锤子砸击，或引申为艰难敲定协议。"
+      },
+      {
+        "word": "hit",
+        "scenario": "泛指普通的打击、击打。"
+      },
+      {
+        "word": "strike",
+        "scenario": "较正式，指重击、罢工或敲钟。"
+      }
+    ],
+    "memory_hook": "音似“害妈”。用锤子（hammer）砸墙时动静太大，害妈受惊了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1572,
+    "word": "chat",
+    "phonetic": "/tʃæt/",
+    "unit": 32,
+    "core_vibe": {
+      "summary": "熟人之间轻松随意的闲聊、唠嗑与线上发微信。",
+      "imagery": "下午茶时间，两个闺蜜靠在沙发上边喝奶茶边八卦家长里短，有说有笑的温馨气氛就是 chat。"
+    },
+    "usages": [
+      {
+        "chunk": "have a chat",
+        "sentence": "Let's grab a coffee and have a chat this afternoon.",
+        "translation": "我们今天下午去喝杯咖啡聊聊天吧。",
+        "role": "表聊聊天"
+      },
+      {
+        "chunk": "chat online",
+        "sentence": "She likes to chat with her friends online after school.",
+        "translation": "她放学后喜欢在网上和朋友聊天。",
+        "role": "表线上聊天"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cat",
+        "tip": "少了个 h，cat 是猫，chat 是聊天。"
+      },
+      {
+        "word": "chart",
+        "tip": "多了一个 r，chart 是图表。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chat",
+        "scenario": "侧重轻松、非正式、随意的日常闲聊。"
+      },
+      {
+        "word": "talk",
+        "scenario": "泛指说话、交谈，可正式可严肃。"
+      },
+      {
+        "word": "gossip",
+        "scenario": "偏向八卦、说长道短、背后嚼舌头。"
+      }
+    ],
+    "memory_hook": "c（看）+ hat（帽子），看着帽子闲聊，这就是 chat（唠嗑）。",
+    "pos": "v. / n."
+  }
+]
