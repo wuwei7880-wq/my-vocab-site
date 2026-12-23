@@ -1,0 +1,1452 @@
+[
+  {
+    "id": 1751,
+    "word": "hobby",
+    "phonetic": "/ˈhɑːbi/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "业余时间全凭热爱去做的兴趣爱好",
+      "imagery": "周末窝在房间里拼高达模型、画画或者集邮，不知不觉几个小时就过去了，心里充满快乐。"
+    },
+    "usages": [
+      {
+        "chunk": "favorite hobby",
+        "sentence": "Photography is his favorite hobby.",
+        "translation": "摄影是他最喜欢的业余爱好。",
+        "role": "最喜欢的爱好"
+      },
+      {
+        "chunk": "take up a hobby",
+        "sentence": "I want to take up a new hobby like yoga.",
+        "translation": "我想培养一个新的爱好，比如瑜伽。",
+        "role": "培养爱好"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "happy",
+        "tip": "形近但意思不同，happy是快乐，hobby是爱好。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hobby",
+        "scenario": "指闲暇时做的个人爱好。"
+      },
+      {
+        "word": "interest",
+        "scenario": "范围更广，指感兴趣的领域，不一定需要动手去做。"
+      },
+      {
+        "word": "pastime",
+        "scenario": "消遣、娱乐活动。"
+      }
+    ],
+    "memory_hook": "好（ho）比（bby）快乐，有爱好（hobby）的生活才好比天堂。",
+    "pos": "n."
+  },
+  {
+    "id": 1752,
+    "word": "fresh",
+    "phonetic": "/freʃ/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "新鲜出炉、刚刚采摘或空气清新的生机勃勃感",
+      "imagery": "清晨推开窗户，大雨过后带着泥土芬芳的凉爽空气扑面而来，整个人瞬间清醒。"
+    },
+    "usages": [
+      {
+        "chunk": "fresh air",
+        "sentence": "Let's go outside and get some fresh air.",
+        "translation": "我们去户外呼吸点新鲜空气吧。",
+        "role": "新鲜空气"
+      },
+      {
+        "chunk": "fresh fruit",
+        "sentence": "Eat more fresh fruit to stay healthy.",
+        "translation": "多吃新鲜水果来保持健康。",
+        "role": "新鲜水果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flesh",
+        "tip": "l变成sh？注意flesh是肉体，fresh是新鲜的，中间有r。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fresh",
+        "scenario": "指食物新鲜或空气清新。"
+      },
+      {
+        "word": "new",
+        "scenario": "指物品刚买的或刚制造出来的，不是旧的。"
+      },
+      {
+        "word": "recent",
+        "scenario": "指时间上发生在不久前的事。"
+      }
+    ],
+    "memory_hook": "f-r-e-s-h，带r的“飞速（fast）”新鲜蔬菜，刚从菜地里飞奔到餐桌上。",
+    "pos": "adj."
+  },
+  {
+    "id": 1753,
+    "word": "refresh",
+    "phonetic": "/rɪˈfreʃ/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "给疲惫的身体或网页充个电，瞬间恢复清爽活力",
+      "imagery": "大热天冲了个凉水澡，或者疯狂按F5键刷新网页，屏幕上的数据瞬间焕然一新。"
+    },
+    "usages": [
+      {
+        "chunk": "refresh the page",
+        "sentence": "If it doesn't load, please refresh the page.",
+        "translation": "如果不加载，请刷新页面。",
+        "role": "刷新网页"
+      },
+      {
+        "chunk": "refresh one's memory",
+        "sentence": "Let me check my notes to refresh my memory.",
+        "translation": "让我看下笔记来恢复一下记忆。",
+        "role": "唤醒记忆"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fresh",
+        "tip": "refresh就是在fresh前面加了re-（重新），表示重新变新鲜。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "refresh",
+        "scenario": "使恢复精力，或指网页刷新。"
+      },
+      {
+        "word": "renew",
+        "scenario": "更新、延长合同或使期满失效的事物复苏。"
+      },
+      {
+        "word": "recharge",
+        "scenario": "给电池充电，或给人的精神充电。"
+      }
+    ],
+    "memory_hook": "re（重新）+ fresh（新鲜）= 重新变得新鲜，给大脑或网页“充个电”。",
+    "pos": "v."
+  },
+  {
+    "id": 1754,
+    "word": "refreshment",
+    "phonetic": "/rɪˈfreʃmənt/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "像给快没电的身体充了一口气，瞬间整个人又活过来了。",
+      "imagery": "想象烈日下跑完步，大汗淋漓时突然咬下一口冰镇多汁的西瓜，那股清凉直冲脑门，暑气烟消云散，身体重新满血复活。"
+    },
+    "usages": [
+      {
+        "chunk": "light refreshment",
+        "sentence": "Light refreshments will be served after the meeting.",
+        "translation": "会后将提供清淡的点心和饮品。",
+        "role": "茶歇点心"
+      },
+      {
+        "chunk": "find refreshment",
+        "sentence": "She went for a walk in the woods to find refreshment.",
+        "translation": "她去树林里散步以恢复精神。",
+        "role": "恢复精力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "refinement",
+        "tip": "少了个h，变成fine（精致），意思是优雅与精致，别和提神解渴弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "refreshment",
+        "scenario": "强调身体或精神上的补给与焕发，也可指吃喝的点心。"
+      },
+      {
+        "word": "recreation",
+        "scenario": "强调通过娱乐活动来放松身心，而非吃喝。"
+      }
+    ],
+    "memory_hook": "re（重新）+ fresh（新鲜）+ ment（名词后缀）= 重新变得新鲜的东西，即提神之物或茶点。",
+    "pos": "n."
+  },
+  {
+    "id": 1755,
+    "word": "renew",
+    "phonetic": "/rɪˈnuː/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "把快过期的老旧东西拿去换新或续费，让它复活再用一次。",
+      "imagery": "你拿着那张快要失效的健身卡去前台，工作人员咔嚓一声盖了新章，有效期直接往后延了一年，又可以开开心心去撸铁了。"
+    },
+    "usages": [
+      {
+        "chunk": "renew a contract",
+        "sentence": "We decided to renew our lease for another year.",
+        "translation": "我们决定把租约续签一年。",
+        "role": "续签合同"
+      },
+      {
+        "chunk": "renew a passport",
+        "sentence": "You need to renew your passport before traveling.",
+        "translation": "你出行前需要更新护照。",
+        "role": "更新证件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "review",
+        "tip": "v就是看（view），意思是回顾检查；n是新（new），意思是更新续签。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "renew",
+        "scenario": "最正宗的续签、延长有效期或使重获新生。"
+      },
+      {
+        "word": "restore",
+        "scenario": "侧重于把损坏或破旧的东西修复到原来的好状态。"
+      }
+    ],
+    "memory_hook": "re（再次）+ new（新的）= 让旧东西变成新的，也就是续期、更新。",
+    "pos": "v."
+  },
+  {
+    "id": 1756,
+    "word": "thick",
+    "phonetic": "/θɪk/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "横向距离很大，捏起来厚实的，或者液体浓稠得化不开。",
+      "imagery": "冬夜里妈妈熬的浓汤，勺子插进去居然能立住不倒；或者是那本压箱底的厚重英汉大词典，拿起来沉甸甸的。"
+    },
+    "usages": [
+      {
+        "chunk": "thick fog",
+        "sentence": "A thick fog rolled in and we couldn't see the road.",
+        "translation": "浓雾滚滚而来，我们连路都看不清了。",
+        "role": "形容雾大"
+      },
+      {
+        "chunk": "thick skin",
+        "sentence": "You need a thick skin to survive in show business.",
+        "translation": "在娱乐圈混，你得脸皮厚一点才行。",
+        "role": "形容脸皮厚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thin",
+        "tip": "长得只差一个字母，thin是薄的、瘦的，thick是相反的厚重、浓稠。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thick",
+        "scenario": "最常用的厚、浓稠、粗（指物体横截面大）。"
+      },
+      {
+        "word": "dense",
+        "scenario": "强调内部颗粒挤得很紧，不留空隙。"
+      }
+    ],
+    "memory_hook": "发音像“吸客”，厚厚的东西才能吸引顾客来买大部头大衣。",
+    "pos": "adj."
+  },
+  {
+    "id": 1757,
+    "word": "dense",
+    "phonetic": "/dens/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "人或东西挤得密密麻麻，连风都透不过气来。",
+      "imagery": "清晨走进原始森林，头顶的树冠把阳光挡得严严实实，四周全是大树，连走个路都要侧着身子挤过去。"
+    },
+    "usages": [
+      {
+        "chunk": "dense population",
+        "sentence": "Hong Kong has a very dense population.",
+        "translation": "香港的人口密度非常大。",
+        "role": "人口稠密"
+      },
+      {
+        "chunk": "dense forest",
+        "sentence": "The hikers got lost in the dense forest.",
+        "translation": "徒步者在密林里迷路了。",
+        "role": "森林茂密"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dance",
+        "tip": "把e换成a就是跳舞（dance），千万别把dense（稠密）写成跳舞。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dense",
+        "scenario": "强调挤得密不透风，人多或物密皆可。"
+      },
+      {
+        "word": "crowded",
+        "scenario": "纯粹指人多拥挤，多用于空间或街道。"
+      }
+    ],
+    "memory_hook": "灯丝（dns谐音）缠绕得密密麻麻，才能发光，所以 dense 是密集的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1758,
+    "word": "density",
+    "phonetic": "/ˈdensəti/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "物质挤在一起的紧密程度，物理课上常算的那个密度。",
+      "imagery": "把同样重量的铁块和棉花分别塞进两个一样大的盒子里，铁块那盒沉得压手，这就是因为它的密度高得吓人。"
+    },
+    "usages": [
+      {
+        "chunk": "high density",
+        "sentence": "High density housing can save urban land.",
+        "translation": "高密度住宅可以节约城市土地。",
+        "role": "高密度"
+      },
+      {
+        "chunk": "population density",
+        "sentence": "The map shows the population density of the country.",
+        "translation": "这张地图显示了该国的人口密度。",
+        "role": "人口密度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dentist",
+        "tip": "牙医（dentist）只差几个字母，别把人口密度说成人口牙医。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "density",
+        "scenario": "专业的密度、稠密程度表达。"
+      },
+      {
+        "word": "compactness",
+        "scenario": "强调结构紧凑、压实。"
+      }
+    ],
+    "memory_hook": "dense（稠密的）+ ity（名词后缀）= 稠密性，即密度。",
+    "pos": "n."
+  },
+  {
+    "id": 1759,
+    "word": "mild",
+    "phonetic": "/maɪld/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "不冷不热、不急不躁，像春风拂面一样的温柔舒适。",
+      "imagery": "春天午后的阳光洒在身上，既没有夏天的毒辣，也没有冬天的刺骨；咬一口微甜的奶油面包，口感温和得刚刚好。"
+    },
+    "usages": [
+      {
+        "chunk": "mild weather",
+        "sentence": "We are enjoying a very mild winter this year.",
+        "translation": "我们今年过了一个非常温和的冬天。",
+        "role": "气候温和"
+      },
+      {
+        "chunk": "mild criticism",
+        "sentence": "She only offered a mild criticism of his work.",
+        "translation": "她对他的工作只提出了温和的批评。",
+        "role": "委婉批评"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mind",
+        "tip": "把l换成n就是大脑（mind），mild带有l说明人或天气很柔和像微风。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mild",
+        "scenario": "指气候、性格或味道温和不刺激。"
+      },
+      {
+        "word": "gentle",
+        "scenario": "侧重于动作和对待人的轻柔、有礼貌。"
+      }
+    ],
+    "memory_hook": "买的（maild谐音）冰淇淋化得温和不冰牙，口感很mild（温和）。",
+    "pos": "adj."
+  },
+  {
+    "id": 1760,
+    "word": "gentle",
+    "phonetic": "/ˈdʒentl/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "下手轻声轻气、绝不粗鲁，生怕弄疼或吓到别人的温柔。",
+      "imagery": "猫奴把刚捡来的流浪小奶猫托在手心，生怕捏重了一点，用两根手指轻轻地顺着它的脊背捋毛，眼神里全是宠溺。"
+    },
+    "usages": [
+      {
+        "chunk": "gentle touch",
+        "sentence": "A gentle touch can comfort a crying baby.",
+        "translation": "温柔的抚摸能安慰哭泣的婴儿。",
+        "role": "轻柔的触碰"
+      },
+      {
+        "chunk": "gentle breeze",
+        "sentence": "A gentle breeze was blowing from the sea.",
+        "translation": "海面上吹来一阵轻柔的微风。",
+        "role": "徐徐微风"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "genteel",
+        "tip": "拼写多了一个e，意思是假装上流社会的假斯文，别搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gentle",
+        "scenario": "最常用的温和、轻柔、不粗暴。"
+      },
+      {
+        "word": "tender",
+        "scenario": "侧重于感情深处的柔情、疼爱或肉质鲜嫩。"
+      }
+    ],
+    "memory_hook": "来自 gentleman（绅士）的词根，绅士做人做事自然是 gentle（温和有礼）的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1761,
+    "word": "gently",
+    "phonetic": "/ˈdʒentli/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "动作放慢放轻，像怕惊醒熟睡婴儿般的小心翼翼。",
+      "imagery": "深夜你推开卧室的门，蹑手蹑脚地走进去，把掉在床边的被子轻轻往上提了提，全程没有发出一点声音。"
+    },
+    "usages": [
+      {
+        "chunk": "gently tap",
+        "sentence": "She gently tapped on the wooden door.",
+        "translation": "她轻轻地敲了敲木门。",
+        "role": "轻轻敲击"
+      },
+      {
+        "chunk": "gently shake",
+        "sentence": "Gently shake the bottle before taking the medicine.",
+        "translation": "服药前请轻轻摇匀药瓶。",
+        "role": "轻柔摇晃"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "genuinely",
+        "tip": "副词长得很像，但genuinely是真诚地，gently是温柔地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gently",
+        "scenario": "以温柔、不粗鲁的方式做某事。"
+      },
+      {
+        "word": "softly",
+        "scenario": "侧重于声音轻柔或触感轻柔。"
+      }
+    ],
+    "memory_hook": "gentle（温柔的）+ ly（副词后缀）= 温柔地、小心翼翼地。",
+    "pos": "adv."
+  },
+  {
+    "id": 1762,
+    "word": "gentleman",
+    "phonetic": "/ˈdʒentlmən/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "风度翩翩、懂得体贴照顾别人的体面男子。",
+      "imagery": "下雨天，一个穿着西装的男人不仅自己打伞，还顺手帮旁边抱小孩的陌生大姐挡住斜飞的雨丝，上车时默默用手挡住车门框顶端。"
+    },
+    "usages": [
+      {
+        "chunk": "be a gentleman",
+        "sentence": "Open the door for her, be a gentleman.",
+        "translation": "给她开门，表现得像个绅士点。",
+        "role": "表现得像个绅士"
+      },
+      {
+        "chunk": "ladies and gentlemen",
+        "sentence": "Ladies and gentlemen, welcome on board.",
+        "translation": "女士们先生们，欢迎登机。",
+        "role": "女士们先生们"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gentlewoman",
+        "tip": "男士（man）换成女士（woman）就是淑女或贵妇，词根一样但性别不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gentleman",
+        "scenario": "特指有礼貌、讲仪表的正派男子。"
+      },
+      {
+        "word": "polite man",
+        "scenario": "纯粹指有礼貌的普通男人，不如gentleman有文化内涵。"
+      }
+    ],
+    "memory_hook": "gentle（温和的）+ man（男人）= 温柔有礼的男人，即绅士。",
+    "pos": "n."
+  },
+  {
+    "id": 1763,
+    "word": "tender",
+    "phonetic": "/ˈtendə(r)/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "一掐就出水、一碰就心疼的极度娇嫩与深情。",
+      "imagery": "刚出锅的牛排，用刀轻轻一划就切开了，里面粉红鲜嫩、汁水四溢；或者母亲看生病熟睡孩子的眼神，充满了无限的疼爱与怜惜。"
+    },
+    "usages": [
+      {
+        "chunk": "tender age",
+        "sentence": "He left home at the tender age of fifteen.",
+        "translation": "他十五岁时就稚气未脱地离家远行了。",
+        "role": "年幼时期"
+      },
+      {
+        "chunk": "tender meat",
+        "sentence": "Marinating the beef will make it more tender.",
+        "translation": "腌制牛肉会使它更嫩。",
+        "role": "肉质鲜嫩"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vendor",
+        "tip": "v开头的是小贩（vendor），t开头的是tender（温柔的/嫩的），首字母不同意思差十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tender",
+        "scenario": "形容肉质极其细嫩，或感情极其柔情、疼爱。"
+      },
+      {
+        "word": "soft",
+        "scenario": "单纯指摸上去不硬，没有深情或鲜嫩的含义。"
+      }
+    ],
+    "memory_hook": "太（ten）的（der）嫩了！这块牛排 tender 得让人忍不住流口水。",
+    "pos": "adj."
+  },
+  {
+    "id": 1764,
+    "word": "soft",
+    "phonetic": "/sɒft/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "没有硬度、不扎手、摸起来或听起来很舒服的温柔质感。",
+      "imagery": "想象你把脸埋进刚刚晒过太阳的蓬松羽绒枕头里，那种毫无抵抗力的下陷感和无比温柔的包容感。"
+    },
+    "usages": [
+      {
+        "chunk": "soft skin",
+        "sentence": "She used lotion to keep her hands soft.",
+        "translation": "她用润肤露来保持双手的柔嫩。",
+        "role": "形容触感"
+      },
+      {
+        "chunk": "soft music",
+        "sentence": "Soft jazz played quietly in the background.",
+        "translation": "轻柔的爵士乐在背景中静静地播放着。",
+        "role": "形容声音"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shift",
+        "tip": "字母 i 代替 o，意思是移动、转变，千万别看成软。"
+      },
+      {
+        "word": "sort",
+        "tip": "字母 r 代替 f，意思是分类、种类，不要搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "soft",
+        "scenario": "强调触感、声音或性格的温柔、不生硬。"
+      },
+      {
+        "word": "gentle",
+        "scenario": "多用于形容人的态度、动作很温和，不粗鲁。"
+      },
+      {
+        "word": "tender",
+        "scenario": "常形容肉质鲜嫩，或情感上的细腻、柔情似水。"
+      }
+    ],
+    "memory_hook": "联想 sound（声音），把 ou 换成 of 加上 s 就是 soft，温温柔柔的声音。",
+    "pos": "adj."
+  },
+  {
+    "id": 1765,
+    "word": "health",
+    "phonetic": "/helθ/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "身体和精神没有毛病、充满活力的整体健康状态。",
+      "imagery": "一个精神奕奕的人在清晨的阳光下大口呼吸，身体每个细胞都通畅轻盈，充满对生活的掌控感。"
+    },
+    "usages": [
+      {
+        "chunk": "good health",
+        "sentence": "Eating well is essential for good health.",
+        "translation": "饮食健康对于保持身体健康至关重要。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "health care",
+        "sentence": "The government is improving health care services.",
+        "translation": "政府正在改善医疗保健服务。",
+        "role": "复合词应用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wealth",
+        "tip": "w 代替 h，财富与健康常连在一起出现，但开头字母不同。"
+      },
+      {
+        "word": "stealth",
+        "tip": "st 开头，意思是秘密潜行，长得像但毫无关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "health",
+        "scenario": "最基础、最通用的健康状态名词。"
+      },
+      {
+        "word": "wellness",
+        "scenario": "强调积极追求身心平衡的生活方式和整体安康。"
+      }
+    ],
+    "memory_hook": "heal（治愈）加上名词后缀 th，治愈好了，自然就有了 health 健康。",
+    "pos": "n."
+  },
+  {
+    "id": 1766,
+    "word": "healthy",
+    "phonetic": "/ˈhelθi/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "吃得对、气色好、浑身有劲儿的健康状态。",
+      "imagery": "一个常去健身房、脸色红润、餐盘里总是满满新鲜蔬菜沙拉和鸡胸肉的阳光青年。"
+    },
+    "usages": [
+      {
+        "chunk": "healthy lifestyle",
+        "sentence": "A healthy lifestyle includes regular exercise and sleep.",
+        "translation": "健康的生活方式包括规律的运动和睡眠。",
+        "role": "形容生活"
+      },
+      {
+        "chunk": "healthy diet",
+        "sentence": "Try to maintain a healthy diet with less sugar.",
+        "translation": "尽量保持少糖的健康饮食习惯。",
+        "role": "形容饮食"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wealthy",
+        "tip": "w 开头，意为有钱的，别把健康和财富的形容词搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "healthy",
+        "scenario": "最常用的健康形容词，人、食物、生活方式都能用。"
+      },
+      {
+        "word": "wholesome",
+        "scenario": "多形容对身心健康有益的、纯净朴实的事物或食物。"
+      }
+    ],
+    "memory_hook": "health（健康）加上形容词后缀 y，变成健康的，非常直观。",
+    "pos": "adj."
+  },
+  {
+    "id": 1767,
+    "word": "well-being",
+    "phonetic": "/ˈwel ˈbiːɪŋ/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "不仅没病，而且心里踏实、生活舒心的幸福安康感。",
+      "imagery": "周末午后，你坐在窗前喝着热茶，外面微风不燥，内心感到无比的安宁、满足与安全。"
+    },
+    "usages": [
+      {
+        "chunk": "mental well-being",
+        "sentence": "Yoga and meditation can improve your mental well-being.",
+        "translation": "瑜伽和冥想能够改善你的心理健康与幸福感。",
+        "role": "复合搭配"
+      },
+      {
+        "chunk": "sense of well-being",
+        "sentence": "Walking in nature boosts my overall sense of well-being.",
+        "translation": "在大自然中散步提升了我整体的幸福感。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "well-behaving",
+        "tip": "容易误写成行为良好的词组，注意 well-being 是独立的名词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "well-being",
+        "scenario": "强调全方位的身心舒适、幸福和生活质量。"
+      },
+      {
+        "word": "welfare",
+        "scenario": "多指福利、社会救济或群体的生存保障。"
+      },
+      {
+        "word": "happiness",
+        "scenario": "侧重具体事件带来的快乐或情绪上的幸福感。"
+      }
+    ],
+    "memory_hook": "well（好）+ being（存在），活得很好、状态很好，就是幸福安康。",
+    "pos": "n."
+  },
+  {
+    "id": 1768,
+    "word": "nutrition",
+    "phonetic": "/njuˈtrɪʃn/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "食物转化成身体养分的营养学过程和实质。",
+      "imagery": "营养学家正拿着食物成分表，仔细分析盘子里的碳水、蛋白质和维生素是如何滋养身体细胞的。"
+    },
+    "usages": [
+      {
+        "chunk": "good nutrition",
+        "sentence": "Children need good nutrition for proper growth.",
+        "translation": "儿童需要良好的营养来保证正常发育。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "nutrition facts",
+        "sentence": "Always check the nutrition facts on food packaging.",
+        "translation": "买包装食品时一定要查看营养成分表。",
+        "role": "常见生活搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nutrient",
+        "tip": "指具体的某一种营养素，而 nutrition 是指营养或营养学整体。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nutrition",
+        "scenario": "泛指营养、营养成分或营养学。"
+      },
+      {
+        "word": "nourishment",
+        "scenario": "更偏向文学色彩或物理上的滋养、养分。"
+      }
+    ],
+    "memory_hook": "词根nutri（滋养）+ tion（名词后缀），为身体提供滋养的东西就是营养。",
+    "pos": "n."
+  },
+  {
+    "id": 1769,
+    "word": "protein",
+    "phonetic": "/ˈprəʊtiːn/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "长肌肉、补气力、练出线条不可或缺的蛋白质。",
+      "imagery": "健身达人摇晃着蛋白粉摇摇杯，准备在力量训练后咕嘟咕嘟喝下去修复撕裂的肌肉纤维。"
+    },
+    "usages": [
+      {
+        "chunk": "high protein",
+        "sentence": "Eggs and chicken breast are high in protein.",
+        "translation": "鸡蛋和鸡胸肉富含高蛋白质。",
+        "role": "营养搭配"
+      },
+      {
+        "chunk": "protein shake",
+        "sentence": "He drinks a protein shake after every workout.",
+        "translation": "他每次健身完都会喝一杯蛋白奶昔。",
+        "role": "健身日常"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "proton",
+        "tip": "物理学里的质子，拼写极像，千万别把吃进肚子里的蛋白质当成原子核粒子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "protein",
+        "scenario": "营养学与健身中指代蛋白质的唯一标准词。"
+      }
+    ],
+    "memory_hook": "谐音“扑肉填”，想要长肉、填补肌肉，就得多吃 protein（蛋白质）。",
+    "pos": "n."
+  },
+  {
+    "id": 1770,
+    "word": "vegetarian",
+    "phonetic": "/ˌvedʒəˈteəriən/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "只吃蔬菜谷物、不碰荤腥的素食主义者或素食的。",
+      "imagery": "餐桌上摆满了绿油油的沙拉、烤时蔬和牛油果，完全不见任何肉类的踪影。"
+    },
+    "usages": [
+      {
+        "chunk": "strict vegetarian",
+        "sentence": "She has been a strict vegetarian for five years.",
+        "translation": "她已经严格吃素五年了。",
+        "role": "修饰人群"
+      },
+      {
+        "chunk": "vegetarian diet",
+        "sentence": "A vegetarian diet can be very healthy if planned well.",
+        "translation": "如果规划得当，素食饮食也可以非常健康。",
+        "role": "修饰饮食"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vegetable",
+        "tip": "蔬菜是名词，而 vegetarian 既可指吃蔬菜的人，也可指素食的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vegetarian",
+        "scenario": "泛指不吃肉的素食者（通常可包含蛋奶）。"
+      },
+      {
+        "word": "vegan",
+        "scenario": "严格素食主义者，不仅不吃肉，连鸡蛋、牛奶、蜂蜜等一切动物制品都不碰。"
+      }
+    ],
+    "memory_hook": "vegetable（蔬菜）去掉 able 加上 arian，变成专吃蔬菜的素食者。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1771,
+    "word": "fit",
+    "phonetic": "/fɪt/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "尺码正合适、衣服穿得下，或者身体结实健康的状态。",
+      "imagery": "新买的牛仔裤穿上身，腰身和长短简直严丝合缝，照镜子发现身材紧致健美，太合身了。"
+    },
+    "usages": [
+      {
+        "chunk": "keep fit",
+        "sentence": "Jogging every morning helps me keep fit.",
+        "translation": "每天早晨慢跑帮助我保持身体健康和体形。",
+        "role": "健康搭配"
+      },
+      {
+        "chunk": "fit into",
+        "sentence": "I can finally fit into my old jeans.",
+        "translation": "我终于穿得下我那条旧牛仔裤了。",
+        "role": "动词短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "feet",
+        "tip": "双脚（foot的复数），长得很像，但发音和意思完全不同。"
+      },
+      {
+        "word": "fat",
+        "tip": "元音字母是 a，意思是胖的，和 fit（健美的/合适的）要分清。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fit",
+        "scenario": "强调身体健美结实，或尺寸大小正合适。"
+      },
+      {
+        "word": "healthy",
+        "scenario": "侧重没有生病、机能正常的健康。"
+      },
+      {
+        "word": "appropriate",
+        "scenario": "正式用语，指场合或时机合适、恰当。"
+      }
+    ],
+    "memory_hook": "短小精悍的三个字母，衣服尺寸合适（fit），身体保持健美（fit），一词多用。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 1772,
+    "word": "exercise",
+    "phonetic": "/ˈeksəsaɪz/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "为了身体健康或技能熟练而进行的大汗淋漓的锻炼。",
+      "imagery": "傍晚的跑道上，人们穿着运动鞋挥汗如雨，有节奏地摆臂跑步，或者在健身房举铁锻炼。"
+    },
+    "usages": [
+      {
+        "chunk": "do exercise",
+        "sentence": "It is important to do exercise every day.",
+        "translation": "每天进行锻炼是很重要的。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "physical exercise",
+        "sentence": "Regular physical exercise reduces stress.",
+        "translation": "规律的体育锻炼能够减轻压力。",
+        "role": "专业搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exorcise",
+        "tip": "意思是驱魔、驱邪，拼写极其相似，千万别在英语作业里把锻炼写成驱魔。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exercise",
+        "scenario": "最日常的词，泛指各种形式的体育锻炼或练习。"
+      },
+      {
+        "word": "workout",
+        "scenario": "多指在健身房进行的有针对性的高强度体能训练。"
+      },
+      {
+        "word": "training",
+        "scenario": "强调有系统、有目标的专业训练（如技能或竞技训练）。"
+      }
+    ],
+    "memory_hook": "ex（出来）+ ercise（联想iceland冰岛），把身体里的懒惰和汗水逼出来，就是 exercise 锻炼。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1773,
+    "word": "gym",
+    "phonetic": "/dʒɪm/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "摆满哑铃、跑步机和器械、让人挥汗塑形的健身房。",
+      "imagery": "推开沉重的玻璃门，耳边是动感的音乐和铁片碰撞的哐当声，四周到处是正在努力撸铁的人。"
+    },
+    "usages": [
+      {
+        "chunk": "go to the gym",
+        "sentence": "I go to the gym three times a week.",
+        "translation": "我一周去三次健身房。",
+        "role": "高频日常"
+      },
+      {
+        "chunk": "gym member",
+        "sentence": "Gym members get a free health checkup.",
+        "translation": "健身房会员可以享受免费体检。",
+        "role": "复合搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "jam",
+        "tip": "果酱或交通拥堵，发音相似但拼写完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gym",
+        "scenario": "口语中最常用的健身房、室内体育馆简称。"
+      },
+      {
+        "word": "fitness center",
+        "scenario": "更正式、更全方位的现代综合健身中心。"
+      }
+    ],
+    "memory_hook": "gym 是 gymnasium（体育馆）的极简缩写，三个字母，直奔健身房。",
+    "pos": "n."
+  },
+  {
+    "id": 1774,
+    "word": "gymnasium",
+    "phonetic": "/dʒɪmˈneɪziəm/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "专门挥汗如雨的室内运动场，充满了铁块碰撞声。",
+      "imagery": "一个宽敞、挂着巨幅篮球架和攀爬绳的室内大厅，空气里弥漫着橡胶味和荷尔蒙的气息，人们穿着背心在里面举铁、跑步。"
+    },
+    "usages": [
+      {
+        "chunk": "go to the gymnasium",
+        "sentence": "He spends two hours in the gymnasium every single day.",
+        "translation": "他每天雷打不动地去健身房待两个小时。",
+        "role": "日常健身"
+      },
+      {
+        "chunk": "school gymnasium",
+        "sentence": "The basketball game will be held in the school gymnasium.",
+        "translation": "篮球比赛将在学校的体育馆举行。",
+        "role": "场地定位"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gymnast",
+        "tip": "结尾是 -nast 而不是 -nasium，指“体操运动员”而不是体育馆。"
+      },
+      {
+        "word": "germanium",
+        "tip": "形近但意思是“锗”，中间多了一个字母 r，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gym",
+        "scenario": "口语中最常用的简称，简单省事。"
+      },
+      {
+        "word": "sports hall",
+        "scenario": "英式英语中更偏向大型综合室内场馆的说法。"
+      }
+    ],
+    "memory_hook": "联想记忆：gym（健身）加上结尾 -nasium（大地方），合起来就是大名鼎鼎的室内体育馆。",
+    "pos": "n."
+  },
+  {
+    "id": 1775,
+    "word": "suit",
+    "phonetic": "/suːt/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "量身定做的衣服，或者恰到好处地合你心意。",
+      "imagery": "一套剪裁笔挺、面料高级的西装革履，穿在身上严丝合缝；或者某件事就像这套衣服一样，完美契合你的需求。"
+    },
+    "usages": [
+      {
+        "chunk": "wear a suit",
+        "sentence": "All the managers have to wear a suit to the annual meeting.",
+        "translation": "所有经理参加年会都必须穿西装。",
+        "role": "商务正装"
+      },
+      {
+        "chunk": "suit someone",
+        "sentence": "Does this time and place suit you?",
+        "translation": "这个时间和地点对你合适吗？",
+        "role": "合适恰当"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "suite",
+        "tip": "发音相同但拼写多了一个 e，意思是套房或一套家具。"
+      },
+      {
+        "word": "sweet",
+        "tip": "元音组合颠倒了，意思是甜的，千万别写混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suit",
+        "scenario": "强调完美契合某人的需求或时间。"
+      },
+      {
+        "word": "fit",
+        "scenario": "多指衣服尺寸大小合适，或者物理上的安装贴合。"
+      }
+    ],
+    "memory_hook": "一套高级西装（suit）穿在身上，既体面又合身（suit），一词两用。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1776,
+    "word": "suitable",
+    "phonetic": "/ˈsuːtəbl/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "刚刚好、挑不出毛病的合适与对味。",
+      "imagery": "在茫茫鞋海中终于找到一双尺码、颜色、场合都完美对号入座的鞋子，心里暗暗感叹：这就是我要找的。"
+    },
+    "usages": [
+      {
+        "chunk": "suitable for",
+        "sentence": "This movie is not suitable for children under thirteen.",
+        "translation": "这部电影不适合十三岁以下的儿童观看。",
+        "role": "不宜适用"
+      },
+      {
+        "chunk": "find a suitable candidate",
+        "sentence": "We are still trying to find a suitable candidate for the position.",
+        "translation": "我们仍在努力为这个职位寻找合适的人选。",
+        "role": "寻找人选"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "subtle",
+        "tip": "拼写大不相同，subtle 表示微妙的，千万别把 suitable 读成发 b 的音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suitable",
+        "scenario": "强调满足某种特定标准或场合的需要。"
+      },
+      {
+        "word": "appropriate",
+        "scenario": "更正式、更讲究场合得体性的合适。"
+      }
+    ],
+    "memory_hook": "由 suit（合适）派生而来，加上后缀 -able（能够……的），就是“能够让人觉得合适的”形容词。",
+    "pos": "adj."
+  },
+  {
+    "id": 1777,
+    "word": "suite",
+    "phonetic": "/swiːt/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "成套的豪华房间或成套的高档家具。",
+      "imagery": "走入五星级酒店的高级套房，推开门先是富丽堂皇的客厅，往里走是独立卧室和按摩浴缸，一切都是豪华的成套配置。"
+    },
+    "usages": [
+      {
+        "chunk": "honeymoon suite",
+        "sentence": "They upgraded us to the honeymoon suite for free.",
+        "translation": "他们免费把我们的房间升级成了蜜月套房。",
+        "role": "高级套房"
+      },
+      {
+        "chunk": "office suite",
+        "sentence": "Our company just rented a new software office suite.",
+        "translation": "我们公司刚租了一套全新的办公软件套件。",
+        "role": "软件套件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "suit",
+        "tip": "少了一个 e，意思是西装或适合，发音也变成了 /suːt/。"
+      },
+      {
+        "word": "sweet",
+        "tip": "中间多了一个 e，意思是甜的，发音完全一样，属于同音异形词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suite",
+        "scenario": "专指连在一起的套房或成套设备。"
+      },
+      {
+        "word": "apartment",
+        "scenario": "指普通的独立公寓住宅，不一定带豪华套房属性。"
+      }
+    ],
+    "memory_hook": "比普通的 suit（西装）多穿一件衣服（多一个 e），房间也从单间变成了高级大套房（suite）。",
+    "pos": "n."
+  },
+  {
+    "id": 1778,
+    "word": "exhaust",
+    "phonetic": "/ɪɡˈzɔːst/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "把油箱抽干、把精力榨干，彻底用光。",
+      "imagery": "一辆老旧汽车在沙漠里狂奔，油表指针归零，引擎冒出最后一缕白烟；或者一个人加班到深夜，脑子完全宕机，电量见底。"
+    },
+    "usages": [
+      {
+        "chunk": "exhaust resources",
+        "sentence": "We must not exhaust the earth's natural resources.",
+        "translation": "我们绝不能耗尽地球的自然资源。",
+        "role": "资源耗尽"
+      },
+      {
+        "chunk": "car exhaust",
+        "sentence": "The air quality is ruined by heavy car exhaust in the city.",
+        "translation": "城市的空气质量被大量汽车尾气毁了。",
+        "role": "汽车尾气"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exhibit",
+        "tip": "形近但意思是展览、陈列，不要把它们记混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exhaust",
+        "scenario": "强调彻底抽干、用尽资源或精力。"
+      },
+      {
+        "word": "deplete",
+        "scenario": "多用于正式文体中形容资源或资金的逐渐枯竭。"
+      }
+    ],
+    "memory_hook": "ex（往外）+ haust（抽干），像抽水机一样把水全抽到外面去，结果就是耗尽、榨干。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1779,
+    "word": "exhausted",
+    "phonetic": "/ɪɡˈzɔːstɪd/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "整个人像泄了气的皮球，累到灵魂出窍。",
+      "imagery": "跑完马拉松冲过终点线的那一刻，双腿像灌了铅一样瘫倒在草地上，大口喘气，连说话的力气都没有了。"
+    },
+    "usages": [
+      {
+        "chunk": "completely exhausted",
+        "sentence": "I was completely exhausted after working a twelve-hour shift.",
+        "translation": "上了十二个小时的班后，我整个人累瘫了。",
+        "role": "精疲力竭"
+      },
+      {
+        "chunk": "feel exhausted",
+        "sentence": "Parents often feel exhausted at the end of the day.",
+        "translation": "父母们在一天结束时往往感到筋疲力尽。",
+        "role": "极度疲惫"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exhausting",
+        "tip": "结尾是 -ing 表示“令人疲惫的”（主语是事物），而 -exhausted 表示“感到疲惫的”（主语是人）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exhausted",
+        "scenario": "电量耗尽般的极度疲惫状态。"
+      },
+      {
+        "word": "tired",
+        "scenario": "日常普通的累，睡个觉就能缓过来。"
+      },
+      {
+        "word": "beaten",
+        "scenario": "强调被生活或工作狠狠打击后的精疲力竭。"
+      }
+    ],
+    "memory_hook": "在 exhaust（榨干）后面加 -ed，表示人被彻底榨干了精力，变成了一个累瘫的宝宝。",
+    "pos": "adj."
+  },
+  {
+    "id": 1780,
+    "word": "tired",
+    "phonetic": "/ˈtaɪərd/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "眼皮开始打架，只想倒头就睡的常规疲惫。",
+      "imagery": "深夜坐在台灯下写作业，眼皮越来越沉，手里的笔差点掉在地上，脑子里只有一个字：床。"
+    },
+    "usages": [
+      {
+        "chunk": "feel tired",
+        "sentence": "Do you feel tired after exercising?",
+        "translation": "你运动后觉得累吗？",
+        "role": "感到疲劳"
+      },
+      {
+        "chunk": "tired of",
+        "sentence": "I am so tired of hearing the same excuses every day.",
+        "translation": "我厌倦了每天听到同样的借口。",
+        "role": "厌烦某事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tire",
+        "tip": "去掉 d 就是轮胎，或者动词“使疲劳”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tired",
+        "scenario": "最基础、最常用的累，范围最广。"
+      },
+      {
+        "word": "sleepy",
+        "scenario": "特指困意上涌、想睡觉的状态。"
+      },
+      {
+        "word": "exhausted",
+        "scenario": "比 tired 严重好几个等级的精疲力竭。"
+      }
+    ],
+    "memory_hook": "tire（轮胎）用久了气压不足、跑不动了，人就像旧轮胎一样觉得 tired（累了）。",
+    "pos": "adj."
+  },
+  {
+    "id": 1781,
+    "word": "entire",
+    "phonetic": "/ɪnˈtaɪər/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "从头到尾、完整无缺的全部。",
+      "imagery": "一个完整的大西瓜，中间切开前严丝合缝、没有缺一角；或者一整块蛋糕被你一个人全部吃光，不留一丝碎屑。"
+    },
+    "usages": [
+      {
+        "chunk": "the entire world",
+        "sentence": "She wants to travel around the entire world.",
+        "translation": "她想要环游全世界。",
+        "role": "整个世界"
+      },
+      {
+        "chunk": "an entire day",
+        "sentence": "It took me an entire day to clean the garage.",
+        "translation": "我花了一整天的时间才把车库打扫干净。",
+        "role": "整整一天"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "enter",
+        "tip": "形近但意思是进入，中间字母完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "entire",
+        "scenario": "强调完整、未被分割的整体。"
+      },
+      {
+        "word": "whole",
+        "scenario": "含义相近，但经常和定冠词连用（the whole day）。"
+      },
+      {
+        "word": "complete",
+        "scenario": "强调部件或内容齐全、没有遗漏。"
+      }
+    ],
+    "memory_hook": "en（进入）+ tire（轮胎），想象把一整个完整的轮胎套进去，强调“整个、全部”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1782,
+    "word": "entirely",
+    "phonetic": "/ɪnˈtaɪərli/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "百分之百、毫无保留地完全如此。",
+      "imagery": "白色的墙壁被刷得没有一丝杂色，或者你对朋友的话完全举双手双脚赞同，内心没有半点怀疑。"
+    },
+    "usages": [
+      {
+        "chunk": "entirely different",
+        "sentence": "My current life is entirely different from what it was five years ago.",
+        "translation": "我现在的生活和五年前完全不同了。",
+        "role": "完全不同"
+      },
+      {
+        "chunk": "entirely new",
+        "sentence": "They rebuilt the system from an entirely new perspective.",
+        "translation": "他们从一个完全崭新的角度重建了系统。",
+        "role": "全新打造"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "entry",
+        "tip": "词尾是 -ry，意思是入口或条目，不要看错成副词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "entirely",
+        "scenario": "强调从头到尾的完全彻底。"
+      },
+      {
+        "word": "completely",
+        "scenario": "最通用的完全、彻底，用法极广。"
+      },
+      {
+        "word": "totally",
+        "scenario": "口语中超级常用，表示完全如此。"
+      }
+    ],
+    "memory_hook": "entire（整个的）后面加上副词后缀 -ly，摇身一变就成了“完全地、彻底地”。",
+    "pos": "adv."
+  },
+  {
+    "id": 1783,
+    "word": "retire",
+    "phonetic": "/rɪˈtaɪər/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "到年纪退居二线，或者晚上早早退场回屋睡觉。",
+      "imagery": "老员工在公司工作了几十年，终于在退休派对上接过了金手链，从此告别打卡上班的生活，开启悠闲的钓鱼喝茶退休养老模式。"
+    },
+    "usages": [
+      {
+        "chunk": "retire from work",
+        "sentence": "My father plans to retire from work next year.",
+        "translation": "我父亲计划明年退休。",
+        "role": "正式退休"
+      },
+      {
+        "chunk": "retire early",
+        "sentence": "Many young people nowadays dream of retiring early.",
+        "translation": "现在许多年轻人梦想着早日退休。",
+        "role": "提前退休"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "repair",
+        "tip": "拼写有相似之处，但 repair 是修理，retire 是退休。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "retire",
+        "scenario": "指因为年龄或财力达到标准而正式办理退休手续。"
+      },
+      {
+        "word": "quit",
+        "scenario": "多指冲动之下直接辞职走人，没有退休福利。"
+      }
+    ],
+    "memory_hook": "re（重新）+ tire（换轮胎），干不动了就退下来去重新休整、换个轮胎，这就是“退休”。",
+    "pos": "v."
+  }
+]

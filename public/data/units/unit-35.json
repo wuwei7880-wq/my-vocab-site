@@ -1840,5 +1840,343 @@
     ],
     "memory_hook": "虽然首字母发 /ʃ/ 的音（像噓），但它是甜甜的 sugar（糖）。",
     "pos": "n."
+  },
+  {
+    "id": 1744,
+    "word": "sweet",
+    "phonetic": "/swiːt/",
+    "unit": 35,
+    "core_vibe": {
+      "summary": "甜美的感觉，让人尝到糖果般的幸福和治愈",
+      "imagery": "咬下一口刚出炉的草莓蛋糕，糖分在舌尖化开，那种让人忍不住眯起眼睛的幸福感。"
+    },
+    "usages": [
+      {
+        "chunk": "a sweet smile",
+        "sentence": "She gave me a sweet smile when I walked in.",
+        "translation": "当我走进去时，她给了我一个甜美的微笑。",
+        "role": "形容笑容"
+      },
+      {
+        "chunk": "sweet dreams",
+        "sentence": "Good night, honey. Sweet dreams!",
+        "translation": "晚安，亲爱的。做个好梦！",
+        "role": "祝福语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sweat",
+        "tip": "少了一个e，发音也完全不同，sweat是汗水，sweet是甜。"
+      },
+      {
+        "word": "sweater",
+        "tip": "比sweet多了一个er尾缀，指毛衣。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sweet",
+        "scenario": "指味道甜，或者人、事物非常可爱讨喜。"
+      },
+      {
+        "word": "cute",
+        "scenario": "侧重外表或行为的可爱，不指味道。"
+      },
+      {
+        "word": "lovely",
+        "scenario": "比sweet更广泛，指美好、迷人。"
+      }
+    ],
+    "memory_hook": "s-w-e-e-t，中间有两个e，就像两颗紧挨着的方糖，甜到心里去。",
+    "pos": "adj."
+  },
+  {
+    "id": 1745,
+    "word": "sweat",
+    "phonetic": "/swet/",
+    "unit": 35,
+    "core_vibe": {
+      "summary": "运动或紧张时从皮肤里渗出来的咸咸的汗水",
+      "imagery": "大夏天顶着太阳跑步，额头上黄豆大的汗珠直往下流，衣服全被汗水浸湿了。"
+    },
+    "usages": [
+      {
+        "chunk": "break a sweat",
+        "sentence": "He finished the heavy work without breaking a sweat.",
+        "translation": "他毫不费力地完成了这项繁重的工作。",
+        "role": "不费力气"
+      },
+      {
+        "chunk": "covered in sweat",
+        "sentence": "After the gym session, he was covered in sweat.",
+        "translation": "健身结束后，他浑身是汗。",
+        "role": "满身是汗"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sweet",
+        "tip": "多了一个e，意思从流汗变成甜美，千万别写错。"
+      },
+      {
+        "word": "seat",
+        "tip": "少了一个w，意思是座位，别把流汗和座位搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sweat",
+        "scenario": "最常用的流汗、汗水。"
+      },
+      {
+        "word": "perspiration",
+        "scenario": "更正式的书面用语，常用于医疗或美妆产品说明中。"
+      }
+    ],
+    "memory_hook": "sw-eat，运动的时候消耗能量吃（eat）东西，结果累得直冒汗。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1746,
+    "word": "sweater",
+    "phonetic": "/ˈswetər/",
+    "unit": 35,
+    "core_vibe": {
+      "summary": "秋冬季节穿在身上暖烘烘的毛线衣",
+      "imagery": "深秋坐在窗前，身上裹着一件厚重、妈妈手织的粗线毛衣，手里捧着一杯热可可。"
+    },
+    "usages": [
+      {
+        "chunk": "wool sweater",
+        "sentence": "This wool sweater keeps me warm in winter.",
+        "translation": "这件羊毛毛衣让我在冬天保持温暖。",
+        "role": "羊毛毛衣"
+      },
+      {
+        "chunk": "wear a sweater",
+        "sentence": "It is chilly outside, you should wear a sweater.",
+        "translation": "外面有点冷，你应该穿件毛衣。",
+        "role": "穿毛衣"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sweet",
+        "tip": "去掉er就是sweet（甜），不要把毛衣和甜美拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sweater",
+        "scenario": "美式英语中常用词，指套头毛衣。"
+      },
+      {
+        "word": "jumper",
+        "scenario": "英式英语中常用的毛衣说法。"
+      },
+      {
+        "word": "cardigan",
+        "scenario": "特指开衫式的毛衣。"
+      }
+    ],
+    "memory_hook": "sweat（汗水）+ er（人或物后缀）= 容易让人出汗的厚衣服，即毛衣。",
+    "pos": "n."
+  },
+  {
+    "id": 1747,
+    "word": "bitter",
+    "phonetic": "/ˈbɪtər/",
+    "unit": 35,
+    "core_vibe": {
+      "summary": "苦涩的味道，或者人生中经历的痛苦与无奈",
+      "imagery": "小时候偷吃中药时那种苦到舌根发麻、让人直皱眉头的滋味。"
+    },
+    "usages": [
+      {
+        "chunk": "bitter cold",
+        "sentence": "We had to stay indoors because of the bitter cold.",
+        "translation": "因为刺骨的严寒，我们不得不呆在室内。",
+        "role": "严寒刺骨"
+      },
+      {
+        "chunk": "bitter pill",
+        "sentence": "Losing the game was a bitter pill to swallow.",
+        "translation": "输掉这场比赛真是一个难以下咽的苦果。",
+        "role": "苦果/难受的事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "butter",
+        "tip": "i变u，bitter是苦的，butter是黄油，千万别把黄油吃成苦的。"
+      },
+      {
+        "word": "bit",
+        "tip": "bitter是它的衍生或形近词，但多了一个ter。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bitter",
+        "scenario": "形容味道苦，或天气、情感极其严酷。"
+      },
+      {
+        "word": "harsh",
+        "scenario": "形容环境、条件或言语非常严厉、刺骨。"
+      },
+      {
+        "word": "sour",
+        "scenario": "指酸味的，侧重另一种味觉刺激。"
+      }
+    ],
+    "memory_hook": "别（bi）特（t）儿（er）吃苦药，太苦了！",
+    "pos": "adj."
+  },
+  {
+    "id": 1748,
+    "word": "bit",
+    "phonetic": "/bɪt/",
+    "unit": 35,
+    "core_vibe": {
+      "summary": "一点点，微不足道的一小块或一小会儿",
+      "imagery": "切蛋糕时随手切下来的微不足道的小角，或者时间里流逝的一小会儿。"
+    },
+    "usages": [
+      {
+        "chunk": "a little bit",
+        "sentence": "I am a little bit tired today.",
+        "translation": "我今天觉得有一点累。",
+        "role": "有一点儿"
+      },
+      {
+        "chunk": "wait a bit",
+        "sentence": "Just wait a bit, I will be ready soon.",
+        "translation": "等一会儿，我马上就好。",
+        "role": "等一会儿"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "beat",
+        "tip": "ea发长音/i:/，意思是击打；bit是短音，意思是少量。"
+      },
+      {
+        "word": "bite",
+        "tip": "多了一个e，意思是咬一口。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bit",
+        "scenario": "口语中最常用的“一点点”。"
+      },
+      {
+        "word": "piece",
+        "scenario": "强调是一个完整东西分割出来的一块。"
+      },
+      {
+        "word": "little",
+        "scenario": "常用来修饰名词，表示小或少。"
+      }
+    ],
+    "memory_hook": "咬（bite）了一口之后，剩下的就是一个小块（bit）。",
+    "pos": "n."
+  },
+  {
+    "id": 1749,
+    "word": "taste",
+    "phonetic": "/teɪst/",
+    "unit": 35,
+    "core_vibe": {
+      "summary": "用舌头品尝味道，或者展现个人的审美情趣",
+      "imagery": "大厨做完菜后，用勺子轻轻舀起一小口汤，闭上眼睛细细分辨里面的调料香气。"
+    },
+    "usages": [
+      {
+        "chunk": "good taste",
+        "sentence": "She has a very good taste in clothes.",
+        "translation": "她在衣服方面很有品味。",
+        "role": "好品味"
+      },
+      {
+        "chunk": "taste good",
+        "sentence": "The soup tastes delicious.",
+        "translation": "这汤尝起来真美味。",
+        "role": "尝起来"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "test",
+        "tip": "a变成e，test是考试，taste是品尝，考试可不能随便‘尝’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "taste",
+        "scenario": "指食物的味道，或个人的审美趣味。"
+      },
+      {
+        "word": "flavor",
+        "scenario": "侧重食物本身的复合风味。"
+      },
+      {
+        "word": "style",
+        "scenario": "指风格，常与品味搭配。"
+      }
+    ],
+    "memory_hook": "太（ta）死（s）特（te）了？不，尝（taste）一口才知道好不好吃。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1750,
+    "word": "smell",
+    "phonetic": "/smel/",
+    "unit": 35,
+    "core_vibe": {
+      "summary": "用鼻子捕捉空气中弥漫的气味，或散发出某种味道",
+      "imagery": "路过面包店时，刚出炉的黄油香味扑鼻而来，你忍不住深深吸了一大口气。"
+    },
+    "usages": [
+      {
+        "chunk": "smell good",
+        "sentence": "Dinner smells great!",
+        "translation": "晚饭闻起来真香！",
+        "role": "闻起来真香"
+      },
+      {
+        "chunk": "smell a rat",
+        "sentence": "He started to smell a rat when the deal seemed too easy.",
+        "translation": "当这笔交易看起来过于顺利时，他开始起疑心了。",
+        "role": "感到可疑/起疑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "smile",
+        "tip": "i和e的位置不同，smile是微笑，smell是闻气味。"
+      },
+      {
+        "word": "spell",
+        "tip": "s换成sp？不，m变成p就是spell（拼写）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "smell",
+        "scenario": "最通用的闻气味或散发气味。"
+      },
+      {
+        "word": "sniff",
+        "scenario": "指用力吸鼻子去闻气味（吸鼻子）。"
+      },
+      {
+        "word": "scent",
+        "scenario": "指怡人的香味或气味（常指香水等）。"
+      }
+    ],
+    "memory_hook": "死猫（s-mell）在路边，散发出难闻的气味（smell）。",
+    "pos": "v. / n."
   }
 ]
