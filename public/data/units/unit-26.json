@@ -970,5 +970,1177 @@
     ],
     "memory_hook": "tradition 加上形容词后缀 al，专门用来修饰那些原汁原味的老派事物。",
     "pos": "adj."
+  },
+  {
+    "id": 1273,
+    "word": "convention",
+    "phonetic": "/kənˈvenʃn/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "大家默认遵守的潜规则或大型行业聚会",
+      "imagery": "一群人聚集在会展中心，穿着西装革履，按照多年流传下来的老规矩开年会。"
+    },
+    "usages": [
+      {
+        "chunk": "by convention",
+        "sentence": "By convention, the host pays for the first round of drinks.",
+        "translation": "按惯例，第一轮酒由东道主买单。",
+        "role": "习惯做法"
+      },
+      {
+        "chunk": "international convention",
+        "sentence": "The treaty violates international convention.",
+        "translation": "该条约违反了国际公约。",
+        "role": "官方公约"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conversation",
+        "tip": "多了一个 r，意思是“对话、聊天”，别跟开会搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "custom",
+        "scenario": "指民间风俗习惯，不如 convention 正式或带有行业性质。"
+      },
+      {
+        "word": "conference",
+        "scenario": "指具体的学术或商务会议，而 convention 更强调惯例或大型聚会。"
+      }
+    ],
+    "memory_hook": "con（共同）+ vent（来）大家共同来开会，自然就成了行业惯例。",
+    "pos": "n."
+  },
+  {
+    "id": 1274,
+    "word": "conventional",
+    "phonetic": "/kənˈvenʃənl/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "墨守成规的、老一套的、不思进取的",
+      "imagery": "就像穿着灰西装坐在办公室格子间里，喝着速溶咖啡，过着日复一日完全一眼望到头的生活。"
+    },
+    "usages": [
+      {
+        "chunk": "conventional wisdom",
+        "sentence": "It goes against conventional wisdom.",
+        "translation": "这违背了大众的传统观念。",
+        "role": "大众看法"
+      },
+      {
+        "chunk": "conventional methods",
+        "sentence": "She prefers conventional medicine over herbs.",
+        "translation": "她相比草药更喜欢传统西医。",
+        "role": "常规手段"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "convenient",
+        "tip": "拼写长得很像，但 convenience 是方便，conventional 是传统老套。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "traditional",
+        "scenario": "偏向历史文化传承的传统，而 conventional 偏向因循守旧、常规。"
+      },
+      {
+        "word": "orthodox",
+        "scenario": "指正统的、正统思想的，语气比 conventional 更严肃。"
+      }
+    ],
+    "memory_hook": "由 convention（惯例）延伸而来，老惯例管着的就是传统老套的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1275,
+    "word": "ancient",
+    "phonetic": "/ˈeɪnʃənt/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "远古的、老得掉渣的、历史厚重的",
+      "imagery": "站在古埃及金字塔前，看着上面斑驳的象形文字，感受到岁月流转千年的沧桑厚重。"
+    },
+    "usages": [
+      {
+        "chunk": "ancient history",
+        "sentence": "That argument is ancient history now.",
+        "translation": "那场争吵已经是老黄历、过去式了。",
+        "role": "陈年旧事"
+      },
+      {
+        "chunk": "ancient ruins",
+        "sentence": "Tourists explore the ancient ruins.",
+        "translation": "游客们探索着古代遗迹。",
+        "role": "古老遗址"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "anxious",
+        "tip": "字母顺序容易眼花，anxious 是焦虑，ancient 是古代。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "antique",
+        "scenario": "多指有价值的古董或老物件，而 ancient 指年代极其久远的古代。"
+      },
+      {
+        "word": "archaic",
+        "scenario": "指语言或事物过时、废弃不用了，带贬义。"
+      }
+    ],
+    "memory_hook": "安先生（ancient）活了一万年，成了老古董。",
+    "pos": "adj."
+  },
+  {
+    "id": 1276,
+    "word": "convenient",
+    "phonetic": "/kənˈviːniənt/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "顺手的、不费劲的、刚好满足需求的",
+      "imagery": "深夜下楼转角就是 24 小时便利店，买瓶水不用走远路，心里直呼太顺手、太方便了。"
+    },
+    "usages": [
+      {
+        "chunk": "at your earliest convenience",
+        "sentence": "Please reply at your earliest convenience.",
+        "translation": "请您在方便的时候尽早回复。",
+        "role": "职场客套"
+      },
+      {
+        "chunk": "convenient location",
+        "sentence": "The hotel has a very convenient location.",
+        "translation": "这家酒店地理位置非常方便。",
+        "role": "便利位置"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "convenience",
+        "tip": "结尾是 -ence 的是名词（便利），-ient 的是形容词（方便的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "handy",
+        "scenario": "口语中形容工具顺手、好用，convenient 适用范围更广。"
+      },
+      {
+        "word": "appropriate",
+        "scenario": "指合适、恰当，不一定侧重“省时省力”的便利。"
+      }
+    ],
+    "memory_hook": "con（一起）+ ven（走）大家一起走过来路很近，所以很方便。",
+    "pos": "adj."
+  },
+  {
+    "id": 1277,
+    "word": "convenience",
+    "phonetic": "/kənˈviːniəns/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "省时省力的便利、图省事的配套设施",
+      "imagery": "现代智能家居一键开关灯，这种完全不需要动脑、让人彻底变懒的舒适享受。"
+    },
+    "usages": [
+      {
+        "chunk": "for convenience",
+        "sentence": "She bought pre-cut vegetables for convenience.",
+        "translation": "为了图省事，她买的是切好的蔬菜。",
+        "role": "为了方便"
+      },
+      {
+        "chunk": "convenience store",
+        "sentence": "I need to run to the convenience store.",
+        "translation": "我得去趟便利店。",
+        "role": "便利店"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "convenient",
+        "tip": "注意词性转换，-ence 结尾变名词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "comfort",
+        "scenario": "偏向物质或精神的舒适度，convenience 侧重操作或生活省时省力。"
+      }
+    ],
+    "memory_hook": "便利店（convenience store）的名字来源，专门给你提供省事方便的地方。",
+    "pos": "n."
+  },
+  {
+    "id": 1278,
+    "word": "handy",
+    "phonetic": "/ˈhændi/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "随手可及的、心灵手巧的、好用的",
+      "imagery": "万能的瑞士军刀就揣在口袋里，无论是开红酒还是削铅笔，掏出来就能用，极其顺手。"
+    },
+    "usages": [
+      {
+        "chunk": "come in handy",
+        "sentence": "Keep this rope; it might come in handy.",
+        "translation": "留着这根绳子，说不定什么时候派上用场。",
+        "role": "总会派上用场"
+      },
+      {
+        "chunk": "handy tool",
+        "sentence": "This app is a handy tool for travelers.",
+        "translation": "这款应用对旅行者来说是个好用的工具。",
+        "role": "实用工具"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "handsome",
+        "tip": "虽然都有 hand，但 handsome 是帅气，handy 是手巧好用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "useful",
+        "scenario": "泛指有用，handy 更强调“就在手边、用起来顺手”的机灵劲。"
+      },
+      {
+        "word": "convenient",
+        "scenario": "强调省时省力，handy 侧重物品好操作、随手可得。"
+      }
+    ],
+    "memory_hook": "hand（手）+ y（形容词后缀）= 就在手边的，随时能用的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1279,
+    "word": "convince",
+    "phonetic": "/kənˈvɪns/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "用三寸不烂之舌把对方说服、洗脑",
+      "imagery": "保险推销员唾沫横飞地讲各种宏伟蓝图，直到客户终于点头掏出钱包签单。"
+    },
+    "usages": [
+      {
+        "chunk": "convince someone of",
+        "sentence": "I need to convince him of my innocence.",
+        "translation": "我得让他相信我是清白的。",
+        "role": "使某人相信"
+      },
+      {
+        "chunk": "convince otherwise",
+        "sentence": "Nothing could convince her otherwise.",
+        "translation": "什么都无法让她改变主意。",
+        "role": "说服改变想法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "convene",
+        "tip": "convene 是开会集合，convince 是用言语说服。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "persuade",
+        "scenario": "persuade 强调成功劝说并付诸行动，convince 强调改变对方的认知和观点。"
+      }
+    ],
+    "memory_hook": "con（彻底）+ vince（征服）用道理彻底征服别人的大脑。",
+    "pos": "v."
+  },
+  {
+    "id": 1280,
+    "word": "convincing",
+    "phonetic": "/kənˈvɪnsɪŋ/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "让人无法反驳的、很有说服力的",
+      "imagery": "辩论赛上选手抛出铁证如山的数据，台下评委齐刷刷点头，全场无懈可击。"
+    },
+    "usages": [
+      {
+        "chunk": "convincing evidence",
+        "sentence": "The police lack convincing evidence.",
+        "translation": "警方缺乏令人信服的证据。",
+        "role": "有说服力的证据"
+      },
+      {
+        "chunk": "convincing victory",
+        "sentence": "They scored a convincing win last night.",
+        "translation": "他们昨晚赢得毫无争议。",
+        "role": "大胜/令人信服的胜局"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "convinced",
+        "tip": "-ed 结尾表示“你自己被说服了”，-ing 是“事物本身很有说服力”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "persuasive",
+        "scenario": "指人或演讲很有煽动性、说服力，convincing 偏向客观证据或理由扎实。"
+      },
+      {
+        "word": "credible",
+        "scenario": "指可信的、靠谱的，convincing 强调能产生说服的效果。"
+      }
+    ],
+    "memory_hook": "convince（说服）的形容词版，能把别人说服的必然是很有说服力的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1281,
+    "word": "law",
+    "phonetic": "/lɔː/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "谁也别想打破的高压红线、法律法规",
+      "imagery": "法院大楼前庄严的汉白玉柱子，悬挂着巨大的天平，冷酷无情地审判着善恶。"
+    },
+    "usages": [
+      {
+        "chunk": "break the law",
+        "sentence": "Driving without a license is breaking the law.",
+        "translation": "无证驾驶是违法的。",
+        "role": "违法违纪"
+      },
+      {
+        "chunk": "by law",
+        "sentence": "Employers must provide safety gear by law.",
+        "translation": "按法律规定，雇主必须提供安全装备。",
+        "role": "法律规定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "low",
+        "tip": "发音完全不同，law 发/ɔː/，low 发/əʊ/，拼写只差一个字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "legislation",
+        "scenario": "指具体的法律条文或立法过程，law 是泛指法律或规律。"
+      },
+      {
+        "word": "rule",
+        "scenario": "指内部规章制度或游戏规则，law 则是国家级别的法律。"
+      }
+    ],
+    "memory_hook": "拉（law）住大家行为的那道红线，就是法律。",
+    "pos": "n."
+  },
+  {
+    "id": 1282,
+    "word": "lawyer",
+    "phonetic": "/ˈlɔɪər/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "西装革履、口齿伶俐的律政俏佳人/精英",
+      "imagery": "法庭上手里拿着厚厚卷宗，在辩护席上舌战群儒、帮客户据理力争的法律专家。"
+    },
+    "usages": [
+      {
+        "chunk": "hire a lawyer",
+        "sentence": "You should hire a lawyer before signing.",
+        "translation": "签字前你应该请个律师。",
+        "role": "雇佣律师"
+      },
+      {
+        "chunk": "defense lawyer",
+        "sentence": "The defense lawyer objected to the question.",
+        "translation": "辩护律师对这个问题提出了异议。",
+        "role": "辩护律师"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "liar",
+        "tip": "发音相似但含义天差地别，liar 是骗子，lawyer 是律师（虽然有时候也被调侃...）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "attorney",
+        "scenario": "美式英语中常用 attorney 指代在法庭上代表客户的律师。"
+      },
+      {
+        "word": "counsel",
+        "scenario": "多用于法律顾问或正式诉讼中的律师团队称呼。"
+      }
+    ],
+    "memory_hook": "law（法律）+ yer（人）= 玩转法律的人，即律师。",
+    "pos": "n."
+  },
+  {
+    "id": 1283,
+    "word": "legitimate",
+    "phonetic": "/lɪˈdʒɪtɪmət/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "名正言顺的，有理有据且合法的",
+      "imagery": "就像古时候颁发金牌圣旨，盖了玉玺的才叫合法通行，不是半路杀出来的山寨货。"
+    },
+    "usages": [
+      {
+        "chunk": "a legitimate reason",
+        "sentence": "She had a legitimate reason for missing the meeting.",
+        "translation": "她缺席会议有正当的理由。",
+        "role": "正当理由"
+      },
+      {
+        "chunk": "legitimate business",
+        "sentence": "They run a legitimate business downtown.",
+        "translation": "他们在市中心经营一家合法的企业。",
+        "role": "合法生意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "legal",
+        "tip": "legal 只是单纯指法律允许的，而 legitimate 还可以指“合情合理、名正言顺”的。"
+      },
+      {
+        "word": "illiterate",
+        "tip": "长相有点像，但 illiterate 是“文盲的”，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lawful",
+        "scenario": "强调严格字面意义上遵守法律。"
+      },
+      {
+        "word": "valid",
+        "scenario": "强调在逻辑或手续上完全有效、说得通。"
+      }
+    ],
+    "memory_hook": "联想前缀 leg（法律）+ 后面一长串，盖了法律印章的就是合法且名正言顺的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1284,
+    "word": "legitimacy",
+    "phonetic": "/lɪˈdʒɪtɪməsi/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "合法性，名正言顺的资格",
+      "imagery": "就像新公司开业必须要挂出营业执照，证明自己不是骗子公司，这就是合法性和正统身份。"
+    },
+    "usages": [
+      {
+        "chunk": "question the legitimacy",
+        "sentence": "The opposition party questioned the legitimacy of the election.",
+        "translation": "反对党质疑此次选举的合法性。",
+        "role": "质疑合法性"
+      },
+      {
+        "chunk": "gain legitimacy",
+        "sentence": "The new government is struggling to gain international legitimacy.",
+        "translation": "新政府正在努力获得国际社会的合法承认。",
+        "role": "获得正统认可"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "legitimate",
+        "tip": "这是其形容词形式，结尾多了一个 -cy 变成名词“合法性”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lawfulness",
+        "scenario": "指行为合乎法律的属性。"
+      },
+      {
+        "word": "validity",
+        "scenario": "指论点或证件的有效性和真实性。"
+      }
+    ],
+    "memory_hook": "把 legitimate 的词尾改写成 -cy，形容词瞬间变成了名词“合法性”。",
+    "pos": "n."
+  },
+  {
+    "id": 1285,
+    "word": "legal",
+    "phonetic": "/ˈliːɡl/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "法律的，合法的",
+      "imagery": "脑海里浮现法庭上黑法官敲响法槌的画面，这就是法律说了算的地盘。"
+    },
+    "usages": [
+      {
+        "chunk": "legal advice",
+        "sentence": "You should seek legal advice before signing the contract.",
+        "translation": "你在签署合同前应该寻求法律咨询。",
+        "role": "法律建议"
+      },
+      {
+        "chunk": "legal action",
+        "sentence": "The company threatened legal action against the hackers.",
+        "translation": "该公司威胁要对黑客采取法律行动。",
+        "role": "法律行动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lethal",
+        "tip": "仅差一个字母，lethal 是“致命的”，千万别把法律搞成要人命的。"
+      },
+      {
+        "word": "eagle",
+        "tip": "字母组合相似，但 eagle 是“老鹰”，别眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lawful",
+        "scenario": "偏向日常生活中符合规章法律的。"
+      },
+      {
+        "word": "legitimate",
+        "scenario": "除了合法，还强调合乎情理。"
+      }
+    ],
+    "memory_hook": "词根 leg 就是法律，看到它直接联想律所和法官。",
+    "pos": "adj."
+  },
+  {
+    "id": 1286,
+    "word": "illegal",
+    "phonetic": "/ɪˈliːɡl/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "非法的，违法的",
+      "imagery": "就像在马路上突然逆行或者闯红灯，警灯一闪，这就是被法律禁止的越界行为。"
+    },
+    "usages": [
+      {
+        "chunk": "illegal parking",
+        "sentence": "He got a fine for illegal parking.",
+        "translation": "他因为违章停车吃了一张罚单。",
+        "role": "违章停车"
+      },
+      {
+        "chunk": "illegal drugs",
+        "sentence": "The police seized a large amount of illegal drugs.",
+        "translation": "警方查获了大量的违禁毒品。",
+        "role": "非法毒品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "eligible",
+        "tip": "词形有点乱，eligible 是“有资格的”，不要和非法搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unlawful",
+        "scenario": "指违反成文法律的。"
+      },
+      {
+        "word": "illicit",
+        "scenario": "多指见不得光的、违反社会道德或暗地里违法的交易。"
+      }
+    ],
+    "memory_hook": "前缀 il- 表示否定，legal 是合法，合起来不合法就是“非法”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1287,
+    "word": "item",
+    "phonetic": "/ˈaɪtəm/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "项目，一件件的物品或条款",
+      "imagery": "就像去超市购物小票上拉出来的一行行清单，每买一样东西就是一个 item。"
+    },
+    "usages": [
+      {
+        "chunk": "item on the agenda",
+        "sentence": "The first item on the agenda is budget allocation.",
+        "translation": "议程上的第一项是预算分配。",
+        "role": "议程项目"
+      },
+      {
+        "chunk": "lost item",
+        "sentence": "Please report any lost items to the front desk.",
+        "translation": "请将任何丢失的物品向服务台报告。",
+        "role": "失物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "atom",
+        "tip": "首字母 a 和 i 的区别，atom 是“原子”，item 是“物品/项目”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "article",
+        "scenario": "常用于指具体的物件或文章里的条款。"
+      },
+      {
+        "word": "element",
+        "scenario": "强调构成整体的基本要素。"
+      }
+    ],
+    "memory_hook": "网购购物车里的一件件商品，或者会议表格里的一条条条目，都是 item。",
+    "pos": "n."
+  },
+  {
+    "id": 1288,
+    "word": "obey",
+    "phonetic": "/əˈbeɪ/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "服从，听从指挥",
+      "imagery": "就像训练有素的军犬听到“坐下”的口令立马执行，身体本能地照着指令做。"
+    },
+    "usages": [
+      {
+        "chunk": "obey the rules",
+        "sentence": "All students must obey the school rules.",
+        "translation": "所有学生都必须遵守校规。",
+        "role": "遵守规则"
+      },
+      {
+        "chunk": "obey orders",
+        "sentence": "Soldiers are trained to obey orders without question.",
+        "translation": "军人受过训练，要无条件服从命令。",
+        "role": "服从命令"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "objective",
+        "tip": "前面部分有点像，但 objective 是“客观的”或“目标”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "comply with",
+        "scenario": "多用于正式场合表示“遵从法律、规定”。"
+      },
+      {
+        "word": "follow",
+        "scenario": "更口语化，表示跟着指示或规则做。"
+      }
+    ],
+    "memory_hook": "谐音“噢，背！”——老板或老师下命令了，你只能“噢，背”下来并且乖乖服从。",
+    "pos": "v."
+  },
+  {
+    "id": 1289,
+    "word": "valid",
+    "phonetic": "/ˈvælɪd/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "有效的，说得通的",
+      "imagery": "就像高铁票进站时机器“嘀”的一声绿灯亮起，证明这张票在有效期内且真实有效。"
+    },
+    "usages": [
+      {
+        "chunk": "valid passport",
+        "sentence": "You need a valid passport to travel abroad.",
+        "translation": "你需要一本有效的护照才能出国旅行。",
+        "role": "有效护照"
+      },
+      {
+        "chunk": "valid point",
+        "sentence": "That is a very valid point in this discussion.",
+        "translation": "在这次讨论中，那是一个很有说服力的观点。",
+        "role": "有力的观点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "valor",
+        "tip": "valor 是“英勇”，别和 valid（有效）搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "effective",
+        "scenario": "强调能产生实际效果的。"
+      },
+      {
+        "word": "legitimate",
+        "scenario": "强调名正言顺、合情合理。"
+      }
+    ],
+    "memory_hook": "val（价值/力量）+ id，有力量且没过期的，自然就是“有效的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1290,
+    "word": "solid",
+    "phonetic": "/ˈsɒlɪd/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "坚固的，靠谱的，实心的",
+      "imagery": "用拳头敲一敲大理石墙面，发出“咚咚”的闷响，纹丝不动，绝对扎实靠谱。"
+    },
+    "usages": [
+      {
+        "chunk": "solid evidence",
+        "sentence": "The police have solid evidence against the suspect.",
+        "translation": "警方掌握了针对犯罪嫌疑人的确凿证据。",
+        "role": "确凿证据"
+      },
+      {
+        "chunk": "solid foundation",
+        "sentence": "A good education builds a solid foundation for the future.",
+        "translation": "良好的教育为未来奠定坚实的基础。",
+        "role": "坚实基础"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "solitary",
+        "tip": "solitary 意思是“孤独的、单独的”，别看前面一样就混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "firm",
+        "scenario": "指质地坚固或立场坚定。"
+      },
+      {
+        "word": "reliable",
+        "scenario": "形容人或事物非常靠谱、值得信赖。"
+      }
+    ],
+    "memory_hook": "谐音“搜力的”——找一把极其坚固的力气，或者钢铁般实心的东西。",
+    "pos": "adj."
+  },
+  {
+    "id": 1291,
+    "word": "liquid",
+    "phonetic": "/ˈlɪkwɪd/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "液体，流动的",
+      "imagery": "矿泉水瓶里晃荡的水，倒出来时顺着杯壁哗啦啦流淌，这就是液体形态。"
+    },
+    "usages": [
+      {
+        "chunk": "drink plenty of liquids",
+        "sentence": "Doctors advise patients with a fever to drink plenty of liquids.",
+        "translation": "医生建议发烧的病人多喝水补充水分。",
+        "role": "大量流质饮品"
+      },
+      {
+        "chunk": "liquid assets",
+        "sentence": "He had to sell his house to get some liquid assets.",
+        "translation": "他不得不卖掉房子来换取一些流动资金。",
+        "role": "流动资产"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "liquor",
+        "tip": "liquor 指“烈酒”，拼写只差几个字母，不要写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fluid",
+        "scenario": "既可以指液体也可以指气体，泛指一切流体。"
+      }
+    ],
+    "memory_hook": "流动的、像水一样的，经济上就是流动资金，物理上就是液体。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1292,
+    "word": "sentence",
+    "phonetic": "/ˈsentəns/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "句子，宣判刑期",
+      "imagery": "英语课上写的一行完整的话是 sentence，法庭上法官一锤定音“判刑三年”也是 sentence。"
+    },
+    "usages": [
+      {
+        "chunk": "complete sentence",
+        "sentence": "Please write your answer in a complete sentence.",
+        "translation": "请用一个完整的句子写出你的答案。",
+        "role": "完整句子"
+      },
+      {
+        "chunk": "serve a sentence",
+        "sentence": "He is currently serving a five-year prison sentence.",
+        "translation": "他目前正在服五年徒刑。",
+        "role": "服刑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sentiment",
+        "tip": "sentiment 是“情绪、观点”，中间拼写不同，别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "phrase",
+        "scenario": "指比句子短的词组或短语。"
+      },
+      {
+        "word": "conviction",
+        "scenario": "作宣判、定罪解时与 legal 场景更贴近。"
+      }
+    ],
+    "memory_hook": "由词根 senses（感知、意思）串起来，有头有尾的一段话就是句子，法官给你的也是个有头有尾的判决。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1293,
+    "word": "court",
+    "phonetic": "/kɔːt/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "法庭或球场，也指追求某人的围转献殷勤。",
+      "imagery": "想象一个法官坐正中央的严肃法庭，或者外面红土的网球场，大家都在这里争夺输赢或绞尽脑汁博取青睐。"
+    },
+    "usages": [
+      {
+        "chunk": "in court",
+        "sentence": "He had to appear in court to answer the charges.",
+        "translation": "他必须出庭对这些指控进行答辩。",
+        "role": "法律场景"
+      },
+      {
+        "chunk": "tennis court",
+        "sentence": "They are playing a match on the local tennis court.",
+        "translation": "他们正在当地的网球场打比赛。",
+        "role": "运动场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "count",
+        "tip": "少了一个r就变成数数或伯爵，注意rt组合与nt组合的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tribunal",
+        "scenario": "专门的法庭或审裁机构，比普通的court更加正式和特定。"
+      },
+      {
+        "word": "yard",
+        "scenario": "指户外的院子，有时在特定复合词中与封闭空间有关。"
+      }
+    ],
+    "memory_hook": "在法庭（court）里打网球（court），还得顺便追求（court）心上人，一词多意全靠场景串联。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1294,
+    "word": "crime",
+    "phonetic": "/kraɪm/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "违法的罪行，干了要吃官司的坏事。",
+      "imagery": "深夜的巷子里，黑影一闪，砸碎玻璃偷走东西，这就是赤裸裸的犯罪现场，空气中充满危险。"
+    },
+    "usages": [
+      {
+        "chunk": "commit a crime",
+        "sentence": "He swore he would never commit a crime again.",
+        "translation": "他发誓再也不犯罪了。",
+        "role": "固定搭配"
+      },
+      {
+        "chunk": "crime rate",
+        "sentence": "The city has seen a steady drop in its crime rate.",
+        "translation": "这座城市的犯罪率一直在稳步下降。",
+        "role": "社会话题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "climb",
+        "tip": "climb是爬山，中间有l；crime是犯罪，里面有r，别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "offense",
+        "scenario": "指违法的行为或过错，语气比crime稍微轻一点。"
+      },
+      {
+        "word": "felony",
+        "scenario": "特指重罪，比普通的crime严重得多。"
+      }
+    ],
+    "memory_hook": "快来（come）看这个犯罪（crime）现场，警车已经拉着警笛冲过来了。",
+    "pos": "n."
+  },
+  {
+    "id": 1295,
+    "word": "criminal",
+    "phonetic": "/ˈkrɪmɪnl/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "犯罪的，或者干脆就是那个罪犯本人。",
+      "imagery": "新闻里那种戴着手铐、双手插兜被警察押着走下警车的江洋大盗，脸上写满了冷酷。"
+    },
+    "usages": [
+      {
+        "chunk": "criminal record",
+        "sentence": "A minor mistake when young shouldn't ruin your criminal record outlook.",
+        "translation": "年轻时的一点小错不该毁了你的犯罪记录前程。",
+        "role": "简历背景"
+      },
+      {
+        "chunk": "criminal offense",
+        "sentence": "Data theft is treated as a serious criminal offense.",
+        "translation": "数据盗窃被视为严重的刑事犯罪。",
+        "role": "法律严肃"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "critical",
+        "tip": "critical是批评的或关键的，不要和criminal的字母顺序搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "offender",
+        "scenario": "指违法人、犯规者，听起来比直接叫criminal稍微温和一点。"
+      },
+      {
+        "word": "felon",
+        "scenario": "指犯了重罪的罪犯，法律色彩极强。"
+      }
+    ],
+    "memory_hook": "crime（罪行）加上后缀 al 变身成 criminal（罪犯/刑事的），带你去见识真正干坏事的人。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1296,
+    "word": "discriminate",
+    "phonetic": "/dɪˈskrɪmɪneɪt/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "戴着有色眼镜区别对待，或者火眼金睛辨别好坏。",
+      "imagery": "有人站在门口，只允许穿名牌的人进，把穿普通衣服的人挡在外面，这就是赤裸裸的歧视和区别对待。"
+    },
+    "usages": [
+      {
+        "chunk": "discriminate against",
+        "sentence": "It is illegal to discriminate against anyone based on race.",
+        "translation": "基于种族对任何人进行歧视都是违法的。",
+        "role": "社会正义"
+      },
+      {
+        "chunk": "discriminate between",
+        "sentence": "Babies can discriminate between different sounds at an early age.",
+        "translation": "婴儿在很小的时候就能辨别不同的声音。",
+        "role": "科学认知"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disseminate",
+        "tip": "disseminate是散布、传播信息，和歧视（discriminate）的长相极其相似。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "differentiate",
+        "scenario": "侧重客观地分辨出两者的不同，不带贬义。"
+      },
+      {
+        "word": "bias",
+        "scenario": "作动词时偏向带有偏见地对待，与discriminate用法有交集。"
+      }
+    ],
+    "memory_hook": "dis（否定、分开）+ crimi（罪犯）+ nate，把人分门别类当成罪犯一样区别对待，就是歧视。",
+    "pos": "v."
+  },
+  {
+    "id": 1297,
+    "word": "discrimination",
+    "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "明目张胆的歧视现象，或者高超的辨别能力。",
+      "imagery": "招聘启事上赫然写着某些群体不予录用，引发了外面大批抗议者的呐喊与抗争。"
+    },
+    "usages": [
+      {
+        "chunk": "racial discrimination",
+        "sentence": "Society must work together to end racial discrimination.",
+        "translation": "社会必须共同努力终结种族歧视。",
+        "role": "热门议题"
+      },
+      {
+        "chunk": "age discrimination",
+        "sentence": "Many older workers face age discrimination in the job market.",
+        "translation": "许多大龄工人在就业市场上遭遇年龄歧视。",
+        "role": "职场痛点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "determination",
+        "tip": "determination是决心，千万别把discrimination的c和t记混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bias",
+        "scenario": "偏见、偏心，指内在态度，而discrimination更偏向外在行为。"
+      },
+      {
+        "word": "prejudice",
+        "scenario": "成见、偏见，指根深蒂固的不合理观念。"
+      }
+    ],
+    "memory_hook": "动词discriminate加上名词后缀 -ation，就成了我们常在新闻里听到的“歧视”大词。",
+    "pos": "n."
+  },
+  {
+    "id": 1298,
+    "word": "guilty",
+    "phonetic": "/ˈɡɪlti/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "心里有鬼觉得愧疚，或者法庭宣判你确实有罪。",
+      "imagery": "偷吃了冰箱里最后一个蛋糕的小朋友，满嘴奶油，面对妈妈的质问，眼神闪躲、内心极度心虚。"
+    },
+    "usages": [
+      {
+        "chunk": "feel guilty",
+        "sentence": "I felt guilty about not calling my parents over the weekend.",
+        "translation": "周末没给父母打电话，我感到很内疚。",
+        "role": "情感表达"
+      },
+      {
+        "chunk": "found guilty",
+        "sentence": "The jury found the defendant guilty on all counts.",
+        "translation": "陪审团裁定被告所有罪名成立。",
+        "role": "法庭宣判"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gilty",
+        "tip": "gilty是镀金的，而内疚是guilty，中间多了一个u。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "blameworthy",
+        "scenario": "应受责备的，学术或正式场合用，语气严肃。"
+      },
+      {
+        "word": "ashamed",
+        "scenario": "感到羞耻、不好意思，侧重面子和尊严受损。"
+      }
+    ],
+    "memory_hook": "干了坏事，心虚得“鬼踢”（guilty）你一下，让你立刻良心不安。",
+    "pos": "adj."
+  },
+  {
+    "id": 1299,
+    "word": "guilt",
+    "phonetic": "/ɡɪlt/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "干了坏事后的内疚感，或者法律上证明有罪的证据。",
+      "imagery": "一个人深夜坐在台灯下，手里攥着当年犯错的物件，沉重的负罪感像巨石一样压得他喘不过气。"
+    },
+    "usages": [
+      {
+        "chunk": "sense of guilt",
+        "sentence": "A heavy sense of guilt overwhelmed him after the accident.",
+        "translation": "事故发生后，一种沉重的负罪感将他淹没。",
+        "role": "心理描写"
+      },
+      {
+        "chunk": "prove guilt",
+        "sentence": "The prosecutor struggled to prove his guilt in court.",
+        "translation": "主控官在法庭上费力证明他的罪行。",
+        "role": "法庭控辩"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gilt",
+        "tip": "gilt指镀金或金箔，少了个u，千万别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "remorse",
+        "scenario": "悔恨、懊悔，指由于犯错而产生的深切痛苦和自责。"
+      },
+      {
+        "word": "culpability",
+        "scenario": "应负责任、有罪性，极其正式的法律术语。"
+      }
+    ],
+    "memory_hook": "guilty去掉y就是guilt，把形容词变回纯正的名词“内疚与罪责”。",
+    "pos": "n."
+  },
+  {
+    "id": 1300,
+    "word": "innocent",
+    "phonetic": "/ˈɪnəsnt/",
+    "unit": 26,
+    "core_vibe": {
+      "summary": "没干坏事的小白兔，纯洁无辜或者涉世未深。",
+      "imagery": "刚出生的小婴儿眨着清澈无邪的大眼睛，对世间的险恶一无所知，干净得像一张白纸。"
+    },
+    "usages": [
+      {
+        "chunk": "innocent bystander",
+        "sentence": "An innocent bystander was hurt during the sudden street fight.",
+        "translation": "一个无辜的路人在突如其来的街头冲突中受伤了。",
+        "role": "新闻高频"
+      },
+      {
+        "chunk": "proven innocent",
+        "sentence": "He spent ten years in prison before being proven innocent.",
+        "translation": "他在监狱里度过了十年，才被证明是清白的。",
+        "role": "平反昭雪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "incident",
+        "tip": "incident是事件、事故，拼写跟innocent很像但完全是两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "guiltless",
+        "scenario": "无罪的、没有过失的，直接和guilty对立。"
+      },
+      {
+        "word": "naive",
+        "scenario": "天真的，但有时带有一点点贬义，指不够成熟。"
+      }
+    ],
+    "memory_hook": "in（不）+ noc（伤害）+ ent，压根不会去伤害别人，这人绝对是无辜的。",
+    "pos": "adj. / n."
   }
 ]

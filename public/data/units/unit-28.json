@@ -1,0 +1,938 @@
+[
+  {
+    "id": 1351,
+    "word": "curiosity",
+    "phonetic": "/ˌkjʊriˈɒsəti/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "像猫抓一样无法抑制的好奇心与求知欲",
+      "imagery": "桌上放了一个上了锁的精致小盒子，你虽然知道不该动，但心里像有一只小猫爪在挠，抓耳挠腮非要打开它看看不可，这就是curiosity。"
+    },
+    "usages": [
+      {
+        "chunk": "satisfy one's curiosity",
+        "sentence": "She opened the mysterious letter just to satisfy her curiosity.",
+        "translation": "她拆开那封神秘的信，只是为了满足自己的好奇心。",
+        "role": "满足好奇"
+      },
+      {
+        "chunk": "out of sheer curiosity",
+        "sentence": "I asked him how much he earned out of sheer curiosity.",
+        "translation": "我纯粹是出于好奇才问他赚多少钱的。",
+        "role": "纯属好奇"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "generosity",
+        "tip": "generosity是大方慷慨，curiosity是好奇心，中间词根完全不同。"
+      },
+      {
+        "word": "velocity",
+        "tip": "velocity是速度，curiosity是名词好奇心，注意后缀ity的拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inquisitiveness",
+        "scenario": "inquisitiveness偏书面，指刨根问底的探究精神，curiosity是日常最常用的好奇心。"
+      },
+      {
+        "word": "wonder",
+        "scenario": "wonder侧重面对大自然或奇观时的惊叹与赞美，curiosity是主动探索的冲动。"
+      }
+    ],
+    "memory_hook": "curious（好奇的）变名词，老话讲‘好奇心害死猫’（Curiosity killed the cat）。",
+    "pos": "n."
+  },
+  {
+    "id": 1352,
+    "word": "careless",
+    "phonetic": "/ˈkeələs/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "丢三落四、粗心大意的马虎鬼状态",
+      "imagery": "考试时粗心大意把9写成了6，出门忘带钥匙，或者端着咖啡走路左顾右盼结果全泼了。这种不带脑子、毛手毛脚的表现就是careless。"
+    },
+    "usages": [
+      {
+        "chunk": "make a careless mistake",
+        "sentence": "I failed the math test because of a careless calculation error.",
+        "translation": "我因为一个粗心的计算失误导致数学考试挂了。",
+        "role": "粗心犯错"
+      },
+      {
+        "chunk": "it was careless of someone to do",
+        "sentence": "It was careless of you to leave the front door unlocked.",
+        "translation": "你把大门锁都不锁就出门，实在是太粗心了。",
+        "role": "行为大意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "careful",
+        "tip": "ful是充满关心/小心（仔细的），less是毫无关心（粗心的），一对反义词。"
+      },
+      {
+        "word": "harmless",
+        "tip": "harm（伤害）加less是无害的，care（小心）加less是粗心的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thoughtless",
+        "scenario": "thoughtless侧重说话做事欠考虑、没脑子、不顾及他人感受；careless侧重做事马虎、不仔细。"
+      },
+      {
+        "word": "negligent",
+        "scenario": "negligent是严肃的法律或职业用语，指玩忽职守、严重疏忽；careless是日常生活中的粗心。"
+      }
+    ],
+    "memory_hook": "care（关心、小心）+ less（没有），做事情完全不走心，妥妥的粗心大意（careless）。",
+    "pos": "adj."
+  },
+  {
+    "id": 1353,
+    "word": "accurate",
+    "phonetic": "/ˈækjərət/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "指精准无误、严丝合缝地对准靶心，没有半点偏差。",
+      "imagery": "想象神射手拉开弓，利箭稳稳钉在靶子正中央。不偏不倚，数据、时间或描述都完美契合真实情况。"
+    },
+    "usages": [
+      {
+        "chunk": "accurate information",
+        "sentence": "Please make sure you provide accurate information on the form.",
+        "translation": "请确保你在表格上提供准确的信息。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "an accurate description",
+        "sentence": "That is a very accurate description of what happened.",
+        "translation": "那是对所发生事情非常准确的描述。",
+        "role": "描述评价"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "actual",
+        "tip": "虽然长得像，但 actual 意思是“实际的、真实的”，而 accurate 强调“准确的、精确的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "accurate",
+        "scenario": "强调通过测量或计算达到的客观准确。"
+      },
+      {
+        "word": "exact",
+        "scenario": "强调分毫不差、绝对精确的细节。"
+      },
+      {
+        "word": "precise",
+        "scenario": "强调极为严密、微观上的精准无误。"
+      }
+    ],
+    "memory_hook": "谐音“阿秋刻得”，感冒打喷嚏时“阿秋”一记就刻准了靶心，非常准确。",
+    "pos": "adj."
+  },
+  {
+    "id": 1354,
+    "word": "accuracy",
+    "phonetic": "/ˈækjərəsi/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "指准确度、精确性，是衡量准不准的硬指标。",
+      "imagery": "机器手臂在组装微型芯片，每一下都追求零误差。这种不断校准、不偏不倚的状态就是 accuracy。"
+    },
+    "usages": [
+      {
+        "chunk": "check for accuracy",
+        "sentence": "The data was checked for accuracy before being published.",
+        "translation": "数据在发布前经过了准确性核对。",
+        "role": "核对动作"
+      },
+      {
+        "chunk": "high accuracy",
+        "sentence": "Modern GPS systems can locate your position with high accuracy.",
+        "translation": "现代GPS系统能以极高的精度定位你的位置。",
+        "role": "修饰程度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "occupancy",
+        "tip": "字母多且结构不同，别把 accuracy 的后缀 cy 误认成酒店术语 occupancy。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "accuracy",
+        "scenario": "通用的“准确度、精确度”。"
+      },
+      {
+        "word": "precision",
+        "scenario": "强调科学仪器或技术层面的超高精密。"
+      }
+    ],
+    "memory_hook": "由 accurate 变过来，把结尾 e 改成 cy，变成名词“准确度”。",
+    "pos": "n."
+  },
+  {
+    "id": 1355,
+    "word": "concern",
+    "phonetic": "/kənˈsɜːn/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "心里有牵挂、在乎，或者事情直接与你“有关”。",
+      "imagery": "夜深了妈妈还在窗前踱步，眉头紧锁，因为担心远行的孩子。这种悬在心上的惦记和焦虑就是 concern。"
+    },
+    "usages": [
+      {
+        "chunk": "raise concerns",
+        "sentence": "The new policy has raised concerns among local residents.",
+        "translation": "新政策引发了当地居民的担忧。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "as far as I'm concerned",
+        "sentence": "As far as I'm concerned, we should try again.",
+        "translation": "就我个人而言，我们应该再试一次。",
+        "role": "表达观点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "concert",
+        "tip": "结尾是 t 代表音乐会，结尾是 n 则是关心和担忧，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "worry",
+        "scenario": "偏向纯粹的担忧和焦虑。"
+      },
+      {
+        "word": "concern",
+        "scenario": "既可指关心、挂念，也可指正经的关注事项。"
+      }
+    ],
+    "memory_hook": "con（共同）+ cern（筛选），大家把事情筛到一起，说明这事跟大家都“有关”，引人“关心”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1356,
+    "word": "concerning",
+    "phonetic": "/kənˈsɜːnɪŋ/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "当介词用时相当于 about，指“关于……”；作形容词则是“令人担忧的”。",
+      "imagery": "公文包里那份厚厚的文件上写着“关于项目延期”，眉头一皱发现事情并不简单，这既是关于某事，又让人隐隐担忧。"
+    },
+    "usages": [
+      {
+        "chunk": "concerning the matter",
+        "sentence": "I need to talk to you concerning the matter we discussed yesterday.",
+        "translation": "我需要跟你谈谈关于我们昨天讨论的事情。",
+        "role": "商务沟通"
+      },
+      {
+        "chunk": "concerning trend",
+        "sentence": "There is a concerning increase in cyber crimes.",
+        "translation": "网络犯罪出现了令人担忧的增长趋势。",
+        "role": "形容词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "concerted",
+        "tip": "concerning 是关于或担忧，concerted 是齐心协力的，拼写极其相似但意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "regarding",
+        "scenario": "正式文体中表示“关于……”。"
+      },
+      {
+        "word": "about",
+        "scenario": "日常口语中最常用的“关于”。"
+      }
+    ],
+    "memory_hook": "concern 加个 ing，变成介词“关于”或形容词“令人担忧的”，就像带着担忧的目光去看某事。",
+    "pos": "prep. / adj."
+  },
+  {
+    "id": 1357,
+    "word": "current",
+    "phonetic": "/ˈkʌrənt/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "当下正在流动的、此时此刻最热乎的潮流或水流。",
+      "imagery": "站在湍急的河水边，感受水流哗哗往前冲。引申到时间上，就是此时此刻正滚滚向前的“当前现状”。"
+    },
+    "usages": [
+      {
+        "chunk": "current situation",
+        "sentence": "We need to evaluate the current situation before making a move.",
+        "translation": "我们在采取行动前需要评估当前形势。",
+        "role": "职场常用"
+      },
+      {
+        "chunk": "ocean current",
+        "sentence": "The ship was swept off course by a strong ocean current.",
+        "translation": "轮船被强劲的海流刮离了航线。",
+        "role": "物理名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "currency",
+        "tip": "currency 多了 y，是指流通的货币，而 current 是当前或水流。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "present",
+        "scenario": "偏向时间上的“现在的、出席的”。"
+      },
+      {
+        "word": "current",
+        "scenario": "强调像水流一样正在流行、通用的“当前状态”。"
+      }
+    ],
+    "memory_hook": "跑（curr）得像水流一样，当下正在流动发生的事，就是“当前的、潮流的”。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1358,
+    "word": "currently",
+    "phonetic": "/ˈkʌrəntli/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "副词版“现在、目前”，手头正忙着这事呢。",
+      "imagery": "当别人问你最近在干嘛，你一边敲键盘一边说：“我目前正负责这个新项目呢。”这种手头的当下状态就是 currently。"
+    },
+    "usages": [
+      {
+        "chunk": "currently working on",
+        "sentence": "I am currently working on a new marketing campaign.",
+        "translation": "我目前正在做一个新的营销活动。",
+        "role": "自我介绍"
+      },
+      {
+        "chunk": "currently unavailable",
+        "sentence": "The manager is currently unavailable for a meeting.",
+        "translation": "经理目前没空开会。",
+        "role": "客服常用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "commonly",
+        "tip": "commonly 是通常，currently 是目前，别看前半部分有点像就搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "at present",
+        "scenario": "地道的“目前、现在”同义短语。"
+      },
+      {
+        "word": "currently",
+        "scenario": "专业且高频的“目前正在进行”的副词。"
+      }
+    ],
+    "memory_hook": "current（当前）加 ly 变成副词，妥妥的“目前、眼下”的意思。",
+    "pos": "adv."
+  },
+  {
+    "id": 1359,
+    "word": "currency",
+    "phonetic": "/ˈkʌrənsi/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "在市场上流通的钱币、货币，就像水流一样转手不停。",
+      "imagery": "菜市场里大妈手里的纸钞飞速流转，从这个摊位到那个摊位，像水流（current）一样在人群中流通。"
+    },
+    "usages": [
+      {
+        "chunk": "foreign currency",
+        "sentence": "You need to exchange some foreign currency before traveling abroad.",
+        "translation": "你出国前需要兑换一些外币。",
+        "role": "出行必备"
+      },
+      {
+        "chunk": "digital currency",
+        "sentence": "Digital currency is changing the way people buy things.",
+        "translation": "数字货币正在改变人们买东西的方式。",
+        "role": "科技财经"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "current",
+        "tip": "current 是形容词当前或名词水流，currency 专指流通的货币。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "money",
+        "scenario": "最通俗的“钱”。"
+      },
+      {
+        "word": "currency",
+        "scenario": "特定国家流通的“货币、币种”。"
+      }
+    ],
+    "memory_hook": "current（流动的）加上 cy，像水流一样在市场上到处流转的东西，就是“货币”。",
+    "pos": "n."
+  },
+  {
+    "id": 1360,
+    "word": "rent",
+    "phonetic": "/rent/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "花钱买暂时的使用权，定期交租或是把房子租给别人。",
+      "imagery": "每个月发工资后，第一件事就是掏手机给房东转房住房租。这个带有契约和定金的动作就是 rent。"
+    },
+    "usages": [
+      {
+        "chunk": "pay the rent",
+        "sentence": "It's getting harder and harder to pay the rent in this city.",
+        "translation": "在这个城市交房租变得越来越难了。",
+        "role": "生活痛点"
+      },
+      {
+        "chunk": "rent a car",
+        "sentence": "We decided to rent a car for the weekend road trip.",
+        "translation": "我们决定为周末的公路旅行租辆车。",
+        "role": "出行旅游"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tent",
+        "tip": "把首字母 t 换成 r，帐篷 tent 就变成了租金 rent。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lease",
+        "scenario": "通常指长期的、合同规范的租约（如租商业地产）。"
+      },
+      {
+        "word": "rent",
+        "scenario": "日常生活中最常见的短租、交房租或租车。"
+      }
+    ],
+    "memory_hook": "人（r）端（ent）着钱去交房租，每月雷打不动交一次 rent。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1361,
+    "word": "temporary",
+    "phonetic": "/ˈtemprəri/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "临时的、暂时的，过一阵子就要撤掉或换掉的。",
+      "imagery": "路边临时搭建的蓝色大棚，风雨过后就要拆除。它不是长久之计，只是权宜之计。"
+    },
+    "usages": [
+      {
+        "chunk": "temporary job",
+        "sentence": "She took a temporary job while waiting for university to start.",
+        "translation": "她在等大学开学期间找了一份临时工作。",
+        "role": "求职经历"
+      },
+      {
+        "chunk": "temporary solution",
+        "sentence": "This is just a temporary solution to a much bigger problem.",
+        "translation": "这只是解决一个更大问题的权宜之计。",
+        "role": "应对策略"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contemporary",
+        "tip": "contemporary 意思是当代的、同时代的，字母长很多，别当成 temporary 的复数。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "temporary",
+        "scenario": "强调不是永久的、限时存在的。"
+      },
+      {
+        "word": "provisional",
+        "scenario": "偏向正式公文中的“暂定的、过渡性的”。"
+      }
+    ],
+    "memory_hook": "谐音“太姆破了瑞”，临时搭的棚子太破了，撑不了多久，所以是“临时的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1362,
+    "word": "temple",
+    "phonetic": "/ˈtempl/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "供奉神灵的寺庙、圣殿，或者指你两侧的太阳穴。",
+      "imagery": "曲径通幽处的古老寺庙，梵音缭绕，香火鼎盛；或者指你思考时用手指揉捏的头部两侧“太阳穴”。"
+    },
+    "usages": [
+      {
+        "chunk": "Buddhist temple",
+        "sentence": "They visited an ancient Buddhist temple during their trip to Kyoto.",
+        "translation": "他们在京都旅行时参观了一座古老的佛教寺庙。",
+        "role": "旅游观光"
+      },
+      {
+        "chunk": "rub one's temples",
+        "sentence": "He closed his eyes and gently rubbed his temples to relieve the headache.",
+        "translation": "他闭上眼睛，轻轻揉着太阳穴来缓解头痛。",
+        "role": "身体动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tempo",
+        "tip": "tempo 是音乐里的节奏，temple 是寺庙或太阳穴，别看前半部分一样就混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "temple",
+        "scenario": "泛指各类寺庙、神殿或太阳穴部位。"
+      },
+      {
+        "word": "shrine",
+        "scenario": "偏向供奉特定神明或圣物的神龛、圣地。"
+      }
+    ],
+    "memory_hook": "听（tem）拼音像“太庙”，里面供奉着神明，这就是 temple（寺庙）。",
+    "pos": "n."
+  },
+  {
+    "id": 1363,
+    "word": "contemporary",
+    "phonetic": "/kənˈtɛmpəreri/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "指活在同一个时代里，或者超级前卫、正当下的当代风格。",
+      "imagery": "想象你走进一家当代的先锋艺术馆，里面展出的全都是今年才刚创作出来的装置艺术，充满着此时此刻的空气感。"
+    },
+    "usages": [
+      {
+        "chunk": "contemporary art",
+        "sentence": "She loves visiting galleries that showcase contemporary art.",
+        "translation": "她喜欢参观展示当代艺术的画廊。",
+        "role": "艺术与设计"
+      },
+      {
+        "chunk": "contemporary society",
+        "sentence": "Technology plays a massive role in contemporary society.",
+        "translation": "科技在当代社会中扮演着极其重要的角色。",
+        "role": "社会话题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "temporary",
+        "tip": "少了一个前缀con-。temporary是暂时的，contemporary是同时代的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contemporary",
+        "scenario": "强调紧贴当前潮流或属于同一历史时期。"
+      },
+      {
+        "word": "modern",
+        "scenario": "泛指现代的，范围比contemporary更宽泛。"
+      }
+    ],
+    "memory_hook": "con（共同）+ temporary（时间）= 共同处在同一时间里，也就是“当代的、同时代的”。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1364,
+    "word": "modern",
+    "phonetic": "/ˈmɑːdərn/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "现代的、新式的，跟古董和过去老旧的东西彻底划清界限。",
+      "imagery": "推开一间老旧农舍的大门，里面却被爆改成全屋智能的极简工业风loft，这就是最典型的modern风格。"
+    },
+    "usages": [
+      {
+        "chunk": "modern technology",
+        "sentence": "Modern technology makes our lives much easier.",
+        "translation": "现代科技让我们的生活轻松多了。",
+        "role": "科技生活"
+      },
+      {
+        "chunk": "modern lifestyle",
+        "sentence": "A fast-paced modern lifestyle can be quite stressful.",
+        "translation": "快节奏的现代生活可能会很有压力。",
+        "role": "生活方式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "modest",
+        "tip": "末尾是st而不是rn。modest是谦虚的，modern是现代的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "modern",
+        "scenario": "最日常的“现代的”，指近几十年的新事物。"
+      },
+      {
+        "word": "state-of-the-art",
+        "scenario": "强调达到了目前科技最高水平的尖端现代。"
+      }
+    ],
+    "memory_hook": "字面自带科技感与新潮感，脑海中浮现苹果发布会上的最新款电子产品即可。",
+    "pos": "adj."
+  },
+  {
+    "id": 1365,
+    "word": "up-to-date",
+    "phonetic": "/ˌʌp tə ˈdeɪt/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "实时更新的、不落伍的，时钟永远精准拨到今天这一秒。",
+      "imagery": "手机上的新闻APP疯狂弹出最新推送，所有的信息、汇率和版本号都刷新到了今天最新状态。"
+    },
+    "usages": [
+      {
+        "chunk": "keep up-to-date",
+        "sentence": "It is important to keep up-to-date with industry trends.",
+        "translation": "及时了解行业最新动态是很重要的。",
+        "role": "职场进阶"
+      },
+      {
+        "chunk": "up-to-date information",
+        "sentence": "Make sure you have the most up-to-date information.",
+        "translation": "确保你拥有最新鲜的信息。",
+        "role": "日常交流"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "out-of-date",
+        "tip": "把up换成out就变成了过时的、失效的，意思完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "up-to-date",
+        "scenario": "强调动态的“最新、同步更新”。"
+      },
+      {
+        "word": "current",
+        "scenario": "指眼下正在发生的，偏静态事实。"
+      }
+    ],
+    "memory_hook": "字面直译就是“一直到今天（up to date）”，也就是“跟上最新进度的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1366,
+    "word": "collect",
+    "phonetic": "/kəˈlɛkt/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "把散落各处的东西往一块儿聚、往兜里收。",
+      "imagery": "你在公园里弯腰捡起一片片落叶，或者疯狂收集盲盒手办，把它们整整齐齐码在柜子里。"
+    },
+    "usages": [
+      {
+        "chunk": "collect data",
+        "sentence": "Researchers need to collect data before writing the report.",
+        "translation": "研究人员在写报告前需要收集数据。",
+        "role": "学术研究"
+      },
+      {
+        "chunk": "collect stamps",
+        "sentence": "My grandfather used to collect stamps when he was young.",
+        "translation": "我爷爷年轻时有收集邮票的习惯。",
+        "role": "兴趣爱好"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "correct",
+        "tip": "r和l的区别。correct是正确的，collect是收集。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "collect",
+        "scenario": "多指有意识地收集物品或数据。"
+      },
+      {
+        "word": "gather",
+        "scenario": "更常指人或物自然聚集在一起。"
+      }
+    ],
+    "memory_hook": "col（加强）+ lect（挑选、汇集）= 把好东西都挑出来聚集到一块儿。",
+    "pos": "v."
+  },
+  {
+    "id": 1367,
+    "word": "collection",
+    "phonetic": "/kəˈlɛkʃn/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "一堆被精心收集起来的藏品或合集。",
+      "imagery": "打开鞋柜，里面整齐摆放着二十双限量版球鞋，这就是你引以为傲的球鞋“收藏夹”。"
+    },
+    "usages": [
+      {
+        "chunk": "art collection",
+        "sentence": "The museum has an impressive art collection.",
+        "translation": "这家博物馆拥有令人赞叹的艺术藏品。",
+        "role": "文化艺术"
+      },
+      {
+        "chunk": "new collection",
+        "sentence": "The fashion brand released its autumn collection.",
+        "translation": "这个时尚品牌发布了秋季新品系列。",
+        "role": "时尚购物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "connection",
+        "tip": "nnection是连接，llection是收集藏品，字母n和l决定了命运。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "collection",
+        "scenario": "指成套的收藏品或时装系列。"
+      },
+      {
+        "word": "set",
+        "scenario": "指现成的成套工具或物品。"
+      }
+    ],
+    "memory_hook": "collect加了ion变成名词，专门指“收藏品、作品集”。",
+    "pos": "n."
+  },
+  {
+    "id": 1368,
+    "word": "collective",
+    "phonetic": "/kəˈlɛktɪv/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "大家伙儿绑在一块儿的、体现集体意志的。",
+      "imagery": "拔河比赛时，全班同学身子往后倾，心往一处想，绳子那头爆发出的巨大力量就是集体的力量。"
+    },
+    "usages": [
+      {
+        "chunk": "collective effort",
+        "sentence": "Winning the championship was a collective effort.",
+        "translation": "赢得冠军是大家共同努力的结果。",
+        "role": "团队合作"
+      },
+      {
+        "chunk": "collective bargaining",
+        "sentence": "The union engaged in collective bargaining with management.",
+        "translation": "工会与管理层进行了集体谈判。",
+        "role": "职场商务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "elective",
+        "tip": "e开头的是选修的，col开头的是集体的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "collective",
+        "scenario": "强调属于整个集体或群体共同拥有的。"
+      },
+      {
+        "word": "joint",
+        "scenario": "通常指两方或多方联手的（如joint venture）。"
+      }
+    ],
+    "memory_hook": "collect（收集）变成形容词，把个体聚拢起来，就是“集体的、共同的”。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1369,
+    "word": "gather",
+    "phonetic": "/ˈɡæðər/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "人或物自然而然地聚拢、汇集到一起。",
+      "imagery": "傍晚时分，村民们围坐在村口的大树下乘凉聊天，人越聚越多，形成了一个热闹的圈子。"
+    },
+    "usages": [
+      {
+        "chunk": "gather around",
+        "sentence": "The children gathered around the fireplace to listen to stories.",
+        "translation": "孩子们围坐在壁炉旁听故事。",
+        "role": "温馨场景"
+      },
+      {
+        "chunk": "gather information",
+        "sentence": "The detective spent weeks gathering information.",
+        "translation": "侦探花了几个星期搜集情报。",
+        "role": "叙事探案"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gate",
+        "tip": "gate是大门，gather是聚集，别看前面像，后面差远了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gather",
+        "scenario": "侧重自然聚拢，既可指人也可指物。"
+      },
+      {
+        "word": "assemble",
+        "scenario": "强调为了特定目的而正式集合、组装。"
+      }
+    ],
+    "memory_hook": "想象大家“个个（ga）”都“热（ther）”情地聚拢在一起开派对。",
+    "pos": "v."
+  },
+  {
+    "id": 1370,
+    "word": "together",
+    "phonetic": "/təˈɡɛðər/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "一块儿、共同地，形影不离的状态。",
+      "imagery": "两个好朋友手拉着手走在放学的夕阳下，有说有笑，永远黏在一起。"
+    },
+    "usages": [
+      {
+        "chunk": "work together",
+        "sentence": "We need to work together to solve this problem.",
+        "translation": "我们需要齐心协力来解决这个问题。",
+        "role": "职场协作"
+      },
+      {
+        "chunk": "get together",
+        "sentence": "Let's get together for coffee sometime next week.",
+        "translation": "下周找个时间一起喝杯咖啡吧。",
+        "role": "社交邀约"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "together",
+        "tip": "和gather长得很像，前面加了个to，意思就是“向着聚拢在一起”的状态。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "together",
+        "scenario": "最口语、最常用的“在一起、共同”。"
+      },
+      {
+        "word": "jointly",
+        "scenario": "偏正式的书面用语，表示联合地。"
+      }
+    ],
+    "memory_hook": "to（去）+ gather（聚拢）= 去到大家聚拢的地方 = 一起、共同。",
+    "pos": "adv."
+  },
+  {
+    "id": 1371,
+    "word": "altogether",
+    "phonetic": "/ˌɔːltəˈɡɛðər/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "总共、完全地，给出一个最终的满分统计或绝对程度。",
+      "imagery": "服务员把账单拍在桌上，你把饭菜钱、服务费加在一起，心里默念：“总共是这么大一笔钱啊。”"
+    },
+    "usages": [
+      {
+        "chunk": "altogether cost",
+        "sentence": "The trip cost one thousand dollars altogether.",
+        "translation": "这次旅行总共花费了一千美元。",
+        "role": "消费账单"
+      },
+      {
+        "chunk": "altogether wrong",
+        "sentence": "His assumptions were altogether wrong.",
+        "translation": "他的假设完全是大错特错。",
+        "role": "观点反驳"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "all together",
+        "tip": "分开写是“大家全都在这儿”；合写成altogether是“总共、完全”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "altogether",
+        "scenario": "用于句尾表示总计，或修饰形容词表示完全。"
+      },
+      {
+        "word": "totally",
+        "scenario": "强调百分之百的完全、彻底。"
+      }
+    ],
+    "memory_hook": "all（全部）+ together（聚在一起）= 全部加到一起 = 总共、完全。",
+    "pos": "adv."
+  },
+  {
+    "id": 1372,
+    "word": "select",
+    "phonetic": "/sɪˈlɛkt/",
+    "unit": 28,
+    "core_vibe": {
+      "summary": "从一堆乱七八糟的东西里精挑细选出最好的那个。",
+      "imagery": "你在甜品店冰柜前面对二十种蛋糕，戴着白手套，目光如炬，精准挑中了那块颜值最高提拉米苏。"
+    },
+    "usages": [
+      {
+        "chunk": "select option",
+        "sentence": "Please select your preferred option from the menu.",
+        "translation": "请从菜单中选择你偏好的选项。",
+        "role": "软件与表格"
+      },
+      {
+        "chunk": "select group",
+        "sentence": "Admission is open to a select group of applicants.",
+        "translation": "录取仅对一小撮精英申请者开放。",
+        "role": "高级筛选"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "elect",
+        "tip": "e变成s。elect是投票选举，select是挑选物品。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "select",
+        "scenario": "带有经过深思熟虑、精挑细选的意味。"
+      },
+      {
+        "word": "choose",
+        "scenario": "最日常、最口语的“选择”。"
+      }
+    ],
+    "memory_hook": "se（分开）+ lect（挑选）= 把中意的从大堆里挑出来 = 精选。",
+    "pos": "v. / adj."
+  }
+]

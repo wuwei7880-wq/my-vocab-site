@@ -8904,6 +8904,706 @@
     "unit": 26
   },
   {
+    "id": 1273,
+    "word": "convention",
+    "phonetic": "/kənˈvenʃn/",
+    "summary": "大家默认遵守的潜规则或大型行业聚会",
+    "unit": 26
+  },
+  {
+    "id": 1274,
+    "word": "conventional",
+    "phonetic": "/kənˈvenʃənl/",
+    "summary": "墨守成规的、老一套的、不思进取的",
+    "unit": 26
+  },
+  {
+    "id": 1275,
+    "word": "ancient",
+    "phonetic": "/ˈeɪnʃənt/",
+    "summary": "远古的、老得掉渣的、历史厚重的",
+    "unit": 26
+  },
+  {
+    "id": 1276,
+    "word": "convenient",
+    "phonetic": "/kənˈviːniənt/",
+    "summary": "顺手的、不费劲的、刚好满足需求的",
+    "unit": 26
+  },
+  {
+    "id": 1277,
+    "word": "convenience",
+    "phonetic": "/kənˈviːniəns/",
+    "summary": "省时省力的便利、图省事的配套设施",
+    "unit": 26
+  },
+  {
+    "id": 1278,
+    "word": "handy",
+    "phonetic": "/ˈhændi/",
+    "summary": "随手可及的、心灵手巧的、好用的",
+    "unit": 26
+  },
+  {
+    "id": 1279,
+    "word": "convince",
+    "phonetic": "/kənˈvɪns/",
+    "summary": "用三寸不烂之舌把对方说服、洗脑",
+    "unit": 26
+  },
+  {
+    "id": 1280,
+    "word": "convincing",
+    "phonetic": "/kənˈvɪnsɪŋ/",
+    "summary": "让人无法反驳的、很有说服力的",
+    "unit": 26
+  },
+  {
+    "id": 1281,
+    "word": "law",
+    "phonetic": "/lɔː/",
+    "summary": "谁也别想打破的高压红线、法律法规",
+    "unit": 26
+  },
+  {
+    "id": 1282,
+    "word": "lawyer",
+    "phonetic": "/ˈlɔɪər/",
+    "summary": "西装革履、口齿伶俐的律政俏佳人/精英",
+    "unit": 26
+  },
+  {
+    "id": 1283,
+    "word": "legitimate",
+    "phonetic": "/lɪˈdʒɪtɪmət/",
+    "summary": "名正言顺的，有理有据且合法的",
+    "unit": 26
+  },
+  {
+    "id": 1284,
+    "word": "legitimacy",
+    "phonetic": "/lɪˈdʒɪtɪməsi/",
+    "summary": "合法性，名正言顺的资格",
+    "unit": 26
+  },
+  {
+    "id": 1285,
+    "word": "legal",
+    "phonetic": "/ˈliːɡl/",
+    "summary": "法律的，合法的",
+    "unit": 26
+  },
+  {
+    "id": 1286,
+    "word": "illegal",
+    "phonetic": "/ɪˈliːɡl/",
+    "summary": "非法的，违法的",
+    "unit": 26
+  },
+  {
+    "id": 1287,
+    "word": "item",
+    "phonetic": "/ˈaɪtəm/",
+    "summary": "项目，一件件的物品或条款",
+    "unit": 26
+  },
+  {
+    "id": 1288,
+    "word": "obey",
+    "phonetic": "/əˈbeɪ/",
+    "summary": "服从，听从指挥",
+    "unit": 26
+  },
+  {
+    "id": 1289,
+    "word": "valid",
+    "phonetic": "/ˈvælɪd/",
+    "summary": "有效的，说得通的",
+    "unit": 26
+  },
+  {
+    "id": 1290,
+    "word": "solid",
+    "phonetic": "/ˈsɒlɪd/",
+    "summary": "坚固的，靠谱的，实心的",
+    "unit": 26
+  },
+  {
+    "id": 1291,
+    "word": "liquid",
+    "phonetic": "/ˈlɪkwɪd/",
+    "summary": "液体，流动的",
+    "unit": 26
+  },
+  {
+    "id": 1292,
+    "word": "sentence",
+    "phonetic": "/ˈsentəns/",
+    "summary": "句子，宣判刑期",
+    "unit": 26
+  },
+  {
+    "id": 1293,
+    "word": "court",
+    "phonetic": "/kɔːt/",
+    "summary": "法庭或球场，也指追求某人的围转献殷勤。",
+    "unit": 26
+  },
+  {
+    "id": 1294,
+    "word": "crime",
+    "phonetic": "/kraɪm/",
+    "summary": "违法的罪行，干了要吃官司的坏事。",
+    "unit": 26
+  },
+  {
+    "id": 1295,
+    "word": "criminal",
+    "phonetic": "/ˈkrɪmɪnl/",
+    "summary": "犯罪的，或者干脆就是那个罪犯本人。",
+    "unit": 26
+  },
+  {
+    "id": 1296,
+    "word": "discriminate",
+    "phonetic": "/dɪˈskrɪmɪneɪt/",
+    "summary": "戴着有色眼镜区别对待，或者火眼金睛辨别好坏。",
+    "unit": 26
+  },
+  {
+    "id": 1297,
+    "word": "discrimination",
+    "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+    "summary": "明目张胆的歧视现象，或者高超的辨别能力。",
+    "unit": 26
+  },
+  {
+    "id": 1298,
+    "word": "guilty",
+    "phonetic": "/ˈɡɪlti/",
+    "summary": "心里有鬼觉得愧疚，或者法庭宣判你确实有罪。",
+    "unit": 26
+  },
+  {
+    "id": 1299,
+    "word": "guilt",
+    "phonetic": "/ɡɪlt/",
+    "summary": "干了坏事后的内疚感，或者法律上证明有罪的证据。",
+    "unit": 26
+  },
+  {
+    "id": 1300,
+    "word": "innocent",
+    "phonetic": "/ˈɪnəsnt/",
+    "summary": "没干坏事的小白兔，纯洁无辜或者涉世未深。",
+    "unit": 26
+  },
+  {
+    "id": 1301,
+    "word": "innocence",
+    "phonetic": "/ˈɪnəsns/",
+    "summary": "清白无辜的身份，或者赤子之心的纯真状态。",
+    "unit": 27
+  },
+  {
+    "id": 1302,
+    "word": "pure",
+    "phonetic": "/pjʊə(r)/",
+    "summary": "百分之百的纯净天然，毫无杂质。",
+    "unit": 27
+  },
+  {
+    "id": 1303,
+    "word": "witness",
+    "phonetic": "/ˈwɪtnəs/",
+    "summary": "亲眼看见现场的人，或者是用眼睛作证这回事",
+    "unit": 27
+  },
+  {
+    "id": 1304,
+    "word": "steal",
+    "phonetic": "/stiːl/",
+    "summary": "偷偷摸摸拿走不属于你的东西，主打一个背地里下手",
+    "unit": 27
+  },
+  {
+    "id": 1305,
+    "word": "rob",
+    "phonetic": "/rɒb/",
+    "summary": "用暴力或威胁明抢，直接抢人和抢地方",
+    "unit": 27
+  },
+  {
+    "id": 1306,
+    "word": "robber",
+    "phonetic": "/ˈrɒbə(r)/",
+    "summary": "干“明抢”这票买卖的悍匪本人",
+    "unit": 27
+  },
+  {
+    "id": 1307,
+    "word": "robbery",
+    "phonetic": "/ˈrɒbəri/",
+    "summary": "明目张胆的抢劫案，是一场惊心动魄的犯罪事件",
+    "unit": 27
+  },
+  {
+    "id": 1308,
+    "word": "thief",
+    "phonetic": "/θiːf/",
+    "summary": "手脚不干净、专门暗地里拿别人东西的江洋大盗或小偷",
+    "unit": 27
+  },
+  {
+    "id": 1309,
+    "word": "chief",
+    "phonetic": "/tʃiːf/",
+    "summary": "团队里最大、最核心的那块牌面，也就是老大",
+    "unit": 27
+  },
+  {
+    "id": 1310,
+    "word": "main",
+    "phonetic": "/meɪn/",
+    "summary": "最重要、占比最大、谁都绕不开的那条主线",
+    "unit": 27
+  },
+  {
+    "id": 1311,
+    "word": "mainly",
+    "phonetic": "/ˈmeɪnli/",
+    "summary": "八九不离十，大体上、基本上就是这么个情况",
+    "unit": 27
+  },
+  {
+    "id": 1312,
+    "word": "murder",
+    "phonetic": "/ˈmɜːdə(r)/",
+    "summary": "蓄意剥夺他人生命的严重谋杀罪行",
+    "unit": 27
+  },
+  {
+    "id": 1313,
+    "word": "subtle",
+    "phonetic": "/ˈsʌtəl/",
+    "summary": "藏得很深、不露声色，要仔细品才能发现的微小细节。",
+    "unit": 27
+  },
+  {
+    "id": 1314,
+    "word": "suicide",
+    "phonetic": "/ˈsuːɪsaɪd/",
+    "summary": "亲手毁灭自己生命的极端行为。",
+    "unit": 27
+  },
+  {
+    "id": 1315,
+    "word": "prison",
+    "phonetic": "/ˈprɪzn/",
+    "summary": "关押罪犯、失去自由的高墙铁网之地。",
+    "unit": 27
+  },
+  {
+    "id": 1316,
+    "word": "prisoner",
+    "phonetic": "/ˈprɪzənər/",
+    "summary": "被关在监狱里、失去了人身自由的人。",
+    "unit": 27
+  },
+  {
+    "id": 1317,
+    "word": "poison",
+    "phonetic": "/ˈpɔɪzn/",
+    "summary": "吃下去或接触就会致命的危险化学物质。",
+    "unit": 27
+  },
+  {
+    "id": 1318,
+    "word": "poisonous",
+    "phonetic": "/ˈpɔɪzənəs/",
+    "summary": "自带剧毒、碰一下或吃一口就会让人中毒受伤的。",
+    "unit": 27
+  },
+  {
+    "id": 1319,
+    "word": "release",
+    "phonetic": "/rɪˈliːs/",
+    "summary": "放手、松开，让被困住的人或物重新获得自由。",
+    "unit": 27
+  },
+  {
+    "id": 1320,
+    "word": "jury",
+    "phonetic": "/ˈdʒʊəri/",
+    "summary": "法庭上一锤定音、决定被告有罪还是无罪的陪审团。",
+    "unit": 27
+  },
+  {
+    "id": 1321,
+    "word": "victim",
+    "phonetic": "/ˈvɪktɪm/",
+    "summary": "遭受灾难、犯罪或欺骗而受到伤害的苦命人。",
+    "unit": 27
+  },
+  {
+    "id": 1322,
+    "word": "sacrifice",
+    "phonetic": "/ˈsækrɪfaɪs/",
+    "summary": "为了成全更重要的东西，主动放弃或割舍自己珍视的利益。",
+    "unit": 27
+  },
+  {
+    "id": 1323,
+    "word": "execute",
+    "phonetic": "/ˈeksɪkjuːt/",
+    "summary": "把想法或计划彻底落地实施，或者冷酷地执行死刑。",
+    "unit": 27
+  },
+  {
+    "id": 1324,
+    "word": "executive",
+    "phonetic": "/ɪɡˈzekjutɪv/",
+    "summary": "运筹帷幄的高管老板，或是高级、行政的代名词。",
+    "unit": 27
+  },
+  {
+    "id": 1325,
+    "word": "penalty",
+    "phonetic": "/ˈpenəlti/",
+    "summary": "犯规或违法的惨痛代价，球场上的点球或生活中的罚款。",
+    "unit": 27
+  },
+  {
+    "id": 1326,
+    "word": "arrest",
+    "phonetic": "/əˈrest/",
+    "summary": "警察一把按住坏人，或者病情突然刹车暂停。",
+    "unit": 27
+  },
+  {
+    "id": 1327,
+    "word": "doctor",
+    "phonetic": "/ˈdɒktə(r)/",
+    "summary": "妙手回春的白衣天使，或者是学识巅峰的博士。",
+    "unit": 27
+  },
+  {
+    "id": 1328,
+    "word": "hospital",
+    "phonetic": "/ˈhɒspɪtl/",
+    "summary": "让人又爱又怕的白色巨塔，生与死交织的医院。",
+    "unit": 27
+  },
+  {
+    "id": 1329,
+    "word": "clinic",
+    "phonetic": "/ˈklɪnɪk/",
+    "summary": "社区里温馨小巧的诊所，专治头疼脑热的小毛病。",
+    "unit": 27
+  },
+  {
+    "id": 1330,
+    "word": "picnic",
+    "phonetic": "/ˈpɪknɪk/",
+    "summary": "带上三明治和红酒去公园草地上惬意野餐。",
+    "unit": 27
+  },
+  {
+    "id": 1331,
+    "word": "disease",
+    "phonetic": "/dɪˈziːz/",
+    "summary": "打破身体平衡、让人痛苦生病的严重疾病。",
+    "unit": 27
+  },
+  {
+    "id": 1332,
+    "word": "fever",
+    "phonetic": "/ˈfiːvə(r)/",
+    "summary": "额头发烫的感冒发烧，或者狂热的情绪高潮。",
+    "unit": 27
+  },
+  {
+    "id": 1333,
+    "word": "cancer",
+    "phonetic": "/ˈkænsər/",
+    "summary": "生命中无法摆脱的恶性侵蚀，像隐蔽的毒瘤不断扩散。",
+    "unit": 27
+  },
+  {
+    "id": 1334,
+    "word": "injure",
+    "phonetic": "/ˈɪndʒər/",
+    "summary": "不小心弄伤了自己或别人，多指身体或自尊的突发伤害。",
+    "unit": 27
+  },
+  {
+    "id": 1335,
+    "word": "injury",
+    "phonetic": "/ˈɪndʒəri/",
+    "summary": "身体上落下的伤口、骨折，或者是心灵受到的严重创伤。",
+    "unit": 27
+  },
+  {
+    "id": 1336,
+    "word": "burn",
+    "phonetic": "/bɜːrn/",
+    "summary": "被火烤、被开水烫、或者疯狂燃烧释放热量与痛感。",
+    "unit": 27
+  },
+  {
+    "id": 1337,
+    "word": "wound",
+    "phonetic": "/wuːnd/",
+    "summary": "刀剑划破或子弹击穿留下的血淋淋刀口，或锥心之痛。",
+    "unit": 27
+  },
+  {
+    "id": 1338,
+    "word": "blood",
+    "phonetic": "/blʌd/",
+    "summary": "血管里流淌的鲜红液体，代表生命、血统与残酷暴力。",
+    "unit": 27
+  },
+  {
+    "id": 1339,
+    "word": "bleed",
+    "phonetic": "/bliːd/",
+    "summary": "鲜血止不住地往外流，或者心在滴血、极度痛苦。",
+    "unit": 27
+  },
+  {
+    "id": 1340,
+    "word": "treat",
+    "phonetic": "/triːt/",
+    "summary": "给病人看病救治，或者请客吃大餐、狠狠犒劳自己。",
+    "unit": 27
+  },
+  {
+    "id": 1341,
+    "word": "treatment",
+    "phonetic": "/ˈtriːtmənt/",
+    "summary": "医院开的整套治疗方案，或者某人对你的特殊对待方式。",
+    "unit": 27
+  },
+  {
+    "id": 1342,
+    "word": "treaty",
+    "phonetic": "/ˈtriːti/",
+    "summary": "两个国家之间正式签字画押、互不侵犯的和平条约。",
+    "unit": 27
+  },
+  {
+    "id": 1343,
+    "word": "remedy",
+    "phonetic": "/ˈremədi/",
+    "summary": "针对麻烦或疾病的对症下药与补救措施",
+    "unit": 27
+  },
+  {
+    "id": 1344,
+    "word": "retreat",
+    "phonetic": "/rɪˈtriːt/",
+    "summary": "打不过就撤退，或者找个安静地方躲起来清静",
+    "unit": 27
+  },
+  {
+    "id": 1345,
+    "word": "cure",
+    "phonetic": "/kjʊər/",
+    "summary": "把病根彻底拔除，让身体完全恢复健康",
+    "unit": 27
+  },
+  {
+    "id": 1346,
+    "word": "secure",
+    "phonetic": "/sɪˈkjʊər/",
+    "summary": "稳稳当当、毫无后顾之忧的安全感和搞定把控",
+    "unit": 27
+  },
+  {
+    "id": 1347,
+    "word": "security",
+    "phonetic": "/sɪˈkjʊrəti/",
+    "summary": "看得见的防线与无形的财务/人身安全保障",
+    "unit": 27
+  },
+  {
+    "id": 1348,
+    "word": "safe",
+    "phonetic": "/seɪf/",
+    "summary": "平平安安、毫发无损的原始安全状态，以及保险箱",
+    "unit": 27
+  },
+  {
+    "id": 1349,
+    "word": "safety",
+    "phonetic": "/ˈseɪfti/",
+    "summary": "不受伤、不出事故的纯粹物理安全与规章",
+    "unit": 27
+  },
+  {
+    "id": 1350,
+    "word": "curious",
+    "phonetic": "/ˈkjʊriəs/",
+    "summary": "眼睛亮晶晶、打破砂锅问到底的好奇、八卦",
+    "unit": 27
+  },
+  {
+    "id": 1351,
+    "word": "curiosity",
+    "phonetic": "/ˌkjʊriˈɒsəti/",
+    "summary": "像猫抓一样无法抑制的好奇心与求知欲",
+    "unit": 28
+  },
+  {
+    "id": 1352,
+    "word": "careless",
+    "phonetic": "/ˈkeələs/",
+    "summary": "丢三落四、粗心大意的马虎鬼状态",
+    "unit": 28
+  },
+  {
+    "id": 1353,
+    "word": "accurate",
+    "phonetic": "/ˈækjərət/",
+    "summary": "指精准无误、严丝合缝地对准靶心，没有半点偏差。",
+    "unit": 28
+  },
+  {
+    "id": 1354,
+    "word": "accuracy",
+    "phonetic": "/ˈækjərəsi/",
+    "summary": "指准确度、精确性，是衡量准不准的硬指标。",
+    "unit": 28
+  },
+  {
+    "id": 1355,
+    "word": "concern",
+    "phonetic": "/kənˈsɜːn/",
+    "summary": "心里有牵挂、在乎，或者事情直接与你“有关”。",
+    "unit": 28
+  },
+  {
+    "id": 1356,
+    "word": "concerning",
+    "phonetic": "/kənˈsɜːnɪŋ/",
+    "summary": "当介词用时相当于 about，指“关于……”；作形容词则是“令人担忧的”。",
+    "unit": 28
+  },
+  {
+    "id": 1357,
+    "word": "current",
+    "phonetic": "/ˈkʌrənt/",
+    "summary": "当下正在流动的、此时此刻最热乎的潮流或水流。",
+    "unit": 28
+  },
+  {
+    "id": 1358,
+    "word": "currently",
+    "phonetic": "/ˈkʌrəntli/",
+    "summary": "副词版“现在、目前”，手头正忙着这事呢。",
+    "unit": 28
+  },
+  {
+    "id": 1359,
+    "word": "currency",
+    "phonetic": "/ˈkʌrənsi/",
+    "summary": "在市场上流通的钱币、货币，就像水流一样转手不停。",
+    "unit": 28
+  },
+  {
+    "id": 1360,
+    "word": "rent",
+    "phonetic": "/rent/",
+    "summary": "花钱买暂时的使用权，定期交租或是把房子租给别人。",
+    "unit": 28
+  },
+  {
+    "id": 1361,
+    "word": "temporary",
+    "phonetic": "/ˈtemprəri/",
+    "summary": "临时的、暂时的，过一阵子就要撤掉或换掉的。",
+    "unit": 28
+  },
+  {
+    "id": 1362,
+    "word": "temple",
+    "phonetic": "/ˈtempl/",
+    "summary": "供奉神灵的寺庙、圣殿，或者指你两侧的太阳穴。",
+    "unit": 28
+  },
+  {
+    "id": 1363,
+    "word": "contemporary",
+    "phonetic": "/kənˈtɛmpəreri/",
+    "summary": "指活在同一个时代里，或者超级前卫、正当下的当代风格。",
+    "unit": 28
+  },
+  {
+    "id": 1364,
+    "word": "modern",
+    "phonetic": "/ˈmɑːdərn/",
+    "summary": "现代的、新式的，跟古董和过去老旧的东西彻底划清界限。",
+    "unit": 28
+  },
+  {
+    "id": 1365,
+    "word": "up-to-date",
+    "phonetic": "/ˌʌp tə ˈdeɪt/",
+    "summary": "实时更新的、不落伍的，时钟永远精准拨到今天这一秒。",
+    "unit": 28
+  },
+  {
+    "id": 1366,
+    "word": "collect",
+    "phonetic": "/kəˈlɛkt/",
+    "summary": "把散落各处的东西往一块儿聚、往兜里收。",
+    "unit": 28
+  },
+  {
+    "id": 1367,
+    "word": "collection",
+    "phonetic": "/kəˈlɛkʃn/",
+    "summary": "一堆被精心收集起来的藏品或合集。",
+    "unit": 28
+  },
+  {
+    "id": 1368,
+    "word": "collective",
+    "phonetic": "/kəˈlɛktɪv/",
+    "summary": "大家伙儿绑在一块儿的、体现集体意志的。",
+    "unit": 28
+  },
+  {
+    "id": 1369,
+    "word": "gather",
+    "phonetic": "/ˈɡæðər/",
+    "summary": "人或物自然而然地聚拢、汇集到一起。",
+    "unit": 28
+  },
+  {
+    "id": 1370,
+    "word": "together",
+    "phonetic": "/təˈɡɛðər/",
+    "summary": "一块儿、共同地，形影不离的状态。",
+    "unit": 28
+  },
+  {
+    "id": 1371,
+    "word": "altogether",
+    "phonetic": "/ˌɔːltəˈɡɛðər/",
+    "summary": "总共、完全地，给出一个最终的满分统计或绝对程度。",
+    "unit": 28
+  },
+  {
+    "id": 1372,
+    "word": "select",
+    "phonetic": "/sɪˈlɛkt/",
+    "summary": "从一堆乱七八糟的东西里精挑细选出最好的那个。",
+    "unit": 28
+  },
+  {
     "id": 1635,
     "word": "transit",
     "phonetic": "/ˈtrænzɪt/",
