@@ -1,0 +1,186 @@
+[
+  {
+    "id": 2251,
+    "word": "phrase",
+    "phonetic": "/freɪz/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "几个字凑在一起表达一个意思的短语、习惯用语",
+      "imagery": "想象你学英语时，不是背单个枯燥的单词，而是把几个词打包成一个小组合（比如‘good morning’），这样说起来才地道。"
+    },
+    "usages": [
+      {
+        "chunk": "common phrase",
+        "sentence": "That is a very common phrase used in daily English.",
+        "translation": "那是日常英语中非常常用的一句短语。",
+        "role": "常见短语"
+      },
+      {
+        "chunk": "phrase it",
+        "sentence": "I like the way you phrased that question.",
+        "translation": "我很喜欢你提问时的措辞方式。",
+        "role": "措辞表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "phase",
+        "tip": "把r去掉了。phase是阶段、时期，phrase是短语、措辞。"
+      },
+      {
+        "word": "freeze",
+        "tip": "虽然都有z，但freeze是结冰，phrase是短语。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "phrase",
+        "scenario": "指有特定含义的短语、词组或说话的措辞。"
+      },
+      {
+        "word": "expression",
+        "scenario": "表达方式或具体用语。"
+      }
+    ],
+    "memory_hook": "联想：phrase长得像 phone 的亲戚，用手机发信息时常用的词组就是 phrase。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2252,
+    "word": "sweep",
+    "phonetic": "/swiːp/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "拿扫帚哗啦一下把垃圾全清走，或者风大得横扫全城",
+      "imagery": "想象你拿着一把大扫帚，从客厅这头‘唰唰唰’一路扫到那头，尘土全被聚成一堆；或者台风过境，大风扫过整座城市。"
+    },
+    "usages": [
+      {
+        "chunk": "sweep the floor",
+        "sentence": "She swept the kitchen floor after making dinner.",
+        "translation": "她做完晚饭后把厨房的地板扫了。",
+        "role": "扫地"
+      },
+      {
+        "chunk": "sweep the award",
+        "sentence": "The movie swept the awards at the film festival.",
+        "translation": "这部电影包揽了电影节的所有大奖。",
+        "role": "横扫大奖"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sleep",
+        "tip": "把w换成l。sleep是睡觉，sweep是扫地。"
+      },
+      {
+        "word": "sheep",
+        "tip": "sh换成了sw。sheep是绵羊，sweep是清扫。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sweep",
+        "scenario": "用扫帚清扫，或风潮大面积席卷、横扫。"
+      },
+      {
+        "word": "clean",
+        "scenario": "泛指各种形式的打扫和清洁。"
+      }
+    ],
+    "memory_hook": "联想：s（死命）+ weep（哭）的谐音？不对，是 sweep 像扫帚划过地面的声音‘唰’。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2253,
+    "word": "spite",
+    "phonetic": "/spaɪt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "憋着一肚子坏水或赌气，非要跟人作对",
+      "imagery": "想象你跟同桌吵架了，他气你，你为了报复他、膈应他，故意把作业藏起来，这种纯粹为了怄气而干坏事的心态就是 spite。"
+    },
+    "usages": [
+      {
+        "chunk": "in spite of",
+        "sentence": "In spite of the rain, we still went hiking.",
+        "translation": "尽管下着雨，我们还是去徒步了。",
+        "role": "尽管、虽然"
+      },
+      {
+        "chunk": "out of spite",
+        "sentence": "He deleted the files purely out of spite.",
+        "translation": "他删掉这些文件纯粹是为了赌气报复。",
+        "role": "出于恶意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sprite",
+        "tip": "中间多了一个r。sprite是小精灵或雪碧，spite是恶意、赌气。"
+      },
+      {
+        "word": "spit",
+        "tip": "把e去掉。spit是吐口水，spite是恶意。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spite",
+        "scenario": "蓄意的恶意、怨恨或赌气行为。"
+      },
+      {
+        "word": "malice",
+        "scenario": "更严重的、真正的蓄意加害之心。"
+      }
+    ],
+    "memory_hook": "谐音记忆‘死白甜’的反面：心里一点不甜，满肚子 spite（恶意、赌气）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2254,
+    "word": "split",
+    "phonetic": "/splɪt/",
+    "unit": 46,
+    "core_vibe": {
+      "summary": "从中间咔嚓裂开，一分为二各走各路",
+      "imagery": "想象你买了一根双棍雪糕，‘咔’的一下把它从正中间掰成两半，分给朋友一根；或者情侣和平分手，各自各精彩。"
+    },
+    "usages": [
+      {
+        "chunk": "split the bill",
+        "sentence": "Let's split the bill for dinner tonight.",
+        "translation": "今晚晚饭我们AA制吧（平摊账单）。",
+        "role": "AA制平摊"
+      },
+      {
+        "chunk": "split up",
+        "sentence": "They decided to split up after five years of marriage.",
+        "translation": "他们决定在结婚五年后分道扬镳。",
+        "role": "分手、散伙"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spill",
+        "tip": "l变成ll。spill是液体洒了，split是裂开、分裂。"
+      },
+      {
+        "word": "spot",
+        "tip": "l变成o和t。spot是斑点，split是分裂。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "split",
+        "scenario": "整体断开、一分为二或分摊费用。"
+      },
+      {
+        "word": "divide",
+        "scenario": "更有条理、数学或行政上的划分。"
+      }
+    ],
+    "memory_hook": "读音像‘死拼不退’？不对，是 sp（分开）+ lit（点亮），像木柴被劈开两半。",
+    "pos": "v. / n."
+  }
+]

@@ -166,5 +166,1969 @@
     ],
     "memory_hook": "re（反复）+ lev（举起）+ ant，能被反复提起来说的事，肯定是因为跟当下极其相关（relevant）。",
     "pos": "adj."
+  },
+  {
+    "id": 2155,
+    "word": "relate",
+    "phonetic": "/rɪˈleɪt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "把两件事连起来，或者找到共鸣。",
+      "imagery": "就像在脑子里拉一根隐形的网线，把两个原本风马牛不相及的东西‘咔哒’一声连通，或者看着别人的故事直点头说‘太扎心了’。"
+    },
+    "usages": [
+      {
+        "chunk": "relate to someone",
+        "sentence": "I find it hard to relate to the main character in this movie.",
+        "translation": "我发现很难对这部电影的主角产生共鸣。",
+        "role": "情感共鸣"
+      },
+      {
+        "chunk": "relate A to B",
+        "sentence": "It is important to relate theory to practice.",
+        "translation": "把理论联系实际是很重要的。",
+        "role": "联系事实"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "locate",
+        "tip": "少了个r，locate是定位于具体位置，relate是建立抽象联系。"
+      },
+      {
+        "word": "relax",
+        "tip": "词尾是x不是te，relac不存在，relax是放松。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "connect",
+        "scenario": "强调物理或逻辑上的连接，比relate更偏客观。"
+      },
+      {
+        "word": "empathize",
+        "scenario": "特指感同身受的心理共鸣，比relate情绪更深。"
+      }
+    ],
+    "memory_hook": "re（反复）+ late（后来）：后来反复琢磨，终于把两件事联系起来找到了共鸣。",
+    "pos": "v."
+  },
+  {
+    "id": 2156,
+    "word": "relation",
+    "phonetic": "/rɪˈleɪʃn/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "事物之间的连接关系或关联性。",
+      "imagery": "两块拼图严丝合缝地扣在一起，或者看到两个公司在财报上公布彼此紧密相连的合作关系。"
+    },
+    "usages": [
+      {
+        "chunk": "in relation to",
+        "sentence": "What are your rights in relation to your employer?",
+        "translation": "就你的雇主而言，你的权利是什么？",
+        "role": "关于/涉及"
+      },
+      {
+        "chunk": "foreign relations",
+        "sentence": "The two countries are trying to improve their foreign relations.",
+        "translation": "这两个国家正试图改善他们的外交关系。",
+        "role": "宏观关系"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "station",
+        "tip": "后缀虽然都是-tion，但relation前面是relat(e)，意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "connection",
+        "scenario": "更日常口语化，指人或物之间的直接联系。"
+      },
+      {
+        "word": "relationship",
+        "scenario": "更常用于人际、情感或长期的紧密交往关系。"
+      }
+    ],
+    "memory_hook": "relate的名词形式，去掉e加ion，把‘联系’变成了‘关系’的名词状态。",
+    "pos": "n."
+  },
+  {
+    "id": 2157,
+    "word": "relationship",
+    "phonetic": "/rɪˈleɪʃnʃɪp/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "人和人、物和物之间维系的特定关系。",
+      "imagery": "两个人并肩坐在长椅上，中间那条紧紧缠绕、扯不断的红线，代表着伴侣、朋友或同事的相处状态。"
+    },
+    "usages": [
+      {
+        "chunk": "build a relationship",
+        "sentence": "It takes time to build a good relationship with clients.",
+        "translation": "与客户建立良好的合作关系需要时间。",
+        "role": "职场社交"
+      },
+      {
+        "chunk": "toxic relationship",
+        "sentence": "She finally decided to walk away from a toxic relationship.",
+        "translation": "她最终决定离开一段消耗彼此的有毒恋爱关系。",
+        "role": "情感纠葛"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "friendship",
+        "tip": "同为-ship结尾，但friendship专指友谊，relationship范围更广。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bond",
+        "scenario": "强调像胶水一样紧密、牢固的情感纽带。"
+      },
+      {
+        "word": "connection",
+        "scenario": "偏向泛泛的认识或浅层联系，而relationship更强调深度。"
+      }
+    ],
+    "memory_hook": "relation（关系）+ ship（状态/船）：在关系这条船上共度风雨，这就是relationship（人际/恋爱关系）。",
+    "pos": "n."
+  },
+  {
+    "id": 2158,
+    "word": "relative",
+    "phonetic": "/ˈrelətɪv/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "相对的，或者指有血缘关系的亲戚。",
+      "imagery": "过年回家一进门，七大姑八大姨一拥而上；或者拿着一把尺子去量，发现高矮胖瘦全都是‘相比而言’的。"
+    },
+    "usages": [
+      {
+        "chunk": "relative to",
+        "sentence": "Your pay is relative to your experience and skills.",
+        "translation": "你的薪水是与你的经验和技能相匹配（相对）的。",
+        "role": "相对而言"
+      },
+      {
+        "chunk": "visit relatives",
+        "sentence": "We usually visit relatives during the Spring Festival.",
+        "translation": "我们通常在春节期间走亲访友。",
+        "role": "走亲戚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "relevant",
+        "tip": "拼写极易混淆！relevant是切题的、相关的，relative是亲戚或相对的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "comparative",
+        "scenario": "侧重学术或客观上的‘比较性的、相对的’。"
+      },
+      {
+        "word": "family member",
+        "scenario": "比relative更具体地指代家庭成员。"
+      }
+    ],
+    "memory_hook": "rela（亲近）+ tive：能和你有血缘关系、或者能把事物拿来‘相对’比较的人或物。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2159,
+    "word": "related",
+    "phonetic": "/rɪˈleɪtɪd/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "有联系的，互相关联的。",
+      "imagery": "两只风筝被同一根风筝线牵着，虽然在空中各自飘荡，但只要一扯就能感觉到对方的存在。"
+    },
+    "usages": [
+      {
+        "chunk": "related to",
+        "sentence": "Stress is often related to a lack of sleep.",
+        "translation": "压力往往与缺乏睡眠有关。",
+        "role": "原因关联"
+      },
+      {
+        "chunk": "related fields",
+        "sentence": "She works in marketing and other related fields.",
+        "translation": "她从事市场营销及其他相关领域的工作。",
+        "role": "同类领域"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "relatedly",
+        "tip": "词尾是-ly的副词形式，表示‘相关地、类似地’，别当形容词用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "connected",
+        "scenario": "指表面或逻辑上连在一起的。"
+      },
+      {
+        "word": "associated",
+        "scenario": "常用于机构、概念或事物间有伴随、合作关系的场景。"
+      }
+    ],
+    "memory_hook": "relate加上ed变成形容词，就像盖了章确认‘这两者是有关联的’。",
+    "pos": "adj."
+  },
+  {
+    "id": 2160,
+    "word": "remind",
+    "phonetic": "/rɪˈmaɪnd/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "提醒，让人想起别的事。",
+      "imagery": "像手机屏幕突然弹出的闹钟便签，或者闻到烤面包味突然想起小时候外婆的厨房，把你的记忆从脑海深处‘拽’回来。"
+    },
+    "usages": [
+      {
+        "chunk": "remind someone of",
+        "sentence": "This song reminds me of my high school days.",
+        "translation": "这首歌让我想起了我的高中时代。",
+        "role": "勾起回忆"
+      },
+      {
+        "chunk": "remind someone to do",
+        "sentence": "Please remind me to lock the door before we leave.",
+        "translation": "我们离开前请提醒我锁门。",
+        "role": "日常提醒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mind",
+        "tip": "mind是大脑，re-mind就是‘重新回到大脑里’，也就是提醒。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "recall",
+        "scenario": "强调自己主动在脑海中搜寻回忆。"
+      },
+      {
+        "word": "prompt",
+        "scenario": "像提词器一样给提示，催促某人采取行动。"
+      }
+    ],
+    "memory_hook": "re（重新）+ mind（大脑）：把忘了的事重新塞回大脑，就是‘提醒’。",
+    "pos": "v."
+  },
+  {
+    "id": 2161,
+    "word": "mindset",
+    "phonetic": "/ˈmaɪndset/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "思维模式，看问题的固定视角。",
+      "imagery": "就像脑子里戴着一副特定颜色的有色眼镜，看世界非黑即白，或者永远觉得山那边过不去，这就是思维定势。"
+    },
+    "usages": [
+      {
+        "chunk": "growth mindset",
+        "sentence": "A growth mindset helps you embrace challenges instead of running away.",
+        "translation": "成长型思维能帮你拥抱挑战而不是逃避。",
+        "role": "热门职场概念"
+      },
+      {
+        "chunk": "shift your mindset",
+        "sentence": "To succeed in business, you need to shift your mindset.",
+        "translation": "要在商业上取得成功，你需要转变思维方式。",
+        "role": "打破固执"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sunset",
+        "tip": "形近字后缀都是set，但sunset是日落，mindset是思维定势。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mentality",
+        "scenario": "偏向特定群体或个人的心理状态、心态。"
+      },
+      {
+        "word": "perspective",
+        "scenario": "侧重看问题的角度和视角。"
+      }
+    ],
+    "memory_hook": "mind（大脑）+ set（设置）：大脑出厂默认的‘思维设置’就是mindset。",
+    "pos": "n."
+  },
+  {
+    "id": 2162,
+    "word": "recall",
+    "phonetic": "/rɪˈkɔːl/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "回忆起，或者产品召回。",
+      "imagery": "闭上眼睛在记忆的仓库里翻箱倒柜，终于在一堆旧纸箱里找到了当年的老照片；或者工厂大喇叭广播‘这款车有故障，赶紧开回来检查！’"
+    },
+    "usages": [
+      {
+        "chunk": "recall details",
+        "sentence": "He could not recall the exact details of the accident.",
+        "translation": "他记不清事故的确切细节了。",
+        "role": "提取记忆"
+      },
+      {
+        "chunk": "product recall",
+        "sentence": "The company announced a major product recall due to safety issues.",
+        "translation": "由于安全问题，该公司宣布了一次大规模的产品召回。",
+        "role": "安全召回"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "call",
+        "tip": "call是打电话或呼喊，re-call是‘再喊回来’（回忆或召回）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "remember",
+        "scenario": "最日常、最广泛的‘记得’，不费力气。"
+      },
+      {
+        "word": "retrieval",
+        "scenario": "偏科技和专业术语，指从数据库或大脑中检索信息。"
+      }
+    ],
+    "memory_hook": "re（往回）+ call（呼叫）：把记忆从脑海深处重新‘呼叫’回来，或者把次品‘召回’。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2163,
+    "word": "replace",
+    "phonetic": "/rɪˈpleɪs/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "替换，把旧的换成新的。",
+      "imagery": "气喘吁吁地把烧坏的旧灯泡拧下来，换上一颗崭亮的新灯泡，腾出原本的位置。"
+    },
+    "usages": [
+      {
+        "chunk": "replace with",
+        "sentence": "You can replace butter with olive oil in this recipe.",
+        "translation": "在这个食谱里，你可以用橄榄油代替黄油。",
+        "role": "替代品"
+      },
+      {
+        "chunk": "replace old batteries",
+        "sentence": "Remember to replace the batteries in the smoke detector.",
+        "translation": "别忘了更换烟雾探测器里的电池。",
+        "role": "日常更换"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "place",
+        "tip": "place是地方，re-place就是‘重新放一个（顶替原位）’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "substitute",
+        "scenario": "常用于‘顶替上场’或食品替代，结构通常是substitute A for B。"
+      },
+      {
+        "word": "exchange",
+        "scenario": "强调等价交换或互换物品。"
+      }
+    ],
+    "memory_hook": "re（重新）+ place（地方）：把新东西重新放到那个地方去，完成‘替换’。",
+    "pos": "v."
+  },
+  {
+    "id": 2164,
+    "word": "replacement",
+    "phonetic": "/rɪˈpleɪsmənt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "替代品，或者接替某人的新员工。",
+      "imagery": "看着抽屉里备用的那一根新手机充电线，或者经理离职后急急忙忙来面试的新面孔。"
+    },
+    "usages": [
+      {
+        "chunk": "find a replacement",
+        "sentence": "We need to find a replacement for Jane before she leaves.",
+        "translation": "我们需要在简离开前找个人来接替她的工作。",
+        "role": "人员替补"
+      },
+      {
+        "chunk": "replacement part",
+        "sentence": "The store offers free replacement parts for broken machines.",
+        "translation": "这家店为损坏的机器提供免费的替换零件。",
+        "role": "备件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "displacement",
+        "tip": "虽然都是-placement，但dis-表示驱逐和位移，re-表示替换。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "alternative",
+        "scenario": "侧重于‘备选方案、可替代的选择’。"
+      },
+      {
+        "word": "successor",
+        "scenario": "特指职位或权力上的继承人、接班人。"
+      }
+    ],
+    "memory_hook": "replace（动词：替换）+ ment（名词后缀）：‘替换’动作完成后拿到的那个‘替代品’。",
+    "pos": "n."
+  },
+  {
+    "id": 2165,
+    "word": "rescue",
+    "phonetic": "/ˈrɛskjuː/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "把人从水深火热的困境里强行捞出来",
+      "imagery": "想象一个人在激流中快要溺水了，救援队员死死抓住他的手，把他一把拽上岸，那种绝处逢生的即视感。"
+    },
+    "usages": [
+      {
+        "chunk": "rescue someone from danger",
+        "sentence": "The brave dog managed to rescue the child from the burning house.",
+        "translation": "那只勇敢的狗设法把孩子从着火的房子里救了出来。",
+        "role": "解救某人脱离危险"
+      },
+      {
+        "chunk": "a rescue mission",
+        "sentence": "The weather conditions made the rescue mission extremely dangerous.",
+        "translation": "恶劣的天气条件使这次救援任务极其危险。",
+        "role": "救援任务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "resource",
+        "tip": "少了个 s，多了个 ur，resource 是资源，rescue 是拯救。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "save",
+        "scenario": "最日常的拯救，适用范围广，从救人性命到省钱都能用。"
+      },
+      {
+        "word": "rescue",
+        "scenario": "偏向紧急情况下的专业或大力救援，画面感更强。"
+      }
+    ],
+    "memory_hook": "谐音“热死哭”：在大热天快热死了时哭着喊救命，必须要人来 rescue 你。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2166,
+    "word": "relieve",
+    "phonetic": "/rɪˈliːv/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "给紧绷的身体或压力松绑，让人瞬间舒服",
+      "imagery": "想象你背着一个沉重无比的背包爬了三小时山，突然有人帮你卸下背包，肩膀瞬间轻松的那个舒爽劲儿。"
+    },
+    "usages": [
+      {
+        "chunk": "relieve stress",
+        "sentence": "Listening to classical music helps me relieve stress after work.",
+        "translation": "听古典音乐有助于我在下班后缓解压力。",
+        "role": "缓解压力"
+      },
+      {
+        "chunk": "relieve pain",
+        "sentence": "This medicine can effectively relieve headache pain.",
+        "translation": "这种药能有效缓解头痛。",
+        "role": "减轻疼痛"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "believe",
+        "tip": "前缀不同，believe 是相信，relieve 是减轻、缓解。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ease",
+        "scenario": "动作更柔和，多用于缓解轻微的痛楚或担忧。"
+      },
+      {
+        "word": "relieve",
+        "scenario": "强调把沉重的负担或痛苦卸下来，如释重负。"
+      }
+    ],
+    "memory_hook": "re（重新）+ live（活）：压力太大快死了，休息一下重新活过来，压力被 relieve 了。",
+    "pos": "v."
+  },
+  {
+    "id": 2167,
+    "word": "relief",
+    "phonetic": "/rɪˈliːf/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "靴子终于落地那声长长的叹息",
+      "imagery": "找了半天护照终于在口袋深处摸到时，那种“妈呀总算找到了”的全身松弛感和安全感。"
+    },
+    "usages": [
+      {
+        "chunk": "to my relief",
+        "sentence": "To my relief, the flight was not canceled.",
+        "translation": "让我松了一口气的是，航班没有取消。",
+        "role": "使我感到宽慰的是"
+      },
+      {
+        "chunk": "a sense of relief",
+        "sentence": "She let out a deep sigh of relief after finishing the exam.",
+        "translation": "考完试后，她长长地舒了一口气，感到如释重负。",
+        "role": "如释重负的感觉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "belief",
+        "tip": "长得极像，belief 是信仰/信念，relief 是解脱/宽慰。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "comfort",
+        "scenario": "侧重肉体或精神上的舒适、安慰。"
+      },
+      {
+        "word": "relief",
+        "scenario": "侧重悬着的心终于放下的那种解脱感。"
+      }
+    ],
+    "memory_hook": "它是动词 relieve 的名词形式，结尾把 ve 变成 f，代表把包袱甩掉后的轻松。",
+    "pos": "n."
+  },
+  {
+    "id": 2168,
+    "word": "religion",
+    "phonetic": "/rɪˈlɪdʒən/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "人类心灵的终极归宿和信仰系统",
+      "imagery": "古老宏伟的教堂里，烛光摇曳，人们双手合十，向某种超自然的力量寻求内心的平静与寄托。"
+    },
+    "usages": [
+      {
+        "chunk": "freedom of religion",
+        "sentence": "The constitution guarantees freedom of religion for all citizens.",
+        "translation": "宪法保障所有公民的宗教信仰自由。",
+        "role": "宗教自由"
+      },
+      {
+        "chunk": "practice a religion",
+        "sentence": "Everyone has the right to practice their religion freely.",
+        "translation": "每个人都有权自由地进行宗教实践。",
+        "role": "信奉宗教"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "region",
+        "tip": "少了中间的 li，region 是地区，religion 是宗教（中间多了个 l 代表 liaison 联结神明）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "faith",
+        "scenario": "更强调个人内心深处的信念和信任。"
+      },
+      {
+        "word": "religion",
+        "scenario": "指有组织、有体系的特定宗教信仰。"
+      }
+    ],
+    "memory_hook": "联想：re（再次）+ lig（捆绑）+ ion，把人们的灵魂重新捆绑、凝聚在一起的信仰就是 religion。",
+    "pos": "n."
+  },
+  {
+    "id": 2169,
+    "word": "religious",
+    "phonetic": "/rɪˈlɪdʒəs/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "对信仰虔诚得一丝不苟的",
+      "imagery": "一个老修女每天清晨雷打不动地祈祷，眼神里充满敬畏，对待仪式的每个细节都极其严苛虔诚。"
+    },
+    "usages": [
+      {
+        "chunk": "religious beliefs",
+        "sentence": "We should respect people with different religious beliefs.",
+        "translation": "我们应该尊重有不同宗教信仰的人。",
+        "role": "宗教信仰"
+      },
+      {
+        "chunk": "religious devotion",
+        "sentence": "His religious devotion is respected by the whole community.",
+        "translation": "他的虔诚信仰受到了整个社区的尊敬。",
+        "role": "宗教虔诚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ridiculous",
+        "tip": "拼写长得很像但意思风马牛不相及，ridiculous 是荒谬的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pious",
+        "scenario": "偏向宗教意义上的虔诚、笃信。"
+      },
+      {
+        "word": "religious",
+        "scenario": "既可指宗教的，也可形容人对某事极其规律、执着（如宗教般虔诚）。"
+      }
+    ],
+    "memory_hook": "religion 加上形容词后缀 ous，专门用来形容那些很有宗教心或极其虔诚的人。",
+    "pos": "adj."
+  },
+  {
+    "id": 2170,
+    "word": "reluctant",
+    "phonetic": "/rɪˈlʌktənt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "脚底抹了胶水般一万个不情愿",
+      "imagery": "小屁孩被妈妈揪着耳朵去上补习班，两只脚死死撑着地面，身子往后倾，满脸写着“我不想去”。"
+    },
+    "usages": [
+      {
+        "chunk": "reluctant to do something",
+        "sentence": "He was reluctant to admit his mistake in front of others.",
+        "translation": "他很不情愿在其他人面前承认自己的错误。",
+        "role": "不情愿做某事"
+      },
+      {
+        "chunk": "a reluctant agreement",
+        "sentence": "After hours of debate, she gave a reluctant nod.",
+        "translation": "经过几个小时的辩论，她很不情愿地点了点头。",
+        "role": "勉强的同意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "relevant",
+        "tip": "relevant 是相关的，reluctant 是不情愿的，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unwilling",
+        "scenario": "直白地表示不愿意，语气很强。"
+      },
+      {
+        "word": "reluctant",
+        "scenario": "内心纠结后表现出的勉强、犹豫和抗拒。"
+      }
+    ],
+    "memory_hook": "谐音“热辣快烫”：吃热辣的火锅太烫了，想吃又 reluctant（不情愿/犹豫）地下嘴。",
+    "pos": "adj."
+  },
+  {
+    "id": 2171,
+    "word": "awkward",
+    "phonetic": "/ˈɔːkwərd/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "脚指头抠出三室一厅的尴尬癌现场",
+      "imagery": "电梯里突然诡异地安静下来，你本来想跟旁边人打招呼却认错了人，两个人四目相对，空气仿佛凝固了。"
+    },
+    "usages": [
+      {
+        "chunk": "an awkward silence",
+        "sentence": "An awkward silence fell over the room after his weird joke.",
+        "translation": "他讲完那个怪笑话后，房间里陷入了一片尴尬的沉默。",
+        "role": "尴尬的沉默"
+      },
+      {
+        "chunk": "feel awkward",
+        "sentence": "I always feel awkward when people sing Happy Birthday to me.",
+        "translation": "大家给我唱生日歌时，我总是觉得很尴尬。",
+        "role": "感到局促不安"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "backward",
+        "tip": "后缀都是 ward，backward 是落后的/向后的，awkward 是尴尬的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "embarrassing",
+        "scenario": "指事情本身让人感到丢脸、难堪。"
+      },
+      {
+        "word": "awkward",
+        "scenario": "侧重场面局促、笨拙、让人不知所措的尴尬。"
+      }
+    ],
+    "memory_hook": "谐音“噢，客观点”：当场面极其 awkward 时，只能尴尬而不失礼貌地说“噢，客观点”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2172,
+    "word": "willing",
+    "phonetic": "/ˈwɪlɪŋ/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "心里乐开花、主动举手喊“我来”的积极状态",
+      "imagery": "老师问谁愿意周末去动物园当志愿者，你一秒都没犹豫，高高举起右手，眼睛里闪烁着光芒。"
+    },
+    "usages": [
+      {
+        "chunk": "be willing to help",
+        "sentence": "She is always willing to help her colleagues when they are busy.",
+        "translation": "当同事忙碌时，她总是乐意去帮忙。",
+        "role": "乐意帮忙"
+      },
+      {
+        "chunk": "more than willing",
+        "sentence": "I am more than willing to join your new project.",
+        "translation": "我非常乐意加入你们的新项目。",
+        "role": "非常愿意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "winning",
+        "tip": "winn 是赢，will 是意愿，willing 是情愿的、乐意的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "glad",
+        "scenario": "强调高高兴兴、开心地去做。"
+      },
+      {
+        "word": "willing",
+        "scenario": "强调主观上有意愿、不排斥、甚至很乐意。"
+      }
+    ],
+    "memory_hook": "will（意愿/决心）+ ing：满怀着强烈的意愿，当然就是 willing（乐意的）啦。",
+    "pos": "adj."
+  },
+  {
+    "id": 2173,
+    "word": "willingness",
+    "phonetic": "/ˈwɪlɪŋnɪs/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "内心里那种“我挺想干”的积极态度",
+      "imagery": "面试官问你对加班怎么看，你使劲点头展现出的那种满满的配合度和积极主动的态度。"
+    },
+    "usages": [
+      {
+        "chunk": "show a willingness to",
+        "sentence": "Both countries showed a willingness to negotiate a peace treaty.",
+        "translation": "两国都表现出了谈判和平条约的意愿。",
+        "role": "表现出...的意愿"
+      },
+      {
+        "chunk": "test of willingness",
+        "sentence": "This difficult task is a real test of our willingness to succeed.",
+        "translation": "这项艰巨的任务是对我们成功决心的真正考验。",
+        "role": "意愿的考验"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "illness",
+        "tip": "把开头 w 换成 ill 就是 illness（生病），willingness 是积极意愿。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "readiness",
+        "scenario": "强调不仅愿意，而且已经随时准备好去做了。"
+      },
+      {
+        "word": "willingness",
+        "scenario": "纯粹指主观上的意愿和配合度高低。"
+      }
+    ],
+    "memory_hook": "willing（乐意的）+ ness（名词后缀）：把乐意的心态变成名词，就是“意愿、乐意”。",
+    "pos": "n."
+  },
+  {
+    "id": 2174,
+    "word": "unwilling",
+    "phonetic": "/ʌnˈwɪlɪŋ/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "打死也不干、浑身写着拒绝的倔强",
+      "imagery": "主人拿着药丸要喂猫，猫咪把头死命往后缩，耳朵飞机耳，四爪死死抠住沙发，满脸写着“休想喂我”。"
+    },
+    "usages": [
+      {
+        "chunk": "unwilling to compromise",
+        "sentence": "The two sides remained unwilling to compromise on the key issue.",
+        "translation": "双方在关键问题上仍然不愿妥协。",
+        "role": "不愿意妥协"
+      },
+      {
+        "chunk": "unwilling victim",
+        "sentence": "He became an unwilling victim of the corporate scandal.",
+        "translation": "他成了这桩公司丑闻中不情愿的受害者。",
+        "role": "被迫的/不情愿的受害者"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unwinding",
+        "tip": "unwinding 是放松、解压，unwilling 是极其不愿意的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reluctant",
+        "scenario": "内心纠结、勉强地抗拒。"
+      },
+      {
+        "word": "unwilling",
+        "scenario": "态度斩钉截铁，直白地表示不乐意、不干。"
+      }
+    ],
+    "memory_hook": "un（否定前缀）+ willing（乐意的）：不乐意的，即不愿意的、勉强的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2175,
+    "word": "volunteer",
+    "phonetic": "/ˌvɒlənˈtɪə(r)/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "没拿钱但自愿跳出来干活的热心肠",
+      "imagery": "社区活动现场人手不够，你二话不说主动举手走过去说“我来吧”，这种自告奋勇、分文不取却干劲十足的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "volunteer to help",
+        "sentence": "She volunteered to help organize the charity event.",
+        "translation": "她自愿帮忙组织这场慈善活动。",
+        "role": "主动分担"
+      },
+      {
+        "chunk": "work as a volunteer",
+        "sentence": "He works as a volunteer at the local animal shelter.",
+        "translation": "他在当地的动物收容所当志愿者。",
+        "role": "身份职业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "voluntary",
+        "tip": "词尾不同，volunteer是名词/动词（志愿者/自愿），voluntary是形容词（自愿的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "volunteer",
+        "scenario": "强调主动站出来、不求回报的行为。"
+      },
+      {
+        "word": "unpaid",
+        "scenario": "侧重客观上没有报酬，不如volunteer听起来那么积极主动。"
+      }
+    ],
+    "memory_hook": "联想“我来拿(volu)它(nteer)”：东西搬不动时，我主动说我来拿，这就是志愿者。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2176,
+    "word": "voluntary",
+    "phonetic": "/ˈvɒləntəri/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "完全凭自己心愿、没人逼你的自愿行为",
+      "imagery": "公司问谁愿意周末加班，完全不强求，全凭你自己愿不愿意举手，这种自发的、非强制性的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "voluntary work",
+        "sentence": "Participating in the cleanup is completely voluntary.",
+        "translation": "参与这次大扫除完全是自愿的。",
+        "role": "非强制性"
+      },
+      {
+        "chunk": "voluntary contribution",
+        "sentence": "The museum relies on voluntary donations.",
+        "translation": "这家博物馆依靠自愿捐款维持运营。",
+        "role": "自愿捐赠"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "volunteer",
+        "tip": "volunteer是名词或动词（志愿者），voluntary是形容词（自愿的），别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "voluntary",
+        "scenario": "强调发自内心、没有外界强制的纯自愿。"
+      },
+      {
+        "word": "optional",
+        "scenario": "侧重“可选的、非必填的”，可以不做，但未必像voluntary那么强调积极意愿。"
+      }
+    ],
+    "memory_hook": "词根vol代表意愿，voluntary就是“充满个人意愿的、自愿的”意思。",
+    "pos": "adj."
+  },
+  {
+    "id": 2177,
+    "word": "pioneer",
+    "phonetic": "/ˌpaɪəˈnɪə(r)/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "披荆斩棘第一个吃螃蟹的开荒牛",
+      "imagery": "在一片荒芜的原始森林里，一个人拿着砍刀在最前面开辟出一条小路，后面的人才能跟着走，这就是开创者。"
+    },
+    "usages": [
+      {
+        "chunk": "pioneer in",
+        "sentence": "He is a pioneer in the field of artificial intelligence.",
+        "translation": "他是人工智能领域的先驱。",
+        "role": "行业先锋"
+      },
+      {
+        "chunk": "pioneer a new method",
+        "sentence": "The doctor pioneered a new surgical technique.",
+        "translation": "这位医生开创了一种新的外科手术技术。",
+        "role": "开创技术"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "onion",
+        "tip": "虽然结尾都是-ion发音带/n/，但pioneer是先驱，onion是洋葱，千万别切洋葱切出个先驱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pioneer",
+        "scenario": "强调开创全新领域、引领潮流的第一人。"
+      },
+      {
+        "word": "trailblazer",
+        "scenario": "形象更生动，像是在荒野中披荆斩棘开路的人。"
+      }
+    ],
+    "memory_hook": "谐音“拍案呢”：面对未知领域，他一拍案子决定第一个上，成了开拓者。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2178,
+    "word": "spy",
+    "phonetic": "/spaɪ/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "躲在暗处偷偷收集情报的间谍",
+      "imagery": "电影里戴着墨镜、穿着风衣的人，拿着望远镜躲在树后偷听机密，生怕被人发现的鬼祟模样。"
+    },
+    "usages": [
+      {
+        "chunk": "work as a spy",
+        "sentence": "He was accused of working as a foreign spy.",
+        "translation": "他被指控为外国间谍。",
+        "role": "身份罪名"
+      },
+      {
+        "chunk": "spy on",
+        "sentence": "Software can spy on your online activities.",
+        "translation": "软件可以暗中监视你的上网活动。",
+        "role": "秘密监视"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spa",
+        "tip": "spa是休闲水疗中心，spy是刺激的间谍，差了一个字母y，含义天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spy",
+        "scenario": "最常用的间谍、密探或暗中窥探。"
+      },
+      {
+        "word": "agent",
+        "scenario": "更偏向官方或机构雇佣的特工，不一定带有贬义。"
+      }
+    ],
+    "memory_hook": "“死派”：当间谍一旦暴露往往死路一条，是个天天游走在生死边缘的派别。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2179,
+    "word": "aspect",
+    "phonetic": "/ˈæspekt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "切开一块大蛋糕时的某一个侧面",
+      "imagery": "你端详一个魔方，转到不同角度看到的红色面、绿色面，就是同一事物的不同侧面或切入点。"
+    },
+    "usages": [
+      {
+        "chunk": "every aspect of",
+        "sentence": "We need to consider every aspect of the project.",
+        "translation": "我们需要考虑这个项目的方方面面。",
+        "role": "全面考量"
+      },
+      {
+        "chunk": "positive aspect",
+        "sentence": "Let's focus on the positive aspects of the change.",
+        "translation": "让我们关注这次变革积极的一面。",
+        "role": "积极侧面"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expect",
+        "tip": "expect是期待、期望，aspect是侧面、方面，别把前缀ex和a搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "aspect",
+        "scenario": "强调抽象事物的某一个方面、层面。"
+      },
+      {
+        "word": "feature",
+        "scenario": "侧重具体的特征、功能或特色。"
+      }
+    ],
+    "memory_hook": "a + spec(看) -> 一个一个去看，看不同的侧面和切入点。",
+    "pos": "n."
+  },
+  {
+    "id": 2180,
+    "word": "respect",
+    "phonetic": "/rɪˈspekt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "因为对方有两下子而打心眼里敬重",
+      "imagery": "看到行业大佬走上台，你情不自禁放下手机，挺直腰板鼓掌，这种由衷的敬意和礼貌相待。"
+    },
+    "usages": [
+      {
+        "chunk": "show respect to",
+        "sentence": "We should show respect to our elders.",
+        "translation": "我们应当对长辈表示尊重。",
+        "role": "礼貌对待"
+      },
+      {
+        "chunk": "in this respect",
+        "sentence": "In this respect, the new policy is a success.",
+        "translation": "在这方面，这项新政策是成功的。",
+        "role": "某一方面"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "aspect",
+        "tip": "都含-spect（看），但re-是回头再看（尊重），a-是去看周围（侧面）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "respect",
+        "scenario": "最标准的尊敬、敬重。"
+      },
+      {
+        "word": "admire",
+        "scenario": "偏向纯粹的钦佩、羡慕，不一定带有长幼或职场上那种礼貌和敬意。"
+      }
+    ],
+    "memory_hook": "re（反复）+ spect（看）-> 忍不住回头多看两眼，因为打心眼里尊重他。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2181,
+    "word": "respectable",
+    "phonetic": "/rɪˈspektəbl/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "拿得出手、体面得让人挑不出毛病的",
+      "imagery": "参加重要晚宴时穿的西装革履，或者考试考了个说得过去的中上分数，属于那种“走出去不会丢脸”的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "respectable job",
+        "sentence": "He is looking for a respectable job with a steady income.",
+        "translation": "他正在找一份收入稳定且体面的工作。",
+        "role": "体面工作"
+      },
+      {
+        "chunk": "respectable amount",
+        "sentence": "She raised a respectable amount of money for charity.",
+        "translation": "她为慈善事业筹集了相当可观的一笔钱。",
+        "role": "数量可观"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "respectful",
+        "tip": "respectable是自己体面、值得被尊重；respectful是对别人有礼貌、尊敬别人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "respectable",
+        "scenario": "强调行为正派、社会地位体面。"
+      },
+      {
+        "word": "decent",
+        "scenario": "指达到标准、像样的、不错的。"
+      }
+    ],
+    "memory_hook": "respect（尊重）+ able（能……的）-> 能够赢得别人尊重的那自然是体面人。",
+    "pos": "adj."
+  },
+  {
+    "id": 2182,
+    "word": "respectful",
+    "phonetic": "/rɪˈspektfl/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "对人毕恭毕敬、很有礼貌的乖巧态度",
+      "imagery": "双手递上名片、对长辈说话轻声细语、点头哈腰的谦逊礼貌模样。"
+    },
+    "usages": [
+      {
+        "chunk": "be respectful to",
+        "sentence": "Always be respectful to your teachers.",
+        "translation": "对老师一定要有礼貌。",
+        "role": "礼貌待人"
+      },
+      {
+        "chunk": "respectful silence",
+        "sentence": "The crowd kept a respectful silence during the speech.",
+        "translation": "人群在演讲期间保持了肃穆的安静。",
+        "role": "肃静表现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "respectable",
+        "tip": "respectable是被动的体面，respectful是主动的礼貌，千万别用混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "respectful",
+        "scenario": "强调对他人充满敬意、态度谦卑有礼。"
+      },
+      {
+        "word": "polite",
+        "scenario": "常规的客气和有礼貌，语气没那么强烈的敬意。"
+      }
+    ],
+    "memory_hook": "respect（尊重）+ ful（充满……的）-> 浑身都充满着对别人的尊重和礼貌。",
+    "pos": "adj."
+  },
+  {
+    "id": 2183,
+    "word": "respective",
+    "phonetic": "/rɪˈspektɪv/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "各回各家、各找各妈的各自对应关系",
+      "imagery": "三个人开完会，各自拿着自己的公文包，回到了各自的座位上，这种一对一归属的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "return to their respective seats",
+        "sentence": "After the break, the delegates returned to their respective seats.",
+        "translation": "休息过后，代表们回到了各自的座位上。",
+        "role": "各自归位"
+      },
+      {
+        "chunk": "in their respective fields",
+        "sentence": "Both of them are experts in their respective fields.",
+        "translation": "他们俩都是各自领域的专家。",
+        "role": "各自领域"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "respectable",
+        "tip": "respective是“各自的”，千万别看它长得像respect就当成“尊重的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "respective",
+        "scenario": "用于对应多个主体时，表示“各自的”。"
+      },
+      {
+        "word": "own",
+        "scenario": "更口语化、普通的“自己的”。"
+      }
+    ],
+    "memory_hook": "re（反复）+ spec（看）+ tive -> 大家各自回头看一眼属于自己的东西，也就是“各自的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2184,
+    "word": "respectively",
+    "phonetic": "/rɪˈspektɪvli/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "一一对应、对号入座的排序方式",
+      "imagery": "小明和小红分别考了第一和第二，就像连线题里左边A和B对应右边的1和2一样，严格按顺序对号入座。"
+    },
+    "usages": [
+      {
+        "chunk": "aged 20 and 25 respectively",
+        "sentence": "John and Mary are aged 20 and 25 respectively.",
+        "translation": "约翰和玛丽分别二十岁和二十五岁。",
+        "role": "一一对应"
+      },
+      {
+        "chunk": "rank first and second respectively",
+        "sentence": "Team A and Team B ranked first and second respectively.",
+        "translation": "A队和B队分别名列第一和第二。",
+        "role": "排名对应"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "respectfully",
+        "tip": "respective加了ly变副词后是“各自地”，而respectful加ly是“恭敬地”，一字之差意思大变。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "respectively",
+        "scenario": "用于句尾，严格按前面提及的顺序逐一对应。"
+      },
+      {
+        "word": "in that order",
+        "scenario": "口语中更直白的表达“按那个顺序”。"
+      }
+    ],
+    "memory_hook": "respective（各自的）+ ly（副词后缀）-> 各自对应地，排好队一个对一个。",
+    "pos": "adv."
+  },
+  {
+    "id": 2185,
+    "word": "expect",
+    "phonetic": "/ɪkˈspekt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "心里有数地盼着某事发生，预料之中",
+      "imagery": "就像你点了一杯外卖，看着地图上骑手逐渐靠近大门，你手里拿着勺子，心里笃定他马上就到。"
+    },
+    "usages": [
+      {
+        "chunk": "expecting a baby",
+        "sentence": "They are expecting a baby in the autumn.",
+        "translation": "他们预计在秋天迎来一个宝宝。",
+        "role": "期待新生命"
+      },
+      {
+        "chunk": "expect the worst",
+        "sentence": "We hope for the best, but we must expect the worst.",
+        "translation": "我们抱最好的希望，但必须做最坏的打算。",
+        "role": "心理预设"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "accept",
+        "tip": "虽然长得像，但 accept 是“接受”，而 expect 是“期待、预料”。"
+      },
+      {
+        "word": "expert",
+        "tip": "字母 p 和 c 的位置颠倒，expert 是“专家”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expect",
+        "scenario": "强调心理上有根据的预料或期待。"
+      },
+      {
+        "word": "anticipate",
+        "scenario": "比 expect 更积极，带有提前采取行动去应对的意味。"
+      },
+      {
+        "word": "wait",
+        "scenario": "单纯地消极等待，不包含对结果的预测。"
+      }
+    ],
+    "memory_hook": "前缀 ex-（向外）+ spect（看）= 把视线投向未来发生的事，也就是期待。",
+    "pos": "v."
+  },
+  {
+    "id": 2186,
+    "word": "expectation",
+    "phonetic": "/ˌekspekˈsteɪʃn/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "心里对别人的要求或对未来的设想",
+      "imagery": "就像中国式家长对期末考试成绩画的一条及格红线，那就是你必须达到的心理预期。"
+    },
+    "usages": [
+      {
+        "chunk": "meet expectations",
+        "sentence": "The new movie failed to meet our expectations.",
+        "translation": "这部新电影没有达到我们的预期。",
+        "role": "符合期待"
+      },
+      {
+        "chunk": "live up to expectations",
+        "sentence": "He worked hard to live up to his parents' expectations.",
+        "translation": "他努力工作以不辜负父母的期望。",
+        "role": "不负厚望"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exception",
+        "tip": "只差几个字母，exception 是“例外”，别把预期和例外搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expectation",
+        "scenario": "侧重于合理的预期或社会强加的期望。"
+      },
+      {
+        "word": "hope",
+        "scenario": "更偏向于主观美好的愿望，不一定有客观依据。"
+      }
+    ],
+    "memory_hook": "动词 expect 加上名词后缀 -ation，把“期待”变成了“期待的东西或期望值”。",
+    "pos": "n."
+  },
+  {
+    "id": 2187,
+    "word": "unexpected",
+    "phonetic": "/ˌʌnɪkˈspektɪd/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "完全没料到、半路杀出来的意外惊喜或惊吓",
+      "imagery": "就像你正走在路上，突然天降大雨或者地上捡到一百块钱，这种剧本里没有的桥段。"
+    },
+    "usages": [
+      {
+        "chunk": "unexpected guest",
+        "sentence": "We had an unexpected guest for dinner last night.",
+        "translation": "昨晚我们迎来了一位不速之客共进晚餐。",
+        "role": "意外访客"
+      },
+      {
+        "chunk": "unexpected turn",
+        "sentence": "The negotiation took an unexpected turn.",
+        "translation": "谈判出现了意想不到的转折。",
+        "role": "局势突变"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unpected",
+        "tip": "没有这个词！中间必须是完整的 expected。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unexpected",
+        "scenario": "指事情违背常理和预测，突如其来。"
+      },
+      {
+        "word": "surprising",
+        "scenario": "侧重于带给人情感上的震惊感。"
+      },
+      {
+        "word": "sudden",
+        "scenario": "强调速度快、来得猛烈，不一定带有未预料的意味。"
+      }
+    ],
+    "memory_hook": "un（不）+ expected（预料的）= 没预料到的，也就是意外的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2188,
+    "word": "speculate",
+    "phonetic": "/ˈspekjuleɪt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "手里没确凿证据，靠着蛛丝马迹瞎琢磨、搞猜测",
+      "imagery": "就像几个大爷在树荫下围观两只蛐蛐打架，一边嗑瓜子一边猜哪只最后能赢。"
+    },
+    "usages": [
+      {
+        "chunk": "speculate on",
+        "sentence": "It is useless to speculate on what might have happened.",
+        "translation": "猜测可能发生过什么事情是毫无意义的。",
+        "role": "无端揣测"
+      },
+      {
+        "chunk": "speculate in stocks",
+        "sentence": "He lost a lot of money when he began to speculate in stocks.",
+        "translation": "他开始炒股（投机）时亏了一大笔钱。",
+        "role": "金融投机"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "calculate",
+        "tip": "calculate 是动真格的“精确计算”，而 speculate 只是凭空“瞎猜、投机”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "speculate",
+        "scenario": "强调缺乏证据的推测，或带有风险的商业投机。"
+      },
+      {
+        "word": "guess",
+        "scenario": "最日常的瞎猜，不需要复杂的思考过程。"
+      },
+      {
+        "word": "surmise",
+        "scenario": "基于某些微弱迹象做出的书面化推断。"
+      }
+    ],
+    "memory_hook": "spect（看）变体 + ulate，站在远处东张西望、脑补画面，就是在 speculate（推测/投机）。",
+    "pos": "v."
+  },
+  {
+    "id": 2189,
+    "word": "inspect",
+    "phonetic": "/ɪnˈspekt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "拿着放大镜里里外外查验，挑毛病",
+      "imagery": "就像质检员拿着手电筒，弯着腰把刚下线的汽车底盘每一颗螺丝都看个底朝天。"
+    },
+    "usages": [
+      {
+        "chunk": "inspect the goods",
+        "sentence": "Buyers should inspect the goods before signing the receipt.",
+        "translation": "买家在签收前应当仔细查验货物。",
+        "role": "验货查验"
+      },
+      {
+        "chunk": "inspect a building",
+        "sentence": "Engineers came to inspect the bridge for structural safety.",
+        "translation": "工程师们前来检查这座桥梁的结构安全性。",
+        "role": "安全检查"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expect",
+        "tip": "前缀不同，in- 是“向内/仔细”，ex- 是“向外”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inspect",
+        "scenario": "强调为了找问题或合规性而进行的仔细检查。"
+      },
+      {
+        "word": "examine",
+        "scenario": "范围更广，可以指医生看病、老师批卷等查验。"
+      },
+      {
+        "word": "check",
+        "scenario": "最口语化、最随意的核对或查看。"
+      }
+    ],
+    "memory_hook": "in（往里）+ spect（看）= 往内部仔细看，即检查、视察。",
+    "pos": "v."
+  },
+  {
+    "id": 2190,
+    "word": "inspection",
+    "phonetic": "/ɪnˈspekʃn/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "官方或者专业的彻底大检查、挑刺过程",
+      "imagery": "就像学校突然宣布今天教导主任要突击检查宿舍卫生，大家都慌乱地藏零食。"
+    },
+    "usages": [
+      {
+        "chunk": "under inspection",
+        "sentence": "The factory is currently under government inspection.",
+        "translation": "这家工厂目前正在接受政府部门的检查。",
+        "role": "接受检查"
+      },
+      {
+        "chunk": "annual inspection",
+        "sentence": "My car failed its annual emissions inspection.",
+        "translation": "我的车没有通过年度尾气检测。",
+        "role": "年度年检"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "intropection",
+        "tip": "注意拼写前缀，intropection 是“内省”，而 inspection 是外在的“检查”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inspection",
+        "scenario": "通常指官方、正式、带有强制性的全面检查。"
+      },
+      {
+        "word": "investigation",
+        "scenario": "侧重于为了查明真相或犯罪行为而进行的调查。"
+      }
+    ],
+    "memory_hook": "动词 inspect 加上名词后缀 -ion，变成名词“检查、视察”。",
+    "pos": "n."
+  },
+  {
+    "id": 2191,
+    "word": "suspect",
+    "phonetic": "/səˈspekt (v.), ˈsʌspekt (n.)/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "心里犯嘀咕觉得这人不对劲，或者直接当成嫌疑犯",
+      "imagery": "就像你在超市看到一个人把手揣在兜里、鬼鬼祟祟到处瞄，你心里直犯嘀咕：他是不是想偷东西？"
+    },
+    "usages": [
+      {
+        "chunk": "prime suspect",
+        "sentence": "He remains the prime suspect in the murder case.",
+        "translation": "他依然是这起谋杀案的主要嫌疑人。",
+        "role": "头号嫌犯"
+      },
+      {
+        "chunk": "suspect someone of",
+        "sentence": "I suspect him of lying to us.",
+        "translation": "我怀疑他在对我们撒谎。",
+        "role": "怀疑某人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "respect",
+        "tip": "虽然押韵，但 respect 是“尊重”，suspect 是“怀疑”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suspect",
+        "scenario": "有根据地怀疑某人做了坏事或某事有猫腻。"
+      },
+      {
+        "word": "doubt",
+        "scenario": "侧重于不相信、对真假存疑。"
+      }
+    ],
+    "memory_hook": "sub（在底下）+ spect（看）= 在暗地里偷看、留心观察，生出“怀疑”。注意做名词时重音在前。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2192,
+    "word": "suspicion",
+    "phonetic": "/səˈspɪʃn/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "空气中弥漫的猜忌、不信任和怀疑的小火苗",
+      "imagery": "就像办公室里少了一支名贵签字笔，大家互相用余光打量身边的同事，空气瞬间变得微妙起来。"
+    },
+    "usages": [
+      {
+        "chunk": "arouse suspicion",
+        "sentence": "His strange behavior aroused the police's suspicion.",
+        "translation": "他奇怪的举动引起了警察的怀疑。",
+        "role": "引起怀疑"
+      },
+      {
+        "chunk": "under suspicion",
+        "sentence": "She has been under suspicion since the money went missing.",
+        "translation": "自从钱失踪后，她就一直处于被怀疑的状态。",
+        "role": "受到怀疑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "suspicious",
+        "tip": "suspicion 是名词“怀疑”，suspicious 是形容词“多疑的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suspicion",
+        "scenario": "指一种戒备、猜疑的心理状态或氛围。"
+      },
+      {
+        "word": "distrust",
+        "scenario": "彻底的不信任，完全失去了安全感。"
+      }
+    ],
+    "memory_hook": "suspect 的名词形式，把 c 变成 ci 加上 -on，表示“猜疑、疑心”。",
+    "pos": "n."
+  },
+  {
+    "id": 2193,
+    "word": "suspicious",
+    "phonetic": "/səˈspɪʃəs/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "鬼鬼祟祟让人起疑心的，或者看谁都像坏人的",
+      "imagery": "就像你朋友接电话突然压低声音、遮遮掩掩，眼神飘忽不定，全身上下都写着“我有秘密”。"
+    },
+    "usages": [
+      {
+        "chunk": "suspicious activity",
+        "sentence": "Please report any suspicious activity to security.",
+        "translation": "如果发现任何可疑活动，请立即向保安报告。",
+        "role": "可疑情况"
+      },
+      {
+        "chunk": "be suspicious of",
+        "sentence": "Cats are naturally suspicious of strangers.",
+        "translation": "猫对陌生人天生抱有戒心。",
+        "role": "戒备警惕"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "delicious",
+        "tip": "虽然尾巴都是 -ious，但 delicious 是“美味的”，而 suspicious 是“可疑的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suspicious",
+        "scenario": "既可指事情本身很可疑，也可指人疑心重。"
+      },
+      {
+        "word": "fishy",
+        "scenario": "很地道的口语俚语，形容事情有蹊跷、不对劲。"
+      },
+      {
+        "word": "doubtful",
+        "scenario": "偏向于对结果不确定、没把握。"
+      }
+    ],
+    "memory_hook": "名词 suspicion 去掉 n 加上形容词后缀 -ous，变成“可疑的、多疑的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2194,
+    "word": "perspective",
+    "phonetic": "/pərˈspektɪv/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "看事情的独特角度、视野和思维格局",
+      "imagery": "就像你原本趴在地上看蚂蚁搬家觉得天大，结果坐热气球飞上天空一看，发现不过是个小土坡。"
+    },
+    "usages": [
+      {
+        "chunk": "from my perspective",
+        "sentence": "From my perspective, we need to invest more in marketing.",
+        "translation": "依我来看，我们需要在市场营销上投入更多资金。",
+        "role": "个人视角"
+      },
+      {
+        "chunk": "gain perspective",
+        "sentence": "Traveling helps you gain a new perspective on life.",
+        "translation": "旅游能帮你获得看待生活的新视野。",
+        "role": "开阔眼界"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "prospective",
+        "tip": "prospective 是“预期的、未来的”，中间字母顺序略有不同，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "perspective",
+        "scenario": "强调全局观、心理视角或思维深度。"
+      },
+      {
+        "word": "viewpoint",
+        "scenario": "更常用于针对某个具体问题的立场或观点。"
+      },
+      {
+        "word": "angle",
+        "scenario": "侧重于切入、分析问题的不同切入点。"
+      }
+    ],
+    "memory_hook": "per（穿透）+ spect（看）+ ive = 能一眼看穿本质的全景视角，也就是人生观/视角。",
+    "pos": "n."
+  },
+  {
+    "id": 2195,
+    "word": "standpoint",
+    "phonetic": "/ˈstændpɔɪnt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "看事情时你站立的那个固定视角或立场。",
+      "imagery": "想象你在山顶、平原或海滩分别眺望日出，你脚下站立的位置决定了你眼中风景的全部色彩。"
+    },
+    "usages": [
+      {
+        "chunk": "from a standpoint",
+        "sentence": "From an economic standpoint, the project makes total sense.",
+        "translation": "从经济的角度来看，这个项目完全讲得通。",
+        "role": "视角切入"
+      },
+      {
+        "chunk": "change one's standpoint",
+        "sentence": "It is hard to get him to change his standpoint once he decides.",
+        "translation": "一旦他做出了决定，就很难让他改变立场。",
+        "role": "立场转变"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "startpoint",
+        "tip": "虽然只差几个字母，startpoint是起点，而standpoint是站的角度/立场。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "perspective",
+        "scenario": "更偏向心理或思维上的视角。"
+      },
+      {
+        "word": "viewpoint",
+        "scenario": "与standpoint高度同义，指对某事的具体看法。"
+      }
+    ],
+    "memory_hook": "stand（站）+ point（点）= 站立的点，即看问题时你所处的立场。",
+    "pos": "n."
+  },
+  {
+    "id": 2196,
+    "word": "prospect",
+    "phonetic": "/ˈprɒspekt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "站在高处往前看，展现在眼前的远大前程或希望。",
+      "imagery": "你站在摩天大楼顶层落地窗前，俯瞰夜空中连绵的灯火和川流不息的车流，那种对未来的无限期待感。"
+    },
+    "usages": [
+      {
+        "chunk": "career prospects",
+        "sentence": "She joined the startup because of its exciting career prospects.",
+        "translation": "她加入这家初创公司是因为它令人兴奋的职业发展前景。",
+        "role": "职业前景"
+      },
+      {
+        "chunk": "the prospect of",
+        "sentence": "He relished the prospect of traveling abroad for work.",
+        "translation": "他很享受因工作出国出差的前景。",
+        "role": "期待事件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "respect",
+        "tip": "仅首字母不同，respect是尊敬，prospect是前景。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "future",
+        "scenario": "泛指将来，不如prospect带有商业或个人成功的期待感。"
+      },
+      {
+        "word": "outlook",
+        "scenario": "常用于描述宏观形势或个人心态的前景。"
+      }
+    ],
+    "memory_hook": "pro（向前）+ spect（看）= 向前看，未来展现出的好前景。",
+    "pos": "n."
+  },
+  {
+    "id": 2197,
+    "word": "prosperity",
+    "phonetic": "/prɒˈspɛrɪti/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "社会或个人财源滚滚、繁荣昌盛的富贵状态。",
+      "imagery": "春节的庙会人山人海，家家户户张灯结彩，街上摆满金元宝和各色年货，一派国泰民安、繁荣兴旺的景象。"
+    },
+    "usages": [
+      {
+        "chunk": "economic prosperity",
+        "sentence": "The country experienced a long period of economic prosperity.",
+        "translation": "这个国家经历了一段漫长的经济繁荣期。",
+        "role": "经济繁荣"
+      },
+      {
+        "chunk": "peace and prosperity",
+        "sentence": "We all wish for global peace and shared prosperity.",
+        "translation": "我们都期盼世界和平与共同繁荣。",
+        "role": "美好愿景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "property",
+        "tip": "property指财产/房产，prosperity指整体的繁荣昌盛。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wealth",
+        "scenario": "侧重具体的金钱财富，prosperity侧重宏观的繁荣。"
+      },
+      {
+        "word": "boom",
+        "scenario": "多指经济短期的爆发式繁荣。"
+      }
+    ],
+    "memory_hook": "由形容词prosperous演变而来，结尾ity把繁荣变成了一个名词。",
+    "pos": "n."
+  },
+  {
+    "id": 2198,
+    "word": "prosper",
+    "phonetic": "/ˈprɒspə/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "像雨后春笋一样，蓬勃发展、兴旺发达起来。",
+      "imagery": "一株原本奄奄一息的小树，在浇水施肥和阳光雨露下，抽枝发芽，长成了一棵枝繁叶茂的大树。"
+    },
+    "usages": [
+      {
+        "chunk": "prosper and grow",
+        "sentence": "Small businesses need a friendly environment to prosper and grow.",
+        "translation": "小企业需要一个友好的环境才能蓬勃发展。",
+        "role": "发展壮大"
+      },
+      {
+        "chunk": "prosper in",
+        "sentence": "Creative people tend to prosper in this dynamic industry.",
+        "translation": "富有创造力的人在这个充满活力的行业里往往能混得风生水起。",
+        "role": "大展身手"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "postpone",
+        "tip": "不要把prosper（繁荣）和postpone（推迟）弄混，词义天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thrive",
+        "scenario": "极具画面感的动词，强调生机勃勃地繁荣。"
+      },
+      {
+        "word": "flourish",
+        "scenario": "常用于形容植物、文化或生意的茂盛与繁荣。"
+      }
+    ],
+    "memory_hook": "pro（向前）+ sper（希望）= 带着希望向前冲，必然能繁荣发达。",
+    "pos": "v."
+  },
+  {
+    "id": 2199,
+    "word": "prosperous",
+    "phonetic": "/ˈprɒspərəs/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "衣食无忧、生意兴隆的富庶繁荣状态。",
+      "imagery": "一个中世纪的小镇上，家家户户店铺开张，集市上堆满香料和丝绸，人们穿着体面，脸上洋溢着富足的笑容。"
+    },
+    "usages": [
+      {
+        "chunk": "a prosperous city",
+        "sentence": "Shanghai is a vibrant and prosperous city in East China.",
+        "translation": "上海是中国东部一个充满活力且繁荣的城市。",
+        "role": "城市修饰"
+      },
+      {
+        "chunk": "prosperous economy",
+        "sentence": "A strong education system is the bedrock of a prosperous economy.",
+        "translation": "强大的教育体系是经济繁荣的基石。",
+        "role": "经济修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "poisonous",
+        "tip": "千万别看错，poisonous是有毒的，prosperous是繁荣的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wealthy",
+        "scenario": "侧重非常有钱，prosperous侧重整体兴旺发达成大器。"
+      },
+      {
+        "word": "affluent",
+        "scenario": "高级词汇，形容生活富裕、资产丰厚。"
+      }
+    ],
+    "memory_hook": "prosper（繁荣）+ ous（多……的）= 充满繁荣的，即富庶的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2200,
+    "word": "stagnant",
+    "phonetic": "/ˈstæɡnənt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "像一潭死水一样，停滞不前、毫无生气的死寂。",
+      "imagery": "夏天公园里一个不流动的池塘，水面长满绿藻，散发着沉闷的气味，没有任何波澜与生命力。"
+    },
+    "usages": [
+      {
+        "chunk": "stagnant water",
+        "sentence": "Mosquitoes love to breed in stagnant water after the rain.",
+        "translation": "雨后的死水里最容易滋生蚊虫。",
+        "role": "死水原意"
+      },
+      {
+        "chunk": "stagnant economy",
+        "sentence": "The government is trying to revive the stagnant economy.",
+        "translation": "政府正在设法复苏停滞不前的经济。",
+        "role": "经济停滞"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "significant",
+        "tip": "长相有点像但意思相反，significant是意义重大的，stagnant是停滞的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "static",
+        "scenario": "多指物理上或数据上的静止、不动的状态。"
+      },
+      {
+        "word": "sluggish",
+        "scenario": "形容行动迟缓、像没睡醒一样慢腾腾的停滞。"
+      }
+    ],
+    "memory_hook": "stag（雄鹿，像柱子一样站着）+ ant = 像木头一样杵在原地不动，即停滞的。",
+    "pos": "adj."
   }
 ]
