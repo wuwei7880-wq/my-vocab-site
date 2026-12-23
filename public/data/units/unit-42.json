@@ -1,0 +1,166 @@
+[
+  {
+    "id": 2051,
+    "word": "semiconductor",
+    "phonetic": "/ˌsemikənˈdʌktər/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "半通不通、关键时刻能控场的现代芯片基石。",
+      "imagery": "实验室里那些神秘的黑色硅片，既不像铜那样毫无保留地导电，也不像橡胶那样彻底绝缘，而是听话地根据需要开关电流。"
+    },
+    "usages": [
+      {
+        "chunk": "semiconductor industry",
+        "sentence": "Global supply chains in the semiconductor industry are complex.",
+        "translation": "半导体行业的全球供应链非常复杂。",
+        "role": "半导体行业"
+      },
+      {
+        "chunk": "semiconductor chip",
+        "sentence": "Every smartphone relies heavily on advanced semiconductor chips.",
+        "translation": "每一部智能手机都高度依赖先进的半导体芯片。",
+        "role": "半导体芯片"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "superconductor",
+        "tip": "前缀是super（超导），不是semi（半导），注意能量级的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chip",
+        "scenario": "日常口语中常直接用chip代指半导体芯片。"
+      }
+    ],
+    "memory_hook": "semi（半）+ conductor（导体），合起来就是“半导体”。",
+    "pos": "n."
+  },
+  {
+    "id": 2052,
+    "word": "instruct",
+    "phonetic": "/ɪnˈstrʌkt/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "把知识和规矩一招一式地“灌输”给对方。",
+      "imagery": "驾校教练坐在副驾上，严厉而清晰地命令你：“踩离合、挂一档、松手刹！”手把手教你动作。"
+    },
+    "usages": [
+      {
+        "chunk": "instruct someone to do",
+        "sentence": "My boss instructed me to finish the report by noon.",
+        "translation": "我老板指示我在中午前完成这份报告。",
+        "role": "指示、命令某人做某事"
+      },
+      {
+        "chunk": "instruct a class",
+        "sentence": "She was hired to instruct yoga classes.",
+        "translation": "她被聘来教授瑜伽课。",
+        "role": "教授、指导"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "destruct",
+        "tip": "前缀是de（向下毁坏），指自我毁灭，千万别混淆方向。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "teach",
+        "scenario": "侧重传授一般性知识或技能。"
+      },
+      {
+        "word": "order",
+        "scenario": "侧重带有权威性的命令与下达。"
+      }
+    ],
+    "memory_hook": "in（在内部）+ struct（建造），在别人脑子里面“建造”知识框架，即“指导、教导”。",
+    "pos": "v."
+  },
+  {
+    "id": 2053,
+    "word": "instruction",
+    "phonetic": "/ɪnˈstrʌkʃn/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "买完家具拆开后，那张让人头大但又不得不看的说明书。",
+      "imagery": "复杂的宜家组装图纸上，每一个步骤都画着带箭头的螺丝和木板，告诉你先拼哪一块。"
+    },
+    "usages": [
+      {
+        "chunk": "follow instructions",
+        "sentence": "Please read the instructions carefully before taking the medicine.",
+        "translation": "服药前请仔细阅读说明书。",
+        "role": "遵循说明/指示"
+      },
+      {
+        "chunk": "step-by-step instruction",
+        "sentence": "The website provides step-by-step instructions for coding.",
+        "translation": "这个网站提供了手把手的编程教学。",
+        "role": "分步指导"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "introduction",
+        "tip": "长得很像但意思是介绍、引言，不要把说明书当成自我介绍。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "direction",
+        "scenario": "指具体的操作指引或方向说明。"
+      },
+      {
+        "word": "manual",
+        "scenario": "多指厚厚一本的操作手册。"
+      }
+    ],
+    "memory_hook": "instruct（指导）加名词后缀-tion，变成“说明书、指令”。",
+    "pos": "n."
+  },
+  {
+    "id": 2054,
+    "word": "instructive",
+    "phonetic": "/ɪnˈstrʌktɪv/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "听完让人大受震撼、长满见识的满满干货感。",
+      "imagery": "听完了一场行业大牛的深度复盘分享，虽然没有直接给你钱，但让你少踩了无数大坑，直呼受益匪浅。"
+    },
+    "usages": [
+      {
+        "chunk": "highly instructive",
+        "sentence": "His speech about failure was both touching and highly instructive.",
+        "translation": "他关于失败的演讲既感人又极具启发性。",
+        "role": "极具教育意义的"
+      },
+      {
+        "chunk": "instructive experience",
+        "sentence": "Making that mistake turned out to be an instructive lesson.",
+        "translation": "犯那个错误结果成了很有教育意义的一课。",
+        "role": "富有教益的经历"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "destructive",
+        "tip": "首字母d开头，意思是破坏性的，跟有教育意义完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "informative",
+        "scenario": "侧重提供大量有价值的信息和干货。"
+      },
+      {
+        "word": "educational",
+        "scenario": "偏向学校或课程形式的教育意义。"
+      }
+    ],
+    "memory_hook": "instruct（教导）+ ive（形容词后缀），能教给人东西的，自然是“有启发性的”。",
+    "pos": "adj."
+  }
+]

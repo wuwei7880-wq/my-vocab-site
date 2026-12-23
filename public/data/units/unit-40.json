@@ -166,5 +166,1937 @@
     ],
     "memory_hook": "谐音“死磕”，要想真正掌握一项过硬的技能，必须对自己死磕到底，这就是skill。",
     "pos": "n."
+  },
+  {
+    "id": 1955,
+    "word": "skilled",
+    "phonetic": "/skɪld/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "指人身怀绝技，练过好多年，技术相当熟练老到。",
+      "imagery": "想象一个老师傅拿起工具，闭着眼睛盲操都能严丝合缝，那种岁月沉淀下来的熟练手艺感。"
+    },
+    "usages": [
+      {
+        "chunk": "a skilled worker",
+        "sentence": "The factory is looking for skilled workers to operate the new machines.",
+        "translation": "这家工厂正在寻找熟练工来操作新机器。",
+        "role": "熟练的员工"
+      },
+      {
+        "chunk": "highly skilled in",
+        "sentence": "She is highly skilled in negotiation and always gets the best deal.",
+        "translation": "她极其擅长谈判，总能谈下最好的交易。",
+        "role": "精通某项技能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "skillful",
+        "tip": "skilled侧重长期积累的技能熟练度，skillful更侧重动作或手法本身巧妙灵活。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "proficient",
+        "scenario": "指已经达到精通、熟练的专业水平。"
+      },
+      {
+        "word": "expert",
+        "scenario": "强调水平极高，已经是该领域的行家里手。"
+      }
+    ],
+    "memory_hook": "skill（技能）加了ed变成形容词，就像一个人技能点全满，成了练家子。",
+    "pos": "adj."
+  },
+  {
+    "id": 1956,
+    "word": "skillful",
+    "phonetic": "/ˈskɪlfʊl/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "形容手法、动作或设计极其巧妙、灵巧，带点艺术感。",
+      "imagery": "魔术师在手里飞快地切牌、变出鸽子，每一个动作都透着一股机灵和巧劲。"
+    },
+    "usages": [
+      {
+        "chunk": "skillful negotiation",
+        "sentence": "Through skillful diplomacy, they avoided a major international conflict.",
+        "translation": "通过巧妙的外交手段，他们避免了一场重大的国际冲突。",
+        "role": "巧妙的手段"
+      },
+      {
+        "chunk": "a skillful player",
+        "sentence": "He made a skillful pass that led directly to the winning goal.",
+        "translation": "他送出了一记巧妙的传球，直接带来了制胜的一球。",
+        "role": "球技精湛的队员"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "skilled",
+        "tip": "skilled是人本身技术老到，skillful更常用来形容表现、动作或技巧本身很巧妙。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clever",
+        "scenario": "指头脑灵活或做法讨巧，但没有skillful那么强调专业技巧。"
+      },
+      {
+        "word": "adroit",
+        "scenario": "书面语，指在困难情况下反应机敏、身手不凡。"
+      }
+    ],
+    "memory_hook": "skill加ful（充满），充满技巧的，也就是做事极具灵巧和巧思。",
+    "pos": "adj."
+  },
+  {
+    "id": 1957,
+    "word": "edit",
+    "phonetic": "/ˈedɪt/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "大刀阔斧地删改、润色文字或视频，去芜存菁。",
+      "imagery": "导演坐在剪辑台前，把废话和废镜头咔嚓剪掉，只留下最精华的高光片段。"
+    },
+    "usages": [
+      {
+        "chunk": "edit a video",
+        "sentence": "I spent hours trying to edit this vlog to make it punchy.",
+        "translation": "我花了几个小时剪辑这个vlog，想让它节奏更紧凑。",
+        "role": "剪辑视频"
+      },
+      {
+        "chunk": "edit an article",
+        "sentence": "Please review and edit the draft before we publish it online.",
+        "translation": "在我们把它发到网上之前，请审阅并修改一下初稿。",
+        "role": "修改文章"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exit",
+        "tip": "中间一个d是编辑文字，中间一个x是出口，千万别写错字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "revise",
+        "scenario": "强调重新审视并修改内容，常用于文章或计划。"
+      },
+      {
+        "word": "modify",
+        "scenario": "指对原有东西作局部调整或改动。"
+      }
+    ],
+    "memory_hook": "一滴（edit）墨水改一句话，改来改去就是在修改和编辑。",
+    "pos": "v."
+  },
+  {
+    "id": 1958,
+    "word": "edition",
+    "phonetic": "/ɪˈdɪʃn/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "同一本书、软件或活动的某个特定版本、版次。",
+      "imagery": "书店里摆着《哈利波特》精装版、平装版、20周年纪念版，封皮各不相同。"
+    },
+    "usages": [
+      {
+        "chunk": "limited edition",
+        "sentence": "The brand released a special limited edition of their classic sneakers.",
+        "translation": "这个品牌发布了他们经典运动鞋的特别限量版。",
+        "role": "限量版"
+      },
+      {
+        "chunk": "the latest edition",
+        "sentence": "Make sure you are using the latest edition of the textbook.",
+        "translation": "确保你使用的是这本教科书的最新版。",
+        "role": "最新版本"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "addition",
+        "tip": "addition带a是增加、加法；edition是edit派生出来的，指版本。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "version",
+        "scenario": "泛指任何软件、电影或故事的不同版本。"
+      },
+      {
+        "word": "issue",
+        "scenario": "常用于杂志、报纸的“第几期”。"
+      }
+    ],
+    "memory_hook": "edit（编辑）完之后的东西印出来，就变成了不同的 edition（版本）。",
+    "pos": "n."
+  },
+  {
+    "id": 1959,
+    "word": "editor",
+    "phonetic": "/ˈedɪtə(r)/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "把关稿件、决定内容生死的大大小小的编辑、主编。",
+      "imagery": "身穿格子衫的幕后大佬坐在电脑前，满脸严肃地指着屏幕说：“这里逻辑不通，重写！”"
+    },
+    "usages": [
+      {
+        "chunk": "chief editor",
+        "sentence": "She was recently promoted to chief editor of the fashion magazine.",
+        "translation": "她最近被升为这家时尚杂志的主编。",
+        "role": "主编"
+      },
+      {
+        "chunk": "video editor",
+        "sentence": "The video editor added cool transition effects to the clip.",
+        "translation": "视频剪辑师给这段短片加上了酷炫的转场特效。",
+        "role": "视频剪辑师"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "auditor",
+        "tip": "auditor是查账的审计员，editor是改稿子的编辑，别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "compiler",
+        "scenario": "指把不同来源的资料汇编成册的人。"
+      }
+    ],
+    "memory_hook": "edit（编辑）后面加 or（人），专门负责编辑的那个人就是主编或编辑。",
+    "pos": "n."
+  },
+  {
+    "id": 1960,
+    "word": "editorial",
+    "phonetic": "/ˌedɪˈtɔːriəl/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "报纸上代表官方立场的社论，或者与编辑、出版相关的事物。",
+      "imagery": "报纸头版最显眼的位置，主编慷慨激昂地代表整个媒体发声，痛陈对时事的看法。"
+    },
+    "usages": [
+      {
+        "chunk": "write an editorial",
+        "sentence": "The newspaper published a harsh editorial criticizing the new policy.",
+        "translation": "这家报纸发表了一篇严厉的社论，批评这项新政策。",
+        "role": "发表社论"
+      },
+      {
+        "chunk": "editorial team",
+        "sentence": "The editorial team meets every Monday to plan story ideas.",
+        "translation": "编辑团队每周一开会策划选题。",
+        "role": "编辑团队的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "material",
+        "tip": "结尾虽然都有 -ial，但 editorial 讲的是编辑/社论，material 是材料。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "opinion piece",
+        "scenario": "更口语化，指表达个人或报社观点的评论文章。"
+      }
+    ],
+    "memory_hook": "editor（编辑）的形容词后缀变 editorial，带有浓浓的主编拍板和评论味道。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1961,
+    "word": "copy",
+    "phonetic": "/ˈkɒpi/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "既是复制、抄袭，也可以指一册书、一份文案。",
+      "imagery": "小学生拿着作业本原封不动地照抄同学的答案，或者打印机哗哗地复印文件。"
+    },
+    "usages": [
+      {
+        "chunk": "make a copy",
+        "sentence": "Could you please make a copy of this contract for me?",
+        "translation": "你能帮我把这份合同复印一份吗？",
+        "role": "复印/复制"
+      },
+      {
+        "chunk": "copy and paste",
+        "sentence": "Don't just copy and paste from the internet; use your own words.",
+        "translation": "别直接从网上复制粘贴，用你自己的话说。",
+        "role": "复制粘贴"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "copes",
+        "tip": "cope是不及物动词“应付”，带s是三单；copy则是名词/动词“复制”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "duplicate",
+        "scenario": "正式用语，指制作一模一样的副本或备份。"
+      },
+      {
+        "word": "imitate",
+        "scenario": "指模仿某人的行为或风格。"
+      }
+    ],
+    "memory_hook": "考场上“柯皮（copy）”隔壁学霸的答案，结果被老师抓了，意思是抄袭、复制。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1962,
+    "word": "print",
+    "phonetic": "/prɪnt/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "把电子文件变成纸质版，或者在表面留下印记。",
+      "imagery": "复印机轰鸣着吐出热乎乎的纸张，或者赤脚踩在沙滩上留下深深的脚印。"
+    },
+    "usages": [
+      {
+        "chunk": "print out",
+        "sentence": "I need to print out my boarding pass before heading to the airport.",
+        "translation": "我去机场前得把登机牌打印出来。",
+        "role": "打印出来"
+      },
+      {
+        "chunk": "in print",
+        "sentence": "This classic novel has been continuously in print for over 50 years.",
+        "translation": "这本经典小说50多年来一直在印售，从未绝版。",
+        "role": "在版印刷"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "plant",
+        "tip": "i变成a就成了植物，print带i是印出来。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "publish",
+        "scenario": "指出版图书或发行作品，范围比单纯print大得多。"
+      },
+      {
+        "word": "stamp",
+        "scenario": "强调盖章、压印痕迹的动作。"
+      }
+    ],
+    "memory_hook": "扑棱（print）一下，纸张从打印机里飞出来，完成打印。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1963,
+    "word": "issue",
+    "phonetic": "/ˈɪʃuː/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "既是让人头大的问题、麻烦，也指杂志期刊的期数或官方发布。",
+      "imagery": "工作群里突然炸出来一个棘手的bug，大家都说“这下有大issue了”。"
+    },
+    "usages": [
+      {
+        "chunk": "address an issue",
+        "sentence": "We need to address this environmental issue as soon as possible.",
+        "translation": "我们必须尽快着手解决这个环境问题。",
+        "role": "处理问题"
+      },
+      {
+        "chunk": "current issue",
+        "sentence": "Have you read the cover story in the current issue of the magazine?",
+        "translation": "你读过这期杂志的封面故事了吗？",
+        "role": "当期杂志"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tissue",
+        "tip": "tissue前面多了一个t，变成纸巾或组织，注意区分。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "problem",
+        "scenario": "最日常的词，指需要解决的困难或麻烦。"
+      },
+      {
+        "word": "matter",
+        "scenario": "泛指某事、情况或状况，语气较中性。"
+      }
+    ],
+    "memory_hook": "爱休（issue）假的时候总遇到各种棘手的问题（issue），让人头大。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1964,
+    "word": "tissue",
+    "phonetic": "/ˈtɪʃuː/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "生活中指柔韧的纸巾，生物上指由细胞构成的肌体组织。",
+      "imagery": "感冒流鼻涕时，随手从桌上抽出一张软乎乎的抽纸擦鼻子。"
+    },
+    "usages": [
+      {
+        "chunk": "facial tissue",
+        "sentence": "She handed me a facial tissue to wipe away my tears.",
+        "translation": "她递给我一张面巾纸让我擦眼泪。",
+        "role": "面巾纸"
+      },
+      {
+        "chunk": "muscle tissue",
+        "sentence": "Strenuous exercise can cause micro-tears in muscle tissue.",
+        "translation": "剧烈运动会导致肌肉组织产生微小的撕裂。",
+        "role": "肌肉组织"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "issue",
+        "tip": "issue是问题/期数，tissue加上t就是纸巾，别漏了辅音字母t。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "paper towel",
+        "scenario": "指那种比较厚、用来擦手或吸油的厨房纸巾。"
+      }
+    ],
+    "memory_hook": "前面加个t（T台上的t），纸巾（tissue）在T台上被模特优雅地抽出来。",
+    "pos": "n."
+  },
+  {
+    "id": 1965,
+    "word": "phenomenon",
+    "phonetic": "/fəˈnɑːmɪnən/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "超出平常的奇异社会或自然大事件",
+      "imagery": "晴空万里突然劈下一道闪电，或者社交网络上一个素人一夜之间莫名爆火，这种让人忍不住围观的奇异现象。"
+    },
+    "usages": [
+      {
+        "chunk": "natural phenomenon",
+        "sentence": "Aurora borealis is a breathtaking natural phenomenon.",
+        "translation": "北极光是一个令人叹为观止的自然现象。",
+        "role": "自然学科"
+      },
+      {
+        "chunk": "global phenomenon",
+        "sentence": "The smartphone has become a global phenomenon.",
+        "translation": "智能手机已经成为一种全球性的普遍现象。",
+        "role": "社会趋势"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "phenomena",
+        "tip": "这是 phenomenon 的复数形式，别把复数当单数用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "phenomenon",
+        "scenario": "泛指各种引人注目的科学或社会现象。"
+      },
+      {
+        "word": "occurrence",
+        "scenario": "指平常发生的事件，没有 phenomenon 那么强的震撼感。"
+      }
+    ],
+    "memory_hook": "前男友（pheno）开着吉普车（men）在公园转弯（non），这简直是个奇异的现象。",
+    "pos": "n."
+  },
+  {
+    "id": 1966,
+    "word": "publish",
+    "phonetic": "/ˈpʌblɪʃ/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "把私密作品公之于众变成印刷品",
+      "imagery": "作家辛辛苦苦写完厚厚一沓手稿，终于交到印刷厂印成崭新的书，大批量摆上书架让全世界看到。"
+    },
+    "usages": [
+      {
+        "chunk": "publish a book",
+        "sentence": "She dreams of publishing her first novel next year.",
+        "translation": "她梦想着明年出版她的第一部小说。",
+        "role": "日常表达"
+      },
+      {
+        "chunk": "publish a paper",
+        "sentence": "He managed to publish his research in a top medical journal.",
+        "translation": "他成功地将自己的研究发表在顶级医学期刊上。",
+        "role": "学术场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "punish",
+        "tip": "中间一个字母不同（bl 是出版，ni 是惩罚），意思天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "publish",
+        "scenario": "指正式出版发行书刊或发布官方声明。"
+      },
+      {
+        "word": "release",
+        "scenario": "常用于电影、游戏、音乐或产品的首次公开发行。"
+      }
+    ],
+    "memory_hook": "pub（酒吧）里来了许多ish（人），大家一起庆祝新书出版。",
+    "pos": "v."
+  },
+  {
+    "id": 1967,
+    "word": "publication",
+    "phonetic": "/ˌpʌblɪˈkeɪʃn/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "出版物本身或者公开发表的动作",
+      "imagery": "刚从印刷厂运出来墨香扑鼻的新杂志，或者官方在发布会上正式把红头文件公之于众的动作。"
+    },
+    "usages": [
+      {
+        "chunk": "date of publication",
+        "sentence": "Please check the date of publication before citing this article.",
+        "translation": "引用本文前请先核对出版日期。",
+        "role": "学术引用"
+      },
+      {
+        "chunk": "new publication",
+        "sentence": "The library receives hundreds of new publications every month.",
+        "translation": "图书馆每个月收到数百本新出版物。",
+        "role": "日常场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "publicity",
+        "tip": "后缀不同，publicity 指的是公众的关注度和宣传。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "publication",
+        "scenario": "侧重指已印刷出版的书籍、期刊或官方刊物。"
+      },
+      {
+        "word": "edition",
+        "scenario": "强调同一书刊的某个特定版本或版次。"
+      }
+    ],
+    "memory_hook": "由 publish 衍生出来的名词，表示出版物或公开发表。",
+    "pos": "n."
+  },
+  {
+    "id": 1968,
+    "word": "public",
+    "phonetic": "/ˈpʌblɪk/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "属于大众的、全人类共享而非私人的",
+      "imagery": "公园里谁都可以坐的长椅，或者马路上川流不息的公共交通，上面贴着大众共享的标签。"
+    },
+    "usages": [
+      {
+        "chunk": "in public",
+        "sentence": "It is rude to speak loudly in public.",
+        "translation": "在公众场合大声说话是不礼貌的。",
+        "role": "礼仪规范"
+      },
+      {
+        "chunk": "public transport",
+        "sentence": "Using public transport helps reduce carbon emissions.",
+        "translation": "使用公共交通有助于减少碳排放。",
+        "role": "环保日常"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "private",
+        "tip": "private 是私人的、内部的，与 public 正好相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "public",
+        "scenario": "指面向所有人开放的、公众的。"
+      },
+      {
+        "word": "common",
+        "scenario": "强调大家共同拥有的或普遍存在的。"
+      }
+    ],
+    "memory_hook": "扑街（pub）的力气（lic）用在了公众身上，人人都能用。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1969,
+    "word": "publicly",
+    "phonetic": "/ˈpʌblɪkli/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "当着所有人的面大方公开地做某事",
+      "imagery": "明星在聚光灯下、上万名粉丝面前，拿着话筒毫不遮掩地公开承认某件事情。"
+    },
+    "usages": [
+      {
+        "chunk": "publicly apologize",
+        "sentence": "The CEO publicly apologized for the company's mistake.",
+        "translation": "首席执行官为公司的错误公开道歉了。",
+        "role": "公关危机"
+      },
+      {
+        "chunk": "publicly available",
+        "sentence": "This information is publicly available on the internet.",
+        "translation": "这个信息在互联网上是公开可查的。",
+        "role": "信息检索"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "publicly",
+        "tip": "注意拼写是 c-l-y 结尾，中间没有 k，别写成 public-ly。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "publicly",
+        "scenario": "强调在公众面前或通过公开渠道。"
+      },
+      {
+        "word": "openly",
+        "scenario": "侧重毫无保留、坦率地表达态度或行动。"
+      }
+    ],
+    "memory_hook": "public 加了副词后缀 -ly，注意不要写出中间多余的字母，直接记公开地。",
+    "pos": "adv."
+  },
+  {
+    "id": 1970,
+    "word": "republic",
+    "phonetic": "/rɪˈpʌblɪk/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "人民当家作主、没有国王的国家形态",
+      "imagery": "国家权力不属于某一个世袭的皇室，而是属于广大民众，大家通过投票选举自己的管理者。"
+    },
+    "usages": [
+      {
+        "chunk": "People's Republic",
+        "sentence": "The People's Republic of China was founded in 1949.",
+        "translation": "中华人民共和国成立于1949年。",
+        "role": "历史政治"
+      },
+      {
+        "chunk": "democratic republic",
+        "sentence": "The country operates as a federal democratic republic.",
+        "translation": "该国实行联邦民主共和国体制。",
+        "role": "政治制度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "empire",
+        "tip": "empire 是帝王统治的帝国，republic 是没有皇帝的共和国。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "republic",
+        "scenario": "指权力归于人民的共和国。"
+      },
+      {
+        "word": "state",
+        "scenario": "泛指主权国家，不强调具体的政权组织形式。"
+      }
+    ],
+    "memory_hook": "re（重新）+ public（公众），老百姓重新掌握公众权力，建立共和国。",
+    "pos": "n."
+  },
+  {
+    "id": 1971,
+    "word": "punish",
+    "phonetic": "/ˈpʌnɪʃ/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "因为犯错而给对方尝点苦头长记性",
+      "imagery": "调皮捣蛋的孩子打破了邻居的玻璃，气急败坏的家长走过去啪啪打手心，让他下次不敢再犯。"
+    },
+    "usages": [
+      {
+        "chunk": "punish sb for sth",
+        "sentence": "Parents should not physically punish children for minor mistakes.",
+        "translation": "父母不因小错而体罚孩子。",
+        "role": "家庭教育"
+      },
+      {
+        "chunk": "punish criminals",
+        "sentence": "The law exists to protect the innocent and punish criminals.",
+        "translation": "法律的存在是为了保护无辜者并惩罚罪犯。",
+        "role": "法律场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "publish",
+        "tip": "ni 是惩罚（拿板子打你），bl 是出版（印书布告），千万别搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "punish",
+        "scenario": "侧重因违规或犯罪而实施的惩罚。"
+      },
+      {
+        "word": "penalize",
+        "scenario": "多用于规则、比赛或法律条款中的罚款或处罚。"
+      }
+    ],
+    "memory_hook": "胖拟士（punish）做错了事，必须受到严格的惩罚。",
+    "pos": "v."
+  },
+  {
+    "id": 1972,
+    "word": "punishment",
+    "phonetic": "/ˈpʌnɪʃmənt/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "做错事后挨板子吃苦头的实质惩罚",
+      "imagery": "老师罚抄十遍课文或者罚站一整节课，这种实实在在让人难受的惩罚结果。"
+    },
+    "usages": [
+      {
+        "chunk": "capital punishment",
+        "sentence": "Many countries have abolished capital punishment.",
+        "translation": "许多国家已经废除了死刑。",
+        "role": "法律制度"
+      },
+      {
+        "chunk": "deserve punishment",
+        "sentence": "Anyone who breaks the law deserves appropriate punishment.",
+        "translation": "任何违法的人都应受到适当的惩罚。",
+        "role": "日常规劝"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "encouragement",
+        "tip": "词尾同样是 -ment，但 encouragement 是鼓励，与 punishment 相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "punishment",
+        "scenario": "指因过错受到的惩罚或惩戒。"
+      },
+      {
+        "word": "penalty",
+        "scenario": "多指违规后的罚款、罚分等具体惩处。"
+      }
+    ],
+    "memory_hook": "punish（惩罚）加上名词后缀 -ment，变成惩罚这个名词。",
+    "pos": "n."
+  },
+  {
+    "id": 1973,
+    "word": "punctual",
+    "phonetic": "/ˈpʌŋktʃuəl/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "精确踩点、绝对不迟到的时间强迫症",
+      "imagery": "约好八点见面，指针刚跳到八点整，他推开咖啡厅的门微笑着坐下，一分不差。"
+    },
+    "usages": [
+      {
+        "chunk": "always punctual",
+        "sentence": "In Germany, trains are usually punctual.",
+        "translation": "在德国，火车通常都准时到达。",
+        "role": "交通出行"
+      },
+      {
+        "chunk": "stay punctual",
+        "sentence": "Please be punctual for the interview tomorrow.",
+        "translation": "明天的面试请务必准时到达。",
+        "role": "职场要求"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "punctuate",
+        "tip": "词尾是 ate，意思是给文章加标点符号，别当成准时。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "punctual",
+        "scenario": "专指人或交通工具非常准时。"
+      },
+      {
+        "word": "on time",
+        "scenario": "短语形式，指事情按时完成或进行。"
+      }
+    ],
+    "memory_hook": "胖客（punc）掐着（tual）表过日子，说明他极其准时。",
+    "pos": "adj."
+  },
+  {
+    "id": 1974,
+    "word": "novel",
+    "phonetic": "/ˈnɑːvl/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "既指虚构的长篇小说，又指耳目一新的新鲜点子",
+      "imagery": "周末窝在沙发里看的厚厚一本故事书，或者脑子里突然冒出的一个前所未见的绝妙点子。"
+    },
+    "usages": [
+      {
+        "chunk": "read a novel",
+        "sentence": "I prefer reading historical novels to biographies.",
+        "translation": "比起传记，我更喜欢读历史小说。",
+        "role": "阅读爱好"
+      },
+      {
+        "chunk": "novel idea",
+        "sentence": "That is a truly novel approach to solving the problem.",
+        "translation": "那是解决这个问题的一个真正新颖的方法。",
+        "role": "商务创新"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "note",
+        "tip": "note 是便签或笔记，novel 可以是小说也可以是新奇的，注意区分。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "novel",
+        "scenario": "形容想法或方法极其新颖、前所未有。"
+      },
+      {
+        "word": "original",
+        "scenario": "强调富有独创性、不抄袭别人的。"
+      }
+    ],
+    "memory_hook": "no（没有）+ vel（velour 天鹅绒），这种小说和新点子从没见过，太新鲜了。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 1975,
+    "word": "fiction",
+    "phonetic": "/ˈfɪkʃn/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "纯属虚构的故事，脑子里编出来的假东西。",
+      "imagery": "你坐在台灯下看着一本厚厚的小说，里面的飞龙和魔法世界全是作者靠想象力凭空捏造出来的，根本不是现实。"
+    },
+    "usages": [
+      {
+        "chunk": "science fiction",
+        "sentence": "He loves reading science fiction novels about space travel.",
+        "translation": "他喜欢读关于太空旅行的科幻小说。",
+        "role": "题材类型"
+      },
+      {
+        "chunk": "pure fiction",
+        "sentence": "The rumors about his resignation are pure fiction.",
+        "translation": "关于他辞职的传闻纯属虚构。",
+        "role": "打破谣言"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "faction",
+        "tip": "字母 i 变成 a。faction 是派系、宗派，而 fiction 是虚构小说。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "novel",
+        "scenario": "特指有情节的长篇小说，侧重文学体裁。"
+      },
+      {
+        "word": "fantasy",
+        "scenario": "侧重完全脱离现实的魔幻、奇幻色彩。"
+      }
+    ],
+    "memory_hook": "联想 fix（固定/安装），虚构的故事需要作者在脑海里 fix 好一个假框架。",
+    "pos": "n."
+  },
+  {
+    "id": 1976,
+    "word": "magazine",
+    "phonetic": "/ˌmæɡəˈziːn/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "五光十色的时尚或生活杂志，翻一翻打发时间。",
+      "imagery": "美发店桌上散落着各种 glossy 的时尚周刊，封面是当红明星，你一边喝奶茶一边随意翻看里面的八卦和美照。"
+    },
+    "usages": [
+      {
+        "chunk": "fashion magazine",
+        "sentence": "She dreams of working for a top fashion magazine.",
+        "translation": "她梦想着去一家顶尖时尚杂志社工作。",
+        "role": "职业目标"
+      },
+      {
+        "chunk": "read a magazine",
+        "sentence": "He was sitting in the lobby reading a magazine.",
+        "translation": "他正坐在大堂里看一本杂志。",
+        "role": "日常动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "machine",
+        "tip": "只差开头 mag- 和 ma-。machine 是冰冷机器，magazine 是纸质杂志。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "periodical",
+        "scenario": "更正式的说法，指学术或定期出版的期刊。"
+      },
+      {
+        "word": "journal",
+        "scenario": "通常指学术专业期刊或私人日记，比 magazine 严肃。"
+      }
+    ],
+    "memory_hook": "把杂志当作一个装满各种文章的仓库（storehouse），历史上 magazine 也确实指军火库。",
+    "pos": "n."
+  },
+  {
+    "id": 1977,
+    "word": "journal",
+    "phonetic": "/ˈdʒɜːrnl/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "记录生活或专业研究的小本本，正经且私密。",
+      "imagery": "深夜你盘腿坐在床上，手里拿着一本牛皮封面的手帐本，一笔一划写下今天的所思所想，或者科学家在实验室严谨记录数据。"
+    },
+    "usages": [
+      {
+        "chunk": "keep a journal",
+        "sentence": "She has kept a travel journal for over five years.",
+        "translation": "她坚持写旅行日记已经超过五年了。",
+        "role": "生活习惯"
+      },
+      {
+        "chunk": "academic journal",
+        "sentence": "His research paper was published in a leading medical journal.",
+        "translation": "他的研究论文发表在一家顶尖的医学专业期刊上。",
+        "role": "专业出版"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "journey",
+        "tip": "journal 结尾是 -nal（记录本），journey 结尾是 -ney（长途旅行）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "diary",
+        "scenario": "更偏向日常私密的个人日记，记录每天琐事。"
+      },
+      {
+        "word": "magazine",
+        "scenario": "大众娱乐消遣的期刊，不如 journal 学术和深度。"
+      }
+    ],
+    "memory_hook": "核心词根 jour（白天），每天白天发生的事记在小本本里就是 journal。",
+    "pos": "n."
+  },
+  {
+    "id": 1978,
+    "word": "journalist",
+    "phonetic": "/ˈdʒɜːrnəlɪst/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "到处跑新闻、挖独家的热血文字搬运工。",
+      "imagery": "一个背着双肩包、胸前挂着长焦相机的记者，风尘仆仆地冲进采访现场，正拿着话筒向受访者犀利提问。"
+    },
+    "usages": [
+      {
+        "chunk": "investigative journalist",
+        "sentence": "The investigative journalist uncovered a massive corporate fraud.",
+        "translation": "这位调查记者揭露了一起巨大的企业欺诈案。",
+        "role": "资深身份"
+      },
+      {
+        "chunk": "freelance journalist",
+        "sentence": "As a freelance journalist, she writes articles for various newspapers.",
+        "translation": "作为一名自由撰稿记者，她为各大报社撰写文章。",
+        "role": "自由职业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "journeyer",
+        "tip": "journalist 后缀是 -ist（表示某类人），千万别写成旅行者的变体。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reporter",
+        "scenario": "更偏向电视或现场报导新闻的记者。"
+      },
+      {
+        "word": "writer",
+        "scenario": "泛指写作者，不如 journalist 强调新闻属性。"
+      }
+    ],
+    "memory_hook": "journal（期刊/新闻）加上人称后缀 -ist，就是写新闻的人——记者。",
+    "pos": "n."
+  },
+  {
+    "id": 1979,
+    "word": "drama",
+    "phonetic": "/ˈdrɑːmə/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "戏剧性的冲突，生活里抓马的狗血事件。",
+      "imagery": "两个人在大庭广众之下突然摔杯子、大声哭喊对质，周围人瞬间围过来吃瓜，空气中弥漫着浓浓的抓马气息。"
+    },
+    "usages": [
+      {
+        "chunk": "family drama",
+        "sentence": "I'm so tired of all this endless family drama.",
+        "translation": "我受够了这些没完没了的家庭狗血剧了。",
+        "role": "生活冲突"
+      },
+      {
+        "chunk": "high school drama",
+        "sentence": "Teenagers love talking about the latest school drama.",
+        "translation": "青少年特别喜欢讨论学校里的各种八卦矛盾。",
+        "role": "青春八卦"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trauma",
+        "tip": "首字母 d 换成 t。trauma 是心理创伤，drama 是戏剧或狗血冲突。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "play",
+        "scenario": "指舞台上正儿八经演出的戏剧剧本。"
+      },
+      {
+        "word": "soap opera",
+        "scenario": "专门指那种冗长、情节狗血的电视肥皂剧。"
+      }
+    ],
+    "memory_hook": "音译“抓马”：生活中到处充满抓马（drama），也就是各种跌宕起伏的戏码。",
+    "pos": "n."
+  },
+  {
+    "id": 1980,
+    "word": "dramatic",
+    "phonetic": "/drəˈmætɪk/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "像演戏一样夸张的，或者变化极其剧烈的。",
+      "imagery": "原本平静的股票曲线突然像做过山车一样垂直暴跌，或者朋友说话时眼珠子一转、双手夸张地比划，充满戏剧张力。"
+    },
+    "usages": [
+      {
+        "chunk": "dramatic change",
+        "sentence": "There has been a dramatic change in the weather today.",
+        "translation": "今天的天气发生了剧烈的变化。",
+        "role": "巨大反差"
+      },
+      {
+        "chunk": "dramatic increase",
+        "sentence": "The company saw a dramatic increase in sales this quarter.",
+        "translation": "这家公司的销售额在这个季度迎来了急剧增长。",
+        "role": "惊人涨幅"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "grammatical",
+        "tip": "形近词，grammatical 是语法的，dramatic 是戏剧性的、急剧的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sudden",
+        "scenario": "侧重发生得突然，而 dramatic 更有视觉冲击和戏剧感。"
+      },
+      {
+        "word": "significant",
+        "scenario": "指程度明显的，但 dramatic 更有情绪渲染力。"
+      }
+    ],
+    "memory_hook": "drama（戏剧）的形容词版，像过山车一样夸张、戏剧性且剧烈。",
+    "pos": "adj."
+  },
+  {
+    "id": 1981,
+    "word": "dramatically",
+    "phonetic": "/drəˈmætɪkli/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "戏剧性地、毫无防备地发生巨变。",
+      "imagery": "气温在前一秒还是二十度，下一秒暴风雪突袭，气温直线下降，整个城市的面貌瞬间天翻地覆。"
+    },
+    "usages": [
+      {
+        "chunk": "change dramatically",
+        "sentence": "My life changed dramatically after I moved to London.",
+        "translation": "搬到伦敦后，我的生活发生了翻天覆地的变化。",
+        "role": "巨大改变"
+      },
+      {
+        "chunk": "drop dramatically",
+        "sentence": "Temperatures will drop dramatically tonight.",
+        "translation": "今晚气温将会骤降。",
+        "role": "陡峭下跌"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "automatically",
+        "tip": "后缀虽然都是 -ally，但 automatically 是自动地，dramatically 是剧烈地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "drastically",
+        "scenario": "指雷厉风行、大刀阔斧地彻底改变，语气更强硬。"
+      },
+      {
+        "word": "significantly",
+        "scenario": "显著地，程度深但没有戏剧夸张感。"
+      }
+    ],
+    "memory_hook": "dramatic 后面加 -ally，把这种戏剧般的巨变变成一个副词，形容变化有多猛。",
+    "pos": "adv."
+  },
+  {
+    "id": 1982,
+    "word": "tragedy",
+    "phonetic": "/ˈtrædʒədi/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "让人心碎的悲剧，惨痛的打击。",
+      "imagery": "暴雨中一辆车失控撞毁，原本美满的一家四口瞬间天人永隔，周围一片死寂，只剩下心碎的哭声和无法挽回的遗憾。"
+    },
+    "usages": [
+      {
+        "chunk": "avoid a tragedy",
+        "sentence": "Quick action by the pilot avoided a major tragedy.",
+        "translation": "飞行员的果断行动避免了一场重大悲剧。",
+        "role": "化险为夷"
+      },
+      {
+        "chunk": "human tragedy",
+        "sentence": "War is always a human tragedy.",
+        "translation": "战争永远都是人类的悲剧。",
+        "role": "社会灾难"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "strategy",
+        "tip": "虽然都以 -egy 结尾，但 strategy 是战略，tragedy 是悲剧。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disaster",
+        "scenario": "指天灾人祸造成的破坏，偏客观灾难。"
+      },
+      {
+        "word": "catastrophe",
+        "scenario": "毁灭性的大灾难，比 tragedy 规模更大。"
+      }
+    ],
+    "memory_hook": "联想谐音“太惨急”：发生的事太惨、太紧急了，简直是一场悲剧。",
+    "pos": "n."
+  },
+  {
+    "id": 1983,
+    "word": "disaster",
+    "phonetic": "/dɪˈzæstər/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "天灾人祸大崩溃，彻底搞砸的烂摊子。",
+      "imagery": "台风过境后，整条街的树木被连根拔起，电线杆倒塌，水淹到车顶，一片狼藉，这就是典型的自然灾害现场。"
+    },
+    "usages": [
+      {
+        "chunk": "natural disaster",
+        "sentence": "Many countries are vulnerable to natural disasters.",
+        "translation": "许多国家都容易受到自然灾害的侵袭。",
+        "role": "自然灾害"
+      },
+      {
+        "chunk": "complete disaster",
+        "sentence": "Without proper planning, the event was a complete disaster.",
+        "translation": "由于没有好好策划，这次活动简直是一场彻底的灾难。",
+        "role": "全面翻车"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "distance",
+        "tip": "形近词干扰，distance 是距离，disaster 是灾难。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tragedy",
+        "scenario": "侧重由于悲剧事件带来的情感冲击和生命损失。"
+      },
+      {
+        "word": "mess",
+        "scenario": "日常口语中指搞砸的烂摊子，比 disaster 轻松很多。"
+      }
+    ],
+    "memory_hook": "前缀 dis-（否定/坏）+ astro（星星），古人认为凶星（disaster）降临就会带来灾难。",
+    "pos": "n."
+  },
+  {
+    "id": 1984,
+    "word": "famine",
+    "phonetic": "/ˈfæmɪn/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "颗粒无收的严重饥荒，饿死人的惨状。",
+      "imagery": "干裂的黄土地上寸草不生，骨瘦如柴的灾民手里端着空空的破碗，无助地望着天空，空气里绝望的味道弥漫开来。"
+    },
+    "usages": [
+      {
+        "chunk": "threat of famine",
+        "sentence": "Millions of people are facing the threat of famine.",
+        "translation": "数百万民众正面临着饥荒的威胁。",
+        "role": "生存危机"
+      },
+      {
+        "chunk": "famine relief",
+        "sentence": "International agencies rushed famine relief to the region.",
+        "translation": "国际机构迅速向该地区运送了饥荒救援物资。",
+        "role": "人道救援"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "family",
+        "tip": "少看一眼就会把 famine（饥荒）看成 family（家庭），千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hunger",
+        "scenario": "泛指普通的饥饿感，没有 famine 这种大面积饿死人的绝望感。"
+      },
+      {
+        "word": "starvation",
+        "scenario": "指长期严重缺乏食物导致的饥饿和死亡状态。"
+      }
+    ],
+    "memory_hook": "联想 family 没饭吃（fam-）：家里连饭都没得吃，最后演变成了大饥荒（famine）。",
+    "pos": "n."
+  },
+  {
+    "id": 1985,
+    "word": "drown",
+    "phonetic": "/draʊn/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "被水或其他东西彻底没过淹死，或声音太大把别的全盖过去。",
+      "imagery": "想象一个人在海浪里拼命挣扎，水直接灌进嘴里无法呼吸的绝望感；或者办公室里音乐声开得震天响，把同事说话的声音全给“淹没”了。"
+    },
+    "usages": [
+      {
+        "chunk": "drown in sorrows",
+        "sentence": "He tried to drown his sorrows in alcohol after losing his job.",
+        "translation": "他失业后试图借酒浇愁。",
+        "role": "借酒浇愁"
+      },
+      {
+        "chunk": "drown out the noise",
+        "sentence": "She turned up the music to drown out the traffic noise outside.",
+        "translation": "她把音乐开大来盖过外面的交通噪音。",
+        "role": "声音盖过"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "crown",
+        "tip": "把 d 换成 c 就是“皇冠”，带上王冠高贵，掉进水里 drown 就惨了。"
+      },
+      {
+        "word": "down",
+        "tip": "drown 比 down 多了 row，可以记作“向下划船结果翻船沉底”了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "submerge",
+        "scenario": "多用于科学或客观地指物体“浸没、浸入水下”，没有 drown 那么强烈的窒息和悲剧感。"
+      },
+      {
+        "word": "overwhelm",
+        "scenario": "抽象地表示被工作、情感“淹没”或压垮，类似中文里的“压力山大”。"
+      }
+    ],
+    "memory_hook": "联想记忆：d（弟弟）+ row（划船）在水里翻了，弟弟不会游泳差点 drown（淹死）。",
+    "pos": "v."
+  },
+  {
+    "id": 1986,
+    "word": "comedy",
+    "phonetic": "/ˈkɒmədi/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "让人哈哈大笑、结局圆满的喜剧作品。",
+      "imagery": "周末窝在沙发里看爆笑美剧，全场观众哄堂大笑，主角虽然一路倒霉但最后总能逢凶化吉、皆大欢喜。"
+    },
+    "usages": [
+      {
+        "chunk": "romantic comedy",
+        "sentence": "My girlfriend loves watching cheesy romantic comedies on Friday nights.",
+        "translation": "我女朋友周五晚上喜欢看俗套的爱情喜剧。",
+        "role": "浪漫喜剧"
+      },
+      {
+        "chunk": "play a comedy",
+        "sentence": "The tragicomic play turned out to be a dark comedy about human nature.",
+        "translation": "这部悲喜剧最终变成了一部关于人性的黑色幽默剧。",
+        "role": "喜剧作品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "melody",
+        "tip": "前面是 m 不是 c，“美妙的旋律”是 melody，“逗人笑的喜剧”是 comedy。"
+      },
+      {
+        "word": "tragedy",
+        "tip": "两者的后缀都是 -edy，但开头 com- 代表喜剧，trag- 代表悲剧。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "comedy",
+        "scenario": "指整个喜剧类型或具体的喜剧片、戏剧。"
+      },
+      {
+        "word": "sitcom",
+        "scenario": "特指情景喜剧（situational comedy），像《老友记》那种每集带罐头笑声的室内剧。"
+      }
+    ],
+    "memory_hook": "谐音记忆：“可美的迪”——看喜剧的过程总是轻松快乐又可美的。",
+    "pos": "n."
+  },
+  {
+    "id": 1987,
+    "word": "opera",
+    "phonetic": "/ˈɒprə/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "穿着华丽礼服、在舞台上用美声高亢歌唱的大型歌剧。",
+      "imagery": "富丽堂皇的金色歌剧院里，男女主角站在舞台中央，没有麦克风却用极具穿透力的美声唱腔飙高音，全场鸦雀无声屏息凝神。"
+    },
+    "usages": [
+      {
+        "chunk": "opera house",
+        "sentence": "Sydney Opera House is one of the most famous landmarks in the world.",
+        "translation": "悉尼歌剧院是世界上最著名的地标之一。",
+        "role": "歌剧院"
+      },
+      {
+        "chunk": "soap opera",
+        "sentence": "She spends her afternoons watching endless daytime soap operas.",
+        "translation": "她下午总是泡在看无休止的电视肥皂剧里。",
+        "role": "肥皂剧"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "open",
+        "tip": "不要把 opera 写成 open 结尾，opera 结尾是 a，通常指高大上的艺术表演。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "opera",
+        "scenario": "专指西方古典歌剧或特定大型音乐戏剧作品。"
+      },
+      {
+        "word": "musical",
+        "scenario": "指音乐剧（如《猫》或《悲惨世界》），比 opera 更现代、台词更多、舞蹈更流行。"
+      }
+    ],
+    "memory_hook": "联想记忆：op（像 operation 行动）+ era（时代）——这是一场震撼时代的歌剧行动。",
+    "pos": "n."
+  },
+  {
+    "id": 1988,
+    "word": "cinema",
+    "phonetic": "/ˈsɪnəmə/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "放映电影的大屏幕影院，或者指代电影艺术本身。",
+      "imagery": "空气中弥漫着爆米花的香味，灯光暗下来，巨大的银幕亮起，所有人聚精会神地看着光影故事。"
+    },
+    "usages": [
+      {
+        "chunk": "go to the cinema",
+        "sentence": "Do you want to go to the cinema to see the new Marvel movie?",
+        "translation": "你想去电影院看最新的漫威电影吗？",
+        "role": "去电影院"
+      },
+      {
+        "chunk": "independent cinema",
+        "sentence": "He has a great passion for French independent cinema.",
+        "translation": "他酷爱法国独立电影艺术。",
+        "role": "独立电影"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cereal",
+        "tip": "完全不同的词，不要因为都是 c 开头而混淆，cinema 是看电影的地方。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cinema",
+        "scenario": "英式英语更常用 cinema 代指电影院，也指电影艺术。"
+      },
+      {
+        "word": "movie theater",
+        "scenario": "美式英语中最常用的“电影院”说法。"
+      }
+    ],
+    "memory_hook": "词根联想：cine（电影）+ ma（后缀）= 电影院。英式英语中很有艺术感的词。",
+    "pos": "n."
+  },
+  {
+    "id": 1989,
+    "word": "theater",
+    "phonetic": "/ˈθɪətər/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "既可以指演话剧的剧场，也可以指医院的手术室。",
+      "imagery": "剧场里红色的天鹅绒幕布缓缓拉开，演员在聚光灯下谢幕；或者在医学里，医生们在手术台（operating theater）上争分夺秒。"
+    },
+    "usages": [
+      {
+        "chunk": "live theater",
+        "sentence": "Nothing beats the unique energy of watching live theater.",
+        "translation": "没有什么比看现场话剧更能感受到独特的能量了。",
+        "role": "现场戏剧"
+      },
+      {
+        "chunk": "operating theater",
+        "sentence": "The patient was quickly wheeled into the operating theater.",
+        "translation": "病人被迅速推入了手术室。",
+        "role": "手术室"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "theory",
+        "tip": "theater 结尾是 -ater（剧院），theory 结尾是 -ory（理论），拼写完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "theater",
+        "scenario": "泛指戏剧表演的场所或演艺行业，英式拼写作 theatre。"
+      },
+      {
+        "word": "playhouse",
+        "scenario": "多指专门上演话剧的传统小型剧场。"
+      }
+    ],
+    "memory_hook": "拆解记忆：the+eat+er —— 在剧院看完演出后，大家都去吃（eat）夜宵（er）。",
+    "pos": "n."
+  },
+  {
+    "id": 1990,
+    "word": "audience",
+    "phonetic": "/ˈɔːdiəns/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "台下坐着的一大群听众、观众或读者集合体。",
+      "imagery": "演唱会现场全场黑压压的一片，无数荧光棒像星海一样晃动，大家一起为台上的歌手呐喊尖叫。"
+    },
+    "usages": [
+      {
+        "chunk": "target audience",
+        "sentence": "The marketing team needs to clearly define the target audience.",
+        "translation": "营销团队需要明确界定目标受众。",
+        "role": "目标受众"
+      },
+      {
+        "chunk": "applause from the audience",
+        "sentence": "The performance won thunderous applause from the audience.",
+        "translation": "这场表演赢得了观众雷鸣般的掌声。",
+        "role": "观众掌声"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assistance",
+        "tip": "audience 的词根和音频 audio 有关（听的人），千万别写成代表帮助的 assistance。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "audience",
+        "scenario": "最通用的“观众/听众”，集合名词，可看作整体或复数。"
+      },
+      {
+        "word": "spectators",
+        "scenario": "指体育赛事中坐在看台上“观看比赛”的观众。"
+      }
+    ],
+    "memory_hook": "词根记忆：audi（听）+ ence（名词后缀）= 专门聚在一起“听”或看的人，即观众。",
+    "pos": "n."
+  },
+  {
+    "id": 1991,
+    "word": "band",
+    "phonetic": "/bænd/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "几个人凑在一起玩乐队，或者用来绑东西的带子。",
+      "imagery": "几个年轻人背着电吉他、架子鼓，在地下室里挥洒汗水排练摇滚乐；或者用一根橡皮筋（rubber band）把文件紧紧扎在一起。"
+    },
+    "usages": [
+      {
+        "chunk": "rock band",
+        "sentence": "They formed a rock band when they were in high school.",
+        "translation": "他们上高中时组建了一支摇滚乐队。",
+        "role": "摇滚乐队"
+      },
+      {
+        "chunk": "rubber band",
+        "sentence": "Could you pass me a rubber band to tie these letters together?",
+        "translation": "能递给我一根橡皮筋把这些信扎起来吗？",
+        "role": "橡皮筋"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bend",
+        "tip": "b-a-nd 是乐队或带子，b-e-nd 是弯曲、转弯的意思，元音字母 a 和 e 要分清。"
+      },
+      {
+        "word": "brand",
+        "tip": "brand 多了一个 r，意思是“品牌”，别漏写了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "band",
+        "scenario": "流行、摇滚、爵士等现代音乐乐队。"
+      },
+      {
+        "word": "orchestra",
+        "scenario": "指编制庞大、演奏古典交响乐的管弦乐团。"
+      }
+    ],
+    "memory_hook": "一词多义：既可以指把人“绑（bind）”在一起的带子，也可以指玩音乐的乐队。",
+    "pos": "n."
+  },
+  {
+    "id": 1992,
+    "word": "concert",
+    "phonetic": "/ˈkɒnsət/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "大家齐心协力办的音乐会，或者歌手的大型演唱会。",
+      "imagery": "体育场里座无虚席，上万人挥舞着应援手幅，跟着台上的节奏一起全场大合唱。"
+    },
+    "usages": [
+      {
+        "chunk": "attend a concert",
+        "sentence": "We are going to attend a jazz concert this weekend.",
+        "translation": "我们这周末要去看一场爵士音乐会。",
+        "role": "参加音乐会"
+      },
+      {
+        "chunk": "concert ticket",
+        "sentence": "It is extremely hard to get a ticket for her world tour concert.",
+        "translation": "要买到她世界巡回演唱会的门票难如登天。",
+        "role": "演唱会门票"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "concrete",
+        "tip": "concert 是音乐会，concrete 是“混凝土”，拼写相似但中间多字母，千万别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "concert",
+        "scenario": "正式的器乐演奏会或流行歌手演唱会。"
+      },
+      {
+        "word": "gig",
+        "scenario": "口语中乐队去酒吧或小场地临时“演出、走穴”，比较接地气。"
+      }
+    ],
+    "memory_hook": "联想记忆：con（共同）+ cert（确定）——大家齐心协力共同办的一场音乐会。",
+    "pos": "n."
+  },
+  {
+    "id": 1993,
+    "word": "literature",
+    "phonetic": "/ˈlɪtrətʃə(r)/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "人类写下来流传后世的文学作品，或某个领域的专业文献。",
+      "imagery": "老式图书馆里一排排泛黄的精装书，弥漫着墨香，里面装满了莎士比亚、雨果等文学巨匠写的不朽篇章。"
+    },
+    "usages": [
+      {
+        "chunk": "English literature",
+        "sentence": "She majored in English literature at university.",
+        "translation": "她在大学主修英国文学。",
+        "role": "英国文学"
+      },
+      {
+        "chunk": "review the literature",
+        "sentence": "Researchers must thoroughly review the literature before starting a new study.",
+        "translation": "研究人员在开始新研究前必须彻底查阅相关文献。",
+        "role": "查阅文献"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "letter",
+        "tip": "虽然都和文字有关，但 literature 指文学作品/文献，letter 是信件或字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "literature",
+        "scenario": "指代诗歌、小说、散文等宏大的文学艺术，或学术研究文献。"
+      },
+      {
+        "word": "writings",
+        "scenario": "泛指某人写下的文章或著作集合，没那么强调文学性。"
+      }
+    ],
+    "memory_hook": "拆解记忆：liter（文字）+ ature（名词后缀，表作品集合）——由文字汇聚成的文学库。",
+    "pos": "n."
+  },
+  {
+    "id": 1994,
+    "word": "literary",
+    "phonetic": "/ˈlɪtərəri/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "满肚子墨水、很有文艺范儿的、属于文学领域的。",
+      "imagery": "咖啡馆里一个戴着黑框眼镜的文青，手里捧着一本原版诗集，正一边喝手冲咖啡一边做读书笔记。"
+    },
+    "usages": [
+      {
+        "chunk": "literary award",
+        "sentence": "The novel won a prestigious national literary award last year.",
+        "translation": "这本小说去年荣获了一个极具声望的国家文学奖。",
+        "role": "文学奖项"
+      },
+      {
+        "chunk": "literary style",
+        "sentence": "He is known for his unique and poetic literary style.",
+        "translation": "他以独特且富有诗意的文学风格而闻名。",
+        "role": "文学风格"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "literal",
+        "tip": "literal 是“字面意思的”，literary 是“文学的”，只差几个字母，意思天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "literary",
+        "scenario": "专门用来修饰与文学、作家、书本相关的形容词。"
+      },
+      {
+        "word": "bookish",
+        "scenario": "形容人书生气十足、死读书或读了很多书的样子。"
+      }
+    ],
+    "memory_hook": "词根衍生：由 literature（文学）直接变身而来的形容词，结尾是 -ary（与……有关的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 1995,
+    "word": "literacy",
+    "phonetic": "/ˈlɪtərəsi/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "玩转文字或某一领域的读写与认知基本功",
+      "imagery": "想象一个人手里拿着字母表，不仅能顺畅读书看报，还能在数字时代一眼看穿各种科技产品的门道，这就是各行各业的“基本读写和驾驭能力”。"
+    },
+    "usages": [
+      {
+        "chunk": "digital literacy",
+        "sentence": "Digital literacy is a must-have skill for modern employees.",
+        "translation": "数字素养是现代员工必备的技能。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "financial literacy",
+        "sentence": "Schools should teach young people basic financial literacy.",
+        "translation": "学校应该教给年轻人基本的金融理财常识。",
+        "role": "常见用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "literature",
+        "tip": "多了-tur-，意思是“文学、文学作品”，而 literacy 纯粹指“能力/素养”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "competence",
+        "scenario": "泛指在某领域的胜任能力，语气比 literacy 更广泛。"
+      },
+      {
+        "word": "proficiency",
+        "scenario": "强调技能的熟练和精通程度。"
+      }
+    ],
+    "memory_hook": "字面是 letter（字母）的延伸，能把字母组合玩转的人，自然具备了很高的 literacy（读写能力/素养）。",
+    "pos": "n."
+  },
+  {
+    "id": 1996,
+    "word": "literal",
+    "phonetic": "/ˈlɪtərəl/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "死守字面意思的，不带半点夸张和比喻的",
+      "imagery": "就像机器人看合同，它只认字面每一个字，绝对不会脑补老板说“气炸了”是不是真的生气，而是死板地理解为物理层面的爆炸。"
+    },
+    "usages": [
+      {
+        "chunk": "literal translation",
+        "sentence": "A literal translation of this idiom makes no sense.",
+        "translation": "如果对这个成语进行字面直译，就完全讲不通了。",
+        "role": "经典搭配"
+      },
+      {
+        "chunk": "literal truth",
+        "sentence": "He gave a literal account of what happened.",
+        "translation": "他如实地、一字不差地叙述了发生的事情。",
+        "role": "常见场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "literary",
+        "tip": "拼写只差一个字母（a变e），literary 指“文学的”，而 literal 指“字面的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exact",
+        "scenario": "强调精确无误，常用于数字或事实。"
+      },
+      {
+        "word": "verbatim",
+        "scenario": "一字不差地，语气比 literal 更强调原话重现。"
+      }
+    ],
+    "memory_hook": "词根来自 letter（字母），抓着每一个字母不放，那就是最 literal（字面的、死板的）翻译。",
+    "pos": "adj."
+  },
+  {
+    "id": 1997,
+    "word": "literally",
+    "phonetic": "/ˈlɪtərəli/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "千真万确地，甚至被口语用来夸张的“简直”",
+      "imagery": "老外嘴里的口头禅。本来是指“千真万确、字面如此”，但现在大家聊天时，哪怕饿得能吃下一头牛，也要用 literally 来增强语气。"
+    },
+    "usages": [
+      {
+        "chunk": "literally thousands of",
+        "sentence": "There were literally thousands of fans waiting outside.",
+        "translation": "外面有足足数千名粉丝在等待。",
+        "role": "强调数量庞大"
+      },
+      {
+        "chunk": "literally saved my life",
+        "sentence": "That cup of coffee literally saved my life this morning.",
+        "translation": "今天早上那杯咖啡简直救了我的命。",
+        "role": "夸张口语表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "literary",
+        "tip": "切勿跟文学混淆，带 -ly 是副词，意为“确实地/简直”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "actually",
+        "scenario": "实际上、确实，语气更客观真实。"
+      },
+      {
+        "word": "really",
+        "scenario": "非常、真的，最日常的程度副词。"
+      }
+    ],
+    "memory_hook": "把 literal 加上 -ly 变成副词，既可以表示“不带水分地真实发生”，也可以用来“戏剧性地夸张”。",
+    "pos": "adv."
+  },
+  {
+    "id": 1998,
+    "word": "classic",
+    "phonetic": "/ˈklæsɪk/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "经得起时间考验的经典款、教科书式的代表作",
+      "imagery": "就像衣柜里那件永不过时的黑风衣，或者周杰伦十年前的专辑，无论过多久拿出来看依然高级、对味、无可挑剔。"
+    },
+    "usages": [
+      {
+        "chunk": "a classic example",
+        "sentence": "This is a classic example of bad management.",
+        "translation": "这是一个管理不善的典型教科书式案例。",
+        "role": "形容典型"
+      },
+      {
+        "chunk": "classic novel",
+        "sentence": "She loves reading 19th-century classic novels.",
+        "translation": "她喜欢阅读19世纪的经典小说。",
+        "role": "名著作品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "classical",
+        "tip": "多了一个 -al 后缀，classic 多指“经典的、杰作的”，classical 专指“古典的（如音乐、艺术历史）”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "typical",
+        "scenario": "典型的，指某事极具代表性。"
+      },
+      {
+        "word": "timeless",
+        "scenario": "永恒的，强调跨越时代不受时间淘汰。"
+      }
+    ],
+    "memory_hook": "来自 class（班级、等级），能成为全班乃至全人类优等生水平的，就是 classic（经典）。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1999,
+    "word": "classical",
+    "phonetic": "/ˈklæsɪkl/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "古希腊罗马风的，或正统老派的古典艺术专属",
+      "imagery": "脑海中浮现出穿白色长袍的古希腊雕塑，或者金碧辉煌音乐厅里演奏的巴赫交响乐，带着历史厚重感与严谨的美学传承。"
+    },
+    "usages": [
+      {
+        "chunk": "classical music",
+        "sentence": "I like listening to classical music to relax.",
+        "translation": "我喜欢听古典音乐来放松。",
+        "role": "最常见搭配"
+      },
+      {
+        "chunk": "classical education",
+        "sentence": "He received a traditional classical education.",
+        "translation": "他接受过传统的古典文科教育。",
+        "role": "人文教育"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "classic",
+        "tip": "classic 是现代或任何时代的“经典代表”，classical 专指历史上古代的、古典学派的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "traditional",
+        "scenario": "传统的，范围更广，不局限于高雅艺术。"
+      },
+      {
+        "word": "orthodox",
+        "scenario": "正统的，多用于思想、宗教或学派。"
+      }
+    ],
+    "memory_hook": "比 classic 多了后缀 -al，专门用来勾连古希腊、古罗马以及高大上的“古典”文化。",
+    "pos": "adj."
+  },
+  {
+    "id": 2000,
+    "word": "classify",
+    "phonetic": "/ˈklæsɪfaɪ/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "把杂乱无章的东西分门别类归纳好",
+      "imagery": "就像图书馆管理员面对成千上万本书，熟练地把它们按照文学、科学、历史贴上标签放进不同的书架里。"
+    },
+    "usages": [
+      {
+        "chunk": "classify information",
+        "sentence": "We need to classify this data by department.",
+        "translation": "我们需要按部门把这些数据分类。",
+        "role": "工作场景"
+      },
+      {
+        "chunk": "classified as",
+        "sentence": "This document is classified as confidential.",
+        "translation": "这份文件被列为机密（分类为机密）。",
+        "role": "被动常用语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clarify",
+        "tip": "长得很像但意思是“澄清、讲清楚”，classify 则是动手去“分类”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "categorize",
+        "scenario": "把事物按类别划分，和 classify 意思高度重合。"
+      },
+      {
+        "word": "sort",
+        "scenario": "更日常的“整理、挑拣、分类”。"
+      }
+    ],
+    "memory_hook": "class（阶层/类别）+ -ify（使动后缀），意思就是“使……进入各个类别”，即分类。",
+    "pos": "v."
   }
 ]
