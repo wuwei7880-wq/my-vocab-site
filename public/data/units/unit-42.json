@@ -162,5 +162,2093 @@
     ],
     "memory_hook": "instruct（教导）+ ive（形容词后缀），能教给人东西的，自然是“有启发性的”。",
     "pos": "adj."
+  },
+  {
+    "id": 2055,
+    "word": "advocate",
+    "phonetic": "/ˈædvəkeɪt/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "站在台前大声为某个观点摇旗呐喊，像个带头大哥。",
+      "imagery": "想象你在人群中振臂高呼，大声支持环保或者某个政策，唾沫横飞地劝别人加入你的阵营。"
+    },
+    "usages": [
+      {
+        "chunk": "advocate for change",
+        "sentence": "She has long advocated for environmental protection.",
+        "translation": "她长期以来一直倡导环境保护。",
+        "role": "动词搭配"
+      },
+      {
+        "chunk": "a strong advocate",
+        "sentence": "He is a strong advocate of free education.",
+        "translation": "他是免费教育的坚定倡导者。",
+        "role": "名词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "advocation",
+        "tip": "这是 advocate 的名词形式，注意后缀变成 -ation だけど，平时常用 advocacy 更多。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "support",
+        "scenario": "泛指普通的心理支持，语气较温和。"
+      },
+      {
+        "word": "champion",
+        "scenario": "像英雄一样大力捍卫、推动某项事业，力度比 advocate 更猛。"
+      }
+    ],
+    "memory_hook": "ad（去）+ voice（声音）=> 把声音送过去，大声呼吁、倡导！",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2056,
+    "word": "sincere",
+    "phonetic": "/sɪnˈsɪə(r)/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "摸着良心说话的真诚，没有一点虚伪和套路。",
+      "imagery": "朋友拍着胸脯向你保证，眼神坚定且清澈，没有一丝闪躲，让你瞬间觉得他是真心实意对你好。"
+    },
+    "usages": [
+      {
+        "chunk": "sincere apology",
+        "sentence": "Please accept my most sincere apologies.",
+        "translation": "请接受我最真挚的歉意。",
+        "role": "形容词搭配"
+      },
+      {
+        "chunk": "sincere gratitude",
+        "sentence": "I want to express my sincere gratitude to everyone.",
+        "translation": "我想向大家表达我真诚的谢意。",
+        "role": "形容词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "secure",
+        "tip": "形近但意思是安全可靠，别把诚恳（sincere）看成安全（secure）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "honest",
+        "scenario": "指诚实、不撒谎，侧重事实层面。"
+      },
+      {
+        "word": "genuine",
+        "scenario": "指货真价实、发自内心的真，强调纯粹无掺假。"
+      }
+    ],
+    "memory_hook": "死心（sincere）塌地对你，这就是最真诚的表现！",
+    "pos": "adj."
+  },
+  {
+    "id": 2057,
+    "word": "sincerely",
+    "phonetic": "/sɪnˈsɪəli/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "发自内心地、诚心诚意地，信件结尾的绝配。",
+      "imagery": "你写完一封感人的英文感谢信，在落款前郑重地写下这几个字，代表每一个字都是从心底流淌出来的。"
+    },
+    "usages": [
+      {
+        "chunk": "sincerely hope",
+        "sentence": "I sincerely hope you can visit us soon.",
+        "translation": "我真诚地希望你能快点来拜访我们。",
+        "role": "副词修饰动词"
+      },
+      {
+        "chunk": "Yours sincerely",
+        "sentence": "Yours sincerely, John.",
+        "translation": "谨上，约翰（正式信函结尾）。",
+        "role": "固定书信结尾"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "secretly",
+        "tip": "虽然都有 s 和 l，但 secretly 是偷偷地，sincerely 是真诚地，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "genuinely",
+        "scenario": "强调真实不虚假地发生。"
+      },
+      {
+        "word": "truly",
+        "scenario": "泛指真正地，语气相对朴实。"
+      }
+    ],
+    "memory_hook": "sincere 变副词加 ly，写信落款时用它显得非常有礼貌和诚意。",
+    "pos": "adv."
+  },
+  {
+    "id": 2058,
+    "word": "frank",
+    "phonetic": "/fræŋk/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "有一说一的直率，不藏着掖着，甚至有点大实话扎心。",
+      "imagery": "老王拍着桌子对你说：‘说实话，你这发型太丑了。’虽然有点尴尬，但这就是极其 frank 的表现。"
+    },
+    "usages": [
+      {
+        "chunk": "to be frank",
+        "sentence": "To be frank, I didn't like the movie at all.",
+        "translation": "坦白说，我一点也不喜欢这部电影。",
+        "role": "口语常用插入语"
+      },
+      {
+        "chunk": "frank discussion",
+        "sentence": "We had a frank discussion about our future.",
+        "translation": "我们坦诚地讨论了我们的未来。",
+        "role": "形容词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "front",
+        "tip": "front 是前面，frank 是直率，字母 a 和 o 别写混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "direct",
+        "scenario": "直截了当，不拐弯抹角。"
+      },
+      {
+        "word": "blunt",
+        "scenario": "直率到有点粗鲁、伤人的地步。"
+      }
+    ],
+    "memory_hook": "人名‘法兰克’性格通常大大咧咧、有话直说，记住 frank 就是直率。",
+    "pos": "adj."
+  },
+  {
+    "id": 2059,
+    "word": "honest",
+    "phonetic": "/ˈɒnɪst/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "不偷不抢不撒谎的老实人，走哪儿都靠谱。",
+      "imagery": "小偷把钱包掉在路边，老李捡到立刻交还失主，分文不取。这就是典型的 honest（诚实）。"
+    },
+    "usages": [
+      {
+        "chunk": "honest mistake",
+        "sentence": "It was just an honest mistake, please don't be mad.",
+        "translation": "这只是个无心的过失，请别生气。",
+        "role": "固定搭配（无心之失）"
+      },
+      {
+        "chunk": "to be honest",
+        "sentence": "To be honest, I forgot your birthday.",
+        "translation": "老实说，我把你的生日忘得精光。",
+        "role": "口语表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "honey",
+        "tip": "honey 是蜂蜜，honest 是诚实，虽然词头发音类似但风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "truthful",
+        "scenario": "总是说真话的，偏向言语诚实。"
+      },
+      {
+        "word": "trustworthy",
+        "scenario": "值得信赖的，侧重人品可靠。"
+      }
+    ],
+    "memory_hook": "首字母 h 不发音，记住它是个‘老实本分’不耍心眼的哑巴字母词。",
+    "pos": "adj."
+  },
+  {
+    "id": 2060,
+    "word": "confident",
+    "phonetic": "/ˈkɒnfɪdənt/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "走路带风、眼神发光的自信，稳操胜券的感觉。",
+      "imagery": "你走上台演讲前深吸一口气，心想这稿子我背了八百遍，今天绝对稳过，浑身散发着‘老子最行’的光芒。"
+    },
+    "usages": [
+      {
+        "chunk": "confident about",
+        "sentence": "She feels confident about her interview tomorrow.",
+        "translation": "她对明天的面试感到很有信心。",
+        "role": "形容词搭配"
+      },
+      {
+        "chunk": "grow confident",
+        "sentence": "He grew more confident as he spoke.",
+        "translation": "随着讲话的进行，他变得越来越自信了。",
+        "role": "系表结构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "confidential",
+        "tip": "别把 confident（自信的）和 confidential（机密的）搞混，后者长了一大截。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sure",
+        "scenario": "确信的，语气比较日常。"
+      },
+      {
+        "word": "assured",
+        "scenario": "内心笃定的，带有从容不迫的优雅自信。"
+      }
+    ],
+    "memory_hook": "con（完全）+ fide（相信）=> 完完全全相信自己，就是自信！",
+    "pos": "adj."
+  },
+  {
+    "id": 2061,
+    "word": "confidential",
+    "phonetic": "/ˌkɒnfɪˈdenʃl/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "只能天知地知你知我知的绝密文件，绝对不能外传。",
+      "imagery": "谍战片里情报人员打开牛皮纸袋，上面用红字印着‘TOP SECRET / CONFIDENTIAL’，透着一股神秘和危险的气息。"
+    },
+    "usages": [
+      {
+        "chunk": "confidential information",
+        "sentence": "I cannot share this confidential information with you.",
+        "translation": "我不能把这机密信息透露给你。",
+        "role": "形容词搭配"
+      },
+      {
+        "chunk": "keep something confidential",
+        "sentence": "Please keep this matter strictly confidential.",
+        "translation": "请务必严守此事机密。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "confident",
+        "tip": "少了一个 -tial 后缀就是自信，加了就是机密，差之毫厘谬以千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "secret",
+        "scenario": "最普通的秘密，老少皆宜。"
+      },
+      {
+        "word": "classified",
+        "scenario": "特指政府或军事层面的机密资料。"
+      }
+    ],
+    "memory_hook": "在 confident（自信）后面加个ial，变成机密：因为太机密，只有‘自信’的人才能保管它。",
+    "pos": "adj."
+  },
+  {
+    "id": 2062,
+    "word": "confidence",
+    "phonetic": "/ˈkɒnfɪdəns/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "内心深处那股‘我能行’的底气和自信心。",
+      "imagery": "跳水运动员站在十米高台上，拍拍大腿，深呼一口气，把那股强大的心理建设和自信稳稳地凝聚在眼神里。"
+    },
+    "usages": [
+      {
+        "chunk": "build confidence",
+        "sentence": "Speaking English every day helps build confidence.",
+        "translation": "每天说英语有助于建立自信。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "lose confidence",
+        "sentence": "Don't lose confidence after one failure.",
+        "translation": "不要在一次失败后就失去信心。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "confidential",
+        "tip": "名词是 confidence，别把形容词的尾巴硬生生粘过来当名词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "faith",
+        "scenario": "偏向精神信仰或对某种理念的绝对信任。"
+      },
+      {
+        "word": "assurance",
+        "scenario": "源自实力带来的确信感。"
+      }
+    ],
+    "memory_hook": "confident 的名词版（-ce 结尾），把自信（confidence）揣进兜里，走路带风。",
+    "pos": "n."
+  },
+  {
+    "id": 2063,
+    "word": "graceful",
+    "phonetic": "/ˈɡreɪsfl/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "举手投足间如天鹅般优雅动人，没有一丝毛躁。",
+      "imagery": "芭蕾舞演员在舞台上轻轻旋转，身段舒展、动作行云流水，连摔倒都能顺势变成一个美丽的舞姿。"
+    },
+    "usages": [
+      {
+        "chunk": "graceful movement",
+        "sentence": "She has the most graceful movements on stage.",
+        "translation": "她在舞台上有极其优雅的舞姿。",
+        "role": "形容词搭配"
+      },
+      {
+        "chunk": "graceful exit",
+        "sentence": "He made a graceful exit from the company.",
+        "translation": "他体面地离开了公司（体面退出）。",
+        "role": "形容词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "grateful",
+        "tip": "grateful 是感激，graceful 是优雅，中间差了一个字母 c 和 s 的区别，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "elegant",
+        "scenario": "强调高贵、精致的品味和外表美。"
+      },
+      {
+        "word": "fluid",
+        "scenario": "强调动作像流水般自然流畅。"
+      }
+    ],
+    "memory_hook": "grace（优雅、恩典）+ ful（充满）=> 浑身都充满优雅气质。",
+    "pos": "adj."
+  },
+  {
+    "id": 2064,
+    "word": "tough",
+    "phonetic": "/tʌf/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "打不倒的硬汉，或者咬不动的老牛肉，总之就是‘硬核’。",
+      "imagery": "一块煮了三个小时还嚼不烂的老牛肉，或者一个在狂风暴雨里依然咬牙坚持完成魔鬼训练的特种兵。"
+    },
+    "usages": [
+      {
+        "chunk": "tough situation",
+        "sentence": "We are going through a tough time right now.",
+        "translation": "我们目前正经历一段艰难的时期。",
+        "role": "形容词搭配"
+      },
+      {
+        "chunk": "tough guy",
+        "sentence": "Don't act like a tough guy when you are scared.",
+        "translation": "害怕就别装什么硬汉了。",
+        "role": "名词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "though",
+        "tip": "though 是虽然，tough 是艰难/坚强，gh 位置一样但前面大不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hard",
+        "scenario": "普通的困难、坚硬。"
+      },
+      {
+        "word": "resilient",
+        "scenario": "百折不挠、打断骨头连着筋的顽强。"
+      }
+    ],
+    "memory_hook": "拼写像吐口福（tough），遇到困难咬咬牙，生活再 tough 也要挺过去！",
+    "pos": "adj."
+  },
+  {
+    "id": 2065,
+    "word": "rough",
+    "phonetic": "/rʌf/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "表面粗糙不平或情况大概齐、不精细。",
+      "imagery": "摸上去扎手的砂纸，或者没有精修过的粗糙大纲，一切都是毛糙的、没打磨好的。"
+    },
+    "usages": [
+      {
+        "chunk": "rough surface",
+        "sentence": "The table has a very rough surface.",
+        "translation": "这张桌子的表面非常粗糙。",
+        "role": "物理触感"
+      },
+      {
+        "chunk": "rough estimate",
+        "sentence": "Can you give me a rough estimate of the cost?",
+        "translation": "你能给我一个关于成本的大致估算吗？",
+        "role": "大致估算"
+      },
+      {
+        "chunk": "have a rough day",
+        "sentence": "I had a really rough day at work.",
+        "translation": "我今天在工作上过得很不顺心。",
+        "role": "经历不顺"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tough",
+        "tip": "首字母t像钉子，表示坚韧、难对付；r像卷曲的砂纸，表示粗糙。"
+      },
+      {
+        "word": "through",
+        "tip": "比rough多了一串字母th-ou，意思是穿过，不要拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rough",
+        "scenario": "指质地粗糙或情况大致、艰难。"
+      },
+      {
+        "word": "coarse",
+        "scenario": "专指布料或沙子等质地极其粗糙、粗俗。"
+      },
+      {
+        "word": "approximate",
+        "scenario": "正式场合用的“大约、大概”，比rough书面。"
+      }
+    ],
+    "memory_hook": "联想发音“拉夫”，粗糙（rough）的汉子活得很粗糙，像用砂纸拉过皮肤一样。",
+    "pos": "adj."
+  },
+  {
+    "id": 2066,
+    "word": "harsh",
+    "phonetic": "/hɑːrʃ/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "环境、声音或言语极其严厉、刺骨、不留情面。",
+      "imagery": "冬天刺骨的寒风刮在脸上生疼，或者老板劈头盖脸的一顿严厉训斥，让人极其难受。"
+    },
+    "usages": [
+      {
+        "chunk": "harsh winter",
+        "sentence": "Animals struggle to survive the harsh winter.",
+        "translation": "动物们艰难地在严酷的冬天生存下来。",
+        "role": "严酷环境"
+      },
+      {
+        "chunk": "harsh criticism",
+        "sentence": "She faced harsh criticism for her mistake.",
+        "translation": "她因自己的失误面临了严厉的批评。",
+        "role": "严厉批评"
+      },
+      {
+        "chunk": "harsh reality",
+        "sentence": "It is time to face the harsh reality.",
+        "translation": "是时候面对残酷的现实了。",
+        "role": "残酷现实"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hush",
+        "tip": "hush是嘘声、安静，harsh中间多了一个r和s，表示严厉刺耳。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "harsh",
+        "scenario": "强调环境或批评的严厉、残酷、刺骨。"
+      },
+      {
+        "word": "severe",
+        "scenario": "侧重后果严重或惩罚严格、病情严重。"
+      },
+      {
+        "word": "strict",
+        "scenario": "指人要求严格、遵守纪律，中性偏褒。"
+      }
+    ],
+    "memory_hook": "联想“哈！嘘！”冬天的冷风吹来让人哈气，嘘声一片，环境太严苛（harsh）了。",
+    "pos": "adj."
+  },
+  {
+    "id": 2067,
+    "word": "hardship",
+    "phonetic": "/ˈhɑːrdʃɪp/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "生活或命运中遭遇的实实在在的艰难困苦、穷困。",
+      "imagery": "一艘小船在大海的惊涛骇浪中飘摇，全家人勒紧裤腰带度过一段经济极度匮乏的苦日子。"
+    },
+    "usages": [
+      {
+        "chunk": "economic hardship",
+        "sentence": "Many families suffered economic hardship during the crisis.",
+        "translation": "许多家庭在危机期间遭受了经济困窘。",
+        "role": "经济困境"
+      },
+      {
+        "chunk": "face hardship",
+        "sentence": "They learned to face hardship with courage.",
+        "translation": "他们学会了勇敢地面对艰难困苦。",
+        "role": "直面困苦"
+      },
+      {
+        "chunk": "endure hardship",
+        "sentence": "Pioneers had to endure great hardship.",
+        "translation": "先驱们必须忍受巨大的艰难困苦。",
+        "role": "忍受苦难"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "partnership",
+        "tip": "后缀都是-ship（状态/关系），但前面是partner（伙伴），而hardship是hard（艰难）加ship。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hardship",
+        "scenario": "指生活、经济上的艰难困苦状态。"
+      },
+      {
+        "word": "difficulty",
+        "scenario": "泛指做某事的具体困难或难关。"
+      },
+      {
+        "word": "adversity",
+        "scenario": "书面语，指逆境、厄运，带有命运捉弄的意味。"
+      }
+    ],
+    "memory_hook": "hard（难）+ ship（船），人生这艘船在难处航行，满载着艰难困苦（hardship）。",
+    "pos": "n."
+  },
+  {
+    "id": 2068,
+    "word": "rude",
+    "phonetic": "/ruːd/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "没礼貌、粗鲁、说话做事让人下不来台。",
+      "imagery": "一个人在公共场合大声插话、翻白眼，完全不顾及别人的感受，极其招人嫌。"
+    },
+    "usages": [
+      {
+        "chunk": "rude behavior",
+        "sentence": "His rude behavior shocked everyone at the dinner.",
+        "translation": "他粗鲁的行为震惊了晚宴上的所有人。",
+        "role": "无礼行为"
+      },
+      {
+        "chunk": "it is rude to do",
+        "sentence": "It is rude to talk with your mouth full.",
+        "translation": "嘴里塞满东西说话是不礼貌的。",
+        "role": "礼仪规范"
+      },
+      {
+        "chunk": "rude awakening",
+        "sentence": "Losing the job was a rude awakening for him.",
+        "translation": "失业给他带来了当头棒喝般的残酷现实。",
+        "role": "当头棒喝"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "road",
+        "tip": "发音完全相同，但road是道路，rude是没礼貌。"
+      },
+      {
+        "word": "ride",
+        "tip": "元音字母不同，ride是骑车，rude是粗鲁。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rude",
+        "scenario": "日常最常用的“没礼貌、粗鲁”。"
+      },
+      {
+        "word": "impolite",
+        "scenario": "语气稍温和一点的“不礼貌”。"
+      },
+      {
+        "word": "vulgar",
+        "scenario": "指语言或行为低俗、下流，不仅是没礼貌。"
+      }
+    ],
+    "memory_hook": "谐音“入得”，这种没礼貌（rude）的人，休想“入得”我的家门！",
+    "pos": "adj."
+  },
+  {
+    "id": 2069,
+    "word": "crude",
+    "phonetic": "/kruːd/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "天然未提炼的，或者手段极其粗糙、不文雅的。",
+      "imagery": "刚从地底下抽出来黑乎乎、黏糊糊的原油，或者用几根木头胡乱钉起来的简易工具箱。"
+    },
+    "usages": [
+      {
+        "chunk": "crude oil",
+        "sentence": "The price of crude oil went up again.",
+        "translation": "原油价格又上涨了。",
+        "role": "原油资源"
+      },
+      {
+        "chunk": "crude drawing",
+        "sentence": "He made a crude drawing on the wall.",
+        "translation": "他在墙上画了一幅粗糙简陋的画。",
+        "role": "粗糙手艺"
+      },
+      {
+        "chunk": "crude joke",
+        "sentence": "Please don't make such crude jokes.",
+        "translation": "请不要开这种低级粗俗的玩笑了。",
+        "role": "低俗玩笑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "crowd",
+        "tip": "crowd是人群，带有ow；crude是粗糙原油，带u。"
+      },
+      {
+        "word": "code",
+        "tip": "少了一个r，code是代码，crude是粗制的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "crude",
+        "scenario": "指未经加工的天然状态（如原油）或极度简陋粗俗。"
+      },
+      {
+        "word": "raw",
+        "scenario": "强调未煮熟、未加工的生鲜状态。"
+      },
+      {
+        "word": "primitive",
+        "scenario": "指远古的、落后的、原始文明状态的。"
+      }
+    ],
+    "memory_hook": "联想“库鲁”，把从库房里刚搬出来的原油（crude oil）当作天然未加工的代表。",
+    "pos": "adj."
+  },
+  {
+    "id": 2070,
+    "word": "raw",
+    "phonetic": "/rɔː/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "纯天然、没煮过、没加工过，或者伤口血淋淋的生鲜状态。",
+      "imagery": "刚从海里捞上来还在动弹的生鱼片，或者刚磨破皮、红肿流血的新鲜伤口。"
+    },
+    "usages": [
+      {
+        "chunk": "raw materials",
+        "sentence": "The factory imports raw materials from overseas.",
+        "translation": "这家工厂从海外进口原材料。",
+        "role": "原材料"
+      },
+      {
+        "chunk": "raw fish",
+        "sentence": "Do you like eating raw fish like sushi?",
+        "translation": "你喜欢吃像寿司这样的生鱼吗？",
+        "role": "未煮熟食物"
+      },
+      {
+        "chunk": "raw data",
+        "sentence": "We need to analyze the raw data.",
+        "translation": "我们需要分析这些原始数据。",
+        "role": "原始数据"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "row",
+        "tip": "row是排、划船，raw是生鲜原材料。"
+      },
+      {
+        "word": "law",
+        "tip": "仅首字母不同，law是法律，raw是生的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "raw",
+        "scenario": "强调生食、未经加工的原材料或血淋淋的痛感。"
+      },
+      {
+        "word": "unprocessed",
+        "scenario": "偏科技和工业的“未加工处理的”。"
+      },
+      {
+        "word": "natural",
+        "scenario": "天然的，不一定带“生”或“痛”的色彩。"
+      }
+    ],
+    "memory_hook": "谐音“肉”，有肉（raw）就是生的、没煮熟的，或者刚受的伤血淋淋的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2071,
+    "word": "roar",
+    "phonetic": "/rɔːr/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "猛兽震耳欲聋的吼叫，或者引擎、人群爆发出的轰鸣声。",
+      "imagery": "雄狮站在草原上张开大嘴发出震天动地的咆哮，或者赛车疾驰而过时发动机的轰隆巨响。"
+    },
+    "usages": [
+      {
+        "chunk": "roar with laughter",
+        "sentence": "The audience roared with laughter.",
+        "translation": "观众们哄堂大笑。",
+        "role": "哄堂大笑"
+      },
+      {
+        "chunk": "engine roar",
+        "sentence": "I heard the roar of the engine in the distance.",
+        "translation": "我听到了远处发动机的轰鸣声。",
+        "role": "机器轰鸣"
+      },
+      {
+        "chunk": "lion's roar",
+        "sentence": "The lion let out a fierce roar.",
+        "translation": "狮子发出一声凶猛的咆哮。",
+        "role": "狮子吼叫"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "road",
+        "tip": "road是路，roar中间多了一个字母o，表示张大嘴巴吼叫。"
+      },
+      {
+        "word": "rare",
+        "tip": "rare是稀有的，roar是咆哮。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "roar",
+        "scenario": "指猛兽低沉震耳的吼叫或雷鸣般的轰鸣声。"
+      },
+      {
+        "word": "shout",
+        "scenario": "指人高声喊叫、大喊大叫。"
+      },
+      {
+        "word": "thunder",
+        "scenario": "指打雷轰隆隆的声音，也可作动词。"
+      }
+    ],
+    "memory_hook": "像“吼噢~”的发音，猛兽张大嘴巴roar，发出震耳欲聋的吼叫。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2072,
+    "word": "selfish",
+    "phonetic": "/ˈselfɪʃ/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "心里只有自己，半点亏也不肯吃、从不顾及别人。",
+      "imagery": "面对一盘蛋糕，自己一个人全划拉到盘子里，连看都不看旁边流口水的同伴一眼。"
+    },
+    "usages": [
+      {
+        "chunk": "selfish behavior",
+        "sentence": "It is selfish to keep all the snacks to yourself.",
+        "translation": "把零食全留给自己吃，这种行为太自私了。",
+        "role": "自私行为"
+      },
+      {
+        "chunk": "selfish reason",
+        "sentence": "He helped us, but only for selfish reasons.",
+        "translation": "他帮助我们，但出于纯粹自私的动机。",
+        "role": "自私动机"
+      },
+      {
+        "chunk": "don't be selfish",
+        "sentence": "Don't be selfish, share your toys with others.",
+        "translation": "别自私，把你的玩具和别人分享一下。",
+        "role": "劝诫他人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shellfish",
+        "tip": "shellfish是带壳的海鲜（贝类），只比selfish少了一个l，千万别吃错词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "selfish",
+        "scenario": "日常最常用的“自私的、只顾自己的”。"
+      },
+      {
+        "word": "self-centered",
+        "scenario": "强调以自我为中心，觉得世界围着自己转。"
+      },
+      {
+        "word": "greedy",
+        "scenario": "侧重对金钱、食物等物质的贪婪。"
+      }
+    ],
+    "memory_hook": "self（自己）+ ish（……的），满脑子都是自己（self），妥妥的自私鬼（selfish）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2073,
+    "word": "anxious",
+    "phonetic": "/ˈæŋkʃəs/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "心里七上八下、坐立难安的焦虑与忧虑。",
+      "imagery": "考试成绩还没出来前，在走廊里来回踱步、手心直冒冷汗、心里直打鼓的焦虑状态。"
+    },
+    "usages": [
+      {
+        "chunk": "feel anxious",
+        "sentence": "Many students feel anxious before exams.",
+        "translation": "许多学生在考试前会感到焦虑。",
+        "role": "感到焦虑"
+      },
+      {
+        "chunk": "anxious about",
+        "sentence": "She is anxious about her father's health.",
+        "translation": "她正为她父亲的健康状况感到忧虑。",
+        "role": "担忧某事"
+      },
+      {
+        "chunk": "anxious waiting",
+        "sentence": "It was an anxious wait for the test results.",
+        "translation": "等待考试结果是一段焦虑煎熬的过程。",
+        "role": "焦虑等待"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "anxiety",
+        "tip": "anxious是形容词（焦虑的），anxiety是名词（焦虑症/焦虑感）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anxious",
+        "scenario": "指对未来不确定事物的担忧、焦虑不安。"
+      },
+      {
+        "word": "nervous",
+        "scenario": "指面对即将发生的事（如面试）的紧张。"
+      },
+      {
+        "word": "worried",
+        "scenario": "最口语化的“担心、发愁”。"
+      }
+    ],
+    "memory_hook": "联想“安可休思”，心里太焦虑了，连“安可”和“休息”都做不到，满脑子忧虑。",
+    "pos": "adj."
+  },
+  {
+    "id": 2074,
+    "word": "anxiety",
+    "phonetic": "/æŋˈzaɪəti/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "那股挥之不去的焦虑感、成瘾般的忧虑与恐慌情绪。",
+      "imagery": "深夜躺在床上翻来覆去睡不着，胸口闷得慌，脑子里全是糟糕假设的焦虑情绪实体化。"
+    },
+    "usages": [
+      {
+        "chunk": "suffer from anxiety",
+        "sentence": "He suffers from severe anxiety.",
+        "translation": "他患有严重的焦虑症。",
+        "role": "患焦虑症"
+      },
+      {
+        "chunk": "relieve anxiety",
+        "sentence": "Meditation can help relieve anxiety.",
+        "translation": "冥想可以帮助缓解焦虑情绪。",
+        "role": "缓解焦虑"
+      },
+      {
+        "chunk": "reduce anxiety",
+        "sentence": "Deep breathing helps to reduce work anxiety.",
+        "translation": "深呼吸有助于减轻工作带来的焦虑。",
+        "role": "减轻压力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "anxious",
+        "tip": "anxiety结尾是-ety（名词），anxious结尾是-ous（形容词）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anxiety",
+        "scenario": "指长期的、精神层面的焦虑或焦虑症。"
+      },
+      {
+        "word": "worry",
+        "scenario": "指具体某件烦心事的担忧（可数/不可数）。"
+      },
+      {
+        "word": "panic",
+        "scenario": "指突然爆发的惊恐、恐慌情绪。"
+      }
+    ],
+    "memory_hook": "anxious变个身，把后缀换成-ety就成了名词“焦虑（anxiety）”，专指那种挥之不去的心理压力。",
+    "pos": "n."
+  },
+  {
+    "id": 2075,
+    "word": "nervous",
+    "phonetic": "/ˈnɜːvəs/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "身体里有小电流在乱窜，因为面对未知而极度紧绷不安。",
+      "imagery": "想象你马上要上台演讲，心跳像小鹿乱撞，手心直冒冷汗，胃里翻江倒海，全身的神经都在像琴弦一样紧紧绷着。"
+    },
+    "usages": [
+      {
+        "chunk": "get nervous",
+        "sentence": "I always get nervous right before a job interview.",
+        "translation": "我每次在面试前都会感到很紧张。",
+        "role": "状态变化"
+      },
+      {
+        "chunk": "nervous energy",
+        "sentence": "She used her nervous energy to clean the whole kitchen.",
+        "translation": "她把因紧张而产生的多余精力全用来把整个厨房打扫干净了。",
+        "role": "名次修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "service",
+        "tip": "虽然结尾都有 -rvous/-rvice，但 nervous 是紧张，service 是服务。"
+      },
+      {
+        "word": "narrow",
+        "tip": "字形容易混淆，narrow 是狭窄的，跟神经紧张没关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anxious",
+        "scenario": "指更深层、长期的焦虑和担忧，不单是眼前一刻的紧张。"
+      },
+      {
+        "word": "edgy",
+        "scenario": "形容人烦躁、坐立不安、处于崩溃边缘的感觉。"
+      }
+    ],
+    "memory_hook": "nerve（神经）加上形容词后缀 -ous，神经总是被扯得太紧，当然就 nervous（紧张）啦！",
+    "pos": "adj."
+  },
+  {
+    "id": 2076,
+    "word": "patient",
+    "phonetic": "/ˈpeɪʃnt/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "能稳住性子慢慢等，或者在病痛中默默咬牙坚持的人。",
+      "imagery": "老中医耐心地看着长长的队伍，或者医院病床上打着点滴、安静配合治疗的病人，主打一个稳得住、不急躁。"
+    },
+    "usages": [
+      {
+        "chunk": "be patient with",
+        "sentence": "Please be patient with me while I learn this new system.",
+        "translation": "在我学习这个新系统时，请对我多一点耐心。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "a hospital patient",
+        "sentence": "The doctor checked on every patient in the ward.",
+        "translation": "医生巡视了病房里的每一位病人。",
+        "role": "名词用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "passion",
+        "tip": "都有 pe- 开头，但 passion 是满腔热情，patient 是有耐心的。"
+      },
+      {
+        "word": "pattern",
+        "tip": "pattern 指规律或图案，不要和 patient 的拼写弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tolerant",
+        "scenario": "强调对外在不公或讨厌事物的容忍度。"
+      },
+      {
+        "word": "persistent",
+        "scenario": "强调在困难面前坚持不懈，不轻易放弃。"
+      }
+    ],
+    "memory_hook": "既能当“病人”（天天躺着不急），又能当“有耐心的”（能沉住气），记住医院里最需要的就是 patience。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2077,
+    "word": "impatient",
+    "phonetic": "/ɪmˈpeɪʃnt/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "屁股底下像长了钉子，一秒钟也等不下去的急脾气。",
+      "imagery": "网购快递还没发货就在疯狂催客服，或者排队时一直在叹气、看表、跺脚，写满了“快点，我没时间耗”的烦躁。"
+    },
+    "usages": [
+      {
+        "chunk": "grow impatient",
+        "sentence": "Investors grew impatient with the company's slow progress.",
+        "translation": "投资者对公司缓慢的进展开始失去耐心了。",
+        "role": "状态变化"
+      },
+      {
+        "chunk": "impatient for",
+        "sentence": "Kids are always impatient for the summer vacation to start.",
+        "translation": "小孩子总是急切地盼望着暑假快点开始。",
+        "role": "急切期盼"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "important",
+        "tip": "字形相似但意思天差地别，important 是重要的，impatient 是没耐心的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "eager",
+        "scenario": "褒义的急切，对好事的极度渴望。"
+      },
+      {
+        "word": "fidgety",
+        "scenario": "形容因为不耐烦而坐立不安、小动作不断。"
+      }
+    ],
+    "memory_hook": "im-（否定前缀）加 patient（有耐心的），合起来就是完全没有耐心、火急火燎的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2078,
+    "word": "patience",
+    "phonetic": "/ˈpeɪʃns/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "把暴脾气压下去、能陪着时间慢慢耗的心理韧性。",
+      "imagery": "钓鱼的人静静坐在湖边，任凭鱼儿不上钩也绝不急躁；或者妈妈一遍遍教孩子系鞋带时的温柔眼神。"
+    },
+    "usages": [
+      {
+        "chunk": "lose patience",
+        "sentence": "I finally lost patience and hung up the phone.",
+        "translation": "我终于失去了耐心，把电话挂断了。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "require patience",
+        "sentence": "Learning a new language requires time and patience.",
+        "translation": "学习一门新语言需要时间和耐心。",
+        "role": "客观事实"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "patients",
+        "tip": "这是 patient 的复数形式（病人们），发音和 patience 完全相同，注意别写错词性。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "endurance",
+        "scenario": "强调在痛苦或折磨中的超强忍耐力。"
+      },
+      {
+        "word": "perseverance",
+        "scenario": "指为达成目标而具有的坚韧不拔的毅力。"
+      }
+    ],
+    "memory_hook": "把 patient 的形容词尾巴 -t 改成名词后缀 -ce，就成了那份宝贵的“耐心”。",
+    "pos": "n."
+  },
+  {
+    "id": 2079,
+    "word": "impatience",
+    "phonetic": "/ɪmˈpeɪʃns/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "那种再也无法忍受、快要火山爆发的急躁情绪。",
+      "imagery": "红灯还有三秒才变绿，车主已经按捺不住开始疯狂按喇叭，空气中弥漫着满满的烦躁和催促。"
+    },
+    "usages": [
+      {
+        "chunk": "show impatience",
+        "sentence": "He showed clear impatience when asked the same question twice.",
+        "translation": "当被问到同一个问题两次时，他露出了明显的急躁情绪。",
+        "role": "情绪外露"
+      },
+      {
+        "chunk": "a sign of impatience",
+        "sentence": "Tapping fingers on the desk is a sign of impatience.",
+        "translation": "在桌上敲手指是不耐烦的表现。",
+        "role": "行为表现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "importance",
+        "tip": "长得很像，但 importance 是重要性，impatience 是不耐烦。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "restlessness",
+        "scenario": "指静不下来、心神不定的焦躁状态。"
+      },
+      {
+        "word": "irritability",
+        "scenario": "指容易发脾气、被激怒的易怒情绪。"
+      }
+    ],
+    "memory_hook": "im- 否定前缀加上 patience（耐心），直接变成名词“急躁、不耐烦”。",
+    "pos": "n."
+  },
+  {
+    "id": 2080,
+    "word": "pace",
+    "phonetic": "/peɪs/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "你迈步走路的快慢节奏，或者做事的推进速度。",
+      "imagery": "跑步机上调节的数字，或者是你在狭窄房间里来回踱步时脚底发出的规律脚步声。"
+    },
+    "usages": [
+      {
+        "chunk": "at a fast pace",
+        "sentence": "Technology is changing at a very fast pace.",
+        "translation": "科技正以极快的速度在更迭。",
+        "role": "速度描述"
+      },
+      {
+        "chunk": "pace back and forth",
+        "sentence": "He paced back and forth in the waiting room, extremely worried.",
+        "translation": "他在候诊室里来回踱步，极其焦虑。",
+        "role": "动作场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "face",
+        "tip": "只差首字母，face 是脸，pace 是步速。"
+      },
+      {
+        "word": "piece",
+        "tip": "piece 是碎片，发音相似但拼写完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "speed",
+        "scenario": "指纯粹的快慢物理速度，不如 pace 有节奏感。"
+      },
+      {
+        "word": "tempo",
+        "scenario": "原指音乐节拍，常引申为生活或工作节奏。"
+      }
+    ],
+    "memory_hook": "想象脚底踩（pa）着音乐的节拍（ce），一步步走出自己的节奏。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2081,
+    "word": "peace",
+    "phonetic": "/piːs/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "心里没有战火、没有烦恼的那种绝对宁静和安全感。",
+      "imagery": "清晨独自坐在无人的海滩边，听着海浪声，微风拂面，世界仿佛静止了，内心无比安宁。"
+    },
+    "usages": [
+      {
+        "chunk": "in peace",
+        "sentence": "Leave me alone and let me read my book in peace.",
+        "translation": "别打扰我，让我安安静静地看会书。",
+        "role": "安宁状态"
+      },
+      {
+        "chunk": "world peace",
+        "sentence": "Everyone hopes for lasting world peace.",
+        "translation": "人人都期盼持久的世界和平。",
+        "role": "宏大概念"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "piece",
+        "tip": "同音词！一块蛋糕是 a piece of cake，世界和平是 world peace，千万别拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tranquility",
+        "scenario": "强调大自然或环境的幽静、毫无喧嚣。"
+      },
+      {
+        "word": "serenity",
+        "scenario": "指内心深处的风平浪静，不受外界干扰。"
+      }
+    ],
+    "memory_hook": "发音同 piece（碎片），但心里要完整、不要碎，才能享受真正的 peace（和平、平静）。",
+    "pos": "n."
+  },
+  {
+    "id": 2082,
+    "word": "peaceful",
+    "phonetic": "/ˈpiːsfl/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "岁月静好、岁月无波澜的那种超级治愈的氛围。",
+      "imagery": "世外桃源般的乡村小镇，炊烟袅袅，小狗在草地上打滚，空气中写满了安详和岁月静好。"
+    },
+    "usages": [
+      {
+        "chunk": "a peaceful village",
+        "sentence": "They moved from the noisy city to a peaceful country village.",
+        "translation": "他们从喧嚣的城市搬到了一个平静的乡村。",
+        "role": "环境描述"
+      },
+      {
+        "chunk": "peaceful resolution",
+        "sentence": "Both countries are seeking a peaceful resolution to the conflict.",
+        "translation": "两国都在寻求通过和平手段解决冲突。",
+        "role": "官方正式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "powerful",
+        "tip": "powerful 是强有力的，peaceful 是温和、和平的，注意区分后缀前的词根。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "calm",
+        "scenario": "形容人和天气等没有大风大浪、很镇定的状态。"
+      },
+      {
+        "word": "serene",
+        "scenario": "更高级的宁静，常用来形容大自然或面部表情。"
+      }
+    ],
+    "memory_hook": "peace（和平）加上后缀 -ful，满满的都是和平安宁感。",
+    "pos": "adj."
+  },
+  {
+    "id": 2083,
+    "word": "harmony",
+    "phonetic": "/ˈhɑːrməni/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "大家各司其职却又完美契合，像交响乐般没有杂音的融洽。",
+      "imagery": "合唱团里高音、低音完美交织在一起，或者一个多元文化社区里不同背景的人友好相处、其乐融融。"
+    },
+    "usages": [
+      {
+        "chunk": "in harmony",
+        "sentence": "Different departments must work in harmony to succeed.",
+        "translation": "不同部门必须齐心协力、默契配合才能成功。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "live in harmony",
+        "sentence": "Humans need to learn to live in harmony with nature.",
+        "translation": "人类需要学会与自然和谐相处。",
+        "role": "生活理念"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "humanity",
+        "tip": "humanity 指人类或人性，harmony 是和谐，不要看错字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "accord",
+        "scenario": "强调意见一致、达成一致协议的和谐状态。"
+      },
+      {
+        "word": "unity",
+        "scenario": "指团结一致、拧成一股绳的凝聚力。"
+      }
+    ],
+    "memory_hook": "哈喽（ha）来买米（mony），大家高高兴兴、和和美美（harmony）地做生意。",
+    "pos": "n."
+  },
+  {
+    "id": 2084,
+    "word": "harmonious",
+    "phonetic": "/hɑːrˈmoʊniəs/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "处处透着客气、融洽、没有任何内部摩擦的美好关系。",
+      "imagery": "全家人围坐在大圆桌旁吃年夜饭，欢声笑语不断，长辈慈祥晚辈孝顺，气氛无比和谐温馨。"
+    },
+    "usages": [
+      {
+        "chunk": "a harmonious relationship",
+        "sentence": "Good communication is the key to a harmonious marriage.",
+        "translation": "良好的沟通是维持和谐婚姻的关键。",
+        "role": "人际关系"
+      },
+      {
+        "chunk": "harmonious society",
+        "sentence": "Building a harmonious society benefits everyone.",
+        "translation": "建设和谐社会对每个人都有利。",
+        "role": "社会层面"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "harmful",
+        "tip": "harmful 是有害的，harmonious 是和谐美满的，千万别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "congenial",
+        "scenario": "形容气味相投、志趣相投的人际氛围。"
+      },
+      {
+        "word": "balanced",
+        "scenario": "指各方势力或元素保持平衡、不偏不倚。"
+      }
+    ],
+    "memory_hook": "harmony（和谐）去掉 y 加上形容词后缀 -ous，摇身一变就成了“和谐的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2085,
+    "word": "silence",
+    "phonetic": "/ˈsaɪləns/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "四周突然静得连根针掉地上都能听见的那种绝对安静。",
+      "imagery": "图书馆里所有人都在埋头看书，连翻书的声音都轻得像羽毛落地，空气仿佛都凝固了，这就是最纯粹的寂静。"
+    },
+    "usages": [
+      {
+        "chunk": "maintain silence",
+        "sentence": "Please maintain silence while the exam is in progress.",
+        "translation": "考试进行期间请保持安静。",
+        "role": "考试/考场规范"
+      },
+      {
+        "chunk": "break the silence",
+        "sentence": "He tried to break the silence with a nervous joke.",
+        "translation": "他试图用一个紧张的笑话来打破沉默。",
+        "role": "社交破冰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "science",
+        "tip": "字母顺序差异：silence 带 l（像安静的竖线），science 带 c。"
+      },
+      {
+        "word": "silent",
+        "tip": "词尾不同：silence 是名词（静止），silent 是形容词（静默的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "silence",
+        "scenario": "强调客观上的完全无声或不说话的状态。"
+      },
+      {
+        "word": "quiet",
+        "scenario": "指环境不太吵闹，或者轻声细语的状态，程度比 silence 柔和。"
+      },
+      {
+        "word": "peace",
+        "scenario": "侧重内心或环境的平静、安宁，带有一种治愈感。"
+      }
+    ],
+    "memory_hook": "si（死）+ l（筷子）+ ence（名词后缀）：像两根筷子死死夹住声音，四周一片死寂，这就是寂静。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2086,
+    "word": "silent",
+    "phonetic": "/ˈsaɪlənt/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "嘴巴闭得紧紧的，一声不吭，像个隐形人。",
+      "imagery": "暗夜里的一只猫，踩在厚地毯上走路没有半点声响，眼神亮晶晶地看着你，却什么也不说。"
+    },
+    "usages": [
+      {
+        "chunk": "silent partner",
+        "sentence": "He prefers to remain a silent partner in the new company.",
+        "translation": "他更愿意在新公司里做一个只出钱不露面的隐名合伙人。",
+        "role": "商业合作"
+      },
+      {
+        "chunk": "silent night",
+        "sentence": "Silent night, holy night, all is calm, all is bright.",
+        "translation": "平安夜，圣善夜，万暗中，光芒射。",
+        "role": "经典歌词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "silence",
+        "tip": "词性不同：silent 是形容词（沉默的），silence 是名词（沉默）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "silent",
+        "scenario": "指当下没有开口说话或没有发出声音的动作。"
+      },
+      {
+        "word": "speechless",
+        "scenario": "指因为太震惊、太感动而一句话也说不出来的暂时失语。"
+      }
+    ],
+    "memory_hook": "si + lent（借）：借了别人的东西心虚，一路上装哑巴，一句话也不敢说，保持沉默。",
+    "pos": "adj."
+  },
+  {
+    "id": 2087,
+    "word": "stupid",
+    "phonetic": "/ˈstjuːpɪd/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "脑袋转不过弯来，干出让人哭笑不得的糊涂事。",
+      "imagery": "大夏天把冰箱门敞开想给整个客厅降温，结果电费暴涨还热得要命，这种让人直拍大腿的笨拙就是 stupid。"
+    },
+    "usages": [
+      {
+        "chunk": "make a stupid mistake",
+        "sentence": "I lost my keys because of a stupid mistake.",
+        "translation": "我因为犯了一个低级错误把钥匙弄丢了。",
+        "role": "自我懊恼"
+      },
+      {
+        "chunk": "stuck in a stupid job",
+        "sentence": "She wants to quit and move on from this stupid job.",
+        "translation": "她想辞职，不再干这份毫无意义的破工作了。",
+        "role": "职场吐槽"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "studio",
+        "tip": "长相相似：studio 是演播室/工作室，别把艺术工作地看成“笨蛋”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stupid",
+        "scenario": "口语中最常用的“笨、糊涂”，范围广但略带贬义。"
+      },
+      {
+        "word": "foolish",
+        "scenario": "偏向于指由于缺乏判断力而做出的荒唐、幼稚行为。"
+      },
+      {
+        "word": "silly",
+        "scenario": "指无伤大雅的傻气、幼稚，常带有一种宠溺或轻松的语气。"
+      }
+    ],
+    "memory_hook": "stu（死读）+ pid（屁得）：死读书却屁用没有，脑筋死板得像个笨蛋。",
+    "pos": "adj."
+  },
+  {
+    "id": 2088,
+    "word": "fool",
+    "phonetic": "/fuːl/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "被别人当猴耍还不自知的傻瓜，或者去糊弄别人。",
+      "imagery": "愚人节那天，你一本正经地告诉同事办公室天花板漏牛奶了，他信以为真抬头的样子，像个可爱的小傻瓜。"
+    },
+    "usages": [
+      {
+        "chunk": "play the fool",
+        "sentence": "Stop playing the fool and get down to work.",
+        "translation": "别装疯卖傻了，赶紧开始干正事吧。",
+        "role": "劝诫他人"
+      },
+      {
+        "chunk": "fool around",
+        "sentence": "Teenagers love to fool around on weekends.",
+        "translation": "青少年周末喜欢瞎混、无所事事。",
+        "role": "日常闲聊"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pool",
+        "tip": "首字母不同：p 是游泳池，f 是傻瓜，千万别跳进“傻瓜池”。"
+      },
+      {
+        "word": "food",
+        "tip": "词尾差异：food 是食物，fool 是傻瓜，吃货可别当饭桶。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fool",
+        "scenario": "名词指傻子，动词指愚弄、欺骗某人。"
+      },
+      {
+        "word": "idiot",
+        "scenario": "骂人时用的“白痴、智障”，攻击性比 fool 强得多。"
+      }
+    ],
+    "memory_hook": "f（饭）+ ool（哦噢）：吃饭时把饭全扣在自己脑门上，旁边人一看：这真是个大傻瓜！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2089,
+    "word": "foolish",
+    "phonetic": "/ˈfuːlɪʃ/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "透着一股子幼稚和不成熟，办的事让人直摇头的。",
+      "imagery": "成年人把全部积蓄拿去买毫无根据的空气币，结果血本无归，这种不带脑子的盲目冲动就是 foolish。"
+    },
+    "usages": [
+      {
+        "chunk": "foolish pride",
+        "sentence": "His foolish pride prevented him from asking for help.",
+        "translation": "他那可笑的自尊心让他拉不下脸来向人求助。",
+        "role": "性格剖析"
+      },
+      {
+        "chunk": "make a foolish decision",
+        "sentence": "It would be foolish to turn down such a great offer.",
+        "translation": "拒绝这么棒的Offer将是一个不明智的决定。",
+        "role": "理性建议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stylish",
+        "tip": "后缀相同：stylish 是时尚的（style+ish），foolish 是犯傻的（fool+ish）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "foolish",
+        "scenario": "形容行为或想法欠缺考虑、有些荒谬愚蠢。"
+      },
+      {
+        "word": "unwise",
+        "scenario": "偏正式，指缺乏远见、不够明智的决策。"
+      }
+    ],
+    "memory_hook": "fool（傻瓜）+ ish（……的）：像傻瓜一样做出来的行为，自然就是愚蠢的、不明智的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2090,
+    "word": "pride",
+    "phonetic": "/praɪd/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "脊梁骨挺得笔直，心里满满的骄傲与自豪感。",
+      "imagery": "看着自家孩子捧回全校第一名的奖杯，你站在台下笑得合不拢嘴，那一刻胸口涌动的情绪就是满满的骄傲。"
+    },
+    "usages": [
+      {
+        "chunk": "take pride in",
+        "sentence": "She takes great pride in her cooking skills.",
+        "translation": "她对自己的厨艺感到非常自豪。",
+        "role": "表达自豪"
+      },
+      {
+        "chunk": "wounded pride",
+        "sentence": "His rejection was a heavy blow to her wounded pride.",
+        "translation": "他的拒绝给受伤的自尊心沉重的一击。",
+        "role": "情感心理"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "private",
+        "tip": "词尾不同：private 是私密的，pride 是名词骄傲。"
+      },
+      {
+        "word": "price",
+        "tip": "字母差异：d 像鼓起来的肚子（因为骄傲），c 是张开的嘴（说价格）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pride",
+        "scenario": "既可指正面的自豪感，也可指贬义的过度自负、傲慢。"
+      },
+      {
+        "word": "arrogance",
+        "scenario": "纯贬义的傲慢无礼、目中无人，看不起别人。"
+      }
+    ],
+    "memory_hook": "p（屁）+ ride（骑）：骑着自行车在路上翘着尾巴放屁，神气活现的，这就是过度骄傲自大。",
+    "pos": "n."
+  },
+  {
+    "id": 2091,
+    "word": "proud",
+    "phonetic": "/praʊd/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "昂首挺胸觉得自己超棒，或者因为某事倍儿有面子。",
+      "imagery": "毕业典礼上，你穿着学士服把学位帽高高抛向天空，脸上带着自信的微笑，心里想着：“老子终于毕业啦！”"
+    },
+    "usages": [
+      {
+        "chunk": "be proud of",
+        "sentence": "I am so proud of you for overcoming this challenge.",
+        "translation": "我为你克服了这个挑战感到无比骄傲。",
+        "role": "夸奖鼓励"
+      },
+      {
+        "chunk": "proud moment",
+        "sentence": "Winning the gold medal was the proudest moment of his life.",
+        "translation": "赢得金牌是他一生中最引以为傲的时刻。",
+        "role": "高光时刻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cloud",
+        "tip": "韵脚相同：cloud 是云（cl-），proud 是骄傲（pr-）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "proud",
+        "scenario": "最常用的“自豪的、骄傲的”，多用于正面的自我成就。"
+      },
+      {
+        "word": "pleased",
+        "scenario": "满意的、高兴的，情绪比 proud 要温和含蓄得多。"
+      }
+    ],
+    "memory_hook": "p（屁）+ roud（读音：劳动的）：劳动模范胸前戴着大红花，神气十足，感到非常自豪骄傲。",
+    "pos": "adj."
+  },
+  {
+    "id": 2092,
+    "word": "shy",
+    "phonetic": "/ʃaɪ/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "脸皮薄、见生人就想往后缩的羞涩感。",
+      "imagery": "小女孩第一次去亲戚家串门，害羞得把脸紧紧埋在妈妈身后，只露出一只大眼睛偷偷打量客人的可爱模样。"
+    },
+    "usages": [
+      {
+        "chunk": "shy away from",
+        "sentence": "Don't shy away from hard work if you want to succeed.",
+        "translation": "如果你想成功，就不要回避、退缩繁重的工作。",
+        "role": "积极进取"
+      },
+      {
+        "chunk": "too shy to speak",
+        "sentence": "He was too shy to ask the girl for her phone number.",
+        "translation": "他太害羞了，不敢跟那个女孩要电话号码。",
+        "role": "社交场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sky",
+        "tip": "首字母不同：s-h-y 是害羞，s-k-y 是天空，别把害羞看成了晴空。"
+      },
+      {
+        "word": "sly",
+        "tip": "字母差异：shy 中间有 h（像害羞捂脸），sly 是狡猾的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shy",
+        "scenario": "天生性格内向、面对陌生人或公众容易害羞。"
+      },
+      {
+        "word": "timid",
+        "scenario": "胆小怕事的、畏缩不前的，带有贬义或指缺乏勇气。"
+      }
+    ],
+    "memory_hook": "sh（嘘）+ y（丫头）：看见生人来家里，大人赶紧嘘了一声：“这丫头害羞，别吓着她。”",
+    "pos": "adj."
+  },
+  {
+    "id": 2093,
+    "word": "angry",
+    "phonetic": "/ˈæŋɡri/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "胸口憋着一团火，恨不得当场掀桌子的愤怒感。",
+      "imagery": "辛辛苦苦写了一周的论文被电脑蓝屏瞬间清空，连备份都没存，那一刻气得直想把键盘狠狠砸向墙壁。"
+    },
+    "usages": [
+      {
+        "chunk": "get angry with",
+        "sentence": "There is no need to get angry with me for a small mistake.",
+        "translation": "没必要为一个小失误就对我发火生气。",
+        "role": "化解冲突"
+      },
+      {
+        "chunk": "angry mob",
+        "sentence": "The store owner had to hide from the angry mob of customers.",
+        "translation": "店老板不得不躲避愤怒的顾客群体。",
+        "role": "群体冲突"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hungry",
+        "tip": "首字母不同：h 是饿得慌（hungry），a 是气得慌（angry）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "angry",
+        "scenario": "日常最常用的“生气的、愤怒的”，语气可大可小。"
+      },
+      {
+        "word": "furious",
+        "scenario": "狂怒的、暴怒的，气到血管快爆裂、火山要喷发的极度愤怒。"
+      }
+    ],
+    "memory_hook": "ang（谐音：俺哥）+ ry（肉疼）：俺哥买的股票大跌，钱全没了，气得他脸红脖子粗，大发雷霆。",
+    "pos": "adj."
+  },
+  {
+    "id": 2094,
+    "word": "anger",
+    "phonetic": "/ˈæŋɡər/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "心里那股压抑不住、直往脑门冲的滔滔怒火。",
+      "imagery": "听到不公的指责时，双手不由自主地紧紧握成拳头，指关节发白，胸口剧烈起伏的那种实体化怒气。"
+    },
+    "usages": [
+      {
+        "chunk": "burst with anger",
+        "sentence": "He could no longer contain his anger and shouted out.",
+        "translation": "他再也压制不住心中的怒火，大声喊了出来。",
+        "role": "情绪爆发"
+      },
+      {
+        "chunk": "manage anger",
+        "sentence": "Learning to manage anger is an important life skill.",
+        "translation": "学会控制愤怒是一项重要的人生技能。",
+        "role": "心理调节"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "danger",
+        "tip": "头尾对比：anger 是愤怒，前面加个 d 就成了 danger（危险）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anger",
+        "scenario": "名词形式，指“愤怒”这种情绪本身。"
+      },
+      {
+        "word": "rage",
+        "scenario": "狂怒、盛怒，通常伴随着失去理智的疯狂破坏行为。"
+      }
+    ],
+    "memory_hook": "ang（昂，抬起头）+ ger（各）：各个都把头昂得高高的互不相让，结果引发了激烈的愤怒冲突。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2095,
+    "word": "energy",
+    "phonetic": "/ˈenərdʒi/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "身体和心里凭空冒出来的干劲和电量",
+      "imagery": "像手机刚拔下充电器，满格电量在血管里滋滋作响，随时准备蹦起来冲向全场。"
+    },
+    "usages": [
+      {
+        "chunk": "save energy",
+        "sentence": "I need to save my energy for the final interview.",
+        "translation": "我得把精力留到最后的面试。万一电用光就歇菜了。",
+        "role": "日常口语"
+      },
+      {
+        "chunk": "high energy",
+        "sentence": "The concert started with a high energy performance.",
+        "translation": "演唱会开场就是极具爆发力的表演。",
+        "role": "活动描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "synergy",
+        "tip": "多了个前缀 sy-（一起）。energy 是个人蓄电池，synergy 是团队合力。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "energy",
+        "scenario": "最日常的“活力、电量”，广泛用于人和事物。"
+      },
+      {
+        "word": "vigor",
+        "scenario": "更书面、更高级，指那种肌肉紧绷、生命力旺盛的强壮活力。"
+      }
+    ],
+    "memory_hook": "e（出来）+ nergy（工作），把体内的洪荒之力全部逼出来开工！",
+    "pos": "n."
+  },
+  {
+    "id": 2096,
+    "word": "energetic",
+    "phonetic": "/ˌenərˈdʒetɪk/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "浑身是劲、一刻也闲不住的活泼状态",
+      "imagery": "就像家里养的那只金毛犬，刚跑完步回家，看到球又开始疯狂摇尾巴转圈圈。"
+    },
+    "usages": [
+      {
+        "chunk": "energetic puppy",
+        "sentence": "My little brother is as energetic as a puppy.",
+        "translation": "我弟弟像小狗一样精力无限、到处撒欢。",
+        "role": "人物形容"
+      },
+      {
+        "chunk": "feel energetic",
+        "sentence": "A good night's sleep makes me feel energetic.",
+        "translation": "美美睡一觉让我觉得浑身是劲。",
+        "role": "状态表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "emergency",
+        "tip": "字形看着有点像，但 emergency 是“紧急情况”，别把突发事故当成活力。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "energetic",
+        "scenario": "普通的活泼、精神好，形容人或气氛皆可。"
+      },
+      {
+        "word": "dynamic",
+        "scenario": "更偏向雷厉风行、充满进取心和推进力的“动感”。"
+      }
+    ],
+    "memory_hook": "energy 的形容词版。词尾加 -tic，代表这人“带电且频闪”，一秒都坐不住。",
+    "pos": "adj."
+  },
+  {
+    "id": 2097,
+    "word": "vigorous",
+    "phonetic": "/ˈvɪɡərəs/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "强壮有力、虎虎生风的硬核生命力",
+      "imagery": "老中医常说的“气血充盈”。肌肉线条紧实的大汉在清晨的树林里打太极，一拳挥出带风。"
+    },
+    "usages": [
+      {
+        "chunk": "vigorous exercise",
+        "sentence": "Doctors recommend vigorous exercise twice a week.",
+        "translation": "医生建议每周进行两次高强度锻炼。",
+        "role": "健康建议"
+      },
+      {
+        "chunk": "vigorous growth",
+        "sentence": "The plants showed vigorous growth after the rain.",
+        "translation": "雨后植物展现出蓬勃生长的态势。",
+        "role": "自然描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rigorous",
+        "tip": "首字母 r 和 v 的区别。rigorous 是“严厉、严苛的”，vigorous 是“生机勃勃的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vigorous",
+        "scenario": "强调体格强健或力度凶猛、生机勃勃。"
+      },
+      {
+        "word": "energetic",
+        "scenario": "更侧重好动、有精神，不一定非得像运动员那样强壮。"
+      }
+    ],
+    "memory_hook": "vigor（活力）+ ous（多得像要溢出来），形容人像刚吃过大力丸一样生猛。",
+    "pos": "adj."
+  },
+  {
+    "id": 2098,
+    "word": "vigor",
+    "phonetic": "/ˈvɪɡər/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "体内奔涌的壮年体力和勃勃生机",
+      "imagery": "古希腊雕塑里肌肉饱满的青年，迎着海浪奔跑，每一块肌肉都在向世界宣示年轻的傲慢。"
+    },
+    "usages": [
+      {
+        "chunk": "full of vigor",
+        "sentence": "Despite his age, he is still full of vigor.",
+        "translation": "尽管上了年纪，他依然精神矍铄、生龙活虎。",
+        "role": "状态描写"
+      },
+      {
+        "chunk": "renewed vigor",
+        "sentence": "The team returned to work with renewed vigor.",
+        "translation": "团队带着焕发的新生力量重返工作岗位。",
+        "role": "职场进阶"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vinegar",
+        "tip": "只差几个字母。vinegar 是酸溜溜的“醋”，vigor 是热血沸腾的“活力”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vigor",
+        "scenario": "指旺盛的生命力、体力或干劲。"
+      },
+      {
+        "word": "energy",
+        "scenario": "最通用的电量和活力，范围更广更日常。"
+      }
+    ],
+    "memory_hook": "读音像“威哥”，吃完威哥之后浑身充满原始的雄性 vigor（活力）！",
+    "pos": "n."
+  },
+  {
+    "id": 2099,
+    "word": "dynamic",
+    "phonetic": "/daɪˈnæmɪk/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "不断变化、推陈出新的动感和魄力",
+      "imagery": "超级英雄电影里变形金刚在空中瞬间解体又重组，咔哒咔哒自带音效，永远在变、永远在冲。"
+    },
+    "usages": [
+      {
+        "chunk": "dynamic team",
+        "sentence": "We are looking for a dynamic person to lead the project.",
+        "translation": "我们需要一个有魄力、敢变通的人来领导这个项目。",
+        "role": "招聘要求"
+      },
+      {
+        "chunk": "dynamic market",
+        "sentence": "Business strategy must adapt to a dynamic market.",
+        "translation": "商业战略必须适应瞬息万变的市场。",
+        "role": "商业商务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mite",
+        "tip": "不小心看错的话，dynamic 里的 namic 和 dynamite（炸药）同源，都是“轰轰烈烈炸开”的动感。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dynamic",
+        "scenario": "强调富有进取心、能适应变化或不断发展的动感。"
+      },
+      {
+        "word": "energetic",
+        "scenario": "强调单纯的精力旺盛、蹦蹦跳跳。"
+      }
+    ],
+    "memory_hook": "dynamo（发电机）的亲戚。脑子里装了个永动机，想法和动作永远在风驰电掣。",
+    "pos": "adj."
+  },
+  {
+    "id": 2100,
+    "word": "fuel",
+    "phonetic": "/ˈfjuːəl/",
+    "unit": 42,
+    "core_vibe": {
+      "summary": "让机器转动、让火烧得更旺的能量补给",
+      "imagery": "深夜加班时嘴里嚼着的炸鸡和冰可乐，就是支撑你继续肝报废的精神燃料。"
+    },
+    "usages": [
+      {
+        "chunk": "fuel consumption",
+        "sentence": "Electric cars help reduce fuel consumption.",
+        "translation": "电动汽车有助于降低燃料消耗。",
+        "role": "环保日常"
+      },
+      {
+        "chunk": "add fuel to the fire",
+        "sentence": "Your angry words will only add fuel to the fire.",
+        "translation": "你气冲冲的话只会火上浇油。",
+        "role": "经典俗语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fool",
+        "tip": "u 和 o 的区别。fuel 是加满油的“燃料”，fool 是被爱情冲昏头脑的“傻瓜”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fuel",
+        "scenario": "指具体的燃料，或比喻为某事提供持续动力的“弹药”。"
+      },
+      {
+        "word": "energy",
+        "scenario": "能量本身，而 fuel 是产生能量的“原材料”。"
+      }
+    ],
+    "memory_hook": "fu（谐音“福”）+ el（厄运），给汽车加油才能福运连连，不加就要遇到厄运抛锚。",
+    "pos": "n. / v."
   }
 ]

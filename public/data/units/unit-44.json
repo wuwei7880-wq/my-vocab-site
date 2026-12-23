@@ -1,0 +1,170 @@
+[
+  {
+    "id": 2151,
+    "word": "regular",
+    "phonetic": "/ˈreɡjʊlər/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "规律的、老面孔的、没啥惊艳但一直都在的",
+      "imagery": "想象社区里每天早上六点半准时开门的早餐店老板，或者你雷打不动每周三去打羽毛球的习惯。regular 就是那种按部就班、不紧不慢的常态。"
+    },
+    "usages": [
+      {
+        "chunk": "regular customer",
+        "sentence": "He is a regular customer at this neighborhood coffee shop.",
+        "translation": "他是这家社区咖啡馆的老主顾了。",
+        "role": "老顾客、常客"
+      },
+      {
+        "chunk": "on a regular basis",
+        "sentence": "You should back up your computer files on a regular basis.",
+        "translation": "你应该定期备份你的电脑文件。",
+        "role": "定期、有规律地"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rectangular",
+        "tip": "rectangular 是矩形的，长得比 regular 魁梧得多，切勿看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "habitual",
+        "scenario": "强调个人的习惯性动作或行为。"
+      },
+      {
+        "word": "normal",
+        "scenario": "指符合常态的、普遍正常的情况。"
+      }
+    ],
+    "memory_hook": "来自 rule（规则），按规则办事的人或事，自然就是规律的、常规的（regular）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2152,
+    "word": "regularly",
+    "phonetic": "/ˈreɡjʊlərli/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "按时按点、隔三差五雷打不动地去干",
+      "imagery": "想象闹钟每天清晨七点准时响起，没有任何商量余地。regularly 就是指动作周期性地、雷打不动地重复出现。"
+    },
+    "usages": [
+      {
+        "chunk": "exercise regularly",
+        "sentence": "Doctors advise us to eat well and exercise regularly.",
+        "translation": "医生建议我们要吃得健康并经常锻炼。",
+        "role": "规律锻炼"
+      },
+      {
+        "chunk": "update regularly",
+        "sentence": "Make sure you update your software regularly for better security.",
+        "translation": "确保定期更新软件以获得更好的安全性。",
+        "role": "定期更新"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "really",
+        "tip": "really 是副词“真的”，regularly 是“定期地”，字数和结构差很远。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "routinely",
+        "scenario": "像走程序一样例行公事般地经常做。"
+      },
+      {
+        "word": "periodically",
+        "scenario": "强调有时间间隔、周期性地发生。"
+      }
+    ],
+    "memory_hook": "regular 后面加 -ly 变成副词，画面感就是：按时打卡，从不缺席。",
+    "pos": "adv."
+  },
+  {
+    "id": 2153,
+    "word": "irregular",
+    "phonetic": "/ɪˈreɡjʊlər/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "东一块西一块、没规律、参差不齐的",
+      "imagery": "想象咬了一半形状怪异的苹果，或者心情好时工作到深夜、心情不好直接翘班的混乱作息。irregular 就是把规整全部打破的随性与杂乱。"
+    },
+    "usages": [
+      {
+        "chunk": "irregular verbs",
+        "sentence": "Learning irregular verbs is often the hardest part of English grammar.",
+        "translation": "背不规则动词通常是英语语法中最难的部分。",
+        "role": "不规则语法"
+      },
+      {
+        "chunk": "irregular schedule",
+        "sentence": "Freelancers often have to deal with an irregular work schedule.",
+        "translation": "自由职业者经常得应对不规律的工作时间。",
+        "role": "不规律的日程"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "illegal",
+        "tip": "illegal 是非法的（触犯法律），irregular 是不规则的（没规律），千万别混为一谈。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "random",
+        "scenario": "强调完全随机、毫无规律可言。"
+      },
+      {
+        "word": "patchy",
+        "scenario": "形容这里好那里坏、东一块西一块的不均匀状态。"
+      }
+    ],
+    "memory_hook": "前缀 ir- 表示否定，regular 是规律，合起来就是不规则的（irregular）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2154,
+    "word": "relevant",
+    "phonetic": "/ˈreləvənt/",
+    "unit": 44,
+    "core_vibe": {
+      "summary": "跟当前讨论的话题高度贴合、直击要害的",
+      "imagery": "想象开会时大家都在讨论销量下降，突然有人抛出一个直接能扭转局面的关键数据。这就是 relevant，句句在点上，毫无废话。"
+    },
+    "usages": [
+      {
+        "chunk": "relevant experience",
+        "sentence": "Please submit your resume along with any relevant work experience.",
+        "translation": "请提交你的简历以及所有相关的工作经历。",
+        "role": "相关工作经验"
+      },
+      {
+        "chunk": "keep relevant",
+        "sentence": "Traditional media must innovate constantly to stay relevant today.",
+        "translation": "传统媒体必须不断创新，才能在当下保持相关性（不被淘汰）。",
+        "role": "紧跟时代不掉队"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "relavant",
+        "tip": "常见拼写错误，中间是 vant 而不是 vant 前面夹 a，注意检查 spelling。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "applicable",
+        "scenario": "强调理论或规则适用于当前实际情况。"
+      },
+      {
+        "word": "pertinent",
+        "scenario": "书面语色彩更浓，指切中要害、紧密相关。"
+      }
+    ],
+    "memory_hook": "re（反复）+ lev（举起）+ ant，能被反复提起来说的事，肯定是因为跟当下极其相关（relevant）。",
+    "pos": "adj."
+  }
+]

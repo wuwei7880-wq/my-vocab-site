@@ -14378,6 +14378,706 @@
     "unit": 42
   },
   {
+    "id": 2055,
+    "word": "advocate",
+    "phonetic": "/ˈædvəkeɪt/",
+    "summary": "站在台前大声为某个观点摇旗呐喊，像个带头大哥。",
+    "unit": 42
+  },
+  {
+    "id": 2056,
+    "word": "sincere",
+    "phonetic": "/sɪnˈsɪə(r)/",
+    "summary": "摸着良心说话的真诚，没有一点虚伪和套路。",
+    "unit": 42
+  },
+  {
+    "id": 2057,
+    "word": "sincerely",
+    "phonetic": "/sɪnˈsɪəli/",
+    "summary": "发自内心地、诚心诚意地，信件结尾的绝配。",
+    "unit": 42
+  },
+  {
+    "id": 2058,
+    "word": "frank",
+    "phonetic": "/fræŋk/",
+    "summary": "有一说一的直率，不藏着掖着，甚至有点大实话扎心。",
+    "unit": 42
+  },
+  {
+    "id": 2059,
+    "word": "honest",
+    "phonetic": "/ˈɒnɪst/",
+    "summary": "不偷不抢不撒谎的老实人，走哪儿都靠谱。",
+    "unit": 42
+  },
+  {
+    "id": 2060,
+    "word": "confident",
+    "phonetic": "/ˈkɒnfɪdənt/",
+    "summary": "走路带风、眼神发光的自信，稳操胜券的感觉。",
+    "unit": 42
+  },
+  {
+    "id": 2061,
+    "word": "confidential",
+    "phonetic": "/ˌkɒnfɪˈdenʃl/",
+    "summary": "只能天知地知你知我知的绝密文件，绝对不能外传。",
+    "unit": 42
+  },
+  {
+    "id": 2062,
+    "word": "confidence",
+    "phonetic": "/ˈkɒnfɪdəns/",
+    "summary": "内心深处那股‘我能行’的底气和自信心。",
+    "unit": 42
+  },
+  {
+    "id": 2063,
+    "word": "graceful",
+    "phonetic": "/ˈɡreɪsfl/",
+    "summary": "举手投足间如天鹅般优雅动人，没有一丝毛躁。",
+    "unit": 42
+  },
+  {
+    "id": 2064,
+    "word": "tough",
+    "phonetic": "/tʌf/",
+    "summary": "打不倒的硬汉，或者咬不动的老牛肉，总之就是‘硬核’。",
+    "unit": 42
+  },
+  {
+    "id": 2065,
+    "word": "rough",
+    "phonetic": "/rʌf/",
+    "summary": "表面粗糙不平或情况大概齐、不精细。",
+    "unit": 42
+  },
+  {
+    "id": 2066,
+    "word": "harsh",
+    "phonetic": "/hɑːrʃ/",
+    "summary": "环境、声音或言语极其严厉、刺骨、不留情面。",
+    "unit": 42
+  },
+  {
+    "id": 2067,
+    "word": "hardship",
+    "phonetic": "/ˈhɑːrdʃɪp/",
+    "summary": "生活或命运中遭遇的实实在在的艰难困苦、穷困。",
+    "unit": 42
+  },
+  {
+    "id": 2068,
+    "word": "rude",
+    "phonetic": "/ruːd/",
+    "summary": "没礼貌、粗鲁、说话做事让人下不来台。",
+    "unit": 42
+  },
+  {
+    "id": 2069,
+    "word": "crude",
+    "phonetic": "/kruːd/",
+    "summary": "天然未提炼的，或者手段极其粗糙、不文雅的。",
+    "unit": 42
+  },
+  {
+    "id": 2070,
+    "word": "raw",
+    "phonetic": "/rɔː/",
+    "summary": "纯天然、没煮过、没加工过，或者伤口血淋淋的生鲜状态。",
+    "unit": 42
+  },
+  {
+    "id": 2071,
+    "word": "roar",
+    "phonetic": "/rɔːr/",
+    "summary": "猛兽震耳欲聋的吼叫，或者引擎、人群爆发出的轰鸣声。",
+    "unit": 42
+  },
+  {
+    "id": 2072,
+    "word": "selfish",
+    "phonetic": "/ˈselfɪʃ/",
+    "summary": "心里只有自己，半点亏也不肯吃、从不顾及别人。",
+    "unit": 42
+  },
+  {
+    "id": 2073,
+    "word": "anxious",
+    "phonetic": "/ˈæŋkʃəs/",
+    "summary": "心里七上八下、坐立难安的焦虑与忧虑。",
+    "unit": 42
+  },
+  {
+    "id": 2074,
+    "word": "anxiety",
+    "phonetic": "/æŋˈzaɪəti/",
+    "summary": "那股挥之不去的焦虑感、成瘾般的忧虑与恐慌情绪。",
+    "unit": 42
+  },
+  {
+    "id": 2075,
+    "word": "nervous",
+    "phonetic": "/ˈnɜːvəs/",
+    "summary": "身体里有小电流在乱窜，因为面对未知而极度紧绷不安。",
+    "unit": 42
+  },
+  {
+    "id": 2076,
+    "word": "patient",
+    "phonetic": "/ˈpeɪʃnt/",
+    "summary": "能稳住性子慢慢等，或者在病痛中默默咬牙坚持的人。",
+    "unit": 42
+  },
+  {
+    "id": 2077,
+    "word": "impatient",
+    "phonetic": "/ɪmˈpeɪʃnt/",
+    "summary": "屁股底下像长了钉子，一秒钟也等不下去的急脾气。",
+    "unit": 42
+  },
+  {
+    "id": 2078,
+    "word": "patience",
+    "phonetic": "/ˈpeɪʃns/",
+    "summary": "把暴脾气压下去、能陪着时间慢慢耗的心理韧性。",
+    "unit": 42
+  },
+  {
+    "id": 2079,
+    "word": "impatience",
+    "phonetic": "/ɪmˈpeɪʃns/",
+    "summary": "那种再也无法忍受、快要火山爆发的急躁情绪。",
+    "unit": 42
+  },
+  {
+    "id": 2080,
+    "word": "pace",
+    "phonetic": "/peɪs/",
+    "summary": "你迈步走路的快慢节奏，或者做事的推进速度。",
+    "unit": 42
+  },
+  {
+    "id": 2081,
+    "word": "peace",
+    "phonetic": "/piːs/",
+    "summary": "心里没有战火、没有烦恼的那种绝对宁静和安全感。",
+    "unit": 42
+  },
+  {
+    "id": 2082,
+    "word": "peaceful",
+    "phonetic": "/ˈpiːsfl/",
+    "summary": "岁月静好、岁月无波澜的那种超级治愈的氛围。",
+    "unit": 42
+  },
+  {
+    "id": 2083,
+    "word": "harmony",
+    "phonetic": "/ˈhɑːrməni/",
+    "summary": "大家各司其职却又完美契合，像交响乐般没有杂音的融洽。",
+    "unit": 42
+  },
+  {
+    "id": 2084,
+    "word": "harmonious",
+    "phonetic": "/hɑːrˈmoʊniəs/",
+    "summary": "处处透着客气、融洽、没有任何内部摩擦的美好关系。",
+    "unit": 42
+  },
+  {
+    "id": 2085,
+    "word": "silence",
+    "phonetic": "/ˈsaɪləns/",
+    "summary": "四周突然静得连根针掉地上都能听见的那种绝对安静。",
+    "unit": 42
+  },
+  {
+    "id": 2086,
+    "word": "silent",
+    "phonetic": "/ˈsaɪlənt/",
+    "summary": "嘴巴闭得紧紧的，一声不吭，像个隐形人。",
+    "unit": 42
+  },
+  {
+    "id": 2087,
+    "word": "stupid",
+    "phonetic": "/ˈstjuːpɪd/",
+    "summary": "脑袋转不过弯来，干出让人哭笑不得的糊涂事。",
+    "unit": 42
+  },
+  {
+    "id": 2088,
+    "word": "fool",
+    "phonetic": "/fuːl/",
+    "summary": "被别人当猴耍还不自知的傻瓜，或者去糊弄别人。",
+    "unit": 42
+  },
+  {
+    "id": 2089,
+    "word": "foolish",
+    "phonetic": "/ˈfuːlɪʃ/",
+    "summary": "透着一股子幼稚和不成熟，办的事让人直摇头的。",
+    "unit": 42
+  },
+  {
+    "id": 2090,
+    "word": "pride",
+    "phonetic": "/praɪd/",
+    "summary": "脊梁骨挺得笔直，心里满满的骄傲与自豪感。",
+    "unit": 42
+  },
+  {
+    "id": 2091,
+    "word": "proud",
+    "phonetic": "/praʊd/",
+    "summary": "昂首挺胸觉得自己超棒，或者因为某事倍儿有面子。",
+    "unit": 42
+  },
+  {
+    "id": 2092,
+    "word": "shy",
+    "phonetic": "/ʃaɪ/",
+    "summary": "脸皮薄、见生人就想往后缩的羞涩感。",
+    "unit": 42
+  },
+  {
+    "id": 2093,
+    "word": "angry",
+    "phonetic": "/ˈæŋɡri/",
+    "summary": "胸口憋着一团火，恨不得当场掀桌子的愤怒感。",
+    "unit": 42
+  },
+  {
+    "id": 2094,
+    "word": "anger",
+    "phonetic": "/ˈæŋɡər/",
+    "summary": "心里那股压抑不住、直往脑门冲的滔滔怒火。",
+    "unit": 42
+  },
+  {
+    "id": 2095,
+    "word": "energy",
+    "phonetic": "/ˈenərdʒi/",
+    "summary": "身体和心里凭空冒出来的干劲和电量",
+    "unit": 42
+  },
+  {
+    "id": 2096,
+    "word": "energetic",
+    "phonetic": "/ˌenərˈdʒetɪk/",
+    "summary": "浑身是劲、一刻也闲不住的活泼状态",
+    "unit": 42
+  },
+  {
+    "id": 2097,
+    "word": "vigorous",
+    "phonetic": "/ˈvɪɡərəs/",
+    "summary": "强壮有力、虎虎生风的硬核生命力",
+    "unit": 42
+  },
+  {
+    "id": 2098,
+    "word": "vigor",
+    "phonetic": "/ˈvɪɡər/",
+    "summary": "体内奔涌的壮年体力和勃勃生机",
+    "unit": 42
+  },
+  {
+    "id": 2099,
+    "word": "dynamic",
+    "phonetic": "/daɪˈnæmɪk/",
+    "summary": "不断变化、推陈出新的动感和魄力",
+    "unit": 42
+  },
+  {
+    "id": 2100,
+    "word": "fuel",
+    "phonetic": "/ˈfjuːəl/",
+    "summary": "让机器转动、让火烧得更旺的能量补给",
+    "unit": 42
+  },
+  {
+    "id": 2101,
+    "word": "fun",
+    "phonetic": "/fʌn/",
+    "summary": "纯粹让人咧嘴笑、好玩带劲的快乐",
+    "unit": 43
+  },
+  {
+    "id": 2102,
+    "word": "funny",
+    "phonetic": "/ˈfʌni/",
+    "summary": "让人噗嗤笑出声或觉得奇奇怪怪的滑稽感",
+    "unit": 43
+  },
+  {
+    "id": 2103,
+    "word": "silly",
+    "phonetic": "/ˈsɪli/",
+    "summary": "傻里傻气、笨得有点可爱的幼稚状态",
+    "unit": 43
+  },
+  {
+    "id": 2104,
+    "word": "ridiculous",
+    "phonetic": "/rɪˈdɪkjələs/",
+    "summary": "荒谬到让人想翻白眼的离谱程度",
+    "unit": 43
+  },
+  {
+    "id": 2105,
+    "word": "joy",
+    "phonetic": "/dʒɔɪ/",
+    "summary": "从心底涌出的单纯快乐与狂喜，不用太宏大却直击灵魂",
+    "unit": 43
+  },
+  {
+    "id": 2106,
+    "word": "enjoy",
+    "phonetic": "/ɪnˈdʒɔɪ/",
+    "summary": "把生活过成享受，全方位品味并沉浸在当下",
+    "unit": 43
+  },
+  {
+    "id": 2107,
+    "word": "enjoyment",
+    "phonetic": "/ɪnˈdʒɔɪmənt/",
+    "summary": "那份让人感到极度舒适与惬意的实体享受状态",
+    "unit": 43
+  },
+  {
+    "id": 2108,
+    "word": "handsome",
+    "phonetic": "/ˈhænsəm/",
+    "summary": "不仅长得帅，更带着一种利落、大方和挺拔的精气神",
+    "unit": 43
+  },
+  {
+    "id": 2109,
+    "word": "pretty",
+    "phonetic": "/ˈprɪti/",
+    "summary": "清秀、标致的小好看，或者“相当、挺”这个万能口语程度词",
+    "unit": 43
+  },
+  {
+    "id": 2110,
+    "word": "rather",
+    "phonetic": "/ˈræðər/",
+    "summary": "心里有倾向的“宁可”、“稍微有点”，带点小挑剔与主见",
+    "unit": 43
+  },
+  {
+    "id": 2111,
+    "word": "cruel",
+    "phonetic": "/ˈkruːəl/",
+    "summary": "毫无人性、故意折磨人的残忍与冷酷",
+    "unit": 43
+  },
+  {
+    "id": 2112,
+    "word": "brutal",
+    "phonetic": "/ˈbruːtl/",
+    "summary": "不加掩饰的野蛮、血腥和扒掉伪装的极度残酷",
+    "unit": 43
+  },
+  {
+    "id": 2113,
+    "word": "rigorous",
+    "phonetic": "/ˈrɪɡərəs/",
+    "summary": "像精密仪器一样严丝合缝、一丝不苟的严苛科学态度",
+    "unit": 43
+  },
+  {
+    "id": 2114,
+    "word": "wise",
+    "phonetic": "/waɪz/",
+    "summary": "饱经风霜后看透本质的大智若愚与明智抉择",
+    "unit": 43
+  },
+  {
+    "id": 2115,
+    "word": "wisdom",
+    "phonetic": "/ˈwɪzdəm/",
+    "summary": "穿透岁月迷雾的通透与大智慧",
+    "unit": 43
+  },
+  {
+    "id": 2116,
+    "word": "wit",
+    "phonetic": "/wɪt/",
+    "summary": "舌尖上的机智与灵光一闪的幽默",
+    "unit": 43
+  },
+  {
+    "id": 2117,
+    "word": "press",
+    "phonetic": "/pres/",
+    "summary": "把力量集中在一个点上的用力下压",
+    "unit": 43
+  },
+  {
+    "id": 2118,
+    "word": "pressure",
+    "phonetic": "/ˈpreʃə(r)/",
+    "summary": "沉甸甸压在心头或肩上的无形重担",
+    "unit": 43
+  },
+  {
+    "id": 2119,
+    "word": "button",
+    "phonetic": "/ˈbʌtn/",
+    "summary": "一按就能触发反应的精致小圆钮",
+    "unit": 43
+  },
+  {
+    "id": 2120,
+    "word": "stress",
+    "phonetic": "/stres/",
+    "summary": "把神经拉到快要断裂的紧绷与焦虑",
+    "unit": 43
+  },
+  {
+    "id": 2121,
+    "word": "express",
+    "phonetic": "/ɪkˈspres/",
+    "summary": "把内心的波澜毫无保留地压挤表达出来",
+    "unit": 43
+  },
+  {
+    "id": 2122,
+    "word": "expression",
+    "phonetic": "/ɪkˈspreʃn/",
+    "summary": "脸上闪过的神情或话语里流露的心声",
+    "unit": 43
+  },
+  {
+    "id": 2123,
+    "word": "impress",
+    "phonetic": "/ɪmˈpres/",
+    "summary": "像盖印章一样深深烙印在脑海里",
+    "unit": 43
+  },
+  {
+    "id": 2124,
+    "word": "impression",
+    "phonetic": "/ɪmˈpreʃn/",
+    "summary": "初次见面后留在心底的那抹模糊或深刻的印记",
+    "unit": 43
+  },
+  {
+    "id": 2125,
+    "word": "impressive",
+    "phonetic": "/ɪmˈpresɪv/",
+    "summary": "让人忍不住“哇塞”赞叹的惊艳与深刻",
+    "unit": 43
+  },
+  {
+    "id": 2126,
+    "word": "depress",
+    "phonetic": "/dɪˈpres/",
+    "summary": "把情绪或东西往下狠狠一按，弄得死气沉沉",
+    "unit": 43
+  },
+  {
+    "id": 2127,
+    "word": "depression",
+    "phonetic": "/dɪˈpreʃn/",
+    "summary": "深不见底的情绪大坑，或者经济大萧条的泥潭",
+    "unit": 43
+  },
+  {
+    "id": 2128,
+    "word": "depressed",
+    "phonetic": "/dɪˈprest/",
+    "summary": "自己心里正郁闷着、提不起劲的状态",
+    "unit": 43
+  },
+  {
+    "id": 2129,
+    "word": "depressing",
+    "phonetic": "/dɪˈpresɪŋ/",
+    "summary": "让人看了直摇头的糟糕压抑感",
+    "unit": 43
+  },
+  {
+    "id": 2130,
+    "word": "blue",
+    "phonetic": "/bluː/",
+    "summary": "除了蓝色，还自带一种淡淡的忧伤和孤单",
+    "unit": 43
+  },
+  {
+    "id": 2131,
+    "word": "orange",
+    "phonetic": "/ˈɒrɪndʒ/",
+    "summary": "酸甜多汁的橙子，以及让人眼前一亮的活力橘红",
+    "unit": 43
+  },
+  {
+    "id": 2132,
+    "word": "pale",
+    "phonetic": "/peɪl/",
+    "summary": "血色全无、白里透着病态的苍白",
+    "unit": 43
+  },
+  {
+    "id": 2133,
+    "word": "introduce",
+    "phonetic": "/ˌɪntrəˈduːs/",
+    "summary": "把新面孔或新东西带进圈子里让大家认识",
+    "unit": 43
+  },
+  {
+    "id": 2134,
+    "word": "introduction",
+    "phonetic": "/ˌɪntrəˈdʌkʃn/",
+    "summary": "书本的开场白，或者社交场合的破冰介绍",
+    "unit": 43
+  },
+  {
+    "id": 2135,
+    "word": "initiate",
+    "phonetic": "/ɪˈnɪʃieɪt/",
+    "summary": "点燃第一把火，作为领头人迈出最开始的一步。",
+    "unit": 43
+  },
+  {
+    "id": 2136,
+    "word": "initiative",
+    "phonetic": "/ɪˈnɪʃətɪv/",
+    "summary": "脑子转得快、不用别人催，自己主动冲上去带头干。",
+    "unit": 43
+  },
+  {
+    "id": 2137,
+    "word": "initial",
+    "phonetic": "/ɪˈnɪʃəl/",
+    "summary": "一切故事的最开头，最初那个还没变样的样子。",
+    "unit": 43
+  },
+  {
+    "id": 2138,
+    "word": "initially",
+    "phonetic": "/ɪˈnɪʃəli/",
+    "summary": "事情刚开始时是这样的，但后来可能变了。",
+    "unit": 43
+  },
+  {
+    "id": 2139,
+    "word": "launch",
+    "phonetic": "/lɔːntʃ/",
+    "summary": "蓄力已久，轰轰烈烈地把东西推向广阔世界。",
+    "unit": 43
+  },
+  {
+    "id": 2140,
+    "word": "negotiate",
+    "phonetic": "/nɪˈɡəʊʃieɪt/",
+    "summary": "双方各怀心思坐上谈判桌，推来拉去磨价格。",
+    "unit": 43
+  },
+  {
+    "id": 2141,
+    "word": "succeed",
+    "phonetic": "/səkˈsiːd/",
+    "summary": "过关斩将终于笑到最后，把事情干成了。",
+    "unit": 43
+  },
+  {
+    "id": 2142,
+    "word": "success",
+    "phonetic": "/səkˈses/",
+    "summary": "鲜花、掌声和胜利的果实，人人都向往的高光时刻。",
+    "unit": 43
+  },
+  {
+    "id": 2143,
+    "word": "successful",
+    "phonetic": "/səkˈsesfl̩/",
+    "summary": "自带主角光环，干啥啥行，妥妥的人生赢家状态。",
+    "unit": 43
+  },
+  {
+    "id": 2144,
+    "word": "succession",
+    "phonetic": "/səkˈseʃn/",
+    "summary": "前赴后继，像排队领号一样一个接一个发生或上位。",
+    "unit": 43
+  },
+  {
+    "id": 2145,
+    "word": "successive",
+    "phonetic": "/səkˈsesɪv/",
+    "summary": "像糖葫芦一样一串接一串、紧挨着发生的",
+    "unit": 43
+  },
+  {
+    "id": 2146,
+    "word": "fail",
+    "phonetic": "/feɪl/",
+    "summary": "到关键时刻掉链子、没达到预期目标",
+    "unit": 43
+  },
+  {
+    "id": 2147,
+    "word": "failure",
+    "phonetic": "/ˈfeɪljər/",
+    "summary": "事情彻底黄了的那个结果或不争气的人",
+    "unit": 43
+  },
+  {
+    "id": 2148,
+    "word": "regulate",
+    "phonetic": "/ˈreɡjuleɪt/",
+    "summary": "像水龙头阀门一样掌控大小、定好规矩",
+    "unit": 43
+  },
+  {
+    "id": 2149,
+    "word": "regulation",
+    "phonetic": "/ˌreɡjuˈleɪʃn/",
+    "summary": "硬邦邦的条条框框、官方出台的规章制度",
+    "unit": 43
+  },
+  {
+    "id": 2150,
+    "word": "regulatory",
+    "phonetic": "/ˈreɡjəltɔːri/",
+    "summary": "手里拿着尚方宝剑负责监督检查的官方部门属性",
+    "unit": 43
+  },
+  {
+    "id": 2151,
+    "word": "regular",
+    "phonetic": "/ˈreɡjʊlər/",
+    "summary": "规律的、老面孔的、没啥惊艳但一直都在的",
+    "unit": 44
+  },
+  {
+    "id": 2152,
+    "word": "regularly",
+    "phonetic": "/ˈreɡjʊlərli/",
+    "summary": "按时按点、隔三差五雷打不动地去干",
+    "unit": 44
+  },
+  {
+    "id": 2153,
+    "word": "irregular",
+    "phonetic": "/ɪˈreɡjʊlər/",
+    "summary": "东一块西一块、没规律、参差不齐的",
+    "unit": 44
+  },
+  {
+    "id": 2154,
+    "word": "relevant",
+    "phonetic": "/ˈreləvənt/",
+    "summary": "跟当前讨论的话题高度贴合、直击要害的",
+    "unit": 44
+  },
+  {
     "id": 3669,
     "word": "panel",
     "phonetic": "/ˈpænl/",
