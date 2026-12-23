@@ -1082,5 +1082,425 @@
     ],
     "memory_hook": "model（模型）去e加ify（使……），变成动词modify，意思是“修改模型、微调优化”。",
     "pos": "v."
+  },
+  {
+    "id": 1875,
+    "word": "modification",
+    "phonetic": "/ˌmɒdɪfɪˈkeɪʃən/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "为了更好用而对原样进行的微调和修改",
+      "imagery": "就像买了一件衣服觉得袖子太长，拿去裁缝店改短一点，这种局部的调整就是modification。"
+    },
+    "usages": [
+      {
+        "chunk": "make some modifications",
+        "sentence": "We need to make a few modifications to the design.",
+        "translation": "我们需要对设计做一些修改。",
+        "role": "做修改"
+      },
+      {
+        "chunk": "subject to modification",
+        "sentence": "The schedule is subject to modification.",
+        "translation": "时间表可能会有所调整。",
+        "role": "可调整的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "medication",
+        "tip": "把o换成e就成了药物，容易看错，注意是通过修改(modification)来吃药(medication)。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "adjustment",
+        "scenario": "更强调为了适应新情况而做的微调。"
+      },
+      {
+        "word": "alteration",
+        "scenario": "通常指衣服或建筑结构比较明显的改变。"
+      }
+    ],
+    "memory_hook": "来自modify（修改），加上名词后缀-cation变成修改的结果。买衣服不合适就要modification。",
+    "pos": "n."
+  },
+  {
+    "id": 1876,
+    "word": "moderate",
+    "phonetic": "/ˈmɒdərət/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "不走极端，刚好卡在中间的适度和温和",
+      "imagery": "就像吃火锅要求微辣，既不是完全不辣也不是变态辣，这种不偏不倚、刚刚好的状态就是moderate。"
+    },
+    "usages": [
+      {
+        "chunk": "moderate exercise",
+        "sentence": "Moderate exercise is good for your health.",
+        "translation": "适度的运动对你的健康有好处。",
+        "role": "适度的运动"
+      },
+      {
+        "chunk": "moderate rain",
+        "sentence": "The weather forecast predicts moderate rain tomorrow.",
+        "translation": "天气预报预测明天有中雨。",
+        "role": "中等的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "modern",
+        "tip": "modern是现代的，moderate结尾是ate，表示温和适度的，不要拼混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mild",
+        "scenario": "形容天气、味道或性格温和不刺激。"
+      },
+      {
+        "word": "temperate",
+        "scenario": "常用来形容气候温和宜人。"
+      }
+    ],
+    "memory_hook": "把欲望限制（mode）在合理的度（rate）内，就是适度的、不走极端的moderate。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 1877,
+    "word": "modest",
+    "phonetic": "/ˈmɒdɪst/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "低调不张扬，成绩很好却很谦虚的样子",
+      "imagery": "就像班里的第一名面对夸奖时摆摆手说‘运气好而已’，这种不显山露水的低调就是modest。"
+    },
+    "usages": [
+      {
+        "chunk": "modest success",
+        "sentence": "The book achieved modest success.",
+        "translation": "这本书取得了不俗但不算轰动的成功。",
+        "role": "不大的/适度的"
+      },
+      {
+        "chunk": "remain modest",
+        "sentence": "Despite his achievements, he remains very modest.",
+        "translation": "尽管他取得了成就，但他依然非常谦虚。",
+        "role": "保持谦虚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "model",
+        "tip": "modest多了一个st，虽然长得像模特，但意思是谦虚和朴素。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "humble",
+        "scenario": "强调出身低微或态度极其谦卑。"
+      },
+      {
+        "word": "unassuming",
+        "scenario": "指为人低调，不爱出风头。"
+      }
+    ],
+    "memory_hook": "心里有数（mode），所以不飘，表现得很谦虚、很modest。",
+    "pos": "adj."
+  },
+  {
+    "id": 1878,
+    "word": "attitude",
+    "phonetic": "/ˈætɪtjuːd/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "你对待人或事的内心立场和精神面貌",
+      "imagery": "就像一个人双手抱胸斜着眼看人，或者积极微笑面对挑战，这种由内而外散发出的态度写在脸上。"
+    },
+    "usages": [
+      {
+        "chunk": "positive attitude",
+        "sentence": "Keep a positive attitude when facing difficulties.",
+        "translation": "面对困难时要保持积极的心态。",
+        "role": "积极的态度"
+      },
+      {
+        "chunk": "bad attitude",
+        "sentence": "I can't stand his bad attitude towards work.",
+        "translation": "我受不了他对待工作的那种消极态度。",
+        "role": "不良态度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "altitude",
+        "tip": "altitude把tt换成lt就成了高度，别把高空和态度混为一谈。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mindset",
+        "scenario": "偏向思维模式和固定的心理定势。"
+      },
+      {
+        "word": "outlook",
+        "scenario": "指对人生或世界的整体看法。"
+      }
+    ],
+    "memory_hook": "at（去）ti（替）tude（态度），对事情所持有的立场和态度。",
+    "pos": "n."
+  },
+  {
+    "id": 1879,
+    "word": "altitude",
+    "phonetic": "/ˈæltɪtjuːd/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "距离地面的物理高度，常指海拔",
+      "imagery": "就像飞机飞上万米高空，机舱屏幕上显示的实时海拔高度，这就是altitude。"
+    },
+    "usages": [
+      {
+        "chunk": "at a high altitude",
+        "sentence": "It is hard to breathe at a high altitude.",
+        "translation": "在高海拔地区呼吸很困难。",
+        "role": "在高海拔处"
+      },
+      {
+        "chunk": "gain altitude",
+        "sentence": "The plane began to gain altitude after takeoff.",
+        "translation": "飞机起飞后开始爬升高度。",
+        "role": "爬升高度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attitude",
+        "tip": "lt是高度，tt是态度，千万别在高原上搞错单词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "height",
+        "scenario": "泛指高度，可用于人、物体或山峰。"
+      },
+      {
+        "word": "elevation",
+        "scenario": "专业地理术语，指海拔高度。"
+      }
+    ],
+    "memory_hook": "词根alt等于high（高），加上titude后缀，指的就是高处的海拔高度。",
+    "pos": "n."
+  },
+  {
+    "id": 1880,
+    "word": "high",
+    "phonetic": "/haɪ/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "超出平均水平的高处或高度",
+      "imagery": "就像仰望摩天大楼的顶端，脖子都要酸了，这种高高在上的感觉就是high。"
+    },
+    "usages": [
+      {
+        "chunk": "high price",
+        "sentence": "Houses in this city have a very high price.",
+        "translation": "这座城市的房价非常高。",
+        "role": "高价格"
+      },
+      {
+        "chunk": "high standards",
+        "sentence": "She always maintains high standards for her work.",
+        "translation": "她对工作总是保持高标准。",
+        "role": "高标准"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "height",
+        "tip": "high是形容词（高的），height是名词（高度），注意词性转换。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tall",
+        "scenario": "专门用来形容人或细长物体（如树、楼）的高。"
+      },
+      {
+        "word": "elevated",
+        "scenario": "指位置被抬高或升高的。"
+      }
+    ],
+    "memory_hook": "最基础的高频词，看到gh不发音，记住发/haɪ/就行。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 1881,
+    "word": "highly",
+    "phonetic": "/ˈhaɪli/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "程度非常深，极高地（常用于抽象夸奖）",
+      "imagery": "就像老板对你的方案赞不绝口，竖起大拇指说‘高度推荐’，这里的‘高度地’就是highly。"
+    },
+    "usages": [
+      {
+        "chunk": "highly recommended",
+        "sentence": "This restaurant is highly recommended by locals.",
+        "translation": "这家餐厅受到当地人的高度推荐。",
+        "role": "强烈推荐"
+      },
+      {
+        "chunk": "highly successful",
+        "sentence": "The project was highly successful.",
+        "translation": "这个项目取得了巨大成功。",
+        "role": "极度成功"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "high",
+        "tip": "high既是形容词也是副词（指物理高处），而highly是抽象程度副词（高度地）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "extremely",
+        "scenario": "程度极深，等同于verymuch。"
+      },
+      {
+        "word": "greatly",
+        "scenario": "在很大程度上。"
+      }
+    ],
+    "memory_hook": "high加了-ly变成副词，专职负责抽象程度的‘高度地’（如highly successful）。",
+    "pos": "adv."
+  },
+  {
+    "id": 1882,
+    "word": "height",
+    "phonetic": "/haɪt/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "从底到顶的垂直高度或顶峰",
+      "imagery": "就像体检时量身高，尺子卡在头顶读出的那个数字就是height。"
+    },
+    "usages": [
+      {
+        "chunk": "afraid of heights",
+        "sentence": "I am too afraid of heights to climb that tower.",
+        "translation": "我有恐高症，不敢爬那座塔。",
+        "role": "恐高"
+      },
+      {
+        "chunk": "at a height of",
+        "sentence": "The bird flew at a height of 50 meters.",
+        "translation": "那只鸟在50米的高度飞行。",
+        "role": "在...高度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "high",
+        "tip": "height是名词，拼写把gh换成了ght，注意别漏写t。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "altitude",
+        "scenario": "专指海拔高度。"
+      },
+      {
+        "word": "elevation",
+        "scenario": "指地表或地点的相对高度。"
+      }
+    ],
+    "memory_hook": "high（高）后面加ght，变身成了名词‘高度’（height）。",
+    "pos": "n."
+  },
+  {
+    "id": 1883,
+    "word": "heighten",
+    "phonetic": "/ˈhaɪtən/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "让某种感觉或程度变得更高、更强烈",
+      "imagery": "就像看恐怖片时突然把背景音乐声音调大，紧张气氛瞬间被heighten（加强）了。"
+    },
+    "usages": [
+      {
+        "chunk": "heighten awareness",
+        "sentence": "We need to heighten public awareness of safety.",
+        "translation": "我们需要提高公众的安全意识。",
+        "role": "提高意识"
+      },
+      {
+        "chunk": "heighten tension",
+        "sentence": "The new policy will only heighten tension.",
+        "translation": "新政策只会加剧紧张局势。",
+        "role": "加剧紧张"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "height",
+        "tip": "height加后缀-en变成动词，意思是增强、升高。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "increase",
+        "scenario": "泛指数量或程度的增加。"
+      },
+      {
+        "word": "intensify",
+        "scenario": "指冲突、感情等变得更加激烈尖锐。"
+      }
+    ],
+    "memory_hook": "height（高度）加上动词后缀-en，意思是‘使升高、使增强’。",
+    "pos": "v."
+  },
+  {
+    "id": 1884,
+    "word": "like",
+    "phonetic": "/laɪk/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "心生好感或者像某物一样的相似感",
+      "imagery": "就像朋友圈里疯狂点赞的小红心，或者看到双胞胎脱口而出‘长得真像’，这是最基础的连结感。"
+    },
+    "usages": [
+      {
+        "chunk": "look like",
+        "sentence": "You look like your mother.",
+        "translation": "你长得像你妈妈。",
+        "role": "看起来像"
+      },
+      {
+        "chunk": "would like",
+        "sentence": "I would like a cup of coffee, please.",
+        "translation": "请给我来一杯咖啡。",
+        "role": "想要"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "alike",
+        "tip": "alike通常作表语（长得像），like既可以当动词、介词还能当连词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enjoy",
+        "scenario": "比like更进一步，指非常享受做某事。"
+      },
+      {
+        "word": "similar to",
+        "scenario": "正式表达‘与...相似’，相当于介词like。"
+      }
+    ],
+    "memory_hook": "万能基础词，既能表达喜欢（动词），又能表达像（介词），闭眼都能用。",
+    "pos": "v. / prep. / conj."
   }
 ]
