@@ -8197,11 +8197,711 @@
     "unit": 24
   },
   {
+    "id": 1172,
+    "word": "overlook",
+    "phonetic": "/ˌəʊvəˈlʊk/",
+    "summary": "站在高处往下看没看见，或者假装看不见放人一马",
+    "unit": 24
+  },
+  {
+    "id": 1173,
+    "word": "outlook",
+    "phonetic": "/ˈaʊt.lʊk/",
+    "summary": "从里面往外面看的风景，引申为对未来的整体看法和态度",
+    "unit": 24
+  },
+  {
+    "id": 1174,
+    "word": "lead",
+    "phonetic": "/liːd/",
+    "summary": "走在队伍最前面拉着大家往前冲，或者通往某个地方",
+    "unit": 24
+  },
+  {
+    "id": 1175,
+    "word": "leader",
+    "phonetic": "/ˈliː.dər/",
+    "summary": "走在最前面扛大旗、带头带着大家干活的人",
+    "unit": 24
+  },
+  {
+    "id": 1176,
+    "word": "leadership",
+    "phonetic": "/ˈliː.dɚ.ʃɪp/",
+    "summary": "当老大带兵打仗的魄力、能力，或者高层领导班子",
+    "unit": 24
+  },
+  {
+    "id": 1177,
+    "word": "leading",
+    "phonetic": "/ˈliː.dɪŋ/",
+    "summary": "妥妥的行业老大、走在所有人最前头的顶尖货色",
+    "unit": 24
+  },
+  {
+    "id": 1178,
+    "word": "mislead",
+    "phonetic": "/ˌmɪsˈliːd/",
+    "summary": "故意或者无意中把人往沟里带，带进阴沟里去",
+    "unit": 24
+  },
+  {
+    "id": 1179,
+    "word": "register",
+    "phonetic": "/ˈredʒ.ɪ.stər/",
+    "summary": "把名字、大名或者信息正式登记在册，盖戳备案",
+    "unit": 24
+  },
+  {
+    "id": 1180,
+    "word": "registration",
+    "phonetic": "/ˌredʒ.ɪˈstreɪ.ʃən/",
+    "summary": "走完登记注册的那套官方手续和拿到的凭证",
+    "unit": 24
+  },
+  {
+    "id": 1181,
+    "word": "ceremony",
+    "phonetic": "/ˈser.ə.mə.ni/",
+    "summary": "穿正装、走流程、特庄重肃穆的大型仪式或者典礼",
+    "unit": 24
+  },
+  {
+    "id": 1182,
+    "word": "engage",
+    "phonetic": "/ɪnˈɡeɪdʒ/",
+    "summary": "像齿轮一样咬合进去，去吸引、参与或绑定某事。",
+    "unit": 24
+  },
+  {
+    "id": 1183,
+    "word": "engagement",
+    "phonetic": "/ɪnˈɡeɪdʒmənt/",
+    "summary": "两颗心或两个利益体正式‘扣在一起’的契约、互动或订婚状态。",
+    "unit": 24
+  },
+  {
+    "id": 1184,
+    "word": "marry",
+    "phonetic": "/ˈmæri/",
+    "summary": "两个人手拉手走进婚姻的殿堂，结为合法伴侣。",
+    "unit": 24
+  },
+  {
+    "id": 1185,
+    "word": "marriage",
+    "phonetic": "/ˈmærɪdʒ/",
+    "summary": "婚姻不仅是一张纸，更是柴米油盐交织出的长期生活状态。",
+    "unit": 24
+  },
+  {
+    "id": 1186,
+    "word": "married",
+    "phonetic": "/ˈmærid/",
+    "summary": "代表名花有主，手指上有戒指，状态是‘已婚’。",
+    "unit": 24
+  },
+  {
+    "id": 1187,
+    "word": "spouse",
+    "phonetic": "/spaʊs/",
+    "summary": "法律上承认的那个与你共度一生的合法伴侣（丈夫或妻子）。",
+    "unit": 24
+  },
+  {
+    "id": 1188,
+    "word": "couple",
+    "phonetic": "/ˈkʌpl/",
+    "summary": "成双成对的两个人，或者泛指‘两三个、几个’。",
+    "unit": 24
+  },
+  {
+    "id": 1189,
+    "word": "double",
+    "phonetic": "/ˈdʌbl/",
+    "summary": "翻倍，变成原来的两份，或者一物具有两面性。",
+    "unit": 24
+  },
+  {
+    "id": 1190,
+    "word": "divorce",
+    "phonetic": "/dɪˈvɔːs/",
+    "summary": "曾经合二为一的两个人正式分道扬镳，解除婚姻契约。",
+    "unit": 24
+  },
+  {
+    "id": 1191,
+    "word": "boundary",
+    "phonetic": "/ˈbaʊndəri/",
+    "summary": "划定底线、不容别人轻易践踏的边界或围栏。",
+    "unit": 24
+  },
+  {
+    "id": 1192,
+    "word": "border",
+    "phonetic": "/ˈbɔːrdər/",
+    "summary": "划定地盘的边界线，或是贴着边缘游走",
+    "unit": 24
+  },
+  {
+    "id": 1193,
+    "word": "order",
+    "phonetic": "/ˈɔːrdər/",
+    "summary": "把乱七八糟的东西码得整整齐齐，或者下达命令",
+    "unit": 24
+  },
+  {
+    "id": 1194,
+    "word": "edge",
+    "phonetic": "/edʒ/",
+    "summary": "物体最尖锐或最外围的那个边缘，带点危险气息",
+    "unit": 24
+  },
+  {
     "id": 1195,
     "word": "margin",
     "phonetic": "/ˈmɑːrdʒɪn/",
     "summary": "最外圈留出来的“边儿”——纸页留白、安全余量、或赚头差价",
     "unit": 24
+  },
+  {
+    "id": 1196,
+    "word": "horizon",
+    "phonetic": "/həˈraɪzn/",
+    "summary": "天地相交的那条无限延伸的远方地平线",
+    "unit": 24
+  },
+  {
+    "id": 1197,
+    "word": "create",
+    "phonetic": "/kriˈeɪt/",
+    "summary": "从无到有，凭空把新东西变出来",
+    "unit": 24
+  },
+  {
+    "id": 1198,
+    "word": "creative",
+    "phonetic": "/kriˈeɪtɪv/",
+    "summary": "脑洞大开，总能想出新点子的",
+    "unit": 24
+  },
+  {
+    "id": 1199,
+    "word": "creativity",
+    "phonetic": "/ˌkriːeɪˈtɪvəti/",
+    "summary": "源源不断涌现的创造力和灵气",
+    "unit": 24
+  },
+  {
+    "id": 1200,
+    "word": "creature",
+    "phonetic": "/ˈkriːtʃər/",
+    "summary": "被造物主创造出来的有血有肉的活物",
+    "unit": 24
+  },
+  {
+    "id": 1201,
+    "word": "concrete",
+    "phonetic": "/ˈkɑːŋkriːt/",
+    "summary": "摸得着、硬邦邦的实体或具体事实",
+    "unit": 25
+  },
+  {
+    "id": 1202,
+    "word": "species",
+    "phonetic": "/ˈspiːʃiːz/",
+    "summary": "生物学上按长相和基因分门别类的物种",
+    "unit": 25
+  },
+  {
+    "id": 1203,
+    "word": "organism",
+    "phonetic": "/ˈɔːrɡənɪzəm/",
+    "summary": "有血有肉有组织的完整生命体",
+    "unit": 25
+  },
+  {
+    "id": 1204,
+    "word": "organic",
+    "phonetic": "/ɔːrˈɡænɪk/",
+    "summary": "天然生长的或者像活物一样自然发展的",
+    "unit": 25
+  },
+  {
+    "id": 1205,
+    "word": "organ",
+    "phonetic": "/ˈɔːrɡən/",
+    "summary": "身体里各司其职的精密零件",
+    "unit": 25
+  },
+  {
+    "id": 1206,
+    "word": "organize",
+    "phonetic": "/ˈɔːrɡənaɪz/",
+    "summary": "把一盘散沙收拾得井井有条",
+    "unit": 25
+  },
+  {
+    "id": 1207,
+    "word": "organization",
+    "phonetic": "/ˌɔːrɡənəˈzeɪʃn/",
+    "summary": "有规有矩的大型团队或机构",
+    "unit": 25
+  },
+  {
+    "id": 1208,
+    "word": "human",
+    "phonetic": "/ˈhjuːmən/",
+    "summary": "会哭会笑、有血有肉的凡人",
+    "unit": 25
+  },
+  {
+    "id": 1209,
+    "word": "humanity",
+    "phonetic": "/hjuːˈmænəti/",
+    "summary": "全人类的命运与内心的慈悲温情",
+    "unit": 25
+  },
+  {
+    "id": 1210,
+    "word": "humor",
+    "phonetic": "/ˈhjuːmər/",
+    "summary": "让人噗嗤一笑的幽默细胞",
+    "unit": 25
+  },
+  {
+    "id": 1211,
+    "word": "humorous",
+    "phonetic": "/ˈhjuːmərəs/",
+    "summary": "自带搞笑天赋、风趣逗趣的",
+    "unit": 25
+  },
+  {
+    "id": 1212,
+    "word": "male",
+    "phonetic": "/meɪl/",
+    "summary": "雄性或男性生物的生理属性",
+    "unit": 25
+  },
+  {
+    "id": 1213,
+    "word": "female",
+    "phonetic": "/ˈfiːmeɪl/",
+    "summary": "指生物学上的雌性或女性，强调天生性别特质。",
+    "unit": 25
+  },
+  {
+    "id": 1214,
+    "word": "hen",
+    "phonetic": "/hen/",
+    "summary": "专门指会下蛋的成年母鸡，带着乡村农场的气息。",
+    "unit": 25
+  },
+  {
+    "id": 1215,
+    "word": "mankind",
+    "phonetic": "/mænˈkaɪnd/",
+    "summary": "全人类的统称，带着一种宏大、史诗感和命运共同体的意味。",
+    "unit": 25
+  },
+  {
+    "id": 1216,
+    "word": "childhood",
+    "phonetic": "/ˈtʃaɪldhʊd/",
+    "summary": "那段无忧无虑、充满泥土与冰淇淋气味的童年时光。",
+    "unit": 25
+  },
+  {
+    "id": 1217,
+    "word": "youth",
+    "phonetic": "/juːθ/",
+    "summary": "青春的热血、荷尔蒙与毫无畏惧、敢把天捅个窟窿的年纪。",
+    "unit": 25
+  },
+  {
+    "id": 1218,
+    "word": "beyond",
+    "phonetic": "/biˈjɒnd/",
+    "summary": "超越界限、看向更远未知之地的突破感。",
+    "unit": 25
+  },
+  {
+    "id": 1219,
+    "word": "adolescent",
+    "phonetic": "/ˌædəˈlesnt/",
+    "summary": "半大不小、满脸青春痘、内心敏感叛逆的青涩少年阶段。",
+    "unit": 25
+  },
+  {
+    "id": 1220,
+    "word": "adult",
+    "phonetic": "/ˈædʌlt/",
+    "summary": "需要自己交税、自己做决定、为生活负责的成年人状态。",
+    "unit": 25
+  },
+  {
+    "id": 1221,
+    "word": "infant",
+    "phonetic": "/ˈɪnfənt/",
+    "summary": "连话都不会说、只会嗷嗷待哺的襁褓中小婴儿。",
+    "unit": 25
+  },
+  {
+    "id": 1222,
+    "word": "elder",
+    "phonetic": "/ˈeldə(r)/",
+    "summary": "备受家族和社区尊敬、拥有丰富人生智慧的年长者。",
+    "unit": 25
+  },
+  {
+    "id": 1223,
+    "word": "elderly",
+    "phonetic": "/ˈeldərli/",
+    "summary": "比 old 更有温度的称呼，专门指慈祥、需要被岁月温柔以待的老年人。",
+    "unit": 25
+  },
+  {
+    "id": 1224,
+    "word": "individual",
+    "phonetic": "/ˌɪndɪˈvɪdʒuəl/",
+    "summary": "强调独立于群体的“这一个”活生生的人，突出个性和独特性。",
+    "unit": 25
+  },
+  {
+    "id": 1225,
+    "word": "divide",
+    "phonetic": "/dɪˈvaɪd/",
+    "summary": "大刀阔斧地把一个整体切成好几块，或者大家分道扬镳。",
+    "unit": 25
+  },
+  {
+    "id": 1226,
+    "word": "division",
+    "phonetic": "/dɪˈvɪʒn/",
+    "summary": "divide 的名次形态，指切开的结果、部门的分工，或者人群之间的隔阂裂痕。",
+    "unit": 25
+  },
+  {
+    "id": 1227,
+    "word": "folk",
+    "phonetic": "/fəʊk/",
+    "summary": "带点乡土气息、接地气的“普通老百姓”或民间传统。",
+    "unit": 25
+  },
+  {
+    "id": 1228,
+    "word": "person",
+    "phonetic": "/ˈpɜːrsn/",
+    "summary": "最万能、最普通的“一个人”，没有任何附加的身份滤镜。",
+    "unit": 25
+  },
+  {
+    "id": 1229,
+    "word": "personal",
+    "phonetic": "/ˈpɜːrsənl/",
+    "summary": "打上你个人专属烙印的、属于私密隐私范畴的。",
+    "unit": 25
+  },
+  {
+    "id": 1230,
+    "word": "personnel",
+    "phonetic": "/ˌpɜːrsəˈnel/",
+    "summary": "一个组织或公司里“全体员工”的统称，或者管人的人事部门。",
+    "unit": 25
+  },
+  {
+    "id": 1231,
+    "word": "staff",
+    "phonetic": "/stæf/",
+    "summary": "并肩作战、为老板打工的全体员工团队。",
+    "unit": 25
+  },
+  {
+    "id": 1232,
+    "word": "citizen",
+    "phonetic": "/ˈsɪtɪzn/",
+    "summary": "手里拿着红本护照、享有法定权利的“本国公民”或城市居民。",
+    "unit": 25
+  },
+  {
+    "id": 1233,
+    "word": "civil",
+    "phonetic": "/ˈsɪvəl/",
+    "summary": "脱离了原始野蛮，讲规矩、懂礼貌的公民社会感",
+    "unit": 25
+  },
+  {
+    "id": 1234,
+    "word": "civilization",
+    "phonetic": "/ˌsɪvələˈzeɪʃən/",
+    "summary": "人类从刀耕火种进化到有文字、城市和法律的庞大人类社会",
+    "unit": 25
+  },
+  {
+    "id": 1235,
+    "word": "consider",
+    "phonetic": "/kənˈsɪdər/",
+    "summary": "把事情翻来覆去地琢磨、权衡，放在心上去盘算",
+    "unit": 25
+  },
+  {
+    "id": 1236,
+    "word": "considerable",
+    "phonetic": "/kənˈsɪdərəbəl/",
+    "summary": "大到需要你专门停下来，好好掂量一下的分量和规模",
+    "unit": 25
+  },
+  {
+    "id": 1237,
+    "word": "considerate",
+    "phonetic": "/kənˈsɪdərət/",
+    "summary": "心里时时刻刻装着别人，处处为人着想的暖男/暖女特质",
+    "unit": 25
+  },
+  {
+    "id": 1238,
+    "word": "consideration",
+    "phonetic": "/kənˌsɪdəˈreɪʃən/",
+    "summary": "把各种利弊摆在桌面上反复掂量的过程，或者对他人感受的体谅",
+    "unit": 25
+  },
+  {
+    "id": 1239,
+    "word": "conscious",
+    "phonetic": "/ˈkɑːnʃəs/",
+    "summary": "大脑在线、有知觉的，对周围一切门儿清的状态",
+    "unit": 25
+  },
+  {
+    "id": 1240,
+    "word": "consciousness",
+    "phonetic": "/ˈkɑːnʃəsnəs/",
+    "summary": "人类作为一个高级灵长类拥有的宏观意识、知觉或群体共识",
+    "unit": 25
+  },
+  {
+    "id": 1241,
+    "word": "unconscious",
+    "phonetic": "/ʌnˈkɑːnʃəs/",
+    "summary": "直接断片儿了、不省人事了，或者完全没过脑子的无意识行为",
+    "unit": 25
+  },
+  {
+    "id": 1242,
+    "word": "caution",
+    "phonetic": "/ˈkɔːʃən/",
+    "summary": "走路带眼看、办事留心眼儿的极度小心与谨慎",
+    "unit": 25
+  },
+  {
+    "id": 1243,
+    "word": "cautious",
+    "phonetic": "/ˈkɔːʃəs/",
+    "summary": "走路带眼看、踩着薄冰生怕掉下去的极其谨慎防备。",
+    "unit": 25
+  },
+  {
+    "id": 1244,
+    "word": "precaution",
+    "phonetic": "/prɪˈkɔːʃn/",
+    "summary": "未雨绸缪、防患于未然的提前预防措施。",
+    "unit": 25
+  },
+  {
+    "id": 1245,
+    "word": "alert",
+    "phonetic": "/əˈlɜːt/",
+    "summary": "像猎豹般耳朵竖起、随时准备反应的机警清醒。",
+    "unit": 25
+  },
+  {
+    "id": 1246,
+    "word": "aware",
+    "phonetic": "/əˈweə(r)/",
+    "summary": "心里有数、对周遭变化门儿清的知晓觉察。",
+    "unit": 25
+  },
+  {
+    "id": 1247,
+    "word": "awareness",
+    "phonetic": "/əˈweədnəs/",
+    "summary": "全社会或个人脑子里那根紧绷的环保、健康意识之弦。",
+    "unit": 25
+  },
+  {
+    "id": 1248,
+    "word": "recognize",
+    "phonetic": "/ˈrekəɡnaɪz/",
+    "summary": "电光石火间“哎呀这不是老王吗”的认出与认可。",
+    "unit": 25
+  },
+  {
+    "id": 1249,
+    "word": "recognition",
+    "phonetic": "/ˌrekəɡˈnɪʃn/",
+    "summary": "多年的努力终于换来奖杯、掌声和领导的一句“干得漂亮”。",
+    "unit": 25
+  },
+  {
+    "id": 1250,
+    "word": "cognitive",
+    "phonetic": "/ˈkɒɡnətɪv/",
+    "summary": "大脑里思考、记忆、理解这些全套高阶CPU运转的认知过程。",
+    "unit": 25
+  },
+  {
+    "id": 1251,
+    "word": "cognition",
+    "phonetic": "/kɒɡˈnɪʃn/",
+    "summary": "人类从外界吸收信息、大脑加工处理的整个高级认知能力。",
+    "unit": 26
+  },
+  {
+    "id": 1252,
+    "word": "deliberate",
+    "phonetic": "/dɪˈlɪbərət/",
+    "summary": "不是冲动、而是脑子里转了好几圈、蓄谋已久的深思熟虑或故意。",
+    "unit": 26
+  },
+  {
+    "id": 1253,
+    "word": "deliberately",
+    "phonetic": "/dɪˈlɪbərətli/",
+    "summary": "故意地，慢条斯理、深思熟虑后才出手。",
+    "unit": 26
+  },
+  {
+    "id": 1254,
+    "word": "liberate",
+    "phonetic": "/ˈlɪbəreɪt/",
+    "summary": "解放，把被关在笼子里或受压迫的人彻底放走。",
+    "unit": 26
+  },
+  {
+    "id": 1255,
+    "word": "liberation",
+    "phonetic": "/ˌlɪbəˈreɪʃn/",
+    "summary": "解放运动或获得自由的那一刻高光。",
+    "unit": 26
+  },
+  {
+    "id": 1256,
+    "word": "liberal",
+    "phonetic": "/ˈlɪbərəl/",
+    "summary": "思想开明、花钱大手大脚的自由派。",
+    "unit": 26
+  },
+  {
+    "id": 1257,
+    "word": "liberty",
+    "phonetic": "/ˈlɪbəti/",
+    "summary": "神圣不可侵犯的人身自由与权利。",
+    "unit": 26
+  },
+  {
+    "id": 1258,
+    "word": "slave",
+    "phonetic": "/sleɪv/",
+    "summary": "失去人身自由、当牛做马的奴隶。",
+    "unit": 26
+  },
+  {
+    "id": 1259,
+    "word": "slavery",
+    "phonetic": "/ˈsleɪvəri/",
+    "summary": "买卖和奴役人口的奴隶制度与暗黑历史。",
+    "unit": 26
+  },
+  {
+    "id": 1260,
+    "word": "save",
+    "phonetic": "/seɪv/",
+    "summary": "把人、钱或文件从危机或丢失中抢救下来。",
+    "unit": 26
+  },
+  {
+    "id": 1261,
+    "word": "saving",
+    "phonetic": "/ˈseɪvɪŋ/",
+    "summary": "省下来的钱，或者是让人免于灾难的救星。",
+    "unit": 26
+  },
+  {
+    "id": 1262,
+    "word": "assume",
+    "phonetic": "/əˈsuːm/",
+    "summary": "没搞清楚就先盲目猜想、擅自认定。",
+    "unit": 26
+  },
+  {
+    "id": 1263,
+    "word": "consume",
+    "phonetic": "/kənˈsuːm/",
+    "summary": "像烈火吞噬木柴或胃口大开吃光一切，强调彻底消耗干净。",
+    "unit": 26
+  },
+  {
+    "id": 1264,
+    "word": "consumption",
+    "phonetic": "/kənˈsʌmpʃn/",
+    "summary": "大家买买买、吃吃吃的总消耗量，是经济和生活状态的晴雨表。",
+    "unit": 26
+  },
+  {
+    "id": 1265,
+    "word": "consumer",
+    "phonetic": "/kənˈsuːmər/",
+    "summary": "最终掏钱买单的上帝，也就是我们每个买东西的普通老百姓。",
+    "unit": 26
+  },
+  {
+    "id": 1266,
+    "word": "resume",
+    "phonetic": "/rɪˈzuːm/",
+    "summary": "暂停键按掉后画面重新播放，或者是经历波折后重新开始干。",
+    "unit": 26
+  },
+  {
+    "id": 1267,
+    "word": "custom",
+    "phonetic": "/ˈkʌstəm/",
+    "summary": "祖祖辈辈传下来的老规矩，大家习以为常的风俗习惯。",
+    "unit": 26
+  },
+  {
+    "id": 1268,
+    "word": "customer",
+    "phonetic": "/ˈkʌstəmər/",
+    "summary": "走进店里掏钱的大爷，商家眼里顶重要的买主。",
+    "unit": 26
+  },
+  {
+    "id": 1269,
+    "word": "accustomed",
+    "phonetic": "/əˈkʌstəmd/",
+    "summary": "早就习惯了、见怪不怪了，身体和心理已经完全适应。",
+    "unit": 26
+  },
+  {
+    "id": 1270,
+    "word": "customs",
+    "phonetic": "/ˈkʌstəmz/",
+    "summary": "机场或边境查行李、收关税的那个神秘海关大厅。",
+    "unit": 26
+  },
+  {
+    "id": 1271,
+    "word": "tradition",
+    "phonetic": "/trəˈdɪʃn/",
+    "summary": "一代代传下来的老传统、老讲究，具有历史厚重感。",
+    "unit": 26
+  },
+  {
+    "id": 1272,
+    "word": "traditional",
+    "phonetic": "/trəˈdɪʃənl/",
+    "summary": "老派的、原汁原味的、一直以来都是这样的风格。",
+    "unit": 26
   },
   {
     "id": 1635,

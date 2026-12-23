@@ -886,6 +886,1036 @@
     "pos": "v. / n."
   },
   {
+    "id": 1172,
+    "word": "overlook",
+    "phonetic": "/ˌəʊvəˈlʊk/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "站在高处往下看没看见，或者假装看不见放人一马",
+      "imagery": "你站在山顶俯瞰风景，把脚下的一个小村庄漏掉了；或者你老板看你犯了个小错误，站在高处往下瞅了一眼，假装没看见挥手让你过了。"
+    },
+    "usages": [
+      {
+        "chunk": "overlook a detail",
+        "sentence": "It is easy to overlook a small detail in this long contract.",
+        "translation": "在这份长合同里，很容易漏掉一个小细节。",
+        "role": "疏忽漏掉"
+      },
+      {
+        "chunk": "overlook someone's mistake",
+        "sentence": "The manager decided to overlook his first mistake.",
+        "translation": "经理决定对他的第一次犯错既往不咎。",
+        "role": "宽容原谅"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "overtake",
+        "tip": "over-take 是从后面追上去超过；overlook 是站得高往下看或漏掉。"
+      },
+      {
+        "word": "overhear",
+        "tip": "over-hear 是耳朵太灵敏无意中“听到”；overlook 是眼睛从上面扫过“漏掉或俯视”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "miss",
+        "scenario": "最日常的错过、没看到，不小心漏掉。"
+      },
+      {
+        "word": "ignore",
+        "scenario": "故意不理睬，主动选择看不见，比 overlook 更有意图。"
+      }
+    ],
+    "memory_hook": "over（在上面）+ look（看），站在上面往下看，结果眼睛一花漏看了，或者高姿态放过别人。",
+    "pos": "v."
+  },
+  {
+    "id": 1173,
+    "word": "outlook",
+    "phonetic": "/ˈaʊt.lʊk/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "从里面往外面看的风景，引申为对未来的整体看法和态度",
+      "imagery": "你站在落地窗前，向外望出去，不仅看到了外面的天气和街景，还对今天乃至整个人生有了个大致的预期和盘算。"
+    },
+    "usages": [
+      {
+        "chunk": "a positive outlook",
+        "sentence": "She has a positive outlook on life despite the challenges.",
+        "translation": "尽管面临挑战，她对生活依然保持积极的看法。",
+        "role": "人生观"
+      },
+      {
+        "chunk": "economic outlook",
+        "sentence": "The economic outlook for next year remains uncertain.",
+        "translation": "明年的经济前景依然充满不确定性。",
+        "role": "前景预测"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lookout",
+        "tip": "look-out 是名词“瞭望台”或当心，重心在看守；outlook 是向外看的“前景或观点”。"
+      },
+      {
+        "word": "outback",
+        "tip": "out-back 是指澳洲荒凉的内陆偏远地区，不要和 outlook 的视角混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "perspective",
+        "scenario": "指看问题的角度、视野，偏向思维方式。"
+      },
+      {
+        "word": "prospect",
+        "scenario": "侧重未来的前途、成长的机会或可能性。"
+      }
+    ],
+    "memory_hook": "out（向外）+ look（看），把眼光投向窗外，看到的是前景和对世界的看法。",
+    "pos": "n."
+  },
+  {
+    "id": 1174,
+    "word": "lead",
+    "phonetic": "/liːd/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "走在队伍最前面拉着大家往前冲，或者通往某个地方",
+      "imagery": "你手里牵着一条大金毛犬走在林间小路上，你在前面带路，狗狗在后面跟着，你们正走上一条通往山顶的石阶小径。"
+    },
+    "usages": [
+      {
+        "chunk": "lead the way",
+        "sentence": "Please lead the way, as I have no idea where we are going.",
+        "translation": "请你在前面带路吧，因为我根本不知道我们要去哪。",
+        "role": "带路"
+      },
+      {
+        "chunk": "lead to",
+        "sentence": "Hard work and consistency lead to success.",
+        "translation": "努力和坚持通向成功。",
+        "role": "导致/通往"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "led",
+        "tip": "led 是 lead 的过去式和过去分词，拼写少了一个 a，注意时态语境。"
+      },
+      {
+        "word": "bean",
+        "tip": "仅仅是首字母 b 和 l 的区别，千万别把动词 lead 看成豆子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "guide",
+        "scenario": "指像导游一样细心指引、护送，强调帮助。"
+      },
+      {
+        "word": "direct",
+        "scenario": "像导演或交警一样指挥方向、下达指令。"
+      }
+    ],
+    "memory_hook": "想象一个人手里拿着鞭子走在最前面（lead），带着大家跨越障碍走向胜利。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1175,
+    "word": "leader",
+    "phonetic": "/ˈliː.dər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "走在最前面扛大旗、带头带着大家干活的人",
+      "imagery": "登山队伍里那个手里挥舞着红旗、背着最重装备、大喊“大家加把劲跟我来”的领队大哥。"
+    },
+    "usages": [
+      {
+        "chunk": "team leader",
+        "sentence": "She was chosen as the team leader for this major project.",
+        "translation": "她被选为这个重大项目的团队负责人。",
+        "role": "组长/领导"
+      },
+      {
+        "chunk": "natural leader",
+        "sentence": "He is a born leader who inspires everyone around him.",
+        "translation": "他是个天生的领导者，能激励身边的每一个人。",
+        "role": "天生领袖"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ladder",
+        "tip": "ladder 是爬高用的“梯子”，发音虽然相似，但跟管人的 leader 完全无关。"
+      },
+      {
+        "word": "reader",
+        "tip": "reader 是读书的人，leader 是带头的人，把 l 换成 r 意思完全变了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "boss",
+        "scenario": "偏向老板、上司，带有雇佣和权力的意味。"
+      },
+      {
+        "word": "chief",
+        "scenario": "部落首领或公司大主管，强调地位最高。"
+      }
+    ],
+    "memory_hook": "lead（带头）+ er（人），在前面带路的人就是领导、领袖。",
+    "pos": "n."
+  },
+  {
+    "id": 1176,
+    "word": "leadership",
+    "phonetic": "/ˈliː.dɚ.ʃɪp/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "当老大带兵打仗的魄力、能力，或者高层领导班子",
+      "imagery": "老板开会时展现出的杀伐果断、凝聚人心的大哥风范，以及公司里坐一排的那群核心高管大咖们。"
+    },
+    "usages": [
+      {
+        "chunk": "strong leadership",
+        "sentence": "The company survived the crisis thanks to its strong leadership.",
+        "translation": "多亏了强有力的领导层，公司才挺过了这场危机。",
+        "role": "领导层"
+      },
+      {
+        "chunk": "leadership skills",
+        "sentence": "Group projects help students develop essential leadership skills.",
+        "translation": "小组项目有助于学生培养必备的领导能力。",
+        "role": "领导力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "readership",
+        "tip": "readership 是杂志报纸的“读者群、发行量”，不要看错成领导力。"
+      },
+      {
+        "word": "lordship",
+        "tip": "lordship 是对贵族老爷尊称或领地，长得很像但纯属贵族范畴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "management",
+        "scenario": "指管理、管理层，侧重日常事务的运转和安排。"
+      },
+      {
+        "word": "guidance",
+        "scenario": "侧重具体的指引和辅导，没有 leadership 那么宏大。"
+      }
+    ],
+    "memory_hook": "leader（领导）+ ship（身份后缀），当领导的状态、能力或者整个领导阶层。",
+    "pos": "n."
+  },
+  {
+    "id": 1177,
+    "word": "leading",
+    "phonetic": "/ˈliː.dɪŋ/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "妥妥的行业老大、走在所有人最前头的顶尖货色",
+      "imagery": "在马拉松第一集团里死死咬住领头羊的那个人，或者苹果手机在智能机行业里稳坐龙头老大的那种地位。"
+    },
+    "usages": [
+      {
+        "chunk": "a leading company",
+        "sentence": "They work for a leading tech company in Silicon Valley.",
+        "translation": "他们在硅谷一家领先的科技公司工作。",
+        "role": "领先的"
+      },
+      {
+        "chunk": "leading role",
+        "sentence": "She got her first leading role in a Hollywood movie.",
+        "translation": "她在一部好莱坞电影里拿到了第一个主演角色。",
+        "role": "主角"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "landing",
+        "tip": "landing 是飞机着陆、楼梯平台，千万别把 leading 的字母 d 看成了 n。"
+      },
+      {
+        "word": "loadings",
+        "tip": "loadings 是装载量或附加费用，拼写极易眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "top",
+        "scenario": "最顶级的、第一的，偏口语化表达。"
+      },
+      {
+        "word": "premier",
+        "scenario": "首要的、第一的，常用于官方或高端正式场合。"
+      }
+    ],
+    "memory_hook": "lead 加上ing变成形容词，正走在前面的、领头羊级别的、最牛的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1178,
+    "word": "mislead",
+    "phonetic": "/ˌmɪsˈliːd/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "故意或者无意中把人往沟里带，带进阴沟里去",
+      "imagery": "导游故意指了一条错误的假小路，把你带进了一片荆棘丛生的死胡同，让你完全迷失了方向。"
+    },
+    "usages": [
+      {
+        "chunk": "mislead the public",
+        "sentence": "The advertisement was designed to mislead the public.",
+        "translation": "这则广告旨在误导公众。",
+        "role": "误导大众"
+      },
+      {
+        "chunk": "mislead someone into doing",
+        "sentence": "Do not let false promises mislead you into signing the deal.",
+        "translation": "不要让虚假的承诺误导你去签这份合同。",
+        "role": "引入歧途"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mishandle",
+        "tip": "mishandle 是错误操作、胡乱处理物品，mislead 是把人“带错路/误导”。"
+      },
+      {
+        "word": "mistake",
+        "tip": "mistake 是名词或动词“犯错”，mislead 是动作“把人带偏”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deceive",
+        "scenario": "指恶意欺骗、隐瞒真相，比 mislead 严重得多。"
+      },
+      {
+        "word": "fool",
+        "scenario": "把人当傻子耍、愚弄，偏口语。"
+      }
+    ],
+    "memory_hook": "mis（错误、负面）+ lead（带路），带错了路，就是把人给带沟里、误导了。",
+    "pos": "v."
+  },
+  {
+    "id": 1179,
+    "word": "register",
+    "phonetic": "/ˈredʒ.ɪ.stər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "把名字、大名或者信息正式登记在册，盖戳备案",
+      "imagery": "你去学校新生报到处，工作人员拿出一本大名册，在一张大表上工工整整写下你的名字，并给你发了学生证。"
+    },
+    "usages": [
+      {
+        "chunk": "register for a course",
+        "sentence": "Students must register for classes before the semester starts.",
+        "translation": "学生必须在学期开始前选课注册。",
+        "role": "注册登记"
+      },
+      {
+        "chunk": "cash register",
+        "sentence": "The cashier opened the cash register to give me change.",
+        "translation": "收银员打开收银机给我找零钱。",
+        "role": "收银机"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "registrar",
+        "tip": "registrar 是学校里负责注册的“教务长/注册主任”，结尾是 ar。"
+      },
+      {
+        "word": "regular",
+        "tip": "regular 是规律的、常规的，千万别把 register 认成了日常。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enroll",
+        "scenario": "特指加入学校、课程或机构的入学注册。"
+      },
+      {
+        "word": "sign up",
+        "scenario": "最日常的“报名、注册”，口语中极为常用。"
+      }
+    ],
+    "memory_hook": "re（反复、正式）+ gister（写），把名字一遍遍写进名册里，就是注册登记。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1180,
+    "word": "registration",
+    "phonetic": "/ˌredʒ.ɪˈstreɪ.ʃən/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "走完登记注册的那套官方手续和拿到的凭证",
+      "imagery": "你开车去车管所办年检，排了半天队，最后拿到手里那张崭新的车辆行驶证和登记小回执单。"
+    },
+    "usages": [
+      {
+        "chunk": "car registration",
+        "sentence": "You need to keep your car registration in the glove box.",
+        "translation": "你需要把汽车注册证放在手套箱里。",
+        "role": "车辆登记"
+      },
+      {
+        "chunk": "registration fee",
+        "sentence": "There is a small registration fee for the online seminar.",
+        "translation": "参加这个在线研讨会有少量的报名费。",
+        "role": "注册费"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "recognition",
+        "tip": "recognition 是识别、认可、表彰，不要和 registration（注册）混淆。"
+      },
+      {
+        "word": "regulation",
+        "tip": "regulation 是规章制度、条例，字母长得很像但意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enrollment",
+        "scenario": "指入学、入会登记的人数或过程。"
+      },
+      {
+        "word": "check-in",
+        "scenario": "指酒店或机场的登记入住、登机手续。"
+      }
+    ],
+    "memory_hook": "register 的名次形式，末尾加上 -ation，指去办的那整套“注册登记手续”。",
+    "pos": "n."
+  },
+  {
+    "id": 1181,
+    "word": "ceremony",
+    "phonetic": "/ˈser.ə.mə.ni/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "穿正装、走流程、特庄重肃穆的大型仪式或者典礼",
+      "imagery": "大学毕业典礼上，大家齐刷刷穿着黑袍子、戴着方帽，一个个走上台接受校长拨穗，全场鸦雀无声极其隆重。"
+    },
+    "usages": [
+      {
+        "chunk": "wedding ceremony",
+        "sentence": "They held a romantic outdoor wedding ceremony by the lake.",
+        "translation": "他们在湖边举行了一场浪漫的户外婚礼仪式。",
+        "role": "婚礼仪式"
+      },
+      {
+        "chunk": "opening ceremony",
+        "sentence": "Millions of people watched the Olympic opening ceremony on TV.",
+        "translation": "数以百万计的人在电视上收看了奥运会开幕式。",
+        "role": "开幕式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cemetery",
+        "tip": "cemetery 是死人住的“墓地”，中间全是 e，千万别把婚礼开幕式写到墓地里去！"
+      },
+      {
+        "word": "certainty",
+        "tip": "certainty 是确定性，拼写容易看成 ceremony。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ritual",
+        "scenario": "偏向日常或文化里的习惯性仪式感，不一定非要很宏大。"
+      },
+      {
+        "word": "rite",
+        "scenario": "宗教或古老传统里的特定典礼、礼仪。"
+      }
+    ],
+    "memory_hook": "记忆口诀：ceremony（典礼）里千万别有 e（e变a容易成cemetery墓地），典礼要热闹，墓地才吓人。",
+    "pos": "n."
+  },
+  {
+    "id": 1182,
+    "word": "engage",
+    "phonetic": "/ɪnˈɡeɪdʒ/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "像齿轮一样咬合进去，去吸引、参与或绑定某事。",
+      "imagery": "想象两个机械齿轮精准地‘咔哒’一声咬合在一起转动。你在社交场合主动凑过去和人搭话、在工作中全神贯注投入某个项目，或者客户被广告吸引得挪不开眼，都是这种‘扣在一起’的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "engage in",
+        "sentence": "Employees are encouraged to engage in open discussions during meetings.",
+        "translation": "鼓励员工在会议期间积极参与公开讨论。",
+        "role": "参与活动"
+      },
+      {
+        "chunk": "engage customers",
+        "sentence": "The brand uses social media to engage customers effectively.",
+        "translation": "该品牌利用社交媒体来有效地吸引客户。",
+        "role": "吸引注意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "enrage",
+        "tip": "把 gage（担保）换成 rage（狂怒），意思是激怒、惹恼，别和 engagement 里的 engage 弄混。"
+      },
+      {
+        "word": "energy",
+        "tip": "前半部分都是 en-，但 energy 是名词‘能量’，engage 是动词‘参与/咬合’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "participate",
+        "scenario": "偏向正式地‘参加’某项活动或比赛。"
+      },
+      {
+        "word": "involve",
+        "scenario": "强调把人卷入或牵扯进某种情境中。"
+      }
+    ],
+    "memory_hook": "联想‘硬给个’（engage）任务让你参与进去，齿轮咬合，牢牢锁定你的注意力。",
+    "pos": "v."
+  },
+  {
+    "id": 1183,
+    "word": "engagement",
+    "phonetic": "/ɪnˈɡeɪdʒmənt/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "两颗心或两个利益体正式‘扣在一起’的契约、互动或订婚状态。",
+      "imagery": "脑海里浮现两枚戒指缓缓套上指尖，或者互联网上粉丝疯狂点赞评论与博主产生的深度互动。这就是那种被长期、正式绑定的仪式感。"
+    },
+    "usages": [
+      {
+        "chunk": "user engagement",
+        "sentence": "High user engagement is crucial for the success of this app.",
+        "translation": "高的用户互动率对这款APP的成功至关重要。",
+        "role": "商业数据"
+      },
+      {
+        "chunk": "announce the engagement",
+        "sentence": "They decided to announce their engagement after dating for five years.",
+        "translation": "交往五年后，他们决定宣布订婚。",
+        "role": "婚姻状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "management",
+        "tip": "尾缀都是 -agement，但 manage 是管理，engage 是参与互动，注意词根的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "commitment",
+        "scenario": "强调内心做出的长期承诺与承担。"
+      },
+      {
+        "word": "involvement",
+        "scenario": "侧重于过程中的卷入程度和参与度。"
+      }
+    ],
+    "memory_hook": "engage（参与/订婚）加名词后缀 ment，既指互联网互动，也指浪漫的订婚。",
+    "pos": "n."
+  },
+  {
+    "id": 1184,
+    "word": "marry",
+    "phonetic": "/ˈmæri/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "两个人手拉手走进婚姻的殿堂，结为合法伴侣。",
+      "imagery": "牧师面前，新郎新娘交换戒指，宣誓‘我愿意’。那一刻你们的人生轨迹正式重叠，从‘我和你’变成‘我们’。"
+    },
+    "usages": [
+      {
+        "chunk": "get married",
+        "sentence": "They are planning to get married next spring.",
+        "translation": "他们计划明年春天结婚。",
+        "role": "常用搭配"
+      },
+      {
+        "chunk": "marry for love",
+        "sentence": "She believes it is essential to marry for love, not money.",
+        "translation": "她认为因为爱情而不是为了金钱结婚至关重要。",
+        "role": "婚恋观念"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "merry",
+        "tip": "发音完全相同（同音词），但 merry 是‘快乐的’（如 Merry Christmas），marry 是‘结婚’。"
+      },
+      {
+        "word": "matrix",
+        "tip": "形似而已，matrix 是矩阵，别把 marry 认成了它。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wed",
+        "scenario": "偏书面或新闻体，常用于 headlines 中（如 wedded）。"
+      },
+      {
+        "word": "tie the knot",
+        "scenario": "地道习语，字面是‘系死结’，即结E良缘。"
+      }
+    ],
+    "memory_hook": "记住买（buy）东西要花钱，而 marry 带有字母 r-r，就像两枚紧紧相依的结婚戒指。",
+    "pos": "v."
+  },
+  {
+    "id": 1185,
+    "word": "marriage",
+    "phonetic": "/ˈmærɪdʒ/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "婚姻不仅是一张纸，更是柴米油盐交织出的长期生活状态。",
+      "imagery": "厨房里飘出饭菜香，两个人并肩坐在沙发上一起看电视，甚至偶尔为谁洗碗斗嘴。这就是 marry 延伸出来的整段婚姻生活或合法夫妻关系。"
+    },
+    "usages": [
+      {
+        "chunk": "save a marriage",
+        "sentence": "They went to counseling in an effort to save their marriage.",
+        "translation": "他们去做心理咨询，试图挽救他们的婚姻。",
+        "role": "情感危机"
+      },
+      {
+        "chunk": "happy marriage",
+        "sentence": "Communication and trust are the foundation of a happy marriage.",
+        "translation": "沟通和信任是幸福婚姻的基础。",
+        "role": "核心基石"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "message",
+        "tip": "尾缀都是 -age，但 message 是信息，marriage 是婚姻，千万别混淆词义。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "matrimony",
+        "scenario": "非常正式、偏法律或宗教性质的婚姻说法。"
+      },
+      {
+        "word": "union",
+        "scenario": "强调两个人结合形成的整体或联盟。"
+      }
+    ],
+    "memory_hook": "marry 变名词要去掉 y 加 -riage，婚姻需要双方共同经营和包容。",
+    "pos": "n."
+  },
+  {
+    "id": 1186,
+    "word": "married",
+    "phonetic": "/ˈmærid/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "代表名花有主，手指上有戒指，状态是‘已婚’。",
+      "imagery": "填表格时，在 marital status 那一栏毫不犹豫地勾选了‘Married’，左手无名指上有一道浅浅的白色戒痕。"
+    },
+    "usages": [
+      {
+        "chunk": "happily married",
+        "sentence": "They have been happily married for over twenty years.",
+        "translation": "他们幸福地结婚二十多年了。",
+        "role": "生活状态"
+      },
+      {
+        "chunk": "get married to",
+        "sentence": "He got married to his college sweetheart.",
+        "translation": "他和大学时代的甜心结婚了。",
+        "role": "状态转化"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "merry",
+        "tip": "拼写只差一个字母（a变e），但 married 是已婚，merry 是高兴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hitched",
+        "scenario": "口语化表达，像套上缰绳一样表示‘已经结婚了’。"
+      },
+      {
+        "word": "espoused",
+        "scenario": "极其正式的书面用语，指已结连理的。"
+      }
+    ],
+    "memory_hook": "marry 的过去分词作形容词，看到末尾 -ied 就知道已经是‘已婚’状态。",
+    "pos": "adj."
+  },
+  {
+    "id": 1187,
+    "word": "spouse",
+    "phonetic": "/spaʊs/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "法律上承认的那个与你共度一生的合法伴侣（丈夫或妻子）。",
+      "imagery": "在机场海关填表时，看到‘Spouse Name’一栏，心里默念的就是那个每天和你睡在一张床上的合法另一半。"
+    },
+    "usages": [
+      {
+        "chunk": "accompanying spouse",
+        "sentence": "The visa allows the holder to bring an accompanying spouse.",
+        "translation": "该签证允许持有人携带随行配偶。",
+        "role": "官方签证"
+      },
+      {
+        "chunk": "notify your spouse",
+        "sentence": "Please remember to notify your spouse about the schedule change.",
+        "translation": "请记得把日程变动通知你的伴侣。",
+        "role": "日常事务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "house",
+        "tip": "押韵词！house 是房子，spouse 是房子里那个合法伴侣。"
+      },
+      {
+        "word": "source",
+        "tip": "字母顺序容易眼花，source 是来源，spouse 是配偶。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "partner",
+        "scenario": "现代常用，涵盖范围更广，包括未婚同居或同性伴侣。"
+      },
+      {
+        "word": "husband / wife",
+        "scenario": "最日常、具体的称呼，明确指明性别。"
+      }
+    ],
+    "memory_hook": "住在同一个 house（房子）里的 spouse（配偶），共享柴米油盐。",
+    "pos": "n."
+  },
+  {
+    "id": 1188,
+    "word": "couple",
+    "phonetic": "/ˈkʌpl/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "成双成对的两个人，或者泛指‘两三个、几个’。",
+      "imagery": "公园长椅上依偎着一对情侣，或者去超市买东西顺手拿了‘a couple of’（两三个）苹果。脑海里闪现的都是‘2’这个数字的概念。"
+    },
+    "usages": [
+      {
+        "chunk": "a young couple",
+        "sentence": "A young couple just moved into the apartment next door.",
+        "translation": "一对年轻夫妇刚搬到隔壁公寓。",
+        "role": "情侣夫妻"
+      },
+      {
+        "chunk": "a couple of days",
+        "sentence": "I will be away on a business trip for a couple of days.",
+        "translation": "我要出差两三天。",
+        "role": "数量表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cap",
+        "tip": "不要把 couple（情侣/双）和帽子 cap 或 cup 搞混，结构和发音差很多。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pair",
+        "scenario": "侧重于指成双成对的物品或有共性的两个事物。"
+      },
+      {
+        "word": "few",
+        "scenario": "当表示‘两三个’时，可以和 a few 互换使用。"
+      }
+    ],
+    "memory_hook": "卡片上有 couple（两个）人，就像一对双胞胎或情侣，数量通常是两个。",
+    "pos": "n."
+  },
+  {
+    "id": 1189,
+    "word": "double",
+    "phonetic": "/ˈdʌbl/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "翻倍，变成原来的两份，或者一物具有两面性。",
+      "imagery": "原本只有一杯咖啡，服务员不小心给倒成了满满的两杯，分量直接 x2。或者照镜子时看到一个一模一样的自己（分身/替身）。"
+    },
+    "usages": [
+      {
+        "chunk": "double check",
+        "sentence": "Always double check your answers before submitting the test.",
+        "translation": "交卷前务必仔细核对（检查两遍）你的答案。",
+        "role": "核对确认"
+      },
+      {
+        "chunk": "double the size",
+        "sentence": "The company plans to double the size of its workforce.",
+        "translation": "该公司计划将员工规模扩大一倍。",
+        "role": "规模翻倍"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trouble",
+        "tip": "韵脚完全一样，但 trouble 是麻烦，double 是双倍，首字母一个 t 一个 d。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "twice",
+        "scenario": "强调次数或数量上的两倍。"
+      },
+      {
+        "word": "duplicate",
+        "scenario": "正式用语，指复制一份完全一模一样的副本。"
+      }
+    ],
+    "memory_hook": "被 trouble（麻烦）缠上，痛苦直接 double（翻倍），押韵好记。",
+    "pos": "adj. / v. / n."
+  },
+  {
+    "id": 1190,
+    "word": "divorce",
+    "phonetic": "/dɪˈvɔːs/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "曾经合二为一的两个人正式分道扬镳，解除婚姻契约。",
+      "imagery": "民政局门口，曾经戴着戒指的双手各自向相反方向走去，红本本换成了绿本本（或离婚协议书），各过各的。"
+    },
+    "usages": [
+      {
+        "chunk": "file for divorce",
+        "sentence": "After years of disagreement, they decided to file for divorce.",
+        "translation": "经过多年的意见不合，他们决定起诉离婚。",
+        "role": "法律动作"
+      },
+      {
+        "chunk": "get a divorce",
+        "sentence": "Their parents got a divorce when they were young.",
+        "translation": "他们的父母在她很小的时候就离婚了。",
+        "role": "状态结果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "devour",
+        "tip": "devour 是狼吞虎咽，divorce 是离婚，别把 -vorce 和 -vour 弄混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "separation",
+        "scenario": "指分居或婚姻关系的破裂，不一定走完法律离婚程序。"
+      },
+      {
+        "word": "annulment",
+        "scenario": "法律层面的婚姻无效，相当于从头到尾没结过婚。"
+      }
+    ],
+    "memory_hook": "‘底房死’（divorce），曾经的共同住房分开了，婚姻走到尽头。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1191,
+    "word": "boundary",
+    "phonetic": "/ˈbaʊndəri/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "划定底线、不容别人轻易践踏的边界或围栏。",
+      "imagery": "两块农田之间用矮石墙隔开的界限，或者你在人际交往中对别人说‘请不要越过这条线’的安全距离。心里有一道清晰的护城河。"
+    },
+    "usages": [
+      {
+        "chunk": "set boundaries",
+        "sentence": "It is important to set healthy boundaries in relationships.",
+        "translation": "在人际关系中设定健康的界限是很重要的。",
+        "role": "心理防线"
+      },
+      {
+        "chunk": "push the boundaries",
+        "sentence": "Artists always try to push the boundaries of traditional design.",
+        "translation": "艺术家总是试图打破传统设计的边界。",
+        "role": "突破创新"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bundling",
+        "tip": "形似而已，bundling 是捆绑销售，boundary 是边界。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "border",
+        "scenario": "多指地理上的国界或省市交界处。"
+      },
+      {
+        "word": "limit",
+        "scenario": "侧重于数量、程度或行为的最高限制。"
+      }
+    ],
+    "memory_hook": "bind（捆绑/限制）的名词变体加 ary，像一圈围栏把你包（bound）在里面，形成清晰边界。",
+    "pos": "n."
+  },
+  {
+    "id": 1192,
+    "word": "border",
+    "phonetic": "/ˈbɔːrdər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "划定地盘的边界线，或是贴着边缘游走",
+      "imagery": "想象你在纸上画地图，用粗黑笔画出的国家分界线；或者你在切蛋糕时，刀子紧紧贴着盘子的内侧边缘滑过。"
+    },
+    "usages": [
+      {
+        "chunk": "cross the border",
+        "sentence": "Thousands of travelers cross the border every single day.",
+        "translation": "每天有成千上万的旅客穿过边境。",
+        "role": "跨越边界"
+      },
+      {
+        "chunk": "border on",
+        "sentence": "His strange behavior bordered on madness.",
+        "translation": "他的古怪行为简直跟发疯差不多了。",
+        "role": "近乎、濒临"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "order",
+        "tip": "少了一个开头的b。order是秩序或点单，border是加了b的边界。"
+      },
+      {
+        "word": "board",
+        "tip": "字母顺序不同。board是木板或登机，border中间多了er表示边缘。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "boundary",
+        "scenario": "更偏向抽象或科学地理上的分界线。"
+      },
+      {
+        "word": "edge",
+        "scenario": "指具体的物体边缘，不如border有政治领土感。"
+      }
+    ],
+    "memory_hook": "bo（伯伯）在 der（地儿）划了一条边界线，告诉别人这是他的地盘。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1193,
+    "word": "order",
+    "phonetic": "/ˈɔːrdər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "把乱七八糟的东西码得整整齐齐，或者下达命令",
+      "imagery": "想象超市理货员把货架上的饮料瓶排得整齐划一；或者高级餐厅里，服务员拿着小本子记下你点的菜。"
+    },
+    "usages": [
+      {
+        "chunk": "in order",
+        "sentence": "Please make sure all your documents are in order before you leave.",
+        "translation": "请确保你离开前所有文件都井井有条。",
+        "role": "井然有序"
+      },
+      {
+        "chunk": "order a coffee",
+        "sentence": "I'd like to order a large iced coffee, please.",
+        "translation": "我想点一杯大杯冰咖啡。",
+        "role": "点餐"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "border",
+        "tip": "比order多了一个前缀b，意思变成了边界。"
+      },
+      {
+        "word": "folder",
+        "tip": "folder是文件夹，押韵但不小心容易把f当成o。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sequence",
+        "scenario": "强调先后发生的顺序，而order更强调整齐或指令。"
+      },
+      {
+        "word": "command",
+        "scenario": "当作动词“命令”时，比order语气更强硬霸气。"
+      }
+    ],
+    "memory_hook": "or（或者）der（得）把东西整理好，否则就要乱套了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1194,
+    "word": "edge",
+    "phonetic": "/edʒ/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "物体最尖锐或最外围的那个边缘，带点危险气息",
+      "imagery": "想象你站在悬崖的最边上，脚趾头已经悬空；或者厨房里那把磨得发亮的菜刀锋利无比的刀刃。"
+    },
+    "usages": [
+      {
+        "chunk": "on the edge",
+        "sentence": "He looked nervous, living on the edge of a breakthrough.",
+        "translation": "他看起来很紧张，正处于突破的边缘。",
+        "role": "在边缘"
+      },
+      {
+        "chunk": "cutting edge",
+        "sentence": "This company uses cutting edge technology.",
+        "translation": "这家公司使用尖端技术。",
+        "role": "尖端、最前沿"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "age",
+        "tip": "发音完全不同，age是年龄，edge开头是e，指边缘。"
+      },
+      {
+        "word": "egg",
+        "tip": "字形有点像，egg是鸡蛋，edge是边缘，别看错了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "border",
+        "scenario": "border像国界线，而edge更像桌子边、悬崖边这种具体轮廓。"
+      },
+      {
+        "word": "rim",
+        "scenario": "专门指圆形物体（如杯子、车轮）的边缘。"
+      }
+    ],
+    "memory_hook": "E（额）的 g（哥）站在悬崖的边缘，吓得直冒冷汗。",
+    "pos": "n."
+  },
+  {
     "id": 1195,
     "word": "margin",
     "phonetic": "/ˈmɑːrdʒɪn/",
@@ -943,6 +1973,236 @@
       }
     ],
     "memory_hook": "写 CSS 的人秒懂：margin 就是四周留出的“边空”——纸上叫页边距，账上叫利润空间，赛场上叫领先余量。",
+    "pos": "n."
+  },
+  {
+    "id": 1196,
+    "word": "horizon",
+    "phonetic": "/həˈraɪzn/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "天地相交的那条无限延伸的远方地平线",
+      "imagery": "站在海滩上眺望，大海和天空在极远处融为一体的那条线，太阳就是从那里缓缓升起的。"
+    },
+    "usages": [
+      {
+        "chunk": "on the horizon",
+        "sentence": "New economic troubles are looming on the horizon.",
+        "translation": "新的经济麻烦正在地平线上隐现（即即将发生）。",
+        "role": "即将来临"
+      },
+      {
+        "chunk": "broaden one's horizons",
+        "sentence": "Traveling abroad can greatly broaden your horizons.",
+        "translation": "出国旅游能大大拓宽你的眼界。",
+        "role": "开阔眼界"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "horizontal",
+        "tip": "horizon的形容词形式，意思是水平的，词根完全一样。"
+      },
+      {
+        "word": "hurricane",
+        "tip": "飓风，首字母都是h，容易在快速阅读时看混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "skyline",
+        "scenario": "指城市建筑勾勒出的天际线，而horizon是大自然的天地线。"
+      },
+      {
+        "word": "view",
+        "scenario": "view指眼前的风景，horizon更强调远处的视野极限。"
+      }
+    ],
+    "memory_hook": "ho（喝）rizon（日出）时，太阳从天地交汇的地平线升起。",
+    "pos": "n."
+  },
+  {
+    "id": 1197,
+    "word": "create",
+    "phonetic": "/kriˈeɪt/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "从无到有，凭空把新东西变出来",
+      "imagery": "女娲捏土造人，或者上帝在虚无中变出光和万物，那种创造生命和世界的魔法感。"
+    },
+    "usages": [
+      {
+        "chunk": "create a job",
+        "sentence": "The new factory will create hundreds of local jobs.",
+        "translation": "新工厂将创造数百个本地就业岗位。",
+        "role": "创造（岗位等）"
+      },
+      {
+        "chunk": "create a problem",
+        "sentence": "His careless mistake created a huge problem for the team.",
+        "translation": "他粗心的失误给团队制造了一个大麻烦。",
+        "role": "造成、产生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "creator",
+        "tip": "结尾加了or，变成创造者、创作者。"
+      },
+      {
+        "word": "cheat",
+        "tip": "作弊，长得很像但中间字母不同，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "generate",
+        "scenario": "常用于产生能量、数据、收入等机械或系统性产出。"
+      },
+      {
+        "word": "produce",
+        "scenario": "强调批量生产制造，而create更有艺术或从无到有的创新感。"
+      }
+    ],
+    "memory_hook": "c（看）reate（热腾腾）的艺术品被凭空创造出来了。",
+    "pos": "v."
+  },
+  {
+    "id": 1198,
+    "word": "creative",
+    "phonetic": "/kriˈeɪtɪv/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "脑洞大开，总能想出新点子的",
+      "imagery": "广告公司开创意会时，一个人突然拍大腿，头顶像亮起灯泡一样想出了一个绝妙的广告创意。"
+    },
+    "usages": [
+      {
+        "chunk": "creative thinking",
+        "sentence": "We need more creative thinking to solve this complex issue.",
+        "translation": "我们需要更多创造性思维来解决这个复杂问题。",
+        "role": "创造性思维"
+      },
+      {
+        "chunk": "creative writer",
+        "sentence": "She works as a creative writer for a major magazine.",
+        "translation": "她在一家大杂志社担任创意撰稿人。",
+        "role": "创意工作者"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "create",
+        "tip": "create是动词，creative是形容词，注意词性转换。"
+      },
+      {
+        "word": "creature",
+        "tip": "生物，拼写前半部分一样，极易看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "imaginative",
+        "scenario": "强调富有想象力，常用于描述文学或艺术构思。"
+      },
+      {
+        "word": "innovative",
+        "scenario": "更偏向商业和科技领域的革新与突破。"
+      }
+    ],
+    "memory_hook": "create（创造）加上 tive，就变成了有创造力的奇思妙想。",
+    "pos": "adj."
+  },
+  {
+    "id": 1199,
+    "word": "creativity",
+    "phonetic": "/ˌkriːeɪˈtɪvəti/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "源源不断涌现的创造力和灵气",
+      "imagery": "画家面对空白画布时，脑子里像泉水一样喷涌而出的灵感和艺术细胞。"
+    },
+    "usages": [
+      {
+        "chunk": "spark creativity",
+        "sentence": "Art classes help spark children's creativity.",
+        "translation": "美术课有助于激发孩子们的创造力。",
+        "role": "激发创造力"
+      },
+      {
+        "chunk": "lack of creativity",
+        "sentence": "The design suffered from a total lack of creativity.",
+        "translation": "这个设计严重缺乏新意。",
+        "role": "缺乏创造力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "creature",
+        "tip": "都有creati开头，但creature结尾是ure，creativity结尾是ity名词后缀。"
+      },
+      {
+        "word": "activity",
+        "tip": "词尾完全押韵，容易把前面的词根记混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "imagination",
+        "scenario": "指纯粹的想象力，creativity更强调把想法做出来的创造力。"
+      },
+      {
+        "word": "originality",
+        "scenario": "强调原创性与独特性，不落俗套。"
+      }
+    ],
+    "memory_hook": "creative（有创意的）加上名词后缀ity，就是满溢出来的创造力。",
+    "pos": "n."
+  },
+  {
+    "id": 1200,
+    "word": "creature",
+    "phonetic": "/ˈkriːtʃər/",
+    "unit": 24,
+    "core_vibe": {
+      "summary": "被造物主创造出来的有血有肉的活物",
+      "imagery": "森林深处突然窜出来一只小鹿，或者深海里游过一只从未见过的奇特发光鱼类。"
+    },
+    "usages": [
+      {
+        "chunk": "living creature",
+        "sentence": "Every living creature deserves to be treated with respect.",
+        "translation": "每一个有生命的生物都值得被尊重。",
+        "role": "生灵、活物"
+      },
+      {
+        "chunk": "creature of habit",
+        "sentence": "He is a creature of habit and eats the exact same breakfast daily.",
+        "translation": "他是个习惯的奴隶，每天雷打不动吃一模一样的早餐。",
+        "role": "习惯的奴隶"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "creator",
+        "tip": "creator是造物主（动词加or），creature是被造出来的生物（加ure）。"
+      },
+      {
+        "word": "feature",
+        "tip": "长相极像，feature是特征，creature是生物。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "animal",
+        "scenario": "特指动物，而creature可以包括神话生物或泛指一切活物。"
+      },
+      {
+        "word": "being",
+        "scenario": "多用于human being或alien being等存在体。"
+      }
+    ],
+    "memory_hook": "create（创造）出来的 ture（图儿）变成了一个个有血有肉的生物。",
     "pos": "n."
   }
 ]
