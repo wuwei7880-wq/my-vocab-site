@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1851,
+    "word": "clarify",
+    "phonetic": "/ˈklærɪfaɪ/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "把一团浆糊的话说人话，瞬间拨云见日。",
+      "imagery": "浑浊的黄河水加入了明矾，杂质慢慢沉淀，水变得清澈见底，让人一眼看穿底牌。"
+    },
+    "usages": [
+      {
+        "chunk": "clarify a point",
+        "sentence": "Could you please clarify what you meant by that statement?",
+        "translation": "你能解释清楚你那句话究竟是什么意思吗？",
+        "role": "澄清观点"
+      },
+      {
+        "chunk": "clarify the situation",
+        "sentence": "He called a meeting to clarify the situation.",
+        "translation": "他召集了一次会议来澄清目前的局势。",
+        "role": "澄清局势"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "classify",
+        "tip": "中间是 ss 字母，意思是“分类”，不要看成让事情变清楚的 clarify。"
+      },
+      {
+        "word": "satisfy",
+        "tip": "词尾都是 ify，但前面是 satis（满足），意思是“使满意”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "explain",
+        "scenario": "把复杂的原理或过程讲给别人听。"
+      },
+      {
+        "word": "clarify",
+        "scenario": "把误解、模糊、含糊不清的地方说得明明白白。"
+      }
+    ],
+    "memory_hook": "clar（清楚，像 clear）+ fy（使……化）= 使之变清楚，澄清误会。",
+    "pos": "v."
+  },
+  {
+    "id": 1852,
+    "word": "explain",
+    "phonetic": "/ɪkˈspleɪn/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "把缠绕在一起的乱麻，一根根抽丝剥茧讲明白。",
+      "imagery": "物理老师站在黑板前，拿着粉笔把复杂的相对论公式一步步拆解，直到全班同学都恍然大悟点头。"
+    },
+    "usages": [
+      {
+        "chunk": "explain why",
+        "sentence": "Can you explain why you are late again?",
+        "translation": "你能解释一下你为什么又迟到了吗？",
+        "role": "解释原因"
+      },
+      {
+        "chunk": "explain clearly",
+        "sentence": "The manual explains clearly how to assemble the desk.",
+        "translation": "说明书里清清楚楚地解释了怎么组装这个书桌。",
+        "role": "清楚地解释"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exclaim",
+        "tip": "把 p 换成 m，意思是“惊呼/大叫”，是情绪激动地喊出来。"
+      },
+      {
+        "word": "explore",
+        "tip": "意思是“探索”，别和用来解释的 explain 搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "describe",
+        "scenario": "侧重描绘外在长相、形状或细节。"
+      },
+      {
+        "word": "explain",
+        "scenario": "侧重讲清原因、原理或怎么做，让人听懂。"
+      }
+    ],
+    "memory_hook": "ex（向外）+ plain（平坦的）= 把褶皱、复杂的东西摊平了讲，让人一听就懂。",
+    "pos": "v."
+  },
+  {
+    "id": 1853,
+    "word": "explanation",
+    "phonetic": "/ˌekspləˈneɪʃn/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "长篇大论的解释说明，交代的底牌和借口。",
+      "imagery": "男朋友深夜回家，站在玄关处，双手叉腰，开始对你进行长达半小时的“迟到合理性陈述”。"
+    },
+    "usages": [
+      {
+        "chunk": "require an explanation",
+        "sentence": "Your mistake requires a formal explanation.",
+        "translation": "你犯的这个错误需要一个正式的解释。",
+        "role": "需要解释"
+      },
+      {
+        "chunk": "logical explanation",
+        "sentence": "There is no logical explanation for this strange phenomenon.",
+        "translation": "这种奇怪的现象没有任何符合逻辑的解释。",
+        "role": "合理的解释"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exploration",
+        "tip": "词根是 explore（探索），名词是探险，别跟 explanation 的解释混了。"
+      },
+      {
+        "word": "expectations",
+        "tip": "意思是“期望/期待”，拼写极像但意思完全南辕北辙。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reason",
+        "scenario": "指事情背后的原因或理由。"
+      },
+      {
+        "word": "explanation",
+        "scenario": "指说出来的具体解释、说明或辩解话语。"
+      }
+    ],
+    "memory_hook": "explain 的名词形式，把动词后缀变成 ation，就是“解释、说明、借口”本尊。",
+    "pos": "n."
+  },
+  {
+    "id": 1854,
+    "word": "dust",
+    "phonetic": "/dʌst/",
+    "unit": 38,
+    "core_vibe": {
+      "summary": "岁月沉积在家里的细小灰尘，抹一把一手的灰。",
+      "imagery": "阳光从老旧窗帘的缝隙斜射进来，空气中无数细小的微尘颗粒在光柱里疯狂上下翻滚跳舞。"
+    },
+    "usages": [
+      {
+        "chunk": "dust the furniture",
+        "sentence": "I need to dust the furniture before the weekend party.",
+        "translation": "我需要在周末派对前把家具上的灰尘擦一擦。",
+        "role": "拂去灰尘"
+      },
+      {
+        "chunk": "bite the dust",
+        "sentence": "The old company finally bit the dust after years of debt.",
+        "translation": "这家老公司在多年的债务重压下最终倒闭破产了。",
+        "role": "一败涂地/倒闭"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dusk",
+        "tip": "s 后面是 k，意思是“黄昏/傍晚”，和灰尘 dust 只有一字之差。"
+      },
+      {
+        "word": "dest",
+        "tip": "这不是个标准词，别和 destination 的缩写搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "powder",
+        "scenario": "指高级的、均匀的粉末（如面粉、药粉）。"
+      },
+      {
+        "word": "dust",
+        "scenario": "指脏兮兮的、落在各处细小的灰尘或土渣。"
+      }
+    ],
+    "memory_hook": "联想大叔（d-u-s-t）在老屋子里扫地，扫出一堆厚厚的灰尘。",
+    "pos": "n. / v."
+  }
+]

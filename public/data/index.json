@@ -12761,11 +12761,221 @@
     "unit": 37
   },
   {
+    "id": 1824,
+    "word": "reserve",
+    "phonetic": "/rɪˈzɜːv/",
+    "summary": "先把东西留着不用，或者订个座位",
+    "unit": 37
+  },
+  {
+    "id": 1825,
+    "word": "reservation",
+    "phonetic": "/ˌrezəˈveɪʃn/",
+    "summary": "预订的座位房间，或者心里存有的疑虑",
+    "unit": 37
+  },
+  {
+    "id": 1826,
+    "word": "conserve",
+    "phonetic": "/kənˈsɜːv/",
+    "summary": "省着点用，别挥霍，保护好自然资源",
+    "unit": 37
+  },
+  {
+    "id": 1827,
+    "word": "conservative",
+    "phonetic": "/kənˈsɜːvətɪv/",
+    "summary": "思想老派、穿衣保守，或者估计得比较留有余地",
+    "unit": 37
+  },
+  {
+    "id": 1828,
+    "word": "observe",
+    "phonetic": "/əbˈzɜːv/",
+    "summary": "睁大眼睛静静看、暗中观察，或者遵守规矩",
+    "unit": 37
+  },
+  {
+    "id": 1829,
+    "word": "observation",
+    "phonetic": "/ˌɒbzəˈveɪʃn/",
+    "summary": "观察的结果，或者随口发表的高见",
+    "unit": 37
+  },
+  {
+    "id": 1830,
+    "word": "observer",
+    "phonetic": "/əbˈzɜːvə(r)/",
+    "summary": "站在旁边冷眼旁观的局外人、观察员",
+    "unit": 37
+  },
+  {
+    "id": 1831,
+    "word": "obtain",
+    "phonetic": "/əbˈteɪn/",
+    "summary": "千方百计搞到手、获得某个东西或资格",
+    "unit": 37
+  },
+  {
+    "id": 1832,
+    "word": "attain",
+    "phonetic": "/əˈteɪn/",
+    "summary": "历经千辛万苦终于达到了某个目标或高度",
+    "unit": 37
+  },
+  {
+    "id": 1833,
+    "word": "attainment",
+    "phonetic": "/əˈteɪnmənt/",
+    "summary": "好不容易修成正果的成就、造诣或获得",
+    "unit": 37
+  },
+  {
+    "id": 1834,
+    "word": "attainable",
+    "phonetic": "/əˈteɪnəbl/",
+    "summary": "踮起脚尖就能够得着的，指目标切实可行。",
+    "unit": 37
+  },
+  {
+    "id": 1835,
+    "word": "entertain",
+    "phonetic": "/ˌentəˈteɪn/",
+    "summary": "把人伺候得高高兴兴的，提供娱乐或盛情招待。",
+    "unit": 37
+  },
+  {
+    "id": 1836,
+    "word": "entertainment",
+    "phonetic": "/ˌentəˈteɪnmənt/",
+    "summary": "让人放松消遣的娱乐活动或消遣品。",
+    "unit": 37
+  },
+  {
+    "id": 1837,
+    "word": "maintain",
+    "phonetic": "/meɪnˈteɪn/",
+    "summary": "死死托住、不让它垮掉，维持原样或保持水平。",
+    "unit": 37
+  },
+  {
+    "id": 1838,
+    "word": "maintenance",
+    "phonetic": "/ˈmeɪntənəns/",
+    "summary": "为了不出毛病而进行的日常维护、修理或抚养费。",
+    "unit": 37
+  },
+  {
+    "id": 1839,
+    "word": "sustain",
+    "phonetic": "/səˈsteɪn/",
+    "summary": "从底下稳稳托住，给它源源不断的能量去支撑下去。",
+    "unit": 37
+  },
+  {
+    "id": 1840,
+    "word": "sustainable",
+    "phonetic": "/səˈsteɪnəbl/",
+    "summary": "能够长久持续的、不透支未来的环保与发展模式。",
+    "unit": 37
+  },
+  {
+    "id": 1841,
+    "word": "contain",
+    "phonetic": "/kənˈteɪn/",
+    "summary": "四面八方兜住，把东西装在里面或极力克制情绪。",
+    "unit": 37
+  },
+  {
+    "id": 1842,
+    "word": "container",
+    "phonetic": "/kənˈteɪnə(r)/",
+    "summary": "用来装东西的各种容器、罐子或巨大的货柜。",
+    "unit": 37
+  },
+  {
+    "id": 1843,
+    "word": "retain",
+    "phonetic": "/rɪˈteɪn/",
+    "summary": "千方百计留住、不让它流失或忘掉。",
+    "unit": 37
+  },
+  {
+    "id": 1844,
+    "word": "remain",
+    "phonetic": "/rɪˈmeɪn/",
+    "summary": "外界都在变，它雷打不动地留在原地。",
+    "unit": 37
+  },
+  {
+    "id": 1845,
+    "word": "remains",
+    "phonetic": "/rɪˈmeɪnz/",
+    "summary": "风干物燥，时间带走一切后剩下的残渣碎屑。",
+    "unit": 37
+  },
+  {
+    "id": 1846,
+    "word": "tidy",
+    "phonetic": "/ˈtaɪdi/",
+    "summary": "每一件东西都有自己的家，清清爽爽强迫症狂喜。",
+    "unit": 37
+  },
+  {
     "id": 1847,
     "word": "neat",
     "phonetic": "/niːt/",
     "summary": "利落干净、恰到好处——既能夸桌面整洁，也能夸点子“真妙”",
     "unit": 37
+  },
+  {
+    "id": 1848,
+    "word": "orderly",
+    "phonetic": "/ˈɔːdədli/",
+    "summary": "排队按规矩来，乱世中的绝对秩序感。",
+    "unit": 37
+  },
+  {
+    "id": 1849,
+    "word": "clean",
+    "phonetic": "/kliːn/",
+    "summary": "没有污渍，洗得透透的清白感。",
+    "unit": 37
+  },
+  {
+    "id": 1850,
+    "word": "cleaner",
+    "phonetic": "/ˈkliːnə(r)/",
+    "summary": "带着清洁工具到处拯救脏乱差的专业打扫人。",
+    "unit": 37
+  },
+  {
+    "id": 1851,
+    "word": "clarify",
+    "phonetic": "/ˈklærɪfaɪ/",
+    "summary": "把一团浆糊的话说人话，瞬间拨云见日。",
+    "unit": 38
+  },
+  {
+    "id": 1852,
+    "word": "explain",
+    "phonetic": "/ɪkˈspleɪn/",
+    "summary": "把缠绕在一起的乱麻，一根根抽丝剥茧讲明白。",
+    "unit": 38
+  },
+  {
+    "id": 1853,
+    "word": "explanation",
+    "phonetic": "/ˌekspləˈneɪʃn/",
+    "summary": "长篇大论的解释说明，交代的底牌和借口。",
+    "unit": 38
+  },
+  {
+    "id": 1854,
+    "word": "dust",
+    "phonetic": "/dʌst/",
+    "summary": "岁月沉积在家里的细小灰尘，抹一把一手的灰。",
+    "unit": 38
   },
   {
     "id": 3669,

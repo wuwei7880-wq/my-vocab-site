@@ -1010,6 +1010,1000 @@
     "pos": "v."
   },
   {
+    "id": 1824,
+    "word": "reserve",
+    "phonetic": "/rɪˈzɜːv/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "先把东西留着不用，或者订个座位",
+      "imagery": "就像你去高档餐厅，服务员在一张空桌子上立了个小牌子写着Reserved，这就是把好东西先占下、留着一会儿用。"
+    },
+    "usages": [
+      {
+        "chunk": "reserve a table",
+        "sentence": "I would like to reserve a table for two tonight.",
+        "translation": "我想今晚预订一张双人桌。",
+        "role": "餐厅订位"
+      },
+      {
+        "chunk": "reserve the right to",
+        "sentence": "The management reserves the right to refuse service.",
+        "translation": "管理方保留拒绝提供服务的权利。",
+        "role": "条款声明"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reverse",
+        "tip": "少了一个e的位置不同，reverse是倒车、反转，而reserve是预留。"
+      },
+      {
+        "word": "observe",
+        "tip": "词尾都是serve，但observe是观察，reserve是保留。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "book",
+        "scenario": "口语中最常用，指订机票、酒店或餐厅。"
+      },
+      {
+        "word": "keep",
+        "scenario": "最日常的保留、留下，不如reserve正式。"
+      }
+    ],
+    "memory_hook": "re（重新）+ serve（服务）-> 把服务重新安排好留给特定的人，即预留、保留。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1825,
+    "word": "reservation",
+    "phonetic": "/ˌrezəˈveɪʃn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "预订的座位房间，或者心里存有的疑虑",
+      "imagery": "打电话给酒店前台报上名字的那一瞬间，或者你心里对某个疯狂计划打鼓、有所保留的那个小疙瘩。"
+    },
+    "usages": [
+      {
+        "chunk": "make a reservation",
+        "sentence": "It is wise to make a reservation before going to that restaurant.",
+        "translation": "去那家餐厅前最好先订个位。",
+        "role": "出行必备"
+      },
+      {
+        "chunk": "without reservation",
+        "sentence": "I support this plan without reservation.",
+        "translation": "我毫无保留地支持这个计划。",
+        "role": "完全赞同"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conversation",
+        "tip": "后缀一样但前缀完全不同，conversation是对话，reservation是预订。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "booking",
+        "scenario": "网上订票订房时最常见的同义词。"
+      },
+      {
+        "word": "doubt",
+        "scenario": "当表示心理保留、疑虑时，等同于doubt或hesitation。"
+      }
+    ],
+    "memory_hook": "来自reserve的名词形式，动作是预留，结果就是一张预订凭证或心里的保留意见。",
+    "pos": "n."
+  },
+  {
+    "id": 1826,
+    "word": "conserve",
+    "phonetic": "/kənˈsɜːv/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "省着点用，别挥霍，保护好自然资源",
+      "imagery": "就像旱季里水缸见底，你每次舀水都只用一点点，小心翼翼地保护着剩下的水，这就是节约和保护。"
+    },
+    "usages": [
+      {
+        "chunk": "conserve energy",
+        "sentence": "Turn off lights when leaving to conserve energy.",
+        "translation": "离开时随手关灯以节约能源。",
+        "role": "环保日常"
+      },
+      {
+        "chunk": "conserve water",
+        "sentence": "Long-term droughts force farmers to conserve water.",
+        "translation": "长期干旱迫使农民节约用水。",
+        "role": "农业环保"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conservative",
+        "tip": "conserve是动词（节约），conservative是形容词（保守的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "save",
+        "scenario": "最口语的节省、拯救。"
+      },
+      {
+        "word": "preserve",
+        "scenario": "preserve侧重完好保存免受破坏，conserve侧重节约消耗。"
+      }
+    ],
+    "memory_hook": "con（全部）+ serve（保持）-> 把资源完完整整地全部保持住，不浪费，即节约与保护。",
+    "pos": "v."
+  },
+  {
+    "id": 1827,
+    "word": "conservative",
+    "phonetic": "/kənˈsɜːvətɪv/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "思想老派、穿衣保守，或者估计得比较留有余地",
+      "imagery": "老派的爷爷穿着洗得发白的中山装，坚决不肯用智能手机，觉得老祖宗的东西才靠谱，做事也求稳怕出错。"
+    },
+    "usages": [
+      {
+        "chunk": "conservative estimate",
+        "sentence": "This is a conservative estimate of our project cost.",
+        "translation": "这是我们项目成本的一个保守估计。",
+        "role": "商务估算"
+      },
+      {
+        "chunk": "conservative views",
+        "sentence": "My parents hold rather conservative views on marriage.",
+        "translation": "我父母对婚姻持有相当保守的观点。",
+        "role": "社会观念"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conversation",
+        "tip": "长相有点像，但conservative是保守，conversation是聊天，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "traditional",
+        "scenario": "侧重因循守旧、崇尚传统。"
+      },
+      {
+        "word": "cautious",
+        "scenario": "指数字估算或行事风格时，意为谨慎的、保守的。"
+      }
+    ],
+    "memory_hook": "从conserve（节约/守住）延伸而来，把旧东西死死守住不放的人，就是保守派。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 1828,
+    "word": "observe",
+    "phonetic": "/əbˈzɜːv/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "睁大眼睛静静看、暗中观察，或者遵守规矩",
+      "imagery": "动物学家趴在草丛里，举着望远镜一动不动地盯着狮子的一举一动，这就是细致入微的观察。"
+    },
+    "usages": [
+      {
+        "chunk": "observe the rules",
+        "sentence": "All employees must observe company safety rules.",
+        "translation": "所有员工必须遵守公司的安全规章制度。",
+        "role": "职场规范"
+      },
+      {
+        "chunk": "observe behavior",
+        "sentence": "Scientists observe animal behavior in the wild.",
+        "translation": "科学家在野外观察动物的行为。",
+        "role": "科学研究"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "absurd",
+        "tip": "发音和拼写容易眼花，absurd是荒谬的，observe是观察。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "watch",
+        "scenario": "普通的看，不如observe正式和专注。"
+      },
+      {
+        "word": "comply with",
+        "scenario": "当表示“遵守规矩”时，observe等于obey或comply。"
+      }
+    ],
+    "memory_hook": "ob（对着）+ serve（保持/关注）-> 眼睛一直死死盯着目标，既是观察，也是把规矩放在眼里去遵守。",
+    "pos": "v."
+  },
+  {
+    "id": 1829,
+    "word": "observation",
+    "phonetic": "/ˌɒbzəˈveɪʃn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "观察的结果，或者随口发表的高见",
+      "imagery": "侦探在笔记本上写下：‘死者指甲里有泥土’，这就是他敏锐观察得出的关键结论。"
+    },
+    "usages": [
+      {
+        "chunk": "under observation",
+        "sentence": "The patient is still under close medical observation.",
+        "translation": "该病人仍在接受密切的医学观察。",
+        "role": "医疗场景"
+      },
+      {
+        "chunk": "make an observation",
+        "sentence": "He made a sharp observation about current trends.",
+        "translation": "他对当前潮流发表了一个犀利的看法。",
+        "role": "观点表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "obsession",
+        "tip": "obsession是着迷、强迫症，observation是观察、评论，别弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "monitoring",
+        "scenario": "侧重持续的监控和监视。"
+      },
+      {
+        "word": "remark",
+        "scenario": "当指说出的观点时，相当于comment或remark。"
+      }
+    ],
+    "memory_hook": "observe的名词形式，不仅指看的过程，也指看出来的结果或观察意见。",
+    "pos": "n."
+  },
+  {
+    "id": 1830,
+    "word": "observer",
+    "phonetic": "/əbˈzɜːvə(r)/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "站在旁边冷眼旁观的局外人、观察员",
+      "imagery": "国际大选时，坐在投票站角落里拿着小本本记录、不参与投票的联合国监督员。"
+    },
+    "usages": [
+      {
+        "chunk": "independent observer",
+        "sentence": "Independent observers monitored the voting process.",
+        "translation": "独立观察员监督了投票过程。",
+        "role": "政治选举"
+      },
+      {
+        "chunk": "keen observer",
+        "sentence": "She is a keen observer of human nature.",
+        "translation": "她是一个对人性有着敏锐洞察的人。",
+        "role": "人物评价"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reservation",
+        "tip": "词根虽然相似，但observer指人（观察者），reservation指事（预订）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "watcher",
+        "scenario": "比较口语化的看客。"
+      },
+      {
+        "word": "spectator",
+        "scenario": "主要指体育赛事或表演的观众。"
+      }
+    ],
+    "memory_hook": "observe + er（人）= 负责观察的那个人，即观察员、旁观者。",
+    "pos": "n."
+  },
+  {
+    "id": 1831,
+    "word": "obtain",
+    "phonetic": "/əbˈteɪn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "千方百计搞到手、获得某个东西或资格",
+      "imagery": "你费尽周折、托人找关系，终于把梦寐以求的营业执照或签证盖上红章拿到了手里。"
+    },
+    "usages": [
+      {
+        "chunk": "obtain a license",
+        "sentence": "You must pass the test to obtain a driving license.",
+        "translation": "你必须通过考试才能获得驾照。",
+        "role": "办事流程"
+      },
+      {
+        "chunk": "obtain information",
+        "sentence": "Police are trying to obtain more information about the suspect.",
+        "translation": "警方正试图获取更多关于嫌疑人的信息。",
+        "role": "案件调查"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contain",
+        "tip": "con-是包含，ob-是努力去拿，obtain是获得。"
+      },
+      {
+        "word": "maintain",
+        "tip": "main是维持，obtain是获取，注意前缀差异。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "get",
+        "scenario": "万能的“得到”，极其口语化。"
+      },
+      {
+        "word": "acquire",
+        "scenario": "正式用语，侧重通过努力慢慢获得知识、技能或资产。"
+      }
+    ],
+    "memory_hook": "ob（去）+ tain（抓住）-> 一伸手把想要的东西牢牢抓回来，即获得、搞到。",
+    "pos": "v."
+  },
+  {
+    "id": 1832,
+    "word": "attain",
+    "phonetic": "/əˈteɪn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "历经千辛万苦终于达到了某个目标或高度",
+      "imagery": "登山队员双腿像灌了铅一样，一步步挪动，终于在精疲力竭时登上了雪山之巅。"
+    },
+    "usages": [
+      {
+        "chunk": "attain a goal",
+        "sentence": "Hard work is essential if you want to attain your goals.",
+        "translation": "如果你想实现目标，努力工作是必不可少的。",
+        "role": "励志成功"
+      },
+      {
+        "chunk": "attain success",
+        "sentence": "Not everyone who works hard will attain success.",
+        "translation": "并不是每个努力的人都能取得成功。",
+        "role": "人生感悟"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attract",
+        "tip": "attract是吸引（人或眼球），attain是达成（目标）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "achieve",
+        "scenario": "最常用的“达成目标、取得成就”。"
+      },
+      {
+        "word": "reach",
+        "scenario": "既可指物理上的到达，也可指达到某个水平或年龄。"
+      }
+    ],
+    "memory_hook": "at（向着）+ tain（握住）-> 一路向前终于把胜利的奖杯握在手里，即达成、实现。",
+    "pos": "v."
+  },
+  {
+    "id": 1833,
+    "word": "attainment",
+    "phonetic": "/əˈteɪnmənt/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "好不容易修成正果的成就、造诣或获得",
+      "imagery": "老教授书房墙上挂满了各种金光闪闪的荣誉证书和学位帽，这就是他一生学术造诣的结晶。"
+    },
+    "usages": [
+      {
+        "chunk": "educational attainment",
+        "sentence": "The report measures the educational attainment of students.",
+        "translation": "该报告评估了学生的教育成就水平。",
+        "role": "教育评估"
+      },
+      {
+        "chunk": "sense of attainment",
+        "sentence": "Completing the marathon gave him a huge sense of attainment.",
+        "translation": "完成马拉松给了他巨大的成就感。",
+        "role": "心理感受"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "attachment",
+        "tip": "attachment是附件或依恋，attainment是成就、造诣。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "achievement",
+        "scenario": "最地道的成就、功绩同义词。"
+      },
+      {
+        "word": "accomplishment",
+        "scenario": "强调个人才华或技能的修养与成就。"
+      }
+    ],
+    "memory_hook": "attain（达成）+ ment（名词后缀）-> 成功达成目标后收获的成果与造诣。",
+    "pos": "n."
+  },
+  {
+    "id": 1834,
+    "word": "attainable",
+    "phonetic": "/əˈteɪnəbl/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "踮起脚尖就能够得着的，指目标切实可行。",
+      "imagery": "就像超市货架上稍微有点高、但你稍微一蹦就能拿下来的那罐饼干，不是遥不可及的天上月。"
+    },
+    "usages": [
+      {
+        "chunk": "attainable goal",
+        "sentence": "We need to set attainable goals for the first quarter.",
+        "translation": "我们需要为第一季度设定切实可行的目标。",
+        "role": "目标设定"
+      },
+      {
+        "chunk": "easily attainable",
+        "sentence": "Success is not easily attainable without hard work.",
+        "translation": "不付出努力，成功是很难轻易实现的。",
+        "role": "难易程度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "obtainable",
+        "tip": "obtain 是侧重主动去获得的，attainable 侧重目标本身具备可达性。"
+      },
+      {
+        "word": "attemptable",
+        "tip": "attemptable 强调值得尝试，而 attainable 强调结果能够抓在手里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "achievable",
+        "scenario": "最直接的替换词，强调通过努力能完成任务。"
+      },
+      {
+        "word": "realistic",
+        "scenario": "强调不脱离实际，计划很接地气。"
+      }
+    ],
+    "memory_hook": "at（去）+ tain（抓）+ able（能...的），去努力抓，最后能抓在手里的，就是切合实际能达到的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1835,
+    "word": "entertain",
+    "phonetic": "/ˌentəˈteɪn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "把人伺候得高高兴兴的，提供娱乐或盛情招待。",
+      "imagery": "家里来了亲戚，你赶忙端茶倒水、讲笑话逗大家开心，或者在脑子里琢磨一个极其荒诞的奇思妙想。"
+    },
+    "usages": [
+      {
+        "chunk": "entertain guests",
+        "sentence": "She loves to cook and entertain guests on weekends.",
+        "translation": "她喜欢在周末做饭招待客人。",
+        "role": "待客之道"
+      },
+      {
+        "chunk": "entertain a thought",
+        "sentence": "I would never entertain the idea of quitting.",
+        "translation": "我绝不会产生辞职的念头。",
+        "role": "萌生想法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "entreat",
+        "tip": "结尾是 treat（对待），意思是恳求，别和逗乐子的 entertain 混了。"
+      },
+      {
+        "word": "intertwine",
+        "tip": "拼写长得很像，但 intertwine 意思是缠绕，不要眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "amuse",
+        "scenario": "侧重通过好玩的事让人开心、解闷。"
+      },
+      {
+        "word": "host",
+        "scenario": "强调作为主人盛情款待、举办宴会。"
+      }
+    ],
+    "memory_hook": "enter（进入）+ tain（拿/稳），把人逗得心花怒放，把他牢牢“拿捏”住，这就是娱乐和款待。",
+    "pos": "v."
+  },
+  {
+    "id": 1836,
+    "word": "entertainment",
+    "phonetic": "/ˌentəˈteɪnmənt/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "让人放松消遣的娱乐活动或消遣品。",
+      "imagery": "周末窝在沙发里刷短视频、看电影、玩游戏，把一整周工作的疲惫全部甩掉的快乐时光。"
+    },
+    "usages": [
+      {
+        "chunk": "form of entertainment",
+        "sentence": "Reading is my favorite form of entertainment.",
+        "translation": "阅读是我最喜欢的消遣方式。",
+        "role": "日常消遣"
+      },
+      {
+        "chunk": "live entertainment",
+        "sentence": "The restaurant offers live entertainment on Friday nights.",
+        "translation": "这家餐厅周五晚上提供现场娱乐表演。",
+        "role": "现场娱乐"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "environment",
+        "tip": "常因字母繁多被混淆，注意 environment 是环境，entertainment 是娱乐。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "amusement",
+        "scenario": "偏向游乐场、好玩的游戏带来的乐子。"
+      },
+      {
+        "word": "recreation",
+        "scenario": "多指健康的户外活动或业余爱好。"
+      }
+    ],
+    "memory_hook": "动词 entertain 加了名词后缀 ment，就变成了让人开心的“娱乐活动”本身。",
+    "pos": "n."
+  },
+  {
+    "id": 1837,
+    "word": "maintain",
+    "phonetic": "/meɪnˈteɪn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "死死托住、不让它垮掉，维持原样或保持水平。",
+      "imagery": "两只手稳稳端着一盆水，生怕它洒出来；或者定期给汽车做保养，让它一直能开。"
+    },
+    "usages": [
+      {
+        "chunk": "maintain a balance",
+        "sentence": "It is hard to maintain a balance between work and life.",
+        "translation": "在工作和生活之间维持平衡很难。",
+        "role": "维持平衡"
+      },
+      {
+        "chunk": "maintain contact",
+        "sentence": "We still maintain contact after graduation.",
+        "translation": "毕业后我们依然保持着联系。",
+        "role": "保持联系"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "obtain",
+        "tip": "后缀虽同是 tain，但 obtain 是主动去拿，maintain 是维持现状。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "keep",
+        "scenario": "最口语化的保持，怎么用都不出错。"
+      },
+      {
+        "word": "preserve",
+        "scenario": "侧重保护、免遭破坏或变质，多用于古迹或食物。"
+      }
+    ],
+    "memory_hook": "main（主要的）+ tain（抓），把最重要的东西紧紧抓在手里，从而维持它的完整。",
+    "pos": "v."
+  },
+  {
+    "id": 1838,
+    "word": "maintenance",
+    "phonetic": "/ˈmeɪntənəns/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "为了不出毛病而进行的日常维护、修理或抚养费。",
+      "imagery": "小区物业定期粉刷墙壁、检修电梯，或者你每个月给汽车做保养、给前任付抚养费。"
+    },
+    "usages": [
+      {
+        "chunk": "routine maintenance",
+        "sentence": "Regular maintenance can extend the life of your car.",
+        "translation": "定期保养可以延长你汽车的寿命。",
+        "role": "设备保养"
+      },
+      {
+        "chunk": "high maintenance",
+        "sentence": "My new houseplants are a bit high maintenance.",
+        "translation": "我新买的盆栽有点难伺候（需要精心打理）。",
+        "role": "难伺候的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "maintenence",
+        "tip": "常见拼写错误，注意中间是 n-a-n-c-e，不是 n-e-n-c-e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "upkeep",
+        "scenario": "指房屋、设备日常的 upkeep（保养费/维护）。"
+      },
+      {
+        "word": "servicing",
+        "scenario": "专指机器、车辆的专业检修服务。"
+      }
+    ],
+    "memory_hook": "由 maintain 变来，动词结尾的 tain 变成了 ten，再加 ance 名词后缀，意为“维护、保养”。",
+    "pos": "n."
+  },
+  {
+    "id": 1839,
+    "word": "sustain",
+    "phonetic": "/səˈsteɪn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "从底下稳稳托住，给它源源不断的能量去支撑下去。",
+      "imagery": "一根顶梁柱撑起整座房子的屋顶；或者长跑时靠着最后一口水，支撑你跑过终点。"
+    },
+    "usages": [
+      {
+        "chunk": "sustain life",
+        "sentence": "Water is necessary to sustain life on Earth.",
+        "translation": "水是维持地球生命所必需的。",
+        "role": "维持生命"
+      },
+      {
+        "chunk": "sustain losses",
+        "sentence": "The company sustained heavy losses this year.",
+        "translation": "这家公司今年遭受了惨重的损失。",
+        "role": "遭受打击"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contain",
+        "tip": "contain 是把东西关在里面，sustain 是在下面托住它。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "support",
+        "scenario": "最基础的支持，人或物都能用。"
+      },
+      {
+        "word": "uphold",
+        "scenario": "强调捍卫、支持原则或正义。"
+      }
+    ],
+    "memory_hook": "sus（在...下面）+ tain（托住），像双手在下面死死托住，撑住不让它垮掉。",
+    "pos": "v."
+  },
+  {
+    "id": 1840,
+    "word": "sustainable",
+    "phonetic": "/səˈsteɪnəbl/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "能够长久持续的、不透支未来的环保与发展模式。",
+      "imagery": "砍一棵树种两棵树，既能吃到果子，森林又不会被砍光，子孙后代也能接着用。"
+    },
+    "usages": [
+      {
+        "chunk": "sustainable development",
+        "sentence": "We must aim for sustainable economic growth.",
+        "translation": "我们的目标必须是可持续的经济增长。",
+        "role": "可持续发展"
+      },
+      {
+        "chunk": "sustainable energy",
+        "sentence": "The city is investing more in sustainable energy sources.",
+        "translation": "这座城市正在加大对可持续能源的投资。",
+        "role": "清洁能源"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "substantial",
+        "tip": "substantial 意思是大量的、实质的，字母长得很像但完全是两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enduring",
+        "scenario": "强调能经受时间考验、持久的。"
+      },
+      {
+        "word": "viable",
+        "scenario": "强调方案在商业或现实中行得通、可长期运作。"
+      }
+    ],
+    "memory_hook": "sustain（支撑）+ able（能...的），能一直被支撑下去的，就是“可持续的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1841,
+    "word": "contain",
+    "phonetic": "/kənˈteɪn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "四面八方兜住，把东西装在里面或极力克制情绪。",
+      "imagery": "一个带盖子的饭盒，把汤汤水水全关在里面；或者你拼命憋住笑，不让它在严肃场合喷出来。"
+    },
+    "usages": [
+      {
+        "chunk": "contain costs",
+        "sentence": "The government is trying to contain inflation.",
+        "translation": "政府正在极力控制通货膨胀。",
+        "role": "控制局面"
+      },
+      {
+        "chunk": "cannot contain excitement",
+        "sentence": "She couldn't contain her excitement when she won.",
+        "translation": "她获奖时激动得抑制不住自己的兴奋。",
+        "role": "克制情绪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "content",
+        "tip": "content 可以作名词表示内容或目录，动词 contain 则是容纳、包含。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "include",
+        "scenario": "指整体中包含某些部分，侧重成分。"
+      },
+      {
+        "word": "control",
+        "scenario": "强调把场面或情绪压制、约束住。"
+      }
+    ],
+    "memory_hook": "con（全部）+ tain（抓），把四面八方的东西全部抓在网里，也就是“包含、容纳”。",
+    "pos": "v."
+  },
+  {
+    "id": 1842,
+    "word": "container",
+    "phonetic": "/kənˈteɪnə(r)/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "用来装东西的各种容器、罐子或巨大的货柜。",
+      "imagery": "厨房里装面粉的塑料盒、外卖的打包盒，或者码头上那一个个巨大的标准集装箱。"
+    },
+    "usages": [
+      {
+        "chunk": "airtight container",
+        "sentence": "Store the cookies in an airtight container.",
+        "translation": "把饼干存放在密封容器里。",
+        "role": "保鲜容器"
+      },
+      {
+        "chunk": "shipping container",
+        "sentence": "Millions of shipping containers cross the ocean every year.",
+        "translation": "数以百万计的货运集装箱每年横渡大洋。",
+        "role": "货运集装箱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contractor",
+        "tip": "contractor 是承包商，container 是容器，别看错字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "holder",
+        "scenario": "指各种夹具、笔筒、托架等小物什。"
+      },
+      {
+        "word": "vessel",
+        "scenario": "多指大容器、舰艇或人体内的血管、导管。"
+      }
+    ],
+    "memory_hook": "contain（容纳）+ er（表物后缀），能把东西装进来的“容器/集装箱”。",
+    "pos": "n."
+  },
+  {
+    "id": 1843,
+    "word": "retain",
+    "phonetic": "/rɪˈteɪn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "千方百计留住、不让它流失或忘掉。",
+      "imagery": "海绵吸饱了水，紧紧锁在气孔里不掉出来；或者老板用高薪把公司里的核心技术大牛“留住”。"
+    },
+    "usages": [
+      {
+        "chunk": "retain information",
+        "sentence": "Older people may find it harder to retain new information.",
+        "translation": "老年人可能会觉得记住新信息更难一些。",
+        "role": "记忆保持"
+      },
+      {
+        "chunk": "retain customers",
+        "sentence": "It costs less to retain existing customers than find new ones.",
+        "translation": "留住老客户比寻找新客户花费更少。",
+        "role": "留住客户"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "obtain",
+        "tip": "obtain 是去拿来，retain 是拿到手之后一直留在手里不放。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "keep",
+        "scenario": "最日常的保留、留下。"
+      },
+      {
+        "word": "preserve",
+        "scenario": "强调原汁原味地保存、防止腐坏变质。"
+      }
+    ],
+    "memory_hook": "re（回/往后）+ tain（抓），往自己怀里使劲抓，把东西“保留、留存”在自己手里。",
+    "pos": "v."
+  },
+  {
+    "id": 1844,
+    "word": "remain",
+    "phonetic": "/rɪˈmeɪn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "外界都在变，它雷打不动地留在原地。",
+      "imagery": "想象所有人散会都走了，只有你一个人还死死钉在办公室的转椅上，保持着开会时的坐姿。"
+    },
+    "usages": [
+      {
+        "chunk": "remain silent",
+        "sentence": "She decided to remain silent during the heated argument.",
+        "translation": "在激烈的争吵中，她决定保持沉默。",
+        "role": "保持某种状态"
+      },
+      {
+        "chunk": "remain the same",
+        "sentence": "Despite all the changes, his core values remain the same.",
+        "translation": "尽管物是人非，他的核心价值观依然如故。",
+        "role": "维持不变"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "domain",
+        "tip": "前面多了一个 d，意思是“领域/领地”，别和留在原地的 remain 混了。"
+      },
+      {
+        "word": "regain",
+        "tip": "字母是 g 而不是 m，意思是“重新获得”，是通过努力拿回失去的东西。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stay",
+        "scenario": "最口语化、最日常的停留，怎么舒服怎么呆。"
+      },
+      {
+        "word": "remain",
+        "scenario": "偏正式、书面，强调客观状态的持续存在。"
+      }
+    ],
+    "memory_hook": "re（再次）+ main（主/维持）→ 再次坚守住自己的主张，留在原地不动。",
+    "pos": "v."
+  },
+  {
+    "id": 1845,
+    "word": "remains",
+    "phonetic": "/rɪˈmeɪnz/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "风干物燥，时间带走一切后剩下的残渣碎屑。",
+      "imagery": "森林大火熄灭后，黑漆漆的焦木头、满地的骨灰和烧焦的房屋架子，这就是惨烈过后的残骸。"
+    },
+    "usages": [
+      {
+        "chunk": "human remains",
+        "sentence": "Ancient human remains were discovered near the river bank.",
+        "translation": "人们在河岸附近发现了古代人类遗骸。",
+        "role": "遗骸遗体"
+      },
+      {
+        "chunk": "the remains of",
+        "sentence": "I ate the remains of the pizza for breakfast.",
+        "translation": "我把剩下的披萨当早饭吃了。",
+        "role": "剩余部分"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "retains",
+        "tip": "把 m 换成 t，意思是“保留/记住”，是主动把东西扣在手里。"
+      },
+      {
+        "word": "remains",
+        "tip": "注意末尾自带复数 s，当名词时专门指吃剩的饭菜或遗骸碎片。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ruins",
+        "scenario": "指建筑或城市变成的宏大废墟。"
+      },
+      {
+        "word": "remains",
+        "scenario": "指具体留下的零星残骸、残渣或遗体。"
+      }
+    ],
+    "memory_hook": "remain 加了 s 变成名词，就像从“保持”变成了“保留下来的废渣和尸骨”。",
+    "pos": "n."
+  },
+  {
+    "id": 1846,
+    "word": "tidy",
+    "phonetic": "/ˈtaɪdi/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "每一件东西都有自己的家，清清爽爽强迫症狂喜。",
+      "imagery": "强迫症女孩把书桌上的笔按长短排成一条直线，所有文件塞进牛皮纸袋并贴上标签，一尘不染。"
+    },
+    "usages": [
+      {
+        "chunk": "tidy up",
+        "sentence": "Let us tidy up the living room before guests arrive.",
+        "translation": "我们在客人来之前把客厅收拾干净吧。",
+        "role": "收拾整洁"
+      },
+      {
+        "chunk": "a tidy sum",
+        "sentence": "She sold her old vintage car for a tidy sum.",
+        "translation": "她把那辆老古董车卖了一大笔可观的钱。",
+        "role": "相当可观的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tiny",
+        "tip": "d 变成了 n，意思是“微小的”，拼写只差一点点，画面完全不同。"
+      },
+      {
+        "word": "tidy",
+        "tip": "中间是 id 结尾，常和 up 连用表示大扫除。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "neat",
+        "scenario": "强调整齐、有条理，不乱。"
+      },
+      {
+        "word": "clean",
+        "scenario": "强调干净、没有脏东西，不一定整齐。"
+      }
+    ],
+    "memory_hook": "联想“太底”——太彻底了，连一丝杂物都不留，干干净净整整齐齐。",
+    "pos": "adj. / v."
+  },
+  {
     "id": 1847,
     "word": "neat",
     "phonetic": "/niːt/",
@@ -1068,5 +2062,143 @@
     ],
     "memory_hook": "clean 是没灰尘，tidy 是收好了，neat 是“又齐整又利落，看着极度舒适”——美剧里夸人点子妙也会直接喊一句 Neat!",
     "pos": "adj."
+  },
+  {
+    "id": 1848,
+    "word": "orderly",
+    "phonetic": "/ˈɔːdədli/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "排队按规矩来，乱世中的绝对秩序感。",
+      "imagery": "日本地铁站上下车的人流，所有人踩着相同的节拍，沿着黄色地砖井然有序地进出，绝不加塞。"
+    },
+    "usages": [
+      {
+        "chunk": "in an orderly fashion",
+        "sentence": "The students evacuated the building in an orderly fashion.",
+        "translation": "学生们井然有序地撤离了这栋建筑。",
+        "role": "有秩序地"
+      },
+      {
+        "chunk": "orderly queue",
+        "sentence": "Please form an orderly queue at the bus stop.",
+        "translation": "请在公交车站排起井然有序的队伍。",
+        "role": "井然有序的队伍"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ordinary",
+        "tip": "字母长得很像但意思是“普通的”，别把秩序井然看成平庸普通。"
+      },
+      {
+        "word": "order",
+        "tip": "order 是名词/动词（命令、秩序），加了 ly 变成形容词“有秩序的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "systematic",
+        "scenario": "强调像系统一样有条理、有逻辑。"
+      },
+      {
+        "word": "orderly",
+        "scenario": "强调动作和纪律规规矩矩、不乱套。"
+      }
+    ],
+    "memory_hook": "order（秩序）+ ly（形容词后缀）= 具有秩序美的，绝对不乱。",
+    "pos": "adj."
+  },
+  {
+    "id": 1849,
+    "word": "clean",
+    "phonetic": "/kliːn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "没有污渍，洗得透透的清白感。",
+      "imagery": "刚洗完澡裹着白浴巾的小狗，毛发蓬松清爽，甩出来的水珠在阳光下亮晶晶的。"
+    },
+    "usages": [
+      {
+        "chunk": "keep clean",
+        "sentence": "It is important to keep your hands clean during flu season.",
+        "translation": "在流感季节保持双手清洁非常重要。",
+        "role": "保持清洁"
+      },
+      {
+        "chunk": "clean sweep",
+        "sentence": "The home team made a clean sweep of all the medals.",
+        "translation": "主队大获全胜，包揽了所有奖牌。",
+        "role": "大获全胜"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clear",
+        "tip": "尾巴是 r 而不是 n，意思是“清晰的/晴朗的”，指看得见或懂了。"
+      },
+      {
+        "word": "client",
+        "tip": "字母顺序容易乱，这是“客户”，和干净一点关系也没有。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clean",
+        "scenario": "最基础的干净，物理上去除了脏东西。"
+      },
+      {
+        "word": "spotless",
+        "scenario": "一尘不染的干净，高级洁净。"
+      }
+    ],
+    "memory_hook": "读音像“克林”，克林顿把房间打扫得干干净净（clean）。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 1850,
+    "word": "cleaner",
+    "phonetic": "/ˈkliːnə(r)/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "带着清洁工具到处拯救脏乱差的专业打扫人。",
+      "imagery": "酒店客房阿姨推着沉重的小推车，拿着强力去污喷雾，咔哒一声推开门开始大扫除。"
+    },
+    "usages": [
+      {
+        "chunk": "dry cleaner",
+        "sentence": "I need to drop off my winter coat at the dry cleaner.",
+        "translation": "我需要把冬天的外套送到干洗店去。",
+        "role": "干洗店"
+      },
+      {
+        "chunk": "street cleaner",
+        "sentence": "Street cleaners start working before the city wakes up.",
+        "translation": "清洁工在城市醒来之前就开始工作了。",
+        "role": "环卫工"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clearer",
+        "tip": "把 n 换成 r，意思是“更清晰的/更明白的”，千万别买错商品。"
+      },
+      {
+        "word": "cleanest",
+        "tip": "这是最高级“最干净的”，别和表示职业/机器的 cleaner 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "janitor",
+        "scenario": "偏指学校或大楼里的物业管理和日常清洁工。"
+      },
+      {
+        "word": "cleaner",
+        "scenario": "泛指打扫卫生的人、干洗店或清洁剂。"
+      }
+    ],
+    "memory_hook": "clean（干净）+ er（人或工具后缀）= 专门负责搞干净的人或清洁剂。",
+    "pos": "n."
   }
 ]
