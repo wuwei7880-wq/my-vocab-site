@@ -1448,5 +1448,747 @@
     ],
     "memory_hook": "re（重新）+ tire（换轮胎），干不动了就退下来去重新休整、换个轮胎，这就是“退休”。",
     "pos": "v."
+  },
+  {
+    "id": 1784,
+    "word": "retirement",
+    "phonetic": "/rɪˈtaɪərmənt/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "告别职场进入悠闲晚年的退休状态。",
+      "imagery": "想象你终于把堆成山的公文包锁进抽屉，潇洒地对老板说再见，背上钓鱼竿走向海边，从此再也不用定早上的闹钟。"
+    },
+    "usages": [
+      {
+        "chunk": "plan for retirement",
+        "sentence": "It is never too early to plan for your retirement.",
+        "translation": "为你的退休生活做规划永远不会嫌早。",
+        "role": "理财规划"
+      },
+      {
+        "chunk": "take early retirement",
+        "sentence": "He decided to take early retirement to travel the world.",
+        "translation": "他决定提前退休去环游世界。",
+        "role": "生活抉择"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "retiree",
+        "tip": "后缀不同，-ee表示人（退休人员），-ment表示状态（退休）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "retirement",
+        "scenario": "标准用法，指正式退出工作岗位后的晚年阶段。"
+      },
+      {
+        "word": "golden years",
+        "scenario": "文学或温情色彩的表达，形容人生安详富足的晚年。"
+      }
+    ],
+    "memory_hook": "re（重新）+ tire（轮胎）+ ment（名词后缀），车子跑累了卸下轮胎去退休保养，就是退休。",
+    "pos": "n."
+  },
+  {
+    "id": 1785,
+    "word": "leisure",
+    "phonetic": "/ˈliːʒər/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "不用赶时间、完全属于自己的放松消遣时光。",
+      "imagery": "周末下午，外面阳光正好，你穿着宽松的睡衣盘腿坐在沙发上，一手端着冰可乐，一手翻着漫画，完全不用看表。"
+    },
+    "usages": [
+      {
+        "chunk": "in one's leisure time",
+        "sentence": "What do you like to do in your leisure time?",
+        "translation": "你在闲暇时间喜欢做什么？",
+        "role": "日常寒暄"
+      },
+      {
+        "chunk": "leisure activities",
+        "sentence": "Reading and hiking are her favorite leisure activities.",
+        "translation": "阅读和徒步是她最喜欢的休闲活动。",
+        "role": "兴趣爱好"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "measure",
+        "tip": "虽然结尾都有-sure，但leisure读/liːʒər/，measure读/mɛʒər/，注意元音口型。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "leisure",
+        "scenario": "强调自主掌控的闲暇、不紧不慢的放松状态。"
+      },
+      {
+        "word": "free time",
+        "scenario": "更口语化，指任何没有被工作填满的空闲时间。"
+      }
+    ],
+    "memory_hook": "联想“累了休（leis-ure）”，人累了就要休息，自然就是闲暇时光。",
+    "pos": "n."
+  },
+  {
+    "id": 1786,
+    "word": "lay",
+    "phonetic": "/leɪ/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "把一个东西平平稳稳地放平、搁下。",
+      "imagery": "你端着一盘热气腾腾的饺子，小心翼翼地把它平平稳稳地放在餐桌正中央，手腕一松把盘子放下。"
+    },
+    "usages": [
+      {
+        "chunk": "lay down",
+        "sentence": "Please lay your weapons down and step back.",
+        "translation": "请放下你的武器，往后退。",
+        "role": "动作指令"
+      },
+      {
+        "chunk": "lay the table",
+        "sentence": "Can you help me lay the table for dinner?",
+        "translation": "你能帮我摆好晚餐的餐具吗？",
+        "role": "家务筹备"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lie",
+        "tip": "lay是及物动词（放某物），lie是不及物动词（人躺下），过去式容易混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lay",
+        "scenario": "强调整体平铺、放置在某物表面上的动作。"
+      },
+      {
+        "word": "put",
+        "scenario": "最通用的“放”，不强调必须是平着放。"
+      }
+    ],
+    "memory_hook": "lei发音像“累”，干活累了，把重物“平放”在地上歇一会儿。",
+    "pos": "v."
+  },
+  {
+    "id": 1787,
+    "word": "lie",
+    "phonetic": "/laɪ/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "身体放松躺平，或者嘴里说出假话。",
+      "imagery": "周末早晨，你像个大字一样舒舒服服地陷在软绵绵的被窝里一动不动（躺下）；或者心虚地眨眨眼编造借口（说谎）。"
+    },
+    "usages": [
+      {
+        "chunk": "lie down",
+        "sentence": "You look pale; you should lie down for a while.",
+        "translation": "你脸色不好看，应该躺一会儿。",
+        "role": "健康建议"
+      },
+      {
+        "chunk": "tell a lie",
+        "sentence": "It is wrong to tell a lie to your parents.",
+        "translation": "对父母说谎是不对的。",
+        "role": "道德教育"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lay",
+        "tip": "lie（躺/谎话）没有宾语，lay（放置/产卵）必须带宾语。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lie",
+        "scenario": "既指身体平躺，也指说假话，一词多义。"
+      },
+      {
+        "word": "recline",
+        "scenario": "更书面、更优雅地表达“向后靠、斜躺”休息。"
+      }
+    ],
+    "memory_hook": "躺在床上太舒服，忍不住闭上眼（i），结果说谎（lie）被抓包。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1788,
+    "word": "fix",
+    "phonetic": "/fɪks/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "把坏掉的东西修好，或者把乱局搞定。",
+      "imagery": "你手里拿着螺丝刀，对着咔哒作响的电风扇鼓捣两下，它就重新转起来了；或者把一团乱麻的事情彻底理顺。"
+    },
+    "usages": [
+      {
+        "chunk": "fix a problem",
+        "sentence": "We need to find a way to fix this bug quickly.",
+        "translation": "我们需要找个方法快速修复这个漏洞。",
+        "role": "职场解决"
+      },
+      {
+        "chunk": "fix a date",
+        "sentence": "Let's fix a date for our next meeting.",
+        "translation": "咱们把下次开会的日子敲定吧。",
+        "role": "预约商议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fig",
+        "tip": "g和x的结尾完全不同，fig是无花果，fix是修理。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fix",
+        "scenario": "口语常用，指快速修补、搞定、敲定某事。"
+      },
+      {
+        "word": "repair",
+        "scenario": "更正式，多用于机械、房屋等物质损坏的专业修理。"
+      }
+    ],
+    "memory_hook": "“菲克斯（fix）”博士一出手，再烂的机器也能瞬间修复。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1789,
+    "word": "move",
+    "phonetic": "/muːv/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "改变位置的移动，或触动内心的感动。",
+      "imagery": "你推着大箱子跨出旧公寓的门（搬家）；或者在电影院里看到感人处，眼泪毫无防备地掉下来（心被触动）。"
+    },
+    "usages": [
+      {
+        "chunk": "move house",
+        "sentence": "They are planning to move house next month.",
+        "translation": "他们计划下个月搬家。",
+        "role": "生活变动"
+      },
+      {
+        "chunk": "be deeply moved",
+        "sentence": "We were all deeply moved by her story.",
+        "translation": "我们都被她的故事深深感动了。",
+        "role": "情感表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "movie",
+        "tip": "movie后面多了一个ie，是“电影”，来源于能动（move）的画面。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "move",
+        "scenario": "最基础的动词，涵盖物理位移、搬迁和心理触动。"
+      },
+      {
+        "word": "relocate",
+        "scenario": "更正式、更书面，多用于企业或人员的大规模搬迁。"
+      }
+    ],
+    "memory_hook": "木屋（moo-ve）着火了，大家赶紧把家当搬走、移动位置。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1790,
+    "word": "movement",
+    "phonetic": "/ˈmuːvmənt/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "有组织的大规模行动，或身体的频繁动作。",
+      "imagery": "街上成百上千的人举着横幅走上街头争取权益（社会运动）；或者夜里猫咪在黑暗中敏捷的肢体活动。"
+    },
+    "usages": [
+      {
+        "chunk": "social movement",
+        "sentence": "The environmental movement is gaining global support.",
+        "translation": "环保运动正在获得全球的支持。",
+        "role": "宏大叙事"
+      },
+      {
+        "chunk": "make a movement",
+        "sentence": "Any sudden movement might scare the bird away.",
+        "translation": "任何突然的动作都可能把鸟吓跑。",
+        "role": "身体动态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "monument",
+        "tip": "mo-nu-ment中间多了一个nu，意思是“纪念碑”，不要和movement混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "movement",
+        "scenario": "强调群体性的变革运动或局部的身体活动。"
+      },
+      {
+        "word": "campaign",
+        "scenario": "特指有目的、有计划的宣传运动或政治竞选活动。"
+      }
+    ],
+    "memory_hook": "move（动）+ ment（名词后缀），大家一起动起来，就形成了轰轰烈烈的“运动”。",
+    "pos": "n."
+  },
+  {
+    "id": 1791,
+    "word": "remove",
+    "phonetic": "/rɪˈmuːv/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "把碍眼的东西拿走、除掉、抹去。",
+      "imagery": "你用湿纸巾用力擦掉桌上的顽固污渍，或者轻轻把脸上沾到的眼睫毛拿开，让它从原位消失。"
+    },
+    "usages": [
+      {
+        "chunk": "remove stains",
+        "sentence": "This special soap can easily remove tough stains.",
+        "translation": "这种特效皂能轻松去除顽固污渍。",
+        "role": "清洁洗涤"
+      },
+      {
+        "chunk": "remove shoes",
+        "sentence": "Please remove your shoes before entering the temple.",
+        "translation": "进入寺庙前请脱下鞋子。",
+        "role": "礼仪规范"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "remote",
+        "tip": "re-mote结尾是te（遥远的/遥控器），re-move结尾是ve（移除）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "remove",
+        "scenario": "中性词，指把某物从当前位置移开或清除。"
+      },
+      {
+        "word": "delete",
+        "scenario": "特指在电子设备上把文字、文件或数据删掉。"
+      }
+    ],
+    "memory_hook": "re（反向）+ move（移动），往回一移，就是把东西从这里拿走、移开。",
+    "pos": "v."
+  },
+  {
+    "id": 1792,
+    "word": "motion",
+    "phonetic": "/ˈmoʊʃən/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "物体在空间里缓缓流动的姿态和运动过程。",
+      "imagery": "慢镜头下海浪有节奏的起伏，或者是列车开动时车轮车身的物理运动状态。"
+    },
+    "usages": [
+      {
+        "chunk": "in motion",
+        "sentence": "The train was already in motion as I jumped on.",
+        "translation": "我跳上去的时候，火车已经在行驶中了。",
+        "role": "动态描写"
+      },
+      {
+        "chunk": "slow motion",
+        "sentence": "The goal was replayed in slow motion.",
+        "translation": "这个进球被用慢动作回放了。",
+        "role": "影视视听"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "emotion",
+        "tip": "emotion前面多了一个e（情绪），motion是物理上的运动。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "motion",
+        "scenario": "偏物理属性的运动状态，也常指会议上的“提议”。"
+      },
+      {
+        "word": "movement",
+        "scenario": "更侧重具体的动作、手势或社会群众运动。"
+      }
+    ],
+    "memory_hook": "mo（摸）+ tion（名词后缀），去触摸、去感受物体在空中的“运动”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1793,
+    "word": "motive",
+    "phonetic": "/ˈmoʊtɪv/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "藏在行为背后的那个真正推动力、初心或动机。",
+      "imagery": "侦探在审讯室里眯起眼睛质问嫌疑人：“你这么做到底是为了钱还是为了复仇？”那个盘算在脑子里的隐秘念头就是动机。"
+    },
+    "usages": [
+      {
+        "chunk": "hidden motive",
+        "sentence": "I suspect he has a hidden motive for helping us.",
+        "translation": "我怀疑他帮我们是有什么不可告人的动机。",
+        "role": "职场防范"
+      },
+      {
+        "chunk": "ulterior motive",
+        "sentence": "She offered a gift with no ulterior motive.",
+        "translation": "她送礼物没有任何不可告人的目的。",
+        "role": "真诚表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "motion",
+        "tip": "motion是看得见的外部运动，motive是看不见的内心动机。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "motive",
+        "scenario": "指促使某人做某事的内在心理原因、动机。"
+      },
+      {
+        "word": "motivation",
+        "scenario": "更常指干某事的热情、积极性或精神动力。"
+      }
+    ],
+    "memory_hook": "mot（推动）+ ive（形容词/名词后缀），能在背后推动你去做一件事的核心“动机”。",
+    "pos": "n."
+  },
+  {
+    "id": 1794,
+    "word": "motivate",
+    "phonetic": "/ˈmoʊtɪveɪt/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "给屁股底下安个弹簧，推着你去干活",
+      "imagery": "就像教练在操场边拿着大喇叭冲你狂喊，或者老板画的大饼散发着香气，勾着你不得不往前跑。"
+    },
+    "usages": [
+      {
+        "chunk": "motivate employees",
+        "sentence": "A good leader knows how to motivate employees effectively.",
+        "translation": "一个优秀的领导懂得如何有效地激励员工。",
+        "role": "职场激励"
+      },
+      {
+        "chunk": "be motivated by",
+        "sentence": "She is primarily motivated by a desire to help others.",
+        "translation": "她主要是受帮助他人的愿望所驱动。",
+        "role": "动机来源"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "meditate",
+        "tip": "字母 i 换成了 t，意思从“打鸡血去行动”变成了“盘腿静心冥想”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "motivate",
+        "scenario": "强调通过外部刺激或内心目标来激发行动力。"
+      },
+      {
+        "word": "inspire",
+        "scenario": "更偏向精神层面的触动和灵魂唤醒，像艺术或感人的故事。"
+      },
+      {
+        "word": "encourage",
+        "scenario": "更温和，侧重于在旁边给你打气、给信心。"
+      }
+    ],
+    "memory_hook": "来自 motion（运动），让它动起来就是“激励、驱动”。",
+    "pos": "v."
+  },
+  {
+    "id": 1795,
+    "word": "mobile",
+    "phonetic": "/ˈmoʊbəl/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "能随时拎着到处跑的，长了腿的",
+      "imagery": "就像装了轮子的流动餐车，或者拿在手里的智能手机，反正不是死死钉在原地的。"
+    },
+    "usages": [
+      {
+        "chunk": "mobile phone",
+        "sentence": "Leave your mobile phone number at the front desk.",
+        "translation": "请在前台留下你的手机号码。",
+        "role": "日常通讯"
+      },
+      {
+        "chunk": "highly mobile",
+        "sentence": "Today's workforce is increasingly mobile.",
+        "translation": "如今的劳动力流动性越来越强。",
+        "role": "人员流动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mothball",
+        "tip": "虽然长得像，但它是樟脑丸的意思，别把手机跟防蛀球搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mobile",
+        "scenario": "强调物理上的可移动性或流动性。"
+      },
+      {
+        "word": "portable",
+        "scenario": "专门指电器或设备“小巧轻便、方便随身携带”的。"
+      },
+      {
+        "word": "flexible",
+        "scenario": "侧重于时间或规则上的“灵活、可变通”，不一定指位移。"
+      }
+    ],
+    "memory_hook": "手机叫 mobile phone，因为它是能带出门的设备。",
+    "pos": "adj."
+  },
+  {
+    "id": 1796,
+    "word": "emotion",
+    "phonetic": "/ɪˈmoʊʃn/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "内心突然翻江倒海的情绪小波浪",
+      "imagery": "就像天气预报里的晴转暴雨，喜怒哀乐全写在脸上一发不可收拾。"
+    },
+    "usages": [
+      {
+        "chunk": "hide one's emotion",
+        "sentence": "He struggled to hide his emotion during the farewell speech.",
+        "translation": "在告别演讲中，他极力掩饰自己的情绪。",
+        "role": "情绪控制"
+      },
+      {
+        "chunk": "raw emotion",
+        "sentence": "Her singing is full of raw emotion and power.",
+        "translation": "她的歌声充满了原始的情感与力量。",
+        "role": "强烈感情"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "promotion",
+        "tip": "尾巴一样，但前面多了一截 pro，意思是从“内心波澜”变成“职场升职”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "emotion",
+        "scenario": "泛指所有的喜怒哀乐等心理感受。"
+      },
+      {
+        "word": "feeling",
+        "scenario": "更日常、更广泛，既可以指身体触觉，也可以指心理感觉。"
+      },
+      {
+        "word": "passion",
+        "scenario": "特指那种极其强烈、甚至让人失去理智的热情或冲动。"
+      }
+    ],
+    "memory_hook": "e（向外）+ motion（动），情绪就是内心感情向外喷涌的动作。",
+    "pos": "n."
+  },
+  {
+    "id": 1797,
+    "word": "emotional",
+    "phonetic": "/ɪˈmoʊʃənl/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "容易走心、一触即发的感性状态",
+      "imagery": "就像个行走的林妹妹，看个肥皂剧都能哭得稀里哗啦，或者一戳就炸毛。"
+    },
+    "usages": [
+      {
+        "chunk": "emotional support",
+        "sentence": "Pets can provide great emotional support for the elderly.",
+        "translation": "宠物能为老年人提供极大的情感支持。",
+        "role": "情感慰藉"
+      },
+      {
+        "chunk": "emotional intelligence",
+        "sentence": "High emotional intelligence helps you deal with workplace drama.",
+        "translation": "高情商能帮你在职场人际中游刃有余。",
+        "role": "情商概念"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "immotional",
+        "tip": "拼写陷阱！根本没有这个词，千万别受 emotion 的影响多加字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "emotional",
+        "scenario": "指多愁善感的、情绪化的，或与情感直接相关的。"
+      },
+      {
+        "word": "sentimental",
+        "scenario": "偏向触景生情、多愁善感、带有怀旧色彩的感伤。"
+      },
+      {
+        "word": "touching",
+        "scenario": "指某事物本身很“感人、触动人心”。"
+      }
+    ],
+    "memory_hook": "emotion 加个形容词尾巴 al，变成充满情绪的、感性的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1798,
+    "word": "rational",
+    "phonetic": "/ˈræʃnəl/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "脑子绝对清醒，不被情绪带偏的理智",
+      "imagery": "像个法官坐在高凳上，拿着计算器一笔一划冷静分析，绝对不感情用事。"
+    },
+    "usages": [
+      {
+        "chunk": "rational decision",
+        "sentence": "We need to make a rational decision based on facts.",
+        "translation": "我们需要基于事实做出理性的决定。",
+        "role": "理性决策"
+      },
+      {
+        "chunk": "rational explanation",
+        "sentence": "There must be a rational explanation for this weird phenomenon.",
+        "translation": "这种诡异的现象背后一定有个合理的解释。",
+        "role": "合理合逻辑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "national",
+        "tip": "只差首字母 r 和 n，national 是国家的，rational 是理性的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rational",
+        "scenario": "强调基于逻辑和头脑清醒的理性思考。"
+      },
+      {
+        "word": "logical",
+        "scenario": "偏向推理过程严密、符合逻辑规律。"
+      },
+      {
+        "word": "reasonable",
+        "scenario": "更日常，指想法或要求“合情合理、不过分”。"
+      }
+    ],
+    "memory_hook": "来自 ratio（比例），凡事能量化算得清比例的人，都是理智的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1799,
+    "word": "irrational",
+    "phonetic": "/ɪˈræʃnəl/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "脑子一热，完全无法用逻辑解释的胡来",
+      "imagery": "就像狂热粉丝花光半个月工资去买一张见不到偶像的门票，劝都劝不住。"
+    },
+    "usages": [
+      {
+        "chunk": "irrational fear",
+        "sentence": "She has an irrational fear of flying.",
+        "translation": "她对坐飞机有一种莫名的恐惧。",
+        "role": "无理恐惧"
+      },
+      {
+        "chunk": "irrational behavior",
+        "sentence": "Stress can lead to irrational behavior.",
+        "translation": "压力会导致不理智的行为。",
+        "role": "失去理智"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "international",
+        "tip": "都有 r-a-t-i-o-n-a-l，但前面加的是 inter-（国际的），不是否定前缀 ir-"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "irrational",
+        "scenario": "完全背离逻辑和理智的盲目状态。"
+      },
+      {
+        "word": "absurd",
+        "scenario": "荒诞不经的，让人觉得可笑的离谱。"
+      },
+      {
+        "word": "unreasonable",
+        "scenario": "不讲道理的，行为或要求过分。"
+      }
+    ],
+    "memory_hook": "在 rational（理性）前面加个表示否定的前缀 ir-，瞬间变成不理智。",
+    "pos": "adj."
+  },
+  {
+    "id": 1800,
+    "word": "ratio",
+    "phonetic": "/ˈreɪʃioʊ/",
+    "unit": 36,
+    "core_vibe": {
+      "summary": "两堆东西对比的冷冰冰数字比例",
+      "imagery": "就像做奶茶时的黄金配比：三份茶配七份奶，拿量筒精确量出来的数字。"
+    },
+    "usages": [
+      {
+        "chunk": "gender ratio",
+        "sentence": "The gender ratio in our engineering class is heavily skewed.",
+        "translation": "我们工程系的男女生比例严重失衡。",
+        "role": "性别比例"
+      },
+      {
+        "chunk": "high success ratio",
+        "sentence": "This teaching method boasts a high success ratio.",
+        "translation": "这种教学方法拥有很高的成功率。",
+        "role": "成功比例"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "radio",
+        "tip": "t 和 d 的区别！ratio 是比例，radio 是听歌的收音机。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ratio",
+        "scenario": "数学上两个同类数量的对比关系。"
+      },
+      {
+        "word": "proportion",
+        "scenario": "指部分占整体的比例，或整体各部分之间的协调关系。"
+      },
+      {
+        "word": "percentage",
+        "scenario": "特指以百分比形式呈现的比例数字。"
+      }
+    ],
+    "memory_hook": "把 ratio 算清楚，才能做出 rational（理性）的判断。",
+    "pos": "n."
   }
 ]

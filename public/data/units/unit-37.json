@@ -1,5 +1,1015 @@
 [
   {
+    "id": 1801,
+    "word": "remote",
+    "phonetic": "/rɪˈmoʊt/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "山高皇帝远，离得十万八千里",
+      "imagery": "就像荒岛上的一间小木屋，或者你手里拿的那个不用走过去就能换台的电视遥控器。"
+    },
+    "usages": [
+      {
+        "chunk": "remote area",
+        "sentence": "They live in a remote village deep in the mountains.",
+        "translation": "他们住在深山里一个偏远的村庄。",
+        "role": "地理偏远"
+      },
+      {
+        "chunk": "remote work",
+        "sentence": "Many tech companies now offer remote work options.",
+        "translation": "许多科技公司现在提供远程办公的选择。",
+        "role": "远程工作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "remove",
+        "tip": "一个是带 t（偏远的），一个是带 v（拿走、清除），千万别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "remote",
+        "scenario": "距离极远或人迹罕至的地方。"
+      },
+      {
+        "word": "isolated",
+        "scenario": "强调孤零零的、与外界隔绝的状态。"
+      },
+      {
+        "word": "distant",
+        "scenario": "普普通通的“距离远”，空间或时间上都可以用。"
+      }
+    ],
+    "memory_hook": "re（往回）+ mote（移动），退得远远的，就成了偏远。",
+    "pos": "adj."
+  },
+  {
+    "id": 1802,
+    "word": "promote",
+    "phonetic": "/prəˈmoʊt/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "在背后猛推一把，送你往高处走",
+      "imagery": "要么是老板拍拍你肩膀宣布你升职加薪了，要么是商家在狂卖力气推销新产品。"
+    },
+    "usages": [
+      {
+        "chunk": "promote sales",
+        "sentence": "Special discounts are used to promote online sales.",
+        "translation": "特价折扣被用来促进网络销量。",
+        "role": "促销商品"
+      },
+      {
+        "chunk": "be promoted to",
+        "sentence": "He was recently promoted to project manager.",
+        "translation": "他最近被提拔为项目经理。",
+        "role": "职场晋升"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "provide",
+        "tip": "一个是 m 结尾的往上推，一个是 de 结尾的提供，形近意不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "promote",
+        "scenario": "通过宣传或提拔来推动某事发展或某人晋升。"
+      },
+      {
+        "word": "advance",
+        "scenario": "侧重于自身或事物的进展、前进。"
+      },
+      {
+        "word": "boost",
+        "scenario": "像打鸡血一样猛增、猛推（比如 boost confidence）。"
+      }
+    ],
+    "memory_hook": "pro（向前）+ mote（动），向前推动，就是促销或者晋升。",
+    "pos": "v."
+  },
+  {
+    "id": 1803,
+    "word": "promotion",
+    "phonetic": "/prəˈmoʊʃn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "升职的喜悦或是商场打折的狂欢",
+      "imagery": "要么是办公室里同事围着你祝贺升职，要么是超市门口挂着红红火火的“全场五折”大招牌。"
+    },
+    "usages": [
+      {
+        "chunk": "get a promotion",
+        "sentence": "She threw a party to celebrate her promotion.",
+        "translation": "她举办了一场派对来庆祝自己升职。",
+        "role": "升职加薪"
+      },
+      {
+        "chunk": "sales promotion",
+        "sentence": "The store is running a massive sales promotion this weekend.",
+        "translation": "这家商店这个周末正在搞大规模的促销活动。",
+        "role": "商业促销"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "emotion",
+        "tip": "只差前面的 pro- 和 e-，promotion 是升职促销，emotion 是内心情绪。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "promotion",
+        "scenario": "职位晋升或商业促销活动。"
+      },
+      {
+        "word": "advancement",
+        "scenario": "职业或学术上的长足进展与晋升。"
+      },
+      {
+        "word": "advertising",
+        "scenario": "偏向具体的广告宣传行为。"
+      }
+    ],
+    "memory_hook": "动词 promote 的名词形式，升职和促销都需要大动作。",
+    "pos": "n."
+  },
+  {
+    "id": 1804,
+    "word": "prompt",
+    "phonetic": "/prɒmpt/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "像在身后轻轻捅你一下，促使你立刻开口或行动。",
+      "imagery": "就像演话剧时演员忘词了，后台提词员在幕布后小声提醒一句，或者导演在旁边推你一把让你赶紧接话。它带着一种‘推动、触发’的即时感。"
+    },
+    "usages": [
+      {
+        "chunk": "prompt someone to do",
+        "sentence": "The sudden noise prompted him to look back.",
+        "translation": "突如其来的声音促使他回过头去。",
+        "role": "促使某人做某事"
+      },
+      {
+        "chunk": "prompt reply",
+        "sentence": "Thank you for your prompt reply.",
+        "translation": "谢谢你及时（迅速）的回复。",
+        "role": "迅速的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "promote",
+        "tip": "多了一个 o 和 te，意思是晋升或促销，别和 prompt 的‘提示/促使’搞混。"
+      },
+      {
+        "word": "pto",
+        "tip": "无此单词，注意词尾是 mpt 而非 mte。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "prompt",
+        "scenario": "强调因为外界刺激而产生的迅速反应或即时触发。"
+      },
+      {
+        "word": "encourage",
+        "scenario": "侧重精神上的鼓励和支持，过程相对温和且长效。"
+      },
+      {
+        "word": "trigger",
+        "scenario": "像扣动扳机一样，瞬间引发某个事件或后果。"
+      }
+    ],
+    "memory_hook": "联想：pro（向前）+ mpt（拿）。向前拿东西动作要快，所以是敏捷的、促使的。",
+    "pos": "v. / adj."
+  },
+  {
+    "id": 1805,
+    "word": "sudden",
+    "phonetic": "/ˈsʌd.ən/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "毫无防备地突然砸过来，让人吓一跳的意外。",
+      "imagery": "原本万里无云的天空，突然‘轰’的一声下一场暴雨。没有任何前兆，事情就这么直挺挺地发生了，带着强烈的突发性和惊吓感。"
+    },
+    "usages": [
+      {
+        "chunk": "sudden change",
+        "sentence": "We were not prepared for such a sudden change of plans.",
+        "translation": "我们对计划如此突然的改变毫无准备。",
+        "role": "突然的变化"
+      },
+      {
+        "chunk": "all of a sudden",
+        "sentence": "All of a sudden, the lights went out.",
+        "translation": "突然间，灯熄灭了。",
+        "role": "突然"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sad",
+        "tip": "字母 a 和 u 的区别，sad 是伤心，sudden 是突然。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sudden",
+        "scenario": "最日常的‘突然’，强调事前毫无征兆。"
+      },
+      {
+        "word": "abrupt",
+        "scenario": "强调突兀、生硬，常用于形容态度或转折极其唐突。"
+      }
+    ],
+    "memory_hook": "联想：sudu（拼音‘速度’）+ den。速度太快了以至于很‘突然’。",
+    "pos": "adj."
+  },
+  {
+    "id": 1806,
+    "word": "suddenly",
+    "phonetic": "/ˈsʌd.ən.li/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "毫无征兆地，事情就这么在眼前发生了。",
+      "imagery": "走在路上突然被拍了一下肩膀，这种时间节点上的‘说来就来’就是 suddenly 的精髓。"
+    },
+    "usages": [
+      {
+        "chunk": "suddenly remember",
+        "sentence": "I suddenly remembered I left the oven on.",
+        "translation": "我突然想起我烤箱没关。",
+        "role": "突然想起"
+      },
+      {
+        "chunk": "appear suddenly",
+        "sentence": "A cat appeared suddenly from the bushes.",
+        "translation": "一只猫突然从灌木丛里钻了出来。",
+        "role": "突然出现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sudden",
+        "tip": "sudden 是形容词（突然的），加 -ly 变成副词（突然地）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suddenly",
+        "scenario": "最通用的突然地，口语书面高频使用。"
+      },
+      {
+        "word": "all at once",
+        "scenario": "不仅是突然，还带有一股脑全涌上来的意思。"
+      }
+    ],
+    "memory_hook": "在 sudden（突然的）后面加上副词后缀 -ly，变成‘突然地’。",
+    "pos": "adv."
+  },
+  {
+    "id": 1807,
+    "word": "bar",
+    "phonetic": "/bɑːr/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "一根长条状硬物，既能用来喝酒，也能用来拦路。",
+      "imagery": "脑海中浮现三幅画面：一根铁栏杆（拦住去路）、一块巧克力（条状）、以及下班后去喝一杯的酒吧柜台。"
+    },
+    "usages": [
+      {
+        "chunk": "behind bars",
+        "sentence": "The criminal was finally put behind bars.",
+        "translation": "罪犯最终被关进了监狱。",
+        "role": "在监狱里（铁窗后）"
+      },
+      {
+        "chunk": "chocolate bar",
+        "sentence": "He ate a whole chocolate bar by himself.",
+        "translation": "他一个人吃了一整块巧克力。",
+        "role": "一条巧克力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bat",
+        "tip": "t 是球棒，r 是酒吧或条状物，看清尾巴字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bar",
+        "scenario": "通用词，指酒吧、条状物或阻拦的栅栏。"
+      },
+      {
+        "word": "pub",
+        "scenario": "专指英国传统的酒馆，偏向社交聚会。"
+      }
+    ],
+    "memory_hook": "想象你被关在铁栏杆（bar）后面，只能去酒吧（bar）借酒消愁。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1808,
+    "word": "bare",
+    "phonetic": "/beər/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "赤裸裸的、光秃秃的，没有任何遮挡和修饰。",
+      "imagery": "冬天光秃秃的树枝上没有一片叶子，或者光着脚踩在沙滩上。那种‘毫无保留、剥离一切外表’的原始状态。"
+    },
+    "usages": [
+      {
+        "chunk": "bare hands",
+        "sentence": "He built the shelter with his bare hands.",
+        "translation": "他用双手（赤手空拳）搭建了这个庇护所。",
+        "role": "赤手空拳"
+      },
+      {
+        "chunk": "bare minimum",
+        "sentence": "She only does the bare minimum to pass.",
+        "translation": "她只做勉强及格的最低要求的工作。",
+        "role": "最低限度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bar",
+        "tip": "bare 多了一个 e，意思是赤裸的；bar 是条状物或酒吧。"
+      },
+      {
+        "word": "bear",
+        "tip": "同音词。bear 是熊或忍受，bare 是光秃秃的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bare",
+        "scenario": "强调没有遮蔽、最原始的裸露状态。"
+      },
+      {
+        "word": "naked",
+        "scenario": "通常指人一丝不挂，完全赤裸。"
+      },
+      {
+        "word": "empty",
+        "scenario": "强调里面什么都没有，是空的。"
+      }
+    ],
+    "memory_hook": "音似‘背儿’：光着脊背（bare）的孩子在奔跑。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 1809,
+    "word": "barely",
+    "phonetic": "/ˈbeə.li/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "仅仅、勉强够着，差一点就失败了。",
+      "imagery": "像一个人挂在悬崖边上，手指抠着石头缝，几乎要抓不住了——那种‘勉强维持、险象环生’的惊险感。"
+    },
+    "usages": [
+      {
+        "chunk": "barely able to",
+        "sentence": "He was so tired that he could barely keep his eyes open.",
+        "translation": "他累得眼睛都快睁不开了（勉强能睁开）。",
+        "role": "勉强能够"
+      },
+      {
+        "chunk": "barely heard",
+        "sentence": "Her voice was so quiet it was barely audible.",
+        "translation": "她的声音太轻了，几乎听不见。",
+        "role": "几乎不"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "barley",
+        "tip": "多了一个字母 y 或 l 的错觉，barley 是大麦，barely 是勉强。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "barely",
+        "scenario": "强调刚刚好，再少一点就不行了。"
+      },
+      {
+        "word": "hardly",
+        "scenario": "几乎不，带有否定意味，程度比 barely 更彻底。"
+      },
+      {
+        "word": "scarcely",
+        "scenario": "书面语色彩较浓，表示极为勉强、几乎没有。"
+      }
+    ],
+    "memory_hook": "bare（赤裸、光）+ -ly（副词）= 光秃秃地勉强维持，也就是‘几乎不/勉强’。",
+    "pos": "adv."
+  },
+  {
+    "id": 1810,
+    "word": "naked",
+    "phonetic": "/ˈneɪ.kɪd/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "脱得精光，毫无衣物遮羞的赤条条状态。",
+      "imagery": "刚洗完澡准备进浴室却发现没带浴巾，身上一丝不挂。这种物理上的绝对坦诚，就是 naked 的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "naked eye",
+        "sentence": "Some stars can be seen with the naked eye.",
+        "translation": "有些星星用肉眼就能看到。",
+        "role": "肉眼（未经辅助的）"
+      },
+      {
+        "chunk": "naked truth",
+        "sentence": "He finally revealed the naked truth about the deal.",
+        "translation": "他最终揭露了这笔交易赤裸裸的真相。",
+        "role": "赤裸裸的真相"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "neck",
+        "tip": "neck 是脖子，naked 是赤裸的，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "naked",
+        "scenario": "指人或动物身上完全没有穿衣服，赤裸的。"
+      },
+      {
+        "word": "bare",
+        "scenario": "通常指身体某一部分（如 bare feet）没遮盖，或物体光秃秃。"
+      }
+    ],
+    "memory_hook": "联想：耐克（Nike）衣服太贵买不起，只好‘naked’（赤裸）上阵。",
+    "pos": "adj."
+  },
+  {
+    "id": 1811,
+    "word": "bargain",
+    "phonetic": "/ˈbɑːr.ɡɪn/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "疯狂砍价或者捡到大便宜的爽快感。",
+      "imagery": "在菜市场大妈跟摊主唇枪舌剑，硬是把十块钱的东西砍到五块钱，最后拎着菜心满意足地笑——这就是 bargain 的灵魂。"
+    },
+    "usages": [
+      {
+        "chunk": "at a bargain",
+        "sentence": "I got this jacket at a real bargain.",
+        "translation": "我买这件夹克真的是捡了大便宜。",
+        "role": "便宜货 / 划算"
+      },
+      {
+        "chunk": "bargain with",
+        "sentence": "There is no use trying to bargain with him.",
+        "translation": "跟这种人讨价还价是没有用的。",
+        "role": "讨价还价"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "margin",
+        "tip": "margin 是页边距或利润，bargain 是讨价还价，形近但意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bargain",
+        "scenario": "指物美价廉的交易，或买卖双方的讨价还价。"
+      },
+      {
+        "word": "deal",
+        "scenario": "泛指一笔交易或协议，范围更广。"
+      },
+      {
+        "word": "negotiate",
+        "scenario": "正式的商务谈判，比 bargain 严肃得多。"
+      }
+    ],
+    "memory_hook": "谐音‘爸干’：爸爸去菜市场跟人 bargain（讨价还价），干得漂亮！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1812,
+    "word": "barrier",
+    "phonetic": "/ˈbæriər/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "横在面前挡路的墙或关卡，让人过不去。",
+      "imagery": "高速公路收费站的栏杆，或者英语学习中那道怎么也跨不过去的‘语法大山’。任何阻碍你前进的实体或无形障碍。"
+    },
+    "usages": [
+      {
+        "chunk": "language barrier",
+        "sentence": "Moving to a new country, the biggest problem is the language barrier.",
+        "translation": "搬到一个新国家，最大的问题是语言障碍。",
+        "role": "语言障碍"
+      },
+      {
+        "chunk": "break down barriers",
+        "sentence": "Sports can help break down cultural barriers.",
+        "translation": "体育运动有助于打破文化壁垒。",
+        "role": "打破壁垒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "barrel",
+        "tip": "barrel 是木桶，barrier 是障碍物，别看错 r 和 l。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "barrier",
+        "scenario": "强调阻碍通行或交流的墙、屏障（常用于抽象概念）。"
+      },
+      {
+        "word": "obstacle",
+        "scenario": "指前进路上的绊脚石或困难。"
+      },
+      {
+        "word": "hurdle",
+        "scenario": "跨栏跑里的栏架，指需要克服的阶段性难关。"
+      }
+    ],
+    "memory_hook": "bar（酒吧/栏杆）+ rier（后缀）= 装了好多栏杆的地方，即各种‘障碍、壁垒’。",
+    "pos": "n."
+  },
+  {
+    "id": 1813,
+    "word": "fence",
+    "phonetic": "/fens/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "围在院子四周的栅栏或篱笆，宣示主权。",
+      "imagery": "美国乡村电影里那种白色的木栅栏，把自家的草坪和邻居隔开，小狗在旁边欢快地跑来跑去。"
+    },
+    "usages": [
+      {
+        "chunk": "on the fence",
+        "sentence": "I am still on the fence about which job offer to accept.",
+        "translation": "对于接受哪份工作Offer，我还在观望（犹豫不决）。",
+        "role": "骑墙观望 / 犹豫不决"
+      },
+      {
+        "chunk": "wooden fence",
+        "sentence": "They painted the wooden fence white.",
+        "translation": "他们把木栅栏刷成了白色。",
+        "role": "木栅栏"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "face",
+        "tip": "face 是脸，fence 多了 n 和 c，是篱笆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fence",
+        "scenario": "指人造的院墙、铁丝网或木栅栏。"
+      },
+      {
+        "word": "wall",
+        "scenario": "指厚重坚固的砖墙或石墙。"
+      }
+    ],
+    "memory_hook": "联想：粉色（pink）的防线（fence）——把院子用粉色栅栏围起来。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 1814,
+    "word": "embarrass",
+    "phonetic": "/ɪmˈbærəs/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "让人在大庭广众之下脚趾抠地，瞬间极度尴尬和手足无措。",
+      "imagery": "想象你在台上演讲突然忘词，台下几百双眼睛齐刷刷盯着你，脸瞬间烧得滚烫，恨不得找条地缝钻进去。"
+    },
+    "usages": [
+      {
+        "chunk": "embarrass someone in public",
+        "sentence": "I didn't mean to embarrass you in public.",
+        "translation": "我不是故意当众让你难堪的。",
+        "role": "社交场合"
+      },
+      {
+        "chunk": "be easily embarrassed",
+        "sentence": "Teenagers tend to be easily embarrassed by their parents.",
+        "translation": "青少年往往很容易因为父母而感到尴尬。",
+        "role": "心理特征"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "embrace",
+        "tip": "少了个rr，多了个ce，意思是拥抱，别把尴尬抱在怀里了。"
+      },
+      {
+        "word": "embarassment",
+        "tip": "常见拼写错误，注意r和s都是双写的，写作embarrassment。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "humiliate",
+        "scenario": "强调带有恶意的羞辱，比embarrass程度深得多。"
+      },
+      {
+        "word": "awkward",
+        "scenario": "形容氛围尴尬，而embarrassed是人的内心感受。"
+      }
+    ],
+    "memory_hook": "em（进入）+ barrass（栅栏），把自己关在栅栏里出不去，窘迫得想逃跑。",
+    "pos": "v."
+  },
+  {
+    "id": 1815,
+    "word": "embarrassing",
+    "phonetic": "/ɪmˈbærəsɪŋ/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "形容事情本身荒谬、出丑，让人看了直犯尴尬癌。",
+      "imagery": "走在路上突然裤子裂开了一条缝，这种突发状况就是典型的 embarrassing。"
+    },
+    "usages": [
+      {
+        "chunk": "an embarrassing situation",
+        "sentence": "We found ourselves in an embarrassing situation.",
+        "translation": "我们陷入了一个尴尬的境地。",
+        "role": "描述处境"
+      },
+      {
+        "chunk": "embarrassing moment",
+        "sentence": "Sharing childhood photos is always an embarrassing moment.",
+        "translation": "分享童年照片总是一个尴尬的时刻。",
+        "role": "日常聊天"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "embarrassed",
+        "tip": "以ed结尾形容人感到尴尬，以ing结尾形容事情本身令人尴尬。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "awkward",
+        "scenario": "指局面极其尴尬、不自然。"
+      },
+      {
+        "word": "cringe",
+        "scenario": "现代口语常用，形容让人尴尬到肉麻、起鸡皮疙瘩。"
+      }
+    ],
+    "memory_hook": "带ing的形容词是主动发功的，专门指那些让人社死的场面。",
+    "pos": "adj."
+  },
+  {
+    "id": 1816,
+    "word": "embarrassment",
+    "phonetic": "/ɪmˈbærəsmənt/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "内心的窘迫、尴尬，或者那个让人出丑的尴尬人/事。",
+      "imagery": "当众摔倒后那种火辣辣的羞耻感，或者聚会上喝醉出丑的窘态。"
+    },
+    "usages": [
+      {
+        "chunk": "save someone from embarrassment",
+        "sentence": "He changed the subject to save her from embarrassment.",
+        "translation": "他转移了话题，以此帮她解围。",
+        "role": "职场社交"
+      },
+      {
+        "chunk": "red with embarrassment",
+        "sentence": "She was red with embarrassment when her secret was revealed.",
+        "translation": "当秘密被揭穿时，她尴尬得脸都红了。",
+        "role": "情感反应"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "advertisement",
+        "tip": "后缀虽然都是ment，但前面的拼写千万别搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shame",
+        "scenario": "带有道德层面的羞耻感，比embarrassment沉重。"
+      },
+      {
+        "word": "awkwardness",
+        "scenario": "纯粹指气氛的局促和不自然。"
+      }
+    ],
+    "memory_hook": "动词embarrass加上名词后缀ment，专指社死后的心理残余。",
+    "pos": "n."
+  },
+  {
+    "id": 1817,
+    "word": "persuade",
+    "phonetic": "/pəˈsweɪd/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "动用三寸不烂之舌，把别人的想法成功说服并拐到你这边。",
+      "imagery": "你苦口婆心地对朋友晓之以理动之以情，最后终于把对方说得连连点头，同意买下那张音乐会门票。"
+    },
+    "usages": [
+      {
+        "chunk": "persuade someone to do something",
+        "sentence": "I managed to persuade him to join our team.",
+        "translation": "我设法说服他加入了我们的团队。",
+        "role": "商务谈判"
+      },
+      {
+        "chunk": "hard to persuade",
+        "sentence": "My cat is cute, but very hard to persuade.",
+        "translation": "我的猫很可爱，但极难被说服。",
+        "role": "幽默调侃"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pursue",
+        "tip": "长得像但意思是追求，别把“说服”和“追求女神”弄混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "convince",
+        "scenario": "侧重于用事实和逻辑让你“信服”，persuade侧重于让你“去行动”。"
+      },
+      {
+        "word": "urge",
+        "scenario": "强烈催促、力劝，不如persuade温和讲道理。"
+      }
+    ],
+    "memory_hook": "per（一直）+ suade（甜言蜜语），一直对人甜言蜜语，最终把人说服了。",
+    "pos": "v."
+  },
+  {
+    "id": 1818,
+    "word": "induce",
+    "phonetic": "/ɪnˈduːs/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "在背后推波助澜，诱导或促使某事发生（常用于医学或不良反应）。",
+      "imagery": "医生通过药物在体内引发宫缩，或者某种气味勾起了你尘封的记忆，这就是在幕后推了一把。"
+    },
+    "usages": [
+      {
+        "chunk": "induce sleep",
+        "sentence": "Warm milk can sometimes help induce sleep.",
+        "translation": "热牛奶有时有助于促进睡眠。",
+        "role": "健康保健"
+      },
+      {
+        "chunk": "induce vomiting",
+        "sentence": "If you swallow poison, you must induce vomiting immediately.",
+        "translation": "如果你吞下毒药，必须立即催吐。",
+        "role": "紧急情况"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "introduce",
+        "tip": "中间多了trod，意思是介绍，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cause",
+        "scenario": "纯粹的导致，induce更强调引导或诱发的过程。"
+      },
+      {
+        "word": "trigger",
+        "scenario": "像扣动扳机一样瞬间触发，induce相对温和或渐进。"
+      }
+    ],
+    "memory_hook": "in（往里）+ duce（引导），把某种状态往里引导出来，诱发。",
+    "pos": "v."
+  },
+  {
+    "id": 1819,
+    "word": "serve",
+    "phonetic": "/sɜːv/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "提供服务、上菜，或者鞠躬尽瘁地为人效劳。",
+      "imagery": "餐厅服务员微笑着把热腾腾的牛排端上桌，或者军人宣誓保家卫国服兵役。"
+    },
+    "usages": [
+      {
+        "chunk": "serve a purpose",
+        "sentence": "Every tool here serves a specific purpose.",
+        "translation": "这里的每个工具都有其特定的用途。",
+        "role": "功能说明"
+      },
+      {
+        "chunk": "serve customers",
+        "sentence": "She has been serving customers with a big smile.",
+        "translation": "她一直带着灿烂的笑容服务顾客。",
+        "role": "服务行业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "curve",
+        "tip": "只差首字母s和c，curve是弯曲，serve是服务。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "attend",
+        "scenario": "侧重于照料、侍候，如attend to a patient。"
+      },
+      {
+        "word": "function",
+        "scenario": "作动词表示起作用、充当，类似serve的“发挥作用”。"
+      }
+    ],
+    "memory_hook": "谐音“色味”，饭菜色香味俱全，服务员才能端出来serve给客人。",
+    "pos": "v."
+  },
+  {
+    "id": 1820,
+    "word": "service",
+    "phonetic": "/ˈsɜːvɪs/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "为他人提供的无形服务、公共事业或售后维护。",
+      "imagery": "你在理发店享受洗剪吹，或者汽车定期去4S店做大保健（保养维修）。"
+    },
+    "usages": [
+      {
+        "chunk": "customer service",
+        "sentence": "Good customer service keeps buyers coming back.",
+        "translation": "优质的客户服务能让买家回头。",
+        "role": "商业运作"
+      },
+      {
+        "chunk": "at your service",
+        "sentence": "Sir, I am at your service.",
+        "translation": "先生，随时为您效劳。",
+        "role": "礼貌用语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "surface",
+        "tip": "表面（surface）和服务（service）长得很像，注意拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "assistance",
+        "scenario": "侧重于具体的帮助，service范围更广，可指整个行业。"
+      },
+      {
+        "word": "utility",
+        "scenario": "指水电气等公共公用事业服务。"
+      }
+    ],
+    "memory_hook": "serve（服务）加名词后缀ice，就是大名鼎鼎的“服务”。",
+    "pos": "n."
+  },
+  {
+    "id": 1821,
+    "word": "servant",
+    "phonetic": "/ˈsɜːvənt/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "包揽粗活累活、低头干活的佣人或公仆。",
+      "imagery": "古代大宅子里穿着围裙、端茶倒水的仆人，或者现代挂在嘴边的“人民公仆”。"
+    },
+    "usages": [
+      {
+        "chunk": "public servant",
+        "sentence": "Government officials should always act as public servants.",
+        "translation": "政府官员应该永远充当人民公仆。",
+        "role": "政治语境"
+      },
+      {
+        "chunk": "faithful servant",
+        "sentence": "The old dog was a faithful servant to the family.",
+        "translation": "那只老狗是这个家庭忠诚的仆人。",
+        "role": "文学比喻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sergeant",
+        "tip": "军士长（sergeant），读音容易混淆，但拼写差十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "maid",
+        "scenario": "特指女佣、保洁女工。"
+      },
+      {
+        "word": "employee",
+        "scenario": "现代职场人，比servant更有尊严和现代感。"
+      }
+    ],
+    "memory_hook": "serve（服务）+ ant（蚂蚁后缀），像蚂蚁一样默默无闻干活的人就是仆人。",
+    "pos": "n."
+  },
+  {
+    "id": 1822,
+    "word": "deserve",
+    "phonetic": "/dɪˈzɜːv/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "实至名归，你配得上、活该得到（不管是奖励还是惩罚）。",
+      "imagery": "你连续通宵加班一个月，发年终奖时拿了全公司最高的大红包，你看着奖金心里想：这绝对是我应得的！"
+    },
+    "usages": [
+      {
+        "chunk": "deserve a break",
+        "sentence": "You've worked so hard; you deserve a break.",
+        "translation": "你工作太拼了，你理应休息一下。",
+        "role": "日常关怀"
+      },
+      {
+        "chunk": "get what you deserve",
+        "sentence": "Cheaters always get what they deserve.",
+        "translation": "作弊的人终究会受到应有的惩罚。",
+        "role": "因果报应"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "preserve",
+        "tip": "前缀不同，preserve是保护，deserve是应得。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "earn",
+        "scenario": "强调通过汗水赚取，deserve强调客观上理应拥有。"
+      },
+      {
+        "word": "merit",
+        "scenario": "书面语，指值得、应受（褒义）。"
+      }
+    ],
+    "memory_hook": "de（向下加剧）+ serve（服务），辛辛苦苦服务到底，最后配得上应有的回报。",
+    "pos": "v."
+  },
+  {
+    "id": 1823,
+    "word": "preserve",
+    "phonetic": "/prɪˈzɜːv/",
+    "unit": 37,
+    "core_vibe": {
+      "summary": "把好东西原封不动地保护、保存起来，免遭腐坏或破坏。",
+      "imagery": "妈妈把夏天吃不完的新鲜草莓做成草莓酱，封存在玻璃罐里，完美锁住味道。"
+    },
+    "usages": [
+      {
+        "chunk": "preserve the environment",
+        "sentence": "We must take action to preserve the environment.",
+        "translation": "我们必须采取行动来保护环境。",
+        "role": "环保话题"
+      },
+      {
+        "chunk": "preserve food",
+        "sentence": "Salt is often used to preserve food.",
+        "translation": "盐经常被用来腌制食物以防腐烂。",
+        "role": "生活常识"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reserve",
+        "tip": "预定或保留，别把preserve（全面保护/防腐）和reserve搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "protect",
+        "scenario": "泛指一般性的保护，免受伤害。"
+      },
+      {
+        "word": "conserve",
+        "scenario": "强调珍惜资源、节约使用以防耗尽。"
+      }
+    ],
+    "memory_hook": "pre（提前）+ serve（服务/保持），提前做好保护工作，让美味或古迹长久保存。",
+    "pos": "v."
+  },
+  {
     "id": 1847,
     "word": "neat",
     "phonetic": "/niːt/",
