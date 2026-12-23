@@ -78578,5 +78578,3045 @@
     ],
     "memory_hook": "万能基础词，既能表达喜欢（动词），又能表达像（介词），闭眼都能用。",
     "pos": "v. / prep. / conj."
+  },
+  "likely": {
+    "word": "likely",
+    "phonetic": "/ˈlaɪkli/",
+    "core_vibe": {
+      "summary": "很有可能的，大概率会发生的，八九不离十的。",
+      "imagery": "想象天空中乌云密布，空气里满是潮湿的味道，你心里直打鼓：看这架势，待会儿多半是要下大雨了。"
+    },
+    "usages": [
+      {
+        "chunk": "most likely",
+        "sentence": "He will most likely win the election.",
+        "translation": "他极有可能会赢得这次选举。",
+        "role": "最高频副词搭配"
+      },
+      {
+        "chunk": "it is likely that",
+        "sentence": "It is likely that prices will rise again.",
+        "translation": "物价很有可能会再次上涨。",
+        "role": "主语从句结构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "alike",
+        "tip": "alike 通常作表语或副词，意为“相似地”，而 likely 是形容词“可能的”。"
+      },
+      {
+        "word": "libely",
+        "tip": "无此拼写错误，注意不要把 likely 写成以 live 开头的词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "likely",
+        "scenario": "表示客观上概率很高、很有可能发生。"
+      },
+      {
+        "word": "probable",
+        "scenario": "比 likely 更正式一些，常用于正式文体或数据推测。"
+      }
+    ],
+    "memory_hook": "like（像）+ ly（形容词后缀），长得就像会发生的事情，所以是“很可能的”。",
+    "pos": "adj. / adv."
+  },
+  "unlike": {
+    "word": "unlike",
+    "phonetic": "/ʌnˈlaɪk/",
+    "core_vibe": {
+      "summary": "和……完全不像，跟……大相径庭。",
+      "imagery": "双胞胎兄弟俩站在一起，一个性格内向文静，另一个却活泼好动，你指着他们说：这弟弟真是一点都不像哥哥。"
+    },
+    "usages": [
+      {
+        "chunk": "unlike traditional methods",
+        "sentence": "Unlike traditional methods, this new app saves time.",
+        "translation": "与传统方法不同，这款新应用能节省时间。",
+        "role": "句首状语"
+      },
+      {
+        "chunk": "be unlike someone",
+        "sentence": "It is unlike him to be late.",
+        "translation": "他迟到这事可真不像他的作风。",
+        "role": "主系表结构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unlikely",
+        "tip": "unlike 是介词“不像”，unlikely 是形容词“不可能的”，多了一个 li。"
+      },
+      {
+        "word": "dislike",
+        "tip": "dislike 是动词“讨厌”，unlike 是介词“不像”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unlike",
+        "scenario": "强调两个具体事物或人之间的外表、风格差异。"
+      },
+      {
+        "word": "contrary to",
+        "scenario": "意为“与……相反”，语气更强，常用于观点或事实。"
+      }
+    ],
+    "memory_hook": "un（不）+ like（像），不像就是 unlike。",
+    "pos": "prep. / adj."
+  },
+  "unlikely": {
+    "word": "unlikely",
+    "phonetic": "/ʌnˈlaɪkli/",
+    "core_vibe": {
+      "summary": "不太可能的，悬得很，发生的概率极低。",
+      "imagery": "大晴天里有人说待会儿可能会下流星雨，你笑着摇摇头：得了吧，这事儿发生的概率微乎其微。"
+    },
+    "usages": [
+      {
+        "chunk": "highly unlikely",
+        "sentence": "It is highly unlikely that he will change his mind.",
+        "translation": "他改变主意的可能性微乎其微。",
+        "role": "高频修饰搭配"
+      },
+      {
+        "chunk": "unlikely hero",
+        "sentence": "The quiet boy turned out to be an unlikely hero.",
+        "translation": "那个安静的男孩最后竟然成了一名意料之外的英雄。",
+        "role": "意料之外的修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unlike",
+        "tip": "少了一个 li，意思是“不像”，不要混淆。"
+      },
+      {
+        "word": "likely",
+        "tip": "去掉开头的 un 就是“可能的”，意思正好相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unlikely",
+        "scenario": "口语和书面均常用，表示客观概率很低。"
+      },
+      {
+        "word": "improbable",
+        "scenario": "更加正式，常用于学术或严谨的推测中。"
+      }
+    ],
+    "memory_hook": "un（不）+ likely（可能的）= 不可能的，悬得很。",
+    "pos": "adj."
+  },
+  "similar": {
+    "word": "similar",
+    "phonetic": "/ˈsɪmɪlə(r)/",
+    "core_vibe": {
+      "summary": "相似的，差不多的，长得或者调性高度重合的。",
+      "imagery": "你在商场货架上看到两款不同牌子的手机，外形、颜色、按键位置几乎一模一样，你脱口而出：这两个太像了吧。"
+    },
+    "usages": [
+      {
+        "chunk": "be similar to",
+        "sentence": "My taste in music is similar to yours.",
+        "translation": "我的音乐品味和你的差不多。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "similar background",
+        "sentence": "They come from similar backgrounds.",
+        "translation": "他们出身于相似的背景。",
+        "role": "名词前修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "familiar",
+        "tip": "familiar 是“熟悉的”，similar 是“相似的”，只差开头一个字母 s 和 f。"
+      },
+      {
+        "word": "similer",
+        "tip": "错误拼写，后缀必须是 -ar 而不是 -er。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "similar",
+        "scenario": "强调大体相似，但并非完全相同（同卵双胞胎那种像）。"
+      },
+      {
+        "word": "alike",
+        "scenario": "多作表语，强调状态上的相像。"
+      }
+    ],
+    "memory_hook": "词根 simil（相同）+ ar（形容词后缀），到处都长得一样，就是“相似的”。",
+    "pos": "adj."
+  },
+  "similarly": {
+    "word": "similarly",
+    "phonetic": "/ˈsɪmɪləli/",
+    "core_vibe": {
+      "summary": "同样地，类似地，换汤不换药地。",
+      "imagery": "老板刚训完 A 部门说业绩下滑要加班，紧接着转头对 B 部门也是这套说辞：同样地，你们也得把KPI提上去。"
+    },
+    "usages": [
+      {
+        "chunk": "similarly situated",
+        "sentence": "All employees are treated similarly.",
+        "translation": "所有员工都受到同等对待。",
+        "role": "副词修饰动词"
+      },
+      {
+        "chunk": "similarly, ...",
+        "sentence": "Prices rose in the US. Similarly, Europe saw inflation.",
+        "translation": "美国的物价上涨了。同样地，欧洲也出现了通货膨胀。",
+        "role": "句首过渡连接词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "similarity",
+        "tip": "similarly 是副词（同样地），similarity 是名词（相似性），不要搞混词性。"
+      },
+      {
+        "word": "familiarity",
+        "tip": "形近词，但意思是“熟悉”，注意辨别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "similarly",
+        "scenario": "用于引入与前面情况相似的另一个事例或观点。"
+      },
+      {
+        "word": "likewise",
+        "scenario": "更口语化，也常用于“我也一样”的简短回应。"
+      }
+    ],
+    "memory_hook": "similar + ly（副词后缀）= 相似地，同样地。",
+    "pos": "adv."
+  },
+  "similarity": {
+    "word": "similarity",
+    "phonetic": "/ˌsɪmɪˈlærəti/",
+    "core_vibe": {
+      "summary": "相似点，相似性，共同之处。",
+      "imagery": "你和新认识的朋友聊天，越聊越震惊：天呐，我们俩不仅喜欢同一支乐队，连小时候的怪癖都一模一样，共同点太多了！"
+    },
+    "usages": [
+      {
+        "chunk": "find similarities",
+        "sentence": "I found several similarities between the two books.",
+        "translation": "我发现这两本书之间有几个相似之处。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "point of similarity",
+        "sentence": "What is the main point of similarity?",
+        "translation": "最主要的相似点是什么？",
+        "role": "核心名词短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "similarly",
+        "tip": "结尾是 -ly 的是副词，结尾是 -ity 的是名词。"
+      },
+      {
+        "word": "familiarity",
+        "tip": "长相极像，注意中间字母是 lar 还是 mil。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "similarity",
+        "scenario": "指事物之间在特征、外表等方面的共同点。"
+      },
+      {
+        "word": "resemblance",
+        "scenario": "更偏向于外貌、外在特征的相像。"
+      }
+    ],
+    "memory_hook": "similar 变名词加上 -ity，变成“相似性、共同点”。",
+    "pos": "n."
+  },
+  "indifferent": {
+    "word": "indifferent",
+    "phonetic": "/ɪnˈdɪfrənt/",
+    "core_vibe": {
+      "summary": "漠不关心的，冷漠的，爱谁谁无所谓的态度。",
+      "imagery": "你在电视上看到外面吵得天翻地覆，而你缩在沙发里吃着薯片，眼皮都懒得抬一下：外面发生啥跟我没关系，冷漠.jpg。"
+    },
+    "usages": [
+      {
+        "chunk": "remain indifferent",
+        "sentence": "He remained indifferent to their criticism.",
+        "translation": "他对他们的批评无动于衷。",
+        "role": "系表结构"
+      },
+      {
+        "chunk": "indifferent to",
+        "sentence": "The government is indifferent to the public's needs.",
+        "translation": "政府对公众的需求表现得漠不关心。",
+        "role": "核心介词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "different",
+        "tip": "虽然都有 different，但 indifferent 的 in- 是否定前缀，表示“没有区别心、不放在心上”，即冷漠。"
+      },
+      {
+        "word": "confident",
+        "tip": "词尾都是 -ferent/-fident，不要拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "indifferent",
+        "scenario": "强调缺乏热情、冷淡、无所谓的态度。"
+      },
+      {
+        "word": "apathetic",
+        "scenario": "指对什么都提不起兴趣、麻木不仁，程度更深。"
+      }
+    ],
+    "memory_hook": "in（不）+ different（不同的）= 对好坏没有区别对待之心，也就是“漠不关心、无所谓”。",
+    "pos": "adj."
+  },
+  "indifference": {
+    "word": "indifference",
+    "phonetic": "/ɪnˈdɪfrəns/",
+    "core_vibe": {
+      "summary": "漠然，冷淡，事不关己高高挂起的态度。",
+      "imagery": "你满怀热情地跟朋友分享你的新梦想，对方却只是“哦”了一声，继续刷手机。那种冰冷的空气感，就是扑面而来的冷漠。"
+    },
+    "usages": [
+      {
+        "chunk": "treat with indifference",
+        "sentence": "She treated his proposal with total indifference.",
+        "translation": "她对他的求婚表现得极其冷漠。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "cold indifference",
+        "sentence": "He could not hide his cold indifference.",
+        "translation": "他无法掩饰自己冰冷的冷漠。",
+        "role": "形容词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "indifferent",
+        "tip": "indifference 是名词（冷漠），indifferent 是形容词（冷漠的）。"
+      },
+      {
+        "word": "difference",
+        "tip": "注意前面有否定前缀 in-，指的是“无所谓、不放在心上”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "indifference",
+        "scenario": "指对人或事缺乏关心、冷眼旁观的状态。"
+      },
+      {
+        "word": "apathy",
+        "scenario": "指广泛的麻木不仁、失去活力和兴趣。"
+      }
+    ],
+    "memory_hook": "indifferent 的名词形式，把 t 改成 ce，表示“冷漠、漠不关心”。",
+    "pos": "n."
+  },
+  "resemble": {
+    "word": "resemble",
+    "phonetic": "/rɪˈzembl/",
+    "core_vibe": {
+      "summary": "长得像，类似于，跟某人某物一个模子刻出来的。",
+      "imagery": "你翻出爸爸三十年前的照片，再看看镜子里的自己，忍不住感叹：我这鼻子和眼睛简直跟老爸年轻时一模一样。"
+    },
+    "usages": [
+      {
+        "chunk": "resemble someone in appearance",
+        "sentence": "She resembles her mother in character too.",
+        "translation": "她在性格上也和她妈妈很像。",
+        "role": "核心动宾结构"
+      },
+      {
+        "chunk": "closely resemble",
+        "sentence": "The new model closely resembles the old one.",
+        "translation": "新机型和老机型长得极其相似。",
+        "role": "副词修饰动词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assemble",
+        "tip": "assemble 是“组装、聚集”，resemble 是“长得像”，只差首字母 r 和 a。"
+      },
+      {
+        "word": "remember",
+        "tip": "容易在拼写上和 resemble 混淆，注意 -emb- 的结构。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "resemble",
+        "scenario": "正式用语，常用于外貌、特征上的相像（不能用于被动语态）。"
+      },
+      {
+        "word": "take after",
+        "scenario": "更口语化，常用在家庭成员长相、性格随谁的语境中。"
+      }
+    ],
+    "memory_hook": "re（重新、再次）+ semble（显得像），再次显得像，就是“长得像、类似于”。",
+    "pos": "v."
+  },
+  "resemblance": {
+    "word": "resemblance",
+    "phonetic": "/rɪˈzembləns/",
+    "core_vibe": {
+      "summary": "相似，相像之处，父子脸或神似的既视感。",
+      "imagery": "聚会上大伙儿看着你和刚走进门的小男孩惊叹：天哪，你们俩这眉眼之间的相似度简直绝了，不是亲爷俩都没人信。"
+    },
+    "usages": [
+      {
+        "chunk": "bear a resemblance to",
+        "sentence": "He bears a strong resemblance to his grandfather.",
+        "translation": "他和他的爷爷长得非常像。",
+        "role": "经典核心搭配"
+      },
+      {
+        "chunk": "family resemblance",
+        "sentence": "There is a clear family resemblance in their smiles.",
+        "translation": "他们笑起来有一种明显的家族相似感。",
+        "role": "高频名词词组"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "resemble",
+        "tip": "resemble 是动词（长得像），resemblance 是名词（相似度）。"
+      },
+      {
+        "word": "assemblance",
+        "tip": "非标准词，不要把 assemble 的名词变体写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "resemblance",
+        "scenario": "强调外表或特征上的相像程度。"
+      },
+      {
+        "word": "similarity",
+        "scenario": "适用范围更广，不仅指长相，还指抽象事物的共同点。"
+      }
+    ],
+    "memory_hook": "resemble 动词去 e 加上 -ance 变成名词，意为“相似、相像”。",
+    "pos": "n."
+  },
+  "assemble": {
+    "word": "assemble",
+    "phonetic": "/əˈsembəl/",
+    "core_vibe": {
+      "summary": "把零散的零件或人像拼乐高一样组合、聚集起来",
+      "imagery": "想象你正在客厅地毯上拼装一架高达模型，把散落的塑料零件一个个卡进卡槽里；或者是一群人听到哨声后，从四面八方聚集到操场集合。"
+    },
+    "usages": [
+      {
+        "chunk": "assemble a team",
+        "sentence": "The manager needs to assemble a team for the new project.",
+        "translation": "经理需要为新项目组建一个团队。",
+        "role": "组建团队"
+      },
+      {
+        "chunk": "assemble furniture",
+        "sentence": "It took me two hours to assemble the IKEA bookshelf.",
+        "translation": "我花了两个小时才把宜家书架组装好。",
+        "role": "组装家具"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assault",
+        "tip": "字母不同，assault 结尾是 -ault（攻击/袭击），而 assemble 结尾是 -emble（组装/聚集）。"
+      },
+      {
+        "word": "admit",
+        "tip": "完全不同的词义，注意不要把 assemble 的拼写和 admit 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gather",
+        "scenario": "指人或物的自然聚集，不一定需要动手拼装，偏日常。"
+      },
+      {
+        "word": "collect",
+        "scenario": "侧重于把分散的东西收集、搜集到一起。"
+      }
+    ],
+    "memory_hook": "联想记忆：as（去）+ sem（像……一样）+ ble（拼）。大家拼得像一个整体，就是“组装、聚集”。",
+    "pos": "v."
+  },
+  "alike": {
+    "word": "alike",
+    "phonetic": "/əˈlaɪk/",
+    "core_vibe": {
+      "summary": "长得像双胞胎一样，或者做法完全一样",
+      "imagery": "想象两个穿着一模一样衣服、连走路姿势都像复制粘贴的双胞胎站在你面前，或者你和朋友点了一模一样的奶茶。"
+    },
+    "usages": [
+      {
+        "chunk": "look alike",
+        "sentence": "The twin brothers look so alike that I can't tell them apart.",
+        "translation": "这对双胞胎兄弟长得太像了，我都分不清谁是谁。",
+        "role": "长相相似"
+      },
+      {
+        "chunk": "treat everyone alike",
+        "sentence": "A good teacher should treat all students alike.",
+        "translation": "好老师应该一视同仁地对待所有学生。",
+        "role": "对待一样"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "live",
+        "tip": "词形短小容易扫一眼看错，但 alike 是以 a 开头的表语形容词/副词。"
+      },
+      {
+        "word": "like",
+        "tip": "like 是介词或动词（像/喜欢），而 alike 常放在系动词后面或作副词（同样地）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "similar",
+        "scenario": "指大体相似，但不像 alike 那样常紧贴系动词作表语或单独作副词。"
+      },
+      {
+        "word": "identical",
+        "scenario": "指一模一样、完全没有区别，程度比 alike 更深。"
+      }
+    ],
+    "memory_hook": "前缀 a- 加上 like（像），合起来就是“长得像的、同样的”，一般不放在名词前面作定语。",
+    "pos": "adj. / adv."
+  },
+  "likewise": {
+    "word": "likewise",
+    "phonetic": "/ˈlaɪkwaɪz/",
+    "core_vibe": {
+      "summary": "高级版的“我也是”或者“照着这个路子同样处理”",
+      "imagery": "别人对你说“很高兴认识你”，你微笑着回一句“彼此彼此”；或者大厨刚切完菜示范了一遍，转头对你说：“照这个方法，把土豆也切了。”"
+    },
+    "usages": [
+      {
+        "chunk": "I'd love to. Likewise.",
+        "sentence": "—It was a pleasure meeting you. —Likewise.",
+        "translation": "—很高兴认识你。—彼此彼此（我也一样高兴）。",
+        "role": "礼貌回应"
+      },
+      {
+        "chunk": "do likewise",
+        "sentence": "If you hit me, I will do likewise.",
+        "translation": "如果你打我，我也会以牙还牙（照样对你）。",
+        "role": "照样行事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "otherwise",
+        "tip": "后缀都是 -wise，但 otherwise 表示“否则/要不然”，likewise 表示“同样地”。"
+      },
+      {
+        "word": "leverage",
+        "tip": "拼写长相有干扰，注意 likewise 结尾是 -wise（方式）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "similarly",
+        "scenario": "指情况相似，多用于句首衔接客观事实。"
+      },
+      {
+        "word": "also",
+        "scenario": "最普通的“也”，不如 likewise 口语化和有互动感。"
+      }
+    ],
+    "memory_hook": "like（像）+ wise（方向/方式），用同样的方式去做，就是“同样地、我也是”。",
+    "pos": "adv."
+  },
+  "local": {
+    "word": "local",
+    "phonetic": "/ˈloʊkəl/",
+    "core_vibe": {
+      "summary": "就在你方圆几公里内、街坊邻居都知道的人或事",
+      "imagery": "想象你穿着拖鞋下楼，去小区门口那家开了十年的夫妻杂货铺买冰淇淋，店老板笑着用方言跟你打招呼，这就是最地道的 local。"
+    },
+    "usages": [
+      {
+        "chunk": "local time",
+        "sentence": "What is the local time in New York right now?",
+        "translation": "纽约现在的当地时间是几点？",
+        "role": "当地时间"
+      },
+      {
+        "chunk": "local resident",
+        "sentence": "The local residents were unhappy about the new factory.",
+        "translation": "当地居民对这座新工厂感到很不满。",
+        "role": "当地居民"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "social",
+        "tip": "词尾都是 -ocal/-ocial，但 social 关乎社交和社会的，local 关乎地点的。"
+      },
+      {
+        "word": "locate",
+        "tip": "locate 是动词（定位），local 是形容词/名词（地方的/本地人）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "native",
+        "scenario": "强调土生土长、天然属于这里的（人或物）。"
+      },
+      {
+        "word": "regional",
+        "scenario": "范围比 local 更大，指某个行政区域或大区级别的。"
+      }
+    ],
+    "memory_hook": "来自 loc（地方）+ al（形容词后缀），跟“地方”死死绑定的就是“本地的”。",
+    "pos": "adj. / n."
+  },
+  "locate": {
+    "word": "locate",
+    "phonetic": "/ˈloʊkeɪt/",
+    "core_vibe": {
+      "summary": "拿着雷达在地图上精准锁定某个东西藏在哪",
+      "imagery": "想象你在手机地图上输入餐厅名字，看着那个红色的定位图标从小圈圈一路缩小，最后“啪”地锁定目标位置。"
+    },
+    "usages": [
+      {
+        "chunk": "locate the problem",
+        "sentence": "It took the mechanic hours to locate the engine problem.",
+        "translation": "机修工花了好几个小时才找出引擎的故障位置。",
+        "role": "找出问题所在"
+      },
+      {
+        "chunk": "be located in",
+        "sentence": "Our headquarters is located in downtown Shanghai.",
+        "translation": "我们的总部位于上海市中心。",
+        "role": "坐落于"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "local",
+        "tip": "local 是形容词（本地的），locate 是动词（找出……的地点/定位）。"
+      },
+      {
+        "word": "allocate",
+        "tip": "allocate 多了一个 al-（分配资源），locate 纯粹指找地方。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "find",
+        "scenario": "最普通的“找到”，不强调像雷达一样精准定位。"
+      },
+      {
+        "word": "spot",
+        "scenario": "侧重于在视觉上一眼“瞅见”或辨认出位置。"
+      }
+    ],
+    "memory_hook": "loc（地方）+ ate（动词后缀），在某个地方落脚或把地方找出来，就是“定位、坐落于”。",
+    "pos": "v."
+  },
+  "location": {
+    "word": "location",
+    "phonetic": "/loʊˈkeɪʃən/",
+    "core_vibe": {
+      "summary": "地图上那个闪闪发光的经纬度坐标或具体地址",
+      "imagery": "你在微信里给朋友发“实时位置”，聊天界面弹出一个地图小卡片，上面标志着你当前所在的具体方位。"
+    },
+    "usages": [
+      {
+        "chunk": "share location",
+        "sentence": "Can you share your live location so I can find you?",
+        "translation": "你能分享一下实时位置好让我找到你吗？",
+        "role": "分享位置"
+      },
+      {
+        "chunk": "prime location",
+        "sentence": "The hotel is in a prime location near the beach.",
+        "translation": "这家酒店地理位置极佳，靠近海滩。",
+        "role": "黄金地段"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "allocation",
+        "tip": "allocation 是“分配/拨给”，location 纯粹指地点位置。"
+      },
+      {
+        "word": "lockation",
+        "tip": "常见拼写错误，注意是 locate 变过来的 location，没有 k。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "place",
+        "scenario": "最口语、范围最广的“地方”。"
+      },
+      {
+        "word": "site",
+        "scenario": "常指发生过某事或正在建设的特定场地（如网站、建筑工地）。"
+      }
+    ],
+    "memory_hook": "locate 的名词形式，去掉 e 加上 -tion，表示“定位的结果”即“地点、位置”。",
+    "pos": "n."
+  },
+  "address": {
+    "word": "address",
+    "phonetic": "/əˈdres/",
+    "core_vibe": {
+      "summary": "既指写在快递箱上的收信地址，也指走到台前对大家发表正式讲话",
+      "imagery": "画面一：你在网购时熟练填下收货地址；画面二：美国总统站在演讲台前，面对台下成百上千的听众开始作报告。"
+    },
+    "usages": [
+      {
+        "chunk": "email address",
+        "sentence": "Could you please give me your email address?",
+        "translation": "能给我一下你的电子邮箱地址吗？",
+        "role": "电子邮箱"
+      },
+      {
+        "chunk": "address an issue",
+        "sentence": "We need to address this problem before it gets worse.",
+        "translation": "我们必须在问题恶化之前着手处理它。",
+        "role": "着手解决问题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assess",
+        "tip": "assess 是“评估/评定”，address 则是“地址/向……讲话/处理”。"
+      },
+      {
+        "word": "dress",
+        "tip": "address 看起来像 ad + dress（穿裙子），但它意思毫无关系，注意双 d 的拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "speech",
+        "scenario": "当 address 作名词表示“演讲”时，比 speech 更正式、更有官方腔调。"
+      },
+      {
+        "word": "handle",
+        "scenario": "当 address 作动词表示“处理、应对”时，等同于 handle 或 deal with。"
+      }
+    ],
+    "memory_hook": "ad（去）+ dress（对齐）。把信件投递到对齐的门牌号（地址），或者把目光对准人群开始讲话（发表演说）。",
+    "pos": "n. / v."
+  },
+  "speech": {
+    "word": "speech",
+    "phonetic": "/spiːtʃ/",
+    "core_vibe": {
+      "summary": "站在聚光灯下拿稿子发表的正式演讲，或是你张口说出的话语能力",
+      "imagery": "想象你在大学毕业典礼上作为学生代表上台，拿着发言稿，面对台下黑压压的师生字正腔圆地做慷慨激昂的发言。"
+    },
+    "usages": [
+      {
+        "chunk": "give a speech",
+        "sentence": "The CEO will give a speech at the annual conference.",
+        "translation": "首席执行官将在年会上发表讲话。",
+        "role": "发表演讲"
+      },
+      {
+        "chunk": "freedom of speech",
+        "sentence": "Freedom of speech is a fundamental human right.",
+        "translation": "言论自由是一项基本人权。",
+        "role": "言论自由"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "speed",
+        "tip": "speed 结尾是 -eed（速度），speech 结尾是 -eech（演讲），别看错。"
+      },
+      {
+        "word": "peach",
+        "tip": "押韵词，把 p 换成 sp 就是桃子 peach，但含义差十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lecture",
+        "scenario": "指带有教育、学术或科普性质的“讲座”，时长通常较长。"
+      },
+      {
+        "word": "talk",
+        "scenario": "比 speech 轻松随俗，可以是一场随意的分享或对话。"
+      }
+    ],
+    "memory_hook": "来自动词 speak（说）的名词形式。把 speak 的 k 变成 ch，就变成了那场正式的“演讲”。",
+    "pos": "n."
+  },
+  "speechless": {
+    "word": "speechless",
+    "phonetic": "/ˈspiːtʃləs/",
+    "core_vibe": {
+      "summary": "震惊到嘴巴张得老大，一个字也说不出来",
+      "imagery": "想象你突然中了两百万彩票大奖，或者是看到朋友做出了一件极其离谱的蠢事，你站在原地大眼瞪小眼，脑子里一片空白，半天憋不出一句话。"
+    },
+    "usages": [
+      {
+        "chunk": "left me speechless",
+        "sentence": "Her rude behavior left me completely speechless.",
+        "translation": "她粗鲁的举止让我简直无话可说（惊呆了）。",
+        "role": "让人无语/震惊"
+      },
+      {
+        "chunk": "speechless with anger",
+        "sentence": "He was speechless with anger when he saw the broken car.",
+        "translation": "当他看到被撞坏的车时，气得说不出话来。",
+        "role": "气得说不出话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "painless",
+        "tip": "结构都是名词加 -less（无……的），painless 是无痛的，speechless 是无语的。"
+      },
+      {
+        "word": "endless",
+        "tip": "endless 表示“无休止的”，注意词根含义的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tongue-tied",
+        "scenario": "指因为紧张或害羞而舌头发直、说不出话来。"
+      },
+      {
+        "word": "shocked",
+        "scenario": "指单纯受到惊吓或震惊，而 speechless 强调“震惊到失语”的状态。"
+      }
+    ],
+    "memory_hook": "speech（话）+ less（无……的）。连说话的能力都没有了，那就是“无语的、哑口无言的”。",
+    "pos": "adj."
+  },
+  "terrific": {
+    "word": "terrific",
+    "phonetic": "/təˈrɪfɪk/",
+    "core_vibe": {
+      "summary": "好得不得了、简直棒呆了的高赞感叹词",
+      "imagery": "想象你朋友刚剪了一个超级帅的新发型走过来，你眼前一亮，竖起大拇指大喊一声：“太棒了！绝配！”（虽然它古时候跟 terror 有关表示吓人，但现代英语里99%都是夸人极好。）"
+    },
+    "usages": [
+      {
+        "chunk": "a terrific idea",
+        "sentence": "That’s a terrific idea! Let’s do it right now.",
+        "translation": "这主意太棒了！我们现在就干吧。",
+        "role": "绝妙的主意"
+      },
+      {
+        "chunk": "do a terrific job",
+        "sentence": "You did a terrific job on this presentation.",
+        "translation": "你这次演讲汇报做得棒极了。",
+        "role": "干得漂亮"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "terrible",
+        "tip": "长得极像！terrible 是极糟的、可怕的（负面），而 terrific 是极好的、棒极了的（大大的正面），千万别搞混！"
+      },
+      {
+        "word": "traffic",
+        "tip": "仅中间元音有差异，traffic 是交通，terrific 是极好的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fantastic",
+        "scenario": "同样表示极好、幻想般的赞美，语气非常热烈。"
+      },
+      {
+        "word": "great",
+        "scenario": "最普通的“很好、不错”，程度比 terrific 温和得多。"
+      }
+    ],
+    "memory_hook": "防坑避雷星标词：虽然长得像 terrible（可怕的），但它多了一个 if（如果），好到“如果”发生那就太棒了！记住它是超级大好词。",
+    "pos": "adj."
+  },
+  "wonderful": {
+    "word": "wonderful",
+    "phonetic": "/ˈwʌndərfʊl/",
+    "core_vibe": {
+      "summary": "好得让人忍不住停下来发出由衷的惊叹",
+      "imagery": "就像在海边散步时突然捡到一颗完美无瑕的彩色贝壳，拿在手里反复看，满心都是惊喜和赞叹。"
+    },
+    "usages": [
+      {
+        "chunk": "a wonderful time",
+        "sentence": "We had a wonderful time at the beach yesterday.",
+        "translation": "我们昨天在海滩度过了一段美妙的时光。",
+        "role": "描述美好体验"
+      },
+      {
+        "chunk": "wonderful news",
+        "sentence": "That is truly wonderful news for everyone.",
+        "translation": "对每个人来说，这真是个大好消息。",
+        "role": "表达喜悦兴奋"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wander",
+        "tip": "字母a和o的区别。wander是闲逛，wonderful是满载惊叹。"
+      },
+      {
+        "word": "wonderland",
+        "tip": "多了一个land，指仙境，而wonderful是形容词奇妙的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wonderful",
+        "scenario": "最日常的赞叹，好玩、好吃、好开心都可以用。"
+      },
+      {
+        "word": "fantastic",
+        "scenario": "语气更夸张一点，带有极强的幻想色彩和酷炫感。"
+      },
+      {
+        "word": "marvellous",
+        "scenario": "英式英语常用，偏向优雅且令人惊奇的好。"
+      }
+    ],
+    "memory_hook": "wonder（惊奇）加上 ful（充满的），满脑子都是惊叹，可不就是太美妙太精彩了吗！",
+    "pos": "adj."
+  },
+  "wonder": {
+    "word": "wonder",
+    "phonetic": "/ˈwʌndər/",
+    "core_vibe": {
+      "summary": "脑子里充满好奇地琢磨，或者看到奇观时的惊叹",
+      "imagery": "深夜躺在草地上看着满天繁星，心里忍不住想：宇宙到底有多大？这种一边纳闷一边惊叹的感觉就是它。"
+    },
+    "usages": [
+      {
+        "chunk": "I wonder if",
+        "sentence": "I wonder if you could help me with this.",
+        "translation": "我在想你能不能帮我处理一下这个。",
+        "role": "委婉请求或疑问"
+      },
+      {
+        "chunk": "in wonder",
+        "sentence": "The children stared at the magic show in wonder.",
+        "translation": "孩子们惊奇地盯着魔术表演。",
+        "role": "表示惊叹状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wander",
+        "tip": "a变o，意思大不同。wander是漫无目的地瞎逛，wonder是走着走着开始走神思考。"
+      },
+      {
+        "word": "window",
+        "tip": "长相有点像，但window是窗户，wonder是内心活动。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wonder",
+        "scenario": "侧重心里犯嘀咕、好奇或者纯粹的惊叹。"
+      },
+      {
+        "word": "curious",
+        "scenario": "形容词居多，急切想要刨根问底探寻秘密。"
+      },
+      {
+        "word": "marvel",
+        "scenario": "偏向对宏大或卓越事物的赞叹和惊奇。"
+      }
+    ],
+    "memory_hook": "玩得（wonder）太嗨以至于开始纳闷：我是谁？我在哪？",
+    "pos": "n. / v."
+  },
+  "brilliant": {
+    "word": "brilliant",
+    "phonetic": "/ˈbrɪliənt/",
+    "core_vibe": {
+      "summary": "亮得晃眼，或者聪明得让人拍案叫绝",
+      "imagery": "黑暗房间里突然划过一道耀眼的闪电，或者绝顶聪明的人脑子里瞬间迸发出绝妙主意，闪闪发光。"
+    },
+    "usages": [
+      {
+        "chunk": "a brilliant idea",
+        "sentence": "That is a brilliant idea for our marketing campaign.",
+        "translation": "这对我们的营销活动来说是个绝妙的主意。",
+        "role": "赞美绝佳创意"
+      },
+      {
+        "chunk": "brilliant sunshine",
+        "sentence": "We woke up to brilliant sunshine this morning.",
+        "translation": "今天早上我们伴随着灿烂的阳光醒来。",
+        "role": "形容极为明亮"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "brittle",
+        "tip": "britt- 听起来就容易碎，是脆的；brill- 带着光芒，是聪明的。"
+      },
+      {
+        "word": "brilliant",
+        "tip": "注意有两个l，拼写时别漏掉。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "brilliant",
+        "scenario": "既能形容阳光耀眼，又能形容脑子极其聪明、主意绝妙。"
+      },
+      {
+        "word": "clever",
+        "scenario": "普通的聪明伶俐，偏日常。"
+      },
+      {
+        "word": "smart",
+        "scenario": "机智、反应快，现代感强。"
+      }
+    ],
+    "memory_hook": "不来林（brilliant）怎么行？这地方人才辈出，个个都聪明得像会发光一样！",
+    "pos": "adj."
+  },
+  "bright": {
+    "word": "bright",
+    "phonetic": "/braɪt/",
+    "core_vibe": {
+      "summary": "光线充足或者色彩鲜艳，自带清爽明朗感",
+      "imagery": "拉开厚重的窗帘，清晨第一缕毫无遮拦的阳光哗啦一下铺满整个房间，亮堂堂的。"
+    },
+    "usages": [
+      {
+        "chunk": "bright colors",
+        "sentence": "She likes wearing bright colors in the summer.",
+        "translation": "她夏天喜欢穿颜色鲜艳的衣服。",
+        "role": "描述色彩明快"
+      },
+      {
+        "chunk": "bright future",
+        "sentence": "The young graduates have a very bright future.",
+        "translation": "年轻的毕业生们有着非常光明的未来。",
+        "role": "比喻前途光明"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bite",
+        "tip": "少了个r，bite是咬，bright是亮闪闪。"
+      },
+      {
+        "word": "flight",
+        "tip": "押韵但首字母不同，flight是飞行，bright是明亮。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bright",
+        "scenario": "最基础的亮、鲜艳、或者前途光明。"
+      },
+      {
+        "word": "shining",
+        "scenario": "正在向外散发光芒的动态感。"
+      },
+      {
+        "word": "vivid",
+        "scenario": "侧重画面或色彩逼真、鲜活。"
+      }
+    ],
+    "memory_hook": "不赖（bright）的阳光！天气这么晴朗，心情也跟着亮堂起来。",
+    "pos": "adj."
+  },
+  "splendid": {
+    "word": "splendid",
+    "phonetic": "/ˈsplendɪd/",
+    "core_vibe": {
+      "summary": "宏大、华丽、好得无话可说的高级感",
+      "imagery": "走入宫廷般的宴会厅，水晶吊灯折射出万道金光，四周金碧辉煌，气派得让人忍不住发出赞叹。"
+    },
+    "usages": [
+      {
+        "chunk": "splendid view",
+        "sentence": "The hotel room offers a splendid view of the mountains.",
+        "translation": "这家酒店的房间提供极佳的山景。",
+        "role": "赞叹风景绝佳"
+      },
+      {
+        "chunk": "splendid performance",
+        "sentence": "Everyone cheered for the splendid performance.",
+        "translation": "大家为这场精彩绝伦的演出欢呼。",
+        "role": "赞美表现出色"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spend",
+        "tip": "不要把splendid当成spend的变形，它是独立的高级形容词。"
+      },
+      {
+        "word": "splendor",
+        "tip": "splendor是名词壮丽，splendid是它的形容词形式。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "splendid",
+        "scenario": "带有一种古典、华丽、宏大的赞美感。"
+      },
+      {
+        "word": "magnificent",
+        "scenario": "形容建筑或风景时，比splendid更宏伟。"
+      },
+      {
+        "word": "glorious",
+        "scenario": "侧重辉煌的、荣耀的成就或景色。"
+      }
+    ],
+    "memory_hook": "死泼烂的（splendid）颜料？不，把它们泼在画布上，竟然拼凑出了一幅宏伟华丽的杰作！",
+    "pos": "adj."
+  },
+  "shine": {
+    "word": "shine",
+    "phonetic": "/ʃaɪn/",
+    "core_vibe": {
+      "summary": "自身发光或者被擦得铮亮，往外折射光芒",
+      "imagery": "拿出一块旧皮鞋油用力擦皮鞋，直到鞋面光可鉴人，能当镜子照，这就是闪闪发光的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "shine bright",
+        "sentence": "Even in the dark, true talents will shine bright.",
+        "translation": "即使在黑暗中，真正的才华也会闪闪发光。",
+        "role": "比喻才华展现"
+      },
+      {
+        "chunk": "sun shines",
+        "sentence": "The sun shines brightly after the heavy rain.",
+        "translation": "大雨过后，阳光灿烂地照耀着。",
+        "role": "描述太阳发光"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sign",
+        "tip": "g和h互换。sign是标志，shine是发光。"
+      },
+      {
+        "word": "silent",
+        "tip": "前缀像，但silent是安静，shine是发光。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shine",
+        "scenario": "最通用的发光、照耀或打亮。"
+      },
+      {
+        "word": "glow",
+        "scenario": "像炭火一样柔和地发光、发红，不刺眼。"
+      },
+      {
+        "word": "sparkle",
+        "scenario": "像钻石或水花一样闪烁、闪耀。"
+      }
+    ],
+    "memory_hook": "死孩（shine）子别躲在暗处，快站到灯光下闪闪发光！",
+    "pos": "v. / n."
+  },
+  "sunshine": {
+    "word": "sunshine",
+    "phonetic": "/ˈsʌnʃaɪn/",
+    "core_vibe": {
+      "summary": "太阳倾泻下来的温暖光芒，带有一点治愈感",
+      "imagery": "周末睡到自然醒，一睁眼看到阳光暖洋洋地洒在被子上，空气中仿佛有小颗粒在跳舞，整个人被治愈了。"
+    },
+    "usages": [
+      {
+        "chunk": "enjoy the sunshine",
+        "sentence": "They sat in the park to enjoy the sunshine.",
+        "translation": "他们坐在公园里享受阳光。",
+        "role": "户外休闲场景"
+      },
+      {
+        "chunk": "a bit of sunshine",
+        "sentence": "Her smile always brings a bit of sunshine into my day.",
+        "translation": "她的微笑总能给我的生活带来一丝阳光。",
+        "role": "比喻带来快乐"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sunrise",
+        "tip": "sun-ri(se)是日出那一刻，sun-shi(ne)是阳光铺洒的状态。"
+      },
+      {
+        "word": "sunset",
+        "tip": "sunset是日落，和sunshine方向完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sunshine",
+        "scenario": "实实在在的太阳光，或者比喻带来快乐的人。"
+      },
+      {
+        "word": "daylight",
+        "scenario": "侧面白天的自然光，不一定非有太阳。"
+      },
+      {
+        "word": "sunlight",
+        "scenario": "更客观科学层面的太阳光照射。"
+      }
+    ],
+    "memory_hook": "sun（太阳）加上 shine（发光），太阳发出的光不就是阳光吗？组合词简单好记。",
+    "pos": "n."
+  },
+  "polish": {
+    "word": "polish",
+    "phonetic": "/ˈpɑːlɪʃ/",
+    "core_vibe": {
+      "summary": "拿抹布来回用力蹭，把粗糙变精致，把暗淡变蹭亮",
+      "imagery": "擦皮鞋或者盘核桃时，拿块布一遍遍打磨，直到表面滑溜溜、亮晶晶，还顺便去掉了瑕疵。"
+    },
+    "usages": [
+      {
+        "chunk": "polish your skills",
+        "sentence": "Reading widely is a great way to polish your writing skills.",
+        "translation": "广泛阅读是打磨你写作技巧的好方法。",
+        "role": "比喻精进能力"
+      },
+      {
+        "chunk": "polish the shoes",
+        "sentence": "He took a few minutes to polish his leather shoes.",
+        "translation": "他花了几分钟把皮鞋擦得锃亮。",
+        "role": "物理打磨动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "Polish",
+        "tip": "首字母大写（Polish）时，意思是波兰的或波兰人，发音也有微妙不同。"
+      },
+      {
+        "word": "police",
+        "tip": "长相有点像，但police是警察，polish是打磨。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "polish",
+        "scenario": "通过擦拭让物品发亮，或者比喻精修文章、技能。"
+      },
+      {
+        "word": "shine",
+        "scenario": "强调发光本身，而polish强调打磨的动作。"
+      },
+      {
+        "word": "refine",
+        "scenario": "提纯、精炼，更偏向抽象事物的深度改良。"
+      }
+    ],
+    "memory_hook": "破里士（polish）的破鞋得拿布好好盘一下，擦亮它才能出门。",
+    "pos": "v. / n."
+  },
+  "extraordinary": {
+    "word": "extraordinary",
+    "phonetic": "/ɪkˈstrɔːrdnɛri/",
+    "core_vibe": {
+      "summary": "超出正常水平太多，牛得让人大跌眼镜",
+      "imagery": "大家都在按部就班跑步，突然有个人脚踩滑板腾空飞了起来，这种完全打破常规、厉害到极点的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "extraordinary talent",
+        "sentence": "The young musician showed extraordinary talent at a very age.",
+        "translation": "这位年轻的音乐家在很小的时候就展现出非凡的天赋。",
+        "role": "赞叹天赋异禀"
+      },
+      {
+        "chunk": "extraordinary measures",
+        "sentence": "The situation requires extraordinary measures.",
+        "translation": "这种情况需要采取非常规的措施。",
+        "role": "表示非同寻常"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ordinary",
+        "tip": "ordinary是普通的，加了extra就是“超常规的”。"
+      },
+      {
+        "word": "extraterrestrial",
+        "tip": "别被更长的词吓退，extra表示额外或超越，后面连着不同词根。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "extraordinary",
+        "scenario": "远远超出普通范畴的非凡、卓越。"
+      },
+      {
+        "word": "remarkable",
+        "scenario": "引人注目的、值得大书特书的出色。"
+      },
+      {
+        "word": "unusual",
+        "scenario": "不同寻常的，中性词，不一定带赞叹。"
+      }
+    ],
+    "memory_hook": "extra（超级）加上 ordinary（普通），超级不普通，那就是非凡的、极其厉害的！",
+    "pos": "adj."
+  },
+  "extra": {
+    "word": "extra",
+    "phonetic": "/ˈekstrə/",
+    "core_vibe": {
+      "summary": "在原本的基础上多出来的那一份额外福利或负担",
+      "imagery": "去快餐店买汉堡，店员问你要不要加芝士，多花两块钱加的那一片就是“extra”。"
+    },
+    "usages": [
+      {
+        "chunk": "extra charge",
+        "sentence": "Delivery is free with no extra charge.",
+        "translation": "包邮，不收取额外费用。",
+        "role": "商业消费场景"
+      },
+      {
+        "chunk": "extra time",
+        "sentence": "They had to play extra time to decide the winner.",
+        "translation": "他们不得不通过加时赛来决出胜负。",
+        "role": "体育赛事场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "enter",
+        "tip": "不要把extra和enter搞混，enter是进入，extra是额外的。"
+      },
+      {
+        "word": "exact",
+        "tip": "exact是精确的，extra是多出来的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "extra",
+        "scenario": "最口语化的“额外的”、“附加的”。"
+      },
+      {
+        "word": "additional",
+        "scenario": "更正式书面的“增补的、附加的”。"
+      },
+      {
+        "word": "spare",
+        "scenario": "备用的、闲置的（如备胎 spare tire）。"
+      }
+    ],
+    "memory_hook": "依客死抓（extra）着不放，非要多要一份额外的小菜，太抠门啦！",
+    "pos": "adj. / adv. / n."
+  },
+  "outstanding": {
+    "word": "outstanding",
+    "phonetic": "/aʊtˈstændɪŋ/",
+    "core_vibe": {
+      "summary": "优秀得像鹤立鸡群一样，在一堆人里一眼就能看到它",
+      "imagery": "想象一片灰扑扑的矮平房里，突然耸立起一座金光闪闪的摩天大楼，高高地站出来，让人不注意到都难。"
+    },
+    "usages": [
+      {
+        "chunk": "outstanding performance",
+        "sentence": "She delivered an outstanding performance that won her the best actress award.",
+        "translation": "她奉献了极其出色的表演，为她赢得了最佳女主角奖。",
+        "role": "形容表现极其惊艳"
+      },
+      {
+        "chunk": "outstanding debt",
+        "sentence": "The company is still struggling to pay off its outstanding debts.",
+        "translation": "这家公司仍在努力偿还其尚未结清的债务。",
+        "role": "形容问题悬而未决"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "outstand",
+        "tip": "虽然长得很像，但现代英语中基本不用动词原形，直接用现在分词当形容词。"
+      },
+      {
+        "word": "understanding",
+        "tip": "千万别看错，understanding 是理解，outstanding 是突出的，中间多了一个字母 t。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "outstanding",
+        "scenario": "强调能力或成果极其拔尖，带有由衷的赞叹。"
+      },
+      {
+        "word": "exceptional",
+        "scenario": "指超出寻常的好，天赋异禀的那种厉害。"
+      },
+      {
+        "word": "brilliant",
+        "scenario": "形容表现耀眼夺目，像闪闪发光的点子或天才。"
+      }
+    ],
+    "memory_hook": "out（外面）+ standing（站着）= 从人群外面高高地站出来，鹤立鸡群，自然就是最杰出的。",
+    "pos": "adj."
+  },
+  "magnificent": {
+    "word": "magnificent",
+    "phonetic": "/mæɡˈnɪfɪsnt/",
+    "core_vibe": {
+      "summary": "大得宏伟、美得壮观，让人看了忍不住发出一声赞叹",
+      "imagery": "站在阿尔卑斯山之巅，看着日出把雪山染成金红，云海在脚下翻滚，你胸口一热脱口而出的那种震撼感。"
+    },
+    "usages": [
+      {
+        "chunk": "magnificent view",
+        "sentence": "From the hotel balcony, we had a magnificent view of the ocean.",
+        "translation": "从酒店阳台上，我们看到了壮丽的海景。",
+        "role": "形容风景开阔震撼"
+      },
+      {
+        "chunk": "magnificent palace",
+        "sentence": "The emperor lived in a magnificent palace made of white marble.",
+        "translation": "皇帝住在用白大理石建造的宏伟宫殿里。",
+        "role": "形容建筑富丽堂皇"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "magnitude",
+        "tip": "词根相同表示大，但 magnitude 是名词，指地震级数或规模大。"
+      },
+      {
+        "word": "ificent",
+        "tip": "无此单词，注意中间是 nif 而不是其他拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "magnificent",
+        "scenario": "侧重视觉上的宏大、华丽与极度美观。"
+      },
+      {
+        "word": "splendid",
+        "scenario": "形容金碧辉煌或好得精彩，偏向华美。"
+      },
+      {
+        "word": "grand",
+        "scenario": "强调规模宏大、气势磅礴。"
+      }
+    ],
+    "memory_hook": "magni（大）+ fic（做）+ ent = 做得极大、极其壮丽，用来形容风景和建筑最对味。",
+    "pos": "adj."
+  },
+  "marvelous": {
+    "word": "marvelous",
+    "phonetic": "/ˈmɑːrvələs/",
+    "core_vibe": {
+      "summary": "好得让人称奇，像看到了魔法一样不可思议的美妙",
+      "imagery": "魔术师在大庭广众之下变出了一束玫瑰，全场观众张大了嘴巴，心里直呼：太神奇、太棒了吧！"
+    },
+    "usages": [
+      {
+        "chunk": "marvelous time",
+        "sentence": "We had a marvelous time at the beach party last night.",
+        "translation": "昨晚我们在海滩派对上玩得太开心了。",
+        "role": "形容体验奇妙美妙"
+      },
+      {
+        "chunk": "marvelous news",
+        "sentence": "Hearing that you got the job is simply marvelous news.",
+        "translation": "听说你拿下了这份工作，这简直是个好得让人惊叹的消息。",
+        "role": "形容消息极其振奋"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "miraculous",
+        "tip": "长得很像但指奇迹般的（如起死回生），marvelous 指好得不可思议、棒极了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "marvelous",
+        "scenario": "口语中极常用，表示太棒了、好极了。"
+      },
+      {
+        "word": "wonderful",
+        "scenario": "偏向温馨、美好的赞叹。"
+      },
+      {
+        "word": "fabulous",
+        "scenario": "带有时尚、极好的夸张赞美意味。"
+      }
+    ],
+    "memory_hook": "来自 marvel（奇迹、纳闷）+ ous（形容词后缀）= 充满奇迹感的，好得令人惊叹。",
+    "pos": "adj."
+  },
+  "grand": {
+    "word": "grand",
+    "phonetic": "/ɡrænd/",
+    "core_vibe": {
+      "summary": "气派非凡、体量宏大，自带一种老钱贵族的排面",
+      "imagery": "身穿燕尾服走入百年历史的歌剧院，水晶吊灯折射出耀眼的光芒，周围的一切都显得尊贵而庞大。"
+    },
+    "usages": [
+      {
+        "chunk": "grand opening",
+        "sentence": "The new shopping mall is having its grand opening this weekend.",
+        "translation": "这家新商场将于本周末举行盛大的开业典礼。",
+        "role": "形容活动隆重盛大"
+      },
+      {
+        "chunk": "grand plan",
+        "sentence": "He outlined a grand plan to expand the business globally.",
+        "translation": "他勾勒了一个将业务拓展至全球的宏伟蓝图。",
+        "role": "形容计划宏大"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "grant",
+        "tip": "最后是 t 不是 d，grant 是动词准予或名词补助金，别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grand",
+        "scenario": "侧重规模大、气派大、上档次。"
+      },
+      {
+        "word": "ambitious",
+        "scenario": "多指计划或目标野心勃勃、宏伟远大。"
+      },
+      {
+        "word": "imposing",
+        "scenario": "形容外表气势汹汹或高大威严，让人敬畏。"
+      }
+    ],
+    "memory_hook": "谐音“根大”——根基大、底气足，所以事情办得非常宏大、气派。",
+    "pos": "adj."
+  },
+  "excellent": {
+    "word": "excellent",
+    "phonetic": "/ˈeksələnt/",
+    "core_vibe": {
+      "summary": "无可挑剔的好，各方面都稳稳拿捏住高标准",
+      "imagery": "交出了一份全班唯一的满分试卷，老师在上面用力打下大大的红勾，连连点头说：完美，无可挑剔。"
+    },
+    "usages": [
+      {
+        "chunk": "excellent choice",
+        "sentence": "Ordering the salmon was an excellent choice for dinner.",
+        "translation": "点三文鱼作为晚餐真是一个绝佳的选择。",
+        "role": "赞美选择明智"
+      },
+      {
+        "chunk": "do an excellent job",
+        "sentence": "The repairman did an excellent job fixing the broken pipes.",
+        "translation": "修理工把坏了的水管修得完美无缺。",
+        "role": "赞美工作干得漂亮"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "accelerant",
+        "tip": "形近词，意思是促燃剂，跟优秀毫无关系，别误用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "excellent",
+        "scenario": "最标准的优秀，工作、成绩、食物都能用。"
+      },
+      {
+        "word": "superb",
+        "scenario": "强调极高的艺术水准或精湛工艺。"
+      },
+      {
+        "word": "top-notch",
+        "scenario": "地道口语，指顶尖的、一流的。"
+      }
+    ],
+    "memory_hook": "ex（往外）+ cell（超越）+ ent = 超越了常规水平，拔尖成最优秀的人。",
+    "pos": "adj."
+  },
+  "peak": {
+    "word": "peak",
+    "phonetic": "/piːk/",
+    "core_vibe": {
+      "summary": "爬到了最高峰，再往上就是云层，状态或数值的绝对顶点",
+      "imagery": "气喘吁吁地登顶珠穆朗玛峰，脚踩着最高点，迎着烈风，四周群山都在你的脚下。"
+    },
+    "usages": [
+      {
+        "chunk": "at its peak",
+        "sentence": "Her acting career was at its peak during the 1990s.",
+        "translation": "她的演艺生涯在二十世纪九十年代达到了巅峰。",
+        "role": "形容处于全盛期"
+      },
+      {
+        "chunk": "peak season",
+        "sentence": "Hotel prices are much higher during the summer peak season.",
+        "translation": "夏季旅游旺季时酒店价格要高得多。",
+        "role": "形容高峰期"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "peek",
+        "tip": "双ee是偷看（用眼睛peep）；单ea是顶峰（山峰的峰尖像字母A）。"
+      },
+      {
+        "word": "pique",
+        "tip": "意思是激怒或挑起（好奇心），发音相同但拼写完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "peak",
+        "scenario": "最常用的日常巅峰、最高峰。"
+      },
+      {
+        "word": "summit",
+        "scenario": "多指山顶，或国家领导人峰会。"
+      },
+      {
+        "word": "maximum",
+        "scenario": "强调数值上的最大极限。"
+      }
+    ],
+    "memory_hook": "山峰的尖顶就像字母 A 的尖儿（peak），尖尖的就是最高峰。",
+    "pos": "n. / adj."
+  },
+  "top": {
+    "word": "top",
+    "phonetic": "/tɑːp/",
+    "core_vibe": {
+      "summary": "最上面、第一名，物理和阶梯上的绝对头部",
+      "imagery": "爬楼梯永远冲在最前头，站在阶梯的最顶端，把所有人都甩在身后，稳坐第一把交椅。"
+    },
+    "usages": [
+      {
+        "chunk": "top priority",
+        "sentence": "Finishing this project on time is our top priority.",
+        "translation": "按时完成这个项目是我们的首要任务。",
+        "role": "形容最重要的事情"
+      },
+      {
+        "chunk": "on top of the world",
+        "sentence": "After winning the championship, he felt like he was on top of the world.",
+        "translation": "赢得冠军后，他觉得自己简直是世界上最幸福的人。",
+        "role": "形容极度开心得意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tip",
+        "tip": "tip 是尖端（如笔尖）、小费；top 是整个顶部、最上面。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "top",
+        "scenario": "最通用、最口语化的顶部和第一。"
+      },
+      {
+        "word": "highest",
+        "scenario": "纯粹指高度最高。"
+      },
+      {
+        "word": "leading",
+        "scenario": "指处于领先地位的、带头的。"
+      }
+    ],
+    "memory_hook": "短小精悍的 top，直接代表头顶、顶部，最简单的词干最常用。",
+    "pos": "n. / adj."
+  },
+  "topic": {
+    "word": "topic",
+    "phonetic": "/ˈtɑːpɪk/",
+    "core_vibe": {
+      "summary": "大家围坐在一起，今天嘴里正聊着的核心话题",
+      "imagery": "咖啡馆里几个人围坐一桌，一个人拍着桌子说：“好啦，我们言归正传，今天的主题是……”大家目光立刻聚焦。"
+    },
+    "usages": [
+      {
+        "chunk": "hot topic",
+        "sentence": "Climate change remains a hot topic among young people.",
+        "translation": "气候变化仍然是年轻人中间的热门话题。",
+        "role": "形容焦点话题"
+      },
+      {
+        "chunk": "change the topic",
+        "sentence": "She felt uncomfortable and tried to change the topic.",
+        "translation": "她觉得不舒服，便试图转移话题。",
+        "role": "形容转换聊天内容"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "optic",
+        "tip": "去掉t就是光学相关的，别把 topic 记成眼睛的词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "topic",
+        "scenario": "日常聊天、写作、讨论的主题。"
+      },
+      {
+        "word": "subject",
+        "scenario": "范围更广，可指学科、科目或讨论主题。"
+      },
+      {
+        "word": "theme",
+        "scenario": "多指文学作品、艺术创作或活动的中心思想与主题。"
+      }
+    ],
+    "memory_hook": "to（向着）+ pic（图片/核心）= 大家都看向的那个中心讨论焦点，即话题。",
+    "pos": "n."
+  },
+  "title": {
+    "word": "title",
+    "phonetic": "/ˈtaɪtl/",
+    "core_vibe": {
+      "summary": "一本书或一个人的头衔、名号，亮出来就知道是谁或写啥的",
+      "imagery": "一本书封面上醒目的大字书名，或者名片上印着的闪闪发光的高管职称，代表着身份和标签。"
+    },
+    "usages": [
+      {
+        "chunk": "job title",
+        "sentence": "What is your exact job title at the company?",
+        "translation": "你在公司的具体职位头衔是什么？",
+        "role": "询问工作职位"
+      },
+      {
+        "chunk": "book title",
+        "sentence": "I can never remember the exact title of that novel.",
+        "translation": "我怎么也记不清那本小说的确切书名了。",
+        "role": "指书名或文章名"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "turtle",
+        "tip": "乌龟的拼写中间有r和u，和 title 毫无关系，别粗心看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "title",
+        "scenario": "专指书名、文章名、头衔或冠军称号。"
+      },
+      {
+        "word": "heading",
+        "scenario": "指文章或段落的小标题、标题行。"
+      },
+      {
+        "word": "name",
+        "scenario": "最普通的名称。"
+      }
+    ],
+    "memory_hook": "太痛（ti）了，但为了头衔（title）和升职加薪，只好忍着继续干。",
+    "pos": "n."
+  },
+  "entitle": {
+    "word": "entitle",
+    "phonetic": "/ɪnˈtaɪtl/",
+    "core_vibe": {
+      "summary": "赋予你某种特权或资格，让你名正言顺地拥有它",
+      "imagery": "手里拿到一张烫金的贵宾入场券，上面盖着大红章，白纸黑字写着：凭此券你享有免费入场的权利。"
+    },
+    "usages": [
+      {
+        "chunk": "be entitled to",
+        "sentence": "Full-time employees are entitled to paid annual leave.",
+        "translation": "全职员工有权享有带薪年假。",
+        "role": "表示享有某项权利"
+      },
+      {
+        "chunk": "entitle a book",
+        "sentence": "He decided to entitle his autobiography 'My Journey'.",
+        "translation": "他决定把自己的自传命名为《我的旅程》。",
+        "role": "给作品起名字"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "enable",
+        "tip": "enable 是使能够（给能力），entitle 是赋予权利（给身份资格）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "entitle",
+        "scenario": "侧重法律或规章赋予的合法权利或资格。"
+      },
+      {
+        "word": "qualify",
+        "scenario": "侧重通过自身条件达到合格标准而获得资格。"
+      },
+      {
+        "word": "authorize",
+        "scenario": "侧重官方正式授权许可。"
+      }
+    ],
+    "memory_hook": "en（使……）+ title（头衔/权利）= 给你一个头衔或资格，让你名正言顺地享有权力。",
+    "pos": "v."
+  },
+  "tip": {
+    "word": "tip",
+    "phonetic": "/tɪp/",
+    "core_vibe": {
+      "summary": "尖端、小费、泄露点子，核心是末端冒出的一点点东西。",
+      "imagery": "想象一根削尖的铅笔芯末端，或者吃完饭桌上留下的一点零钱小费，都是原本整体外面延伸或多出来的一小块。"
+    },
+    "usages": [
+      {
+        "chunk": "a tip on how to",
+        "sentence": "She gave me a great tip on how to save time.",
+        "translation": "她给了我一个关于如何节省时间的绝妙小建议。",
+        "role": "实用建议"
+      },
+      {
+        "chunk": "on the tip of my tongue",
+        "sentence": "His name is right on the tip of my tongue.",
+        "translation": "他的名字就在我嘴边，马上就要想起来了。",
+        "role": "话到嘴边"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "top",
+        "tip": "字母 i 变 o。top 是最高点、顶端，而 tip 是最尖的那个小头或小费。"
+      },
+      {
+        "word": "sip",
+        "tip": "首字母 t 变 s。sip 是小口啜饮，tip 是小费或小建议。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hint",
+        "scenario": "指暗中给的提示或线索，比 tip 更偏向神秘或隐晦。"
+      },
+      {
+        "word": "advice",
+        "scenario": "正式的建议，通常指长辈或专业人士给的指导，不如 tip 随和日常。"
+      }
+    ],
+    "memory_hook": "铅笔尖（tip）写出的字，换来服务员的小费（tip），顺便送你一个小建议（tip）。",
+    "pos": "n. / v."
+  },
+  "fee": {
+    "word": "fee",
+    "phonetic": "/fiː/",
+    "core_vibe": {
+      "summary": "专业服务的固定收费，凭本事拿的劳务报酬。",
+      "imagery": "你去找律师、医生或者办签证时交的专家服务费，这种钱是明码标价、为了感谢专业技能而支付的硬支出。"
+    },
+    "usages": [
+      {
+        "chunk": "tuition fee",
+        "sentence": "University tuition fees have risen again this year.",
+        "translation": "今年大学学费又上涨了。",
+        "role": "固定费用"
+      },
+      {
+        "chunk": "pay a fee",
+        "sentence": "You have to pay a small fee to enter the gallery.",
+        "translation": "进美术馆你得付一笔小额门票费。",
+        "role": "支付费用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "free",
+        "tip": "多了一个字母 r。free 是免费的，而 fee 恰恰相反是要收钱的。"
+      },
+      {
+        "word": "bee",
+        "tip": "首字母 f 变 b。bee 是蜜蜂，fee 是费用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "charge",
+        "scenario": "泛指各种收费或索价，范围比 fee 更广，含商业强制意味。"
+      },
+      {
+        "word": "fare",
+        "scenario": "特指交通工具的车票或船票费用，如 bus fare。"
+      }
+    ],
+    "memory_hook": "交完学费（fee）两手空空，感觉整个人都不自由（free）了。",
+    "pos": "n."
+  },
+  "crowd": {
+    "word": "crowd",
+    "phonetic": "/kraʊd/",
+    "core_vibe": {
+      "summary": "乌泱泱的人群，挤作一团的热闹场面。",
+      "imagery": "国庆节去步行街，周围全黑压压的人头，肩膀挨着肩膀，让你甚至有点透不过气来的那种压迫感。"
+    },
+    "usages": [
+      {
+        "chunk": "stand out from the crowd",
+        "sentence": "Her bright red dress helped her stand out from the crowd.",
+        "translation": "她鲜艳的红裙子帮她在人群中脱颖而出。",
+        "role": "脱颖而出"
+      },
+      {
+        "chunk": "a crowd of people",
+        "sentence": "A large crowd of people gathered around the street artist.",
+        "translation": "一大群人围聚在街头艺人周围。",
+        "role": "人群聚集"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cloud",
+        "tip": "字母 r 变 l。cloud 是天上的云彩，crowd 是地上的乌合人群。"
+      },
+      {
+        "word": "crown",
+        "tip": "词尾 d 变 n。crown 是国王戴的皇冠，crowd 是挤满的人群。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mob",
+        "scenario": "通常指情绪激动、甚至有点暴躁混乱的暴民或乌合之众。"
+      },
+      {
+        "word": "throng",
+        "scenario": "书面语色彩更浓，指密集前行的人群。"
+      }
+    ],
+    "memory_hook": "天上飘着云（cloud），地上挤满人（crowd），千万别把二者搞混。",
+    "pos": "n. / v."
+  },
+  "mass": {
+    "word": "mass",
+    "phonetic": "/mæs/",
+    "core_vibe": {
+      "summary": "一大块、成堆的物质，或者是面向老百姓的大规模。",
+      "imagery": "一块沉甸甸、揉成一团的厚重面团，或者是工厂里大批量生产、堆成小山一样的货物原形。"
+    },
+    "usages": [
+      {
+        "chunk": "a mass of",
+        "sentence": "The old desk was covered in a mass of papers.",
+        "translation": "那张旧桌子上堆满了成堆的文件。",
+        "role": "大量堆积"
+      },
+      {
+        "chunk": "mass production",
+        "sentence": "Henry Ford revolutionized manufacturing with mass production.",
+        "translation": "亨利·福特用大规模生产彻底革新了制造业。",
+        "role": "大规模生产"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mess",
+        "tip": "元音 a 变 e。mess 是杂乱的一团糟，mass 是成堆的物理实体或大规模。"
+      },
+      {
+        "word": "math",
+        "tip": "结尾 th 变 ss。math 是数学，mass 是质量或大量。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bulk",
+        "scenario": "强调庞大的体积、大宗的货物，多用于 wholesale（批发）场景。"
+      },
+      {
+        "word": "pile",
+        "scenario": "指杂乱叠放起来的一堆东西，不如 mass 宏大。"
+      }
+    ],
+    "memory_hook": "把一团 mass（团块）弄得乱七八糟（mess），只需一秒钟。",
+    "pos": "n. / adj."
+  },
+  "massive": {
+    "word": "massive",
+    "phonetic": "/ˈmæsɪv/",
+    "core_vibe": {
+      "summary": "大得惊人、沉甸甸的巨无霸级别。",
+      "imagery": "抬头看一栋耸立的高楼，或者巨石阵里那种需要几十台挖掘机才能搬动的超级巨无霸石块。"
+    },
+    "usages": [
+      {
+        "chunk": "massive amounts of",
+        "sentence": "The project requires massive amounts of data processing.",
+        "translation": "这个项目需要处理海量的数据。",
+        "role": "海量的"
+      },
+      {
+        "chunk": "a massive success",
+        "sentence": "The new movie turned out to be a massive success.",
+        "translation": "这部新电影结果获得了巨大成功。",
+        "role": "巨大成功"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "passive",
+        "tip": "首字母 m 变 p。passive 是被动的，massive 是巨大的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "huge",
+        "scenario": "最口语化的巨大，形容物体或程度大都可以用。"
+      },
+      {
+        "word": "tremendous",
+        "scenario": "偏正式，常形容力量、成功或影响之大。"
+      }
+    ],
+    "memory_hook": "由 mass（大量/块）衍生出的 massive，当然是像大山一样巨大无比的。",
+    "pos": "adj."
+  },
+  "mess": {
+    "word": "mess",
+    "phonetic": "/mes/",
+    "core_vibe": {
+      "summary": "一团糟、乱七八糟的糟糕烂摊子。",
+      "imagery": "周末起床后没叠的被子、吃完没洗的外卖盒子、撒了半桌子的可乐，整个房间乱得像被龙卷风刮过一样。"
+    },
+    "usages": [
+      {
+        "chunk": "make a mess",
+        "sentence": "The puppy made a mess in the living room.",
+        "translation": "小狗把客厅弄得一团糟。",
+        "role": "搞砸/弄乱"
+      },
+      {
+        "chunk": "what a mess",
+        "sentence": "Look at my hair, what a mess!",
+        "translation": "看看我的头发，简直乱蓬蓬一团糟！",
+        "role": "真是一团糟"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "less",
+        "tip": "首字母 m 变 l。less 是更少，mess 是一团乱。"
+      },
+      {
+        "word": "miss",
+        "tip": "元音 e 变 i。miss 是想念或错过，mess 是乱七八糟。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chaos",
+        "scenario": "高级词，形容彻底的无秩序、混乱状态，如社会动荡。"
+      },
+      {
+        "word": "muddle",
+        "scenario": "强调思维或事情处理得糊里糊涂、一团乱麻。"
+      }
+    ],
+    "memory_hook": "考试没考好，生活过成 mess（烂摊子），真是让人ressed（压力大）。",
+    "pos": "n. / v."
+  },
+  "message": {
+    "word": "message",
+    "phonetic": "/ˈmesɪdʒ/",
+    "core_vibe": {
+      "summary": "带话、信息、微信弹出来的文字或核心宗旨。",
+      "imagery": "手机屏幕上突然弹出的微信聊天框，或者是古装剧里信鸽脚上绑着的一张密信纸条。"
+    },
+    "usages": [
+      {
+        "chunk": "leave a message",
+        "sentence": "Please leave a message after the beep.",
+        "translation": "请在听到提示音后留言。",
+        "role": "留言"
+      },
+      {
+        "chunk": "get the message",
+        "sentence": "I dropped a hint, and I hope he gets the message.",
+        "translation": "我暗示过了，希望他能懂我的弦外之音。",
+        "role": "心领神会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "massage",
+        "tip": "拼写多了一个 a。massage 是按摩松骨，message 是信息留言。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "text",
+        "scenario": "特指现代手机发的简短文本短信。"
+      },
+      {
+        "word": "information",
+        "scenario": "客观的数据或知识情报，比 message 更宏观正式。"
+      }
+    ],
+    "memory_hook": "由 mess 延伸？不对，是把信息（message）发到手机里，别跟按摩（massage）混淆了。",
+    "pos": "n. / v."
+  },
+  "plenty": {
+    "word": "plenty",
+    "phonetic": "/ˈplenti/",
+    "core_vibe": {
+      "summary": "充足、绰绰有余，完全不用担心不够用。",
+      "imagery": "打开冰箱，里面塞满了各种饮料、水果和肉，甚至还要多出一大截，让你心里觉得特别踏实。"
+    },
+    "usages": [
+      {
+        "chunk": "plenty of time",
+        "sentence": "Don't rush, we have plenty of time before the train leaves.",
+        "translation": "别慌，火车开走前我们有的是时间。",
+        "role": "时间充裕"
+      },
+      {
+        "chunk": "plenty of room",
+        "sentence": "Get in, there's plenty of room in the back seat.",
+        "translation": "上车吧，后座空间大得很。",
+        "role": "空间宽敞"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "plant",
+        "tip": "词尾 t 变 ty。plant 是植物或工厂，plenty 是大量。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enough",
+        "scenario": "刚好够用，而 plenty 带有“不仅够，甚至还有富余”的阔绰感。"
+      },
+      {
+        "word": "abundance",
+        "scenario": "更正式、更书面化的词，形容极度充裕、物产丰富。"
+      }
+    ],
+    "memory_hook": "扑（pl）向满（enty）屋子的零食，说明零食数量 plenty（绰绰有余）。",
+    "pos": "pron. / n. / adv."
+  },
+  "plentiful": {
+    "word": "plentiful",
+    "phonetic": "/ˈplentɪfl/",
+    "core_vibe": {
+      "summary": "物产丰饶、到处都是、多得用不完的。",
+      "imagery": "秋收时节果园里挂满枝头红彤彤的苹果，或者是大丰收时渔民从海里网上来活蹦乱跳、堆成小山的鱼群。"
+    },
+    "usages": [
+      {
+        "chunk": "plentiful supply",
+        "sentence": "There is a plentiful supply of fresh water in this region.",
+        "translation": "这个地区的淡水供应非常充足。",
+        "role": "供应充足"
+      },
+      {
+        "chunk": "food is plentiful",
+        "sentence": "During the autumn harvest, food is plentiful.",
+        "translation": "在秋收时节，食物非常丰富。",
+        "role": "物产丰富"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "plenty",
+        "tip": "plenty 是名词/代词（许多），而 plentiful 是其形容词形式（丰富的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "abundant",
+        "scenario": "高频书面同义词，常用于自然资源、阳光、雨水等大规模富足。"
+      },
+      {
+        "word": "copious",
+        "scenario": "形容数量极多、文思泉涌或产量巨大，较少在口语中随便用。"
+      }
+    ],
+    "memory_hook": "plenty（充足）加上后缀 -ful（充满的），就变成了形容词 plentiful（丰盛的）。",
+    "pos": "adj."
+  },
+  "numerous": {
+    "word": "numerous",
+    "phonetic": "/ˈnjuːmərəs/",
+    "core_vibe": {
+      "summary": "许许多多、数量极为可观的散装个体。",
+      "imagery": "夜空中数不清的繁星，或者一本厚厚书籍里列出的成百上千条参考文献，数都数不过来。"
+    },
+    "usages": [
+      {
+        "chunk": "numerous times",
+        "sentence": "I have warned him about this numerous times.",
+        "translation": "这事我已经警告过他好多次了。",
+        "role": "好多次"
+      },
+      {
+        "chunk": "numerous studies",
+        "sentence": "Numerous studies have shown the benefits of exercise.",
+        "translation": "无数的研究已经证明了运动的好处。",
+        "role": "无数研究"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "numerical",
+        "tip": "结尾是ical。numerical 跟数字计算有关，而 numerous 是数量很多的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "many",
+        "scenario": "最基础普通的“很多”，比 numerous 更口语、更书面化程度低。"
+      },
+      {
+        "word": "several",
+        "scenario": "指“好几个（通常3-5个以上）”，数量比 numerous 少得多。"
+      }
+    ],
+    "memory_hook": "词根 number（数字）变过来的 numerous，字面意思就是“带有很多数字的”，即数不胜数的。",
+    "pos": "adj."
+  },
+  "abundant": {
+    "word": "abundant",
+    "phonetic": "/əˈbʌndənt/",
+    "core_vibe": {
+      "summary": "多到用不完，像大自然慷慨的馈赠",
+      "imagery": "想象你走进一片硕果累累的苹果林，树枝被压弯，地上落满红透的果子，根本吃不完，这种满到溢出来的丰盛感就是abundant。"
+    },
+    "usages": [
+      {
+        "chunk": "abundant supply",
+        "sentence": "There is an abundant supply of fresh water in this region.",
+        "translation": "这个地区有充足的淡水供应。",
+        "role": "主语补足"
+      },
+      {
+        "chunk": "abundant evidence",
+        "sentence": "Scientists have found abundant evidence to support the theory.",
+        "translation": "科学家们已经找到了大量证据来支持这个理论。",
+        "role": "宾语修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "abandon",
+        "tip": "字母顺序微调，abandon是抛弃，abundant是丰富，别把丰盛当成被抛弃的荒凉。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "abundant",
+        "scenario": "强调资源、供给等丰富到过剩的程度。"
+      },
+      {
+        "word": "plentiful",
+        "scenario": "日常生活中常用，指数量充足、完全够用。"
+      }
+    ],
+    "memory_hook": "联想“啊！半吨（abundant）！”仓库里的粮食多得足足有半吨，真是太丰盛了！",
+    "pos": "adj."
+  },
+  "multiple": {
+    "word": "multiple",
+    "phonetic": "/ˈmʌltɪpl/",
+    "core_vibe": {
+      "summary": "叠罗汉一样的多个，方向和选择很多元",
+      "imagery": "就像一个插线板上密密麻麻插了好几个充电头，或者去买饮料时面对十几样不同口味陷入纠结，这就是multiple带来的千头万绪感。"
+    },
+    "usages": [
+      {
+        "chunk": "multiple choice",
+        "sentence": "This exam consists of multiple choice questions.",
+        "translation": "这次考试包含选择题。",
+        "role": "名词修饰"
+      },
+      {
+        "chunk": "multiple reasons",
+        "sentence": "She resigned for multiple reasons.",
+        "translation": "她因为多种原因辞职了。",
+        "role": "原因状语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "multiply",
+        "tip": "multiply以y结尾是动词（乘/繁殖），multiple以le结尾是形容词（多重的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "multiple",
+        "scenario": "强调数量上的繁多以及种类的多样性。"
+      },
+      {
+        "word": "various",
+        "scenario": "侧重于形形色色、各不相同。"
+      }
+    ],
+    "memory_hook": "词根multi就是“多”，加上ple（折叠），折叠出很多份，自然就是多重的、多种的。",
+    "pos": "adj. / n."
+  },
+  "multiply": {
+    "word": "multiply",
+    "phonetic": "/ˈmʌltɪplaɪ/",
+    "core_vibe": {
+      "summary": "像细胞分裂一样，成倍地疯长增多",
+      "imagery": "脑补春天里两只小兔子，到了夏天变成四只，秋天变成一群，像数学里的乘法一样越滚越大，呈几何级数增长。"
+    },
+    "usages": [
+      {
+        "chunk": "multiply rapidly",
+        "sentence": "Bacteria can multiply rapidly in warm environments.",
+        "translation": "细菌在温暖的环境中会迅速繁殖。",
+        "role": "状语修饰"
+      },
+      {
+        "chunk": "multiply numbers",
+        "sentence": "Kids learn how to multiply numbers in elementary school.",
+        "translation": "小孩子们在小学学习如何做乘法。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "multiple",
+        "tip": "注意结尾的字母，l-e是形容词“多重的”，l-y是动词“相乘/繁殖”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "multiply",
+        "scenario": "强调数量、细胞或数字的成倍增加和繁殖。"
+      },
+      {
+        "word": "increase",
+        "scenario": "最普通的增加，不一定成倍。"
+      }
+    ],
+    "memory_hook": "multi（多）+ ply（折叠）= 把数量折叠翻倍，也就是乘法或繁殖。",
+    "pos": "v."
+  },
+  "several": {
+    "word": "several",
+    "phonetic": "/ˈsevrəl/",
+    "core_vibe": {
+      "summary": "不多不少，手指掰得过来的几个",
+      "imagery": "你在糖果罐里抓一把，拿出了三四颗糖，不多，但绝对够你吃一会儿，这种“三五个”的模糊又确定的量就是several。"
+    },
+    "usages": [
+      {
+        "chunk": "several times",
+        "sentence": "I have been to Paris several times.",
+        "translation": "我去过巴黎好几次了。",
+        "role": "频次状语"
+      },
+      {
+        "chunk": "several people",
+        "sentence": "Several people raised their hands.",
+        "translation": "好几个人举起了手。",
+        "role": "主语修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "severe",
+        "tip": "severe少了a，意思是严厉的、严重的，别把几个人（several）看成严重的灾难。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "several",
+        "scenario": "比some多一点，比many少一点，通常指3到5个。"
+      },
+      {
+        "word": "a few",
+        "scenario": "意思最接近，常可互换。"
+      }
+    ],
+    "memory_hook": "联想 sever（切断），切开之后留下的那“几个”零星碎片就是several。",
+    "pos": "adj. / pron."
+  },
+  "number": {
+    "word": "number",
+    "phonetic": "/ˈnʌmbər/",
+    "core_vibe": {
+      "summary": "给万物贴上冰冷的数字标签",
+      "imagery": "想象赛车手身上穿的号码衣，或者手机通讯录里一串串电话号码，这就是秩序井然的number世界。"
+    },
+    "usages": [
+      {
+        "chunk": "a large number of",
+        "sentence": "A large number of tourists visit the museum daily.",
+        "translation": "大量游客每天参观这家博物馆。",
+        "role": "主语核心"
+      },
+      {
+        "chunk": "phone number",
+        "sentence": "Can you give me your phone number?",
+        "translation": "能把你的电话号码给我吗？",
+        "role": "宾语搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "numb",
+        "tip": "numb没有ber，是麻木的意思，千万别把“数字”当成“麻木”了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "number",
+        "scenario": "最基础的数字、数量表达。"
+      },
+      {
+        "word": "figure",
+        "scenario": "常指具体的统计数字或金额。"
+      }
+    ],
+    "memory_hook": "带数字（number）去报号，数学不好的看到它就头大。",
+    "pos": "n. / v."
+  },
+  "host": {
+    "word": "host",
+    "phonetic": "/həʊst/",
+    "core_vibe": {
+      "summary": "家里热情的东道主，或是掌控全场的晚会主持",
+      "imagery": "春节家里办年夜饭，你爸端茶倒水招呼亲戚，他就是那个hold住全场的host；在电脑网络里，它就是默默分发数据的服务器。"
+    },
+    "usages": [
+      {
+        "chunk": "host a party",
+        "sentence": "We are going to host a party this weekend.",
+        "translation": "我们这周末要办个派对。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "the host country",
+        "sentence": "The host country welcomed all athletes warmly.",
+        "translation": "主办国热烈欢迎了所有运动员。",
+        "role": "定语修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ghost",
+        "tip": "ghost前面加了g是幽灵，host去掉g是主人，千万别把主人看成鬼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "host",
+        "scenario": "指活动主办方或节目主持人。"
+      },
+      {
+        "word": "presenter",
+        "scenario": "电视节目中更偏向展示或播报的主持人。"
+      }
+    ],
+    "memory_hook": "谐音“豪斯（House）”，大豪斯的（host）主人一定是个热情好客的人。",
+    "pos": "n. / v."
+  },
+  "hostile": {
+    "word": "hostile",
+    "phonetic": "/ˈhɒstaɪl/",
+    "core_vibe": {
+      "summary": "眼神带刺，浑身写满“离我远点”的敌意",
+      "imagery": "两只流浪狗狭路相逢，背上的毛全竖起来，龇牙咧嘴地瞪着对方，随时准备干架，这种空气中弥漫的敌对感就是hostile。"
+    },
+    "usages": [
+      {
+        "chunk": "hostile environment",
+        "sentence": "They had to survive in a hostile environment.",
+        "translation": "他们不得不在恶劣充满敌意的环境中生存。",
+        "role": "定语修饰"
+      },
+      {
+        "chunk": "hostile attitude",
+        "sentence": "Why do you have such a hostile attitude towards me?",
+        "translation": "你为什么对我抱有这么大的敌意？",
+        "role": "宾语搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hotel",
+        "tip": "形近但意远，hotel是酒店，hostile是充满敌意的，住酒店可别太敌意。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hostile",
+        "scenario": "强调极不友善、带有攻击性的敌对态度。"
+      },
+      {
+        "word": "unfriendly",
+        "scenario": "单纯的不友好，程度比hostile轻得多。"
+      }
+    ],
+    "memory_hook": "host（主人）变坏了，不欢迎你反而在门口冲你充满敌意（hostile）。",
+    "pos": "adj."
+  },
+  "hostility": {
+    "word": "hostility",
+    "phonetic": "/hɒˈstɪləti/",
+    "core_vibe": {
+      "summary": "空气中弥漫的浓浓火药味和仇恨",
+      "imagery": "谈判桌上两派人马拍桌子瞪眼，谁也不让谁，那种剑拔弩张、随时可能擦枪走火的敌意状态就是hostility。"
+    },
+    "usages": [
+      {
+        "chunk": "show hostility",
+        "sentence": "The cat showed open hostility to the new puppy.",
+        "translation": "这只猫对新来的小狗表现出了公开的敌意。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "cease hostilities",
+        "sentence": "Both sides finally agreed to cease hostilities.",
+        "translation": "双方终于同意停止交火敌对行动。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hospital",
+        "tip": "hospital是医院，hostility是敌意，去医院治病可不是去树敌。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hostility",
+        "scenario": "指敌对的状态、行动或情绪（名词形式）。"
+      },
+      {
+        "word": "antagonism",
+        "scenario": "更深层的、根深蒂固的对抗与对抗情绪。"
+      }
+    ],
+    "memory_hook": "hostile（敌意的）加上名词后缀-ity，变成了名词“敌意、交火”。",
+    "pos": "n."
+  },
+  "ghost": {
+    "word": "ghost",
+    "phonetic": "/ɡəʊst/",
+    "core_vibe": {
+      "summary": "飘忽不定、自带阴森滤镜的幽灵",
+      "imagery": "万圣节深夜，有人披着白床单在走廊里晃荡，灯光忽明忽暗，冷风吹过，这种吓人的鬼魂就是ghost。"
+    },
+    "usages": [
+      {
+        "chunk": "ghost town",
+        "sentence": "The old mining town became a ghost town.",
+        "translation": "那个旧矿镇变成了一座空无一人的鬼城。",
+        "role": "定语修饰"
+      },
+      {
+        "chunk": "ghost someone",
+        "sentence": "He suddenly stopped texting me and totally ghosted me.",
+        "translation": "他突然不回我消息，直接把我“人间蒸发”了（现代俚语：隐身/失联）。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "host",
+        "tip": "host是主人，ghost多了一个g成了幽灵，别把主人当鬼抓起来。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ghost",
+        "scenario": "最常用的鬼魂、幽灵，也可作动词表示“冷暴力失联”。"
+      },
+      {
+        "word": "spirit",
+        "scenario": "更偏向精神、灵魂或神明，不一定吓人。"
+      }
+    ],
+    "memory_hook": "G（搞）+ host（主人）= 搞得主人家里闹鬼（ghost）了！",
+    "pos": "n. / v."
+  },
+  "master": {
+    "word": "master",
+    "phonetic": "/ˈmɑːstər/",
+    "core_vibe": {
+      "summary": "把一门手艺玩到炉火纯青的大师或主人",
+      "imagery": "武侠片里隐居深山的世外高人，端起茶杯深藏功与名；或者你背诵单词千百遍终于完全搞懂，把知识踩在脚下，这就是master。"
+    },
+    "usages": [
+      {
+        "chunk": "master a skill",
+        "sentence": "It takes years of practice to master a new language.",
+        "translation": "掌握一项新语言需要多年的练习。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "master degree",
+        "sentence": "She is studying for her master degree in London.",
+        "translation": "她正在伦敦读硕士学位。",
+        "role": "定语修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "muster",
+        "tip": "muster是鼓起（勇气），master是精通或大师，元音a和u的区别要看清。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "master",
+        "scenario": "指精通某项技能的大师，或完全掌握、克服难题。"
+      },
+      {
+        "word": "expert",
+        "scenario": "侧重于在某一领域有专业造诣的专家。"
+      }
+    ],
+    "memory_hook": "马（ma）上坐得（ster）端正的，绝对是武艺高强的宗师（master）。",
+    "pos": "n. / v."
+  },
+  "guest": {
+    "word": "guest",
+    "phonetic": "/ɡest/",
+    "core_vibe": {
+      "summary": "被邀请上门做客的人，自带受欢迎的贵宾感",
+      "imagery": "想象你开门迎接远道而来的朋友，帮他接过外套请进客厅喝茶，那种受欢迎的座上宾就是guest。"
+    },
+    "usages": [
+      {
+        "chunk": "guest speaker",
+        "sentence": "We invited a famous author to be our guest speaker tonight.",
+        "translation": "我们今晚邀请了一位著名作家作为特邀演讲嘉宾。",
+        "role": "活动嘉宾"
+      },
+      {
+        "chunk": "hotel guest",
+        "sentence": "The hotel offers free breakfast to all registered guests.",
+        "translation": "酒店向所有登记入住的客人都提供免费早餐。",
+        "role": "酒店住客"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "guilt",
+        "tip": "字母u后面是i不是e，意思是内疚、负罪感，千万别写混了。"
+      },
+      {
+        "word": "ghost",
+        "tip": "元音字母顺序完全不同（oe对ue），意思是幽灵，别把客人看成鬼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "visitor",
+        "scenario": "泛指任何来访的人，不一定受到特别招待，中性词。"
+      },
+      {
+        "word": "invitation",
+        "scenario": "名词形式指邀请，而guest是人。"
+      }
+    ],
+    "memory_hook": "联想记忆：gue像“桂”，st像“G(哥)T(太)”，贵宾哥哥太受欢迎了，就是guest。",
+    "pos": "n."
+  },
+  "mechanic": {
+    "word": "mechanic",
+    "phonetic": "/məˈkænɪk/",
+    "core_vibe": {
+      "summary": "满手油污的修车师傅，专治各种机械故障",
+      "imagery": "想象一个穿着蓝色工装裤、手里拿着扳手的修理工正趴在汽车引擎盖下，满头大汗地拧螺丝，他就是mechanic。"
+    },
+    "usages": [
+      {
+        "chunk": "auto mechanic",
+        "sentence": "My car wouldn't start, so I had to call a mechanic.",
+        "translation": "我的车发动不着了，所以我不得不叫个修理工。",
+        "role": "汽修工"
+      },
+      {
+        "chunk": "expert mechanic",
+        "sentence": "The mechanic fixed the engine noise in no time.",
+        "translation": "修车师傅一下子就把发动机的异响修好了。",
+        "role": "技术专家"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "machine",
+        "tip": "machine指机械机器本身，而mechanic是活生生的人（修机工）。"
+      },
+      {
+        "word": "mechanism",
+        "tip": "mechanism指机制或原理，结尾不同，别搞混了词性。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "repairman",
+        "scenario": "更口语化，泛指修理各种家电家具的师傅。"
+      },
+      {
+        "word": "technician",
+        "scenario": "范围更广的技术员，不单指修车的。"
+      }
+    ],
+    "memory_hook": "从machine（机器）延伸而来，结尾加nic变身为人，专门对付机器的人就是机修工。",
+    "pos": "n."
+  },
+  "mechanics": {
+    "word": "mechanics",
+    "phonetic": "/məˈkænɪks/",
+    "core_vibe": {
+      "summary": "让机器动起来的底层力学原理和运作套路",
+      "imagery": "脑海中浮现一堆齿轮咬合、杠杆撬动、物理公式飞舞的画面，这就是研究物体怎么动、怎么组装的力学或运作机制。"
+    },
+    "usages": [
+      {
+        "chunk": "quantum mechanics",
+        "sentence": "She is studying quantum mechanics at the university.",
+        "translation": "她正在大学里研究量子力学。",
+        "role": "学科领域"
+      },
+      {
+        "chunk": "the mechanics of",
+        "sentence": "Let's look at the mechanics of how this game works.",
+        "translation": "我们来看看这个游戏是如何运作的底层逻辑。",
+        "role": "运作机制"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mechanic",
+        "tip": "单数形式指的是修理工本人，加了s变成复数则是力学或运作原理。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dynamics",
+        "scenario": "侧重动态的力量和变化规律。"
+      },
+      {
+        "word": "workings",
+        "scenario": "口语中常说 internal workings，指内部运作方式。"
+      }
+    ],
+    "memory_hook": "mechanic（修车工）的技能复数化，就变成了研究机器怎么动的一门学问——力学。",
+    "pos": "n."
+  },
+  "mechanical": {
+    "word": "mechanical",
+    "phonetic": "/məˈkænɪkl/",
+    "core_vibe": {
+      "summary": "像机器一样死板、不带感情色彩的机械化状态",
+      "imagery": "看到一个人像机器人一样按部就班地重复动作，眼神空洞，没有灵魂，这种僵硬死板的作风就是mechanical。"
+    },
+    "usages": [
+      {
+        "chunk": "mechanical failure",
+        "sentence": "The plane crash was caused by a mechanical failure.",
+        "translation": "这起飞机失事是由机械故障引起的。",
+        "role": "机械故障"
+      },
+      {
+        "chunk": "mechanical voice",
+        "sentence": "She answered the phone in a tired, mechanical voice.",
+        "translation": "她用疲惫而麻木、机械的声音接了电话。",
+        "role": "麻木语调"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mechanics",
+        "tip": "mechanics是名词力学，而mechanical是以al结尾的形容词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "automatic",
+        "scenario": "强调自动化，不一定贬义。"
+      },
+      {
+        "word": "rote",
+        "scenario": "强调死记硬背、机械式的背诵。"
+      }
+    ],
+    "memory_hook": "词根machine加上形容词后缀ical，字面意思就是“机器般的”，引申为死板、机械。",
+    "pos": "adj."
+  },
+  "technique": {
+    "word": "technique",
+    "phonetic": "/tekˈniːk/",
+    "core_vibe": {
+      "summary": "干活时的具体绝招、手艺和套路技巧",
+      "imagery": "看着大厨颠勺时手腕优美的弧度，或者吉他手手指在品丝上飞舞的指法，那些看得见摸得着的干活小绝招就是technique。"
+    },
+    "usages": [
+      {
+        "chunk": "breathing technique",
+        "sentence": "Yoga helps you learn proper breathing techniques.",
+        "translation": "瑜伽能帮你学会正确的呼吸技巧。",
+        "role": "训练技巧"
+      },
+      {
+        "chunk": "painting technique",
+        "sentence": "His unique painting technique makes his artwork stand out.",
+        "translation": "他独特的绘画技法让他的艺术品脱颖而出。",
+        "role": "绘画技法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "technology",
+        "tip": "technique偏向个人手艺、技巧，technology偏向科技、大工业技术。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "skill",
+        "scenario": "技能更宽泛，technique更强调具体的操作方法。"
+      },
+      {
+        "word": "method",
+        "scenario": "方法更抽象偏流程，technique更强调手艺和熟练度。"
+      }
+    ],
+    "memory_hook": "谐音“太客气”，师傅教你独家绝技时总是客客气气的，这就是technique（技巧）。",
+    "pos": "n."
+  },
+  "technical": {
+    "word": "technical",
+    "phonetic": "/ˈteknɪkl/",
+    "core_vibe": {
+      "summary": "外行人听不懂的硬核专业术语和技术细节",
+      "imagery": "修电脑的师傅指着满屏代码对你说一堆专业名词，你满脸问号，这种充满专业门槛、外行听不懂的感觉就是technical。"
+    },
+    "usages": [
+      {
+        "chunk": "technical support",
+        "sentence": "If your internet cuts out, call technical support.",
+        "translation": "如果你的网络断了，就打技术支持电话。",
+        "role": "技术支持"
+      },
+      {
+        "chunk": "technical term",
+        "sentence": "Try to explain it without using too many technical terms.",
+        "translation": "尽量不用太多专业术语来解释它。",
+        "role": "专业术语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "technological",
+        "tip": "technological指宏观的“科技的”，technical指微观的“技术的、专业的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "specialized",
+        "scenario": "侧重专门化、专业领域的。"
+      },
+      {
+        "word": "scientific",
+        "scenario": "侧重科学层面的，technical更偏向实际操作技术。"
+      }
+    ],
+    "memory_hook": "technique（技巧）加cal变成形容词，专指那些满是专业技术细节、外行头大的一面。",
+    "pos": "adj."
+  },
+  "technician": {
+    "word": "technician",
+    "phonetic": "/tekˈnɪʃn/",
+    "core_vibe": {
+      "summary": "身穿白大褂或工装的专业技术人员、搞设备调试的熟练工",
+      "imagery": "实验室里拿着精密仪器调参数、或者办公室里帮大家重装系统的IT网管，这种穿梭在设备间的技术专员就是technician。"
+    },
+    "usages": [
+      {
+        "chunk": "lab technician",
+        "sentence": "The lab technician analyzed the blood samples carefully.",
+        "translation": "实验室技术员仔细分析了血液样本。",
+        "role": "实验员"
+      },
+      {
+        "chunk": "service technician",
+        "sentence": "A service technician is coming to fix our AC tomorrow.",
+        "translation": "明天会有维修技术员来修我们的空调。",
+        "role": "维修技师"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mechanic",
+        "tip": "mechanic特指修车师傅，而technician涵盖所有技术领域的专业人员。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "specialist",
+        "scenario": "指某个细分领域的专家，technician偏向操作技术员。"
+      },
+      {
+        "word": "expert",
+        "scenario": "专家水平更高，technician偏向实操蓝领或技术白领。"
+      }
+    ],
+    "memory_hook": "以-ician结尾的名词通常指某类专业人士（如musician音乐家），搞技术的人就是technician。",
+    "pos": "n."
+  },
+  "technology": {
+    "word": "technology",
+    "phonetic": "/tekˈnɒlədʒi/",
+    "core_vibe": {
+      "summary": "改变人类生活的现代科技和高精尖技术合集",
+      "imagery": "想象苹果发布会上闪闪发光的智能手机、穿梭在火星的探测车，这种代表人类最高生产力的科技大伞就是technology。"
+    },
+    "usages": [
+      {
+        "chunk": "modern technology",
+        "sentence": "Modern technology has made communication much easier.",
+        "translation": "现代科技让沟通变得容易多了。",
+        "role": "现代科技"
+      },
+      {
+        "chunk": "information technology",
+        "sentence": "He works in the information technology industry.",
+        "translation": "他在信息技术（IT）行业工作。",
+        "role": "信息技术"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "technique",
+        "tip": "technique是个人绝招技巧，technology是整个社会的高新科技。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tech",
+        "scenario": "technology最常用的口语缩写形式。"
+      },
+      {
+        "word": "innovation",
+        "scenario": "侧重技术创新和新发明。"
+      }
+    ],
+    "memory_hook": "词根techno（技术）加上o-logy（……学），合起来就是研究和应用大技术的“科技”。",
+    "pos": "n."
+  },
+  "technological": {
+    "word": "technological",
+    "phonetic": "/ˌteknəˈlɒdʒɪkl/",
+    "core_vibe": {
+      "summary": "宏观层面的、和科技发展息息相关的形容词",
+      "imagery": "看着新闻里报道人工智能大爆发、全球芯片产业升级，这种带有时代大潮性质的“科技的”，就是technological。"
+    },
+    "usages": [
+      {
+        "chunk": "technological advancement",
+        "sentence": "We are living in an era of rapid technological advancement.",
+        "translation": "我们生活在一个科技突飞猛进的时代。",
+        "role": "科技进步"
+      },
+      {
+        "chunk": "technological innovation",
+        "sentence": "Technological innovation drives economic growth.",
+        "translation": "科技创新推动经济增长。",
+        "role": "科技创新"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "technical",
+        "tip": "technical指微观的“专业技术的”，technological指宏观的“高科技的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "high-tech",
+        "scenario": "更日常口语化的“高科技的”。"
+      }
+    ],
+    "memory_hook": "technology（科技）变身形容词加上ical，专门修饰宏观的科技大事件、大趋势。",
+    "pos": "adj."
+  },
+  "skill": {
+    "word": "skill",
+    "phonetic": "/skɪl/",
+    "core_vibe": {
+      "summary": "靠后天练习掌握的过硬本事和生存技能",
+      "imagery": "想象你从一个旱鸭子苦练到在水里自由自在地游蛙泳，或者熟练地盲打键盘，这种练出来的真本事就是skill。"
+    },
+    "usages": [
+      {
+        "chunk": "communication skills",
+        "sentence": "Good communication skills are essential for this job.",
+        "translation": "良好的沟通技巧对这份工作至关重要。",
+        "role": "沟通技巧"
+      },
+      {
+        "chunk": "learn a new skill",
+        "sentence": "It takes time and patience to learn a new skill.",
+        "translation": "学习一项新技能需要时间和耐心。",
+        "role": "掌握技能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "scale",
+        "tip": "scale是规模、天平或刻度，千万别把技能写成scale了。"
+      },
+      {
+        "word": "skull",
+        "tip": "元音字母是u不是i，意思是头骨，画面差十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ability",
+        "scenario": "天生或后天的能力，而skill更强调后天习得的专业本事。"
+      },
+      {
+        "word": "talent",
+        "scenario": "天赋是老天赏饭吃，skill是自己练出来的本领。"
+      }
+    ],
+    "memory_hook": "谐音“死磕”，要想真正掌握一项过硬的技能，必须对自己死磕到底，这就是skill。",
+    "pos": "n."
   }
 }

@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1951,
+    "word": "technician",
+    "phonetic": "/tekˈnɪʃn/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "身穿白大褂或工装的专业技术人员、搞设备调试的熟练工",
+      "imagery": "实验室里拿着精密仪器调参数、或者办公室里帮大家重装系统的IT网管，这种穿梭在设备间的技术专员就是technician。"
+    },
+    "usages": [
+      {
+        "chunk": "lab technician",
+        "sentence": "The lab technician analyzed the blood samples carefully.",
+        "translation": "实验室技术员仔细分析了血液样本。",
+        "role": "实验员"
+      },
+      {
+        "chunk": "service technician",
+        "sentence": "A service technician is coming to fix our AC tomorrow.",
+        "translation": "明天会有维修技术员来修我们的空调。",
+        "role": "维修技师"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mechanic",
+        "tip": "mechanic特指修车师傅，而technician涵盖所有技术领域的专业人员。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "specialist",
+        "scenario": "指某个细分领域的专家，technician偏向操作技术员。"
+      },
+      {
+        "word": "expert",
+        "scenario": "专家水平更高，technician偏向实操蓝领或技术白领。"
+      }
+    ],
+    "memory_hook": "以-ician结尾的名词通常指某类专业人士（如musician音乐家），搞技术的人就是technician。",
+    "pos": "n."
+  },
+  {
+    "id": 1952,
+    "word": "technology",
+    "phonetic": "/tekˈnɒlədʒi/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "改变人类生活的现代科技和高精尖技术合集",
+      "imagery": "想象苹果发布会上闪闪发光的智能手机、穿梭在火星的探测车，这种代表人类最高生产力的科技大伞就是technology。"
+    },
+    "usages": [
+      {
+        "chunk": "modern technology",
+        "sentence": "Modern technology has made communication much easier.",
+        "translation": "现代科技让沟通变得容易多了。",
+        "role": "现代科技"
+      },
+      {
+        "chunk": "information technology",
+        "sentence": "He works in the information technology industry.",
+        "translation": "他在信息技术（IT）行业工作。",
+        "role": "信息技术"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "technique",
+        "tip": "technique是个人绝招技巧，technology是整个社会的高新科技。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tech",
+        "scenario": "technology最常用的口语缩写形式。"
+      },
+      {
+        "word": "innovation",
+        "scenario": "侧重技术创新和新发明。"
+      }
+    ],
+    "memory_hook": "词根techno（技术）加上o-logy（……学），合起来就是研究和应用大技术的“科技”。",
+    "pos": "n."
+  },
+  {
+    "id": 1953,
+    "word": "technological",
+    "phonetic": "/ˌteknəˈlɒdʒɪkl/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "宏观层面的、和科技发展息息相关的形容词",
+      "imagery": "看着新闻里报道人工智能大爆发、全球芯片产业升级，这种带有时代大潮性质的“科技的”，就是technological。"
+    },
+    "usages": [
+      {
+        "chunk": "technological advancement",
+        "sentence": "We are living in an era of rapid technological advancement.",
+        "translation": "我们生活在一个科技突飞猛进的时代。",
+        "role": "科技进步"
+      },
+      {
+        "chunk": "technological innovation",
+        "sentence": "Technological innovation drives economic growth.",
+        "translation": "科技创新推动经济增长。",
+        "role": "科技创新"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "technical",
+        "tip": "technical指微观的“专业技术的”，technological指宏观的“高科技的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "high-tech",
+        "scenario": "更日常口语化的“高科技的”。"
+      }
+    ],
+    "memory_hook": "technology（科技）变身形容词加上ical，专门修饰宏观的科技大事件、大趋势。",
+    "pos": "adj."
+  },
+  {
+    "id": 1954,
+    "word": "skill",
+    "phonetic": "/skɪl/",
+    "unit": 40,
+    "core_vibe": {
+      "summary": "靠后天练习掌握的过硬本事和生存技能",
+      "imagery": "想象你从一个旱鸭子苦练到在水里自由自在地游蛙泳，或者熟练地盲打键盘，这种练出来的真本事就是skill。"
+    },
+    "usages": [
+      {
+        "chunk": "communication skills",
+        "sentence": "Good communication skills are essential for this job.",
+        "translation": "良好的沟通技巧对这份工作至关重要。",
+        "role": "沟通技巧"
+      },
+      {
+        "chunk": "learn a new skill",
+        "sentence": "It takes time and patience to learn a new skill.",
+        "translation": "学习一项新技能需要时间和耐心。",
+        "role": "掌握技能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "scale",
+        "tip": "scale是规模、天平或刻度，千万别把技能写成scale了。"
+      },
+      {
+        "word": "skull",
+        "tip": "元音字母是u不是i，意思是头骨，画面差十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ability",
+        "scenario": "天生或后天的能力，而skill更强调后天习得的专业本事。"
+      },
+      {
+        "word": "talent",
+        "scenario": "天赋是老天赏饭吃，skill是自己练出来的本领。"
+      }
+    ],
+    "memory_hook": "谐音“死磕”，要想真正掌握一项过硬的技能，必须对自己死磕到底，这就是skill。",
+    "pos": "n."
+  }
+]
