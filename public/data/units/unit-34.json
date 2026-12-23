@@ -1016,5 +1016,1167 @@
     ],
     "memory_hook": "inter（在……之间）+ medi（中间）+ ate，稳稳当当卡在中间不前不后的过渡层。",
     "pos": "adj."
+  },
+  {
+    "id": 1674,
+    "word": "international",
+    "phonetic": "/ˌɪntərˈnæʃənəl/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "跨越国界，发生在多个国家之间的大动作。",
+      "imagery": "想象地球上各色皮肤的人手拉手围成一个大圈，飞机在不同的国旗上空穿梭，这就是国际范儿。"
+    },
+    "usages": [
+      {
+        "chunk": "international relations",
+        "sentence": "She is majoring in international relations at university.",
+        "translation": "她在大学主修国际关系。",
+        "role": "政治外交"
+      },
+      {
+        "chunk": "international trade",
+        "sentence": "The pandemic has deeply affected international trade.",
+        "translation": "大流行病深刻影响了国际贸易。",
+        "role": "商业经济"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "intercontinental",
+        "tip": "比 international 更大，多了一个 continent（洲），指“洲际的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "global",
+        "scenario": "强调全球范围、无远弗届的一体化。"
+      },
+      {
+        "word": "worldwide",
+        "scenario": "字面意思就是全世界的，更口语化。"
+      }
+    ],
+    "memory_hook": "前缀 inter-（在……之间）加上 national（国家的），合起来就是国家与国家之间的事。",
+    "pos": "adj."
+  },
+  {
+    "id": 1675,
+    "word": "interfere",
+    "phonetic": "/ˌɪntərˈfɪr/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "多管闲事，像一根刺一样插进别人的事情里添乱。",
+      "imagery": "别人正在专心搭积木，你非要把手伸过去碰一下，结果把积木弄倒了，这种讨嫌的行为就是干扰。"
+    },
+    "usages": [
+      {
+        "chunk": "interfere with",
+        "sentence": "Don't let your personal problems interfere with your work.",
+        "translation": "别让你的私人问题干扰了工作。",
+        "role": "影响阻碍"
+      },
+      {
+        "chunk": "interfere in",
+        "sentence": "Parents should not interfere in their children's marriage.",
+        "translation": "父母不应该干涉孩子的婚姻。",
+        "role": "插手干涉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interpret",
+        "tip": "长相有点像，但 interpret 是翻译、解读，别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "meddle",
+        "scenario": "强调多管闲事、手伸得太长的那种讨厌劲。"
+      },
+      {
+        "word": "intervene",
+        "scenario": "多指为了阻止坏事发生而进行的正向介入。"
+      }
+    ],
+    "memory_hook": "inter（中间）+ fere（打击），在中间乱打一气，自然就是干扰和捣乱。",
+    "pos": "v."
+  },
+  {
+    "id": 1676,
+    "word": "interference",
+    "phonetic": "/ˌɪntərˈfɪrəns/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "讨厌的干扰，烦人的插手和杂音。",
+      "imagery": "听收音机时刺耳的滋滋杂音，或者打电话时突然掉线的信号波，这些看不见的干扰就是 interference。"
+    },
+    "usages": [
+      {
+        "chunk": "radio interference",
+        "sentence": "We experienced some radio interference during the flight.",
+        "translation": "我们在飞行过程中遇到了一些无线电干扰。",
+        "role": "物理杂音"
+      },
+      {
+        "chunk": "foreign interference",
+        "sentence": "The government strongly rejected foreign interference.",
+        "translation": "该国政府强烈拒绝外部势力干涉。",
+        "role": "政治干预"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "intervention",
+        "tip": "intervention 是带着目的去干预（褒贬皆有），interference 往往是惹人厌的干扰。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "meddling",
+        "scenario": "纯粹指讨人嫌的私事插手。"
+      },
+      {
+        "word": "obstruction",
+        "scenario": "强调实体或流程上的阻碍和妨碍。"
+      }
+    ],
+    "memory_hook": "动词 interfere 把词尾改成了 -ence，变成名词“干扰”本身。",
+    "pos": "n."
+  },
+  {
+    "id": 1677,
+    "word": "intervene",
+    "phonetic": "/ˌɪntərˈviːn/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "关键时刻出手拔刀相助，强行介入阻止恶化。",
+      "imagery": "两个小混混正准备打架，警察叔叔从天而降一把拉开他们，这就是最标准的 intervene（介入）。"
+    },
+    "usages": [
+      {
+        "chunk": "intervene in a dispute",
+        "sentence": "Police had to intervene to stop the fight.",
+        "translation": "警察不得不介入以制止这场打斗。",
+        "role": "出面调停"
+      },
+      {
+        "chunk": "if circumstances intervene",
+        "sentence": "I will go there tomorrow, unless bad weather intervenes.",
+        "translation": "我明天去那儿，除非有恶劣天气干预（打乱计划）。",
+        "role": "情况打断"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interpret",
+        "tip": "不要把 intervene 认成口译，v-e-n-e 代表走过来插一脚。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "step in",
+        "scenario": "口语常用，表示管闲事或出手相助。"
+      },
+      {
+        "word": "mediate",
+        "scenario": "特指居中调停、化解矛盾。"
+      }
+    ],
+    "memory_hook": "inter（在中间）+ vene（走），走到中间去，说明要插手管事了。",
+    "pos": "v."
+  },
+  {
+    "id": 1678,
+    "word": "intervention",
+    "phonetic": "/ˌɪntərˈvɛnʃən/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "官方或第三方的强力介入与干预。",
+      "imagery": "病危时医生推进手术室的紧急抢救，或者央行在股市大跌时疯狂砸钱救市，这就是强有力的 intervention。"
+    },
+    "usages": [
+      {
+        "chunk": "government intervention",
+        "sentence": "The market recovered quickly without government intervention.",
+        "translation": "没有政府干预，市场也迅速恢复了。",
+        "role": "宏观调控"
+      },
+      {
+        "chunk": "surgical intervention",
+        "sentence": "The patient needs immediate surgical intervention.",
+        "translation": "该病人需要立即进行外科手术干预。",
+        "role": "医疗救治"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interaction",
+        "tip": "interaction 是开开心心互动交流，intervention 是严肃的出手干涉。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "involvement",
+        "scenario": "卷入、参与，中性词。"
+      },
+      {
+        "word": "interference",
+        "scenario": "多带贬义的瞎搅和、添乱。"
+      }
+    ],
+    "memory_hook": "intervene 的名词版，把结尾变成 -vention，记住急救或调停的画面。",
+    "pos": "n."
+  },
+  {
+    "id": 1679,
+    "word": "internal",
+    "phonetic": "/ɪnˈtɜːrnəl/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "关上大门里面的事，内部的、体内的。",
+      "imagery": "摸摸自己的心跳和肠胃，这是身体内部；看看公司内部的文件和财务报表，这是公司内部。"
+    },
+    "usages": [
+      {
+        "chunk": "internal medicine",
+        "sentence": "He works as a doctor in the department of internal medicine.",
+        "translation": "他在内科当医生。",
+        "role": "医学专业"
+      },
+      {
+        "chunk": "internal audit",
+        "sentence": "The company conducts a strict internal audit every year.",
+        "translation": "公司每年进行一次严格的内部审计。",
+        "role": "企业管理"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "external",
+        "tip": "反义词，ex- 是向外，internal 是向内，千万别搞反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inner",
+        "scenario": "更常用于内心深处或纯物理位置靠里的东西。"
+      },
+      {
+        "word": "domestic",
+        "scenario": "常用于国内的、家庭内部的。"
+      }
+    ],
+    "memory_hook": "inter- 核心就是里面，internal 就是牢牢锁在内部的东西。",
+    "pos": "adj."
+  },
+  {
+    "id": 1680,
+    "word": "internally",
+    "phonetic": "/ɪnˈtɜːrnəli/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "在内部悄悄消化，从内心深处或公司内部来看。",
+      "imagery": "公司招新时先在内部员工里发通知不外招，或者一个人表面笑嘻嘻但内心在疯狂吐槽，这就是 internally。"
+    },
+    "usages": [
+      {
+        "chunk": "solved internally",
+        "sentence": "The problem was resolved internally without public attention.",
+        "translation": "这个问题在内部得到了解决，没有引起公众注意。",
+        "role": "内部处理"
+      },
+      {
+        "chunk": "bleed internally",
+        "sentence": "He was lucky not to bleed internally after the crash.",
+        "translation": "撞车后他很幸运没有内出血。",
+        "role": "身体状况"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "externally",
+        "tip": "externally 指外表上或外部，注意 e 开头和 i 开头的对立。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "indoors",
+        "scenario": "字面指屋子里面，侧重物理空间。"
+      },
+      {
+        "word": "privately",
+        "scenario": "私下里、不公开地。"
+      }
+    ],
+    "memory_hook": "internal 加上副词后缀 -ly，专指“在内部地”。",
+    "pos": "adv."
+  },
+  {
+    "id": 1681,
+    "word": "external",
+    "phonetic": "/ɪkˈstɜːrnəl/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "隔着一堵墙的外面，外界的、外表的。",
+      "imagery": "手机壳保护的是内部零件，手机壳本身就是 external 的外在部分；外贸也是和外部世界做生意。"
+    },
+    "usages": [
+      {
+        "chunk": "external hard drive",
+        "sentence": "I backed up all my photos on an external hard drive.",
+        "translation": "我把所有照片备份在一个外接硬盘上。",
+        "role": "数码科技"
+      },
+      {
+        "chunk": "external factors",
+        "sentence": "Success depends on both internal effort and external factors.",
+        "translation": "成功既取决于内部努力，也取决于外部因素。",
+        "role": "客观环境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "internal",
+        "tip": "ex-（向外）对标 in-（向内），是一对完美的黄金反义词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "outer",
+        "scenario": "单纯指位置在最外圈的。"
+      },
+      {
+        "word": "outside",
+        "scenario": "最口语化的外部、户外。"
+      }
+    ],
+    "memory_hook": "前缀 ex-（出来、外面）+ ternal，一眼看出是“外部的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 1682,
+    "word": "externally",
+    "phonetic": "/ɪkˈstɜːrnəli/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "从外表来看，或者从外部环境施加影响。",
+      "imagery": "这个人虽然看上去光鲜亮丽（externally），但其实内里焦头烂额。或者药物只能外用涂抹。"
+    },
+    "usages": [
+      {
+        "chunk": "apply externally",
+        "sentence": "This cream should be applied externally only.",
+        "translation": "这款乳霜仅限外用。",
+        "role": "药品说明"
+      },
+      {
+        "chunk": "funded externally",
+        "sentence": "The research project is funded externally.",
+        "translation": "这个研究项目是由外部资金资助的。",
+        "role": "资金来源"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "internally",
+        "tip": "别把外用看成内服，看清首字母是 e 还是 i。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "outwardly",
+        "scenario": "侧重表面上、外表看起来。"
+      },
+      {
+        "word": "surface-level",
+        "scenario": "流于表面的。"
+      }
+    ],
+    "memory_hook": "external 加上 -ly 变副词，专指“从外部地”或“外表上”。",
+    "pos": "adv."
+  },
+  {
+    "id": 1683,
+    "word": "interpret",
+    "phonetic": "/ɪnˈtɜːrprɪt/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "化身人体翻译机，解读别人的言外之意或外语。",
+      "imagery": "联合国大会上，同传译员戴着耳机，飞速把英语同声传译成中文，这就是 interpret（口译/解读）。"
+    },
+    "usages": [
+      {
+        "chunk": "interpret data",
+        "sentence": "It is hard to interpret these confusing survey results.",
+        "translation": "很难解读这些令人迷惑的调查结果。",
+        "role": "分析数据"
+      },
+      {
+        "chunk": "interpret a dream",
+        "sentence": "She tried to interpret the strange dream she had last night.",
+        "translation": "她试图解读昨晚做的那场奇怪的梦。",
+        "role": "解梦释义"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interfere",
+        "tip": "interpret 是动脑子翻译解读，interfere 是动手脚干扰添乱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "translate",
+        "scenario": "主要是文字或语言的字面翻译。"
+      },
+      {
+        "word": "construe",
+        "scenario": "对行为或话语进行主观的理解和阐释。"
+      }
+    ],
+    "memory_hook": "inter（在中间）+ pret（传话），在两个人中间传话翻译，就是解读和口译。",
+    "pos": "v."
+  },
+  {
+    "id": 1684,
+    "word": "interpretation",
+    "phonetic": "/ɪnˌtɜːprɪˈteɪʃn/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "把别人看不懂的事或话，按自己的理解翻译或解释出来",
+      "imagery": "就像同声传译员戴着耳机，把外语瞬间转换成你能听懂的话；或者侦探在犯罪现场，对一堆杂乱线索拼凑出自己的看法。"
+    },
+    "usages": [
+      {
+        "chunk": "open to interpretation",
+        "sentence": "The ending of the movie is open to interpretation.",
+        "translation": "这部电影的结局是仁者见仁、智者见智的。",
+        "role": "表示可有多种理解"
+      },
+      {
+        "chunk": "dream interpretation",
+        "sentence": "She likes reading books on dream interpretation.",
+        "translation": "她喜欢看解梦方面的书。",
+        "role": "表示对特定事物的解读"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interruption",
+        "tip": "interruption 来自 interrupt（打断），interpretation 来自 interpret（解释），别看错词根。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "explanation",
+        "scenario": "偏向客观地把原委、原理讲清楚。"
+      },
+      {
+        "word": "interpretation",
+        "scenario": "强调带有主观视角和个性的剖析或艺术演绎。"
+      }
+    ],
+    "memory_hook": "联想 interpret（解释、口译）加名词后缀 tion，就是解释说明的结果。",
+    "pos": "n."
+  },
+  {
+    "id": 1685,
+    "word": "interval",
+    "phonetic": "/ˈɪntərvl/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "中间隔开的一小段空隙，无论是时间上还是空间上",
+      "imagery": "就像去看话剧时，中场休息的十五分钟；或者跑步时，快跑和慢跑之间那几分钟的喘息间隙。"
+    },
+    "usages": [
+      {
+        "chunk": "at regular intervals",
+        "sentence": "Buses leave at regular intervals of ten minutes.",
+        "translation": "公交车每隔固定的十分钟发一班。",
+        "role": "表示规律的间隔时间"
+      },
+      {
+        "chunk": "during the interval",
+        "sentence": "We got some drinks during the interval.",
+        "translation": "我们在中场休息时买了一些饮料。",
+        "role": "表示活动中间的空档"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interview",
+        "tip": "interval 尾巴是 val（像 valley 山谷，指缝隙），interview 尾巴是 view（看）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gap",
+        "scenario": "更日常、更广泛，可指实体裂缝或时间空档。"
+      },
+      {
+        "word": "interval",
+        "scenario": "常用于有规律的周期性间歇或文艺演出中场。"
+      }
+    ],
+    "memory_hook": "inter（在……中间）加 val（联想 valley 山谷），山与山中间的谷地，就是间隔。",
+    "pos": "n."
+  },
+  {
+    "id": 1686,
+    "word": "interrupt",
+    "phonetic": "/ˌɪntəˈrʌpt/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "硬生生地插话或把正在进行的事给弄停了",
+      "imagery": "就像你正津津有味地讲故事，旁边有人突然一把捂住你的嘴，或者电脑升级突然弹窗把游戏打断。"
+    },
+    "usages": [
+      {
+        "chunk": "interrupt someone",
+        "sentence": "Sorry to interrupt you, but I have a question.",
+        "translation": "抱歉打扰你一下，我有个问题。",
+        "role": "礼貌打断他人"
+      },
+      {
+        "chunk": "interrupt the flow",
+        "sentence": "Don't interrupt the flow of the meeting.",
+        "translation": "不要打断会议的正常进行节奏。",
+        "role": "阻止事情连续进行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interpret",
+        "tip": "interrupt 里面有 rupt（破裂、打断），interpret 里面是 pret（传译），不要混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cut in",
+        "scenario": "口语中常用的插话、抢话。"
+      },
+      {
+        "word": "interrupt",
+        "scenario": "标准用语，可指打断人说话或中断事物进程。"
+      }
+    ],
+    "memory_hook": "inter（在中间）加 rupt（破裂），在别人说话中间生生破开，就是打断。",
+    "pos": "v."
+  },
+  {
+    "id": 1687,
+    "word": "interruption",
+    "phonetic": "/ˌɪntəˈrʌpʃn/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "被打断的那个状态，或者导致停顿的讨厌插曲",
+      "imagery": "就像网课正上着突然断网了，那一分钟的黑屏和无语就是一次典型的 interruption。"
+    },
+    "usages": [
+      {
+        "chunk": "without interruption",
+        "sentence": "She worked for five hours without interruption.",
+        "translation": "她连续工作了五个小时，中间没有被打断。",
+        "role": "表示连贯不中断"
+      },
+      {
+        "chunk": "cause an interruption",
+        "sentence": "Loud noises can cause an interruption in concentration.",
+        "translation": "嘈杂的声音会分散注意力，造成中断。",
+        "role": "表示引起干扰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "interpretation",
+        "tip": "看清词根是 rupt（断）还是 pret（译），字面意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disruption",
+        "scenario": "侧重于导致系统、秩序的混乱与瘫痪。"
+      },
+      {
+        "word": "interruption",
+        "scenario": "侧重于短暂的暂停、打扰或插曲。"
+      }
+    ],
+    "memory_hook": "来自 interrupt 的名词形式，把 t 变成 ption，表示打断这个动作或结果。",
+    "pos": "n."
+  },
+  {
+    "id": 1688,
+    "word": "bankrupt",
+    "phonetic": "/ˈbæŋkrʌpt/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "口袋比脸还干净，彻底破产、负债累累了",
+      "imagery": "就像古代的长椅（bank）被人一棒子砸碎（rupt），代表钱庄老板卷款跑路或倒闭，桌子都给砸了，一无所有。"
+    },
+    "usages": [
+      {
+        "chunk": "go bankrupt",
+        "sentence": "Many small businesses went bankrupt during the pandemic.",
+        "translation": "许多小企业在大流行期间破产了。",
+        "role": "描述走向破产"
+      },
+      {
+        "chunk": "morally bankrupt",
+        "sentence": "He is a person who is morally bankrupt.",
+        "translation": "他是一个道德沦丧、毫无底线的人。",
+        "role": "比喻精神或道德破产"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "banker",
+        "tip": "banker 是银行家，bankrupt 是破产者，别把职业当成负债。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "insolvent",
+        "scenario": "正式的商业和法律用语，指无力偿债。"
+      },
+      {
+        "word": "bankrupt",
+        "scenario": "日常更常用，既可指真破产也可比喻道德沦丧。"
+      }
+    ],
+    "memory_hook": "bank（银行、长椅）加 rupt（破裂），长椅被砸，说明钱没了，破产倒闭。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 1689,
+    "word": "bankruptcy",
+    "phonetic": "/ˈbæŋkrʌptsi/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "破产这档子事，宣布公司倒闭的法律状态",
+      "imagery": "就像老板满脸愁容地把法院的破产宣告书贴在大门上，公司正式进入清算破产的流程。"
+    },
+    "usages": [
+      {
+        "chunk": "file for bankruptcy",
+        "sentence": "The airline had to file for bankruptcy.",
+        "translation": "这家航空公司不得不申请破产保护。",
+        "role": "商业法律动作"
+      },
+      {
+        "chunk": "face bankruptcy",
+        "sentence": "The company is facing bankruptcy due to huge debts.",
+        "translation": "由于巨额债务，该公司正面临破产危机。",
+        "role": "遭遇破产风险"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bankrupt",
+        "tip": "bankrupt 是形容词或动词，bankruptcy 后面加 cy 变成名词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "failure",
+        "scenario": "泛指失败，不够专一。"
+      },
+      {
+        "word": "bankruptcy",
+        "scenario": "专指因财务危机导致的法律上的破产。"
+      }
+    ],
+    "memory_hook": "bankrupt 词尾变 cy 成了名词形式，专指破产这件事。",
+    "pos": "n."
+  },
+  {
+    "id": 1690,
+    "word": "corrupt",
+    "phonetic": "/kəˈrʌpt/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "本来挺好挺干净的东西，从里到外全烂透、变质了",
+      "imagery": "就像一篮子好苹果里烂了一个，汁液流出来把周围全熏黑感染了；或者好端端的官员收了黑钱，灵魂彻底腐败。"
+    },
+    "usages": [
+      {
+        "chunk": "corrupt officials",
+        "sentence": "The government launched a campaign against corrupt officials.",
+        "translation": "政府发起了一场打击腐败官员的运动。",
+        "role": "形容贪腐人员"
+      },
+      {
+        "chunk": "corrupt data",
+        "sentence": "A virus can corrupt your computer files.",
+        "translation": "病毒会损坏你电脑里的文件数据。",
+        "role": "指数据文件损坏"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "correct",
+        "tip": "correct 是正确的，corrupt 里面有 rupt（烂掉），千万别把正确看成腐败。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dishonest",
+        "scenario": "指不诚实、欺骗，程度较轻。"
+      },
+      {
+        "word": "corrupt",
+        "scenario": "指权力阶层的贪污腐败或道德本质的完全败坏。"
+      }
+    ],
+    "memory_hook": "cor（全部）加 rupt（破裂、变坏），全烂透了就是腐败变质。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 1691,
+    "word": "corruption",
+    "phonetic": "/kəˈrʌpʃn/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "贪污腐败的社会现象，或者文件数据被恶意篡改损坏",
+      "imagery": "就像一根原本笔直坚固的柱子，从内部被白蚁蛀空，外表看着光鲜，一碰就哗啦啦碎成渣。"
+    },
+    "usages": [
+      {
+        "chunk": "fight corruption",
+        "sentence": "Fighting corruption is crucial for economic growth.",
+        "translation": "打击腐败对经济增长至关重要。",
+        "role": "反腐败斗争"
+      },
+      {
+        "chunk": "systemic corruption",
+        "sentence": "They tried to root out systemic corruption in the police force.",
+        "translation": "他们试图根除警界系统性的腐败。",
+        "role": "描述普遍腐败"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "connection",
+        "tip": "不要把 corruption 的字形和 connection（连接）搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bribery",
+        "scenario": "侧重于具体的行贿受贿行为。"
+      },
+      {
+        "word": "corruption",
+        "scenario": "侧重于广泛存在的腐败风气或系统性败坏。"
+      }
+    ],
+    "memory_hook": "corrupt 加 tion 变成名词，指贪污腐败或系统被破坏的现象。",
+    "pos": "n."
+  },
+  {
+    "id": 1692,
+    "word": "abrupt",
+    "phonetic": "/əˈbrʌpt/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "毫无心理准备的，突然发生且断崖式的",
+      "imagery": "就像你坐着车正平稳开着，司机突然一脚急刹车，车子猛地停下，或者走着走着前面路断了（断崖）。"
+    },
+    "usages": [
+      {
+        "chunk": "abrupt change",
+        "sentence": "The weather took an abrupt turn for the worse.",
+        "translation": "天气突然急转直下变坏了。",
+        "role": "形容变化猝不及防"
+      },
+      {
+        "chunk": "abrupt ending",
+        "sentence": "The novel had a rather abrupt ending.",
+        "translation": "这部小说的结局非常戛然而止。",
+        "role": "形容结尾很突然"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "adopt",
+        "tip": "abrupt 强调突然，adopt 是收养、采纳，完全风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sudden",
+        "scenario": "最基础的“突然”，用法最广。"
+      },
+      {
+        "word": "abrupt",
+        "scenario": "强调变化大、非常突兀、甚至有点粗鲁地戛然而止。"
+      }
+    ],
+    "memory_hook": "ab（离开）加 rupt（破裂），一下子从平缓中裂开抽离，就是突如其来的。",
+    "pos": "adj."
+  },
+  {
+    "id": 1693,
+    "word": "Internet",
+    "phonetic": "/ˈɪntənet/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "把全世界无数电脑串连在一起的那张无形大网",
+      "imagery": "就像地球被一张闪烁着蓝光的巨型蜘蛛网包裹，无数的数据像电流一样在网线和空气中光速穿梭。"
+    },
+    "usages": [
+      {
+        "chunk": "on the internet",
+        "sentence": "I found this interesting recipe on the internet.",
+        "translation": "我在网上找到了这个有趣的食谱。",
+        "role": "常用介词搭配"
+      },
+      {
+        "chunk": "internet connection",
+        "sentence": "Sorry, I lost my internet connection.",
+        "translation": "抱歉，我的网络连接断了。",
+        "role": "描述网速或连网状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "internal",
+        "tip": "internal 是内部的，internet 是国际网/互联网，注意字母 t 和 r 的位置。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "the web",
+        "scenario": "指代万维网，日常口语中常可替换 internet。"
+      },
+      {
+        "word": "internet",
+        "scenario": "最标准的全球互联网络总称。"
+      }
+    ],
+    "memory_hook": "inter（在……之间）加 net（网络），连接各个局域网之间的网，就是互联网。",
+    "pos": "n."
+  },
+  {
+    "id": 1694,
+    "word": "network",
+    "phonetic": "/ˈnetwɜːk/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "像渔网一样把各种人或设备交织在一起的关系网。",
+      "imagery": "想象一张巨大的蜘蛛网，每一个节点都是一台电脑或者一个人，无数根透明的丝线将大家紧紧相连，信息和资源顺着丝线四处流动。"
+    },
+    "usages": [
+      {
+        "chunk": "social network",
+        "sentence": "She spends hours every day scrolling through her social network feeds.",
+        "translation": "她每天花几个小时刷社交网络动态。",
+        "role": "社交网络"
+      },
+      {
+        "chunk": "expand your network",
+        "sentence": "Attending industry events is a great way to expand your network.",
+        "translation": "参加行业活动是拓展人脉的好方法。",
+        "role": "拓展人脉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "artwork",
+        "tip": "前半部分不同。artwork 是艺术品，network 是网络，注意 net（网）和 art（艺术）的区别。"
+      },
+      {
+        "word": "framework",
+        "tip": "尾缀都是 work，但 frame 是框架，net 是网，框架和网络是完全不同的结构。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "network",
+        "scenario": "强调交织在一起的整体系统或人际关系网。"
+      },
+      {
+        "word": "system",
+        "scenario": "强调有条理、按规则运行的体系或机构。"
+      }
+    ],
+    "memory_hook": "net（网）加上 work（工作），像网一样把大家连起来工作，就是“网络/人脉”。",
+    "pos": "n."
+  },
+  {
+    "id": 1695,
+    "word": "web",
+    "phonetic": "/web/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "蜘蛛织的那种密密麻麻的网，常用来指代万维网。",
+      "imagery": "清晨草叶上挂着的精致蜘蛛网，中心蹲着蜘蛛。在现代语境里，它就是那个把全球电脑连成一片的无形大网（the Web）。"
+    },
+    "usages": [
+      {
+        "chunk": "World Wide Web",
+        "sentence": "The World Wide Web changed how humanity shares information forever.",
+        "translation": "万维网永远改变了人类分享信息的方式。",
+        "role": "万维网"
+      },
+      {
+        "chunk": "caught in a web",
+        "sentence": "He found himself caught in a web of lies.",
+        "translation": "他发现自己陷入了一张谎言织成的网中。",
+        "role": "陷入网中"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wet",
+        "tip": "把 b 改成 t 意思完全变了，wet 是湿的，web 是网。"
+      },
+      {
+        "word": "bed",
+        "tip": "b 和 d 的方向容易搞混，bed 是床，web 是网。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "web",
+        "scenario": "多指网络空间、万维网或错综复杂的局面。"
+      },
+      {
+        "word": "net",
+        "scenario": "泛指各种网（如球网、渔网、网络），比 web 更广。"
+      }
+    ],
+    "memory_hook": "短短三个字母，长得就像蜘蛛吐的一小段丝，记住它就是“网络、蜘蛛网”。",
+    "pos": "n."
+  },
+  {
+    "id": 1696,
+    "word": "download",
+    "phonetic": "/ˈdaʊnloʊd/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "把互联网上的东西顺着网线“往下搬”到自己手机或电脑里。",
+      "imagery": "你在云端看到一个好看的视频，点击按钮后，一条无形的管道从天空连到你的手机，大文件像瀑布一样哗啦啦流淌下来，存进你的本地相册。"
+    },
+    "usages": [
+      {
+        "chunk": "download an app",
+        "sentence": "You need to download the app before you can order food.",
+        "translation": "你得先下载这个应用才能点外卖。",
+        "role": "下载应用"
+      },
+      {
+        "chunk": "download speed",
+        "sentence": "My internet download speed is extremely slow today.",
+        "translation": "我今天的网络下载速度慢得要命。",
+        "role": "下载速度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "upload",
+        "tip": "up 代表向上（发到网上去），down 代表向下（传到本地来），注意前缀区分。"
+      },
+      {
+        "word": "downstairs",
+        "tip": "都有 down，但 downstairs 指楼下，download 是下载。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "download",
+        "scenario": "专指从外部网络传送到本地设备。"
+      },
+      {
+        "word": "save",
+        "scenario": "侧重于保存动作，不一定强调是从网上拿下来的。"
+      }
+    ],
+    "memory_hook": "down（向下）+ load（装载），把东西从云端“装载”并流向你的设备下方，就是下载。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1697,
+    "word": "load",
+    "phonetic": "/loʊd/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "往车上、肚子里或网页里装满东西的沉甸甸感。",
+      "imagery": "大力士搬起沉重的木箱，费力地往卡车后斗里“塞”；或者网页打开时，进度条一点点往前蹭，把数据装载进内存的那个过程。"
+    },
+    "usages": [
+      {
+        "chunk": "heavy load",
+        "sentence": "The truck was carrying a dangerously heavy load.",
+        "translation": "这辆卡车运载着极其危险的超重货物。",
+        "role": "沉重的负担/载荷"
+      },
+      {
+        "chunk": "load the dishwasher",
+        "sentence": "Could you please load the dishwasher after dinner?",
+        "translation": "晚饭后你能把洗碗机装满吗？",
+        "role": "装满机器"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "road",
+        "tip": "首字母 r 是路，l 是装载，开车在 road 上运载 load。"
+      },
+      {
+        "word": "loaf",
+        "tip": "loaf 是一个面包，load 是装载，不要把 f 和 d 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "load",
+        "scenario": "强调把物体装进容器或运载工具中。"
+      },
+      {
+        "word": "fill",
+        "scenario": "强调把空间填满，不一定有搬运货物的画面感。"
+      }
+    ],
+    "memory_hook": "想象大力士在 road（路）边费力地 load（装载）货物。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1698,
+    "word": "unload",
+    "phonetic": "/ˌʌnˈloʊd/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "把货卸下来，或者把心里憋着的郁闷全倒给别人。",
+      "imagery": "卡车开到仓库门口，司机哗啦啦把满车的货物全部卸到地上；或者你结束了一天高强度工作，疯狂向朋友吐槽，把心理压力全“卸”掉。"
+    },
+    "usages": [
+      {
+        "chunk": "unload the truck",
+        "sentence": "It took two hours to unload the truck.",
+        "translation": "卸完这辆卡车的货花了两个小时。",
+        "role": "卸货"
+      },
+      {
+        "chunk": "unload your feelings",
+        "sentence": "Feel free to unload your feelings if you are stressed.",
+        "translation": "如果你压力大，尽管把情绪倾诉出来吧。",
+        "role": "倾诉情绪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "upload",
+        "tip": "虽然长得都有 un/up 的前缀错觉，但 unload 是卸货/卸载，upload 是上传。"
+      },
+      {
+        "word": "reload",
+        "tip": "re 是重新，un 是取消/反向，reload 是重新装载，unload 是卸下来。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unload",
+        "scenario": "指移走车上的货物或排解精神压力。"
+      },
+      {
+        "word": "empty",
+        "scenario": "使变空，动作更温和直白。"
+      }
+    ],
+    "memory_hook": "un（表否定、撤销）+ load（装载），把装上去的东西再拿下来，就是“卸货/卸载”。",
+    "pos": "v."
+  },
+  {
+    "id": 1699,
+    "word": "overload",
+    "phonetic": "/ˌoʊvərˈloʊd/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "塞得太多、太满，导致系统崩溃或人精神错乱。",
+      "imagery": "本来只能装10斤苹果的篮子，硬生生塞了30斤，苹果开始往下滚，篮子直接被压裂；或者你的大脑同时处理十个任务，感觉快要烧掉一样。"
+    },
+    "usages": [
+      {
+        "chunk": "information overload",
+        "sentence": "Browsing too many news sites leads to information overload.",
+        "translation": "浏览太多新闻网站会导致信息过载。",
+        "role": "信息过载"
+      },
+      {
+        "chunk": "overload the circuit",
+        "sentence": "Don't plug too many heaters in, or you will overload the circuit.",
+        "translation": "别插太多电暖器，否则会超负荷烧断电路的。",
+        "role": "超负荷运转"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "overcoat",
+        "tip": "over 是超过/外面，coat 是外套，overload 是过度装载。"
+      },
+      {
+        "word": "download",
+        "tip": "不要把 load 结尾的词胡乱混淆，overload 强调过量。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overload",
+        "scenario": "强调超出承受极限的过量装载或负荷。"
+      },
+      {
+        "word": "overwhelm",
+        "scenario": "侧重于心理或精神上被压垮、淹没的感觉。"
+      }
+    ],
+    "memory_hook": "over（过度）+ load（装载），装得太多溢出来了，就是“超载、过载”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 1700,
+    "word": "interact",
+    "phonetic": "/ˌɪntərˈækt/",
+    "unit": 34,
+    "core_vibe": {
+      "summary": "你来我往地产生互动、交流和碰撞。",
+      "imagery": "两个人面对面抛接飞盘，你扔过去我接住并回扔一个，或者化学试剂倒在一起产生剧烈的冒泡反应，彼此发生影响。"
+    },
+    "usages": [
+      {
+        "chunk": "interact with customers",
+        "sentence": "Staff need to know how to politely interact with customers.",
+        "translation": "员工需要懂得如何礼貌地与客户互动。",
+        "role": "与客户互动"
+      },
+      {
+        "chunk": "interact with each other",
+        "sentence": "The children learn how to interact with each other in preschool.",
+        "translation": "孩子们在幼儿园学习如何互相交流相处。",
+        "role": "互相交流"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "intercept",
+        "tip": "inter 是在中间，act 是行动，cept 是拿，intercept 是半路拦截。"
+      },
+      {
+        "word": "interpret",
+        "tip": "interpret 是口译、解释，不要把末尾的 act 和 pret 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "interact",
+        "scenario": "强调双方或多方之间的双向互动与影响。"
+      },
+      {
+        "word": "communicate",
+        "scenario": "侧重通过语言或文字进行信息传递和交流。"
+      }
+    ],
+    "memory_hook": "inter（在……之间）+ act（行动），在两人之间互相采取行动，就是“互动”。",
+    "pos": "v."
   }
 ]
