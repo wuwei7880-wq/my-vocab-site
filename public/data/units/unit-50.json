@@ -166,5 +166,2077 @@
     ],
     "memory_hook": "塞进(se)洞里(ldom)的东西，藏得很深，平时很少(seldom)能拿出来。",
     "pos": "adv."
+  },
+  {
+    "id": 2455,
+    "word": "vehicle",
+    "phonetic": "/ˈviːhɪkl/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "运送人和东西的任何代步工具，也能比喻成传播某种东西的载体。",
+      "imagery": "脑海中浮现出清晨马路上跑着的汽车、卡车甚至自行车，它们肚子里装着货物或人类，把大家从A点稳稳运送到B点。"
+    },
+    "usages": [
+      {
+        "chunk": "motor vehicle",
+        "sentence": "Motor vehicles are banned from entering the pedestrian zone.",
+        "translation": "步行街内禁止机动车辆驶入。",
+        "role": "法律交通搭配"
+      },
+      {
+        "chunk": "vehicle for change",
+        "sentence": "Education is the best vehicle for social change.",
+        "translation": "教育是促进社会变革的最佳载体。",
+        "role": "抽象比喻用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vocal",
+        "tip": "少了个h，vocal和声音有关，vehicle中间有个h像车把手。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transport",
+        "scenario": "强调交通运输系统或方式。"
+      },
+      {
+        "word": "medium",
+        "scenario": "偏向抽象概念的载体、媒介。"
+      }
+    ],
+    "memory_hook": "vi(谐音微) + h(车把手) + icle(小东西)，微型车把手控制的小代步工具。",
+    "pos": "n."
+  },
+  {
+    "id": 2456,
+    "word": "automatic",
+    "phonetic": "/ˌɔːtəˈmætɪk/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "完全不用人操心、自己就能照常运转的自动化状态。",
+      "imagery": "走到商场大门前，感应门自己刷的一下滑开，或者身体条件反射地眨眼，这种不需要大脑刻意控制的机械感。"
+    },
+    "usages": [
+      {
+        "chunk": "automatic transmission",
+        "sentence": "Most modern cars have an automatic transmission.",
+        "translation": "现在的大多数汽车都是自动挡的。",
+        "role": "汽车配置"
+      },
+      {
+        "chunk": "automatic response",
+        "sentence": "Saying thank you is an automatic response for her.",
+        "translation": "说谢谢对她来说是一种本能反应。",
+        "role": "惯性动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "atom",
+        "tip": "atom是原子，automatic虽然开头像，但它是auto（自动）延伸出来的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mechanical",
+        "scenario": "强调像机器一样死板重复。"
+      },
+      {
+        "word": "instinctive",
+        "scenario": "强调生物体的本能自发。"
+      }
+    ],
+    "memory_hook": "auto(自动) + mat(垫子，引申为机器零件) + ic(形容词后缀)，机器自动运转。",
+    "pos": "adj."
+  },
+  {
+    "id": 2457,
+    "word": "autonomy",
+    "phonetic": "/ɔːˈtɒnəmi/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "自己说了算、不受别人管束的独立自主权。",
+      "imagery": "一个成年人搬出父母家，自己交房租、自己做饭、自己决定周末几点睡觉，那种完全由自己掌控人生的自由感。"
+    },
+    "usages": [
+      {
+        "chunk": "regional autonomy",
+        "sentence": "The region was granted a high degree of autonomy.",
+        "translation": "该地区被赋予了高度自治权。",
+        "role": "政治地道表达"
+      },
+      {
+        "chunk": "employee autonomy",
+        "sentence": "This company allows workers a lot of autonomy.",
+        "translation": "这家公司给予员工很大的自主权。",
+        "role": "职场环境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "anatomy",
+        "tip": "anatomy是解剖学，不要把autonomy的u看成a，一个是自主一个是解剖。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "independence",
+        "scenario": "最常用的独立、不受依赖。"
+      },
+      {
+        "word": "sovereignty",
+        "scenario": "国家层面的绝对主权。"
+      }
+    ],
+    "memory_hook": "auto(自己) + nomy(管理、法律)，自己管理自己就是自治。",
+    "pos": "n."
+  },
+  {
+    "id": 2458,
+    "word": "engine",
+    "phonetic": "/ˈendʒɪn/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "给整个系统提供源源不断动力的核心发动机。",
+      "imagery": "掀开跑车引擎盖，里面一堆复杂的金属零件在高速轰鸣、喷油、燃烧，源源不断地把汽油转化成推着车往前冲的力量。"
+    },
+    "usages": [
+      {
+        "chunk": "search engine",
+        "sentence": "Google is the most popular search engine in the world.",
+        "translation": "谷歌是世界上最受欢迎的搜索引擎。",
+        "role": "网络科技"
+      },
+      {
+        "chunk": "economic engine",
+        "sentence": "Small businesses are the engine of our economy.",
+        "translation": "小微企业是我们经济增长的发动机。",
+        "role": "经济比喻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "engineer",
+        "tip": "engine后面加eer就成了操作或制造引擎的人——工程师。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "motor",
+        "scenario": "多指靠电或内燃提供动力的马达。"
+      },
+      {
+        "word": "powerhouse",
+        "scenario": "比喻充满能量的机构或核心动力源。"
+      }
+    ],
+    "memory_hook": "en(进入) + gine(源头)，能量涌进来的源头就是发动机。",
+    "pos": "n."
+  },
+  {
+    "id": 2459,
+    "word": "engineer",
+    "phonetic": "/ˌendʒɪˈnɪə(r)/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "搞定技术难题、设计建造大楼或系统的专业技术人员。",
+      "imagery": "戴着黄色安全帽、拿着蓝图在工地指挥的工科大佬，或者在电脑前疯狂敲代码修Bug的程序员，眼里闪烁着解决问题的光芒。"
+    },
+    "usages": [
+      {
+        "chunk": "software engineer",
+        "sentence": "She works as a senior software engineer at a tech firm.",
+        "translation": "她在一家科技公司担任高级软件工程师。",
+        "role": "职业介绍"
+      },
+      {
+        "chunk": "engineer a solution",
+        "sentence": "We need to engineer a better way to process data.",
+        "translation": "我们需要精心设计出一种更好的数据处理方法。",
+        "role": "动词用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "engine",
+        "tip": "去掉结尾的eer就是引擎，带eer的则是造引擎的人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "technician",
+        "scenario": "偏向动手操作的技术人员。"
+      },
+      {
+        "word": "architect",
+        "scenario": "强调顶层设计与规划。"
+      }
+    ],
+    "memory_hook": "engine(发动机) + eer(后缀表人)，整天摆弄发动机和技术的专业人员。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2460,
+    "word": "engineering",
+    "phonetic": "/ˌendʒɪˈnɪərɪŋ/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "把科学理论变成现实大桥、芯片或系统的工程学科与技术。",
+      "imagery": "大学工科实验室里成堆的图纸、精密仪器，以及工地上拔地而起跨海大桥背后成百上千次精密的计算。"
+    },
+    "usages": [
+      {
+        "chunk": "civil engineering",
+        "sentence": "He is majoring in civil engineering at university.",
+        "translation": "他在大学主修土木工程专业。",
+        "role": "学科专业"
+      },
+      {
+        "chunk": "engineering marvel",
+        "sentence": "The Panama Canal is a triumph of modern engineering.",
+        "translation": "巴拿马运河是现代工程技术的伟大胜利。",
+        "role": "赞叹评价"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "engineer",
+        "tip": "engineering是在engineer后面加ing变成抽象名词（工程学）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "technology",
+        "scenario": "更泛指科学技术应用。"
+      },
+      {
+        "word": "construction",
+        "scenario": "偏向具体的建筑施工过程。"
+      }
+    ],
+    "memory_hook": "engineer(工程师) + ing(名词后缀)，工程师们成天在搞的宏大事业——工程学。",
+    "pos": "n."
+  },
+  {
+    "id": 2461,
+    "word": "garage",
+    "phonetic": "/ˈɡærɑːʒ/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "专门用来停放汽车或堆放杂物的车库。",
+      "imagery": "独立屋旁那个能卷起铁门的小屋子，里面除了停着汽车，角落里还塞满了旧自行车、滑板和各种工具箱。"
+    },
+    "usages": [
+      {
+        "chunk": "park in the garage",
+        "sentence": "Make sure to park your car in the garage tonight.",
+        "translation": "今晚记得把车停进车库里。",
+        "role": "日常停车"
+      },
+      {
+        "chunk": "garage sale",
+        "sentence": "They are clearing out old stuff by holding a garage sale.",
+        "translation": "他们正通过办车库旧货出售来清理旧物。",
+        "role": "文化生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "garbage",
+        "tip": "garage是车库，garbage是垃圾，字母b和r的位置别写混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "carport",
+        "scenario": "只有顶棚、没有墙壁的简易车棚。"
+      },
+      {
+        "word": "parking lot",
+        "scenario": "露天或地下的公共停车场。"
+      }
+    ],
+    "memory_hook": "谐音“尬惹居”：把车停在车库里，邻居看了都觉得有点尴尬。",
+    "pos": "n."
+  },
+  {
+    "id": 2462,
+    "word": "shelf",
+    "phonetic": "/ʃelf/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "钉在墙上或嵌在柜子里用来横着摆东西的隔板。",
+      "imagery": "宜家买的木质书架，上面一层一层摆满了密密麻麻的书籍和相框，落了一层薄薄的灰尘。"
+    },
+    "usages": [
+      {
+        "chunk": "top shelf",
+        "sentence": "The cookie jar is kept on the top shelf out of reach.",
+        "translation": "饼干罐放在最高那层隔板上，够不着。",
+        "role": "位置描写"
+      },
+      {
+        "chunk": "off the shelf",
+        "sentence": "We need custom software, not an off-the-shelf product.",
+        "translation": "我们需要定制软件，而不是现成的货架商品。",
+        "role": "商业惯用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shell",
+        "tip": "shelf中间有f（像个立着的架子），shell是贝壳（双l代表两片壳）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ledge",
+        "scenario": "指墙壁或悬崖突出的狭窄岩架边缘。"
+      },
+      {
+        "word": "rack",
+        "scenario": "通常指挂衣服或鞋子的金属/铁丝架。"
+      }
+    ],
+    "memory_hook": "s(死死) + helf(谐音“合夫”)：把木板死死固定在墙上，做成一个放书的架子。",
+    "pos": "n."
+  },
+  {
+    "id": 2463,
+    "word": "oven",
+    "phonetic": "/ˈʌvn/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "用来烘烤面包、披萨或烤鸡的密闭烤箱。",
+      "imagery": "厨房橱柜嵌着的长方形铁盒子，透过玻璃能看到里面金黄色的戚风蛋糕正在慢慢鼓起来，散发着扑鼻的奶香。"
+    },
+    "usages": [
+      {
+        "chunk": "preheat the oven",
+        "sentence": "Preheat the oven to 180 degrees before baking.",
+        "translation": "烘焙前先将烤箱预热到180度。",
+        "role": "烹饪步骤"
+      },
+      {
+        "chunk": "bake in the oven",
+        "sentence": "The pizza is baking in the oven right now.",
+        "translation": "披萨现在正在烤箱里烤着呢。",
+        "role": "美食制作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "open",
+        "tip": "open是打开，oven是烤箱，v和p形状不同，别看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "toaster",
+        "scenario": "专门用来烤吐司片的小型电烤面包机。"
+      },
+      {
+        "word": "microwave",
+        "scenario": "靠微波快速加热食物的微波炉。"
+      }
+    ],
+    "memory_hook": "o像烤盘，ven像高温喷气，把食物放进烤盘高温加热。",
+    "pos": "n."
+  },
+  {
+    "id": 2464,
+    "word": "character",
+    "phonetic": "/ˈkærəktə(r)/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "一个人骨子里的品格脾气，也可以指小说里的虚拟人物或文字符号。",
+      "imagery": "电视剧里那个嫉恶如仇、性格鲜明的男主角，或者键盘上敲出来的一个英文字母/汉字。"
+    },
+    "usages": [
+      {
+        "chunk": "main character",
+        "sentence": "Every person is the main character in their own life story.",
+        "translation": "每个人都是自己人生故事里的主角。",
+        "role": "文学影视"
+      },
+      {
+        "chunk": "strong character",
+        "sentence": "It takes a strong character to admit when you are wrong.",
+        "translation": "勇于承认错误需要坚强的品格。",
+        "role": "品德性格"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "characteristic",
+        "tip": "character是性格/字符，characteristic是它的形容词/名词形式“特征”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "personality",
+        "scenario": "偏向外在表现出来的个性和人缘。"
+      },
+      {
+        "word": "integrity",
+        "scenario": "强调正直、诚实的高尚品格。"
+      }
+    ],
+    "memory_hook": "char(黑炭，留下痕迹) + acter(行动)，一个人在世上行动留下的痕迹，就是他的品格与人生角色。",
+    "pos": "n."
+  },
+  {
+    "id": 2465,
+    "word": "characteristic",
+    "phonetic": "/ˌkærəktəˈrɪstɪk/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "某个东西自带的、甩不掉的独特标签和基因。",
+      "imagery": "想象你用金属探测器扫过一个人，屏幕上跳出的那些雷打不动、属于他独一无二的脾气和外表。"
+    },
+    "usages": [
+      {
+        "chunk": "a defining characteristic",
+        "sentence": "Curiosity is a defining characteristic of a good scientist.",
+        "translation": "好奇心是一个优秀科学家最鲜明的特征。",
+        "role": "核心特征"
+      },
+      {
+        "chunk": "share common characteristics",
+        "sentence": "The two languages share several grammatical characteristics.",
+        "translation": "这两种语言有几个共同的语法特征。",
+        "role": "共有特点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "characterize",
+        "tip": "这是动词形式（以-ize结尾），表示“刻画……的特征”，别跟名词混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "characteristic",
+        "scenario": "强调客观存在的、标志性的典型特征。"
+      },
+      {
+        "word": "trait",
+        "scenario": "更常用来指人类性格或生物遗传的小特点。"
+      },
+      {
+        "word": "feature",
+        "scenario": "指突出的外在面貌、地理面貌或产品的核心功能点。"
+      }
+    ],
+    "memory_hook": "character（性格）+ istic（形容词后缀），把性格刻在骨子里的，就是它的特征。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 2466,
+    "word": "characterize",
+    "phonetic": "/ˈkærəktəraɪz/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "给事物贴上定性标签，一句话总结它的本质调性。",
+      "imagery": "就像画家几笔勾勒出人物的神态，或者新闻评论员一针见血地评价某事件是“灾难”还是“机遇”。"
+    },
+    "usages": [
+      {
+        "chunk": "be characterized by",
+        "sentence": "The era is characterized by rapid technological advancement.",
+        "translation": "这个时代的特征是科技的飞速发展。",
+        "role": "以……为特征"
+      },
+      {
+        "chunk": "characterize something as",
+        "sentence": "Critics characterize the policy as a disaster.",
+        "translation": "评论家将这项政策定性为一场灾难。",
+        "role": "把……描绘为"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "characteristic",
+        "tip": "结尾不同，它是动词“去归纳特征”，而 characteristic 是名词或形容词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "characterize",
+        "scenario": "强调归纳出核心属性或典型表现。"
+      },
+      {
+        "word": "portray",
+        "scenario": "偏向于艺术或言语上的“描绘、塑造”。"
+      },
+      {
+        "word": "define",
+        "scenario": "直接下定义，指出本质边界。"
+      }
+    ],
+    "memory_hook": "character（性格/特征）+ ize（动词后缀：化），去把事物的性格特征“化”出来，即刻画或定性。",
+    "pos": "v."
+  },
+  {
+    "id": 2467,
+    "word": "trait",
+    "phonetic": "/treɪt/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "刻在骨子里的性格小脾气或遗传基因片段。",
+      "imagery": "就像你挑西瓜时看它的条纹，或者看一个人下意识挑眉的小动作，这就是他灵魂的特征纹路。"
+    },
+    "usages": [
+      {
+        "chunk": "personality trait",
+        "sentence": "Honesty is a highly valued personality trait.",
+        "translation": "诚实是一种备受推崇的性格特质。",
+        "role": "性格特质"
+      },
+      {
+        "chunk": "inherited trait",
+        "sentence": "Blue eyes are an inherited trait.",
+        "translation": "蓝眼睛是一种遗传特征。",
+        "role": "遗传特征"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "treat",
+        "tip": "多了一个e，变成“对待、请客、治疗”，读音也不一样（trait发ei，treat发i:）。"
+      },
+      {
+        "word": "straight",
+        "tip": "字母多很多，意思是“直的”，别把 trait 当成 straight 的缩写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "trait",
+        "scenario": "多指微观的、局部的性格或生理小特点。"
+      },
+      {
+        "word": "characteristic",
+        "scenario": "范围更广，可指物、可指人、可宏观可微观。"
+      },
+      {
+        "word": "attribute",
+        "scenario": "偏向客观属性或品质（褒义较多）。"
+      }
+    ],
+    "memory_hook": "读音像“踹特”，一个人总有一些让你想“踹特”的固有怪脾气（个性特征）。",
+    "pos": "n."
+  },
+  {
+    "id": 2468,
+    "word": "feature",
+    "phonetic": "/ˈfiːtʃə(r)/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "脸上最显眼的五官，或产品/文章最吸睛的卖点。",
+      "imagery": "就像明星脸上一对深邃的眼睛和高挺的鼻子，或者手机发布会上大字宣传的“王牌核心功能”。"
+    },
+    "usages": [
+      {
+        "chunk": "key feature",
+        "sentence": "A key feature of the new app is its dark mode.",
+        "translation": "这款新应用的一个核心功能是它的夜间模式。",
+        "role": "核心功能"
+      },
+      {
+        "chunk": "feature film",
+        "sentence": "The festival will screen several independent feature films.",
+        "translation": "电影节将放映几部独立故事片。",
+        "role": "故事片"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "future",
+        "tip": "只差一个字母（ea变u），future是“未来”，feature是“特征/功能”。"
+      },
+      {
+        "word": "feather",
+        "tip": "feather 是“羽毛”，中间多了一个th，长相极像但意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "feature",
+        "scenario": "强调抢眼的、作为卖点或面部轮廓的特点。"
+      },
+      {
+        "word": "characteristic",
+        "scenario": "侧重本质反映出来的典型属性。"
+      },
+      {
+        "word": "function",
+        "scenario": "专指机械或软件系统的实际用途和功能。"
+      }
+    ],
+    "memory_hook": "feat（功绩）+ ure（名词后缀），能拿出来秀的功绩或突出的面部五官（特征）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2469,
+    "word": "feather",
+    "phonetic": "/ˈfeðə(r)/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "轻飘飘、软绵绵的小鸟羽毛。",
+      "imagery": "微风吹过，一只彩色小鸟抖落一根绒毛，它在空中慢悠悠地打转，落地时悄无声息。"
+    },
+    "usages": [
+      {
+        "chunk": "light as a feather",
+        "sentence": "The quilt is surprisingly warm, yet light as a feather.",
+        "translation": "这床被子出奇的保暖，却轻如羽毛。",
+        "role": "轻如羽毛"
+      },
+      {
+        "chunk": "ruffle someone's feathers",
+        "sentence": "His blunt remarks ruffled a few feathers at the meeting.",
+        "translation": "他直言不讳的言论在会上惹恼了一些人。",
+        "role": "惹恼/触怒某人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "feature",
+        "tip": "少了一个th，读音大不相同，注意辨别“羽毛”与“特征”。"
+      },
+      {
+        "word": "leather",
+        "tip": "f 换成 l 就成了 leather（皮革），外形双胞胎。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "feather",
+        "scenario": "专指鸟类的羽毛。"
+      },
+      {
+        "word": "plume",
+        "scenario": "多指大而艳丽的羽毛，常用于装饰。"
+      }
+    ],
+    "memory_hook": "联想 leather（皮革），皮革是动物厚皮，把 l 改成 f 的 feather 就是轻飘飘的“羽毛”。",
+    "pos": "n."
+  },
+  {
+    "id": 2470,
+    "word": "identity",
+    "phonetic": "/aɪˈdentəti/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "我是谁、我的身份证和灵魂所属的身份标签。",
+      "imagery": "你在机场海关被拦下，掏出护照证明自己是谁；或者你在茫茫人海中终于找回了真正的自我。"
+    },
+    "usages": [
+      {
+        "chunk": "prove one's identity",
+        "sentence": "You must show a passport to prove your identity.",
+        "translation": "你必须出示护照来证明你的身份。",
+        "role": "证明身份"
+      },
+      {
+        "chunk": "cultural identity",
+        "sentence": "Immigrants often struggle to maintain their cultural identity.",
+        "translation": "移民们往往很难维持他们的文化认同感。",
+        "role": "文化认同"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "identify",
+        "tip": "这是动词形式，意思是“识别、确认身份”。"
+      },
+      {
+        "word": "identical",
+        "tip": "意思是“完全相同的”，长得很像，别当成名词用了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "identity",
+        "scenario": "强调个体独特的身份、特征或自我认知。"
+      },
+      {
+        "word": "status",
+        "scenario": "侧重社会地位或阶段性身份。"
+      },
+      {
+        "word": "personality",
+        "scenario": "侧重个性和人格魅力。"
+      }
+    ],
+    "memory_hook": "ident（相同/本体）+ ity（名词后缀），在人群中能跟身份证对上号的那个“本体”，就是身份。",
+    "pos": "n."
+  },
+  {
+    "id": 2471,
+    "word": "identify",
+    "phonetic": "/aɪˈdentɪfaɪ/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "火眼金睛认出他是谁，或者精准指出问题在哪。",
+      "imagery": "侦探在监控录像里一眼认出嫌疑人喊道“就是他！”，或者医生准确诊断出病人得的是什么病。"
+    },
+    "usages": [
+      {
+        "chunk": "identify the problem",
+        "sentence": "The mechanic quickly identified the engine problem.",
+        "translation": "机修工迅速找出了发动机的问题所在。",
+        "role": "找出/诊断问题"
+      },
+      {
+        "chunk": "identify with",
+        "sentence": "I really identify with the main character in the movie.",
+        "translation": "我对电影里的主角很有共鸣。",
+        "role": "感同身受/认同"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "identity",
+        "tip": "结尾是 -ity，是名词“身份”，别把动词和名词拼写搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "identify",
+        "scenario": "强调通过特征认出某人或查明问题。"
+      },
+      {
+        "word": "recognize",
+        "scenario": "重在“认出、听出”曾经见过的人或物。"
+      },
+      {
+        "word": "spot",
+        "scenario": "口语化，指一眼“瞅见、挑出”某物。"
+      }
+    ],
+    "memory_hook": "ident（身份）+ fy（使……化），让别人的身份浮出水面，就是“识别、确认”。",
+    "pos": "v."
+  },
+  {
+    "id": 2472,
+    "word": "identification",
+    "phonetic": "/aɪˌdentɪfɪˈkeɪʃn/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "证明你是你的证件，或者侦破认出时的那一声“对，就是他”。",
+      "imagery": "你进大楼时保安大喊“请出示ID（身份证件）”，或者警察局里的指纹比对和嫌疑人辨认过程。"
+    },
+    "usages": [
+      {
+        "chunk": "form of identification",
+        "sentence": "Please provide a valid form of identification.",
+        "translation": "请提供一份有效的身份证件。",
+        "role": "身份证明"
+      },
+      {
+        "chunk": "positive identification",
+        "sentence": "The victim made a positive identification of the robber.",
+        "translation": "受害人确切认出了那名劫匪。",
+        "role": "确切辨认"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "identity",
+        "tip": "identification 是长得吓人的超级名词，口语中常直接缩写为 ID。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "identification",
+        "scenario": "正式场合指身份证件或辨认行为。"
+      },
+      {
+        "word": "ID",
+        "scenario": "日常生活中最常用的证件缩写。"
+      },
+      {
+        "word": "recognition",
+        "scenario": "偏向视觉识别或认可。"
+      }
+    ],
+    "memory_hook": "identify（识别）变名词加 -cation，超级长的单词，其实就是身份证（ID）的完整全称版。",
+    "pos": "n."
+  },
+  {
+    "id": 2473,
+    "word": "doubt",
+    "phonetic": "/daʊt/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "心里直打鼓，满脸写着“真的假的？我不信”。",
+      "imagery": "朋友给你讲了一个离谱的八卦，你眯起眼睛，双手抱胸，脑子里冒出无数个巨大的问号。"
+    },
+    "usages": [
+      {
+        "chunk": "no doubt",
+        "sentence": "There is no doubt that technology has changed our lives.",
+        "translation": "毫无疑问，科技改变了我们的生活。",
+        "role": "毫无疑问"
+      },
+      {
+        "chunk": "cast doubt on",
+        "sentence": "New evidence cast doubt on his innocence.",
+        "translation": "新证据让人对他的清白产生了怀疑。",
+        "role": "使人怀疑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "debt",
+        "tip": "中间都有不发音的b，但 debt 是“债务”（欠钱要命），doubt 是“怀疑”（心里打鼓）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "doubt",
+        "scenario": "偏向不确定、半信半疑的状态。"
+      },
+      {
+        "word": "suspect",
+        "scenario": "偏向猜想、怀疑某人干了坏事（有倾向性）。"
+      },
+      {
+        "word": "question",
+        "scenario": "动词用法，指对某事的权威性提出质疑。"
+      }
+    ],
+    "memory_hook": "字母b不发音，记住“豆子（dou）在锅里打鼓（bt），心里直犯嘀咕（怀疑）”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2474,
+    "word": "undoubtedly",
+    "phonetic": "/ʌnˈdaʊtɪdli/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "拍着胸脯打包票，铁证如山，绝对错不了。",
+      "imagery": "诸葛亮摇着羽扇自信微笑：“这事儿闭着眼睛想都知道，百分之百稳了！”"
+    },
+    "usages": [
+      {
+        "chunk": "undoubtedly one of the best",
+        "sentence": "She is undoubtedly one of the best pianists of our time.",
+        "translation": "她无疑是我们这个时代最优秀的钢琴家之一。",
+        "role": "无疑是……之一"
+      },
+      {
+        "chunk": "undoubtedly true",
+        "sentence": "His dedication to the project is undoubtedly true.",
+        "translation": "他对这个项目的奉献精神是毋庸置疑的。",
+        "role": "毋庸置疑的真实"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "doubtfully",
+        "tip": "副词形式把否定前缀 un 去掉了，变成“怀疑地、迟疑地”，意思完全相反！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "undoubtedly",
+        "scenario": "绝对确凿，没有任何推测成分。"
+      },
+      {
+        "word": "certainly",
+        "scenario": "常用口语或书面，表示确定会发生。"
+      },
+      {
+        "word": "definitely",
+        "scenario": "语气强烈的“肯定的、绝对的”。"
+      }
+    ],
+    "memory_hook": "un（不）+ undoubtedly（毫无疑问地），连“怀疑”的余地都没有，那就是“毋庸置疑地”。",
+    "pos": "adv."
+  },
+  {
+    "id": 2475,
+    "word": "doubtful",
+    "phonetic": "/ˈdaʊtfʊl/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "心里直打鼓，觉得这事儿悬得很，没啥把握。",
+      "imagery": "你站在一条破旧的木吊桥前，桥板吱呀作响，你满脸狐疑地伸出一只脚试探，心里直犯嘀咕：这桥真的能走人吗？这就是 doubtful 的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "remain doubtful about",
+        "sentence": "Many experts remain doubtful about the new vaccine's long-term effects.",
+        "translation": "许多专家对这种新疫苗的长期效果仍然持怀疑态度。",
+        "role": "表达保留看法"
+      },
+      {
+        "chunk": "it is doubtful whether",
+        "sentence": "It is doubtful whether we will finish the project by Friday.",
+        "translation": "我们周五前能不能完成这个项目还很难说。",
+        "role": "预测某事不确定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "doubtless",
+        "tip": "虽然长得像，但 doubtful 是“有怀疑的”，而 doubtless 带有 -less 反义后缀，在这里反而是“毫无疑问地、肯定”的意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "doubtful",
+        "scenario": "内心充满不确定，觉得可能性不大。"
+      },
+      {
+        "word": "uncertain",
+        "scenario": "单纯指缺乏信息，导致情况不明朗，不一定带负面怀疑。"
+      },
+      {
+        "word": "dubious",
+        "scenario": "带有强烈的怀疑和戒备，觉得对方靠不住或者事情有诈。"
+      }
+    ],
+    "memory_hook": "doubt（怀疑）+ ful（充满的）= 满脑子都是怀疑的，自然就是悬而未决、拿不准的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2476,
+    "word": "sceptical",
+    "phonetic": "/ˈskeptɪkl/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "斜眼冷笑不轻信，非得拿证据拍我脸才行。",
+      "imagery": "你斜靠在沙发上，双手抱胸，斜眼看着推销员天花乱坠地吹嘘新产品，嘴角一撇：少来这套，我不信，除非你把检测报告甩我脸上。"
+    },
+    "usages": [
+      {
+        "chunk": "be sceptical about",
+        "sentence": "The public is naturally sceptical about politicians' promises.",
+        "translation": "公众对政治家的承诺自然是持怀疑态度的。",
+        "role": "大众对空洞承诺的态度"
+      },
+      {
+        "chunk": "sceptical viewpoint",
+        "sentence": "She approached the miracle cure with a sceptical eye.",
+        "translation": "她带着怀疑的目光看待那个号称能治百病的奇迹疗法。",
+        "role": "形容审视的眼光"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "skeptical",
+        "tip": "美式拼写用 k，英式拼写用 c（sceptical），两者的读音和意思完全一样，只是大英和美国的习惯不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sceptical",
+        "scenario": "习惯性质疑，对别人的说法不轻信、不买账。"
+      },
+      {
+        "word": "cynical",
+        "scenario": "不仅怀疑，而且觉得世上根本没有好人好事，充满了愤世嫉俗的冷嘲热讽。"
+      }
+    ],
+    "memory_hook": "scep 听起来像“死掐”，对别人的话不服气，非要死掐到底要证据，这就是持怀疑态度的 sceptical。",
+    "pos": "adj."
+  },
+  {
+    "id": 2477,
+    "word": "scepticism",
+    "phonetic": "/ˈskeptɪsɪzəm/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "一种普遍不信邪、爱挑刺的社会大气候或心理状态。",
+      "imagery": "新科技发布会后，台下一群资深极客齐刷刷地摸着下巴，空气中弥漫着一股“这玩意儿肯定有水分”的质疑风气，这种集体不信任的氛围就是 scepticism。"
+    },
+    "usages": [
+      {
+        "chunk": "meet with scepticism",
+        "sentence": "The company's new green initiative was met with widespread scepticism.",
+        "translation": "公司的环保新倡议遭到了广泛的质疑。",
+        "role": "描述遭遇不信任"
+      },
+      {
+        "chunk": "a wave of scepticism",
+        "sentence": "A wave of scepticism swept across the financial markets.",
+        "translation": "一股怀疑情绪席卷了金融市场。",
+        "role": "形容群体情绪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "skepticism",
+        "tip": "美式拼法把 c 换成了 k，词义完全相同，属于同一单词的英美双拼形式。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "scepticism",
+        "scenario": "客观存在的怀疑态度或思维倾向，中性偏理性。"
+      },
+      {
+        "word": "cynicism",
+        "scenario": "玩世不恭、对一切美好事物冷嘲热讽的负面心态。"
+      }
+    ],
+    "memory_hook": "sceptical（怀疑的）后面加上表示名词的后缀 -ism（主义/状态），就变成了“怀疑主义、怀疑态度”的名词。",
+    "pos": "n."
+  },
+  {
+    "id": 2478,
+    "word": "certain",
+    "phonetic": "/ˈsɜːtn/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "板上钉钉没跑了，稳得一批，妥妥的。",
+      "imagery": "你把期末考试的满分试卷拍在桌上，拍着胸脯向妈妈保证：这回绝对稳了，保送名单上肯定有我的名字。那种笃定自信的感觉就是 certain。"
+    },
+    "usages": [
+      {
+        "chunk": "be certain that",
+        "sentence": "I am certain that we will succeed if we work together.",
+        "translation": "我确信只要我们齐心协力，就一定会成功。",
+        "role": "表达十足的把握"
+      },
+      {
+        "chunk": "for certain",
+        "sentence": "Nobody knows for certain what caused the system crash.",
+        "translation": "谁也不知道到底是什么导致了系统崩溃。",
+        "role": "表示“确切地、百分之百”"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "curtain",
+        "tip": "窗帘 curtain 和 certain 字母长得极像，注意 certain 中间是 er，千万别写成窗帘的 ur。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "certain",
+        "scenario": "主观确信度极高，板上钉钉。"
+      },
+      {
+        "word": "sure",
+        "scenario": "口语常用，语气和 certain 差不多，但结构更灵活（如 I'm sure）。"
+      },
+      {
+        "word": "definite",
+        "scenario": "客观事实已经确定、不容更改。"
+      }
+    ],
+    "memory_hook": "cer（谐音“死”）+ tain（稳住）= 死死稳住，说明这事千真万确、稳如泰山。",
+    "pos": "adj."
+  },
+  {
+    "id": 2479,
+    "word": "certainly",
+    "phonetic": "/ˈsɜːtnli/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "没问题、妥妥的，答应得那叫一个干脆利落。",
+      "imagery": "老板在群里大喊：“今晚谁能把这个紧急方案赶出来？”你秒回：“Certainly!” 手指敲击键盘都透着一股“交给我，您擎好吧”的豪迈与自信。"
+    },
+    "usages": [
+      {
+        "chunk": "most certainly",
+        "sentence": "This technology will most certainly change the way we live.",
+        "translation": "这项技术毫无疑问将改变我们的生活方式。",
+        "role": "加强语气"
+      },
+      {
+        "chunk": "certainly not",
+        "sentence": "- Do you mind if I smoke here? - Certainly not.",
+        "translation": "- 你介意我在这里抽烟吗？- 一点也不介意（请便）。",
+        "role": "礼貌而坚决的否定回答"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "suddenly",
+        "tip": "虽然都是 -ly 结尾的长副词，但 certainly 带有确定的意思，suddenly 则是“突然地”，切勿混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "certainly",
+        "scenario": "语气强烈，斩钉截铁地表示肯定或答应。"
+      },
+      {
+        "word": "definitely",
+        "scenario": "口语中极为常用的“绝对的、肯定的”。"
+      },
+      {
+        "word": "surely",
+        "scenario": "多用于推测或反问，意为“总该、按理说应该”。"
+      }
+    ],
+    "memory_hook": "certain（确定的）加上副词后缀 -ly，直接变身“毫无疑问地、当然啦”。",
+    "pos": "adv."
+  },
+  {
+    "id": 2480,
+    "word": "uncertain",
+    "phonetic": "/ʌnˈsɜːtn/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "雾里看花看不清，前途未卜心里虚。",
+      "imagery": "你深夜开车行驶在浓雾弥漫的山路上，四周白茫茫一片，看不清前方究竟是悬崖还是坦途，只能放慢车速，这种拿不准、心里没底的状态就是 uncertain。"
+    },
+    "usages": [
+      {
+        "chunk": "in uncertain terms",
+        "sentence": "The future of the retail industry remains highly uncertain.",
+        "translation": "零售业的未来依然高度不确定。",
+        "role": "形容大环境扑朔迷离"
+      },
+      {
+        "chunk": "uncertain weather",
+        "sentence": "We had to cancel the picnic due to uncertain weather conditions.",
+        "translation": "由于天气变化莫测，我们不得不取消了野餐。",
+        "role": "形容天气反复无常"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "certain",
+        "tip": "前缀 un- 表示否定，certain 是确定的，uncertain 就是“不确定的”，反义词关系一目了然。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "uncertain",
+        "scenario": "客观或主观上不明确，充满变数。"
+      },
+      {
+        "word": "unpredictable",
+        "scenario": "强调像天气或股市一样变化多端、根本无法预测。"
+      },
+      {
+        "word": "vague",
+        "scenario": "指记忆或概念模糊不清、语焉不详。"
+      }
+    ],
+    "memory_hook": "un（不）+ certain（确定的）= 不确定的，遇事心里没底。",
+    "pos": "adj."
+  },
+  {
+    "id": 2481,
+    "word": "certificate",
+    "phonetic": "/səˈtɪfɪkət/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "盖了大印的纸凭证，证明你解锁了某种成就。",
+      "imagery": "你上台从校长手里接过一张散发着墨香的精美硬纸卡，上面赫然写着“毕业证书”四个大字，周围还有烫金防伪钢印，这就是 certificate 的实体画面。"
+    },
+    "usages": [
+      {
+        "chunk": "birth certificate",
+        "sentence": "You will need to present your birth certificate for the visa application.",
+        "translation": "你申请签证时需要出示出生证明。",
+        "role": "常用官方文书搭配"
+      },
+      {
+        "chunk": "gift certificate",
+        "sentence": "I got a fifty-dollar gift certificate for my favorite bookstore.",
+        "translation": "我得到了五十美元的我最爱书店的礼品卡。",
+        "role": "代金券、礼券"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "certification",
+        "tip": "certificate 是名词“证书”本身，而 certification 指的是“颁发证书的整个官方认证过程”或“资质证明”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "certificate",
+        "scenario": "完成某项培训、达成某种资格或特定事件（如出生、结婚）的书面证明。"
+      },
+      {
+        "word": "diploma",
+        "scenario": "特指学校颁发的毕业文凭或学位证书。"
+      },
+      {
+        "word": "degree",
+        "scenario": "大学颁发的学士、硕士、博士等学术学位。"
+      }
+    ],
+    "memory_hook": "cert（证实）+ ify（使...）+ cate（名词后缀）= 让你获得官方盖章证实的纸质证明（证书）。",
+    "pos": "n."
+  },
+  {
+    "id": 2482,
+    "word": "license",
+    "phonetic": "/ˈlaɪsns/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "官方盖戳放行的“尚方宝剑”，准许你合法干某事。",
+      "imagery": "交警叔叔把崭新的塑料驾驶证递到你手上，笑着说：“行啦，从今天起你可以合法上路飙车了。”这张卡片就是国家赋予你的 license（执照/许可）。"
+    },
+    "usages": [
+      {
+        "chunk": "driver's license",
+        "sentence": "Make sure you bring your driver's license and passport.",
+        "translation": "确保你带上驾照和护照。",
+        "role": "日常必备证件"
+      },
+      {
+        "chunk": "software license",
+        "sentence": "You must agree to the software license agreement before installation.",
+        "translation": "你在安装前必须同意软件许可协议。",
+        "role": "软件授权许可"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "licence",
+        "tip": "在英国英语中，名词拼作 licence（带 c），动词拼作 license（带 s）；美式英语中名词和动词一律用 license（带 s）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "license",
+        "scenario": "官方正式颁发的执照、驾照、营业执照等。"
+      },
+      {
+        "word": "permit",
+        "scenario": "通常指特定短期活动的准许证，如施工许可证、停车证。"
+      }
+    ],
+    "memory_hook": "“来死者（license）”拼车上路前，必须先考出驾照，否则很容易出事被罚。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2483,
+    "word": "sure",
+    "phonetic": "/ʃɔː(r)/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "心里跟明镜儿似的，妥妥的没毛病、没悬念。",
+      "imagery": "朋友问你：“今晚烤肉局你到底来不来？”你拍着胸脯豪爽地应道：“Sure! 必须到场！”那种不带一丝犹豫的笃定就是 sure。"
+    },
+    "usages": [
+      {
+        "chunk": "make sure",
+        "sentence": "Please make sure you lock the front door before leaving.",
+        "translation": "离开前请务必确认把大门锁好了。",
+        "role": "确保、查清"
+      },
+      {
+        "chunk": "for sure",
+        "sentence": "I can't say for sure, but I think the meeting is cancelled.",
+        "translation": "我不敢百分之百确定，但我觉着会议取消了。",
+        "role": "确切地"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shore",
+        "tip": "发音一模一样（同音词），但 shore 指的是大海的“海岸”，千万别把“确信”写成“海滩”了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sure",
+        "scenario": "口语超级常用，表示有把握、没问题、爽快答应。"
+      },
+      {
+        "word": "certain",
+        "scenario": "比 sure 稍微正式一点，书面和口语两相宜。"
+      },
+      {
+        "word": "confident",
+        "scenario": "强调对自己的能力或未来的发展充满信心。"
+      }
+    ],
+    "memory_hook": "谐音“嘘儿”—— 遇到别人质疑，你嘘他一声，自信地说：“Sure，这题我会，妥妥的！”",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 2484,
+    "word": "insure",
+    "phonetic": "/ɪnˈʃʊə(r)/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "花钱买个心理安慰，出事了有保险公司兜底。",
+      "imagery": "你刚提了一辆闪闪发光的新车，第一件事就是屁颠屁颠跑去保险公司交钱签字。看着合同上盖的章，你长舒了一口气：这下就算发生剐蹭也有人赔了，安全感拉满。"
+    },
+    "usages": [
+      {
+        "chunk": "insure against",
+        "sentence": "It is wise to insure your house against fire and theft.",
+        "translation": "给房子买火灾险和盗窃险是明智之举。",
+        "role": "投保防范风险"
+      },
+      {
+        "chunk": "insure a car",
+        "sentence": "How much does it cost to insure a sports car for a young driver?",
+        "translation": "给年轻司机的跑车上保险要花多少钱？",
+        "role": "车辆投保"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ensure",
+        "tip": "insure 侧重“花钱买商业保险”；ensure 侧重“采取行动确保某事必然发生”（保证），不要混淆使用场景。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "insure",
+        "scenario": "通过支付保费让保险公司承保、分担经济风险。"
+      },
+      {
+        "word": "underwrite",
+        "scenario": "金融或保险专业用语，指承保、负担财务担保责任。"
+      }
+    ],
+    "memory_hook": "in（往里）+ sure（确定的）= 把风险包揽进去，让未来变得稳妥，即买保险。",
+    "pos": "v."
+  },
+  {
+    "id": 2485,
+    "word": "insurance",
+    "phonetic": "/ɪnˈʃʊrəns/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "花钱买个心理踏实，防患于未然的保护伞。",
+      "imagery": "想象你走在雨中，手里撑着一把坚固的大伞。虽然雨可能下也可能不大，但有了这把伞，你就不用担心淋湿感冒。每个月交保费，就像是买这把永远备着的雨伞。"
+    },
+    "usages": [
+      {
+        "chunk": "health insurance",
+        "sentence": "It is important to have health insurance when living abroad.",
+        "translation": "在国外生活时，拥有医疗保险是很重要的。",
+        "role": "健康保障"
+      },
+      {
+        "chunk": "car insurance",
+        "sentence": "My car insurance goes up every year.",
+        "translation": "我的汽车保险费每年都在上涨。",
+        "role": "车辆保险"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ensure",
+        "tip": "ensure 是动词，意思是“确保”；而 insurance 是名词，结尾有 -ance，意思是“保险”。"
+      },
+      {
+        "word": "assure",
+        "tip": "assure 是“向某人保证”，不带名词后缀，注意它们的词性分工。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "coverage",
+        "scenario": "保险行业常用的专业术语，指保障范围。"
+      },
+      {
+        "word": "protection",
+        "scenario": "更日常、更广泛的保护含义，不局限于商业保险。"
+      }
+    ],
+    "memory_hook": "前缀 in- 加上 assure（向…保证），变成名词 insurance，意为给你上个保险让你安心。",
+    "pos": "n."
+  },
+  {
+    "id": 2486,
+    "word": "assure",
+    "phonetic": "/əˈʃʊr/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "拍着胸脯向对方打包票，把悬着的心定下来。",
+      "imagery": "想象你面试搞砸了很焦虑，老板走过来拍拍你的肩膀，微笑着对你说“别担心，你表现得很好”。这个“拍胸脯打包票”的动作和语气，就是 assure。"
+    },
+    "usages": [
+      {
+        "chunk": "assure somebody that",
+        "sentence": "I can assure you that the project will be finished on time.",
+        "translation": "我向你保证，这个项目会按时完成。",
+        "role": "郑重承诺"
+      },
+      {
+        "chunk": "assure oneself",
+        "sentence": "She checked the door twice to assure herself it was locked.",
+        "translation": "她检查了两遍门，确信自己锁好了。",
+        "role": "自我确信"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ensure",
+        "tip": "ensure 是确保事情发生，assure 是向人拍胸脯保证，对象通常是人。"
+      },
+      {
+        "word": "insure",
+        "tip": "insure 侧重于商业上的投保，字母开头不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "guarantee",
+        "scenario": "强调提供绝对的质量或结果保证，语气更强。"
+      },
+      {
+        "word": "promise",
+        "scenario": "普通的许诺，没有 assure 这种“给对方定心丸”的安慰感。"
+      }
+    ],
+    "memory_hook": "as（加强）+ sure（确定的），让对方彻底确定下来，就是向人保证。",
+    "pos": "v."
+  },
+  {
+    "id": 2487,
+    "word": "ensure",
+    "phonetic": "/ɪnˈʃʊr/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "把事情安排得妥妥当当，确保万无一失。",
+      "imagery": "想象你在做饭前反复检查煤气阀门是否关紧、食材是否新鲜，确保等下开火不会出任何意外。这种“把结果锁死、不出岔子”的操作就是 ensure。"
+    },
+    "usages": [
+      {
+        "chunk": "ensure that",
+        "sentence": "Please ensure that all the lights are turned off before leaving.",
+        "translation": "离开前请确保所有灯都关了。",
+        "role": "确保无误"
+      },
+      {
+        "chunk": "ensure success",
+        "sentence": "Hard work alone cannot ensure success in business.",
+        "translation": "仅靠努力工作并不能确保在商业上成功。",
+        "role": "确保成功"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assure",
+        "tip": "assure 后面常接人（让某人放心），ensure 后面常接事（确保某事发生）。"
+      },
+      {
+        "word": "insure",
+        "tip": "美式英语中 insure 和 ensure 有时混用，但 insure 专门用于买保险。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "make sure",
+        "scenario": "最地道的生活口语表达，意思完全等于 ensure。"
+      },
+      {
+        "word": "guarantee",
+        "scenario": "带有承担责任或赔偿意味的确保。"
+      }
+    ],
+    "memory_hook": "en（使成为）+ sure（确定），让事情变得确定，就是确保。",
+    "pos": "v."
+  },
+  {
+    "id": 2488,
+    "word": "crazy",
+    "phonetic": "/ˈkreɪzi/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "脑回路清奇、行为疯狂，或者对某事狂热着迷。",
+      "imagery": "想象一个人在演唱会上激动得尖叫跳跃、披头散发，或者看到账单时气得大喊大叫。那种彻底失去理智、极度兴奋或极其荒谬的状态就是 crazy。"
+    },
+    "usages": [
+      {
+        "chunk": "go crazy",
+        "sentence": "The crowd went crazy when the singer came on stage.",
+        "translation": "当歌手上台时，全场观众都疯狂了。",
+        "role": "彻底疯狂"
+      },
+      {
+        "chunk": "crazy about",
+        "sentence": "My little brother is crazy about dinosaurs.",
+        "translation": "我弟弟对恐龙着迷得不行。",
+        "role": "痴迷热爱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cozy",
+        "tip": "cozy 是温馨舒适的意思，字母 o 和 r 的区别让画风从“精神小伙”变成“温暖小窝”。"
+      },
+      {
+        "word": "lazy",
+        "tip": "lazy 是懒惰，只有首字母 c 和 l 的差异。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wild",
+        "scenario": "指不羁、狂野的状态，没有 crazy 那么强的贬义或病态感。"
+      },
+      {
+        "word": "insane",
+        "scenario": "更正式或更夸张的疯狂，有时指精神错乱。"
+      }
+    ],
+    "memory_hook": "谐音“克雷疾”，雷厉风行到让人觉得很疯狂。",
+    "pos": "adj."
+  },
+  {
+    "id": 2489,
+    "word": "fan",
+    "phonetic": "/fæn/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "要么是吹风的扇子，要么是疯狂打CALL的狂热粉丝。",
+      "imagery": "夏天手里狂摇的纸折扇，和演唱会现场挥舞荧光棒、大喊偶像名字的狂热追星族。这两个风马牛不相及的事物，用同一个词是因为它们都有“煽动、掀起狂热”的同源感。"
+    },
+    "usages": [
+      {
+        "chunk": "big fan of",
+        "sentence": "I am a big fan of spicy food.",
+        "translation": "我是辣食的超级爱好者。",
+        "role": "狂热拥趸"
+      },
+      {
+        "chunk": "ceiling fan",
+        "sentence": "The ceiling fan is spinning slowly to cool the room.",
+        "translation": "吊扇在缓缓转动，给房间降温。",
+        "role": "电扇设备"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fun",
+        "tip": "fun 是有趣的，元音字母 a 和 u 的区别，fan 是人（粉丝），fun 是事（乐趣）。"
+      },
+      {
+        "word": "pan",
+        "tip": "pan 是平底锅，首字母 f 变成 p。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "supporter",
+        "scenario": "更偏向政治、体育或正式支持者的中性词。"
+      },
+      {
+        "word": "enthusiast",
+        "scenario": "对某种爱好（如摄影、集邮）非常投入的爱好者。"
+      }
+    ],
+    "memory_hook": "追星女孩/男孩为偶像摇旗呐喊，就像扇子（fan）扇起狂热的风。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2490,
+    "word": "fancy",
+    "phonetic": "/ˈfænsi/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "华丽高档到让人眼前一亮，或者心里突然冒出个小念头。",
+      "imagery": "想象你走进一家米其林三星餐厅，水晶吊灯、纯银餐具、服务生穿得像贵族。这种贵气逼人、精致奢华的感觉就是 fancy。动词则是心里痒痒“看上、想搞”某个东西。"
+    },
+    "usages": [
+      {
+        "chunk": "fancy restaurant",
+        "sentence": "We went to a fancy restaurant for our anniversary.",
+        "translation": "我们去了一家高档餐厅庆祝结婚纪念日。",
+        "role": "高档奢华"
+      },
+      {
+        "chunk": "fancy a cup of tea",
+        "sentence": "Do you fancy a cup of tea?",
+        "translation": "你想来杯茶吗？",
+        "role": "心动想要"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fantasy",
+        "tip": "fantasy 是空想、幻想，fancy 虽有相似词源，但更侧重现实中的精致或一时的喜欢。"
+      },
+      {
+        "word": "fainty",
+        "tip": "没有这个常见词，注意别和 faint（昏厥）搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "luxurious",
+        "scenario": "纯粹的豪华、奢侈，比 fancy 更正式。"
+      },
+      {
+        "word": "stylish",
+        "scenario": "时髦的、有设计感的，不一定非得像 fancy 那么昂贵。"
+      }
+    ],
+    "memory_hook": "from fantasy（幻想），把脑子里的幻想装扮到现实中，变得既精致又 fancy（高档）。",
+    "pos": "adj. / v. / n."
+  },
+  {
+    "id": 2491,
+    "word": "fantasy",
+    "phonetic": "/ˈfæntəsi/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "白日梦、魔法世界，完全脱离现实的脑洞大开。",
+      "imagery": "闭上眼睛，脑海里浮现出骑着巨龙飞过城堡、挥舞魔法杖的奇幻世界。这种只存在于想象中、带点魔幻色彩的白日梦就是 fantasy。"
+    },
+    "usages": [
+      {
+        "chunk": "fantasy novel",
+        "sentence": "J.R.R. Tolkien is famous for writing epic fantasy novels.",
+        "translation": "J.R.R. 托尔金以创作史诗奇幻小说而闻名。",
+        "role": "奇幻小说"
+      },
+      {
+        "chunk": "live in a fantasy",
+        "sentence": "Wake up and stop living in a fantasy world!",
+        "translation": "醒醒吧，别活在幻想世界里了！",
+        "role": "不切实际"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fancy",
+        "tip": "fancy 偏向具体的奢华或微小的偏好，fantasy 是宏大的虚构奇幻。"
+      },
+      {
+        "word": "fantastic",
+        "tip": "fantastic 是它的形容词形式，但常用来表示“太棒了”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "imagination",
+        "scenario": "人类大脑的“想象力”本身，偏中性心理活动。"
+      },
+      {
+        "word": "daydream",
+        "scenario": "大白天做的不切实际的白日梦。"
+      }
+    ],
+    "memory_hook": "fant（狂想）+ asy（名词后缀），把各种不着边际的魔法想法串在一起，就是奇幻。",
+    "pos": "n."
+  },
+  {
+    "id": 2492,
+    "word": "fantastic",
+    "phonetic": "/fænˈtæstɪk/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "好得突破天际，简直像做梦一样棒！",
+      "imagery": "你期末考试竟然拿了全校第一，兴奋得在房间里大喊“太绝了！太牛了！”这种夸张到极点的赞美，就是用 fantastic 来表达。"
+    },
+    "usages": [
+      {
+        "chunk": "fantastic job",
+        "sentence": "You did a fantastic job on this presentation.",
+        "translation": "你这次演示做得简直太棒了。",
+        "role": "极高赞赏"
+      },
+      {
+        "chunk": "have a fantastic time",
+        "sentence": "We had a fantastic time at the beach yesterday.",
+        "translation": "我们昨天在海滩玩得极其开心。",
+        "role": "玩得痛快"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fantasy",
+        "tip": "fantasy 是名词“幻想”，fantastic 是形容词“极好的”。"
+      },
+      {
+        "word": "fabulous",
+        "tip": "意思相近，但 fabulous 偏向华丽、极好，fantastic 使用频率更高、更全能。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "awesome",
+        "scenario": "美式口语中最常用的“太棒了”，很地道。"
+      },
+      {
+        "word": "wonderful",
+        "scenario": "稍微温和一点的“美妙的、精彩的”。"
+      }
+    ],
+    "memory_hook": "由 fantasy（幻想）衍生而来，好得像只在幻想里出现过一样，真是绝了（fantastic）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2493,
+    "word": "coast",
+    "phonetic": "/koʊst/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "陆地与大海交融的黄金海岸线。",
+      "imagery": "站在柔软的沙滩上，看着海浪一波波拍打着海岸，远处海天一色。这种陆地边缘挨着大海的狭长地带，就是 coast。"
+    },
+    "usages": [
+      {
+        "chunk": "east coast",
+        "sentence": "She drove all the way from the west coast to the east coast.",
+        "translation": "她一路从西海岸开车开到了东海岸。",
+        "role": "沿海地区"
+      },
+      {
+        "chunk": "coast to coast",
+        "sentence": "The band is going on a coast-to-coast tour.",
+        "translation": "这个乐队将开启横跨东西海岸的巡演。",
+        "role": "全国贯穿"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cost",
+        "tip": "cost 是花钱、成本，少了一个字母 a，读音也有区别。"
+      },
+      {
+        "word": "roast",
+        "tip": "roast 是烤肉，只有首字母 r 和 c 的差别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shore",
+        "scenario": "泛指任何水域（湖、海、河）的岸边。"
+      },
+      {
+        "word": "beach",
+        "scenario": "特指长满沙子的海滩，是 coast 的一部分。"
+      }
+    ],
+    "memory_hook": "在海边（coast）吃烤肉（roast）看日落，注意别把 coast 写成 cost（花钱）。",
+    "pos": "n."
+  },
+  {
+    "id": 2494,
+    "word": "coastal",
+    "phonetic": "/ˈkoʊstəl/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "长在海边、吹着海风的沿海范儿。",
+      "imagery": "海鸥在头顶盘旋，空气里弥漫着咸湿的海水味，沿海公路上成排的棕榈树。一切带点“靠海、临海”属性的事物，都可以用 coastal 来形容。"
+    },
+    "usages": [
+      {
+        "chunk": "coastal city",
+        "sentence": "Qingdao is a beautiful coastal city in eastern China.",
+        "translation": "青岛是中国东部一座美丽的沿海城市。",
+        "role": "沿海城市"
+      },
+      {
+        "chunk": "coastal areas",
+        "sentence": "Coastal areas are often hit by heavy typhoons in summer.",
+        "translation": "沿海地区在夏天经常遭受强台风袭击。",
+        "role": "沿海区域"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "costly",
+        "tip": "costly 是昂贵的、代价高昂的，长得很像但意思是“贵”，不要跟 coastal（沿海的）搞混。"
+      },
+      {
+        "word": "casual",
+        "tip": "casual 是随意的、休闲的，字母顺序容易眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "maritime",
+        "scenario": "更偏向航海、海洋产业或大范围海洋管辖的正式用语。"
+      },
+      {
+        "word": "shoreline",
+        "scenario": "指具体的海岸线地形，偏名词属性。"
+      }
+    ],
+    "memory_hook": "coast（海岸）加上形容词后缀 -al，就变成了“沿海的、海滨的”coastal。",
+    "pos": "adj."
+  },
+  {
+    "id": 2495,
+    "word": "sail",
+    "phonetic": "/seɪl/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "迎风起航，让船在水面上优雅地滑行。",
+      "imagery": "想象你站在一艘帆船的甲板上，海风鼓满白色的巨大船帆，船头破开蓝色的波浪，带着你向着地平线缓缓滑去。"
+    },
+    "usages": [
+      {
+        "chunk": "set sail",
+        "sentence": "The ship will set sail for Europe tomorrow morning.",
+        "translation": "这艘船将于明天早上起航前往欧洲。",
+        "role": "起航，出发"
+      },
+      {
+        "chunk": "sail through",
+        "sentence": "She managed to sail through the final exam without much trouble.",
+        "translation": "她没费太大劲就顺利通过了期末考试。",
+        "role": "轻松通过"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sale",
+        "tip": "少了一个i，意思是卖东西、大甩卖。"
+      },
+      {
+        "word": "soil",
+        "tip": "中间是oi，指泥土、土壤。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "navigate",
+        "scenario": "强调在复杂海域或路线中靠仪器和技术掌舵航行。"
+      },
+      {
+        "word": "cruise",
+        "scenario": "指为了休闲度假而乘坐大船在海上巡游。"
+      }
+    ],
+    "memory_hook": "联想买东西要付钱(sale)，而乘帆船出海是(sail)，字母i就像一根高高竖起的桅杆。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2496,
+    "word": "sailor",
+    "phonetic": "/ˈseɪlər/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "在大海风浪里讨生活的船员或水手。",
+      "imagery": "一个皮肤晒得黝黑、穿着蓝白条纹衫的大汉，嘴里叼着烟斗，正熟练地在剧烈摇晃的桅杆上收绳子。"
+    },
+    "usages": [
+      {
+        "chunk": "experienced sailor",
+        "sentence": "Even an experienced sailor can be frightened by a sudden storm.",
+        "translation": "经验丰富的水手也会被突如其来的暴风雨吓到。",
+        "role": "经验丰富的水手"
+      },
+      {
+        "chunk": "a crew of sailors",
+        "sentence": "The captain and his sailors worked together to fix the engine.",
+        "translation": "船长和水手们齐心协力修好了发动机。",
+        "role": "水手船员群体"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tailor",
+        "tip": "把首字母s换成t，就成了做衣服的裁缝。"
+      },
+      {
+        "word": "salior",
+        "tip": "常见的错误拼写，注意ior的前后顺序是io。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "seaman",
+        "scenario": "指普通的海员或水兵。"
+      },
+      {
+        "word": "mariner",
+        "scenario": "偏文学色彩的词，指长年累月在海上漂泊的航海家。"
+      }
+    ],
+    "memory_hook": "由动词sail（航行）加上表人的后缀-or构成，即“在海上航行的人——水手”。",
+    "pos": "n."
+  },
+  {
+    "id": 2497,
+    "word": "voyage",
+    "phonetic": "/ˈvɔɪɪdʒ/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "横跨大海或太空的漫长史诗级远航。",
+      "imagery": "哥伦布站在甲板上凝视着无垠的大海，几周都看不到陆地，这种动辄跨越大洋的长期危险旅程就是voyage。"
+    },
+    "usages": [
+      {
+        "chunk": "long voyage",
+        "sentence": "They prepared enough food and water for the long voyage across the Atlantic.",
+        "translation": "他们为横跨大西洋的漫长航行准备了充足的食物和水。",
+        "role": "漫长远航"
+      },
+      {
+        "chunk": "space voyage",
+        "sentence": "The first human space voyage opened a new era for science.",
+        "translation": "人类首次太空远航为科学开启了新纪元。",
+        "role": "太空远航"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "village",
+        "tip": "形近但意思天差地别，village是小村庄，voyage是大航海。"
+      },
+      {
+        "word": "image",
+        "tip": "结尾虽然都是-age，但前面是im，指图像。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "journey",
+        "scenario": "泛指从A地到B地的较长旅程，不限于海路。"
+      },
+      {
+        "word": "expedition",
+        "scenario": "带着特定科学考察或探险目的的远征。"
+      }
+    ],
+    "memory_hook": "vo音同“我”，yage联想“呀哥”，在海上航行很久后大喊：我呀哥，终于看到陆地了！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2498,
+    "word": "marine",
+    "phonetic": "/məˈriːn/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "咸咸的海水里，一切与海洋生物和军事相关的气息。",
+      "imagery": "蔚蓝的深海世界里，五彩斑斓的珊瑚礁、巨大的鲸鱼游动，潜水艇无声滑过，这就是充满神秘感的marine世界。"
+    },
+    "usages": [
+      {
+        "chunk": "marine life",
+        "sentence": "Plastic pollution in the ocean poses a serious threat to marine life.",
+        "translation": "海洋中的塑料污染对海洋生物构成了严重威胁。",
+        "role": "海洋生物"
+      },
+      {
+        "chunk": "marine corps",
+        "sentence": "He decided to join the marine corps after graduating from high school.",
+        "translation": "他决定高中毕业后加入海军陆战队。",
+        "role": "海军陆战队"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "machine",
+        "tip": "字母相似但ch发/ʃ/音，指机器，不要跟marine混淆。"
+      },
+      {
+        "word": "maternal",
+        "tip": "前缀一样，但maternal指母亲的、母性的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "oceanic",
+        "scenario": "强调规模宏大、属于大洋的。"
+      },
+      {
+        "word": "maritime",
+        "scenario": "侧重商业航运、海事法规或沿海港口城市相关的。"
+      }
+    ],
+    "memory_hook": "词根mar来自大海，marine就是海洋的、海军陆战队的代名词。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2499,
+    "word": "seal",
+    "phonetic": "/siːl/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "啪嗒一下盖上印章，或者圆滚滚的海豹在冰上拍手。",
+      "imagery": "古代国王用戒指在热红蜡上用力一压，文件就彻底封死了；或者是北极圈冰面上，一只海豹圆滚滚地扭动身体。"
+    },
+    "usages": [
+      {
+        "chunk": "seal the deal",
+        "sentence": "They shook hands to seal the deal after hours of negotiation.",
+        "translation": "经过几个小时的谈判，他们握手敲定了这笔生意。",
+        "role": "敲定交易"
+      },
+      {
+        "chunk": "keep something sealed",
+        "sentence": "Make sure to keep the paint can sealed tightly when not in use.",
+        "translation": "不用时一定要把油漆罐密封好。",
+        "role": "保持密封"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sea",
+        "tip": "seal的前半部分就是大海sea，海里住着海豹。"
+      },
+      {
+        "word": "heal",
+        "tip": "把首字母s换成h，就成了治愈、康复。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stamp",
+        "scenario": "指盖章、印记这个动作。"
+      },
+      {
+        "word": "fasten",
+        "scenario": "强调扣紧、系牢、使不漏气或散开。"
+      }
+    ],
+    "memory_hook": "既是趴在冰块上的萌萌“海豹”，又是把信封口粘死的“封条/印章”，双重含义一记两个画面。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2500,
+    "word": "conceal",
+    "phonetic": "/kənˈsiːl/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "把见不得光的东西藏在阴影里，死死捂住不让人看。",
+      "imagery": "小偷把刚偷来的钱包迅速塞进厚重的外套内衬里，然后拉紧拉链，眼神慌乱地环顾四周，生怕别人发现。"
+    },
+    "usages": [
+      {
+        "chunk": "conceal the truth",
+        "sentence": "He tried to conceal the truth from his parents, but failed.",
+        "translation": "他试图向父母隐瞒真相，但失败了。",
+        "role": "隐瞒真相"
+      },
+      {
+        "chunk": "conceal weapons",
+        "sentence": "Security guards checked everyone to ensure no one concealed weapons.",
+        "translation": "安检人员检查了每个人，以确保没人藏匿武器。",
+        "role": "藏匿物品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cancel",
+        "tip": "意思是取消，别跟表示藏匿的conceal搞混了。"
+      },
+      {
+        "word": "reveal",
+        "tip": "反义词！reveal是揭露，conceal是藏起来。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hide",
+        "scenario": "最常用的日常用语，藏匿人或物体。"
+      },
+      {
+        "word": "disguise",
+        "scenario": "强调通过伪装外表来掩盖真实身份。"
+      }
+    ],
+    "memory_hook": "con（全部）+ seal（封口）= 把所有口子都封死，不让秘密泄露半点——隐瞒。",
+    "pos": "v."
   }
 ]

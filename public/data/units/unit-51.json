@@ -1,0 +1,2278 @@
+[
+  {
+    "id": 2501,
+    "word": "wreck",
+    "phonetic": "/rek/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "撞得稀巴烂的废墟，或者被彻底毁掉的人生。",
+      "imagery": "一辆跑车撞在路灯杆上，车头凹陷进去像个废纸团，零件散落一地，冒着黑烟，现场一片惨烈。"
+    },
+    "usages": [
+      {
+        "chunk": "car wreck",
+        "sentence": "Traffic on the highway was delayed because of a bad car wreck.",
+        "translation": "因为一起严重的车祸废墟，高速公路交通延误了。",
+        "role": "车祸残骸"
+      },
+      {
+        "chunk": "wreck someone's plans",
+        "sentence": "The sudden heavy rain managed to wreck our weekend camping plans.",
+        "translation": "突如其来的大雨彻底搅黄了我们周末的露营计划。",
+        "role": "搞砸计划"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wrist",
+        "tip": "首尾有w和t，指手腕，注意和wreck的拼写区别。"
+      },
+      {
+        "word": "rack",
+        "tip": "少了一个字母w，指架子、行李架。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "destroy",
+        "scenario": "彻底摧毁、毁灭，偏向动作。"
+      },
+      {
+        "word": "ruin",
+        "scenario": "侧重长期的破坏，导致毁灭或破产。"
+      }
+    ],
+    "memory_hook": "读音像“瑞克”，想象倒霉的瑞克把车撞成了废墟(wreck)。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2502,
+    "word": "beach",
+    "phonetic": "/biːtʃ/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "软绵绵的金色沙滩，海浪一下一下拍打着脚丫。",
+      "imagery": "你光着脚踩在夏日温热的细沙上，吹着海风，看着远处的椰子树和波光粼粼的大海，整个人瞬间放松下来。"
+    },
+    "usages": [
+      {
+        "chunk": "sandy beach",
+        "sentence": "We spent the whole afternoon walking along the white sandy beach.",
+        "translation": "我们整个下午都在白色的沙滩上散步。",
+        "role": "沙滩"
+      },
+      {
+        "chunk": "go to the beach",
+        "sentence": "It is too hot today, let's go to the beach to cool off.",
+        "translation": "今天太热了，我们去海滩凉快一下吧。",
+        "role": "去海滩"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "peach",
+        "tip": "首字母把b换成p，就成了多汁的水蜜桃。"
+      },
+      {
+        "word": "bench",
+        "tip": "中间是n而不是a，指公园长椅。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "coast",
+        "scenario": "指整个陆地靠海的广阔海岸线。"
+      },
+      {
+        "word": "shore",
+        "scenario": "泛指江、河、湖、海的岸边。"
+      }
+    ],
+    "memory_hook": "在海滩(beach)上吃着桃子(peach)，吹着海风好惬意。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2503,
+    "word": "physical",
+    "phonetic": "/ˈfɪzɪkl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "摸得着、看得见的现实世界，或者肉体本身的感受。",
+      "imagery": "拍拍自己的胳膊和大腿，能感受到结实的肌肉和皮肤，这就是实实在在的、有形的物理存在。"
+    },
+    "usages": [
+      {
+        "chunk": "physical health",
+        "sentence": "Regular exercise is essential for maintaining good physical health.",
+        "translation": "规律运动对保持良好的身体健康至关重要。",
+        "role": "身体健康"
+      },
+      {
+        "chunk": "physical world",
+        "sentence": "Science helps us understand the laws of the physical world.",
+        "translation": "科学帮助我们理解物理世界的规律。",
+        "role": "物质世界"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "physiological",
+        "tip": "词形长得多，指生理学的，不要和physical（身体的/物理的）搞混。"
+      },
+      {
+        "word": "psychological",
+        "tip": "首字母是p-s-y，指心理的，与physical的肉体相对。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bodily",
+        "scenario": "直接修饰身体的，如身体的反应。"
+      },
+      {
+        "word": "material",
+        "scenario": "侧重是由物质构成的、非精神层面的。"
+      }
+    ],
+    "memory_hook": "由physics（物理）衍生而来，看得见、摸得着、有肉体感觉的，就是physical。",
+    "pos": "adj."
+  },
+  {
+    "id": 2504,
+    "word": "physics",
+    "phonetic": "/ˈfɪzɪks/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "解释万物为什么会掉落、苹果为什么砸到头上的硬核学科。",
+      "imagery": "牛顿坐在苹果树下，看着苹果垂直落向地面，开始思考万有引力和宇宙运转的底层规律，这就是物理学。"
+    },
+    "usages": [
+      {
+        "chunk": "study physics",
+        "sentence": "He wants to major in physics when he goes to university.",
+        "translation": "他想在上大学时主修物理学。",
+        "role": "学习物理"
+      },
+      {
+        "chunk": "laws of physics",
+        "sentence": "Nothing can travel faster than the speed of light according to the laws of physics.",
+        "translation": "根据物理学定律，没有任何东西能比光速更快。",
+        "role": "物理定律"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "physician",
+        "tip": "结尾是-cian，指内科医生，千万别看错成物理学科。"
+      },
+      {
+        "word": "psychics",
+        "tip": "带有psy，指通灵术、超心理学。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "natural science",
+        "scenario": "更广泛的概念，指包含物理、化学等在内的自然科学。"
+      },
+      {
+        "word": "mechanics",
+        "scenario": "物理学的一个分支，专门研究力学和机器运转。"
+      }
+    ],
+    "memory_hook": "以-ics结尾的学科词汇（如mathematics），专指“物理学”。",
+    "pos": "n."
+  },
+  {
+    "id": 2505,
+    "word": "physicist",
+    "phonetic": "/ˈfɪzɪsɪst/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "专门研究宇宙底层运行规律和物质本质的科学大佬",
+      "imagery": "一个穿着白大褂的人正盯着黑板上密密麻麻的量子公式，手里还转着一个代表原子核的模型，试图搞懂世界是怎么运转的。"
+    },
+    "usages": [
+      {
+        "chunk": "a theoretical physicist",
+        "sentence": "Einstein is celebrated as one of the greatest theoretical physicists in history.",
+        "translation": "爱因斯坦被誉为历史上最伟大的理论物理学家之一。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "consult a physicist",
+        "sentence": "The sci-fi movie director consulted a physicist to make the time travel plot believable.",
+        "translation": "科幻电影导演咨询了一位物理学家，以使时间旅行的情节令人信服。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "physician",
+        "tip": "结尾是cian而不是sist。physician是内科医生，看病开药的；physicist研究物理，搞宇宙和力的。"
+      },
+      {
+        "word": "psychologist",
+        "tip": "多了一个psycho，意思是心理学家。不要把研究物质的物理学家和研究精神的心理学家搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "scientist",
+        "scenario": "泛指所有科学家，范围比physicist大得多。"
+      },
+      {
+        "word": "astrophysicist",
+        "scenario": "专攻天体物理学的物理学家，研究黑星和宇宙大爆炸。"
+      }
+    ],
+    "memory_hook": "由 physics（物理学）加后缀 -ist（人）构成。搞物理物理的人，自然就是物理学家。",
+    "pos": "n."
+  },
+  {
+    "id": 2506,
+    "word": "fat",
+    "phonetic": "/fæt/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "指肉乎乎、圆滚滚的胖，或者指油腻的脂肪",
+      "imagery": "一块煎得滋滋冒油五花肉，边缘厚厚的一层白油，或者指一个人肚子圆润、捏起来软乎乎的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "lose fat",
+        "sentence": "She goes to the gym every morning to lose fat and build muscle.",
+        "translation": "她每天早上都去健身房减脂增肌。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "a fat salary",
+        "sentence": "He landed a job with a pretty fat salary in tech.",
+        "translation": "他在科技行业找到了一份薪水相当丰厚的工作。",
+        "role": "修饰金钱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cat",
+        "tip": "首字母把f换成c就是小猫。fat是形容胖，别看错成动物了。"
+      },
+      {
+        "word": "fate",
+        "tip": "末尾多了一个e。fate是命运，fat是脂肪或胖。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fat",
+        "scenario": "最直接、日常的说法，但在口语中形容人时略显粗鲁。"
+      },
+      {
+        "word": "chubby",
+        "scenario": "形容婴儿或脸蛋圆嘟嘟、肉乎乎的可爱胖，没有贬义。"
+      },
+      {
+        "word": "overweight",
+        "scenario": "体检报告或正式场合常用的超重，比fat委婉客气。"
+      }
+    ],
+    "memory_hook": "发音“费特”，想象自己吃得太多（fat），肚子上的肉肉就像轮胎一样堆出来了。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2507,
+    "word": "obesity",
+    "phonetic": "/əʊˈbiːsəti/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "一种已经达到医学警告标准的严重肥胖状态",
+      "imagery": "医生指着体检报告上的超高BMI指数，严肃地告诉病人：这已经不是普通的微胖，而是会引发各种慢性病的病理性肥胖了。"
+    },
+    "usages": [
+      {
+        "chunk": "childhood obesity",
+        "sentence": "Childhood obesity has become a major public health concern worldwide.",
+        "translation": "儿童肥胖症已成为全球关注的主要公共卫生问题。",
+        "role": "主语常见搭配"
+      },
+      {
+        "chunk": "combat obesity",
+        "sentence": "Governments are taking measures to combat rising obesity rates.",
+        "translation": "各国政府正在采取措施对抗不断上升的肥胖率。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "capacity",
+        "tip": "尾缀都是-acity/-esity，但capacity是容量、能力，obesity是肥胖症。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "obesity",
+        "scenario": "医学和官方报告中常用的专业名词，指严重肥胖。"
+      },
+      {
+        "word": "corpulence",
+        "scenario": "书面语或讽刺小说中用的肥胖、发福，偏古典。"
+      }
+    ],
+    "memory_hook": "由形容词 obese 变来的名词。ob-（加强）+ ese（吃）+ ity（名词后缀），天天吃撑导致的大胖。",
+    "pos": "n."
+  },
+  {
+    "id": 2508,
+    "word": "obese",
+    "phonetic": "/əʊˈbiːs/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "体重严重超标、胖得有些夸张的医学状态",
+      "imagery": "一个人的体重秤指针直接飙到了最高格，甚至需要医生介入治疗的超级肥胖身躯。"
+    },
+    "usages": [
+      {
+        "chunk": "clinically obese",
+        "sentence": "If your BMI is over 30, you are considered clinically obese.",
+        "translation": "如果你的BMI指数超过30，你在临床上就被认为是肥胖症患者。",
+        "role": "程度修饰"
+      },
+      {
+        "chunk": "obese population",
+        "sentence": "Fast food is a primary driver of the growing obese population.",
+        "translation": "快餐是导致肥胖人口不断增长的主要推手。",
+        "role": "修饰群体"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "oppose",
+        "tip": "长相有点像，但oppose是动词“反对”，obese是形容词“肥胖的”，别串词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "obese",
+        "scenario": "医学界专业、客观的定性词，比fat严肃得多。"
+      },
+      {
+        "word": "morbidly obese",
+        "scenario": "病态肥胖，胖到威胁生命的最高级别。"
+      }
+    ],
+    "memory_hook": "哦（o）背（be）死（se）——背着一身沉重的肥肉，累得快要死掉了。",
+    "pos": "adj."
+  },
+  {
+    "id": 2509,
+    "word": "slim",
+    "phonetic": "/slɪm/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "匀称、苗条且带有一种健康轻盈感的瘦",
+      "imagery": "一个穿着修身牛仔裤的小姐姐，身材高挑匀称，曲线很好看，没有一丝多余的赘肉，让人羡慕。"
+    },
+    "usages": [
+      {
+        "chunk": "slim figure",
+        "sentence": "She maintains a slim figure through regular yoga and a balanced diet.",
+        "translation": "她通过规律的瑜伽和均衡的饮食保持着苗条的身材。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "a slim chance",
+        "sentence": "There is only a slim chance of winning the lottery, but we can try.",
+        "translation": "中彩票的机会极其渺茫，但我们可以试试。",
+        "role": "抽象修饰概率"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sleep",
+        "tip": "都有sl开头，但sleep是睡觉，slim是苗条。"
+      },
+      {
+        "word": "slit",
+        "tip": "最后一个字母不同，slit是切开一条缝隙，slim是苗条。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "slim",
+        "scenario": "赞美别人身材苗条、线条匀称的好词。"
+      },
+      {
+        "word": "slender",
+        "scenario": "更书面、更优雅的修饰，常形容手指、身材修长优美。"
+      },
+      {
+        "word": "skinny",
+        "scenario": "皮包骨头的瘦，往往带有一点贬义或心疼，不如slim健康。"
+      }
+    ],
+    "memory_hook": "s 像一条优美的曲线，lim 联想 limit（极限），瘦得刚刚好，在好看的边缘。",
+    "pos": "adj."
+  },
+  {
+    "id": 2510,
+    "word": "slice",
+    "phonetic": "/slaɪs/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "把一个整体横着切下来、薄薄的一片",
+      "imagery": "烘焙坊里，师傅用长长的面包刀“唰”地切下一片热腾腾、冒着麦香的吐司面包。"
+    },
+    "usages": [
+      {
+        "chunk": "a slice of pizza",
+        "sentence": "I grabbed a quick slice of pizza for lunch on the go.",
+        "translation": "我匆忙拿了一块披萨作为午餐在路上吃。",
+        "role": "量词搭配"
+      },
+      {
+        "chunk": "slice the onions",
+        "sentence": "Be careful not to cry while you slice the onions.",
+        "translation": "切洋葱时小心别哭了。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rice",
+        "tip": "把首字母s换成r就是大米，slice则是切片。"
+      },
+      {
+        "word": "price",
+        "tip": "首字母换成p就是价格，不要和slice弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "slice",
+        "scenario": "指切下来的平整、薄薄的一“片”（如蛋糕、肉、面包）。"
+      },
+      {
+        "word": "piece",
+        "scenario": "泛指任何形状的一“块”或一件东西，没有slice那么薄或规则。"
+      }
+    ],
+    "memory_hook": "音似“斯拉伊斯”，刀子“撕”开冰（ice）的感觉，一刀下去切成薄片。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2511,
+    "word": "lean",
+    "phonetic": "/liːn/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "精瘦、没有肥肉的肌肉感，或者身体斜靠着某处",
+      "imagery": "运动员身上那种穿衣显瘦、脱衣有肉的精壮肌肉线条，或者一个人懒洋洋地斜靠在墙壁上发呆。"
+    },
+    "usages": [
+      {
+        "chunk": "lean meat",
+        "sentence": "Doctors recommend eating lean meat like chicken breast for better health.",
+        "translation": "医生建议为了健康多吃像鸡胸肉这样的瘦肉。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "lean against the wall",
+        "sentence": "He was tired, so he decided to lean against the wall for a rest.",
+        "translation": "他累了，于是决定靠着墙休息一会儿。",
+        "role": "动词短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bean",
+        "tip": "首字母b换成l就是豆子，lean是精瘦或靠着。"
+      },
+      {
+        "word": "learn",
+        "tip": "多了一个字母r，learn是学习，lean是精瘦或倾斜。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lean",
+        "scenario": "强调肉质紧实无肥肉，或体形精瘦有力。"
+      },
+      {
+        "word": "bony",
+        "scenario": "瘦得只剩下骨头，没有肌肉美感。"
+      }
+    ],
+    "memory_hook": "离（li）恩（an）教练身材很精瘦（lean），每天带大家健身。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 2512,
+    "word": "thin",
+    "phonetic": "/θɪn/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "横向距离很窄、单薄、缺乏厚度的状态",
+      "imagery": "一张薄薄的A4打印纸，或者是冬天穿的那件单薄的夹衣，风一吹就透了。"
+    },
+    "usages": [
+      {
+        "chunk": "thin ice",
+        "sentence": "You are skating on thin ice if you keep ignoring your boss's warnings.",
+        "translation": "如果你继续忽视老板的警告，你就是在如履薄冰（走薄冰）。",
+        "role": "经典隐喻搭配"
+      },
+      {
+        "chunk": "thin air",
+        "sentence": "The magic trick made the rabbit vanish into thin air.",
+        "translation": "这个魔术把兔子变不见了，凭空消失在空气中。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thing",
+        "tip": "词尾是ng而不是n。thing是事情，thin是薄的。"
+      },
+      {
+        "word": "than",
+        "tip": "元音字母是a而不是i。than是比，thin是薄。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thin",
+        "scenario": "泛指物体很薄，或者人偏瘦、单薄。"
+      },
+      {
+        "word": "thick",
+        "scenario": "反义词，指厚实的、粗的。"
+      }
+    ],
+    "memory_hook": "舌头咬齿音 /θ/，想象一张卡片被压得极薄（thin）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2513,
+    "word": "weight",
+    "phonetic": "/weɪt/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "物体有多重，或者肩膀上扛着的无形负担",
+      "imagery": "站在浴室的体重秤上看着跳动的数字，或者中年人肩上背负的房贷、工作和家庭重担。"
+    },
+    "usages": [
+      {
+        "chunk": "lose weight",
+        "sentence": "Her New Year's resolution is to lose weight and eat cleaner.",
+        "translation": "她的新年愿望是减肥并吃得更健康。",
+        "role": "高频动宾搭配"
+      },
+      {
+        "chunk": "carry weight",
+        "sentence": "As a senior manager, his opinions carry a lot of weight in the board meeting.",
+        "translation": "作为高级经理，他在董事会上的意见很有分量（很有影响力）。",
+        "role": "抽象高阶用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wait",
+        "tip": "发音一模一样！weight是重量/体重，wait是等待。不要把“等一等”写成“称体重”。"
+      },
+      {
+        "word": "white",
+        "tip": "字母完全不同但极易眼花，white是白色。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weight",
+        "scenario": "最通用的物理重量或体重。"
+      },
+      {
+        "word": "burden",
+        "scenario": "强调精神或生活上的重担、包袱，偏抽象。"
+      }
+    ],
+    "memory_hook": "与 wait 同音。为了测出准确的 weight（体重），你必须在秤上 wait（等待）指针停下来。",
+    "pos": "n."
+  },
+  {
+    "id": 2514,
+    "word": "weigh",
+    "phonetic": "/weɪ/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "用秤去量有多重，或者心里反复掂量、权衡利弊",
+      "imagery": "菜市场大妈把刚挑好的苹果放到电子秤上“滴”地一下看斤两，或者你面临跳槽时在心里盘算各种得失。"
+    },
+    "usages": [
+      {
+        "chunk": "weigh the pros and cons",
+        "sentence": "You should weigh the pros and cons before making a life-changing decision.",
+        "translation": "在做出改变人生的决定之前，你应该权衡一下利弊。",
+        "role": "高频成语搭配"
+      },
+      {
+        "chunk": "weigh 60 kilograms",
+        "sentence": "The newborn baby boy weighed 3.5 kilograms at birth.",
+        "translation": "这个新生男婴出生时体重3.5公斤。",
+        "role": "动宾说明"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "way",
+        "tip": "少了一个gh。way是道路或方法，weigh是称重。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weigh",
+        "scenario": "测重量，或者引申为权衡分析。"
+      },
+      {
+        "word": "ponder",
+        "scenario": "深思熟虑、琢磨一件事情，不涉及物理称重。"
+      }
+    ],
+    "memory_hook": "结尾的 -eigh 发 /eɪ/ 的音，跟 weight（重量）是亲兄弟，一个动词一个名词。",
+    "pos": "v."
+  },
+  {
+    "id": 2515,
+    "word": "overweight",
+    "phonetic": "/ˌəʊvəˈweɪt/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "超出正常体重的界限，变得沉重",
+      "imagery": "想象一个人站上体重秤，指针直接越过绿色安全区，重重地指向红色的超标数字，手里还拿着没吃完的汉堡。"
+    },
+    "usages": [
+      {
+        "chunk": "overweight baggage",
+        "sentence": "You have to pay an extra fee for overweight baggage.",
+        "translation": "你的超重行李需要支付额外费用。",
+        "role": "机场出行"
+      },
+      {
+        "chunk": "feel overweight",
+        "sentence": "She started running every morning because she felt overweight.",
+        "translation": "她开始每天早晨跑步，因为她觉得自己体重超标了。",
+        "role": "健康减肥"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "overwhelm",
+        "tip": "虽然前半部分一样，但 overweight 是超重，overwhelm 是被压力压垮，注意结尾的 lhm 和 wght。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overweight",
+        "scenario": "最日常、温和地指体重超出标准。"
+      },
+      {
+        "word": "obese",
+        "scenario": "医学上更严肃、程度更深的肥胖。"
+      },
+      {
+        "word": "heavy",
+        "scenario": "日常口语中描述人比较胖或物体很重。"
+      }
+    ],
+    "memory_hook": "over（超过）+ weight（重量）= 超重。就像行李超重或者体重超标一样好记。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2516,
+    "word": "volume",
+    "phonetic": "/ˈvɒljuːm/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "空间里装的东西的厚度、分量或声音的大小",
+      "imagery": "脑海中浮现一个复古收音机，你伸手转动旋钮把声音放大，或者看着一本厚厚的大部头百科全书，感受它的立体空间感。"
+    },
+    "usages": [
+      {
+        "chunk": "turn up the volume",
+        "sentence": "Can you turn up the volume? I love this song.",
+        "translation": "你能把音量调大点吗？我喜欢这首歌。",
+        "role": "日常影音"
+      },
+      {
+        "chunk": "high volume of traffic",
+        "sentence": "The city deals with a high volume of traffic every morning.",
+        "translation": "这座城市每天早晨都要应对巨大的交通流量。",
+        "role": "交通数据"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "column",
+        "tip": "column 结尾是 lumn（指柱子、专栏），volume 结尾是 ume（指音量、体积），不要混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "volume",
+        "scenario": "通用词，可指声音大小、立体体积或书籍册数。"
+      },
+      {
+        "word": "capacity",
+        "scenario": "强调容器最大能装多少的容量。"
+      },
+      {
+        "word": "amount",
+        "scenario": "纯粹指数量的多少。"
+      }
+    ],
+    "memory_hook": "音响的‘音量’和书本的‘体积、册数’都用它，记住转动旋钮放大声音的画面。",
+    "pos": "n."
+  },
+  {
+    "id": 2517,
+    "word": "vessel",
+    "phonetic": "/ˈvesl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "用来盛放液体或承载生命的容器、船只",
+      "imagery": "既可以是一艘航行在海上的巨大货轮，也可以是人体内奔流不息、细如发丝的血管，它们本质都是封闭的‘容器’。"
+    },
+    "usages": [
+      {
+        "chunk": "blood vessel",
+        "sentence": "Smoking can damage your blood vessels over time.",
+        "translation": "吸烟天长日久会损伤你的血管。",
+        "role": "医学健康"
+      },
+      {
+        "chunk": "fishing vessel",
+        "sentence": "A large fishing vessel was spotted off the coast.",
+        "translation": "人们在海岸附近发现了一艘大型渔船。",
+        "role": "航海出行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vest",
+        "tip": "vest 是背心，vessel 是船或血管，长得像但毫无关系，注意 vessel 的 sel 结尾。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vessel",
+        "scenario": "正式文体中指船只，或医学上指血管。"
+      },
+      {
+        "word": "ship",
+        "scenario": "最常用的海船大词。"
+      },
+      {
+        "word": "container",
+        "scenario": "日常生活中装东西的普通容器。"
+      }
+    ],
+    "memory_hook": "血管就像身体里的运货小船，所以 vessel 既能指船，也能指血管。",
+    "pos": "n."
+  },
+  {
+    "id": 2518,
+    "word": "liter",
+    "phonetic": "/ˈliːtə(r)/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "液体计量的标准基本单位，一升水的感觉",
+      "imagery": "超市货架上排得整整齐齐的一大瓶 1 升装可口可乐，或者做菜时量杯里的刻度，清清爽爽。"
+    },
+    "usages": [
+      {
+        "chunk": "one liter of water",
+        "sentence": "You should drink at least one liter of water during workouts.",
+        "translation": "你在健身期间应该喝至少一升水。",
+        "role": "健康补水"
+      },
+      {
+        "chunk": "fuel consumption per liter",
+        "sentence": "This car can travel twenty kilometers per liter of gas.",
+        "translation": "这辆车每升汽油可以跑二十公里。",
+        "role": "汽车出行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "letter",
+        "tip": "letter 是信件（双t），liter 是升（单t），拼写只差一个字母，千万别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "liter",
+        "scenario": "国际通用的公制液体容量单位。"
+      },
+      {
+        "word": "litre",
+        "scenario": "英式拼写（re 结尾），美式拼写为 liter。"
+      }
+    ],
+    "memory_hook": "买饮料时常说‘one-liter bottle’（一升装瓶子），和 letter（信）只差一个 t。",
+    "pos": "n."
+  },
+  {
+    "id": 2519,
+    "word": "little",
+    "phonetic": "/ˈlɪtl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "体积小、数量少，带着一点点娇小或微弱的感叹",
+      "imagery": "手心里捧着一只刚出生不久、毛茸茸的小奶猫，眼睛还没完全睁开，小小的让人忍不住心生怜爱。"
+    },
+    "usages": [
+      {
+        "chunk": "a little bit",
+        "sentence": "I am feeling a little bit tired today.",
+        "translation": "我今天觉得有点累。",
+        "role": "日常状态"
+      },
+      {
+        "chunk": "little time",
+        "sentence": "We have very little time left before the deadline.",
+        "translation": "在截止日期前我们剩下时间不多了。",
+        "role": "职场高效"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bottle",
+        "tip": "bottle 结尾也是 ttle，但前面是 bo（瓶子），little 前面是 li（小的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "little",
+        "scenario": "口语常用，带有一点主观情感的小。"
+      },
+      {
+        "word": "small",
+        "scenario": "客观尺寸的小。"
+      },
+      {
+        "word": "few",
+        "scenario": "修饰可数名词的少。"
+      }
+    ],
+    "memory_hook": "发音短短的，长相小小的，用来形容‘小巧、微不足道’最合适不过。",
+    "pos": "adj. / adv. / pron."
+  },
+  {
+    "id": 2520,
+    "word": "less",
+    "phonetic": "/les/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "肉眼可见地变少、减少，不够多的那个状态",
+      "imagery": "盘子里的蛋糕被切掉了一大半，剩下的只有孤零零的一小块，让人直观感受到‘变少’的失落感。"
+    },
+    "usages": [
+      {
+        "chunk": "less and less",
+        "sentence": "People are using cash less and less these days.",
+        "translation": "现在人们用现金越来越少了。",
+        "role": "日常生活"
+      },
+      {
+        "chunk": "less stress",
+        "sentence": "Moving closer to work gives me less stress.",
+        "translation": "搬到离公司更近的地方让我压力更小。",
+        "role": "生活状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "loss",
+        "tip": "less 是比较级‘更少’，loss 是名词‘损失、失败’，别把元音 e 写成 o。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "less",
+        "scenario": "用于不可数名词或程度上的‘更少’。"
+      },
+      {
+        "word": "fewer",
+        "scenario": "专门用于可数名词复数的‘更少’。"
+      },
+      {
+        "word": "lower",
+        "scenario": "指高度或数值上的更低。"
+      }
+    ],
+    "memory_hook": "它是 little 的比较级（虽然拼写大变），记住‘less is more’（少即是多）这句名言。",
+    "pos": "adv. / adj. / prep."
+  },
+  {
+    "id": 2521,
+    "word": "soul",
+    "phonetic": "/səʊl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "肉体里面那个真正有思想、有情感、会哭会笑的核心精神",
+      "imagery": "夜深人静时独自坐在窗前，听着伤感的爵士乐，内心深处最柔软、最真实、无法被触摸的那个自我。"
+    },
+    "usages": [
+      {
+        "chunk": "not a soul",
+        "sentence": "There was not a soul on the street at midnight.",
+        "translation": "半夜的街上一个人影（灵魂）也没有。",
+        "role": "荒凉场景"
+      },
+      {
+        "chunk": "put your soul into",
+        "sentence": "You need to put your soul into your music.",
+        "translation": "你得把灵魂（真情实感）注入到你的音乐里。",
+        "role": "艺术创作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "soup",
+        "tip": "soup 是汤（结尾是p），soul 是灵魂（结尾是l），差一点字母意思天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "soul",
+        "scenario": "指人的灵魂、精神或核心本质。"
+      },
+      {
+        "word": "spirit",
+        "scenario": "强调精神风貌、气魄或鬼神。"
+      },
+      {
+        "word": "mind",
+        "scenario": "侧重指大脑思维和理性。"
+      }
+    ],
+    "memory_hook": "老外常说‘not a single soul’来表示‘一个人也没有’，soul 就代表活生生的人和灵魂。",
+    "pos": "n."
+  },
+  {
+    "id": 2522,
+    "word": "mental",
+    "phonetic": "/ˈmentl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "发生在大脑思维和心理层面的活动",
+      "imagery": "考生在考场上面对最后一题抓耳挠腮，大脑飞速运转，脑细胞激烈碰撞的隐形心理战场。"
+    },
+    "usages": [
+      {
+        "chunk": "mental health",
+        "sentence": "Companies are paying more attention to employees' mental health.",
+        "translation": "公司现在越来越重视员工的心理健康。",
+        "role": "职场关怀"
+      },
+      {
+        "chunk": "mental math",
+        "sentence": "She is really good at doing mental math quickly.",
+        "translation": "她非常擅长快速心算。",
+        "role": "日常生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "metal",
+        "tip": "metal 是金属（t 在前，n 在后），mental 是精神（n 在前，t 在后），位置互换意思大变。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mental",
+        "scenario": "侧重心理、大脑思维活动。"
+      },
+      {
+        "word": "psychological",
+        "scenario": "偏学术、专业的心理学层面。"
+      },
+      {
+        "word": "brainy",
+        "scenario": "口语中形容人很聪明、用脑多。"
+      }
+    ],
+    "memory_hook": "men（男人）+ tal（后缀）？不对，记作 ment（思维，如 mind）+ al，和大脑、心理有关。",
+    "pos": "adj."
+  },
+  {
+    "id": 2523,
+    "word": "fundamental",
+    "phonetic": "/ˌfʌndəˈmentl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "作为地基的、不可动摇的最根本核心规律",
+      "imagery": "建造摩天大楼时，工人们在地下数米深处浇筑的厚重钢筋混凝土基座，是一切上层建筑能稳稳立住的根本。"
+    },
+    "usages": [
+      {
+        "chunk": "fundamental change",
+        "sentence": "The new technology brought a fundamental change to our lives.",
+        "translation": "新技术给我们的生活带来了根本性的改变。",
+        "role": "科技变革"
+      },
+      {
+        "chunk": "fundamental principles",
+        "sentence": "We must stick to the fundamental principles of the company.",
+        "translation": "我们必须坚持公司的根本原则。",
+        "role": "企业文化"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fundamentalism",
+        "tip": "这是它的名词衍生形式（原教旨主义），不要把长词尾当成拼写错误。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fundamental",
+        "scenario": "最底层、最根本、抽掉它整个体系就会崩塌的。"
+      },
+      {
+        "word": "basic",
+        "scenario": "基础的，入门级的，人人都要懂的。"
+      },
+      {
+        "word": "essential",
+        "scenario": "必不可少的、核心关键的。"
+      }
+    ],
+    "memory_hook": "由 fund（资金、根基）延伸而来，打好 fund 的底子，就是 fundamental（根本的）。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2524,
+    "word": "fund",
+    "phonetic": "/fʌnd/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "为了某个大计划聚集在一起的一大笔资金或资源库",
+      "imagery": "一个沉甸甸的聚宝盆或者银行金库里堆成山的现金，专门用来支持某个创业项目或公益事业。"
+    },
+    "usages": [
+      {
+        "chunk": "raise funds",
+        "sentence": "The charity organization is trying to raise funds for homeless children.",
+        "translation": "这家慈善机构正在努力为无家可归的儿童筹集资金。",
+        "role": "公益活动"
+      },
+      {
+        "chunk": "pension fund",
+        "sentence": "He invests a portion of his salary into a pension fund every month.",
+        "translation": "他每个月把一部分薪水投资到养老基金里。",
+        "role": "理财投资"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "found",
+        "tip": "found 是创立或 find 的过去式，fund 是资金（元音是 u），注意发音和拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fund",
+        "scenario": "作为名词指专项资金，作为动词指资助。"
+      },
+      {
+        "word": "money",
+        "scenario": "最泛指的钱。"
+      },
+      {
+        "word": "capital",
+        "scenario": "商业和投资语境中的资本、资金。"
+      }
+    ],
+    "memory_hook": "搞项目需要有 fund（资金支持），它是前面 fundamental 的词根老家。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2525,
+    "word": "total",
+    "phonetic": "/ˈtoʊ.təl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "把所有零碎零件凑齐后的最终整体总数",
+      "imagery": "就像你去超市结账，收银员把购物车里的零食一件件扫码，最后屏幕上跳出来的那个包含所有税费的最终总金额。"
+    },
+    "usages": [
+      {
+        "chunk": "a total of",
+        "sentence": "A total of fifty people attended the conference.",
+        "translation": "总共有五十人参加了会议。",
+        "role": "统计总数"
+      },
+      {
+        "chunk": "total chaos",
+        "sentence": "The sudden power outage caused total chaos in the office.",
+        "translation": "突然的停电导致办公室一片彻底的混乱。",
+        "role": "强调完全"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "topic",
+        "tip": "字母 p 开头，意思是话题，和 total 的计数完全无关。"
+      },
+      {
+        "word": "fatal",
+        "tip": "只差首字母 f 和 t 的区别，fatal 是致命的，total 是总计。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "complete",
+        "scenario": "强调完整无缺，没有遗漏。"
+      },
+      {
+        "word": "entire",
+        "scenario": "强调持续一整片或整个时间段的完整。"
+      }
+    ],
+    "memory_hook": "联想谐音“托特包”，你把所有买的东西都托特包（total）装起来，计算总数。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2526,
+    "word": "totally",
+    "phonetic": "/ˈtoʊ.təl.i/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "没有一丝保留的完全彻底状态",
+      "imagery": "就像你把手机调到百分之百满电，或者对朋友的观点疯狂点头说“完全赞同”，那种不掺任何水分的绝对。"
+    },
+    "usages": [
+      {
+        "chunk": "totally agree",
+        "sentence": "I totally agree with your innovative proposal.",
+        "translation": "我完全同意你那富有创新性的提议。",
+        "role": "强烈赞同"
+      },
+      {
+        "chunk": "totally different",
+        "sentence": "Their approach to solving the problem is totally different.",
+        "translation": "他们解决这个问题的方法完全不同。",
+        "role": "程度加深"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tomato",
+        "tip": "虽然前半部分读音有点像，但这是西红柿，别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "completely",
+        "scenario": "完全地，侧重动作或状态的彻底完成。"
+      },
+      {
+        "word": "absolutely",
+        "scenario": "绝对地，常用于口语中表达强烈的肯定。"
+      }
+    ],
+    "memory_hook": "由 total 加上副词后缀 -ly 变来，字面意思就是“总共地”，引申为“彻底地、完全地”。",
+    "pos": "adv."
+  },
+  {
+    "id": 2527,
+    "word": "whole",
+    "phonetic": "/hoʊl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "没被切开过、原汁原味的完整一个",
+      "imagery": "就像一个刚出炉、圆滚滚、表面金黄、连一刀都还没切的完整大披萨，完完整整摆在你面前。"
+    },
+    "usages": [
+      {
+        "chunk": "the whole day",
+        "sentence": "She spent the whole day cleaning her messy bedroom.",
+        "translation": "她花了一整天的时间打扫自己凌乱的卧室。",
+        "role": "时间完整"
+      },
+      {
+        "chunk": "a whole new world",
+        "sentence": "Learning to code opened up a whole new world for him.",
+        "translation": "学会编程为他打开了一个全新的世界。",
+        "role": "整体全新"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hole",
+        "tip": "少了首字母 w，hole 是洞，whole 是整个的（有w才稳妥完整）。"
+      },
+      {
+        "word": "heal",
+        "tip": "拼写相似但意思是治愈，发音也完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "entire",
+        "scenario": "常修饰单数名词，强调没有缺损的整个。"
+      },
+      {
+        "word": "all",
+        "scenario": "范围更广，通常放在冠词或代词前面。"
+      }
+    ],
+    "memory_hook": "前面藏着个 w（win），赢下整个（whole）蛋糕才有成就感，注意首字母 w 不发音。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2528,
+    "word": "sum",
+    "phonetic": "/sʌm/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "把数字加起来得到的最终和或一笔钱",
+      "imagery": "就像你在计算本月的花销，把房租、饭钱、网费各项加在一起，最后得出的那个总数金额。"
+    },
+    "usages": [
+      {
+        "chunk": "a large sum of money",
+        "sentence": "They donated a large sum of money to the local animal shelter.",
+        "translation": "他们向当地的动物收容所捐赠了一大笔钱。",
+        "role": "巨额资金"
+      },
+      {
+        "chunk": "sum up",
+        "sentence": "Let me sum up the main points of today's meeting.",
+        "translation": "让我来总结一下今天会议的要点。",
+        "role": "总结归纳"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "some",
+        "tip": "同音词陷阱！some 是一些，sum 是总数或金额，千万别写错。"
+      },
+      {
+        "word": "ham",
+        "tip": "只改动首字母，ham 是火腿，可别把火腿当成数学总和。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "total",
+        "scenario": "作为名词时可通用，sum 偏重数学加总和金额。"
+      },
+      {
+        "word": "amount",
+        "scenario": "指数量或金额，不强调数学加法过程。"
+      }
+    ],
+    "memory_hook": "数学考试里的 sum 就是求和，口诀：三（s-u-m）个数字加起来求和。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2529,
+    "word": "digital",
+    "phonetic": "/ˈdɪdʒ.ɪ.təl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "用 0 和 1 构成的电子高科技世界",
+      "imagery": "就像你滑动智能手机屏幕时，那些由无数微小发光像素点和底层二进制代码交织出的虚拟赛博空间。"
+    },
+    "usages": [
+      {
+        "chunk": "digital age",
+        "sentence": "We are living in a fast-paced digital age.",
+        "translation": "我们正生活在一个快节奏的数字时代。",
+        "role": "时代背景"
+      },
+      {
+        "chunk": "digital footprint",
+        "sentence": "Be careful about your digital footprint on social media.",
+        "translation": "注意你在社交媒体上留下的数字足迹。",
+        "role": "网络痕迹"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "digit",
+        "tip": "digit 是数字本身或手指，digital 是它的形容词形式。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "electronic",
+        "scenario": "电子的，侧重通电运作的硬件层面。"
+      },
+      {
+        "word": "computerized",
+        "scenario": "电脑化的，侧重由计算机自动控制。"
+      }
+    ],
+    "memory_hook": "词根来自 digit（手指），古代人用手指算数，现在演变成用电子数字（digital）计算。",
+    "pos": "adj."
+  },
+  {
+    "id": 2530,
+    "word": "fatal",
+    "phonetic": "/ˈfeɪ.təl/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "带来毁灭性打击、无可挽回的致命结果",
+      "imagery": "就像赛车手在高速过弯时突然遭遇严重车祸，那种直接宣判生命结束或导致项目彻底泡汤的灾难性瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "fatal mistake",
+        "sentence": "Ignoring market trends was a fatal mistake for the company.",
+        "translation": "忽视市场趋势对这家公司来说是个致命的错误。",
+        "role": "严重失误"
+      },
+      {
+        "chunk": "fatal accident",
+        "sentence": "A fatal accident occurred on the highway late last night.",
+        "translation": "昨晚深夜在高速公路上发生了一起致命事故。",
+        "role": "致死事故"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "total",
+        "tip": "字形极其相似，fatal 带 f（代表 finish/failure），total 带 t（代表 total）。"
+      },
+      {
+        "word": "fetal",
+        "tip": "只差一个字母 i 和 e，fetal 是胎儿的，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deadly",
+        "scenario": "致死的，既可指物理致命，也可指毒药或武器。"
+      },
+      {
+        "word": "lethal",
+        "scenario": "致命的，常用于科学、医学或军事武器语境。"
+      }
+    ],
+    "memory_hook": "联想英文单词 fate（命运），遭遇了 fatal 的打击，就是命运安排的致命大劫。",
+    "pos": "adj."
+  },
+  {
+    "id": 2531,
+    "word": "talent",
+    "phonetic": "/ˈtæl.ənt/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "老天爷赏饭吃的天生某项过人才华",
+      "imagery": "就像一个从未学过钢琴的小孩，坐在琴凳上随手一弹就能流淌出美妙交响乐，自带耀眼的天赋光芒。"
+    },
+    "usages": [
+      {
+        "chunk": "have a talent for",
+        "sentence": "She has a natural talent for learning foreign languages.",
+        "translation": "她在学习外语方面有着天生的天赋。",
+        "role": "天赋异禀"
+      },
+      {
+        "chunk": "hidden talent",
+        "sentence": "Cooking gourmet food is his hidden talent.",
+        "translation": "烹饪美食是他的隐藏才华。",
+        "role": "隐藏技能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "silent",
+        "tip": "虽然结尾都是 -lent，但 silent 是安静的，talent 是有声有色的才华。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gift",
+        "scenario": "天赋，强调像上天送的礼物一样不需要刻意求取。"
+      },
+      {
+        "word": "flair",
+        "scenario": "天分、鉴赏力，常指在艺术或风格上的敏锐度。"
+      }
+    ],
+    "memory_hook": "谐音“太蓝了” -> 这个天才（talent）把天空都画得太蓝了，惊艳全场。",
+    "pos": "n."
+  },
+  {
+    "id": 2532,
+    "word": "genius",
+    "phonetic": "/ˈdʒiː.ni.əs/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "智商超越常人几个维度的绝顶聪明大脑",
+      "imagery": "就像电影里爱因斯坦站在黑板前，随手写下改变人类物理学历史的公式，周围人眼里满是顶礼膜拜的崇敬。"
+    },
+    "usages": [
+      {
+        "chunk": "pure genius",
+        "sentence": "His design solution for the space station was pure genius.",
+        "translation": "他为空间站提出的设计方案简直是天才之作。",
+        "role": "极高赞誉"
+      },
+      {
+        "chunk": "evil genius",
+        "sentence": "The villain in the movie played the role of an evil genius.",
+        "translation": "电影里的反派扮演了一个邪恶天才的角色。",
+        "role": "高智商反派"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "genuine",
+        "tip": "拼写极其容易眼花，genuine 是真品、真诚的，genius 是天才。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mastermind",
+        "scenario": "幕后策划者，多指谋划复杂事件的高智商头脑。"
+      },
+      {
+        "word": "prodigy",
+        "scenario": "神童，特指在极小年纪就展现出非凡才能的人。"
+      }
+    ],
+    "memory_hook": "联想中文拼音首字母“ji”开头的“极”，genius 就是把聪明发挥到极致的天才。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 2533,
+    "word": "gift",
+    "phonetic": "/ɡɪft/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "意外收获的礼物或是老天给的天赋",
+      "imagery": "就像生日那天收到一个系着精美缎带的神秘大盒子，拆开瞬间那种满心欢喜的惊喜感。"
+    },
+    "usages": [
+      {
+        "chunk": "birthday gift",
+        "sentence": "I bought a wonderful birthday gift for my best friend.",
+        "translation": "我为我最好的朋友买了一份精美的生日礼物。",
+        "role": "节日礼品"
+      },
+      {
+        "chunk": "a gift from above",
+        "sentence": "Meeting you during my hardest time felt like a gift from above.",
+        "translation": "在我最艰难的时候遇见你，感觉就像是上天恩赐的礼物。",
+        "role": "上天恩赐"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "grief",
+        "tip": "字母顺序微调，grief 是悲伤，gift 是快乐的礼物，千万别送错情绪。"
+      },
+      {
+        "word": "gist",
+        "tip": "gist 是主旨、大意，别把核心大意当成实物礼物。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "present",
+        "scenario": "礼物，多指日常节日或生日时亲友互赠的实物。"
+      },
+      {
+        "word": "talent",
+        "scenario": "天赋，侧重指与生俱来的非凡能力。"
+      }
+    ],
+    "memory_hook": "买给“闺蜜”（谐音 gift）的生日礼物，包装得精美绝伦。",
+    "pos": "n."
+  },
+  {
+    "id": 2534,
+    "word": "present",
+    "phonetic": "/ˈprɛz.ənt/ (n./adj.) / /prɪˈzɛnt/ (v.)",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "当下此刻、出席在场或者郑重呈献",
+      "imagery": "就像主持人站在聚光灯下的舞台中央，当着所有观众的面，骄傲地向大家展示并交付最新的科技产品。"
+    },
+    "usages": [
+      {
+        "chunk": "at present",
+        "sentence": "At present, the project is progressing smoothly.",
+        "translation": "目前，该项目正在顺利推进中。",
+        "role": "当前阶段"
+      },
+      {
+        "chunk": "present evidence",
+        "sentence": "The lawyer will present new evidence in court tomorrow.",
+        "translation": "律师明天将在法庭上呈递新的证据。",
+        "role": "呈献证据"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "absent",
+        "tip": "反义词组，absent 是缺席的，present 是在场的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gift",
+        "scenario": "礼物，present 更具仪式感或正式感。"
+      },
+      {
+        "word": "current",
+        "scenario": "当下的，current 纯粹指时间上的目前，present 还有“在场”之意。"
+      }
+    ],
+    "memory_hook": "把 pre-（前）和 -sent（送）组合，提前送（present）到眼前的，就是现在的时光、在场的礼物。",
+    "pos": "n. / adj. / v."
+  },
+  {
+    "id": 2535,
+    "word": "presence",
+    "phonetic": "/ˈprezns/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "某人或某物就在现场的那种活生生的存在感。",
+      "imagery": "想象你走进一间安静的屋子，突然发现角落里站着一个人，虽然他没说话，但你能真切感受到他的呼吸和气场，这就是 presence。"
+    },
+    "usages": [
+      {
+        "chunk": "in the presence of",
+        "sentence": "She remained calm in the presence of danger.",
+        "translation": "她在危险面前依然保持镇定。",
+        "role": "介词短语"
+      },
+      {
+        "chunk": "a strong presence",
+        "sentence": "The brand has a strong presence in Asian markets.",
+        "translation": "这个品牌在亚洲市场有着强劲的存在感。",
+        "role": "形容词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "absence",
+        "tip": "ab- 是离开，pres- 是在场，两者是完全相反的反义词。"
+      },
+      {
+        "word": "presents",
+        "tip": "这是 present 的复数形式（礼物），不要把 presence 的 c 漏掉了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "appearance",
+        "scenario": "强调露面、出场这个动作或外表。"
+      },
+      {
+        "word": "attendance",
+        "scenario": "强调具体到场的人数或出席状态。"
+      }
+    ],
+    "memory_hook": "前缀 pre-（在前面）加上词根本质，就像人稳稳站在前面，让人无法忽视他的存在感。",
+    "pos": "n."
+  },
+  {
+    "id": 2536,
+    "word": "peasant",
+    "phonetic": "/ˈpeznt/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "日出而作、日落而息，靠土地谋生的辛苦农民。",
+      "imagery": "脑海中浮现出古代或偏远地区，一个戴着斗笠、皮肤晒得黝黑的农民，正弯腰在泥泞的水田里默默插秧的古朴画面。"
+    },
+    "usages": [
+      {
+        "chunk": "peasant revolt",
+        "sentence": "The peasant revolt shook the feudal dynasty.",
+        "translation": "农民起义震撼了封建王朝。",
+        "role": "名词复合"
+      },
+      {
+        "chunk": "peasant clothes",
+        "sentence": "He wore simple peasant clothes and worked all day.",
+        "translation": "他穿着朴素的农民衣服，干了一整天活。",
+        "role": "定语修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pleasant",
+        "tip": "pleasant 多了一个 l，意思是令人愉快的，跟种地的 peasant 差十万八千里。"
+      },
+      {
+        "word": "pheasant",
+        "tip": "首字母是 ph 而不是 p，意思是野鸡，别把农民看成鸟了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "farmer",
+        "scenario": "现代通用词，指现代农场主或农民，感情色彩更中性。"
+      },
+      {
+        "word": "countryman",
+        "scenario": "偏文学色彩，泛指乡下人或同胞。"
+      }
+    ],
+    "memory_hook": "pea（豌豆）联想种地，天天在土里种豌豆的人就是辛苦的 peasant。",
+    "pos": "n."
+  },
+  {
+    "id": 2537,
+    "word": "absent",
+    "phonetic": "/ˈæbsənt/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "人不在现场，或者心压根儿没在这儿。",
+      "imagery": "老师点名时全班齐声喊“到”，唯独那个座位空空如也，书包也没背来，这个人就是 absent（缺席的）。"
+    },
+    "usages": [
+      {
+        "chunk": "be absent from",
+        "sentence": "Why were you absent from the meeting yesterday?",
+        "translation": "你昨天开会为什么缺席？",
+        "role": "固定搭配"
+      },
+      {
+        "chunk": "absent without leave",
+        "sentence": "The soldier was punished for being absent without leave.",
+        "translation": "这名士兵因擅离职守而受到惩罚。",
+        "role": "军事短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "presence",
+        "tip": "absent 是不在场，presence 是在场，注意前缀 ab- 与 pre- 的对立。"
+      },
+      {
+        "word": "accent",
+        "tip": "形近但意思完全不同，accent 是口音，不要拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "missing",
+        "scenario": "强调不见了、找不到了。"
+      },
+      {
+        "word": "away",
+        "scenario": "日常口语，指不在本地或不在这里。"
+      }
+    ],
+    "memory_hook": "ab-（离开、跑掉）+ sent（送走），人被送走了、不在了，就是 absent。",
+    "pos": "adj."
+  },
+  {
+    "id": 2538,
+    "word": "absent-minded",
+    "phonetic": "/ˌæbsənt ˈmaɪndɪd/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "人虽然坐在这儿，但脑子早就神游天外了。",
+      "imagery": "一个教授出门时把钥匙揣在冰箱里，手里拿着袜子却准备往脚上套鞋子，典型的丢三落四、魂不守舍。"
+    },
+    "usages": [
+      {
+        "chunk": "an absent-minded professor",
+        "sentence": "He is such an absent-minded professor that he always loses his glasses.",
+        "translation": "他是个十足的心不在焉的教授，总是弄丢眼镜。",
+        "role": "人物画像"
+      },
+      {
+        "chunk": "absent-minded reply",
+        "sentence": "She gave an absent-minded nod and kept reading.",
+        "translation": "她心不在焉地应了一声，继续看书。",
+        "role": "状态描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "broad-minded",
+        "tip": "结构相似但意思是心胸开阔的，注意复合词前半部分的区别。"
+      },
+      {
+        "word": "narrow-minded",
+        "tip": "意思是心胸狭隘的，不要把 mind 拼成别的词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "forgetful",
+        "scenario": "专门指记性不好、容易忘事的人。"
+      },
+      {
+        "word": "distracted",
+        "scenario": "强调注意力被外界事物吸引走的不专注状态。"
+      }
+    ],
+    "memory_hook": "absent（不在）+ minded（心思），心思根本不在当下，就是心不在焉、丢三落四。",
+    "pos": "adj."
+  },
+  {
+    "id": 2539,
+    "word": "absence",
+    "phonetic": "/ˈæbsəns/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "本来应该在那儿的人或物却不在的空缺感。",
+      "imagery": "猫咪去世后，家里虽然家具依旧，但每到饭点那个空空的猫碗和少了一只猫的沙发，都在无声诉说着它的缺席。"
+    },
+    "usages": [
+      {
+        "chunk": "in the absence of",
+        "sentence": "In the absence of clear evidence, we cannot make a decision.",
+        "translation": "在缺乏明确证据的情况下，我们无法做决定。",
+        "role": "常用介词短语"
+      },
+      {
+        "chunk": "leave of absence",
+        "sentence": "He requested a two-week leave of absence.",
+        "translation": "他申请了两个星期的请假。",
+        "role": "职场搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "presence",
+        "tip": "把前缀换成 pres- 就是在场，注意 -ence 后缀的拼写。"
+      },
+      {
+        "word": "essence",
+        "tip": "字形很像，但 essence 是本质、精华，不要混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lack",
+        "scenario": "常用于指某种抽象事物的短缺或没有。"
+      },
+      {
+        "word": "nonattendance",
+        "scenario": "正式用语，指未出席、缺席的状态。"
+      }
+    ],
+    "memory_hook": "absent 的名词形式，去掉 t 改成 ce，把“缺席”这个动作变成了“缺席状态”这个名词。",
+    "pos": "n."
+  },
+  {
+    "id": 2540,
+    "word": "represent",
+    "phonetic": "/ˌreprɪˈzent/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "作为代表站出来，把背后的集体心声大声说出来。",
+      "imagery": "奥运赛场上，冠军身披国旗站在最高领奖台上，他不仅代表他自己，更代表着背后整整一个国家和千千万万的人民。"
+    },
+    "usages": [
+      {
+        "chunk": "represent a company",
+        "sentence": "I am here to represent my company in this negotiation.",
+        "translation": "我来这里代表我的公司参加这次谈判。",
+        "role": "商务动作"
+      },
+      {
+        "chunk": "represent a symbol",
+        "sentence": "The dove represents peace in many cultures.",
+        "translation": "在许多文化中，鸽子代表和平。",
+        "role": "抽象指代"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "resent",
+        "tip": "少了前缀 rep-，resent 是心怀怨恨，千万别弄混。"
+      },
+      {
+        "word": "present",
+        "tip": "虽然带 -sent 词根，但 represent 强调重新呈现、代言。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stand for",
+        "scenario": "口语常用，指代表、象征某个符号或立场。"
+      },
+      {
+        "word": "act on behalf of",
+        "scenario": "更正式的说法，指代某人行使权力。"
+      }
+    ],
+    "memory_hook": "re-（重新）+ present（呈现），把大家的意愿重新在大众面前呈现出来，就是代表。",
+    "pos": "v."
+  },
+  {
+    "id": 2541,
+    "word": "representation",
+    "phonetic": "/ˌriːprɪzenˈteɪʃn/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "把事物、观点或群体形象地呈现、代言出来的表现形式。",
+      "imagery": "美术馆里那幅抽象派油画，其实是艺术家对内心情感的一种独特艺术 representation（表现/具象化）。"
+    },
+    "usages": [
+      {
+        "chunk": "visual representation",
+        "sentence": "Maps are visual representations of geographical areas.",
+        "translation": "地图是地理区域的视觉化呈现。",
+        "role": "学术搭配"
+      },
+      {
+        "chunk": "political representation",
+        "sentence": "Every citizen has the right to political representation.",
+        "translation": "每个公民都有获得政治代表权的权利。",
+        "role": "民主社会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "presentation",
+        "tip": "少了 repr- 前缀，presentation 是做展示、做报告，注意区别。"
+      },
+      {
+        "word": "reputation",
+        "tip": "形近但意思是名誉、声望，别把长单词拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expression",
+        "scenario": "侧重通过语言或艺术把想法表达出来。"
+      },
+      {
+        "word": "portrayal",
+        "scenario": "侧重影视或文学作品中的刻画、描绘。"
+      }
+    ],
+    "memory_hook": "represent 的名词版，结尾加上 -ation，表示“代表、呈现”这一行为或结果。",
+    "pos": "n."
+  },
+  {
+    "id": 2542,
+    "word": "representative",
+    "phonetic": "/ˌreprɪˈzentətɪv/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "挑出来专门替大家跑腿说话的代言人，或者极具典型代表性的事物。",
+      "imagery": "销售部里那个西装革履、拿着平板到处跑的客户经理，就是公司派出去的销售 representative。"
+    },
+    "usages": [
+      {
+        "chunk": "sales representative",
+        "sentence": "She works as a sales representative for a tech firm.",
+        "translation": "她在一家科技公司担任销售代表。",
+        "role": "职业称谓"
+      },
+      {
+        "chunk": "be representative of",
+        "sentence": "This survey is representative of national opinion.",
+        "translation": "这项调查代表了全国的民意。",
+        "role": "形容词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "representation",
+        "tip": "一个是人或形容词（representative），一个是抽象名词（representation）。"
+      },
+      {
+        "word": "respective",
+        "tip": "各自的、分别的，拼写和意思都容易混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "delegate",
+        "scenario": "特指被派去开会或谈判的代表团成员。"
+      },
+      {
+        "word": "typical",
+        "scenario": "用作形容词时，指极具典型特征的。"
+      }
+    ],
+    "memory_hook": "represent + 动作后缀 -ative，既能当名词指“代表”，又能当形容词指“具有代表性的”。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 2543,
+    "word": "behalf",
+    "phonetic": "/bɪˈhæf/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "为了某人的利益，或者以某人名义出面办事。",
+      "imagery": "大律师在法庭上慷慨陈词，转头对法官说：“我今天是 on behalf of my client（代表我的当事人）来发声的。”"
+    },
+    "usages": [
+      {
+        "chunk": "on behalf of",
+        "sentence": "On behalf of the team, I would like to thank you.",
+        "translation": "我谨代表团队向您表示感谢。",
+        "role": "商务致辞高频"
+      },
+      {
+        "chunk": "on one's behalf",
+        "sentence": "My lawyer signed the contract on my behalf.",
+        "translation": "我的律师代我签署了这份合同。",
+        "role": "代办事务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "behave",
+        "tip": "behave 是动词“守规矩、表现”，behalf 是名词“代表”，不要看错。"
+      },
+      {
+        "word": "behind",
+        "tip": "在……后面，和 behalf 拼写无关，注意字母结构。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "in the name of",
+        "scenario": "以……的名义，语气更具权威性或官方色彩。"
+      },
+      {
+        "word": "for",
+        "scenario": "最简单的介词，为了……、替……。"
+      }
+    ],
+    "memory_hook": "固定搭配 on behalf of 必须死死记住，专门用来在发言或办事时表示“代表某人”。",
+    "pos": "n."
+  },
+  {
+    "id": 2544,
+    "word": "delegate",
+    "phonetic": "/ˈdelɪɡət/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "开会时被推选出来的代表，或是老板把权力下方给手下的动作。",
+      "imagery": "联合国大会上，各国桌前都插着国旗，那些西装革履、举着牌子投票的人就是 delegate；老板把琐碎工作分给员工也是 delegate。"
+    },
+    "usages": [
+      {
+        "chunk": "delegate tasks",
+        "sentence": "A good manager knows how to delegate tasks effectively.",
+        "translation": "一个优秀的经理懂得如何有效地委派任务。",
+        "role": "管理动词"
+      },
+      {
+        "chunk": "conference delegate",
+        "sentence": "Delegates from over fifty countries attended the summit.",
+        "translation": "来自五十多个国家的代表出席了峰会。",
+        "role": "参会代表"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "delicate",
+        "tip": "精致的、脆弱的，中间字母是 c 而不是 g，千万别拼错。"
+      },
+      {
+        "word": "degree",
+        "tip": "学位、程度，和 delegate 完全是两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "representative",
+        "scenario": "泛指各行各业的代表，通用性强。"
+      },
+      {
+        "word": "assign",
+        "scenario": "动词，侧重指派具体的工作任务。"
+      }
+    ],
+    "memory_hook": "de（向下）+ leg（送、传达）+ ate（动词后缀），把任务向下传达，或者把人选派下去开会。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2545,
+    "word": "important",
+    "phonetic": "/ɪmˈpɔːrtənt/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "分量很重、自带气场，让人无法忽视的存在。",
+      "imagery": "想象你在开一场百人大会，所有人昏昏欲睡，突然门被推开，走进来一个自带高光、手里握着决定全公司生死合同的大佬，全场瞬间安静——这就是 important 带来的沉甸甸的压迫感。"
+    },
+    "usages": [
+      {
+        "chunk": "an important decision",
+        "sentence": "Making such an important decision requires a lot of courage.",
+        "translation": "做出如此重要的决定需要很大的勇气。",
+        "role": "核心定语搭配"
+      },
+      {
+        "chunk": "feel important",
+        "sentence": "Small details can make customers feel truly important.",
+        "translation": "细小的细节能让客户觉得自己备受重视。",
+        "role": "系表结构搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "impertinent",
+        "tip": "多了 per（穿透），意思是无礼的、粗鲁的，和重要毫无关系。"
+      },
+      {
+        "word": "import",
+        "tip": "去掉了 ant，作动词或名词表示进口，注意读音重音会发生变化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "important",
+        "scenario": "最通用、最日常的“重要”，适用于人、事、物各种普适场景。"
+      },
+      {
+        "word": "significant",
+        "scenario": "偏向学术或正式场合，强调其背后的“深远影响”和“统计或现实意义”。"
+      },
+      {
+        "word": "crucial",
+        "scenario": "指到了生死关头、非它不可的“决定性”重要。"
+      }
+    ],
+    "memory_hook": "im（往里）+ port（拿、运）+ ant，把最值钱、有分量的东西往家里运，当然是很“重要的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2546,
+    "word": "importance",
+    "phonetic": "/ɪmˈpɔːrtəns/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "某件事稳稳占据的“江湖地位”和分量。",
+      "imagery": "想象天平的一端放着一吨铁块，另一端放着这件事情。它能让整个天平瞬间向一侧狠狠下沉，那种沉甸甸、无法被忽视的份量感就是 importance。"
+    },
+    "usages": [
+      {
+        "chunk": "attach importance to",
+        "sentence": "We should attach great importance to food safety.",
+        "translation": "我们应当高度重视食品安全。",
+        "role": "高频核心动宾结构"
+      },
+      {
+        "chunk": "of great importance",
+        "sentence": "This discovery is of great importance to science.",
+        "translation": "这一发现对科学具有重大意义。",
+        "role": "介词短语作表语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "impertinence",
+        "tip": "形近词，意思是无礼、粗鲁，由 impertinent 衍生而来，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "importance",
+        "scenario": "最基础的名词，泛指重要性。"
+      },
+      {
+        "word": "significance",
+        "scenario": "强调深远意义或象征性的重要性。"
+      },
+      {
+        "word": "weight",
+        "scenario": "用“分量”来比喻重要性，更加口语化且有画面感。"
+      }
+    ],
+    "memory_hook": "把 important 的词尾 -ant 改成 -nouns 的名词后缀 -ance，就变成了抽象名词“重要性”。",
+    "pos": "n."
+  },
+  {
+    "id": 2547,
+    "word": "necessary",
+    "phonetic": "/ˈnesəseri/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "缺了它就要出大事、绝对绕不开的刚需。",
+      "imagery": "想象你在沙漠里徒步，水袋里最后一滴水。它不是锦上添花的奢侈品，而是少一秒就会渴死的保命刚需，这就是 necessary 带来的一种‘没它不行’的紧迫感。"
+    },
+    "usages": [
+      {
+        "chunk": "if necessary",
+        "sentence": "You can call me anytime if necessary.",
+        "translation": "如有必要，你随时可以打电话给我。",
+        "role": "独立条件状语"
+      },
+      {
+        "chunk": "take necessary steps",
+        "sentence": "The government will take necessary steps to control inflation.",
+        "translation": "政府将采取必要措施来控制通货膨胀。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "necessarily",
+        "tip": "这是其副词形式，常用于否定句中表示“不一定”。"
+      },
+      {
+        "word": "accessory",
+        "tip": "指饰品、配件，拼写上只差一个首字母 n，但意思天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "necessary",
+        "scenario": "客观逻辑上“不可或缺、必须要做”的常规表达。"
+      },
+      {
+        "word": "essential",
+        "scenario": "强调本质属性上的“核心、根本”，少了这个整件事就坍塌了。"
+      },
+      {
+        "word": "required",
+        "scenario": "偏向外部规则或制度规定的“必须满足的条件”。"
+      }
+    ],
+    "memory_hook": "ne（不）+ cess（走）+ ary，一条死胡同里根本走不通，所以这是‘必经的、必要的’路线。",
+    "pos": "adj."
+  },
+  {
+    "id": 2548,
+    "word": "necessarily",
+    "phonetic": "/ˌnesəˈserəli/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "硬要划等号？没那么绝对的理性克制感。",
+      "imagery": "想象有人对你说“有钱就一定幸福”。你双手交叉，冷静地摇头说：“不一定哦。”这种打破绝对、留有余地的推导过程，就是 necessarily 的语气内核。"
+    },
+    "usages": [
+      {
+        "chunk": "not necessarily",
+        "sentence": "Expensive products are not necessarily of better quality.",
+        "translation": "贵的产品不一定质量就更好。",
+        "role": "经典部分否定搭配"
+      },
+      {
+        "chunk": "necessarily lead to",
+        "sentence": "Hard work does not necessarily lead to success.",
+        "translation": "努力工作未必一定会带来成功。",
+        "role": "逻辑因果搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "naturally",
+        "tip": "意思是自然而然地，虽然都有 -ly 结尾，但逻辑完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "necessarily",
+        "scenario": "用于逻辑推导中，特指“必然地、不可避免地”（多用于否定）。"
+      },
+      {
+        "word": "inevitably",
+        "scenario": "强调铁定会发生、逃也逃不掉的宿命感。"
+      }
+    ],
+    "memory_hook": "necessary 变副词加上 -ly，常常和 not 连用（not necessarily），专治各种“绝对化”的盲目自信。",
+    "pos": "adv."
+  },
+  {
+    "id": 2549,
+    "word": "necessity",
+    "phonetic": "/nəˈsesəti/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "生活或生存中绝对少不了的那件“救命稻草”。",
+      "imagery": "想象疫情封控期间，家里的米面粮油和口罩。它们不是为了好看，而是让你能活下去的物理保底物质。这种生活中的“生存刚需”就是 necessity。"
+    },
+    "usages": [
+      {
+        "chunk": "a absolute necessity",
+        "sentence": "A good internet connection is an absolute necessity for remote work.",
+        "translation": "良好的网络连接对于远程办公来说是绝对刚需。",
+        "role": "形容词修饰主语"
+      },
+      {
+        "chunk": "out of necessity",
+        "sentence": "She learned to cook out of necessity when she moved alone.",
+        "translation": "她独自搬家后出于生计（不得不）学会了做饭。",
+        "role": "介词短语表原因"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "accessory",
+        "tip": "不要把 necessity 记成“饰品”哦，accessory 是附属品，而 necessity 是生存必需品。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "necessity",
+        "scenario": "既指抽象的“必要性”，也指具象的“生活必需品”。"
+      },
+      {
+        "word": "essential",
+        "scenario": "常用作复数 (essentials)，指必不可少的基本物资。"
+      },
+      {
+        "word": "requirement",
+        "scenario": "强调满足某种标准或规定的“要求、必备条件”。"
+      }
+    ],
+    "memory_hook": "把 necessary 的 y 改成 i 加上 ty，变成名词，专门指“必需品或迫切性”。",
+    "pos": "n."
+  },
+  {
+    "id": 2550,
+    "word": "unnecessary",
+    "phonetic": "/ʌnˈnesəseri/",
+    "unit": 51,
+    "core_vibe": {
+      "summary": "吃饱了撑的、纯属多此一举的浪费行为。",
+      "imagery": "想象你在夏天出门，不仅穿了羽绒服，还背了两个氧气瓶、手里拿一把冰球棍。旁人看了直摇头：“你这完全是 un-necessary（没必要）的折腾嘛！”"
+    },
+    "usages": [
+      {
+        "chunk": "unnecessary trouble",
+        "sentence": "Let's check the contract twice to avoid unnecessary trouble.",
+        "translation": "我们把合同核对两遍，避免惹上不必要的麻烦。",
+        "role": "动宾短语"
+      },
+      {
+        "chunk": "unnecessary expense",
+        "sentence": "We need to cut down on unnecessary expenses this month.",
+        "translation": "我们这个月得削减不必要的开支。",
+        "role": "定语修饰名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unnecessarily",
+        "tip": "注意结尾是 -ly（副词），意为“不必要地、无缘无故地”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unnecessary",
+        "scenario": "泛指任何“多余的、本可以省去的”人和事。"
+      },
+      {
+        "word": "needless",
+        "scenario": "语气更强一点，通常指“完全没必要的（废话/担心等）”。"
+      },
+      {
+        "word": "redundant",
+        "scenario": "偏向功能重叠导致的“冗余、多余”。"
+      }
+    ],
+    "memory_hook": "un（否定前缀）+ necessary（必要的），合起来就是“没必要的、多余的”。",
+    "pos": "adj."
+  }
+]

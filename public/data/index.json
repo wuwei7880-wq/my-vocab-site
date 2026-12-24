@@ -17178,6 +17178,706 @@
     "unit": 50
   },
   {
+    "id": 2455,
+    "word": "vehicle",
+    "phonetic": "/ˈviːhɪkl/",
+    "summary": "运送人和东西的任何代步工具，也能比喻成传播某种东西的载体。",
+    "unit": 50
+  },
+  {
+    "id": 2456,
+    "word": "automatic",
+    "phonetic": "/ˌɔːtəˈmætɪk/",
+    "summary": "完全不用人操心、自己就能照常运转的自动化状态。",
+    "unit": 50
+  },
+  {
+    "id": 2457,
+    "word": "autonomy",
+    "phonetic": "/ɔːˈtɒnəmi/",
+    "summary": "自己说了算、不受别人管束的独立自主权。",
+    "unit": 50
+  },
+  {
+    "id": 2458,
+    "word": "engine",
+    "phonetic": "/ˈendʒɪn/",
+    "summary": "给整个系统提供源源不断动力的核心发动机。",
+    "unit": 50
+  },
+  {
+    "id": 2459,
+    "word": "engineer",
+    "phonetic": "/ˌendʒɪˈnɪə(r)/",
+    "summary": "搞定技术难题、设计建造大楼或系统的专业技术人员。",
+    "unit": 50
+  },
+  {
+    "id": 2460,
+    "word": "engineering",
+    "phonetic": "/ˌendʒɪˈnɪərɪŋ/",
+    "summary": "把科学理论变成现实大桥、芯片或系统的工程学科与技术。",
+    "unit": 50
+  },
+  {
+    "id": 2461,
+    "word": "garage",
+    "phonetic": "/ˈɡærɑːʒ/",
+    "summary": "专门用来停放汽车或堆放杂物的车库。",
+    "unit": 50
+  },
+  {
+    "id": 2462,
+    "word": "shelf",
+    "phonetic": "/ʃelf/",
+    "summary": "钉在墙上或嵌在柜子里用来横着摆东西的隔板。",
+    "unit": 50
+  },
+  {
+    "id": 2463,
+    "word": "oven",
+    "phonetic": "/ˈʌvn/",
+    "summary": "用来烘烤面包、披萨或烤鸡的密闭烤箱。",
+    "unit": 50
+  },
+  {
+    "id": 2464,
+    "word": "character",
+    "phonetic": "/ˈkærəktə(r)/",
+    "summary": "一个人骨子里的品格脾气，也可以指小说里的虚拟人物或文字符号。",
+    "unit": 50
+  },
+  {
+    "id": 2465,
+    "word": "characteristic",
+    "phonetic": "/ˌkærəktəˈrɪstɪk/",
+    "summary": "某个东西自带的、甩不掉的独特标签和基因。",
+    "unit": 50
+  },
+  {
+    "id": 2466,
+    "word": "characterize",
+    "phonetic": "/ˈkærəktəraɪz/",
+    "summary": "给事物贴上定性标签，一句话总结它的本质调性。",
+    "unit": 50
+  },
+  {
+    "id": 2467,
+    "word": "trait",
+    "phonetic": "/treɪt/",
+    "summary": "刻在骨子里的性格小脾气或遗传基因片段。",
+    "unit": 50
+  },
+  {
+    "id": 2468,
+    "word": "feature",
+    "phonetic": "/ˈfiːtʃə(r)/",
+    "summary": "脸上最显眼的五官，或产品/文章最吸睛的卖点。",
+    "unit": 50
+  },
+  {
+    "id": 2469,
+    "word": "feather",
+    "phonetic": "/ˈfeðə(r)/",
+    "summary": "轻飘飘、软绵绵的小鸟羽毛。",
+    "unit": 50
+  },
+  {
+    "id": 2470,
+    "word": "identity",
+    "phonetic": "/aɪˈdentəti/",
+    "summary": "我是谁、我的身份证和灵魂所属的身份标签。",
+    "unit": 50
+  },
+  {
+    "id": 2471,
+    "word": "identify",
+    "phonetic": "/aɪˈdentɪfaɪ/",
+    "summary": "火眼金睛认出他是谁，或者精准指出问题在哪。",
+    "unit": 50
+  },
+  {
+    "id": 2472,
+    "word": "identification",
+    "phonetic": "/aɪˌdentɪfɪˈkeɪʃn/",
+    "summary": "证明你是你的证件，或者侦破认出时的那一声“对，就是他”。",
+    "unit": 50
+  },
+  {
+    "id": 2473,
+    "word": "doubt",
+    "phonetic": "/daʊt/",
+    "summary": "心里直打鼓，满脸写着“真的假的？我不信”。",
+    "unit": 50
+  },
+  {
+    "id": 2474,
+    "word": "undoubtedly",
+    "phonetic": "/ʌnˈdaʊtɪdli/",
+    "summary": "拍着胸脯打包票，铁证如山，绝对错不了。",
+    "unit": 50
+  },
+  {
+    "id": 2475,
+    "word": "doubtful",
+    "phonetic": "/ˈdaʊtfʊl/",
+    "summary": "心里直打鼓，觉得这事儿悬得很，没啥把握。",
+    "unit": 50
+  },
+  {
+    "id": 2476,
+    "word": "sceptical",
+    "phonetic": "/ˈskeptɪkl/",
+    "summary": "斜眼冷笑不轻信，非得拿证据拍我脸才行。",
+    "unit": 50
+  },
+  {
+    "id": 2477,
+    "word": "scepticism",
+    "phonetic": "/ˈskeptɪsɪzəm/",
+    "summary": "一种普遍不信邪、爱挑刺的社会大气候或心理状态。",
+    "unit": 50
+  },
+  {
+    "id": 2478,
+    "word": "certain",
+    "phonetic": "/ˈsɜːtn/",
+    "summary": "板上钉钉没跑了，稳得一批，妥妥的。",
+    "unit": 50
+  },
+  {
+    "id": 2479,
+    "word": "certainly",
+    "phonetic": "/ˈsɜːtnli/",
+    "summary": "没问题、妥妥的，答应得那叫一个干脆利落。",
+    "unit": 50
+  },
+  {
+    "id": 2480,
+    "word": "uncertain",
+    "phonetic": "/ʌnˈsɜːtn/",
+    "summary": "雾里看花看不清，前途未卜心里虚。",
+    "unit": 50
+  },
+  {
+    "id": 2481,
+    "word": "certificate",
+    "phonetic": "/səˈtɪfɪkət/",
+    "summary": "盖了大印的纸凭证，证明你解锁了某种成就。",
+    "unit": 50
+  },
+  {
+    "id": 2482,
+    "word": "license",
+    "phonetic": "/ˈlaɪsns/",
+    "summary": "官方盖戳放行的“尚方宝剑”，准许你合法干某事。",
+    "unit": 50
+  },
+  {
+    "id": 2483,
+    "word": "sure",
+    "phonetic": "/ʃɔː(r)/",
+    "summary": "心里跟明镜儿似的，妥妥的没毛病、没悬念。",
+    "unit": 50
+  },
+  {
+    "id": 2484,
+    "word": "insure",
+    "phonetic": "/ɪnˈʃʊə(r)/",
+    "summary": "花钱买个心理安慰，出事了有保险公司兜底。",
+    "unit": 50
+  },
+  {
+    "id": 2485,
+    "word": "insurance",
+    "phonetic": "/ɪnˈʃʊrəns/",
+    "summary": "花钱买个心理踏实，防患于未然的保护伞。",
+    "unit": 50
+  },
+  {
+    "id": 2486,
+    "word": "assure",
+    "phonetic": "/əˈʃʊr/",
+    "summary": "拍着胸脯向对方打包票，把悬着的心定下来。",
+    "unit": 50
+  },
+  {
+    "id": 2487,
+    "word": "ensure",
+    "phonetic": "/ɪnˈʃʊr/",
+    "summary": "把事情安排得妥妥当当，确保万无一失。",
+    "unit": 50
+  },
+  {
+    "id": 2488,
+    "word": "crazy",
+    "phonetic": "/ˈkreɪzi/",
+    "summary": "脑回路清奇、行为疯狂，或者对某事狂热着迷。",
+    "unit": 50
+  },
+  {
+    "id": 2489,
+    "word": "fan",
+    "phonetic": "/fæn/",
+    "summary": "要么是吹风的扇子，要么是疯狂打CALL的狂热粉丝。",
+    "unit": 50
+  },
+  {
+    "id": 2490,
+    "word": "fancy",
+    "phonetic": "/ˈfænsi/",
+    "summary": "华丽高档到让人眼前一亮，或者心里突然冒出个小念头。",
+    "unit": 50
+  },
+  {
+    "id": 2491,
+    "word": "fantasy",
+    "phonetic": "/ˈfæntəsi/",
+    "summary": "白日梦、魔法世界，完全脱离现实的脑洞大开。",
+    "unit": 50
+  },
+  {
+    "id": 2492,
+    "word": "fantastic",
+    "phonetic": "/fænˈtæstɪk/",
+    "summary": "好得突破天际，简直像做梦一样棒！",
+    "unit": 50
+  },
+  {
+    "id": 2493,
+    "word": "coast",
+    "phonetic": "/koʊst/",
+    "summary": "陆地与大海交融的黄金海岸线。",
+    "unit": 50
+  },
+  {
+    "id": 2494,
+    "word": "coastal",
+    "phonetic": "/ˈkoʊstəl/",
+    "summary": "长在海边、吹着海风的沿海范儿。",
+    "unit": 50
+  },
+  {
+    "id": 2495,
+    "word": "sail",
+    "phonetic": "/seɪl/",
+    "summary": "迎风起航，让船在水面上优雅地滑行。",
+    "unit": 50
+  },
+  {
+    "id": 2496,
+    "word": "sailor",
+    "phonetic": "/ˈseɪlər/",
+    "summary": "在大海风浪里讨生活的船员或水手。",
+    "unit": 50
+  },
+  {
+    "id": 2497,
+    "word": "voyage",
+    "phonetic": "/ˈvɔɪɪdʒ/",
+    "summary": "横跨大海或太空的漫长史诗级远航。",
+    "unit": 50
+  },
+  {
+    "id": 2498,
+    "word": "marine",
+    "phonetic": "/məˈriːn/",
+    "summary": "咸咸的海水里，一切与海洋生物和军事相关的气息。",
+    "unit": 50
+  },
+  {
+    "id": 2499,
+    "word": "seal",
+    "phonetic": "/siːl/",
+    "summary": "啪嗒一下盖上印章，或者圆滚滚的海豹在冰上拍手。",
+    "unit": 50
+  },
+  {
+    "id": 2500,
+    "word": "conceal",
+    "phonetic": "/kənˈsiːl/",
+    "summary": "把见不得光的东西藏在阴影里，死死捂住不让人看。",
+    "unit": 50
+  },
+  {
+    "id": 2501,
+    "word": "wreck",
+    "phonetic": "/rek/",
+    "summary": "撞得稀巴烂的废墟，或者被彻底毁掉的人生。",
+    "unit": 51
+  },
+  {
+    "id": 2502,
+    "word": "beach",
+    "phonetic": "/biːtʃ/",
+    "summary": "软绵绵的金色沙滩，海浪一下一下拍打着脚丫。",
+    "unit": 51
+  },
+  {
+    "id": 2503,
+    "word": "physical",
+    "phonetic": "/ˈfɪzɪkl/",
+    "summary": "摸得着、看得见的现实世界，或者肉体本身的感受。",
+    "unit": 51
+  },
+  {
+    "id": 2504,
+    "word": "physics",
+    "phonetic": "/ˈfɪzɪks/",
+    "summary": "解释万物为什么会掉落、苹果为什么砸到头上的硬核学科。",
+    "unit": 51
+  },
+  {
+    "id": 2505,
+    "word": "physicist",
+    "phonetic": "/ˈfɪzɪsɪst/",
+    "summary": "专门研究宇宙底层运行规律和物质本质的科学大佬",
+    "unit": 51
+  },
+  {
+    "id": 2506,
+    "word": "fat",
+    "phonetic": "/fæt/",
+    "summary": "指肉乎乎、圆滚滚的胖，或者指油腻的脂肪",
+    "unit": 51
+  },
+  {
+    "id": 2507,
+    "word": "obesity",
+    "phonetic": "/əʊˈbiːsəti/",
+    "summary": "一种已经达到医学警告标准的严重肥胖状态",
+    "unit": 51
+  },
+  {
+    "id": 2508,
+    "word": "obese",
+    "phonetic": "/əʊˈbiːs/",
+    "summary": "体重严重超标、胖得有些夸张的医学状态",
+    "unit": 51
+  },
+  {
+    "id": 2509,
+    "word": "slim",
+    "phonetic": "/slɪm/",
+    "summary": "匀称、苗条且带有一种健康轻盈感的瘦",
+    "unit": 51
+  },
+  {
+    "id": 2510,
+    "word": "slice",
+    "phonetic": "/slaɪs/",
+    "summary": "把一个整体横着切下来、薄薄的一片",
+    "unit": 51
+  },
+  {
+    "id": 2511,
+    "word": "lean",
+    "phonetic": "/liːn/",
+    "summary": "精瘦、没有肥肉的肌肉感，或者身体斜靠着某处",
+    "unit": 51
+  },
+  {
+    "id": 2512,
+    "word": "thin",
+    "phonetic": "/θɪn/",
+    "summary": "横向距离很窄、单薄、缺乏厚度的状态",
+    "unit": 51
+  },
+  {
+    "id": 2513,
+    "word": "weight",
+    "phonetic": "/weɪt/",
+    "summary": "物体有多重，或者肩膀上扛着的无形负担",
+    "unit": 51
+  },
+  {
+    "id": 2514,
+    "word": "weigh",
+    "phonetic": "/weɪ/",
+    "summary": "用秤去量有多重，或者心里反复掂量、权衡利弊",
+    "unit": 51
+  },
+  {
+    "id": 2515,
+    "word": "overweight",
+    "phonetic": "/ˌəʊvəˈweɪt/",
+    "summary": "超出正常体重的界限，变得沉重",
+    "unit": 51
+  },
+  {
+    "id": 2516,
+    "word": "volume",
+    "phonetic": "/ˈvɒljuːm/",
+    "summary": "空间里装的东西的厚度、分量或声音的大小",
+    "unit": 51
+  },
+  {
+    "id": 2517,
+    "word": "vessel",
+    "phonetic": "/ˈvesl/",
+    "summary": "用来盛放液体或承载生命的容器、船只",
+    "unit": 51
+  },
+  {
+    "id": 2518,
+    "word": "liter",
+    "phonetic": "/ˈliːtə(r)/",
+    "summary": "液体计量的标准基本单位，一升水的感觉",
+    "unit": 51
+  },
+  {
+    "id": 2519,
+    "word": "little",
+    "phonetic": "/ˈlɪtl/",
+    "summary": "体积小、数量少，带着一点点娇小或微弱的感叹",
+    "unit": 51
+  },
+  {
+    "id": 2520,
+    "word": "less",
+    "phonetic": "/les/",
+    "summary": "肉眼可见地变少、减少，不够多的那个状态",
+    "unit": 51
+  },
+  {
+    "id": 2521,
+    "word": "soul",
+    "phonetic": "/səʊl/",
+    "summary": "肉体里面那个真正有思想、有情感、会哭会笑的核心精神",
+    "unit": 51
+  },
+  {
+    "id": 2522,
+    "word": "mental",
+    "phonetic": "/ˈmentl/",
+    "summary": "发生在大脑思维和心理层面的活动",
+    "unit": 51
+  },
+  {
+    "id": 2523,
+    "word": "fundamental",
+    "phonetic": "/ˌfʌndəˈmentl/",
+    "summary": "作为地基的、不可动摇的最根本核心规律",
+    "unit": 51
+  },
+  {
+    "id": 2524,
+    "word": "fund",
+    "phonetic": "/fʌnd/",
+    "summary": "为了某个大计划聚集在一起的一大笔资金或资源库",
+    "unit": 51
+  },
+  {
+    "id": 2525,
+    "word": "total",
+    "phonetic": "/ˈtoʊ.təl/",
+    "summary": "把所有零碎零件凑齐后的最终整体总数",
+    "unit": 51
+  },
+  {
+    "id": 2526,
+    "word": "totally",
+    "phonetic": "/ˈtoʊ.təl.i/",
+    "summary": "没有一丝保留的完全彻底状态",
+    "unit": 51
+  },
+  {
+    "id": 2527,
+    "word": "whole",
+    "phonetic": "/hoʊl/",
+    "summary": "没被切开过、原汁原味的完整一个",
+    "unit": 51
+  },
+  {
+    "id": 2528,
+    "word": "sum",
+    "phonetic": "/sʌm/",
+    "summary": "把数字加起来得到的最终和或一笔钱",
+    "unit": 51
+  },
+  {
+    "id": 2529,
+    "word": "digital",
+    "phonetic": "/ˈdɪdʒ.ɪ.təl/",
+    "summary": "用 0 和 1 构成的电子高科技世界",
+    "unit": 51
+  },
+  {
+    "id": 2530,
+    "word": "fatal",
+    "phonetic": "/ˈfeɪ.təl/",
+    "summary": "带来毁灭性打击、无可挽回的致命结果",
+    "unit": 51
+  },
+  {
+    "id": 2531,
+    "word": "talent",
+    "phonetic": "/ˈtæl.ənt/",
+    "summary": "老天爷赏饭吃的天生某项过人才华",
+    "unit": 51
+  },
+  {
+    "id": 2532,
+    "word": "genius",
+    "phonetic": "/ˈdʒiː.ni.əs/",
+    "summary": "智商超越常人几个维度的绝顶聪明大脑",
+    "unit": 51
+  },
+  {
+    "id": 2533,
+    "word": "gift",
+    "phonetic": "/ɡɪft/",
+    "summary": "意外收获的礼物或是老天给的天赋",
+    "unit": 51
+  },
+  {
+    "id": 2534,
+    "word": "present",
+    "phonetic": "/ˈprɛz.ənt/ (n./adj.) / /prɪˈzɛnt/ (v.)",
+    "summary": "当下此刻、出席在场或者郑重呈献",
+    "unit": 51
+  },
+  {
+    "id": 2535,
+    "word": "presence",
+    "phonetic": "/ˈprezns/",
+    "summary": "某人或某物就在现场的那种活生生的存在感。",
+    "unit": 51
+  },
+  {
+    "id": 2536,
+    "word": "peasant",
+    "phonetic": "/ˈpeznt/",
+    "summary": "日出而作、日落而息，靠土地谋生的辛苦农民。",
+    "unit": 51
+  },
+  {
+    "id": 2537,
+    "word": "absent",
+    "phonetic": "/ˈæbsənt/",
+    "summary": "人不在现场，或者心压根儿没在这儿。",
+    "unit": 51
+  },
+  {
+    "id": 2538,
+    "word": "absent-minded",
+    "phonetic": "/ˌæbsənt ˈmaɪndɪd/",
+    "summary": "人虽然坐在这儿，但脑子早就神游天外了。",
+    "unit": 51
+  },
+  {
+    "id": 2539,
+    "word": "absence",
+    "phonetic": "/ˈæbsəns/",
+    "summary": "本来应该在那儿的人或物却不在的空缺感。",
+    "unit": 51
+  },
+  {
+    "id": 2540,
+    "word": "represent",
+    "phonetic": "/ˌreprɪˈzent/",
+    "summary": "作为代表站出来，把背后的集体心声大声说出来。",
+    "unit": 51
+  },
+  {
+    "id": 2541,
+    "word": "representation",
+    "phonetic": "/ˌriːprɪzenˈteɪʃn/",
+    "summary": "把事物、观点或群体形象地呈现、代言出来的表现形式。",
+    "unit": 51
+  },
+  {
+    "id": 2542,
+    "word": "representative",
+    "phonetic": "/ˌreprɪˈzentətɪv/",
+    "summary": "挑出来专门替大家跑腿说话的代言人，或者极具典型代表性的事物。",
+    "unit": 51
+  },
+  {
+    "id": 2543,
+    "word": "behalf",
+    "phonetic": "/bɪˈhæf/",
+    "summary": "为了某人的利益，或者以某人名义出面办事。",
+    "unit": 51
+  },
+  {
+    "id": 2544,
+    "word": "delegate",
+    "phonetic": "/ˈdelɪɡət/",
+    "summary": "开会时被推选出来的代表，或是老板把权力下方给手下的动作。",
+    "unit": 51
+  },
+  {
+    "id": 2545,
+    "word": "important",
+    "phonetic": "/ɪmˈpɔːrtənt/",
+    "summary": "分量很重、自带气场，让人无法忽视的存在。",
+    "unit": 51
+  },
+  {
+    "id": 2546,
+    "word": "importance",
+    "phonetic": "/ɪmˈpɔːrtəns/",
+    "summary": "某件事稳稳占据的“江湖地位”和分量。",
+    "unit": 51
+  },
+  {
+    "id": 2547,
+    "word": "necessary",
+    "phonetic": "/ˈnesəseri/",
+    "summary": "缺了它就要出大事、绝对绕不开的刚需。",
+    "unit": 51
+  },
+  {
+    "id": 2548,
+    "word": "necessarily",
+    "phonetic": "/ˌnesəˈserəli/",
+    "summary": "硬要划等号？没那么绝对的理性克制感。",
+    "unit": 51
+  },
+  {
+    "id": 2549,
+    "word": "necessity",
+    "phonetic": "/nəˈsesəti/",
+    "summary": "生活或生存中绝对少不了的那件“救命稻草”。",
+    "unit": 51
+  },
+  {
+    "id": 2550,
+    "word": "unnecessary",
+    "phonetic": "/ʌnˈnesəseri/",
+    "summary": "吃饱了撑的、纯属多此一举的浪费行为。",
+    "unit": 51
+  },
+  {
+    "id": 2551,
+    "word": "vital",
+    "phonetic": "/ˈvaɪtl/",
+    "summary": "连着命呢！断了这根弦人就要凉的绝对核心。",
+    "unit": 52
+  },
+  {
+    "id": 2552,
+    "word": "indispensable",
+    "phonetic": "/ˌɪndɪˈspensəbl/",
+    "summary": "团队里的灵魂大腿，踢了他全队直接瘫痪。",
+    "unit": 52
+  },
+  {
+    "id": 2553,
+    "word": "inevitable",
+    "phonetic": "/ɪnˈevɪtəbl/",
+    "summary": "墨菲定律附体，躲都躲不掉的宿命安排。",
+    "unit": 52
+  },
+  {
+    "id": 2554,
+    "word": "essential",
+    "phonetic": "/ɪˈsenʃl/",
+    "summary": "剥掉所有花哨外壳后，露出的那一根硬核顶梁柱。",
+    "unit": 52
+  },
+  {
     "id": 3669,
     "word": "panel",
     "phonetic": "/ˈpænl/",
