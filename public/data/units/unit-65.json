@@ -1914,5 +1914,281 @@
     ],
     "memory_hook": "联想‘俺破了（emperor）’，古代暴君打仗把国库花光了，最后自嘲‘俺破了’。",
     "pos": "n."
+  },
+  {
+    "id": 3245,
+    "word": "furnish",
+    "phonetic": "/ˈfɜːrnɪʃ/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "给毛坯房添置家具和必需品，让屋子能住人",
+      "imagery": "想象你刚拿到新房钥匙，里面空空如也。你一件件搬进沙发、床和餐桌，这个把空空间填满、布置齐全的动作就是 furnish。"
+    },
+    "usages": [
+      {
+        "chunk": "furnish a room",
+        "sentence": "It took us weeks to furnish our new apartment.",
+        "translation": "我们花了好几个星期才把新公寓的家具置办齐全。",
+        "role": "布置房间"
+      },
+      {
+        "chunk": "furnish information",
+        "sentence": "The company failed to furnish the required documents.",
+        "translation": "该公司未能提供所需的文件。",
+        "role": "提供资料"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flourish",
+        "tip": "多了一个l，意思是繁荣兴旺，别把布置家具和生意兴隆搞混了"
+      },
+      {
+        "word": "punish",
+        "tip": "首字母不同，punish是惩罚，furnish是布置"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "equip",
+        "scenario": "强调为特定功能配备设备或装备，偏向实用性"
+      },
+      {
+        "word": "decorate",
+        "scenario": "侧重美化和装饰，而furnish更强调基本生活设施的配备"
+      }
+    ],
+    "memory_hook": "联想记忆：fur（毛皮）+ nish（呢事），家里铺上毛皮地毯，这事就把房间给 furnish（布置）好了。",
+    "pos": "v."
+  },
+  {
+    "id": 3246,
+    "word": "haste",
+    "phonetic": "/heɪst/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "慌里慌张、急急忙忙的赶时间状态",
+      "imagery": "早上睡过头，一边系鞋带一边叼着面包往地铁站冲，那种慌乱、脚步踉跄、脑子发热的赶时间状态就是 haste。"
+    },
+    "usages": [
+      {
+        "chunk": "in haste",
+        "sentence": "He wrote the letter in haste before leaving.",
+        "translation": "他在离开前匆匆忙忙地写了这封信。",
+        "role": "匆忙地"
+      },
+      {
+        "chunk": "make haste",
+        "sentence": "We must make haste if we want to catch the train.",
+        "translation": "如果我们想赶上火车，就必须快点。",
+        "role": "赶快"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "taste",
+        "tip": "只差首字母h和t，taste是品尝，haste是匆忙"
+      },
+      {
+        "word": "waste",
+        "tip": "首字母不同，waste是浪费，haste是急迫"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hurry",
+        "scenario": "最常用的匆忙，口语和书面都很高频"
+      },
+      {
+        "word": "speed",
+        "scenario": "强调速度快，而haste往往带有一点慌乱、考虑不周的意味"
+      }
+    ],
+    "memory_hook": "联想：太饿（haste）了，所以吃饭才那么慌慌张张、急急忙忙。",
+    "pos": "n."
+  },
+  {
+    "id": 3247,
+    "word": "flower",
+    "phonetic": "/ˈflaʊər/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "植物开出的色彩鲜艳、香气扑鼻的花朵",
+      "imagery": "春天路过公园的花坛，五颜六色的郁金香和玫瑰迎风绽放，空气里都是甜甜的香味，这就是 flower。"
+    },
+    "usages": [
+      {
+        "chunk": "a bunch of flowers",
+        "sentence": "He bought a bunch of flowers for his mother.",
+        "translation": "他给他妈妈买了一束花。",
+        "role": "一束花"
+      },
+      {
+        "chunk": "come into flower",
+        "sentence": "The cherry trees are coming into flower.",
+        "translation": "樱桃树正在开花。",
+        "role": "开花"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flour",
+        "tip": "读音完全一样但少了个w，flour是做面包的面粉，flower是花"
+      },
+      {
+        "word": "power",
+        "tip": "形近字，power是力量，flower是花"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "blossom",
+        "scenario": "指树木开出的花，或者大片盛开的花朵"
+      },
+      {
+        "word": "bloom",
+        "scenario": "侧重花朵盛开的过程和状态"
+      }
+    ],
+    "memory_hook": "谐音“扶老二”：扶着老二去花园里看花（flower）。",
+    "pos": "n."
+  },
+  {
+    "id": 3248,
+    "word": "finish",
+    "phonetic": "/ˈfɪnɪʃ/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "把手头的事彻底做完、搞定收工",
+      "imagery": "写完最后一行代码，或者吃完盘子里的最后一口饭，把笔一扔长舒一口气，这种“大功告成”的瞬间就是 finish。"
+    },
+    "usages": [
+      {
+        "chunk": "finish work",
+        "sentence": "What time do you usually finish work?",
+        "translation": "你通常几点下班？",
+        "role": "下班/结束工作"
+      },
+      {
+        "chunk": "finish up",
+        "sentence": "Let's finish up this project before lunch.",
+        "translation": "我们在午饭前把这个项目收尾吧。",
+        "role": "彻底完成"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "furnish",
+        "tip": "容易和前面学的furnish（布置）混淆，字母顺序不同，注意拼写"
+      },
+      {
+        "word": "vanish",
+        "tip": "vanish是消失，finish是完成"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "complete",
+        "scenario": "更正式，强调圆满完成一个任务或项目"
+      },
+      {
+        "word": "end",
+        "scenario": "指自然结束，不一定有人为完成的动作"
+      }
+    ],
+    "memory_hook": "发音谐音“飞去妳死”：快点把作业 finish（完成），不然飞去找妳算账。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3249,
+    "word": "gum",
+    "phonetic": "/ɡʌm/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "黏糊糊的口香糖，或者包裹牙齿的牙龈",
+      "imagery": "嘴里嚼着甜甜的泡泡糖（chewing gum），吹出一个大泡泡‘啪’地破在脸上；或者照镜子时看到红润的牙龈（gums），这两个日常概念都用 gum。"
+    },
+    "usages": [
+      {
+        "chunk": "chewing gum",
+        "sentence": "Do you want a piece of chewing gum?",
+        "translation": "你想来块口香糖吗？",
+        "role": "口香糖"
+      },
+      {
+        "chunk": "bubble gum",
+        "sentence": "The child blew a giant pink bubble gum bubble.",
+        "translation": "小孩吹了一个巨大的粉色泡泡糖泡泡。",
+        "role": "泡泡糖"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gun",
+        "tip": "m和n的区别，gun是枪，gum是口香糖或牙龈"
+      },
+      {
+        "word": "gam",
+        "tip": "形近词，但gam较少单独作为常用生活词汇"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chewing gum",
+        "scenario": "专门指嚼的口香糖"
+      },
+      {
+        "word": "gingiva",
+        "scenario": "医学专业术语的牙龈，平时说话直接用gums"
+      }
+    ],
+    "memory_hook": "联想：干（g）乌（um）买了一块口香糖，结果粘在牙龈（gum）上嚼不开。",
+    "pos": "n."
+  },
+  {
+    "id": 3250,
+    "word": "exert",
+    "phonetic": "/ɪɡˈzɜːrt/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "使劲儿、发力，或者施加影响力",
+      "imagery": "推一辆抛锚的汽车时，你咬紧牙关、浑身肌肉紧绷，把吃奶的劲都使出来；或者老板在开会时极力推行自己的权威，这都是 exert。"
+    },
+    "usages": [
+      {
+        "chunk": "exert influence",
+        "sentence": "Parents exert a strong influence on their children.",
+        "translation": "父母对孩子有很大的影响力。",
+        "role": "施加影响"
+      },
+      {
+        "chunk": "exert oneself",
+        "sentence": "You need to exert yourself more if you want to pass.",
+        "translation": "如果你想及格，就得再加把劲。",
+        "role": "尽力/努力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expert",
+        "tip": "多了一个p，expert是专家，exert是发力施压"
+      },
+      {
+        "word": "desert",
+        "tip": "字形有一点像，desert是沙漠或抛弃，exert是发力"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "apply",
+        "scenario": "常用于应用压力、武力或技巧"
+      },
+      {
+        "word": "exercise",
+        "scenario": "也可以表示发挥权力或影响，比exert更书面"
+      }
+    ],
+    "memory_hook": "拆解：ex（出）+ ert（额头），使劲儿（exert）到满头大汗，额头直冒汗。",
+    "pos": "v."
   }
 ]

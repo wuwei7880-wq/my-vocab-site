@@ -1,0 +1,2034 @@
+[
+  {
+    "id": 3301,
+    "word": "hair",
+    "phonetic": "/heə(r)/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "头上那根根分明、能随风飘动的发丝。",
+      "imagery": "清晨洗完头后，用毛巾一擦，几缕湿漉漉的发丝贴在额头前，对着镜子随手一抓就能凹出自己喜欢的造型。"
+    },
+    "usages": [
+      {
+        "chunk": "wash one's hair",
+        "sentence": "I need to wash my hair before going out.",
+        "translation": "我出门前得洗个头。",
+        "role": "日常护理"
+      },
+      {
+        "chunk": "a hair's breadth",
+        "sentence": "We missed the accident by a hair's breadth.",
+        "translation": "我们千钧一发地躲过了那场事故。",
+        "role": "极其微小的距离"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chair",
+        "tip": "前面加个 c 就成了 chair（椅子），注意别把椅子和头发弄混了。"
+      },
+      {
+        "word": "air",
+        "tip": "去掉 h 就是 air（空气），头发在空气中随风飘扬。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hair",
+        "scenario": "总称头发，既可以指一根，也可以指一头秀发。"
+      },
+      {
+        "word": "lock",
+        "scenario": "文学色彩的‘一缕头发’。"
+      }
+    ],
+    "memory_hook": "空气（air）吹动了头顶上的头发（hair），首字母 h 代表 head（头部）。",
+    "pos": "n."
+  },
+  {
+    "id": 3302,
+    "word": "flag",
+    "phonetic": "/flæɡ/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "高高飘扬、代表某种身份或立场的旗帜。",
+      "imagery": "微风中，操场旗杆上一面红色的旗帜迎风哗哗作响，所有人一眼就能认出那是属于哪个团队的标志。"
+    },
+    "usages": [
+      {
+        "chunk": "raise a flag",
+        "sentence": "They gathered to raise the national flag.",
+        "translation": "他们聚集在一起升国旗。",
+        "role": "仪式动作"
+      },
+      {
+        "chunk": "red flag",
+        "sentence": "Ignoring his lies was the first big red flag.",
+        "translation": "忽视他的谎言是最初最大的危险信号。",
+        "role": "警示标志"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flap",
+        "tip": "尾巴字母 g 变成了 p。flap 是拍打，flag 是旗帜。"
+      },
+      {
+        "word": "flat",
+        "tip": "扁平的 flat 和旗帜 flag 长得很像，注意别看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "banner",
+        "scenario": "通常指拉横幅或游行时举的大布标。"
+      },
+      {
+        "word": "standard",
+        "scenario": "古代军队打的军旗、战旗。"
+      }
+    ],
+    "memory_hook": "f 代表 fly（飞扬），lag 像腿脚拖沓，但旗子在风中可是一点都不拖沓，高高飞扬。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3303,
+    "word": "friendship",
+    "phonetic": "/ˈfrendʃɪp/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "两个人之间那种无话不谈、风雨同舟的铁磁关系。",
+      "imagery": "深夜两点，你心情不好给朋友发微信，对方二话不说穿上衣服带上夜宵来到你楼下，默默陪你压马路，这就是友谊的重量。"
+    },
+    "usages": [
+      {
+        "chunk": "value friendship",
+        "sentence": "He values friendship more than money.",
+        "translation": "他把友谊看得比金钱更重。",
+        "role": "核心价值观"
+      },
+      {
+        "chunk": "build friendship",
+        "sentence": "Sports are a great way to build friendship.",
+        "translation": "体育运动是建立友谊的好方法。",
+        "role": "社交互动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "relationship",
+        "tip": "虽然都有后缀 ship，但 friendship 专指朋友间的友谊，relationship 范围更广，指各种关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "friendship",
+        "scenario": "最标准的‘友谊、朋友关系’。"
+      },
+      {
+        "word": "camaraderie",
+        "scenario": "战友、同事之间那种同甘共苦的深厚情谊。"
+      }
+    ],
+    "memory_hook": "friend（朋友）加上后缀 ship（船、状态），朋友们同乘一条友谊之船。",
+    "pos": "n."
+  },
+  {
+    "id": 3304,
+    "word": "fork",
+    "phonetic": "/fɔːk/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "前面分叉成好几根尖齿的工具，或者道路分叉口。",
+      "imagery": "吃西餐时用来叉意面的四齿小铁叉，或者开车开到前面，大路突然分成左右两条，像叉子一样岔开。"
+    },
+    "usages": [
+      {
+        "chunk": "knife and fork",
+        "sentence": "Hold the knife and fork correctly while eating.",
+        "translation": "吃饭时要正确地拿刀叉。",
+        "role": "餐具使用"
+      },
+      {
+        "chunk": "take the fork",
+        "sentence": "Take the left fork in the road to reach the village.",
+        "translation": "在路的分叉口走左边那条路就能到村子。",
+        "role": "道路分叉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pork",
+        "tip": "首字母 p 和 f 的区别。pork 是猪肉，fork 是叉子，用叉子吃猪肉。"
+      },
+      {
+        "word": "work",
+        "tip": "首字母 w 和 f。work 是工作，fork 是叉子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "branch",
+        "scenario": "指道路或河流的‘分支、岔开’。"
+      },
+      {
+        "word": "division",
+        "scenario": "抽象的分裂、分歧点。"
+      }
+    ],
+    "memory_hook": "f（饭）or（哦）k（快）——吃饭时哦要快，赶紧拿起手边的叉子。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3305,
+    "word": "eight",
+    "phonetic": "/eɪt/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "数字八，发音极短，像一个瞬间封口的干脆数字。",
+      "imagery": "想象你在跑步比赛中数到第八个跨栏，双脚腾空落地时干净利落地吐出这个短促的音节。"
+    },
+    "usages": [
+      {
+        "chunk": "at eight o'clock",
+        "sentence": "We need to meet at eight o'clock sharp.",
+        "translation": "我们必须在八点整准时见面。",
+        "role": "具体时间"
+      },
+      {
+        "chunk": "eight hours of sleep",
+        "sentence": "He gets about eight hours of sleep every night.",
+        "translation": "他每天晚上大约睡八个小时。",
+        "role": "数量修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "height",
+        "tip": "多了一个 h 在中间，是高度的意思，别把数字和高度搞混。"
+      },
+      {
+        "word": "eighth",
+        "tip": "后面加了 th 表示第八，舌头要轻轻咬住发齿擦音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "eight",
+        "scenario": "单纯表示具体数量 8。"
+      },
+      {
+        "word": "octagon",
+        "scenario": "指带有八个边的多边形。"
+      }
+    ],
+    "memory_hook": "发音就是“诶特”，联想“饿得”快晕倒了，吃了八碗饭才饱。",
+    "pos": "num."
+  },
+  {
+    "id": 3306,
+    "word": "forehead",
+    "phonetic": "/ˈfɔːrhed/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "长在脸最前方的额头，承载着思考与烦恼的重地。",
+      "imagery": "你站在镜子前，双手扶着自己的额头，感受刘海下方那块平坦皮肤上因为熬夜挤出的抬头纹。"
+    },
+    "usages": [
+      {
+        "chunk": "wipe sweat from one's forehead",
+        "sentence": "She wiped sweat from her forehead after the workout.",
+        "translation": "锻炼后，她擦去了额头上的汗水。",
+        "role": "物理动作"
+      },
+      {
+        "chunk": "kiss on the forehead",
+        "sentence": "He gave his sleeping daughter a gentle kiss on the forehead.",
+        "translation": "他在熟睡的女儿额头上轻轻亲了一下。",
+        "role": "情感动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "forward",
+        "tip": "结尾是 ward 而不是 head，千万别把身体部位和向前方向拼错。"
+      },
+      {
+        "word": "foreign",
+        "tip": "虽然都有 for 开头，但 foreign 是外国的意思，跟额头八竿子打不着。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "brow",
+        "scenario": "文学色彩更浓，常指眉骨或额头区域。"
+      },
+      {
+        "word": "forehead",
+        "scenario": "日常生活中最口语、最标准的额头称呼。"
+      }
+    ],
+    "memory_hook": "fore（前面）+ head（头），组合起来就是长在脑袋最前面的额头。",
+    "pos": "n."
+  },
+  {
+    "id": 3307,
+    "word": "friendly",
+    "phonetic": "/ˈfrendli/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "带着微笑释放善意，让人如沐春风的友好感觉。",
+      "imagery": "刚搬进新小区，隔壁邻居端着刚烤好的曲奇饼干敲门，满脸堆笑地跟你打招呼，这就是最友好的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "friendly to everyone",
+        "sentence": "The new manager is very friendly to everyone in the office.",
+        "translation": "新经理对办公室里的每个人都非常友好。",
+        "role": "性格描述"
+      },
+      {
+        "chunk": "eco-friendly",
+        "sentence": "We should use more eco-friendly products to save the planet.",
+        "translation": "我们应该使用更多环保产品来拯救地球。",
+        "role": "合成形容词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "friend",
+        "tip": "名词是 friend，变成形容词直接加 ly，注意结尾没有 e。"
+      },
+      {
+        "word": "frenemy",
+        "tip": "表面是朋友但暗地里是敌人的塑料友情，别和 friendly 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kind",
+        "scenario": "侧重内心善良、乐于助人的品质。"
+      },
+      {
+        "word": "amiable",
+        "scenario": "书面或正式用语，指温和可亲、好相处。"
+      }
+    ],
+    "memory_hook": "friend（朋友）加上后缀 ly，变成了形容词“友好的”，对朋友当然要友好。",
+    "pos": "adj."
+  },
+  {
+    "id": 3308,
+    "word": "far",
+    "phonetic": "/fɑːr/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "距离超级遥远，一眼望不到头的疏离感。",
+      "imagery": "你站在荒凉的高速公路尽头，看着地平线那端隐约的小黑点，感叹目的地还有十万八千里远。"
+    },
+    "usages": [
+      {
+        "chunk": "far away from",
+        "sentence": "He wants to live far away from the noisy city.",
+        "translation": "他想住在远离喧嚣城市的地方。",
+        "role": "空间距离"
+      },
+      {
+        "chunk": "so far",
+        "sentence": "Everything is going smoothly so far.",
+        "translation": "到目前为止，一切都很顺利。",
+        "role": "时间跨度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fur",
+        "tip": "元音字母不同，fur 是动物毛皮，far 是远的。"
+      },
+      {
+        "word": "fear",
+        "tip": "多了一个 e 和字母组合，意思是害怕，切勿眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "distant",
+        "scenario": "更正式，常指时空上隔得很远。"
+      },
+      {
+        "word": "remote",
+        "scenario": "偏远、人迹罕至的，比如偏远山区。"
+      }
+    ],
+    "memory_hook": "发音像“伐”，为了砍伐远处的树木，你不得不走很远很远的路。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 3309,
+    "word": "finding",
+    "phonetic": "/ˈfaɪndɪŋ/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "历经千辛万苦后，终于揭晓的调查结果或发现。",
+      "imagery": "侦探拿着放大镜在案发现场仔细搜查，突然大喊一声“我找到了”，手里捏着的那张关键证据就是最终的发现。"
+    },
+    "usages": [
+      {
+        "chunk": "key finding",
+        "sentence": "The key finding of the research surprised all the scientists.",
+        "translation": "这项研究的关键发现让所有科学家都感到震惊。",
+        "role": "研究结论"
+      },
+      {
+        "chunk": "report findings",
+        "sentence": "The committee will report its findings tomorrow morning.",
+        "translation": "委员会将于明天上午汇报调查结果。",
+        "role": "官方通报"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "funding",
+        "tip": "把 i 换成 u 就成了资金赞助，做科研既要有 finding 也要有 funding。"
+      },
+      {
+        "word": "pending",
+        "tip": "韵脚相似但意思是待决定的，不要搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "discovery",
+        "scenario": "指全新事物的被发现，如科学突破。"
+      },
+      {
+        "word": "result",
+        "scenario": "泛指实验或测试得出的最终结果。"
+      }
+    ],
+    "memory_hook": "find（找到）的动名词形式，找出来的东西不就是“调查结果、发现”吗？",
+    "pos": "n."
+  },
+  {
+    "id": 3310,
+    "word": "front",
+    "phonetic": "/frʌnt/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "迎面冲向最前方的正门或门面担当。",
+      "imagery": "排队买网红奶茶时，你死死盯着队伍的最前头，心想前面那个人怎么点单这么慢。"
+    },
+    "usages": [
+      {
+        "chunk": "in front of",
+        "sentence": "There is a big oak tree in front of my house.",
+        "translation": "我家门前有一棵巨大的橡树。",
+        "role": "方位介词"
+      },
+      {
+        "chunk": "front desk",
+        "sentence": "Please leave your room key at the front desk.",
+        "translation": "请把您的房钥匙放在前台。",
+        "role": "场所搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "font",
+        "tip": "少了一个 r，意思是电脑上的字体，千万别把字体打成前面。"
+      },
+      {
+        "word": "faint",
+        "tip": "拼写很像但意思是昏厥，注意字母顺序。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fore",
+        "scenario": "多用于复合词或高尔夫球场喊话（前方注意）。"
+      },
+      {
+        "word": "head",
+        "scenario": "隐喻排在最前面、带头的位置。"
+      }
+    ],
+    "memory_hook": "谐音“夫人的特权”，永远站在人群的最前面接受瞩目。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 3311,
+    "word": "half",
+    "phonetic": "/hæf/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "咔嚓切成两半，各占一半的对半分状态。",
+      "imagery": "你拿起一把水果刀，把一个大苹果从中间正正经经切成两半，分给身边的朋友各一块。"
+    },
+    "usages": [
+      {
+        "chunk": "half an hour",
+        "sentence": "I will be back in half an hour.",
+        "translation": "我半小时后回来。",
+        "role": "时间单位"
+      },
+      {
+        "chunk": "half price",
+        "sentence": "All winter clothes are on sale at half price today.",
+        "translation": "今天所有冬装都半价促销。",
+        "role": "价格折扣"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "have",
+        "tip": "把 l 换成 v 就成了有，半个苹果和拥有完全是两码事。"
+      },
+      {
+        "word": "calf",
+        "tip": "押韵词，小牛犊或者小腿肚，注意词首字母是 c。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "moiety",
+        "scenario": "法律或学术用语中的“一半、均分的一半”。"
+      },
+      {
+        "word": "halver",
+        "scenario": "指把某物均分成两半的人或工具。"
+      }
+    ],
+    "memory_hook": "联想中文“哈”笑声，切成两半后两个人各分一半，乐哈哈。",
+    "pos": "n. / adj. / adv."
+  },
+  {
+    "id": 3312,
+    "word": "fox",
+    "phonetic": "/fɑːks/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "拖着大尾巴、满肚子精明狡猾的小动物形象。",
+      "imagery": "深秋的树林里，一只红毛狐狸鬼鬼祟祟地从灌木丛探出头，滴溜溜转着眼珠子打量四周。"
+    },
+    "usages": [
+      {
+        "chunk": "sunning a fox",
+        "sentence": "The crafty man is as cunning as a fox.",
+        "translation": "这个狡猾的家伙跟狐狸一样狡猾。",
+        "role": "比喻修辞"
+      },
+      {
+        "chunk": "arctic fox",
+        "sentence": "The arctic fox has thick white fur to survive in the snow.",
+        "translation": "北极狐拥有厚厚的白毛以便在雪地里生存。",
+        "role": "动物种类"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "box",
+        "tip": "首字母换成 b 就变成了箱子，千万别把箱子和狐狸混淆。"
+      },
+      {
+        "word": "fax",
+        "tip": "发传真的 fax，中间元音不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vixen",
+        "scenario": "特指雌性狐狸，有时也用来形容泼辣的女人。"
+      },
+      {
+        "word": "trickster",
+        "scenario": "指像狐狸一样喜欢搞恶作剧、耍心眼的人。"
+      }
+    ],
+    "memory_hook": "音似“福克斯”，像汽车品牌一样灵动迅猛，就像一只敏捷的狐狸。",
+    "pos": "n."
+  },
+  {
+    "id": 3313,
+    "word": "enlightened",
+    "phonetic": "/ɪnˈlaɪtnd/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "脑子里突然开窍、茅塞顿开的觉悟状态。",
+      "imagery": "你冥思苦想一道物理题数小时无果，闭眼打坐时突然一道金光闪过，脑海里瞬间门儿清，所有的迷雾都消散了。"
+    },
+    "usages": [
+      {
+        "chunk": "feel enlightened",
+        "sentence": "After talking to the wise monk, I felt totally enlightened.",
+        "translation": "和智慧的老僧聊过后，我感觉彻底开悟了。",
+        "role": "心理感受"
+      },
+      {
+        "chunk": "enlightened view",
+        "sentence": "Modern society requires a more enlightened view on education.",
+        "translation": "现代社会需要对教育有更开明开通的看法。",
+        "role": "观念态度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "enliven",
+        "tip": "结尾是 ven 而不是 ted，enliven 是让某事变得有生气、热闹。"
+      },
+      {
+        "word": "frightened",
+        "tip": "长相极像，但 frightened 是吓坏了，enlightened 是开悟了，天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "aware",
+        "scenario": "单纯指对某事有意识、有感知。"
+      },
+      {
+        "word": "wise",
+        "scenario": "指本身很有智慧、见识高明。"
+      }
+    ],
+    "memory_hook": "en（使）+ light（光芒）+ ned，让内心充满光芒，自然就是“开明的、受到启迪的”！",
+    "pos": "adj."
+  },
+  {
+    "id": 3314,
+    "word": "estate",
+    "phonetic": "/ɪˈsteɪt/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "占地极广的私家庄园或庞大的个人财产堆积。",
+      "imagery": "英剧里那种带有巨大草坪、古老城堡和成群马匹的贵族庄园，管家站在门口迎风而立。"
+    },
+    "usages": [
+      {
+        "chunk": "real estate",
+        "sentence": "He made a fortune by investing in commercial real estate.",
+        "translation": "他通过投资商业房地产发了财。",
+        "role": "行业领域"
+      },
+      {
+        "chunk": "country estate",
+        "sentence": "They spent their weekends relaxing at their country estate.",
+        "translation": "他们周末在乡村庄园里度假放松。",
+        "role": "地产类型"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "state",
+        "tip": "少了前面的 e，state 是状态或州，estate 是庄园资产。"
+      },
+      {
+        "word": "estimate",
+        "tip": "长得很像但意思是估计，注意尾缀的拼写差异。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "property",
+        "scenario": "泛指各种动产、不动产或私有财产。"
+      },
+      {
+        "word": "manor",
+        "scenario": "侧重指欧洲中世纪那种气派的封建领主庄园。"
+      }
+    ],
+    "memory_hook": "e + state（国家、状态），能在国家里占有一片巨大领地的不就是“庄园、地产”吗？",
+    "pos": "n."
+  },
+  {
+    "id": 3315,
+    "word": "fast",
+    "phonetic": "/fɑːst/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "快得像一阵风，稳得像扎了根。",
+      "imagery": "想象一辆跑车在赛道上飙得飞快（快），同时它死死咬住地面、刹车踩死绝不打滑（稳）。这就是 fast 的双面性格：既能指速度飞快，也能指牢牢固定。"
+    },
+    "usages": [
+      {
+        "chunk": "run fast",
+        "sentence": "He can run fast enough to win the school race.",
+        "translation": "他跑得够快，能赢得学校的赛跑比赛。",
+        "role": "描述动作速度"
+      },
+      {
+        "chunk": "fast asleep",
+        "sentence": "The baby is fast asleep in her crib.",
+        "translation": "宝宝在婴儿床里睡得正香。",
+        "role": "描述熟睡状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "first",
+        "tip": "比 fast 多了 ir，意思是第一、首先，别和速度混了。"
+      },
+      {
+        "word": "face",
+        "tip": "结尾是 ce 而不是 st，意思是脸或面对。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fast",
+        "scenario": "最口语、最万能的快，日常生活中到处都能用。"
+      },
+      {
+        "word": "quick",
+        "scenario": "强调反应敏捷、动作持续时间短，比如 quick question（快速问个问题）。"
+      },
+      {
+        "word": "rapid",
+        "scenario": "偏书面和宏观，指变化或发展速度极快，如 rapid growth（迅速增长）。"
+      }
+    ],
+    "memory_hook": "联想跑车既跑得『fast』（快），又停得『fast』（牢固），一秒记住双重含义。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 3316,
+    "word": "god",
+    "phonetic": "/ɡɒd/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "掌握全场、自带主角光环的最高存在。",
+      "imagery": "脑海中浮现西方神话里坐在云端俯瞰众生的宙斯，或者游戏里那个一人单挑全场的无敌大神（大神 player）。这就是 god 的威严与终极力量感。"
+    },
+    "usages": [
+      {
+        "chunk": "Oh my god",
+        "sentence": "Oh my god, I cannot believe you passed the test!",
+        "translation": "天哪，我简直不敢相信你通过了考试！",
+        "role": "表达惊讶感叹"
+      },
+      {
+        "chunk": "play god",
+        "sentence": "Humans should not try to play god with nature.",
+        "translation": "人类不应该试图违背自然规律扮演造物主。",
+        "role": "比喻自作主张干预"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "good",
+        "tip": "多了一个 o，意思是好的，发音和意思都完全不同。"
+      },
+      {
+        "word": "dog",
+        "tip": "字母前后颠倒，把 g 放前面是神，放后面是狗。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "god",
+        "scenario": "专指宗教神明或口语中的绝对崇拜与惊叹。"
+      },
+      {
+        "word": "deity",
+        "scenario": "更学术、正式的词，常用于文化、历史或神话讨论中的神祇。"
+      }
+    ],
+    "memory_hook": "把『dog』（狗）反过来写就是『god』（神），传说神仙养的狗地位也很高。",
+    "pos": "n."
+  },
+  {
+    "id": 3317,
+    "word": "free",
+    "phonetic": "/friː/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "浑身轻松没负担，白嫖不用花钞票。",
+      "imagery": "想象一只被关在笼子里很久的小鸟突然被放飞，扇着翅膀冲向蓝天（自由）；或者你去买奶茶，店员笑着说今天全场免单（免费）。这就是 free 的双重快乐。"
+    },
+    "usages": [
+      {
+        "chunk": "feel free",
+        "sentence": "Please feel free to ask if you have any questions.",
+        "translation": "如果你有任何问题，请随便问，不要拘束。",
+        "role": "表示客气允许"
+      },
+      {
+        "chunk": "free time",
+        "sentence": "I like to read novels in my free time.",
+        "translation": "我喜欢在空闲时间看小说。",
+        "role": "表达闲暇时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fee",
+        "tip": "少了一个 r，意思是费用，和 free（免费）刚好意思相反，千万别弄混。"
+      },
+      {
+        "word": "tree",
+        "tip": "把首字母 f 换成 t 就是树，拼写只差一个字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "free",
+        "scenario": "最常用、最接地气的免费或自由。"
+      },
+      {
+        "word": "complimentary",
+        "scenario": "高档酒店或餐厅专用的免费，听上去非常高级（如免费赠送的早餐）。"
+      },
+      {
+        "word": "available",
+        "scenario": "侧重于时间或座位是空着的、有空的，可以被占用。"
+      }
+    ],
+    "memory_hook": "不用交『fee』（费用）的心情就是『free』（自由又免费），双倍快乐到飞起。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 3318,
+    "word": "girl",
+    "phonetic": "/ɡɜːl/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "青春洋溢、活力四射的年轻女性。",
+      "imagery": "脑海中闪过阳光下扎着马尾、穿着帆布鞋在操场上笑着奔跑的女学生，充满蓬勃的生命力和青春的气息。"
+    },
+    "usages": [
+      {
+        "chunk": "girl friend",
+        "sentence": "He bought a beautiful necklace for his girlfriend.",
+        "translation": "他给女朋友买了一条漂亮的项链。",
+        "role": "指恋爱对象"
+      },
+      {
+        "chunk": "little girl",
+        "sentence": "The little girl was holding a pink balloon.",
+        "translation": "那个小女孩手里拿着一个粉红色的气球。",
+        "role": "指幼年女孩"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gird",
+        "tip": "把 l 换成 d 变成了 gird（束缚、作好准备），千万别看错。"
+      },
+      {
+        "word": "grill",
+        "tip": "多了一个 i 和 l，意思是烧烤架或烤肉，完全不搭界。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "girl",
+        "scenario": "指未成年女性或口语中对年轻女性的亲切称呼。"
+      },
+      {
+        "word": "lady",
+        "scenario": "偏向成熟、优雅、有礼貌的女性尊称。"
+      },
+      {
+        "word": "woman",
+        "scenario": "成年女性，强调成熟独立的身分。"
+      }
+    ],
+    "memory_hook": "记住 g-i-r-l 的发音像『格儿』，充满青春活力的小格儿就是青春美少女。",
+    "pos": "n."
+  },
+  {
+    "id": 3319,
+    "word": "fifth",
+    "phonetic": "/fɪfθ/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "排在第四个后面，稳稳当当的第五名。",
+      "imagery": "五个人赛跑，镜头扫过前面四个，紧接着冲过终点线的那个就是 fifth。咬舌音 θ 提醒你这是个带有序号的特殊位置。"
+    },
+    "usages": [
+      {
+        "chunk": "the fifth floor",
+        "sentence": "My office is located on the fifth floor.",
+        "translation": "我的办公室在五楼。",
+        "role": "楼层定位"
+      },
+      {
+        "chunk": "fifth avenue",
+        "sentence": "New York's Fifth Avenue is famous for luxury shopping.",
+        "translation": "纽约第五大道以奢侈品购物闻名。",
+        "role": "专有名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "five",
+        "tip": "基数词 5 没有 th，做顺序表达时一定要加 th 变成 fifth。"
+      },
+      {
+        "word": "fish",
+        "tip": "把尾巴的 f-th 换成 s-h 就成了鱼，千万别把名次当成鱼烤了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fifth",
+        "scenario": "标准的第五，用于顺序、日期或排名。"
+      }
+    ],
+    "memory_hook": "由数字『five』直接变身而来，去掉 e 加 th，第5名就这样诞生了。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 3320,
+    "word": "elaborate",
+    "phonetic": "/ɪˈlæbəreɪt/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "花了大把心思，搞得极其繁复精致。",
+      "imagery": "想象一个宫廷糕点师在做生日蛋糕，上面挤满了几十种复杂的花边、镶着糖珠，每一个细节都透着『处女座式』的煞费苦心。"
+    },
+    "usages": [
+      {
+        "chunk": "elaborate design",
+        "sentence": "The wedding dress featured elaborate lace embroidery.",
+        "translation": "这件婚纱有着精美繁复的蕾丝刺绣。",
+        "role": "形容工艺精细"
+      },
+      {
+        "chunk": "elaborate plan",
+        "sentence": "They made an elaborate plan to escape the maze.",
+        "translation": "他们制定了一个极其周密的逃出迷宫计划。",
+        "role": "形容计划周详"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "evaporate",
+        "tip": "中间是 vapor（蒸发），而 elaborate 是 labor（劳动），别把复杂的工艺看成水蒸发了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "detailed",
+        "scenario": "强调包含了许多细节，通俗易懂。"
+      },
+      {
+        "word": "complex",
+        "scenario": "强调结构复杂、烧脑难懂，不一定有『精致』的褒义。"
+      },
+      {
+        "word": "elaborate",
+        "scenario": "强调经过精心设计、复杂而华丽的精致感。"
+      }
+    ],
+    "memory_hook": "e（出）+ labor（劳动）+ ate（吃/动作）= 弄出来让人流汗的『精心劳作』，自然是极复杂的。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 3321,
+    "word": "grandmother",
+    "phonetic": "/ˈɡrændmʌðə(r)/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "家里慈祥温柔、永远觉得你饿了的奶奶或外婆。",
+      "imagery": "围着围裙在厨房里笑眯眯地炸薯条、塞给你零花钱的长辈。『grand』代表伟大的、升级版的，妈妈的妈妈或爸爸的妈妈就是祖母。"
+    },
+    "usages": [
+      {
+        "chunk": "paternal grandmother",
+        "sentence": "My paternal grandmother taught me how to knit.",
+        "translation": "我的祖母（爷爷的母亲）教我如何织毛衣。",
+        "role": "指定长辈身份"
+      },
+      {
+        "chunk": "grandmother's recipe",
+        "sentence": "This apple pie is made using my grandmother's secret recipe.",
+        "translation": "这个苹果派是用我奶奶的秘方制作的。",
+        "role": "表达传承怀旧"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "grandfather",
+        "tip": "把 mother 换成 father 就是爷爷或外公，千万别性别错乱。"
+      },
+      {
+        "word": "granddaughter",
+        "tip": "后半部分是 daughter（女儿），指的是孙女或外孙女。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grandmother",
+        "scenario": "正式或书面书写的祖母、外祖母。"
+      },
+      {
+        "word": "grandma",
+        "scenario": "最日常、最亲切的口语叫法（奶奶、姥姥）。"
+      }
+    ],
+    "memory_hook": "grand（盛大的/辈分高的）+ mother（妈妈），即『妈妈的妈妈』，就是祖母。",
+    "pos": "n."
+  },
+  {
+    "id": 3322,
+    "word": "greedy",
+    "phonetic": "/ˈɡriːdi/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "眼睛放光、啥都想抓到自己手里的贪婪相。",
+      "imagery": "一只小猪看到食槽里满满的饲料，不仅自己狼吞虎咽，还要把旁边同伴的也拱开，眼睛里写满了『全都是我的』。"
+    },
+    "usages": [
+      {
+        "chunk": "greedy for money",
+        "sentence": "He was greedy for power and wealth.",
+        "translation": "他对权力和财富有着无限的贪婪。",
+        "role": "形容对欲望的贪求"
+      },
+      {
+        "chunk": "greedy corporation",
+        "sentence": "People are protesting against greedy corporations.",
+        "translation": "人们正在抗议那些贪婪的大公司。",
+        "role": "形容唯利是图"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "green",
+        "tip": "尾巴是 en 而不是 dy，意思是绿色，别把贪婪看成环保。"
+      },
+      {
+        "word": "greet",
+        "tip": "尾巴是 t，意思是打招呼、问候。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "greedy",
+        "scenario": "贪吃的、对钱财权力无底线索取的。"
+      },
+      {
+        "word": "selfish",
+        "scenario": "只顾自己不管别人死活的自私，不一定直接等同于贪财。"
+      },
+      {
+        "word": "gluttonous",
+        "scenario": "专指在吃上面极其贪婪、暴食的。"
+      }
+    ],
+    "memory_hook": "音标谐音『格里迪』：格里迪太贪心了，看到什么都想占为己有。",
+    "pos": "adj."
+  },
+  {
+    "id": 3323,
+    "word": "goat",
+    "phonetic": "/ɡəʊt/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "顶着弯角、到处乱吃东西的倔强山羊，也是无敌大神。",
+      "imagery": "山坡上那只踩在悬崖边、长着胡子、脾气倔强的山羊；在现代网络俚语里，它还是 G.O.A.T（Greatest Of All Time 史上最佳）的缩写。"
+    },
+    "usages": [
+      {
+        "chunk": "the greatest of all time",
+        "sentence": "Many fans consider Messi to be the GOAT of football.",
+        "translation": "许多球迷认为梅西是足球界的史上最佳（GOAT）。",
+        "role": "体育与饭圈黑话"
+      },
+      {
+        "chunk": "scapegoat",
+        "sentence": "He refused to be the scapegoat for the company's failure.",
+        "translation": "他拒绝成为公司失败的替罪羊。",
+        "role": "习语代指替罪羊"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "goal",
+        "tip": "把尾巴的 t 改成 l 就是目标、进球，字母长得很像。"
+      },
+      {
+        "word": "boat",
+        "tip": "把首字母 g 换成 b 变成了小船，别把山羊划走。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "goat",
+        "scenario": "指具体的动物山羊，或网络语中的史上最强者。"
+      },
+      {
+        "word": "sheep",
+        "scenario": "绵羊，性格温顺，而 goat 往往给人一种倔强、有个性的印象。"
+      }
+    ],
+    "memory_hook": "山羊『goat』在球场上就是『G.O.A.T』（史上最强球王），记住这双重神幻身份。",
+    "pos": "n."
+  },
+  {
+    "id": 3324,
+    "word": "gay",
+    "phonetic": "/ɡeɪ/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "忠于自我内心选择的同性之爱，也曾指无忧无虑的快乐。",
+      "imagery": "彩虹旗在阳光下迎风飘扬，大家骄傲、坦荡、自由地庆祝属于自己的爱。在老式文学里它也指欢快、色彩鲜艳。"
+    },
+    "usages": [
+      {
+        "chunk": "gay pride",
+        "sentence": "Cities around the world celebrate gay pride month in June.",
+        "translation": "世界各地的城市在六月庆祝同性恋骄傲月。",
+        "role": "社会与文化话题"
+      },
+      {
+        "chunk": "gay couple",
+        "sentence": "They are a happy gay couple living in San Francisco.",
+        "translation": "他们是一对住在旧金山的幸福同性伴侣。",
+        "role": "描述伴侣关系"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gap",
+        "tip": "尾巴是 p，意思是缺口、代沟，跟 gay 毫无关系。"
+      },
+      {
+        "word": "guy",
+        "tip": "元音字母是 uy 而不是 ay，意思是伙计、家伙。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gay",
+        "scenario": "现代最通用的指男同性恋群体，或广义的同性爱。"
+      },
+      {
+        "word": "homosexual",
+        "scenario": "更正式、带有学术或医学色彩的同性恋称呼。"
+      },
+      {
+        "word": "happy",
+        "scenario": "（旧用法）指快乐、快活，现代口语中极少这样用作此义。"
+      }
+    ],
+    "memory_hook": "发音谐音『给』：把真爱『给』对的人，无论是谁，都勇敢去爱（gay）。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 3325,
+    "word": "green",
+    "phonetic": "/ɡriːn/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "充满生命力的自然之绿，也带有一点没经验的青涩",
+      "imagery": "想象刚冒出地面的嫩芽，带着春天的生机；或者刚进职场的实习生，虽然手忙脚乱，但眼里有光、新鲜又单纯。"
+    },
+    "usages": [
+      {
+        "chunk": "go green",
+        "sentence": "More companies are trying to go green to protect the environment.",
+        "translation": "越来越多的公司正试图走环保路线来保护环境。",
+        "role": "环保行动"
+      },
+      {
+        "chunk": "a greenhorn",
+        "sentence": "He was a greenhorn when he first started working in finance.",
+        "translation": "他刚开始在金融界工作时是个新手。",
+        "role": "职场新人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "greed",
+        "tip": "结尾是字母 d 而不是 n，意思是贪婪，把 green 的环保变成了无止境的索取。"
+      },
+      {
+        "word": "greet",
+        "tip": "结尾是 t 而不是 n，意思是问候，想象见面时点头打招呼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ecological",
+        "scenario": "强调环保和可持续发展，比 green 更正式科学。"
+      },
+      {
+        "word": "inexperienced",
+        "scenario": "对应“没经验的青涩”含义，偏书面和正式。"
+      }
+    ],
+    "memory_hook": "小草是 green 的，代表生机与环保；如果人太 green，说明社会经验还不够。",
+    "pos": "adj."
+  },
+  {
+    "id": 3326,
+    "word": "fire",
+    "phonetic": "/ˈfaɪə(r)/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "既能温暖万物也能瞬间毁灭的烈火，也指炒鱿鱼",
+      "imagery": "冬夜里噼啪作响的篝火让人温暖，但野火烧山时又极其无情。在职场上，老板一声令下让人卷铺盖走人，就像被火烧掉一样残酷。"
+    },
+    "usages": [
+      {
+        "chunk": "set fire to",
+        "sentence": "The lightning set fire to the dry grass in the field.",
+        "translation": "闪电点燃了田野里的干草。",
+        "role": "引发大火"
+      },
+      {
+        "chunk": "get fired",
+        "sentence": "If you keep turning up late, you will get fired.",
+        "translation": "如果你一直迟到，你会被解雇的。",
+        "role": "丢掉工作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "five",
+        "tip": "把字母 r 换成 v 就成了数字五，千万别把烤肉说成了数字。"
+      },
+      {
+        "word": "fine",
+        "tip": "把 r 换成 n 就是很好或罚款，一字之差，从烈火变成了岁月静好。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "flame",
+        "scenario": "侧重指具体的火焰、火苗，比 fire 更具视觉画面感。"
+      },
+      {
+        "word": "dismiss",
+        "scenario": "指解雇时，比口语化的 fire 更加官方和专业。"
+      }
+    ],
+    "memory_hook": "点火（fire）要小心，否则不仅会把房子烧了，还可能把自己在公司的饭碗给 fire 掉。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3327,
+    "word": "fond",
+    "phonetic": "/fɒnd/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "心里甜甜的、带着宠溺和不舍的温情喜欢",
+      "imagery": "老人看着孙子调皮捣蛋时满脸的宠溺微笑，或者回忆起青葱岁月的苦涩但甜蜜，那种在心底柔柔软软的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "be fond of",
+        "sentence": "She is very fond of classical music and art.",
+        "translation": "她非常喜欢古典音乐和艺术。",
+        "role": "由衷喜爱"
+      },
+      {
+        "chunk": "fond memories",
+        "sentence": "We shared many fond memories of our college days.",
+        "translation": "我们分享了许多关于大学时代的美好回忆。",
+        "role": "美好回忆"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "found",
+        "tip": "中间多了一个 u，是 find 的过去式（找到了），不要和表示喜爱的 fond 搞混。"
+      },
+      {
+        "word": "font",
+        "tip": "把 d 换成 t，意思是字体，打字时选的宋体黑体就是它。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "affectionate",
+        "scenario": "强调充满关爱与温情，语气比 fond 更深厚。"
+      },
+      {
+        "word": "keen",
+        "scenario": "侧重对某事的极高热情和渴望，偏向积极追求。"
+      }
+    ],
+    "memory_hook": "心里对你有一种“fond（饭兜）”般的依恋，装满了甜甜的回忆与喜欢。",
+    "pos": "adj."
+  },
+  {
+    "id": 3328,
+    "word": "freedom",
+    "phonetic": "/ˈfriːdəm/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "挣脱一切枷锁、张开双臂呼吸新鲜空气的绝对自由",
+      "imagery": "被关在笼子里的鸟儿终于冲向蔚蓝的天空，迎面吹来自由的风，那种再也没有人管束、灵魂彻底解放的狂喜。"
+    },
+    "usages": [
+      {
+        "chunk": "fight for freedom",
+        "sentence": "They bravely fought for their freedom and rights.",
+        "translation": "他们勇敢地为自由和权利而战。",
+        "role": "争取自由"
+      },
+      {
+        "chunk": "freedom of speech",
+        "sentence": "Freedom of speech is a fundamental human right.",
+        "translation": "言论自由是一项基本人权。",
+        "role": "言论自由"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "freezing",
+        "tip": "长相有点像，但意思是冰冻的，千万别把冰天雪地当成了自由。"
+      },
+      {
+        "word": "seldom",
+        "tip": "字母顺序容易眼花，seldom 是很少，freedom 是自由，意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "liberty",
+        "scenario": "常用于政治法律语境，强调免受压迫的自由权利。"
+      },
+      {
+        "word": "independence",
+        "scenario": "强调经济或人格上的独立自主，不受他人操控。"
+      }
+    ],
+    "memory_hook": "free（免费/自由）加上后缀 dom，就像进入了一个完全属于你的自由王国。",
+    "pos": "n."
+  },
+  {
+    "id": 3329,
+    "word": "farmer",
+    "phonetic": "/ˈfɑːmə(r)/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "头戴草帽、面朝黄土背朝天的辛勤农夫",
+      "imagery": "清晨太阳刚升起，农夫扛着锄头走向金灿灿的麦田，汗水滴在泥土里，日复一日地播种着大地的希望。"
+    },
+    "usages": [
+      {
+        "chunk": "local farmer",
+        "sentence": "We buy fresh vegetables directly from a local farmer.",
+        "translation": "我们直接从当地农夫那里买新鲜蔬菜。",
+        "role": "本地菜农"
+      },
+      {
+        "chunk": "farmer's market",
+        "sentence": "The farmer's market is packed with people every Sunday.",
+        "translation": "农夫市集每个星期天都挤满了人。",
+        "role": "农夫市集"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "former",
+        "tip": "把 a 改成 o，意思就变成了从前的、前者的，时间轴上倒退了。"
+      },
+      {
+        "word": "harm",
+        "tip": "首字母 f 变成 h 就成了伤害，农夫耕田可不是去搞破坏的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "agriculturist",
+        "scenario": "指农业专家或学者，比普通的 farmer 要高大上得多。"
+      },
+      {
+        "word": "grower",
+        "scenario": "侧重指种植某种作物的农场主或栽培者。"
+      }
+    ],
+    "memory_hook": "farm（农场）加上 er（人），在农场里辛勤劳作的那个人自然就是农夫啦。",
+    "pos": "n."
+  },
+  {
+    "id": 3330,
+    "word": "fasten",
+    "phonetic": "/ˈfɑːsn/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "咔哒一声把扣子、带子牢牢锁死、绝不松脱",
+      "imagery": "坐在飞机座位上，双手把安全带两头“咔哒”一声紧紧扣在一起，心里顿时有了安全感，知道风浪再大也不会飞出去了。"
+    },
+    "usages": [
+      {
+        "chunk": "fasten your seatbelt",
+        "sentence": "Please fasten your seatbelt before the plane takes off.",
+        "translation": "飞机起飞前请系好您的安全带。",
+        "role": "系好安全带"
+      },
+      {
+        "chunk": "fasten a button",
+        "sentence": "He tried to fasten the top button of his tight shirt.",
+        "translation": "他试图系紧那件紧身衬衫的最上面一颗扣子。",
+        "role": "扣上纽扣"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fast",
+        "tip": "虽然长得很像，但 fast 是快，fasten 是系紧，注意中间多了一个 en。"
+      },
+      {
+        "word": "fashion",
+        "tip": "拼写前半部分相同，但 fashion 是时尚，千万别把系扣子说成赶时髦。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "secure",
+        "scenario": "强调把物品固定得非常牢固，防止松脱或掉落。"
+      },
+      {
+        "word": "buckle",
+        "scenario": "特指用带子或搭扣把东西扣紧，常用于安全带或皮带。"
+      }
+    ],
+    "memory_hook": "让你的动作快（fast）一点，把安全带 fasten（系紧），飞机马上就要起飞了！",
+    "pos": "v."
+  },
+  {
+    "id": 3331,
+    "word": "festive",
+    "phonetic": "/ˈfestɪv/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "满街红灯笼、空气中弥漫着过年过节的欢庆喜气",
+      "imagery": "圣诞节家家户户挂满彩灯和松枝，空气里飘着烤火鸡的香味，每个人脸上都洋溢着节日的大笑与红润光泽。"
+    },
+    "usages": [
+      {
+        "chunk": "festive mood",
+        "sentence": "The colorful lights put everyone in a festive mood.",
+        "translation": "五彩斑斓的灯光让每个人都陷入了节日的气氛中。",
+        "role": "节日气氛"
+      },
+      {
+        "chunk": "festive season",
+        "sentence": "Retailers make most of their money during the festive season.",
+        "translation": "零售商在节日期间赚取了大部分利润。",
+        "role": "节庆季节"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "festival",
+        "tip": "festival 是名词“节日”，而 festive 是形容词“节日的、喜庆的”。"
+      },
+      {
+        "word": "passive",
+        "tip": "把 f 换成 p 就成了被动的，过节可千万不能被动，得主动去嗨！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "celebratory",
+        "scenario": "侧重为了庆祝某种重大胜利或里程碑，比 festive 更庄重。"
+      },
+      {
+        "word": "joyful",
+        "scenario": "泛指快乐、高兴的，不一定非得是传统节日。"
+      }
+    ],
+    "memory_hook": "festival（节日）变个身加个 e，就成了形容词 festive，整个城市都沉浸在喜庆中。",
+    "pos": "adj."
+  },
+  {
+    "id": 3332,
+    "word": "goodbye",
+    "phonetic": "/ˌɡʊdˈbaɪ/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "挥挥手道一声珍重，带着淡淡不舍的潇洒告别",
+      "imagery": "火车站台前，列车缓缓启动，隔着车窗和好友用力挥手，嘴里喊着“再见”，看着对方的身影渐渐缩成一个小点。"
+    },
+    "usages": [
+      {
+        "chunk": "say goodbye",
+        "sentence": "It is always hard to say goodbye to close friends.",
+        "translation": "向密友说再见总是很难。",
+        "role": "道别离开"
+      },
+      {
+        "chunk": "a final goodbye",
+        "sentence": "They gathered at the port to wave a final goodbye.",
+        "translation": "他们聚集在港口挥手做最后的告别。",
+        "role": "最后告别"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "goodness",
+        "tip": "前半部分都是 good，但后半截是 ness（善良/天哪），不是道别的 bye。"
+      },
+      {
+        "word": "gateway",
+        "tip": "完全不同的词，切勿因为首字母都是 g 而把大门当成再见。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "farewell",
+        "scenario": "带有一种郑重、甚至可能很久见不到面的长久离别感。"
+      },
+      {
+        "word": "bye",
+        "scenario": "日常生活中最随意、最口语化的非正式再见。"
+      }
+    ],
+    "memory_hook": "愿上帝（God）保佑你（be with ye），连起来缩写就成了经典的 goodbye。",
+    "pos": "interj. / n."
+  },
+  {
+    "id": 3333,
+    "word": "era",
+    "phonetic": "/ˈɪərə/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "在历史长河中拥有独特标志性的大时代、纪元",
+      "imagery": "翻开历史书，从蒸汽机时代跨入互联网时代，每一个时代都有它的弄潮儿和永远回不去的独特记忆。"
+    },
+    "usages": [
+      {
+        "chunk": "a new era",
+        "sentence": "The launch of AI marks the beginning of a new era.",
+        "translation": "人工智能的发布标志着一个新时代的开始。",
+        "role": "全新时代"
+      },
+      {
+        "chunk": "end of an era",
+        "sentence": "His retirement after 30 years marks the end of an era.",
+        "translation": "他服务30年后的退休标志着一个时代的结束。",
+        "role": "时代落幕"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "area",
+        "tip": "字母完全一样只是位置微调，area 是面积/地区，era 是时间上的纪元。"
+      },
+      {
+        "word": "error",
+        "tip": "拼写很像，但 error 是错误，千万别把伟大时代过成Bug。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "epoch",
+        "scenario": "常指极具历史转折意义的重大纪元，比 era 更有分量。"
+      },
+      {
+        "word": "age",
+        "scenario": "更口语化，既可以指年纪，也可以指青铜器时代这样的历史阶段。"
+      }
+    ],
+    "memory_hook": "三个字母组成的超级短词 era，却承载着长达几百年甚至上千年的宏大 era（时代）。",
+    "pos": "n."
+  },
+  {
+    "id": 3334,
+    "word": "first",
+    "phonetic": "/fɜːst/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "永远冲在最前头、拔得头筹的第一名金牌荣耀",
+      "imagery": "百米赛跑冲刺的那一刻，胸膛第一个撞开终点线红线，全场沸腾，裁判高高举起你的手宣布你是第一名。"
+    },
+    "usages": [
+      {
+        "chunk": "at first",
+        "sentence": "At first, learning English grammar seemed very difficult.",
+        "translation": "起初，学英语语法看起来非常难。",
+        "role": "起初/开始"
+      },
+      {
+        "chunk": "safety first",
+        "sentence": "On this construction site, safety first is our golden rule.",
+        "translation": "在这个建筑工地，安全第一是我们的黄金法则。",
+        "role": "安全第一"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "frost",
+        "tip": "中间多了一个 o，意思是霜冻，早上车窗上的冰花就是 frost。"
+      },
+      {
+        "word": "fast",
+        "tip": "元音字母是 a 而非 ir，fast 是快，first 是第一，跑得快才能拿 first。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "initial",
+        "scenario": "强调事件或过程最初的、开端的，偏书面正式。"
+      },
+      {
+        "word": "foremost",
+        "scenario": "强调最重要的、首要的地位，常用于核心地位的人或事。"
+      }
+    ],
+    "memory_hook": "发音像“夫斯特”，要想当第一（first），就要像赛跑冠军那样永远争当领头羊。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 3335,
+    "word": "found",
+    "phonetic": "/faʊnd/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "从无到有建基业，或者狠狠地发现真相",
+      "imagery": "想象你在荒野上亲手钉下第一根木桩，宣告这里将建起一座城市；或者像侦探在抽屉最深处猛然摸到一个藏匿多年的铁盒。"
+    },
+    "usages": [
+      {
+        "chunk": "found a company",
+        "sentence": "She used her savings to found a tech startup.",
+        "translation": "她用自己的积蓄创立了一家科技初创公司。",
+        "role": "创业建基"
+      },
+      {
+        "chunk": "be founded on",
+        "sentence": "Their friendship is founded on mutual trust.",
+        "translation": "他们的友谊建立在相互信任的基础之上。",
+        "role": "奠基原则"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "find",
+        "tip": "find是寻找的过去式（找到了），而found本身是动词原形时意为“创立、建立”。"
+      },
+      {
+        "word": "ground",
+        "tip": "首字母f换成g就变成了地面，注意区分“建立”和“地面”的字母组合。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "establish",
+        "scenario": "更正式，常用于建立大型机构、制度或声誉。"
+      },
+      {
+        "word": "start",
+        "scenario": "最口语化，泛指开始做某事或开张。"
+      }
+    ],
+    "memory_hook": "联想：find（找到）的过去式是found，但当它自己当原形时，意思是“建房（found）子”。",
+    "pos": "v."
+  },
+  {
+    "id": 3336,
+    "word": "harbor",
+    "phonetic": "/ˈhɑːrbər/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "给船只提供避风港，或心里藏着某种秘密念头",
+      "imagery": "狂风暴雨的海面上，疲惫的巨轮终于驶入三面环山的平静港湾，抛锚熄灯，安稳入眠；或者心里偷偷藏了一只不愿放飞的小鸟。"
+    },
+    "usages": [
+      {
+        "chunk": "safe harbor",
+        "sentence": "The old town felt like a safe harbor after a stressful year.",
+        "translation": "经过压力重重的一年后，这座古镇感觉像是个避风港。",
+        "role": "安全港湾"
+      },
+      {
+        "chunk": "harbor a grudge",
+        "sentence": "It is unhealthy to harbor resentment for too long.",
+        "translation": "长时间心怀怨恨对健康有害。",
+        "role": "心怀怨念"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "harder",
+        "tip": "把字母b换成d就变成了harder（更努力），视觉上非常相似，切勿混淆。"
+      },
+      {
+        "word": "neighbor",
+        "tip": "尾缀都是-bor，但harbor前面是har，邻居前面是neigh。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "port",
+        "scenario": "侧重于货运和人员进出的商业港口。"
+      },
+      {
+        "word": "shelter",
+        "scenario": "泛指任何遮风挡雨的庇护所，不局限于水域。"
+      }
+    ],
+    "memory_hook": "联想：har（哈哈）+ bor（播）：在港湾里开心地广播船只靠岸的消息。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3337,
+    "word": "hand",
+    "phonetic": "/hænd/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "人体的手抓握操作，或者把东西递给别人",
+      "imagery": "你伸出五指去抓握热乎乎的咖啡杯，或者在人群中向朋友挥手，顺便把文件递（hand over）过去。"
+    },
+    "usages": [
+      {
+        "chunk": "hand in",
+        "sentence": "Don't forget to hand in your essay by Friday.",
+        "translation": "别忘了在周五前交论文。",
+        "role": "上交作业"
+      },
+      {
+        "chunk": "lend a hand",
+        "sentence": "Could you lend me a hand with moving this sofa?",
+        "translation": "你能帮我搬一下这个沙发吗？",
+        "role": "搭把手帮忙"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "head",
+        "tip": "元音字母a变成e，手就变成了头，脑力劳动变体力劳动。"
+      },
+      {
+        "word": "hard",
+        "tip": "多了一个字母r，手（hand）变困难（hard）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pass",
+        "scenario": "指将手中的物品传递给另一个人。"
+      },
+      {
+        "word": "give",
+        "scenario": "最通用的给予，不强调是通过手递出。"
+      }
+    ],
+    "memory_hook": "联想：h（好）+ and（和）：好和手，用双手去创造美好的生活。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3338,
+    "word": "elegant",
+    "phonetic": "/ˈelɪɡənt/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "举手投足间的优美高贵，毫无费力的时髦感",
+      "imagery": "一位穿着剪裁完美黑裙的女士，迈着不紧不慢的步伐走过晚宴大厅，每一个动作都透着自然流露的精致与从容。"
+    },
+    "usages": [
+      {
+        "chunk": "elegant solution",
+        "sentence": "The engineer came up with an elegant solution to the bug.",
+        "translation": "工程师想出了一个精妙绝伦的漏洞解决方法。",
+        "role": "精妙方案"
+      },
+      {
+        "chunk": "elegant dress",
+        "sentence": "She wore an elegant silk dress to the ceremony.",
+        "translation": "她穿着一件优雅的丝绸礼服出席典礼。",
+        "role": "优雅着装"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "elephant",
+        "tip": "大象elephant长得庞大笨拙，而elegant身材优雅，字母l和g的位置要看清。"
+      },
+      {
+        "word": "energy",
+        "tip": "前缀都是ene开头，但elegant是优雅，energy是活力。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "graceful",
+        "scenario": "侧重于动作、姿态优美流畅。"
+      },
+      {
+        "word": "stylish",
+        "scenario": "偏向现代潮流的时尚、时髦感。"
+      }
+    ],
+    "memory_hook": "联想：eleg（像一条腿）+ ant（蚂蚁）：蚂蚁走起猫步来也很优雅。",
+    "pos": "adj."
+  },
+  {
+    "id": 3339,
+    "word": "embrace",
+    "phonetic": "/ɪmˈbreɪs/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "双臂环抱的温暖拥抱，或欣然接纳新事物",
+      "imagery": "机场出口，两个人紧紧张开双臂拥入对方怀中；或者你张开双手，微笑着欢迎各种突如其来的生活改变。"
+    },
+    "usages": [
+      {
+        "chunk": "embrace change",
+        "sentence": "We must learn to embrace change in the digital era.",
+        "translation": "在数字化时代，我们必须学会拥抱变化。",
+        "role": "拥抱变化"
+      },
+      {
+        "chunk": "warm embrace",
+        "sentence": "She greeted her daughter with a warm embrace.",
+        "translation": "她用一个温暖的拥抱迎接女儿。",
+        "role": "热烈拥抱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "embarrass",
+        "tip": "容易和“尴尬”混淆，embrace是拥抱，embarrass字母多且含双r，表示窘迫。"
+      },
+      {
+        "word": "entrance",
+        "tip": "后缀不同，embrace以-ace结尾，entrance是入口。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hug",
+        "scenario": "最口语化、最日常的身体拥抱。"
+      },
+      {
+        "word": "welcome",
+        "scenario": "指热情接受或欢迎某种思想、变化或客人。"
+      }
+    ],
+    "memory_hook": "联想：em（嗯）+ brace（支撑）：在困境中，一个大大的拥抱（embrace）给了你坚实的支撑。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3340,
+    "word": "Friday",
+    "phonetic": "/ˈfraɪdeɪ/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "打工人重获自由前的狂欢日，充满期待的周五",
+      "imagery": "周五下午五点钟，办公室里键盘敲击声逐渐稀疏，大家一边收拾背包一边脸上露出即将放假的邪魅微笑。"
+    },
+    "usages": [
+      {
+        "chunk": "TGIF (Thank God It's Friday)",
+        "sentence": "TGIF! Let's go grab some drinks after work.",
+        "translation": "谢天谢地终于周五了！下班去喝一杯吧。",
+        "role": "周末狂欢"
+      },
+      {
+        "chunk": "Friday night",
+        "sentence": "What are your plans for Friday night?",
+        "translation": "你周五晚上有什么安排？",
+        "role": "周五之夜"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fright",
+        "tip": "多了一个字母g（惊吓），Friday是让人开心的星期五，别看成惊吓。"
+      },
+      {
+        "word": "holiday",
+        "tip": "尾缀都是-day，但Friday是固定周五，holiday是假期。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weekdays",
+        "scenario": "指周一到周五的工作日总称。"
+      },
+      {
+        "word": "weekend-eve",
+        "scenario": "幽默说法，指周末前夕。"
+      }
+    ],
+    "memory_hook": "联想：Fri（Free 自由的）+ day（天）：周五就是让人感觉获得自由的那一天。",
+    "pos": "n."
+  },
+  {
+    "id": 3341,
+    "word": "fold",
+    "phonetic": "/foʊld/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "把纸张或衣服对折，或者无奈地关门大吉",
+      "imagery": "你洗完衣服把它们整整齐齐对折叠好塞进衣柜；或者小店生意做不下去，伴着叹气声把卷帘门哗啦啦拉下。"
+    },
+    "usages": [
+      {
+        "chunk": "fold the laundry",
+        "sentence": "Can you help me fold the laundry while I cook?",
+        "translation": "我做饭时你能帮我叠衣服吗？",
+        "role": "叠衣物"
+      },
+      {
+        "chunk": "fold up",
+        "sentence": "The map can be folded up into a pocket-sized square.",
+        "translation": "这张地图可以折叠成口袋大小的正方形。",
+        "role": "折叠收纳"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cold",
+        "tip": "首字母c换成f，寒冷（cold）变折叠（fold），注意不要眼花。"
+      },
+      {
+        "word": "gold",
+        "tip": "首字母g代表黄金，f代表对折，金子可不能随便乱折。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bend",
+        "scenario": "侧重于物体弯曲，不一定是对折压平。"
+      },
+      {
+        "word": "crease",
+        "scenario": "指在纸张或布料上压出明显的折痕。"
+      }
+    ],
+    "memory_hook": "联想：fo（佛）+ old（老）：老师傅把厚厚的经书轻轻对折（fold）收好。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3342,
+    "word": "fare",
+    "phonetic": "/fer/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "出门坐车的车票钱，或者一个人过得怎么样",
+      "imagery": "你站在地铁闸机前刷卡，看着屏幕上跳出来的扣费金额（车费）；或者朋友拍拍你肩膀问：“最近过得咋样呀（How are you faring）？”"
+    },
+    "usages": [
+      {
+        "chunk": "bus fare",
+        "sentence": "Bus fare has increased by twenty cents this month.",
+        "translation": "这个月公交车票价上涨了二十美分。",
+        "role": "车船费"
+      },
+      {
+        "chunk": "fare well",
+        "sentence": "He hoped the new business would fare well in the market.",
+        "translation": "他希望这家新企业能在市场上进展顺利。",
+        "role": "进展顺利"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fair",
+        "tip": "发音完全一样！fair是公平或集市，fare是车费或进展，注意拼写多了一个e。"
+      },
+      {
+        "word": "fire",
+        "tip": "中间元音字母a变成i，车费（fare）就变成了烈火（fire）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ticket",
+        "scenario": "指具体的票据本身，而不单指费用。"
+      },
+      {
+        "word": "fee",
+        "scenario": "指支付给专业服务或机构的固定费用。"
+      }
+    ],
+    "memory_hook": "联想：去远方（far）需要掏钱买车票（fare），中间加个e才算数。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3343,
+    "word": "February",
+    "phonetic": "/ˈfebrueri/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "一年中最短却充满节日和倒春寒的二月",
+      "imagery": "冬末春初的日子，日历翻到倒数第二页，虽然天还是冷的，但空气中已经隐约有了春天的脚步声。"
+    },
+    "usages": [
+      {
+        "chunk": "in February",
+        "sentence": "We usually take a ski trip every February.",
+        "translation": "我们通常每年二月都会去滑雪旅行。",
+        "role": "二月期间"
+      },
+      {
+        "chunk": "February morning",
+        "sentence": "Frost covered the windows on a crisp February morning.",
+        "translation": "在一个清爽的二月早晨，窗户上结满了冰霜。",
+        "role": "二月早晨"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "Feburary",
+        "tip": "拼写陷阱！中间第二个r前面通常容易漏掉u，标准拼写是Feb-ru-a-ry。"
+      },
+      {
+        "word": "January",
+        "tip": "一月是January，二月是February，注意词尾规律但前半截不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "the second month",
+        "scenario": "指历法上的第二个月份。"
+      }
+    ],
+    "memory_hook": "秒记秘籍：谐音“发发白日梦的月”，二月天冷最适合躲在被窝里做白日梦。",
+    "pos": "n."
+  },
+  {
+    "id": 3344,
+    "word": "glass",
+    "phonetic": "/ɡlæs/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "透明易碎的玻璃，或者盛满清水的玻璃杯",
+      "imagery": "阳光穿过明净的落地玻璃窗洒在桌上，桌上放着一只装满冰块和柠檬水的晶莹玻璃杯，折射出耀眼的光芒。"
+    },
+    "usages": [
+      {
+        "chunk": "glass of water",
+        "sentence": "Could you bring me a glass of water, please?",
+        "translation": "请帮我拿一杯水好吗？",
+        "role": "一杯水"
+      },
+      {
+        "chunk": "stained glass",
+        "sentence": "The cathedral is famous for its colorful stained glass windows.",
+        "translation": "大教堂以其色彩斑斓的彩色玻璃窗而闻名。",
+        "role": "彩色玻璃"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "grass",
+        "tip": "把字母l换成r，透明玻璃（glass）就变成了绿草地（grass），千万别把草喝进肚子里。"
+      },
+      {
+        "word": "class",
+        "tip": "首字母g变成c，玻璃杯变成了课堂，长相极像。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cup",
+        "scenario": "通常指带把手的陶瓷杯或马克杯，不是玻璃材质。"
+      },
+      {
+        "word": "tumbler",
+        "scenario": "指没有把手的平底玻璃水杯。"
+      }
+    ],
+    "memory_hook": "联想：g（个）+ lass（姑娘）：那个像玻璃（glass）一样纯净透明的姑娘。",
+    "pos": "n."
+  }
+]
