@@ -2052,5 +2052,235 @@
     ],
     "memory_hook": "像蛇（snake）一样潜伏去偷吃零食（snack），注意字母 c 和 k。",
     "pos": "n. / v."
+  },
+  {
+    "id": 4046,
+    "word": "spring",
+    "phonetic": "/sprɪŋ/",
+    "unit": 81,
+    "core_vibe": {
+      "summary": "像弹簧一样猛地弹起，或者充满生机的春天。",
+      "imagery": "想象你踩在厚厚的弹簧床垫上，瞬间被一股爆发力高高弹起；或者冰雪消融后，大地突然冒出绿芽的那种万物复苏的猛劲儿。"
+    },
+    "usages": [
+      {
+        "chunk": "in the spring",
+        "sentence": "We love to travel in the spring when flowers bloom.",
+        "translation": "我们喜欢在鲜花盛开的春天去旅行。",
+        "role": "季节时间状语"
+      },
+      {
+        "chunk": "spring up",
+        "sentence": "New coffee shops spring up all over the city.",
+        "translation": "全市各地雨后春笋般涌现出新的咖啡馆。",
+        "role": "动词短语：迅速出现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "string",
+        "tip": "把 p 换成 t。string 是细绳子，spring 是弹簧或春天。"
+      },
+      {
+        "word": "sping",
+        "tip": "拼写错误。正确拼写中间必须有 r，即 spring。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spring",
+        "scenario": "强调突发的弹跳动作或万物复苏的季节。"
+      },
+      {
+        "word": "jump",
+        "scenario": "单纯的跳跃，没有像弹簧那样的形变反弹感。"
+      }
+    ],
+    "memory_hook": "春天（spring）就像一个大弹簧（spring），把沉睡的大地一下子‘弹’醒了，生机勃勃。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4047,
+    "word": "swim",
+    "phonetic": "/swɪm/",
+    "unit": 81,
+    "core_vibe": {
+      "summary": "在水里划水游动，或者头脑晕乎乎的感觉。",
+      "imagery": "夏天跳进清凉的游泳池里，手脚并用地划水前进；或者喝多转圈时，感觉整个房间都在眼前晃动旋转。"
+    },
+    "usages": [
+      {
+        "chunk": "go for a swim",
+        "sentence": "Let's go for a swim in the ocean this afternoon.",
+        "translation": "我们今天下午去海里游个泳吧。",
+        "role": "固定搭配：去游泳"
+      },
+      {
+        "chunk": "swim laps",
+        "sentence": "He swims laps every morning to stay fit.",
+        "translation": "他每天早晨游几个来回保持身材。",
+        "role": "运动习惯"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "slim",
+        "tip": "w 变成 l。slim 是苗条的，swim 是游泳。"
+      },
+      {
+        "word": "swam",
+        "tip": "这是 swim 的过去式，注意元音字母是 a 而不是 i。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "swim",
+        "scenario": "标准的在水体中靠自身力量游动。"
+      },
+      {
+        "word": "float",
+        "scenario": "漂浮在水面上，不需要用力划水。"
+      }
+    ],
+    "memory_hook": "联想‘水面’（sw... m...），在水里用双臂划水（swim）前进。",
+    "pos": "v."
+  },
+  {
+    "id": 4048,
+    "word": "singer",
+    "phonetic": "/ˈsɪŋər/",
+    "unit": 81,
+    "core_vibe": {
+      "summary": "靠嗓子用歌声说话、传达情感的人。",
+      "imagery": "舞台中央聚光灯下，主唱手握麦克风深情高歌，台下粉丝挥舞荧光棒大合唱的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "lead singer",
+        "sentence": "She is the lead singer of a popular rock band.",
+        "translation": "她是一个流行摇滚乐队的主唱。",
+        "role": "乐队职位"
+      },
+      {
+        "chunk": "famous singer",
+        "sentence": "A famous singer will perform at the concert tonight.",
+        "translation": "今晚的演唱会上将有一位著名歌手表演。",
+        "role": "描述人物身份"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "finger",
+        "tip": "首字母 f 换成 s。finger 是手指，singer 是歌手。"
+      },
+      {
+        "word": "signer",
+        "tip": "少了字母 ng。signer 是签字的人，singer 是唱歌的人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "singer",
+        "scenario": "广泛指代各种风格的歌手、歌唱家。"
+      },
+      {
+        "word": "vocalist",
+        "scenario": "更偏向专业或音乐专辑里对主唱、声乐表演者的称呼。"
+      }
+    ],
+    "memory_hook": "sing（唱歌）后面加 er（人），就是靠唱歌为生的人——歌手。",
+    "pos": "n."
+  },
+  {
+    "id": 4049,
+    "word": "sociologist",
+    "phonetic": "/ˌsoʊsiˈɑːlədʒɪst/",
+    "unit": 81,
+    "core_vibe": {
+      "summary": "专门研究人类社会、群体行为和阶层的专家。",
+      "imagery": "一个戴着眼镜的学者，拿着笔记本穿梭在人群、社区或公司里，细致观察人们怎么聚在一起生活和吵架。"
+    },
+    "usages": [
+      {
+        "chunk": "sociologist study",
+        "sentence": "Sociologists study how modern technology changes human relationships.",
+        "translation": "社会学家研究现代技术如何改变人类关系。",
+        "role": "主语职业"
+      },
+      {
+        "chunk": "consult a sociologist",
+        "sentence": "The government consulted sociologists before urban planning.",
+        "translation": "政府在城市规划前咨询了社会学家。",
+        "role": "专业咨询"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "psychologist",
+        "tip": "psy- 开头是心理学家，socio- 开头是社会学家。"
+      },
+      {
+        "word": "socialist",
+        "tip": "少了大串后缀。socialist 是社会主义者，sociologist 是社会学家。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sociologist",
+        "scenario": "专注于宏观的社会结构和人际互动研究。"
+      },
+      {
+        "word": "researcher",
+        "scenario": "泛指研究员，范围更宽泛。"
+      }
+    ],
+    "memory_hook": "society（社会）去掉 y 加上 o 和ologist（……学者），拼起来就是研究社会的社会学家。",
+    "pos": "n."
+  },
+  {
+    "id": 4050,
+    "word": "themselves",
+    "phonetic": "/ðəmˈselvz/",
+    "unit": 81,
+    "core_vibe": {
+      "summary": "他们自己（主语和宾语是同一拨人）。",
+      "imagery": "一群人站在镜子前打量着对方，或者自己动手丰衣足食，不需要别人帮忙。"
+    },
+    "usages": [
+      {
+        "chunk": "by themselves",
+        "sentence": "The kids built a treehouse all by themselves.",
+        "translation": "孩子们完全靠自己搭建了一个树屋。",
+        "role": "独立完成"
+      },
+      {
+        "chunk": "protect themselves",
+        "sentence": "Animals develop ways to protect themselves in the wild.",
+        "translation": "动物在野外进化出了保护它们自己的方式。",
+        "role": "反身代词作宾语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "theirselves",
+        "tip": "语法错误。虽然常用但非正式，标准书面语必须用 themselves。"
+      },
+      {
+        "word": "himself",
+        "tip": "himself 针对单数男性，themselves 针对复数他们。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "themselves",
+        "scenario": "复数反身代词，指代他们自己。"
+      },
+      {
+        "word": "each other",
+        "scenario": "指‘互相’（A 对 B，B 对 A），而 themselves 是自己对自己。"
+      }
+    ],
+    "memory_hook": "their（他们的）加上 selves（self 的复数形式），合起来就是‘他们自己’。",
+    "pos": "pron."
   }
 ]

@@ -28313,5 +28313,705 @@
     "phonetic": "/snæk/",
     "summary": "解馋的小零食、加餐，快速吃一口。",
     "unit": 81
+  },
+  {
+    "id": 4046,
+    "word": "spring",
+    "phonetic": "/sprɪŋ/",
+    "summary": "像弹簧一样猛地弹起，或者充满生机的春天。",
+    "unit": 81
+  },
+  {
+    "id": 4047,
+    "word": "swim",
+    "phonetic": "/swɪm/",
+    "summary": "在水里划水游动，或者头脑晕乎乎的感觉。",
+    "unit": 81
+  },
+  {
+    "id": 4048,
+    "word": "singer",
+    "phonetic": "/ˈsɪŋər/",
+    "summary": "靠嗓子用歌声说话、传达情感的人。",
+    "unit": 81
+  },
+  {
+    "id": 4049,
+    "word": "sociologist",
+    "phonetic": "/ˌsoʊsiˈɑːlədʒɪst/",
+    "summary": "专门研究人类社会、群体行为和阶层的专家。",
+    "unit": 81
+  },
+  {
+    "id": 4050,
+    "word": "themselves",
+    "phonetic": "/ðəmˈselvz/",
+    "summary": "他们自己（主语和宾语是同一拨人）。",
+    "unit": 81
+  },
+  {
+    "id": 4051,
+    "word": "so-called",
+    "phonetic": "/ˌsoʊ ˈkɔːld/",
+    "summary": "所谓的、名义上的（带着一丝怀疑和不屑）。",
+    "unit": 82
+  },
+  {
+    "id": 4052,
+    "word": "tie",
+    "phonetic": "/taɪ/",
+    "summary": "用绳子绑起来，或者比赛打成平局、人际纽带。",
+    "unit": 82
+  },
+  {
+    "id": 4053,
+    "word": "skin",
+    "phonetic": "/skɪn/",
+    "summary": "包裹身体的最外层皮肤，或者给果蔬剥皮。",
+    "unit": 82
+  },
+  {
+    "id": 4054,
+    "word": "southern",
+    "phonetic": "/ˈsʌðərn/",
+    "summary": "位于地图南方、带着温暖湿润风情的。",
+    "unit": 82
+  },
+  {
+    "id": 4055,
+    "word": "station",
+    "phonetic": "/ˈsteɪʃn/",
+    "summary": "列车停靠的车站，或者派驻人员的岗位。",
+    "unit": 82
+  },
+  {
+    "id": 4056,
+    "word": "sword",
+    "phonetic": "/sɔːrd/",
+    "summary": "冷兵器时代的近战杀器，代表力量与骑士尊严",
+    "unit": 82
+  },
+  {
+    "id": 4057,
+    "word": "tail",
+    "phonetic": "/teɪl/",
+    "summary": "动物身体末端甩来甩去的尾巴，也可指排队的队尾",
+    "unit": 82
+  },
+  {
+    "id": 4058,
+    "word": "stomach",
+    "phonetic": "/ˈstʌmək/",
+    "summary": "装满食物的胃部，也指人消化委屈的心理承受力",
+    "unit": 82
+  },
+  {
+    "id": 4059,
+    "word": "snowy",
+    "phonetic": "/ˈsnoʊi/",
+    "summary": "漫天大雪覆盖的，银装素裹的冬日氛围",
+    "unit": 82
+  },
+  {
+    "id": 4060,
+    "word": "third",
+    "phonetic": "/θɜːrd/",
+    "summary": "排在老三位置的，紧随前两名之后的",
+    "unit": 82
+  },
+  {
+    "id": 4061,
+    "word": "sound",
+    "phonetic": "/saʊnd/",
+    "summary": "耳朵听到的声音，或是判断某事靠谱、健康的动词/形容词",
+    "unit": 82
+  },
+  {
+    "id": 4062,
+    "word": "sunrise",
+    "phonetic": "/ˈsʌnraɪz/",
+    "summary": "太阳从地平线上升起的破晓时刻",
+    "unit": 82
+  },
+  {
+    "id": 4063,
+    "word": "sister",
+    "phonetic": "/ˈsɪstər/",
+    "summary": "同一个爸妈生或关系亲如手足的女性姐妹",
+    "unit": 82
+  },
+  {
+    "id": 4064,
+    "word": "sir",
+    "phonetic": "/sɜːr/",
+    "summary": "对成年男性的尊称，礼貌又带点距离感",
+    "unit": 82
+  },
+  {
+    "id": 4065,
+    "word": "tape",
+    "phonetic": "/teɪp/",
+    "summary": "粘东西的胶带，或是录音录像的磁带",
+    "unit": 82
+  },
+  {
+    "id": 4066,
+    "word": "the",
+    "phonetic": "/ðiː/",
+    "summary": "特指某个心照不宣、独一无二的人或物",
+    "unit": 82
+  },
+  {
+    "id": 4067,
+    "word": "thrill",
+    "phonetic": "/θrɪl/",
+    "summary": "背后突然窜上一股爽快又刺激的电流",
+    "unit": 82
+  },
+  {
+    "id": 4068,
+    "word": "stocking",
+    "phonetic": "/ˈstɒkɪŋ/",
+    "summary": "包裹住整条腿或塞满礼物的长筒袜",
+    "unit": 82
+  },
+  {
+    "id": 4069,
+    "word": "slow",
+    "phonetic": "/sləʊ/",
+    "summary": "像树懒一样慢吞吞、半天挪动一步",
+    "unit": 82
+  },
+  {
+    "id": 4070,
+    "word": "skate",
+    "phonetic": "/skeɪt/",
+    "summary": "脚踩刀刃或轮子在冰面或大理石上丝滑滑行",
+    "unit": 82
+  },
+  {
+    "id": 4071,
+    "word": "sigh",
+    "phonetic": "/saɪ/",
+    "summary": "无奈地长出一口气，透着满腹心酸与妥协",
+    "unit": 82
+  },
+  {
+    "id": 4072,
+    "word": "solemn",
+    "phonetic": "/ˈsɒləm/",
+    "summary": "严肃得连根针掉在地上都听得见，满脸庄严",
+    "unit": 82
+  },
+  {
+    "id": 4073,
+    "word": "soldier",
+    "phonetic": "/ˈsəʊldʒə(r)/",
+    "summary": "身穿迷彩服、令行禁止的铁血大兵",
+    "unit": 82
+  },
+  {
+    "id": 4074,
+    "word": "specimen",
+    "phonetic": "/ˈspesɪmən/",
+    "summary": "被摆在显微镜下研究的珍贵标本或样品",
+    "unit": 82
+  },
+  {
+    "id": 4075,
+    "word": "they",
+    "phonetic": "/ðeɪ/",
+    "summary": "远处那一群跟咱们没关系、正嘀咕的“他们”",
+    "unit": 82
+  },
+  {
+    "id": 4076,
+    "word": "thank",
+    "phonetic": "/θæŋk/",
+    "summary": "内心真诚向对方表达感激和谢意。",
+    "unit": 82
+  },
+  {
+    "id": 4077,
+    "word": "tap",
+    "phonetic": "/tæp/",
+    "summary": "用手指或轻触物件发出轻巧而短促的敲击声。",
+    "unit": 82
+  },
+  {
+    "id": 4078,
+    "word": "strange",
+    "phonetic": "/streɪndʒ/",
+    "summary": "超乎寻常的怪异，让人感到陌生和不自在。",
+    "unit": 82
+  },
+  {
+    "id": 4079,
+    "word": "stop",
+    "phonetic": "/stɒp/",
+    "summary": "戛然而止，让运动或动作瞬间停下来。",
+    "unit": 82
+  },
+  {
+    "id": 4080,
+    "word": "sport",
+    "phonetic": "/spɔːt/",
+    "summary": "挥洒汗水的户外竞技与体育运动。",
+    "unit": 82
+  },
+  {
+    "id": 4081,
+    "word": "start",
+    "phonetic": "/stɑːt/",
+    "summary": "按下启动键，一切从零开始出发。",
+    "unit": 82
+  },
+  {
+    "id": 4082,
+    "word": "somebody",
+    "phonetic": "/ˈsʌmbədi/",
+    "summary": "茫茫人海中的某个人，不确定具体是谁。",
+    "unit": 82
+  },
+  {
+    "id": 4083,
+    "word": "text",
+    "phonetic": "/tekst/",
+    "summary": "手机屏幕上的文字消息，或者用手指发信息。",
+    "unit": 82
+  },
+  {
+    "id": 4084,
+    "word": "strip",
+    "phonetic": "/strɪp/",
+    "summary": "剥去、褪去表面包裹的衣物或外壳。",
+    "unit": 82
+  },
+  {
+    "id": 4085,
+    "word": "taxi",
+    "phonetic": "/ˈtæksi/",
+    "summary": "亮着空车灯在街头随时招手即停的出租车。",
+    "unit": 82
+  },
+  {
+    "id": 4086,
+    "word": "sunny",
+    "phonetic": "/ˈsʌni/",
+    "summary": "满天都是大太阳，光芒万丈、心情美滋滋的好天气。",
+    "unit": 82
+  },
+  {
+    "id": 4087,
+    "word": "that",
+    "phonetic": "/ðæt/",
+    "summary": "手指头隔空一指，锁定远处那个东西或那件事。",
+    "unit": 82
+  },
+  {
+    "id": 4088,
+    "word": "talk",
+    "phonetic": "/tɔːk/",
+    "summary": "嘴巴巴拉巴拉，和别人一来一往地唠嗑聊天。",
+    "unit": 82
+  },
+  {
+    "id": 4089,
+    "word": "sky",
+    "phonetic": "/skaɪ/",
+    "summary": "头顶上那个无边无际、装满云彩的蓝天大穹顶。",
+    "unit": 82
+  },
+  {
+    "id": 4090,
+    "word": "table",
+    "phonetic": "/ˈteɪbl/",
+    "summary": "四条腿顶着一个平平的板子，吃饭办公全靠它。",
+    "unit": 82
+  },
+  {
+    "id": 4091,
+    "word": "swift",
+    "phonetic": "/swɪft/",
+    "summary": "像闪电侠一样嗖的一下，反应极快、动作神速。",
+    "unit": 82
+  },
+  {
+    "id": 4092,
+    "word": "test",
+    "phonetic": "/test/",
+    "summary": "拿根红笔在试卷上打勾打叉，测验你的真实水平。",
+    "unit": 82
+  },
+  {
+    "id": 4093,
+    "word": "stair",
+    "phonetic": "/steə(r)/",
+    "summary": "一层又一层往上爬的台阶，踩上去咚咚作响。",
+    "unit": 82
+  },
+  {
+    "id": 4094,
+    "word": "their",
+    "phonetic": "/ðeə(r)/",
+    "summary": "属于那群人的、贴着他们专属标签的东西。",
+    "unit": 82
+  },
+  {
+    "id": 4095,
+    "word": "so",
+    "phonetic": "/səʊ/",
+    "summary": "程度深得不得了，或者顺理成章地“所以呢”。",
+    "unit": 82
+  },
+  {
+    "id": 4096,
+    "word": "street",
+    "phonetic": "/striːt/",
+    "summary": "连接城镇各处、两旁有房子的日常室外马路",
+    "unit": 82
+  },
+  {
+    "id": 4097,
+    "word": "throne",
+    "phonetic": "/θrəʊn/",
+    "summary": "国王或女王登基坐的高高在上的宝座",
+    "unit": 82
+  },
+  {
+    "id": 4098,
+    "word": "shut",
+    "phonetic": "/ʃʌt/",
+    "summary": "利落地把门、窗、眼睛等关上或合拢",
+    "unit": 82
+  },
+  {
+    "id": 4099,
+    "word": "throw",
+    "phonetic": "/θrəʊ/",
+    "summary": "用力把东西从手中扔出去或抛向空中",
+    "unit": 82
+  },
+  {
+    "id": 4100,
+    "word": "supper",
+    "phonetic": "/ˈsʌpər/",
+    "summary": "一天当中较轻松、家常的晚饭",
+    "unit": 82
+  },
+  {
+    "id": 4101,
+    "word": "someplace",
+    "phonetic": "/ˈsʌmpleɪs/",
+    "summary": "某个具体但不急着说出口的地方",
+    "unit": 83
+  },
+  {
+    "id": 4102,
+    "word": "skim",
+    "phonetic": "/skɪm/",
+    "summary": "快速掠过表面，如撇浮沫或一目十行读书",
+    "unit": 83
+  },
+  {
+    "id": 4103,
+    "word": "telephone",
+    "phonetic": "/ˈtelɪfəʊn/",
+    "summary": "远距离通过电线或信号传递声音的电话",
+    "unit": 83
+  },
+  {
+    "id": 4104,
+    "word": "stranger",
+    "phonetic": "/ˈstreɪndʒər/",
+    "summary": "完全不认识、面生的陌生人",
+    "unit": 83
+  },
+  {
+    "id": 4105,
+    "word": "sixteen",
+    "phonetic": "/ˌsɪksˈtiːn/",
+    "summary": "数字 16，代表充满青春气息的十六岁",
+    "unit": 83
+  },
+  {
+    "id": 4106,
+    "word": "therapy",
+    "phonetic": "/ˈθerəpi/",
+    "summary": "帮内心积压的垃圾做大扫除的心理或物理疗程",
+    "unit": 83
+  },
+  {
+    "id": 4107,
+    "word": "spectator",
+    "phonetic": "/ˈspekteɪtə(r)/",
+    "summary": "坐在台下只看不上场比赛的现场观众",
+    "unit": 83
+  },
+  {
+    "id": 4108,
+    "word": "though",
+    "phonetic": "/ðəʊ/",
+    "summary": "话锋一转的虽然但是，语气随意的不过",
+    "unit": 83
+  },
+  {
+    "id": 4109,
+    "word": "thirty",
+    "phonetic": "/ˈθɜːti/",
+    "summary": "代表迈入成熟稳重门槛的数字三十",
+    "unit": 83
+  },
+  {
+    "id": 4110,
+    "word": "think",
+    "phonetic": "/θɪŋk/",
+    "summary": "大脑飞速运转、在脑子里盘算琢磨的动作",
+    "unit": 83
+  },
+  {
+    "id": 4111,
+    "word": "song",
+    "phonetic": "/sɒŋ/",
+    "summary": "自带旋律、让人忍不住跟着哼唱的悦耳歌曲",
+    "unit": 83
+  },
+  {
+    "id": 4112,
+    "word": "sing",
+    "phonetic": "/sɪŋ/",
+    "summary": "张开嘴巴把心情用高低起伏的音符唱出来",
+    "unit": 83
+  },
+  {
+    "id": 4113,
+    "word": "these",
+    "phonetic": "/ðiːz/",
+    "summary": "手够得着、就在眼前的这几个复数人或物",
+    "unit": 83
+  },
+  {
+    "id": 4114,
+    "word": "them",
+    "phonetic": "/ðem/",
+    "summary": "把他们、她们、它们统统包圆的宾格代词",
+    "unit": 83
+  },
+  {
+    "id": 4115,
+    "word": "tide",
+    "phonetic": "/taɪd/",
+    "summary": "大海顺应月亮引力规律性涨落的潮水",
+    "unit": 83
+  },
+  {
+    "id": 4116,
+    "word": "sunset",
+    "phonetic": "/ˈsʌnset/",
+    "summary": "太阳落山时那漫天红霞的壮丽黄昏时刻",
+    "unit": 83
+  },
+  {
+    "id": 4117,
+    "word": "shower",
+    "phonetic": "/ˈʃaʊər/",
+    "summary": "从天而降的阵雨或者从头淋到脚的痛快冲澡",
+    "unit": 83
+  },
+  {
+    "id": 4118,
+    "word": "tale",
+    "phonetic": "/teɪl/",
+    "summary": "口耳相传、带点传奇色彩的老故事或传说",
+    "unit": 83
+  },
+  {
+    "id": 4119,
+    "word": "systematic",
+    "phonetic": "/ˌsɪstəˈmætɪk/",
+    "summary": "像精密机器一样井井有条、有套路的系统化做事",
+    "unit": 83
+  },
+  {
+    "id": 4120,
+    "word": "sportsman",
+    "phonetic": "/ˈspɔːrtsmən/",
+    "summary": "热爱运动、身材健美且讲究公平竞争的运动员",
+    "unit": 83
+  },
+  {
+    "id": 4121,
+    "word": "than",
+    "phonetic": "/ðæn/",
+    "summary": "硬核对比时夹在中间那个‘比……更……’的桥梁",
+    "unit": 83
+  },
+  {
+    "id": 4122,
+    "word": "tell",
+    "phonetic": "/tel/",
+    "summary": "把心里的话、秘密或指令痛快地讲给别人听",
+    "unit": 83
+  },
+  {
+    "id": 4123,
+    "word": "story",
+    "phonetic": "/ˈstɔːri/",
+    "summary": "有头有尾、引人入胜的故事或小说情节",
+    "unit": 83
+  },
+  {
+    "id": 4124,
+    "word": "smoke",
+    "phonetic": "/smoʊk/",
+    "summary": "燃烧时冒出的阵阵白烟或吸烟这个动作",
+    "unit": 83
+  },
+  {
+    "id": 4125,
+    "word": "thumb",
+    "phonetic": "/θʌm/",
+    "summary": "手掌旁边那个粗壮且至关重要的有力大拇指",
+    "unit": 83
+  },
+  {
+    "id": 4126,
+    "word": "suspend",
+    "phonetic": "/səˈspend/",
+    "summary": "像挂衣服一样，让某事暂时悬在半空中停下来",
+    "unit": 83
+  },
+  {
+    "id": 4127,
+    "word": "stand",
+    "phonetic": "/stænd/",
+    "summary": "双脚稳稳扎在地上，顶住压力不倒塌",
+    "unit": 83
+  },
+  {
+    "id": 4128,
+    "word": "there",
+    "phonetic": "/ðeə(r)/",
+    "summary": "手指头一指，那里的空间或远方",
+    "unit": 83
+  },
+  {
+    "id": 4129,
+    "word": "sleep",
+    "phonetic": "/sliːp/",
+    "summary": "关掉大脑电源，躺平进入梦乡充电",
+    "unit": 83
+  },
+  {
+    "id": 4130,
+    "word": "storage",
+    "phonetic": "/ˈstɔːrɪdʒ/",
+    "summary": "专门腾出来塞杂物或存数据的大仓库",
+    "unit": 83
+  },
+  {
+    "id": 4131,
+    "word": "slam",
+    "phonetic": "/slæm/",
+    "summary": "带着一肚子火，把门狠狠摔上的动作",
+    "unit": 83
+  },
+  {
+    "id": 4132,
+    "word": "Sunday",
+    "phonetic": "/ˈsʌndeɪ/",
+    "summary": "周末懒洋洋赖在床上不想醒来的周日",
+    "unit": 83
+  },
+  {
+    "id": 4133,
+    "word": "stay",
+    "phonetic": "/steɪ/",
+    "summary": "脚底像生了根一样，哪儿也不去留在这里",
+    "unit": 83
+  },
+  {
+    "id": 4134,
+    "word": "throat",
+    "phonetic": "/θrəʊt/",
+    "summary": "咽口水或感冒咳嗽时疼得难受的嗓子眼",
+    "unit": 83
+  },
+  {
+    "id": 4135,
+    "word": "spray",
+    "phonetic": "/spreɪ/",
+    "summary": "按压喷头，滋出一团密密麻麻的小水雾",
+    "unit": 83
+  },
+  {
+    "id": 4136,
+    "word": "thermometer",
+    "phonetic": "/θərˈmɑːmɪtər/",
+    "summary": "冷热的直观标尺，随时告诉你外面或身体到底几度。",
+    "unit": 83
+  },
+  {
+    "id": 4137,
+    "word": "ticket",
+    "phonetic": "/ˈtɪkɪt/",
+    "summary": "通往某个地方或某种资格的小纸片，也能变成违章罚单。",
+    "unit": 83
+  },
+  {
+    "id": 4138,
+    "word": "sting",
+    "phonetic": "/stɪŋ/",
+    "summary": "尖锐的刺痛感，像被蜜蜂扎了一下或者内心被狠狠刺伤。",
+    "unit": 83
+  },
+  {
+    "id": 4139,
+    "word": "teenager",
+    "phonetic": "/ˈtiːnˌeɪdʒər/",
+    "summary": "充满叛逆与朝气的青少年，年龄在13到19岁之间。",
+    "unit": 83
+  },
+  {
+    "id": 4140,
+    "word": "souvenir",
+    "phonetic": "/ˌsuːvəˈnɪr/",
+    "summary": "旅行买的纪念品，自带回忆杀的小物件。",
+    "unit": 83
+  },
+  {
+    "id": 4141,
+    "word": "tank",
+    "phonetic": "/tæŋk/",
+    "summary": "装液体的大罐子，或者战场上钢铁压阵的坦克。",
+    "unit": 83
+  },
+  {
+    "id": 4142,
+    "word": "snow",
+    "phonetic": "/snəʊ/",
+    "summary": "漫天飞舞的洁白雪花，让世界瞬间安静变冷。",
+    "unit": 83
+  },
+  {
+    "id": 4143,
+    "word": "skirt",
+    "phonetic": "/skɜːrt/",
+    "summary": "女生穿的裙子，走路时裙摆随风摇曳。",
+    "unit": 83
+  },
+  {
+    "id": 4144,
+    "word": "team",
+    "phonetic": "/tiːm/",
+    "summary": "劲往一处使的团队，一起并肩作战的伙伴。",
+    "unit": 83
+  },
+  {
+    "id": 4145,
+    "word": "starvation",
+    "phonetic": "/stɑːrˈveɪʃn/",
+    "summary": "极端严重的饥饿，甚至面临饿死的绝境。",
+    "unit": 83
   }
 ]

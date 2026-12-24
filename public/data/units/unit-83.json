@@ -1,0 +1,2056 @@
+[
+  {
+    "id": 4101,
+    "word": "someplace",
+    "phonetic": "/ˈsʌmpleɪs/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "某个具体但不急着说出口的地方",
+      "imagery": "你想找个地方安静地喝杯咖啡，脑子里有个模糊的去处，对朋友说：“咱们去个什么地方坐坐吧”，就是这个someplace。"
+    },
+    "usages": [
+      {
+        "chunk": "someplace warm",
+        "sentence": "I want to travel someplace warm this winter.",
+        "translation": "这个冬天我想去个暖和的地方旅游。",
+        "role": "修饰限定"
+      },
+      {
+        "chunk": "someplace quiet",
+        "sentence": "Let's go someplace quiet to talk about this.",
+        "translation": "我们去个安静的地方谈谈这个吧。",
+        "role": "地点选择"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "somewhere",
+        "tip": "意思完全一样，somewhere更常用，someplace语气更口语、更美式。"
+      },
+      {
+        "word": "something",
+        "tip": "someplace指地方，something指东西，千万别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "someplace",
+        "scenario": "口语中常用的“某个地方”，美式色彩更浓。"
+      },
+      {
+        "word": "somewhere",
+        "scenario": "最经典、书面和口语都通用的“某个地方”。"
+      }
+    ],
+    "memory_hook": "some（某个）加上place（地方），合起来就是“某个地方”，闭眼就能拼出来。",
+    "pos": "adv."
+  },
+  {
+    "id": 4102,
+    "word": "skim",
+    "phonetic": "/skɪm/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "快速掠过表面，如撇浮沫或一目十行读书",
+      "imagery": "用大勺子轻轻刮过刚煮沸的汤面，把厚厚的一层浮沫撇掉；或者拿一本厚书，眼睛像滑翔机一样快速扫过每一页标题抓重点。"
+    },
+    "usages": [
+      {
+        "chunk": "skim through",
+        "sentence": "I just had time to skim through the report before the meeting.",
+        "translation": "开会前我只有时间快速浏览了一下这份报告。",
+        "role": "速读文档"
+      },
+      {
+        "chunk": "skim milk",
+        "sentence": "My mother always drinks skim milk to keep fit.",
+        "translation": "我妈妈为了保持身材总是喝脱脂牛奶。",
+        "role": "食品加工"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "skin",
+        "tip": "把m换成n就是skin（皮肤），skim是撇浮沫/浏览，注意尾巴字母。"
+      },
+      {
+        "word": "skip",
+        "tip": "skip是跳过，skim是掠过/略读，别把跳和滑过弄混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "skim",
+        "scenario": "强调动作像在表面滑过，适用于撇油、快速略读。"
+      },
+      {
+        "word": "scan",
+        "scenario": "像扫描仪一样快速搜寻特定信息，带有明确目的性。"
+      }
+    ],
+    "memory_hook": "像小船（sk）在水面上滑（im），快速掠过表面就是skim。",
+    "pos": "v."
+  },
+  {
+    "id": 4103,
+    "word": "telephone",
+    "phonetic": "/ˈtelɪfəʊn/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "远距离通过电线或信号传递声音的电话",
+      "imagery": "老式电影里那种带转盘、或者插着长长电话线的座机，通过它你能把声音传到千里之外的另一个人的耳朵里。"
+    },
+    "usages": [
+      {
+        "chunk": "on the telephone",
+        "sentence": "She has been on the telephone for over an hour.",
+        "translation": "她煲电话粥已经有一个多小时了。",
+        "role": "通话状态"
+      },
+      {
+        "chunk": "telephone number",
+        "sentence": "Could you please give me your telephone number?",
+        "translation": "能给我一下你的电话号码吗？",
+        "role": "联系方式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "telegraph",
+        "tip": "前缀tele一样，telephon是传声音（电话），telegraph是传文字（电报）。"
+      },
+      {
+        "word": "microphone",
+        "tip": "后缀都是phone，micro是微风/放大，tele是远距离，合起来是麦克风和电话。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "telephone",
+        "scenario": "比较正式、完整的“电话”全称（现在日常多用 phone）。"
+      },
+      {
+        "word": "phone",
+        "scenario": "现代最口语、最高频的简称，几乎完全取代了telephone。"
+      }
+    ],
+    "memory_hook": "tele（远距离）加上phone（声音），把声音传到远方的机器就是电话。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4104,
+    "word": "stranger",
+    "phonetic": "/ˈstreɪndʒər/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "完全不认识、面生的陌生人",
+      "imagery": "走在异国他乡的街头，周围一张张面孔全都是第一次见，彼此毫无交集，擦肩而过时连眼神都不会多停留半秒。"
+    },
+    "usages": [
+      {
+        "chunk": "complete stranger",
+        "sentence": "He trusted a complete stranger with his luggage.",
+        "translation": "他居然把行李托付给了一个完全不认识的陌生人。",
+        "role": "完全不认识"
+      },
+      {
+        "chunk": "stranger to",
+        "sentence": "She is no stranger to hard work.",
+        "translation": "她对刻苦工作早就习以为常了（不是生面孔）。",
+        "role": "习以为常"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stronger",
+        "tip": "长得很像但中间不同，stronger是更强壮，stranger是陌生人。"
+      },
+      {
+        "word": "danger",
+        "tip": "押韵词，danger是危险，stranger是陌生人，离陌生人太近有时会有危险。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stranger",
+        "scenario": "指在社交或生活中完全不相识的局外人、生面孔。"
+      },
+      {
+        "word": "unknown",
+        "scenario": "更偏向形容身份或情况未知，不常直接指代活生生的人。"
+      }
+    ],
+    "memory_hook": "strange（奇怪的/陌生的）后面加er变成人，感觉很奇怪的生面孔就是陌生人。",
+    "pos": "n."
+  },
+  {
+    "id": 4105,
+    "word": "sixteen",
+    "phonetic": "/ˌsɪksˈtiːn/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "数字 16，代表充满青春气息的十六岁",
+      "imagery": "一个正值花季的高中生，坐在单车后座上迎着晚风，这是人生中最无畏又青涩的十六岁时光。"
+    },
+    "usages": [
+      {
+        "chunk": "sweet sixteen",
+        "sentence": "She celebrated her sweet sixteen birthday yesterday.",
+        "translation": "她昨天庆祝了她甜美的十六岁生日。",
+        "role": "青春年纪"
+      },
+      {
+        "chunk": "at sixteen",
+        "sentence": "He left his hometown to work at sixteen.",
+        "translation": "他在十六岁时就离开家乡去打工了。",
+        "role": "年龄节点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sixty",
+        "tip": "sixty是60，sixteen是16，青少年带-teen，整十数带-ty，千万别写混。"
+      },
+      {
+        "word": "seventh",
+        "tip": "完全不同的数字基数词，注意sixteen是6加10的组合。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sixteen",
+        "scenario": "纯粹的基数词16，或指代16岁。"
+      },
+      {
+        "word": "XVI",
+        "scenario": "罗马数字写法，常见于国王编号或世纪章节。"
+      }
+    ],
+    "memory_hook": "six（六）加上 teen（青少年后缀），6加10就是16岁。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 4106,
+    "word": "therapy",
+    "phonetic": "/ˈθerəpi/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "帮内心积压的垃圾做大扫除的心理或物理疗程",
+      "imagery": "你坐在咨询室舒服的沙发上，对着专业医生倾倒心里的苦水，积压的情绪像被温水慢慢洗净，整个人轻松下来。"
+    },
+    "usages": [
+      {
+        "chunk": "go to therapy",
+        "sentence": "Going to therapy has really helped me manage my anxiety.",
+        "translation": "去做心理治疗真的帮我控制住了焦虑。",
+        "role": "日常倾诉"
+      },
+      {
+        "chunk": "physical therapy",
+        "sentence": "After the surgery, he needs months of physical therapy.",
+        "translation": "手术后，他需要几个月的物理康复治疗。",
+        "role": "康复治疗"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "theory",
+        "tip": "字母o和a的位置不同。theory是“理论”，therapy是“治疗”，理论治不好病，得靠治疗。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "treatment",
+        "scenario": "泛指各种医疗手段，范围比therapy更广。"
+      },
+      {
+        "word": "counseling",
+        "scenario": "侧重于通过对话和心理辅导来解决问题。"
+      }
+    ],
+    "memory_hook": "谐音“赛人跑”，通过心理治疗让快崩溃的人重新赛跑，找回状态。",
+    "pos": "n."
+  },
+  {
+    "id": 4107,
+    "word": "spectator",
+    "phonetic": "/ˈspekteɪtə(r)/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "坐在台下只看不上场比赛的现场观众",
+      "imagery": "体育场看台上黑压压的人群，大家手里拿着应援棒，眼睛死死盯着场上的运动员，自己并不下场踢球。"
+    },
+    "usages": [
+      {
+        "chunk": "spectator sport",
+        "sentence": "Football is the world's most popular spectator sport.",
+        "translation": "足球是世界上最受欢迎的观赏性体育运动。",
+        "role": "体育观赏"
+      },
+      {
+        "chunk": "thousands of spectators",
+        "sentence": "Thousands of spectators cheered for the home team.",
+        "translation": "成千上万的观众为主队欢呼。",
+        "role": "现场呐喊"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "speculator",
+        "tip": "中间多了一个u。spectator是看比赛的“观众”，speculator是靠猜测发财的“投机商”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "audience",
+        "scenario": "通常指在室内听音乐会或看戏剧的“观众/听众”。"
+      },
+      {
+        "word": "viewer",
+        "scenario": "多指坐在屏幕前看电视或网络直播的“电视观众”。"
+      }
+    ],
+    "memory_hook": "词根spec是“看”，tator是人。坐在台下一直看比赛的人，就是现场观众。",
+    "pos": "n."
+  },
+  {
+    "id": 4108,
+    "word": "though",
+    "phonetic": "/ðəʊ/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "话锋一转的虽然但是，语气随意的不过",
+      "imagery": "你本来高高兴兴想出门，结果抬头一看外面乌云密布，嘴里自然而然蹦出一句：“不过，好像快下雨了啊。”"
+    },
+    "usages": [
+      {
+        "chunk": "even though",
+        "sentence": "Even though it was raining, we still went for a walk.",
+        "translation": "尽管当时在下雨，我们还是去散步了。",
+        "role": "让步转折"
+      },
+      {
+        "chunk": "..., though",
+        "sentence": "The movie was a bit long. I enjoyed it, though.",
+        "translation": "这电影是有点长。不过我挺喜欢的。",
+        "role": "句尾转折"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "through",
+        "tip": "through多了一个r，指“穿过”；though是转折“虽然”。"
+      },
+      {
+        "word": "thought",
+        "tip": "though后面加了ght变成了think的过去式“思考/想法”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "although",
+        "scenario": "意思和even though接近，但通常放在句首，比though更正式。"
+      },
+      {
+        "word": "however",
+        "scenario": "用在句首或独立成句，书面感和严肃感更强。"
+      }
+    ],
+    "memory_hook": "虽然(though)长得像through，但它不穿过，只是话锋一转来个“不过”。",
+    "pos": "conj. / adv."
+  },
+  {
+    "id": 4109,
+    "word": "thirty",
+    "phonetic": "/ˈθɜːti/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "代表迈入成熟稳重门槛的数字三十",
+      "imagery": "生日蛋糕上插着3和0两根蜡烛，标志着一个人褪去了二十岁的青涩，正式走向三十岁的人生新阶段。"
+    },
+    "usages": [
+      {
+        "chunk": "in one's thirties",
+        "sentence": "She started her own business in her thirties.",
+        "translation": "她在三十多岁时开始自己创业。",
+        "role": "年龄阶段"
+      },
+      {
+        "chunk": "thirty percent",
+        "sentence": "Prices have dropped by thirty percent.",
+        "translation": "价格已经下降了百分之三十。",
+        "role": "数字比例"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thirteen",
+        "tip": "不要把thirty（30）和thirteen（13）搞混，后缀-ty是整十，-teen是十几。"
+      },
+      {
+        "word": "dirty",
+        "tip": "首字母不同，dirty是“脏的”，thirty是“三十”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thirty",
+        "scenario": "基数词30本身。"
+      }
+    ],
+    "memory_hook": "三(three)后面加个ty就是整十的三十，千万别和十几的thirteen弄混了。",
+    "pos": "num."
+  },
+  {
+    "id": 4110,
+    "word": "think",
+    "phonetic": "/θɪŋk/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "大脑飞速运转、在脑子里盘算琢磨的动作",
+      "imagery": "你托着下巴，面对一道复杂的难题，脑子里像小电影一样闪过各种解决方案，最后拍大腿：“我想通了！”"
+    },
+    "usages": [
+      {
+        "chunk": "think about",
+        "sentence": "Let me think about your offer and get back to you.",
+        "translation": "让我想想你的提议，然后再给你答复。",
+        "role": "考虑盘算"
+      },
+      {
+        "chunk": "I think so",
+        "sentence": "Will it rain tomorrow? I think so.",
+        "translation": "明天会下雨吗？我想会的。",
+        "role": "表猜测"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thing",
+        "tip": "think最后是k（动词思考），thing最后是g（名词东西）。"
+      },
+      {
+        "word": "sink",
+        "tip": "把首字母th换成s，think是“想”，sink是“下沉”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "believe",
+        "scenario": "表达内心坚信的看法，比单纯的think更有底气。"
+      },
+      {
+        "word": "consider",
+        "scenario": "比think更正式，指仔细斟酌、权衡利弊。"
+      }
+    ],
+    "memory_hook": "脑子里想(think)的各种事情(thing)，尾巴一个发k一个发g。",
+    "pos": "v."
+  },
+  {
+    "id": 4111,
+    "word": "song",
+    "phonetic": "/sɒŋ/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "自带旋律、让人忍不住跟着哼唱的悦耳歌曲",
+      "imagery": "戴上耳机走在下班晚高峰的街头，耳边正好切到一首戳心坎的歌，你情不自禁跟着节奏晃起了脑袋。"
+    },
+    "usages": [
+      {
+        "chunk": "pop song",
+        "sentence": "This pop song has been stuck in my head all day.",
+        "translation": "这首流行歌曲我整天都在单曲循环。",
+        "role": "流行音乐"
+      },
+      {
+        "chunk": "write a song",
+        "sentence": "He spent the whole night trying to write a song.",
+        "translation": "他花了一整夜试图写一首歌。",
+        "role": "创作音乐"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sing",
+        "tip": "sing是动词“唱歌”，song是名词“歌曲”，别张冠李戴。"
+      },
+      {
+        "word": "long",
+        "tip": "把s换成l，song是“歌”，long是“长的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "track",
+        "scenario": "现代年轻人常用来指专辑里的一首单曲。"
+      },
+      {
+        "word": "tune",
+        "scenario": "侧重好听的曲调、旋律。"
+      }
+    ],
+    "memory_hook": "唱歌(sing)的名词形式就是歌(song)，元音从i变成了o。",
+    "pos": "n."
+  },
+  {
+    "id": 4112,
+    "word": "sing",
+    "phonetic": "/sɪŋ/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "张开嘴巴把心情用高低起伏的音符唱出来",
+      "imagery": "在KTV里握着话筒，把压抑的情感通过高音宣泄出来，全场的朋友都在为你鼓掌尖叫。"
+    },
+    "usages": [
+      {
+        "chunk": "sing along",
+        "sentence": "Everyone in the stadium started to sing along.",
+        "translation": "体育场里的所有人都跟着大合唱起来。",
+        "role": "随乐哼唱"
+      },
+      {
+        "chunk": "sing a song",
+        "sentence": "Can you sing a song for us at the party?",
+        "translation": "你能在派对上给我们唱首歌吗？",
+        "role": "开口唱歌"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "song",
+        "tip": "sing是动词“唱”，song是名词“歌”。"
+      },
+      {
+        "word": "sin",
+        "tip": "sing去掉ng就是“罪过”，唱歌可不是犯罪。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chant",
+        "scenario": "指有节奏地齐声吟唱或呐喊，多用于宗教或球场应援。"
+      },
+      {
+        "word": "hum",
+        "scenario": "闭着嘴巴哼曲子，声音很小。"
+      }
+    ],
+    "memory_hook": "张开嘴巴把i（爱）唱出来，这就是sing（唱歌）。",
+    "pos": "v."
+  },
+  {
+    "id": 4113,
+    "word": "these",
+    "phonetic": "/ðiːz/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "手够得着、就在眼前的这几个复数人或物",
+      "imagery": "你指着桌上一堆好吃的苹果对朋友说：“这些全都是我今天刚买的，快尝尝！”"
+    },
+    "usages": [
+      {
+        "chunk": "these days",
+        "sentence": "These days, everyone is obsessed with short videos.",
+        "translation": "这些天，大家都沉迷于短视频。",
+        "role": "时下最近"
+      },
+      {
+        "chunk": "all of these",
+        "sentence": "You can choose any of these books you like.",
+        "translation": "这些书你喜欢哪本就可以选哪本。",
+        "role": "复数指示"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "this",
+        "tip": "this是单数“这个”，these是复数“这些”，e比i发音更长。"
+      },
+      {
+        "word": "those",
+        "tip": "these指近处的“这些”，those指远处的“那些”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "the current",
+        "scenario": "指当前的、眼下的事物，更偏正式。"
+      }
+    ],
+    "memory_hook": "this（这个）变复数就成了these（这些），长元音ee代表有很多个。",
+    "pos": "pron. / adj."
+  },
+  {
+    "id": 4114,
+    "word": "them",
+    "phonetic": "/ðem/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "把他们、她们、它们统统包圆的宾格代词",
+      "imagery": "你站在远处看着那群嬉笑打闹的小伙伴，用手指着他们对同伴说：“不用管他们，我们走我们的。”"
+    },
+    "usages": [
+      {
+        "chunk": "tell them",
+        "sentence": "If they ask, just tell them the truth.",
+        "translation": "如果他们问起，直接把真相告诉他们就行。",
+        "role": "动作对象"
+      },
+      {
+        "chunk": "with them",
+        "sentence": "I really enjoy spending time with them.",
+        "translation": "我真的很喜欢和他们在一起度过时光。",
+        "role": "伴随群体"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "they",
+        "tip": "they是主格“他们”（做主语），them是宾格“他们”（做宾语）。"
+      },
+      {
+        "word": "then",
+        "tip": "them最后是m（他们），then最后是n（然后）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "those people",
+        "scenario": "直白地指代那一群人。"
+      }
+    ],
+    "memory_hook": "they的主格变形到后面做宾语就成了them，尾音m代表把这群人全收下。",
+    "pos": "pron."
+  },
+  {
+    "id": 4115,
+    "word": "tide",
+    "phonetic": "/taɪd/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "大海顺应月亮引力规律性涨落的潮水",
+      "imagery": "你站在沙滩上看着海水一点点漫过脚踝，又缓缓退回深海，大自然的呼吸感扑面而来。"
+    },
+    "usages": [
+      {
+        "chunk": "high tide",
+        "sentence": "We need to leave before the high tide comes in.",
+        "translation": "我们得在涨潮前离开这里。",
+        "role": "涨潮时刻"
+      },
+      {
+        "chunk": "turn the tide",
+        "sentence": "Their secret weapon helped turn the tide of the game.",
+        "translation": "他们的秘密武器帮助扭转了比赛的局势。",
+        "role": "扭转乾坤"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tie",
+        "tip": "tide多了个d，tie是“领带/系上”，tide是“潮汐”。"
+      },
+      {
+        "word": "time",
+        "tip": "把d换成m，tide是“潮水”，time是“时间”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "current",
+        "scenario": "指海里或河里定向流动的“水流”，而不是整体涨落。"
+      },
+      {
+        "word": "trend",
+        "scenario": "比喻义的“大趋势、潮流”。"
+      }
+    ],
+    "memory_hook": "太（ta）爱掉（ide）眼泪了，就像大海的潮水一样说涨就涨说落就落。",
+    "pos": "n."
+  },
+  {
+    "id": 4116,
+    "word": "sunset",
+    "phonetic": "/ˈsʌnset/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "太阳落山时那漫天红霞的壮丽黄昏时刻",
+      "imagery": "想象夕阳像一颗融化的咸蛋黄缓缓沉入地平线，把天空染成金黄与紫红色，空气里带着一天结束的宁静。"
+    },
+    "usages": [
+      {
+        "chunk": "at sunset",
+        "sentence": "We reached the mountain top just at sunset.",
+        "translation": "我们刚好在日落时分登上了山顶。",
+        "role": "时间点"
+      },
+      {
+        "chunk": "sunset glow",
+        "sentence": "The sunset glow over the ocean was breathtaking.",
+        "translation": "海面上的晚霞美得令人窒息。",
+        "role": "复合名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sunrise",
+        "tip": "sun-+rise（升起），代表日出；而sunset是-set（落下），注意区分升与落。"
+      },
+      {
+        "word": "subset",
+        "tip": "虽然结尾都是set，但开头是sub-（子集），和太阳毫无关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sunset",
+        "scenario": "指太阳落山的具体天文现象或傍晚时刻。"
+      },
+      {
+        "word": "dusk",
+        "scenario": "指太阳刚落山、天色渐暗的昏黑傍晚，带有朦胧感。"
+      },
+      {
+        "word": "nightfall",
+        "scenario": "指夜幕降临的那一瞬间，偏向天黑的动作。"
+      }
+    ],
+    "memory_hook": "sun（太阳）加上 set（西沉落下），太阳落下去的地方不就是日落吗？",
+    "pos": "n."
+  },
+  {
+    "id": 4117,
+    "word": "shower",
+    "phonetic": "/ˈʃaʊər/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "从天而降的阵雨或者从头淋到脚的痛快冲澡",
+      "imagery": "脑海中浮现两幅画面：要么是毫无防备时突然哗啦啦下起来的阵雨，要么是浴室里打开花洒水流哗哗冲刷身体的放松。"
+    },
+    "usages": [
+      {
+        "chunk": "take a shower",
+        "sentence": "I usually take a shower before going to bed.",
+        "translation": "我通常在睡觉前洗个澡。",
+        "role": "日常动作"
+      },
+      {
+        "chunk": "heavy shower",
+        "sentence": "A heavy shower caught us on the way home.",
+        "translation": "我们在回家的路上遇到了暴雨。",
+        "role": "天气状况"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "power",
+        "tip": "只有首字母p和s的区别，power是力量，shower是淋浴或阵雨，别看错。"
+      },
+      {
+        "word": "flower",
+        "tip": "fl变成sh，flower是花，shower是水流，洗澡可不能用花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shower",
+        "scenario": "指时间短、来得快去得也快的阵雨或冲澡。"
+      },
+      {
+        "word": "rain",
+        "scenario": "指一般的下雨，时间可长可短，范围更广。"
+      },
+      {
+        "word": "bath",
+        "scenario": "指在浴缸里泡澡，比shower更悠闲、时间更长。"
+      }
+    ],
+    "memory_hook": "show（展示）加 er，想象你在浴室里痛快地冲水，向大家展示水花四溅的快乐。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4118,
+    "word": "tale",
+    "phonetic": "/teɪl/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "口耳相传、带点传奇色彩的老故事或传说",
+      "imagery": "老爷爷坐在摇椅上，旁边围着一堆孩子，绘声绘色地讲着很久以前流传下来的民间传奇或奇妙故事。"
+    },
+    "usages": [
+      {
+        "chunk": "fairy tale",
+        "sentence": "Every child loves listening to a fairy tale.",
+        "translation": "每个小孩子都喜欢听童话故事。",
+        "role": "固定搭配"
+      },
+      {
+        "chunk": "tell a tale",
+        "sentence": "His flushed face told a tale of embarrassment.",
+        "translation": "他涨红的脸说明了一切尴尬。",
+        "role": "引申义"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tail",
+        "tip": "音标完全一样！tail是动物的‘尾巴’，tale是‘故事’，注意i和l的位置。"
+      },
+      {
+        "word": "sale",
+        "tip": "首字母s变成t，sale是大减价，tale是故事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tale",
+        "scenario": "侧重于口口相传、带有一点传奇色彩或虚构成分的故事。"
+      },
+      {
+        "word": "story",
+        "scenario": "最通用的词，可以指真实或虚构的任何长短故事。"
+      },
+      {
+        "word": "legend",
+        "scenario": "指流传极广、带有神话色彩的英雄传奇或历史传说。"
+      }
+    ],
+    "memory_hook": "读音像‘特儿’，想象特别的故事（tale）往往都有特别的尾巴（tail）结尾。",
+    "pos": "n."
+  },
+  {
+    "id": 4119,
+    "word": "systematic",
+    "phonetic": "/ˌsɪstəˈmætɪk/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "像精密机器一样井井有条、有套路的系统化做事",
+      "imagery": "一个优秀的图书馆管理员把成千上万本书按类、按编号整整齐齐码放在书架上，完全没有一丝杂乱，每一步都有条不紊。"
+    },
+    "usages": [
+      {
+        "chunk": "systematic approach",
+        "sentence": "We need a systematic approach to solve this problem.",
+        "translation": "我们需要用系统化的方法来解决这个问题。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "systematic training",
+        "sentence": "Athletes require systematic training to win medals.",
+        "translation": "运动员需要经过系统的训练才能赢得奖牌。",
+        "role": "专业训练"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "somatic",
+        "tip": "少了大半个单词，somatic是生物学上的‘体细胞的’，不要混淆。"
+      },
+      {
+        "word": "automatic",
+        "tip": "后缀一样是-matic，但automatic是自动的，systematic是有系统的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "systematic",
+        "scenario": "强调按部就班、有条理、有组织的方法。"
+      },
+      {
+        "word": "methodical",
+        "scenario": "偏向形容人做事很有条理、极其细致有步骤。"
+      },
+      {
+        "word": "organized",
+        "scenario": "大白话，指安排得井井有条、很有秩序的。"
+      }
+    ],
+    "memory_hook": "来自 system（系统）的形容词，带上 -atic 就像给系统装上了发动机，超级有条理。",
+    "pos": "adj."
+  },
+  {
+    "id": 4120,
+    "word": "sportsman",
+    "phonetic": "/ˈspɔːrtsmən/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "热爱运动、身材健美且讲究公平竞争的运动员",
+      "imagery": "一个穿着运动服、皮肤晒成健康小麦色的阳光大男孩，在球场上挥汗如雨，输了比赛也大方跟对手握手言和。"
+    },
+    "usages": [
+      {
+        "chunk": "true sportsman",
+        "sentence": "He showed the spirit of a true sportsman.",
+        "translation": "他展现了真正的运动员精神。",
+        "role": "精神品质"
+      },
+      {
+        "chunk": "famous sportsman",
+        "sentence": "The famous sportsman signed an autograph for the boy.",
+        "translation": "那个著名的运动员给小男孩签了名。",
+        "role": "人物称谓"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spokesman",
+        "tip": "spoke（发言）+ man，是‘发言人’，而sportsman是运动健将，千万别看错中间的词根。"
+      },
+      {
+        "word": "businessmam",
+        "tip": "商人是businessman，搞体育的是sportsman。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sportsman",
+        "scenario": "指男运动员，尤指擅长户外或竞技体育的人。"
+      },
+      {
+        "word": "athlete",
+        "scenario": "更专业、更广泛的‘运动员’称呼，男女通用。"
+      },
+      {
+        "word": "player",
+        "scenario": "泛指各项球类或游戏中的‘选手、玩家’。"
+      }
+    ],
+    "memory_hook": "sport（运动）+ man（男人），爱运动的男人不就是运动健将吗？",
+    "pos": "n."
+  },
+  {
+    "id": 4121,
+    "word": "than",
+    "phonetic": "/ðæn/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "硬核对比时夹在中间那个‘比……更……’的桥梁",
+      "imagery": "你手里拿着一个大苹果，朋友手里拿着一个更大的西瓜，你指着它们说‘这个比那个大’，中间那只指向对比的手就是 than。"
+    },
+    "usages": [
+      {
+        "chunk": "more than",
+        "sentence": "I like reading more than watching TV.",
+        "translation": "我喜欢读书胜过看电视。",
+        "role": "程度比较"
+      },
+      {
+        "chunk": "taller than",
+        "sentence": "He is much taller than his brother.",
+        "translation": "他比他弟弟高得多。",
+        "role": "身高对比"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "then",
+        "tip": "e代表时间线上的‘然后、当时’；a代表比较中的‘比……’，一字之差意思大变。"
+      },
+      {
+        "word": "that",
+        "tip": "that是‘那个’，than是‘比’，别在句型里写串了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "than",
+        "scenario": "用于形容词或副词比较级之后的固定对照词。"
+      },
+      {
+        "word": "compared to",
+        "scenario": "意思也是和……相比，常用于句首或句尾，更加书面。"
+      },
+      {
+        "word": "in contrast with",
+        "scenario": "强调强烈的对比差异，多用于议论文。"
+      }
+    ],
+    "memory_hook": "比（than）较时要用字母 a（啊，原来你比我高！），而不是表示然后的 e。",
+    "pos": "prep. / conj."
+  },
+  {
+    "id": 4122,
+    "word": "tell",
+    "phonetic": "/tel/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "把心里的话、秘密或指令痛快地讲给别人听",
+      "imagery": "你神秘兮兮地把朋友拉到耳边，把刚刚打听到的八卦小声告诉他：‘我跟你讲个秘密……’。"
+    },
+    "usages": [
+      {
+        "chunk": "tell a lie",
+        "sentence": "It is wrong to tell a lie to your parents.",
+        "translation": "对父母撒谎是不对的。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "tell the truth",
+        "sentence": "Promise me you will tell the truth.",
+        "translation": "答应我你会说实话。",
+        "role": "核心短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tall",
+        "tip": "a代表身高高（tall），e代表说话讲故事（tell）。"
+      },
+      {
+        "word": "bell",
+        "tip": "首字母b变成t，bell是门铃，tell是告诉。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tell",
+        "scenario": "侧重于向某人‘讲述、告诉’具体信息，常带双宾语。"
+      },
+      {
+        "word": "say",
+        "scenario": "侧重于‘说’出的话语本身，不一定有听众。"
+      },
+      {
+        "word": "speak",
+        "scenario": "强调‘说话’这一动作能力或发表正式演讲。"
+      }
+    ],
+    "memory_hook": "听音联想：特儿（tell）总是喜欢把秘密告诉别人。",
+    "pos": "v."
+  },
+  {
+    "id": 4123,
+    "word": "story",
+    "phonetic": "/ˈstɔːri/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "有头有尾、引人入胜的故事或小说情节",
+      "imagery": "睡前妈妈打开绘本，翻开画着森林和小动物的那一页，开始娓娓道来一个充满奇幻色彩的小故事。"
+    },
+    "usages": [
+      {
+        "chunk": "tell a story",
+        "sentence": "Grandma used to tell a story every night.",
+        "translation": "奶奶过去常常每晚讲一个故事。",
+        "role": "经典搭配"
+      },
+      {
+        "chunk": "short story",
+        "sentence": "I love reading science fiction short stories.",
+        "translation": "我喜欢读科幻短篇小说。",
+        "role": "文体分类"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "store",
+        "tip": "store是商店，story是故事，千万别把买东西的店当成故事书。"
+      },
+      {
+        "word": "history",
+        "tip": "history（历史）包含了 story，历史本质上就是人类经历过的大故事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "story",
+        "scenario": "最日常的词，指虚构的或是真实的叙事故事。"
+      },
+      {
+        "word": "tale",
+        "scenario": "偏向民间传说、带有传奇色彩的故事。"
+      },
+      {
+        "word": "fiction",
+        "scenario": "特指虚构的小说类文学作品。"
+      }
+    ],
+    "memory_hook": "历史（history）的前面去掉 hi，剩下的就是人类世代流传的 story（故事）。",
+    "pos": "n."
+  },
+  {
+    "id": 4124,
+    "word": "smoke",
+    "phonetic": "/smoʊk/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "燃烧时冒出的阵阵白烟或吸烟这个动作",
+      "imagery": "远处的屋顶袅袅升起做饭的炊烟，或者一个人正拿着烟吞云吐雾，空气中弥漫着一股呛人的烟雾气味。"
+    },
+    "usages": [
+      {
+        "chunk": "thick smoke",
+        "sentence": "Thick smoke was pouring out of the kitchen window.",
+        "translation": "浓烟正从厨房窗户滚滚冒出。",
+        "role": "灾害场景"
+      },
+      {
+        "chunk": "no smoking",
+        "sentence": "Please remember that this is a no smoking area.",
+        "translation": "请记住这里是无烟区。",
+        "role": "公共标识"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "smile",
+        "tip": "m后面是o和k（smoke烟），而smile是微笑（l代表嘴角上扬），大不相同。"
+      },
+      {
+        "word": "spoke",
+        "tip": "把m换成p，spoke是speak的过去式（说话），注意辨认。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "smoke",
+        "scenario": "指火焰燃烧产生的烟雾，或指抽烟的行为。"
+      },
+      {
+        "word": "fume",
+        "scenario": "多指汽车尾气或工厂排放的刺鼻有害毒烟。"
+      },
+      {
+        "word": "vapor",
+        "scenario": "指水蒸气或温和的气雾，没有烧焦的味道。"
+      }
+    ],
+    "memory_hook": "s（死）+ moke（魔窟），着火冒烟（smoke）的地方就像魔窟一样可怕。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4125,
+    "word": "thumb",
+    "phonetic": "/θʌm/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "手掌旁边那个粗壮且至关重要的有力大拇指",
+      "imagery": "当你给朋友点赞时，竖起来的那根粗粗的、灵活的手指头就是 thumb，它也是人类抓握东西的核心支柱。"
+    },
+    "usages": [
+      {
+        "chunk": "thumbs up",
+        "sentence": "Everyone gave the project a big thumbs up.",
+        "translation": "每个人都对这个项目竖起了大拇指点赞。",
+        "role": "手势表达"
+      },
+      {
+        "chunk": "under someone's thumb",
+        "sentence": "He is completely under his boss's thumb.",
+        "translation": "他完全受制于他的老板（被拿捏）。",
+        "role": "高级习语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dumb",
+        "tip": "开头的字母不同，dumb是哑的（b不发音），thumb是拇指（b也不发音）。"
+      },
+      {
+        "word": "tumor",
+        "tip": "长相有点像，但tumor是医学上的肿瘤，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thumb",
+        "scenario": "特指手部最粗壮的那根大拇指。"
+      },
+      {
+        "word": "finger",
+        "scenario": "泛指除大拇指之外的其余四根手指，有时也总称手指。"
+      },
+      {
+        "word": "toe",
+        "scenario": "虽然都是肢体末端，但toe指的是脚趾头。"
+      }
+    ],
+    "memory_hook": "注意结尾的 b 是不发音的哑巴字母，想象大拇指（thumb）像个粗壮的萝卜头站着。",
+    "pos": "n."
+  },
+  {
+    "id": 4126,
+    "word": "suspend",
+    "phonetic": "/səˈspend/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "像挂衣服一样，让某事暂时悬在半空中停下来",
+      "imagery": "想象你在衣柜里把一件衣服挂在挂钩上，不上不下。引申为把比赛、合同、职务或者账号“悬挂”暂停，不让它继续进行。"
+    },
+    "usages": [
+      {
+        "chunk": "suspend a license",
+        "sentence": "The police had to suspend his driver's license after the accident.",
+        "translation": "事故发生后，警察不得不吊销了他的驾照。",
+        "role": "暂时取消"
+      },
+      {
+        "chunk": "suspend operations",
+        "sentence": "The factory decided to suspend operations during the severe storm.",
+        "translation": "工厂决定在特大暴风雨期间暂停运营。",
+        "role": "暂停营业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "expend",
+        "tip": "ex-（向外）+ pend，意思是“花钱、消耗”，而sus-是“悬挂”，千万别混淆。"
+      },
+      {
+        "word": "depend",
+        "tip": "de-（向下）+ pend，意思是“依靠、取决于”，像藤蔓向下挂在树上。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pause",
+        "scenario": "通常指短暂、主动地暂停动作（如按播放键暂停）。"
+      },
+      {
+        "word": "halt",
+        "scenario": "带有强烈的戛然而止意味，通常是整体、突然地停下。"
+      }
+    ],
+    "memory_hook": "前缀sus（在……下面）加pend（悬挂），像一盏灯挂在天花板下，暂时用不到就先挂着停用。",
+    "pos": "v."
+  },
+  {
+    "id": 4127,
+    "word": "stand",
+    "phonetic": "/stænd/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "双脚稳稳扎在地上，顶住压力不倒塌",
+      "imagery": "想象一个人像桩子一样笔直地戳在地面上，任凭风吹雨打就是不肯倒下。引申为“站立、忍受、立场”等含义。"
+    },
+    "usages": [
+      {
+        "chunk": "stand a chance",
+        "sentence": "Without enough practice, we don't stand a chance of winning the game.",
+        "translation": "没有足够的练习，我们根本没有机会赢得比赛。",
+        "role": "有希望"
+      },
+      {
+        "chunk": "stand out",
+        "sentence": "Her bright red dress made her stand out in the crowd.",
+        "translation": "她鲜艳的红裙子使她在人群中十分显眼。",
+        "role": "突出"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "start",
+        "tip": "中间字母是r不是n，start是开始，stand是站立。"
+      },
+      {
+        "word": "spend",
+        "tip": "辅音字母不同，spend是花钱、度过时间。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tolerate",
+        "scenario": "指能够忍受令人不快的事物，比stand更加正式和书面。"
+      },
+      {
+        "word": "endure",
+        "scenario": "强调在艰难困苦中长期坚持、忍耐。"
+      }
+    ],
+    "memory_hook": "最基础的生存词汇，双脚像柱子（stan-）一样死死钉在地上，顶天立地。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4128,
+    "word": "there",
+    "phonetic": "/ðeə(r)/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "手指头一指，那里的空间或远方",
+      "imagery": "你站在原地，伸出食指指向远处的路标或建筑物，嘴里说“就在那儿”。它专门用来给对话双方定位一个不在身边的地点。"
+    },
+    "usages": [
+      {
+        "chunk": "over there",
+        "sentence": "You can find the coffee machine right over there.",
+        "translation": "你可以在那边直接找到咖啡机。",
+        "role": "在那边"
+      },
+      {
+        "chunk": "there is / there are",
+        "sentence": "There are many things to do in this city.",
+        "translation": "这座城市有很多事情可以做。",
+        "role": "存在句型"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "their",
+        "tip": "同音词。their表示“他们的”，带r表示归属，there表示“那里”。"
+      },
+      {
+        "word": "they're",
+        "tip": "they are的缩写，中间有撇号表示省略。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "at that place",
+        "scenario": "口语或书面中具体指代某个特定地点的冗长说法。"
+      }
+    ],
+    "memory_hook": "跟here（这里）长得几乎一样，把h换成t就变成了远处的“那里”。",
+    "pos": "adv. / pron."
+  },
+  {
+    "id": 4129,
+    "word": "sleep",
+    "phonetic": "/sliːp/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "关掉大脑电源，躺平进入梦乡充电",
+      "imagery": "忙碌了一整天后，整个人像一滩泥一样瘫在软绵绵的床上，眼皮沉重合上，呼吸变得均匀深沉，进入彻彻底底的放松状态。"
+    },
+    "usages": [
+      {
+        "chunk": "fall asleep",
+        "sentence": "I was so exhausted that I fell asleep on the couch.",
+        "translation": "我太累了，竟然在沙发上睡着了。",
+        "role": "睡着"
+      },
+      {
+        "chunk": "sleep on it",
+        "sentence": "Don't make a decision now; sleep on it and tell me tomorrow.",
+        "translation": "现在别做决定，睡一觉考虑一下，明天告诉我。",
+        "role": "留到第二天决定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sweep",
+        "tip": "sweep是拿扫帚“清扫”，中间字母是w，而sleep是“睡觉”，中间是双e。"
+      },
+      {
+        "word": "slippery",
+        "tip": "词形相似但意思是“滑的”，别和睡觉搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "snooze",
+        "scenario": "指小睡、打盹，或者是闹钟的贪睡功能。"
+      },
+      {
+        "word": "slumber",
+        "scenario": "多用于文学色彩较浓的场景，指安详的睡眠。"
+      }
+    ],
+    "memory_hook": "两个“e”就像紧闭着的两只眼睛，安安静静地躺在枕头上睡觉。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4130,
+    "word": "storage",
+    "phonetic": "/ˈstɔːrɪdʒ/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "专门腾出来塞杂物或存数据的大仓库",
+      "imagery": "家里东西太多塞不下了，统统搬进地下室或者租个自助仓库码得整整齐齐；或者手机里塞满照片的内存空间。"
+    },
+    "usages": [
+      {
+        "chunk": "storage space",
+        "sentence": "Our new apartment has a lot of built-in storage space.",
+        "translation": "我们的新公寓有大量的内置储物空间。",
+        "role": "储物空间"
+      },
+      {
+        "chunk": "cloud storage",
+        "sentence": "I usually back up all my important files to cloud storage.",
+        "translation": "我通常把所有重要文件备份到云端存储。",
+        "role": "云存储"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cottage",
+        "tip": "后缀都是-age，但cottage是“村舍、小屋”，storage是“储藏”。"
+      },
+      {
+        "word": "shortage",
+        "tip": "形近词。shortage是“短缺、不够”，storage是“仓库、存储”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "warehouse",
+        "scenario": "侧重指大型的商业货物仓库。"
+      },
+      {
+        "word": "archive",
+        "scenario": "侧重指历史文件、档案的长期保存处。"
+      }
+    ],
+    "memory_hook": "store（储存）加上名词后缀-age，就是放东西的仓库或内存空间。",
+    "pos": "n."
+  },
+  {
+    "id": 4131,
+    "word": "slam",
+    "phonetic": "/slæm/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "带着一肚子火，把门狠狠摔上的动作",
+      "imagery": "吵完架后怒气冲冲地离开，一把抓过房门用力一甩，“砰”的一声巨响震耳欲聋。这种充满情绪、带劲儿的猛力撞击就是 slam。"
+    },
+    "usages": [
+      {
+        "chunk": "slam the door",
+        "sentence": "He got angry and slammed the door behind him.",
+        "translation": "他生气了，砰地一声摔上门走了。",
+        "role": "摔门"
+      },
+      {
+        "chunk": "slam down",
+        "sentence": "She slammed the phone down in complete frustration.",
+        "translation": "她气急败坏地把电话狠狠挂断。",
+        "role": "重重放下"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "slim",
+        "tip": "元音字母a变成i，slim是“苗条的”，slam是“狠狠摔上”。"
+      },
+      {
+        "word": "swam",
+        "tip": "swim的过去式，意思是游泳，别看错字母顺序。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bang",
+        "scenario": "强调发出巨大的撞击声，不一定带人的情绪。"
+      },
+      {
+        "word": "shut",
+        "scenario": "普通的关门，动作轻柔，完全没有slam那种生气的感觉。"
+      }
+    ],
+    "memory_hook": "发音听起来就很暴力，像是一巴掌（sl-）重重打在门（-am）上。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4132,
+    "word": "Sunday",
+    "phonetic": "/ˈsʌndeɪ/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "周末懒洋洋赖在床上不想醒来的周日",
+      "imagery": "不用早起打卡，阳光斜照进客厅，空气里弥漫着咖啡香和彻底放松的松弛感，这是打工人一周中最宝贵的充电日。"
+    },
+    "usages": [
+      {
+        "chunk": "Sunday roast",
+        "sentence": "In the UK, many families enjoy a traditional Sunday roast together.",
+        "translation": "在英国，许多家庭习惯一起享用传统的周日烤肉大餐。",
+        "role": "传统周日大餐"
+      },
+      {
+        "chunk": "Sunday morning",
+        "sentence": "She loves reading books in a quiet café on Sunday mornings.",
+        "translation": "她喜欢在周日早晨的安静咖啡馆里看书。",
+        "role": "周日早晨"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "Monday",
+        "tip": "Mon-是周一，Sun-是周日，千万别把太阳天当成上班天。"
+      },
+      {
+        "word": "sundae",
+        "tip": "同音词。sundae是指冰淇淋圣代，拼写后面多了一个e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weekend",
+        "scenario": "泛指包含周六和周日在内的整个周末。"
+      }
+    ],
+    "memory_hook": "Sun（太阳）加上day（日子），太阳高照的休闲日，也就是星期天。",
+    "pos": "n."
+  },
+  {
+    "id": 4133,
+    "word": "stay",
+    "phonetic": "/steɪ/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "脚底像生了根一样，哪儿也不去留在这里",
+      "imagery": "朋友叫你出去嗨，你看了看外面的暴雨摇摇头说“我还是呆在家里吧”。这种拒绝挪窝、保持原状的状态就是 stay。"
+    },
+    "usages": [
+      {
+        "chunk": "stay tuned",
+        "sentence": "Stay tuned for more updates on this breaking news story.",
+        "translation": "请继续关注此突发新闻的后续报道。",
+        "role": "保持关注"
+      },
+      {
+        "chunk": "stay up late",
+        "sentence": "If you stay up late tonight, you will be exhausted tomorrow.",
+        "translation": "如果你今晚熬夜，明天就会筋疲力尽。",
+        "role": "熬夜"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "stray",
+        "tip": "多了一个r，stray意思是“迷路、流浪的”，而stay是“呆着”。"
+      },
+      {
+        "word": "say",
+        "tip": "少了一个t，say是“说”，stay是“停留”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "remain",
+        "scenario": "比stay更加正式，常用于书面语中表示“依然保持某种状态”。"
+      },
+      {
+        "word": "linger",
+        "scenario": "指因依依不舍而慢慢逗留、不愿离去。"
+      }
+    ],
+    "memory_hook": "st（站着不动）加上ay，就是稳稳地呆在原地不走。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4134,
+    "word": "throat",
+    "phonetic": "/θrəʊt/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "咽口水或感冒咳嗽时疼得难受的嗓子眼",
+      "imagery": "感冒发烧时，吞咽一口唾液都像刀割一样剧烈疼痛的那个身体部位，也就是食物和空气共同经过的咽喉要道。"
+    },
+    "usages": [
+      {
+        "chunk": "sore throat",
+        "sentence": "Drinking warm honey water really helps soothe a sore throat.",
+        "translation": "喝温蜂蜜水确实有助于缓解喉咙痛。",
+        "role": "喉咙痛"
+      },
+      {
+        "chunk": "clear one's throat",
+        "sentence": "He cleared his throat before starting the presentation.",
+        "translation": "他在开始演讲前清了清嗓子。",
+        "role": "清嗓子"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "threat",
+        "tip": "形近词。threat是“威胁”，而throat带有字母o和t，是“喉咙”。"
+      },
+      {
+        "word": "throw",
+        "tip": "throw是“扔”，别把这两个词的拼写搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "neck",
+        "scenario": "指整个脖子的外部结构，而throat专指喉咙内部通道。"
+      }
+    ],
+    "memory_hook": "里面包含ee的发音部位，想象感冒时卡在嗓子眼里（throat）的那口痰。",
+    "pos": "n."
+  },
+  {
+    "id": 4135,
+    "word": "spray",
+    "phonetic": "/spreɪ/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "按压喷头，滋出一团密密麻麻的小水雾",
+      "imagery": "夏天热的时候拿一瓶矿泉水喷雾往脸上一按，细密的水珠立刻呈扇形飞溅开来，扑面一阵清凉。喷香水、杀虫剂也是这个动作。"
+    },
+    "usages": [
+      {
+        "chunk": "spray paint",
+        "sentence": "The artist used spray paint to create a colorful mural on the wall.",
+        "translation": "艺术家用喷漆在墙上创作了一幅色彩斑斓的壁画。",
+        "role": "喷漆"
+      },
+      {
+        "chunk": "hair spray",
+        "sentence": "She used some hair spray to keep her curls in place all day.",
+        "translation": "她用了一些发胶来让卷发整天保持固定形状。",
+        "role": "定型喷雾"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tray",
+        "tip": "首字母不同，tray是“托盘”，spray是“喷射”。"
+      },
+      {
+        "word": "spread",
+        "tip": "spread意思是“摊开、涂抹”，别跟spray的喷雾搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "splash",
+        "scenario": "指水花四溅、水泼出来的粗鲁动作，不如spray细腻均匀。"
+      },
+      {
+        "word": "sprinkle",
+        "scenario": "指像撒盐或下小雨那样零星地洒落下。"
+      }
+    ],
+    "memory_hook": "就像按压喷雾瓶时发出的声音“丝-派（spray）”，细密的水雾瞬间喷出。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4136,
+    "word": "thermometer",
+    "phonetic": "/θərˈmɑːmɪtər/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "冷热的直观标尺，随时告诉你外面或身体到底几度。",
+      "imagery": "想象一根细长的玻璃管，里面的红线随着温度的上升慢慢往上爬，或者腋下夹着一支冰凉的体温计等待结果。"
+    },
+    "usages": [
+      {
+        "chunk": "check the thermometer",
+        "sentence": "I checked the thermometer and realized it was freezing outside.",
+        "translation": "我看了一下温度计，发现外面冷得要命。",
+        "role": "查看气温"
+      },
+      {
+        "chunk": "digital thermometer",
+        "sentence": "The nurse used a digital thermometer to take his temperature.",
+        "translation": "护士用电子体温计给他量了体温。",
+        "role": "医疗器械"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thermos",
+        "tip": "少了个meter，意思是保温瓶。都有thermo（热）开头，别混淆。"
+      },
+      {
+        "word": "diameter",
+        "tip": "结尾都是meter（测量），但diameter是直径，前面是dia（穿过）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thermometer",
+        "scenario": "测温度的专业标准仪器。"
+      },
+      {
+        "word": "temp gauge",
+        "scenario": "多用于汽车或机械上的温度表。"
+      }
+    ],
+    "memory_hook": "热的词根thermo加上表示计量的meter，合起来就是量热的工具——温度计。",
+    "pos": "n."
+  },
+  {
+    "id": 4137,
+    "word": "ticket",
+    "phonetic": "/ˈtɪkɪt/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "通往某个地方或某种资格的小纸片，也能变成违章罚单。",
+      "imagery": "你手里攥着一张去迪士尼的入场券，或者车窗上突然被夹了一张交警贴的红色违章罚单。"
+    },
+    "usages": [
+      {
+        "chunk": "buy a ticket",
+        "sentence": "We need to buy tickets online in advance.",
+        "translation": "我们需要提前在网上买票。",
+        "role": "买票"
+      },
+      {
+        "chunk": "speeding ticket",
+        "sentence": "He got a speeding ticket for driving too fast.",
+        "translation": "他因为开得太快吃了一张超速罚单。",
+        "role": "违章罚单"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thicket",
+        "tip": "多了一个h，变成灌木丛了。记口诀：票（ticket）上面不能长树枝（h）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ticket",
+        "scenario": "最日常的票据、车票、门票或罚单。"
+      },
+      {
+        "word": "pass",
+        "scenario": "通常指通行的通行证、季票或免费通行卡。"
+      }
+    ],
+    "memory_hook": "出国旅游第一步，掏钱买ticket（门票/车票），要是违章了还得交罚单ticket。",
+    "pos": "n."
+  },
+  {
+    "id": 4138,
+    "word": "sting",
+    "phonetic": "/stɪŋ/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "尖锐的刺痛感，像被蜜蜂扎了一下或者内心被狠狠刺伤。",
+      "imagery": "一只大黄蜂突然蛰了你的手背，那种瞬间火辣辣的刺痛，或者谎言被戳穿时心如刀割的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "stung by a bee",
+        "sentence": "My arm hurts because I was stung by a bee.",
+        "translation": "我的胳膊很疼，因为被蜜蜂蛰了。",
+        "role": "被虫蛰"
+      },
+      {
+        "chunk": "eyes sting",
+        "sentence": "The smoke from the campfire made my eyes sting.",
+        "translation": "营火的烟熏得我的眼睛刺痛。",
+        "role": "灼痛感"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "string",
+        "tip": "多了一个r，变成细绳子了。没有r的sting才是刺痛。"
+      },
+      {
+        "word": "swing",
+        "tip": "w代表摇摆，ng结尾。sting是t（像针一样扎），别搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sting",
+        "scenario": "特指昆虫叮咬或局部火辣辣的刺痛。"
+      },
+      {
+        "word": "smart",
+        "scenario": "也可以表示伤口火辣辣地疼（口语常用）。"
+      }
+    ],
+    "memory_hook": "字母t像一根针，st-i-ng（死钉），针扎进来当然会刺痛。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4139,
+    "word": "teenager",
+    "phonetic": "/ˈtiːnˌeɪdʒər/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "充满叛逆与朝气的青少年，年龄在13到19岁之间。",
+      "imagery": "一个戴着耳机、斜背双肩包的高中生，正靠在墙上玩手机，对大人的唠叨充满不耐烦。"
+    },
+    "usages": [
+      {
+        "chunk": "teenager today",
+        "sentence": "Most teenagers nowadays spend hours on social media.",
+        "translation": "现在的大多数青少年花几个小时在社交媒体上。",
+        "role": "青少年群体"
+      },
+      {
+        "chunk": "raise a teenager",
+        "sentence": "Raising a teenager can be quite challenging for parents.",
+        "translation": "对父母来说，抚养一个青少年相当具有挑战性。",
+        "role": "育儿阶段"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "manager",
+        "tip": "后缀虽然都是ager，但意思完全不同，manager是经理。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "teenager",
+        "scenario": "标准的13-19岁青少年称呼。"
+      },
+      {
+        "word": "adolescent",
+        "scenario": "更书面、更学术的青春期少年用词。"
+      }
+    ],
+    "memory_hook": "年龄带-teen（13到19）的岁数（age）加上人后缀er，合起来就是青少年。",
+    "pos": "n."
+  },
+  {
+    "id": 4140,
+    "word": "souvenir",
+    "phonetic": "/ˌsuːvəˈnɪr/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "旅行买的纪念品，自带回忆杀的小物件。",
+      "imagery": "你在海边小店买的一个贝壳风铃，或者冰箱上贴满的各地磁贴，看到它们就能想起当年的旅程。"
+    },
+    "usages": [
+      {
+        "chunk": "buy souvenirs",
+        "sentence": "We stopped at a local shop to buy some souvenirs.",
+        "translation": "我们在当地小店停下来买了一些纪念品。",
+        "role": "买纪念品"
+      },
+      {
+        "chunk": "keep as a souvenir",
+        "sentence": "I kept the ticket stub as a souvenir of the concert.",
+        "translation": "我把票根留作那场音乐会的纪念。",
+        "role": "留作纪念"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "severe",
+        "tip": "拼写完全不同，severe是严重的，souvenir是纪念品，发音也差很远。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "souvenir",
+        "scenario": "旅行带回的实体纪念品。"
+      },
+      {
+        "word": "memento",
+        "scenario": "更偏向用来怀念某人或某事的纪念物。"
+      }
+    ],
+    "memory_hook": "谐音“谁喂你儿”->旅游回来买给儿子的纪念品（souvenir）。",
+    "pos": "n."
+  },
+  {
+    "id": 4141,
+    "word": "tank",
+    "phonetic": "/tæŋk/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "装液体的大罐子，或者战场上钢铁压阵的坦克。",
+      "imagery": "加油站地下巨大的储油罐，或者水族馆里装着鲨鱼的巨型玻璃水箱，再或者是游戏里血厚抗揍的坦克职业。"
+    },
+    "usages": [
+      {
+        "chunk": "gas tank",
+        "sentence": "We need to fill up the gas tank before the road trip.",
+        "translation": "自驾游之前我们需要把油箱加满。",
+        "role": "汽车油箱"
+      },
+      {
+        "chunk": "fish tank",
+        "sentence": "My little brother loves watching fish swim in the tank.",
+        "translation": "我弟弟喜欢看鱼缸里游来游去的鱼。",
+        "role": "鱼缸"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thank",
+        "tip": "把中间的g换成h就成了谢谢（thank），千万别把“谢谢油箱”写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tank",
+        "scenario": "大容积的储水/油罐或装甲坦克。"
+      },
+      {
+        "word": "container",
+        "scenario": "更宽泛的容器统称。"
+      }
+    ],
+    "memory_hook": "太（tan）空（k）里装大水箱，或者坦克像个铁大罐子。",
+    "pos": "n."
+  },
+  {
+    "id": 4142,
+    "word": "snow",
+    "phonetic": "/snəʊ/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "漫天飞舞的洁白雪花，让世界瞬间安静变冷。",
+      "imagery": "清晨拉开窗帘，发现外面房顶、树枝全被厚厚白雪覆盖，踩上去发出咯吱咯吱的声响。"
+    },
+    "usages": [
+      {
+        "chunk": "heavy snow",
+        "sentence": "The airport was closed due to heavy snow.",
+        "translation": "机场因为大雪关闭了。",
+        "role": "大雪天气"
+      },
+      {
+        "chunk": "it is snowing",
+        "sentence": "Look outside! It is finally snowing.",
+        "translation": "看外面！终于下雪了。",
+        "role": "正在下雪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "slow",
+        "tip": "l代表慢，n代表下雪（snow），别把下雪写成慢吞吞的slow。"
+      },
+      {
+        "word": "show",
+        "tip": "h开头是展示，n开头是下雪。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "snow",
+        "scenario": "自然的雪或下雪动作。"
+      },
+      {
+        "word": "blizzard",
+        "scenario": "指狂风暴雪、暴风雪天气。"
+      }
+    ],
+    "memory_hook": "s（像蜿蜒的路）+ now（现在）= 现在路上全下满了雪（snow）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4143,
+    "word": "skirt",
+    "phonetic": "/skɜːrt/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "女生穿的裙子，走路时裙摆随风摇曳。",
+      "imagery": "一条色彩明丽的百褶短裙挂在衣柜里，穿上它在阳光下转个圈，青春气息扑面而来。"
+    },
+    "usages": [
+      {
+        "chunk": "wear a skirt",
+        "sentence": "She loves wearing skirts in the summer.",
+        "translation": "她夏天喜欢穿裙子。",
+        "role": "穿裙子"
+      },
+      {
+        "chunk": "long skirt",
+        "sentence": "She paired a white T-shirt with a long black skirt.",
+        "translation": "她用一件白T恤搭配了一条黑色长裙。",
+        "role": "长裙"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shirt",
+        "tip": "sh开头是上衣（衬衫），sk开头是下装（裙子），差之毫厘谬以千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "skirt",
+        "scenario": "泛指各种半身裙。"
+      },
+      {
+        "word": "dress",
+        "scenario": "指连衣裙（上下一体的裙子）。"
+      }
+    ],
+    "memory_hook": "注意和shirt（衬衫）区分，skirt带k，穿上它去踢（kick）球不可能，只能穿裙子。",
+    "pos": "n."
+  },
+  {
+    "id": 4144,
+    "word": "team",
+    "phonetic": "/tiːm/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "劲往一处使的团队，一起并肩作战的伙伴。",
+      "imagery": "篮球场上击掌呐喊的五个人，或者办公室里围着白板激烈讨论方案的项目小组。"
+    },
+    "usages": [
+      {
+        "chunk": "team work",
+        "sentence": "Good team work is essential for completing this project.",
+        "translation": "良好的团队合作对完成这个项目至关重要。",
+        "role": "团队合作"
+      },
+      {
+        "chunk": "join the team",
+        "sentence": "We are excited to welcome him to our team.",
+        "translation": "我们很高兴欢迎他加入我们的团队。",
+        "role": "加入团队"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cream",
+        "tip": "把t换成cr就是奶油，读音也很像。"
+      },
+      {
+        "word": "steam",
+        "tip": "加上s就是蒸汽（steam），别漏掉了首字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "team",
+        "scenario": "强调协作的运动队、工作组。"
+      },
+      {
+        "word": "group",
+        "scenario": "偏向普通的群体、小组，不一定有强协作。"
+      }
+    ],
+    "memory_hook": "Together Everyone Achieves More（共同努力成就更多），取首字母就是TEAM。",
+    "pos": "n."
+  },
+  {
+    "id": 4145,
+    "word": "starvation",
+    "phonetic": "/stɑːrˈveɪʃn/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "极端严重的饥饿，甚至面临饿死的绝境。",
+      "imagery": "灾区难民骨瘦如柴的双手，或者几天没吃饭时胃部痉挛、眼前发黑的极度饥饿状态。"
+    },
+    "usages": [
+      {
+        "chunk": "die of starvation",
+        "sentence": "Many refugees were close to death from starvation.",
+        "translation": "许多难民因极度饥饿濒临死亡。",
+        "role": "饥饿致死"
+      },
+      {
+        "chunk": "face starvation",
+        "sentence": "The drought caused crop failures, leaving thousands facing starvation.",
+        "translation": "旱灾导致农作物绝收，成千上万的人面临饥饿威胁。",
+        "role": "面临饥荒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "station",
+        "tip": "长得像车站（station），但前面多了一个star（星星），千万别把火车站和挨饿搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "starvation",
+        "scenario": "长期严重缺粮导致的饥饿/饿死。"
+      },
+      {
+        "word": "famine",
+        "scenario": "大范围的饥荒。"
+      }
+    ],
+    "memory_hook": "starve（挨饿）的名词形式，连星星（star）都看不到的绝境，只有极度饥饿（starvation）。",
+    "pos": "n."
+  }
+]
