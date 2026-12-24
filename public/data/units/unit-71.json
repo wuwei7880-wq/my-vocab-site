@@ -1,0 +1,1966 @@
+[
+  {
+    "id": 3501,
+    "word": "kilometer",
+    "phonetic": "/kɪˈlɒmɪtə(r)/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "衡量长途跋涉的刻度，一千米的距离",
+      "imagery": "公路边绿色的里程碑上写着数字，汽车飞驰而过，窗外的路标显示距离目的地还有最后五个千米。"
+    },
+    "usages": [
+      {
+        "chunk": "per kilometer",
+        "sentence": "The car consumes about 7 liters of fuel per hundred kilometers.",
+        "translation": "这辆车百公里油耗大约为7升。",
+        "role": "计量单位搭配"
+      },
+      {
+        "chunk": "several kilometers away",
+        "sentence": "The nearest convenience store is several kilometers away.",
+        "translation": "最近的便利店在几公里外。",
+        "role": "距离描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "millimeter",
+        "tip": "milli前缀代表千分之一毫米，kilo代表千倍，注意前缀的量级差异。"
+      },
+      {
+        "word": "centimeter",
+        "tip": "centi代表厘米，也是度量衡单词，后缀相同但前缀表示百分之一。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kilometer",
+        "scenario": "国际通用的公制长度单位千米（公里）。"
+      },
+      {
+        "word": "mile",
+        "scenario": "英美常用的英里单位，一英里约等于1.6公里。"
+      }
+    ],
+    "memory_hook": "kilo（千）+ meter（米），一千米就是kilometer（公里），理科生秒懂。",
+    "pos": "n."
+  },
+  {
+    "id": 3502,
+    "word": "manner",
+    "phonetic": "/ˈmænə(r)/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "举手投足间的教养分寸，做事的方法态度",
+      "imagery": "餐桌上细嚼慢咽不发出声音，出门主动给老人扶电梯，这种刻在骨子里的礼貌和行为举止让人如沐春风。"
+    },
+    "usages": [
+      {
+        "chunk": "good manners",
+        "sentence": "It is considered good manners to say thank you when helped.",
+        "translation": "得到帮助时说谢谢被认为是有礼貌的表现。",
+        "role": "复数表礼貌"
+      },
+      {
+        "chunk": "in a manner of speaking",
+        "sentence": "He is a genius, in a manner of speaking.",
+        "translation": "从某种意义上说，他是个天才。",
+        "role": "固定习语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "matter",
+        "tip": "matter中间是tt，意思是事情或重要，manner中间是nn，意思是礼貌或方式。"
+      },
+      {
+        "word": "manual",
+        "tip": "manual是手册或体力的，词根相似但后缀完全不同，不可张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "manner",
+        "scenario": "复数形式指人的礼仪教养，单数指做事的方法。"
+      },
+      {
+        "word": "behavior",
+        "scenario": "更广泛的、客观的个人行为举止表现。"
+      }
+    ],
+    "memory_hook": "男人（man）要有ner（内涵），注重举止礼貌（manner）才受人尊重。",
+    "pos": "n."
+  },
+  {
+    "id": 3503,
+    "word": "inn",
+    "phonetic": "/ɪn/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "荒野深处的小酒馆客栈，带着江湖气与炉火",
+      "imagery": "大雪纷飞的冬夜，路边挂着一盏昏暗的灯笼，推开木门，里面飘出烤肉和麦芽酒的香味，旅人在此围炉夜话。"
+    },
+    "usages": [
+      {
+        "chunk": "country inn",
+        "sentence": "We stayed at a cozy country inn over the weekend.",
+        "translation": "周末我们住在一个舒适的乡村小客栈里。",
+        "role": "特色住宿"
+      },
+      {
+        "chunk": "historic inn",
+        "sentence": "This old inn has been welcoming travelers for centuries.",
+        "translation": "这家老客栈几个世纪以来一直在接待旅人。",
+        "role": "历史景致"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "in",
+        "tip": "in是介词‘在……里面’，inn是个名词小客栈，双写n才指能住店的旅馆。"
+      },
+      {
+        "word": "pin",
+        "tip": "pin是大头针，前面多了一个字母p，千万别把客栈当成针扎了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inn",
+        "scenario": "带有浓郁传统和地方特色的温馨小客栈、乡村旅店。"
+      },
+      {
+        "word": "hotel",
+        "scenario": "现代化的、标准且规模宏大的大型酒店。"
+      }
+    ],
+    "memory_hook": "双n就像两张床，旅人走累了就进（in）这个小客栈（inn）住下。",
+    "pos": "n."
+  },
+  {
+    "id": 3504,
+    "word": "loan",
+    "phonetic": "/ləʊn/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "好借好还的资金拆借，背上利息的银行贷款",
+      "imagery": "坐在银行柜台前签下一厚沓文件，把一笔巨款先拿来买房，接下来每个月都要为了还这笔负债而努力工作。"
+    },
+    "usages": [
+      {
+        "chunk": "apply for a loan",
+        "sentence": "They are planning to apply for a bank loan to buy a house.",
+        "translation": "他们正计划申请银行贷款来买房。",
+        "role": "银行业务搭配"
+      },
+      {
+        "chunk": "pay off a loan",
+        "sentence": "It took him five years to completely pay off his student loan.",
+        "translation": "他花了五年时间才把助学贷款全部还清。",
+        "role": "还款动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lone",
+        "tip": "lone是孤单的，少了字母a，指孤零零的一个人，和贷款毫无关系。"
+      },
+      {
+        "word": "lawn",
+        "tip": "lawn草坪中间是w，而loan中间是oa，千万别把借钱写成在草坪上散步。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "loan",
+        "scenario": "正规的、通常需要支付利息的商业或个人贷款。"
+      },
+      {
+        "word": "debt",
+        "scenario": "侧重点在于欠下的整体债务和亏空状态。"
+      }
+    ],
+    "memory_hook": "l（来）oan（噢岸），没钱上岸了，只能找银行贷个款（loan）周转。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3505,
+    "word": "man",
+    "phonetic": "/mæn/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "成年男子，也代表人类统称或镇守岗位。",
+      "imagery": "一个孔武有力的成年男子站在岗位上，双手紧握控制杆，时刻准备应对突发状况。脑海中浮现顶天立地的男子汉以及“坚守阵地”的动作感。"
+    },
+    "usages": [
+      {
+        "chunk": "man the station",
+        "sentence": "Someone needs to man the station while we take a break.",
+        "translation": "我们休息时得有人来坚守这个岗位。",
+        "role": "动词用法"
+      },
+      {
+        "chunk": "all men",
+        "sentence": "All men are created equal.",
+        "translation": "人人生而平等。",
+        "role": "泛指人类"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "men",
+        "tip": "复数形式把a变成e，千万别把单数写成复数。"
+      },
+      {
+        "word": "mean",
+        "tip": "多了一个e，意思是吝啬的或打算，千万别和man混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "guy",
+        "scenario": "口语中更常用来指代某个男士或小伙子。"
+      },
+      {
+        "word": "human",
+        "scenario": "指代人类整体时更正式。"
+      }
+    ],
+    "memory_hook": "男人（man）不仅是顶天立地的男子汉，还能当动词去镇守岗位。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3506,
+    "word": "itself",
+    "phonetic": "/ɪtˈself/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "它自己，事物本身的内在线条和自然状态。",
+      "imagery": "一只小猫正在舔舐它自己的爪子，这种动作完全是出于动物的本能，不借外力。画面中聚焦在“事物自身独立存在”的静谧感。"
+    },
+    "usages": [
+      {
+        "chunk": "by itself",
+        "sentence": "The door closed by itself in the old house.",
+        "translation": "旧房子里的门自己关上了。",
+        "role": "无人操作"
+      },
+      {
+        "chunk": "speak for itself",
+        "sentence": "His outstanding work speaks for itself.",
+        "translation": "他出色的工作成果不言自明。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "himself",
+        "tip": "前缀不同，himself指他自己，itself指无生命或动物自己。"
+      },
+      {
+        "word": "it's",
+        "tip": "带有撇号是it is的缩写，千万不要把反身代词写错成it's."
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "personally",
+        "scenario": "强调亲力亲为。"
+      },
+      {
+        "word": "alone",
+        "scenario": "侧重孤单，而itself侧重事物自身属性。"
+      }
+    ],
+    "memory_hook": "it加self就是它自己，像照镜子看到它自己本体一样自然。",
+    "pos": "pron."
+  },
+  {
+    "id": 3507,
+    "word": "hospitable",
+    "phonetic": "/ˈhɒspɪtəbl/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "好客热情的，环境舒适宜人的。",
+      "imagery": "主人一见到客人就笑脸相迎，端茶倒水、嘘寒问暖，把家布置得像五星级酒店一样温馨舒服。脑海中满溢着温暖招待的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "hospitable host",
+        "sentence": "The hospitable host welcomed us with open arms.",
+        "translation": "热情好客的主人张开双臂欢迎我们。",
+        "role": "形容人"
+      },
+      {
+        "chunk": "hospitable climate",
+        "sentence": "This region has a warm and hospitable climate.",
+        "translation": "这个地区拥有温暖宜人的气候。",
+        "role": "形容环境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hospital",
+        "tip": "虽然前半部分像医院，但hospitable意思是好客的，可别翻译成医院风。"
+      },
+      {
+        "word": "hesitant",
+        "tip": "拼写容易和犹豫不决的hesitant搞混，注意词根不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "welcoming",
+        "scenario": "日常口语中更常用的热情欢迎。"
+      },
+      {
+        "word": "genial",
+        "scenario": "偏书面语的亲切友好。"
+      }
+    ],
+    "memory_hook": "hospital（医院）旁边住着好客（hospitable）的人，随时准备热心接待你。",
+    "pos": "adj."
+  },
+  {
+    "id": 3508,
+    "word": "hour",
+    "phonetic": "/ˈaʊə(r)/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "一小时，钟表上滴答流逝的六十分钟时间切片。",
+      "imagery": "盯着挂钟上的秒针转了一圈又一圈，分针慢吞吞挪动了一个大格，整整六十分钟悄然流逝。手中握着计时器感受时间的重量。"
+    },
+    "usages": [
+      {
+        "chunk": "for an hour",
+        "sentence": "I have been waiting for you for an hour.",
+        "translation": "我已经等你整整一个小时了。",
+        "role": "时长统计"
+      },
+      {
+        "chunk": "at the eleventh hour",
+        "sentence": "They reached an agreement at the eleventh hour.",
+        "translation": "他们在最后关头达成了一致。",
+        "role": "紧急关头"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "our",
+        "tip": "读音一模一样，但our是我们的，hour开头有个寂静的h表示小时。"
+      },
+      {
+        "word": "sour",
+        "tip": "只差一个字母s，sour是酸的，千万别写串了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sixty minutes",
+        "scenario": "具体的六十分钟计量。"
+      },
+      {
+        "word": "time",
+        "scenario": "泛指更宏观的时间概念。"
+      }
+    ],
+    "memory_hook": "开头的h不发音，听起来跟我们的（our）一样，但它代表一个小时。",
+    "pos": "n."
+  },
+  {
+    "id": 3509,
+    "word": "keyboard",
+    "phonetic": "/ˈkiːbɔːd/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "键盘，打字敲击或弹奏乐器的方块按键面板。",
+      "imagery": "双手十指如飞地在电脑黑白按键上疯狂敲击，伴随着清脆的咔哒声，屏幕上跳出密密麻麻的文字。或者坐在电子琴前弹奏黑白琴键。"
+    },
+    "usages": [
+      {
+        "chunk": "wireless keyboard",
+        "sentence": "I prefer using a compact wireless keyboard for work.",
+        "translation": "我办公时更喜欢用紧凑的无线键盘。",
+        "role": "电脑外设"
+      },
+      {
+        "chunk": "play the keyboard",
+        "sentence": "He plays the keyboard in a local rock band.",
+        "translation": "他在一支本地乐队里弹奏键盘乐器。",
+        "role": "乐器演奏"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cupboard",
+        "tip": "结尾都是board，但cupboard是碗橱，千万别把键盘当成橱柜。"
+      },
+      {
+        "word": "keypad",
+        "tip": "keypad通常指电话或密码器上的小按盘，keyboard是指全尺寸键盘。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "keypad",
+        "scenario": "小型按键面板。"
+      },
+      {
+        "word": "control panel",
+        "scenario": "侧重控制面板功能。"
+      }
+    ],
+    "memory_hook": "key（钥匙/关键）加上board（木板/面板），就是满是按键的键盘面板。",
+    "pos": "n."
+  },
+  {
+    "id": 3510,
+    "word": "hunger",
+    "phonetic": "/ˈhʌŋɡə(r)/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "饥饿感，内心深处对食物或某种渴望的空虚煎熬。",
+      "imagery": "深夜肚子饿得咕咕直叫，胃里空空如getImage像有一团火在烧，满脑子只想着热腾腾的炸鸡和披萨。那种身体被掏空的渴望感。"
+    },
+    "usages": [
+      {
+        "chunk": "hunger and poverty",
+        "sentence": "The charity aims to end hunger and poverty worldwide.",
+        "translation": "这家慈善机构旨在消除全球的饥饿与贫困。",
+        "role": "生存饥饿"
+      },
+      {
+        "chunk": "hunger for success",
+        "sentence": "He has a strong hunger for success and recognition.",
+        "translation": "他内心对成功和认可有着强烈的渴望。",
+        "role": "抽象渴望"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "angry",
+        "tip": "字母相似但顺序不同，angry是生气，hunger是饥饿。"
+      },
+      {
+        "word": "hamburger",
+        "tip": "虽然都能联想到吃，但hamburger是汉堡包，hunger是饿意。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "appetite",
+        "scenario": "侧重食欲。"
+      },
+      {
+        "word": "craving",
+        "scenario": "侧重对某特定食物的强烈嘴馋。"
+      }
+    ],
+    "memory_hook": "肚子饿（hunger）得直叫时，看到汉堡（hamburger）口水直流。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3511,
+    "word": "lip",
+    "phonetic": "/lɪp/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "嘴唇，嘴巴边缘或任何容器边缘的唇状突起。",
+      "imagery": "抿起嘴唇涂口红的动作，或者咖啡杯口那一圈略微外翻的边缘。脑海中聚焦在“边缘、线条”的触感。"
+    },
+    "usages": [
+      {
+        "chunk": "bite one's lip",
+        "sentence": "She bit her lip nervously while waiting for the results.",
+        "translation": "她等待结果时紧张地咬着嘴唇。",
+        "role": "肢体动作"
+      },
+      {
+        "chunk": "lip service",
+        "sentence": "We need real actions, not just lip service.",
+        "translation": "我们需要实际行动，而不是嘴上说说。",
+        "role": "口头应付"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "leap",
+        "tip": "leap是跳跃，中间变成ea，读音和意思完全不一样。"
+      },
+      {
+        "word": "lamp",
+        "tip": "灯泡lamp和嘴唇lip形近，注意中间元音字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "edge",
+        "scenario": "容器边缘的通用说法。"
+      },
+      {
+        "word": "rim",
+        "scenario": "指杯子或轮子圆形的边缘。"
+      }
+    ],
+    "memory_hook": "小小的lip（嘴唇）不仅能说话，还能表达嘴上功夫。",
+    "pos": "n."
+  },
+  {
+    "id": 3512,
+    "word": "legend",
+    "phonetic": "/ˈledʒənd/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "传奇人物，广为流传的英雄故事或地图图例。",
+      "imagery": "聚光灯下，满头白发的摇滚老兵弹着电吉他，台下几万名粉丝顶礼膜拜。他就是活着的传奇。或者地图角落那个解释符号的图例框。"
+    },
+    "usages": [
+      {
+        "chunk": "living legend",
+        "sentence": "In the world of football, he is a living legend.",
+        "translation": "在足球世界里，他是一个活着的传奇。",
+        "role": "传奇人物"
+      },
+      {
+        "chunk": "legend has it",
+        "sentence": "Legend has it that a treasure is buried in the cave.",
+        "translation": "传说这个山洞里埋藏着宝藏。",
+        "role": "固定传说句型"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ledger",
+        "tip": "账本ledger看起来很像，注意中间是dg还是nd。"
+      },
+      {
+        "word": "lego",
+        "tip": "乐高积木lego和legend毫无关系，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "myth",
+        "scenario": "神话传说，不一定是真的。"
+      },
+      {
+        "word": "icon",
+        "scenario": "时代偶像或代表人物。"
+      }
+    ],
+    "memory_hook": "传奇（legend）故事里的人，都是能被载入史册的顶尖人物。",
+    "pos": "n."
+  },
+  {
+    "id": 3513,
+    "word": "jeans",
+    "phonetic": "/dʒiːnz/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "牛仔裤，耐磨舒适、怎么搭都不会出错的经典裤装。",
+      "imagery": "周末出门随手套上一条洗得发白的蓝色牛仔裤，踩着帆布鞋，轻松自在。脑海中浮现厚实耐磨的丹宁布料质感。"
+    },
+    "usages": [
+      {
+        "chunk": "pair of jeans",
+        "sentence": "I need to buy a new pair of jeans for the weekend.",
+        "translation": "我需要为周末买一条新牛仔裤。",
+        "role": "衣物搭配"
+      },
+      {
+        "chunk": "blue jeans",
+        "sentence": "He wore a white t-shirt and blue jeans.",
+        "translation": "他穿着一件白T恤和蓝色牛仔裤。",
+        "role": "经典穿搭"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "genes",
+        "tip": "基因genes和牛仔裤jeans同音，拼写时千万别把裤子写成基因。"
+      },
+      {
+        "word": "beans",
+        "tip": "豆子beans只把首字母换成b，形近但意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "denims",
+        "scenario": "泛指丹宁布服装。"
+      },
+      {
+        "word": "trousers",
+        "scenario": "偏英式的正装裤子统称。"
+      }
+    ],
+    "memory_hook": "基因（genes）和牛仔裤（jeans）发音一模一样，但你可不能把基因穿在腿上。",
+    "pos": "n."
+  },
+  {
+    "id": 3514,
+    "word": "lend",
+    "phonetic": "/lend/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "借出，把自己的东西暂时给别人用一段时间。",
+      "imagery": "朋友急需用钱或者雨伞，你大方地从口袋掏出钱或把伞递给对方，心里想着过几天记得还我。手心向外给出的动作感。"
+    },
+    "usages": [
+      {
+        "chunk": "lend a hand",
+        "sentence": "Could you lend a hand and help me move this sofa?",
+        "translation": "你能搭把手帮我搬一下这个沙发吗？",
+        "role": "提供帮助"
+      },
+      {
+        "chunk": "lend money",
+        "sentence": "Never lend money to close friends if you want to keep them.",
+        "translation": "如果你想保住友谊，千万别借钱给挚友。",
+        "role": "借出财物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "borrow",
+        "tip": "borrow是从别人那儿借入，lend是向外借出，方向刚好相反。"
+      },
+      {
+        "word": "send",
+        "tip": "发送send和lend长得很像，别把寄快递和借东西弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "loan",
+        "scenario": "更正式的借贷行为。"
+      },
+      {
+        "word": "provide",
+        "scenario": "提供物资或帮助。"
+      }
+    ],
+    "memory_hook": "l-e-n-d是把东西送出去（向外借），b-o-r-r-o-w是拿进来（向内借）。",
+    "pos": "v."
+  },
+  {
+    "id": 3515,
+    "word": "headquarters",
+    "phonetic": "/ˈhedkwɔːrtərz/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "公司的指挥中心，发号施令的大本营。",
+      "imagery": "想象一栋摩天大楼顶层，大老板坐在全景玻璃窗前俯瞰全城，这里就是所有运筹帷幄的总部。"
+    },
+    "usages": [
+      {
+        "chunk": "company headquarters",
+        "sentence": "The company moved its headquarters to New York last year.",
+        "translation": "该公司去年把总部搬到了纽约。",
+        "role": "主谓宾常用搭配"
+      },
+      {
+        "chunk": "police headquarters",
+        "sentence": "They were summoned to police headquarters for questioning.",
+        "translation": "他们被传唤到警察局总部接受盘问。",
+        "role": "机构场所搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "headmaster",
+        "tip": "后缀是 master（校长）而不是 quarters（四分之一/住处），别把总部看成男校长。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "headquarters",
+        "scenario": "指企业、军队或机构的最高指挥和行政中心。"
+      },
+      {
+        "word": "main office",
+        "scenario": "更常用于商业或普通公司，语气比 headquarters 稍微日常一些。"
+      }
+    ],
+    "memory_hook": "head（头）加 quarters（营地），大脑所在的营地就是指挥部、总部。",
+    "pos": "n."
+  },
+  {
+    "id": 3516,
+    "word": "laser",
+    "phonetic": "/ˈleɪzər/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "极其精准、直射穿透一切的高能光束。",
+      "imagery": "特工电影里纵横交错的红色激光网，一碰就会触发警报，那种冷酷高科技的光束。"
+    },
+    "usages": [
+      {
+        "chunk": "laser beam",
+        "sentence": "A laser beam can cut through thick steel plates easily.",
+        "translation": "激光束可以轻松切穿厚钢板。",
+        "role": "核心名词搭配"
+      },
+      {
+        "chunk": "laser pointer",
+        "sentence": "The teacher used a laser pointer to highlight key points on the slide.",
+        "translation": "老师用激光笔在幻灯片上标记重点。",
+        "role": "日常应用搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "leaser",
+        "tip": "leaser 来自 lease（租凭），意思是出租人，别和科技名词 laser 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "laser",
+        "scenario": "指利用受激辐射原理产生的高强度纯色光束。"
+      },
+      {
+        "word": "light beam",
+        "scenario": "普通的强光束，没有激光那样极高的聚焦性和能量。"
+      }
+    ],
+    "memory_hook": "实际上是个缩写，但可以当成由 light（光）变来的高级酷炫词来记。",
+    "pos": "n."
+  },
+  {
+    "id": 3517,
+    "word": "librarian",
+    "phonetic": "/laɪˈbreriən/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "图书室里管书、管秩序的安静守护者。",
+      "imagery": "一个戴着黑框眼镜、食指竖在唇边轻轻发出‘嘘’声的人，坐在长长书桌旁管理一室的典籍。"
+    },
+    "usages": [
+      {
+        "chunk": "ask the librarian",
+        "sentence": "If you cannot find the reference book, ask the librarian for help.",
+        "translation": "如果你找不到参考书，可以向图书管理员求助。",
+        "role": "日常求助搭配"
+      },
+      {
+        "chunk": "head librarian",
+        "sentence": "She has worked here for decades and is now the head librarian.",
+        "translation": "她在这里工作了几十年，现在是首席图书管理员。",
+        "role": "职业进阶搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "liberator",
+        "tip": "liberator 来自 liberate（解放），意思是解放者，长得很像但方向完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "librarian",
+        "scenario": "专门在图书馆管理文献资料的专业人员。"
+      },
+      {
+        "word": "archivist",
+        "scenario": "档案馆员，侧重历史档案和文物的保存与整理。"
+      }
+    ],
+    "memory_hook": "library（图书馆）变身，加上后缀 -ian（人），连起来就是图书馆里的人。",
+    "pos": "n."
+  },
+  {
+    "id": 3518,
+    "word": "magnet",
+    "phonetic": "/ˈmæɡnət/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "自带隐形吸铁引力的奇妙小铁块。",
+      "imagery": "冰箱贴磁铁紧紧吸在冰箱门上，或者两块磁铁隔空相吸的那种好玩阻力感。"
+    },
+    "usages": [
+      {
+        "chunk": "like a magnet",
+        "sentence": "The shiny new toys drew the children like a magnet.",
+        "translation": "那些闪亮的新玩具像磁铁一样把孩子们吸引了过去。",
+        "role": "比喻用法"
+      },
+      {
+        "chunk": "permanent magnet",
+        "sentence": "This motor uses a powerful permanent magnet.",
+        "translation": "这个马达使用了一个强力永久磁铁。",
+        "role": "工业科技搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "magnesium",
+        "tip": "magnesium 是化学元素镁，不要把金属元素当成磁铁 magnet 记。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "magnet",
+        "scenario": "实体的磁铁，或引申为吸引注意力的事物。"
+      },
+      {
+        "word": "lodestone",
+        "scenario": "天然磁铁矿石，多用于古老或文学语境。"
+      }
+    ],
+    "memory_hook": "读音像‘马格内特’，联想‘马’格外的有吸引力，像个磁铁一样把人吸住。",
+    "pos": "n."
+  },
+  {
+    "id": 3519,
+    "word": "ill",
+    "phonetic": "/ɪl/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "身体或心理生病了，状态很不舒服。",
+      "imagery": "发烧躺在被窝里脸色煞白、浑身酸痛，连喝水都觉得难受的糟糕状态。"
+    },
+    "usages": [
+      {
+        "chunk": "fall ill",
+        "sentence": "He suddenly fell ill during his business trip abroad.",
+        "translation": "他在国外出差时突然生病了。",
+        "role": "常用动宾搭配"
+      },
+      {
+        "chunk": "seriously ill",
+        "sentence": "The old dog was seriously ill and had to be put to sleep.",
+        "translation": "这只老狗病得很重，不得不被实施安乐死。",
+        "role": "程度修饰搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "idle",
+        "tip": "idle 表示闲散、懒惰，字母 d 和 l 的区别，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ill",
+        "scenario": "英式英语中常用作表语，指生病，美式英语中则更倾向于用 sick。"
+      },
+      {
+        "word": "sick",
+        "scenario": "美式英语中最常用的生病表达，也可作定语（如 sick leave）。"
+      }
+    ],
+    "memory_hook": "生病了心情和身体都是‘1’个大写的差（ill），短小却很难受。",
+    "pos": "adj."
+  },
+  {
+    "id": 3520,
+    "word": "luck",
+    "phonetic": "/lʌk/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "毫无规律却让人惊喜的命运眷顾。",
+      "imagery": "买彩票随便选了一组数字居然中了大奖，那种天上掉馅饼的撞大运感。"
+    },
+    "usages": [
+      {
+        "chunk": "good luck",
+        "sentence": "Good luck with your upcoming job interview tomorrow!",
+        "translation": "祝你明天接下来的面试好运！",
+        "role": "祝福常用语"
+      },
+      {
+        "chunk": "by sheer luck",
+        "sentence": "He found his lost passport by sheer luck in a taxi.",
+        "translation": "他纯粹靠运气在出租车里找回了丢失的护照。",
+        "role": "状语搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lock",
+        "tip": "lock 是门锁，元音 u 变成 o 意思就从运气变成了上锁。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "luck",
+        "scenario": "指无法控制的机缘巧合或命运带来的运气。"
+      },
+      {
+        "word": "fortune",
+        "scenario": "既可指运气，也可指巨大财富，语气更正式一些。"
+      }
+    ],
+    "memory_hook": "要想有 luck（运气），光靠努力不够，还得看老天爷赏不赏脸。",
+    "pos": "n."
+  },
+  {
+    "id": 3521,
+    "word": "hole",
+    "phonetic": "/hoʊl/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "物体表面或地面上凹进去的洞、空缺。",
+      "imagery": "裤子膝盖处磨出了一个破洞，或者高尔夫球要推进去的那个草地小洞穴。"
+    },
+    "usages": [
+      {
+        "chunk": "dig a hole",
+        "sentence": "The dog was digging a hole in the backyard to hide a bone.",
+        "translation": "那只狗正在后院挖一个洞来藏骨头。",
+        "role": "动作搭配"
+      },
+      {
+        "chunk": "in a hole",
+        "sentence": "Bad investments put him in a financial hole.",
+        "translation": "糟糕的投资让他陷入了财务困境（漏洞）。",
+        "role": "习语搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "whole",
+        "tip": "whole 带 w，意思是完整的、全部，发音完全一样，字形少个 w 就会变成洞。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hole",
+        "scenario": "泛指任何穿透或凹陷的洞、孔。"
+      },
+      {
+        "word": "gap",
+        "scenario": "侧重物理空间上的裂缝或人与人之间的差距、代沟。"
+      }
+    ],
+    "memory_hook": "完整（whole）的饼被咬了一口，就变成了一个洞（hole），注意不发 w 音。",
+    "pos": "n."
+  },
+  {
+    "id": 3522,
+    "word": "heap",
+    "phonetic": "/hiːp/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "杂乱无章堆成小山似的一堆东西。",
+      "imagery": "换季时扔在沙发上堆得高高的脏衣服山，随时有滑落下来的风险。"
+    },
+    "usages": [
+      {
+        "chunk": "a heap of",
+        "sentence": "There was a huge heap of paperwork waiting for him on the desk.",
+        "translation": "桌上有厚厚一大堆公文正等着他处理。",
+        "role": "量词搭配"
+      },
+      {
+        "chunk": "heaps of",
+        "sentence": "Don't worry, we have heaps of time before the train leaves.",
+        "translation": "别担心，在火车开走之前我们有的是时间。",
+        "role": "非正式大量搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hope",
+        "tip": "hope 是希望，元音 ea 变成 o，把堆积如山变成了充满希望。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "heap",
+        "scenario": "侧重指杂乱堆积起来成堆的东西。"
+      },
+      {
+        "word": "pile",
+        "scenario": "更整齐或更常见的堆，pile 和 heap 在日常中经常互换。"
+      }
+    ],
+    "memory_hook": "像小山一样堆起来（heap），音同‘喜铺’，在喜铺里堆满了喜庆的杂物。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3523,
+    "word": "him",
+    "phonetic": "/hɪm/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "指代那个男的（宾格）。",
+      "imagery": "你指着远处走来的那个男生对朋友说：‘看他（him）手里拿的是什么？’"
+    },
+    "usages": [
+      {
+        "chunk": "tell him",
+        "sentence": "If you see Mark, please tell him I called.",
+        "translation": "如果你见到马克，请转告他我打过电话。",
+        "role": "常用动宾搭配"
+      },
+      {
+        "chunk": "look at him",
+        "sentence": "Look at him go, he is running so fast!",
+        "translation": "你看他跑得多快啊！",
+        "role": "场景指代搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "his",
+        "tip": "his 是他的（所有格），him 是他（宾格），做动作承受者时用 him。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "him",
+        "scenario": "专指男性第三人称的宾格形式。"
+      },
+      {
+        "word": "her",
+        "scenario": "女性第三人称的宾格（在某些语言中也是所有格，但英文中指代女性）。"
+      }
+    ],
+    "memory_hook": "h 开头的男性代词三剑客之一：he 主格，him 宾格，his 所有格。",
+    "pos": "pron."
+  },
+  {
+    "id": 3524,
+    "word": "Marxism",
+    "phonetic": "/ˈmɑːrksɪzəm/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "马克思开创的改变人类历史的伟大思想体系。",
+      "imagery": "厚重的哲学著作、红色的旗帜，以及探究社会发展规律与阶级历史的宏大理论思潮。"
+    },
+    "usages": [
+      {
+        "chunk": "study Marxism",
+        "sentence": "University students are required to study Marxism as part of their curriculum.",
+        "translation": "大学生被要求把学习马克思主义作为课程的一部分。",
+        "role": "学术学习搭配"
+      },
+      {
+        "chunk": "Marxism-Leninism",
+        "sentence": "The political theory was heavily influenced by Marxism-Leninism.",
+        "translation": "该政治理论深受列宁主义影响。",
+        "role": "政治专有名词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "marketism",
+        "tip": "市场主义或类似词，不要把宏大的马克思主义与市场经济 market 混为一谈。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "Marxism",
+        "scenario": "特指马克思主义学说及其衍生哲学政治体系。"
+      },
+      {
+        "word": "socialism",
+        "scenario": "社会主义，涵盖范围更广，马克思主义是其重要的理论来源。"
+      }
+    ],
+    "memory_hook": "Marx（马克思）加后缀 -ism（主义），组合起来就是大名鼎鼎的马克思主义。",
+    "pos": "n."
+  },
+  {
+    "id": 3525,
+    "word": "inner",
+    "phonetic": "/ˈɪnər/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "藏在最里面、别人看不见的内心深处或核心部分",
+      "imagery": "就像剥开一颗厚厚的外皮，最后露出的最核心、最私密的中心果肉，或者你从不对外轻易吐露的心里话。"
+    },
+    "usages": [
+      {
+        "chunk": "inner peace",
+        "sentence": "Meditation helps me find inner peace amidst the chaos.",
+        "translation": "冥想帮助我在混乱中找到内心的平静。",
+        "role": "心灵状态"
+      },
+      {
+        "chunk": "inner circle",
+        "sentence": "He only discusses company secrets with his inner circle.",
+        "translation": "他只和他的核心密友圈讨论公司机密。",
+        "role": "核心圈子"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "inter",
+        "tip": "少了个n，意思是“在...之间”或“国际的”，比如internet。"
+      },
+      {
+        "word": "injury",
+        "tip": "拼写长得多，意思是“受伤”，千万别把inner当成受伤。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inner",
+        "scenario": "强调藏在最里面的主观感受或核心圈层。"
+      },
+      {
+        "word": "internal",
+        "scenario": "偏正式和技术性，常指物理上的体内或机构内部管理。"
+      }
+    ],
+    "memory_hook": "in（在里面）加ner，一直往里面走，就到了藏着秘密的内心深处。",
+    "pos": "adj."
+  },
+  {
+    "id": 3526,
+    "word": "his",
+    "phonetic": "/hɪz/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "属于那个男人的，稳稳贴在特定男性身上的归属",
+      "imagery": "指着桌上一杯热咖啡，笑着说“这是他的”，脑海中自然浮现出一个男人的身影和他的私人物品。"
+    },
+    "usages": [
+      {
+        "chunk": "on his own",
+        "sentence": "He prefers to finish the project on his own.",
+        "translation": "他喜欢靠自己的力量完成这个项目。",
+        "role": "独立自主"
+      },
+      {
+        "chunk": "in his shoes",
+        "sentence": "Put yourself in his shoes before you judge him.",
+        "translation": "在批判他之前，先设身处地为他想想。",
+        "role": "换位思考"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "he's",
+        "tip": "带有撇号，是 he is 的缩写，千万别和表示所有格的 his 搞混。"
+      },
+      {
+        "word": "hit",
+        "tip": "词尾是t不是s，意思是“打击、击中”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "his",
+        "scenario": "基础的所有格代名词，直接限定男性拥有某物。"
+      }
+    ],
+    "memory_hook": "he（他）的升级版，加上s就像他的财产牢牢占有。",
+    "pos": "pron. / adj."
+  },
+  {
+    "id": 3527,
+    "word": "inch",
+    "phonetic": "/ɪntʃ/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "极短的距离或微小的挪动，寸步难行",
+      "imagery": "大拇指第一关节的宽度，或者在拥挤的早高峰地铁里，鞋子极其艰难地往前挪动了一小格。"
+    },
+    "usages": [
+      {
+        "chunk": "inch by inch",
+        "sentence": "The rescue team moved inch by inch through the dark cave.",
+        "translation": "救援队在黑暗的洞穴里一寸一寸地艰难前行。",
+        "role": "缓慢推进"
+      },
+      {
+        "chunk": "give an inch",
+        "sentence": "If you give him an inch, he will take a mile.",
+        "translation": "如果你对他退让一寸，他就会得寸进尺。",
+        "role": "微小让步"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "in",
+        "tip": "inch的前缀像in，但它是具体的长度单位“英寸”。"
+      },
+      {
+        "word": "itch",
+        "tip": "只差一个字母n，itch意思是“发痒”，千万别把英寸看成发痒。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inch",
+        "scenario": "强调极其微小的距离或移动单位。"
+      },
+      {
+        "word": "bit",
+        "scenario": "更口语化，指微量或一点点。"
+      }
+    ],
+    "memory_hook": "in加ch，想象大拇指在厘米里卡了一下，就是一英寸。",
+    "pos": "n."
+  },
+  {
+    "id": 3528,
+    "word": "lump",
+    "phonetic": "/lʌmp/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "凝结在一起的硬块、疙瘩，或者把毫不相干的东西混为一谈",
+      "imagery": "冲糖水时没搅拌开、死死黏在杯底的那一坨糖疙瘩，硬邦邦且突兀。"
+    },
+    "usages": [
+      {
+        "chunk": "lump sum",
+        "sentence": "She decided to take her pension as a lump sum.",
+        "translation": "她决定把养老金一次性全额领取。",
+        "role": "一次性总付"
+      },
+      {
+        "chunk": "a lump in the throat",
+        "sentence": "I had a lump in my throat while watching the sad movie.",
+        "translation": "看那部悲伤电影时，我感动得喉咙哽咽。",
+        "role": "哽咽难受"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lamp",
+        "tip": "元音字母是a，意思是台灯，晚上照明用的。"
+      },
+      {
+        "word": "jump",
+        "tip": "首字母是j，意思是“跳跃”，和疙瘩毫无关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lump",
+        "scenario": "指实体的不规则硬块或团状物。"
+      },
+      {
+        "word": "chunk",
+        "scenario": "指切下来较大、厚实的一块。"
+      }
+    ],
+    "memory_hook": "l（落）加ump，东西掉落凝结成沉重的一大块疙瘩。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3529,
+    "word": "irrigation",
+    "phonetic": "/ˌɪrɪˈɡeɪʃn/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "人工引水灌溉农田或冲洗伤口，让干涸枯竭的地方重新滋润",
+      "imagery": "干裂的黄土地上，水渠闸门轰然打开，清澈的水流哗哗地流进庄稼地，把土地重新喂饱。"
+    },
+    "usages": [
+      {
+        "chunk": "crop irrigation",
+        "sentence": "Modern crop irrigation systems save a lot of water.",
+        "translation": "现代农作物灌溉系统节省了大量水资源。",
+        "role": "农业灌溉"
+      },
+      {
+        "chunk": "irrigation system",
+        "sentence": "The ancient empire built a complex irrigation system.",
+        "translation": "这个古代帝国建造了复杂的灌溉系统。",
+        "role": "水利工程"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "irritation",
+        "tip": "只差一个字母，irritation是“生气、烦恼”，别把灌溉看成发脾气。"
+      },
+      {
+        "word": "imagination",
+        "tip": "长得像但意思是“想象力”，注意辨认词根gate/gati。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "irrigation",
+        "scenario": "指专业或农业系统上的大规模引水灌溉。"
+      },
+      {
+        "word": "watering",
+        "scenario": "日常家用的浇花、给植物浇水。"
+      }
+    ],
+    "memory_hook": "irri（联想irrigate引水）加ation名词后缀，引水灌溉保丰收。",
+    "pos": "n."
+  },
+  {
+    "id": 3530,
+    "word": "interior",
+    "phonetic": "/ɪnˈtɪriər/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "建筑物或空间的内部、内饰，与外部世界隔绝的里面",
+      "imagery": "拉开一辆豪车的车门，不仅看到奢华的真皮座椅和中控台（interior），还闻到一股新车的皮革清香。"
+    },
+    "usages": [
+      {
+        "chunk": "interior design",
+        "sentence": "She works as a freelance interior design consultant.",
+        "translation": "她是一名自由职业室内设计顾问。",
+        "role": "室内设计"
+      },
+      {
+        "chunk": "interior minister",
+        "sentence": "The interior minister announced a new security policy.",
+        "translation": "内政部长宣布了一项新的安全政策。",
+        "role": "内政核心"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "exterior",
+        "tip": "ex开头的，是interior的反义词，指外部、外表。"
+      },
+      {
+        "word": "inferior",
+        "tip": "拼写极像，意思是“低劣的、次要的”，切勿混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "interior",
+        "scenario": "多指房间、汽车或国家的内部空间与内政。"
+      },
+      {
+        "word": "internal",
+        "scenario": "多指组织、身体机能或抽象机制的内部。"
+      }
+    ],
+    "memory_hook": "inter（在中间/内部）加or，代表一个地方内部装潢的空间。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 3531,
+    "word": "information",
+    "phonetic": "/ˌɪnfərˈmeɪʃn/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "各种有用的情报、资讯和数据，消除未知的好帮手",
+      "imagery": "打开手机，密密麻麻的新闻推送、航班动态和朋友发来的聊天截图，瞬间填满了你的大脑屏幕。"
+    },
+    "usages": [
+      {
+        "chunk": "personal information",
+        "sentence": "Never share your personal information online casually.",
+        "translation": "切勿在网络上随随便便分享个人信息。",
+        "role": "隐私信息"
+      },
+      {
+        "chunk": "for your information",
+        "sentence": "For your information, I already finished the report.",
+        "translation": "顺便告诉你一声，我已经把报告写完了。",
+        "role": "常用缩写FYI"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "formation",
+        "tip": "少了个in，意思是“队形、形成”，别把整队看成信息。"
+      },
+      {
+        "word": "inflation",
+        "tip": "长得很像，但意思是经济上的“通货膨胀”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "information",
+        "scenario": "标准的正式词汇，指成体系、有价值的情报或资料。"
+      },
+      {
+        "word": "data",
+        "scenario": "偏向冷冰冰的原始数字和技术数据。"
+      }
+    ],
+    "memory_hook": "inform（通知）变来的名词，把消息（in form）带给你，就是信息。",
+    "pos": "n."
+  },
+  {
+    "id": 3532,
+    "word": "keep",
+    "phonetic": "/kiːp/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "把东西紧紧抓在手里不松手，或者让状态一直持续下去",
+      "imagery": "小朋友手里死死护住一颗大白兔奶糖，对旁边的人说“这是我的，不给你”，并且保持这个姿势不动。"
+    },
+    "usages": [
+      {
+        "chunk": "keep in touch",
+        "sentence": "Let's promise to keep in touch after graduation.",
+        "translation": "我们说好毕业后也要保持联系。",
+        "role": "保持联络"
+      },
+      {
+        "chunk": "keep going",
+        "sentence": "Things are tough, but you have to keep going.",
+        "translation": "情况虽然艰难，但你必须坚持下去。",
+        "role": "坚持不懈"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "eep",
+        "tip": "这是拟声词，通常表示受惊时的尖叫声，而keep是有实意的动词。"
+      },
+      {
+        "word": "deep",
+        "tip": "首字母换成d，意思是“深的”，和保持无关。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "keep",
+        "scenario": "最日常、多功能的词，表示持有或保持状态。"
+      },
+      {
+        "word": "maintain",
+        "scenario": "偏正式，指花心思去维护、维持某种水平或状态。"
+      }
+    ],
+    "memory_hook": "kee（音似“卡”）加上p（皮），把好东西卡在皮包里好好保存着。",
+    "pos": "v."
+  },
+  {
+    "id": 3533,
+    "word": "kettle",
+    "phonetic": "/ˈketl/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "家里烧水用的水壶，肚大嘴尖、咕嘟咕嘟冒热气",
+      "imagery": "厨房炉灶上那个肚子圆滚滚的金属水壶，随着水温升高开始发出尖锐的呼啸声，壶盖被热气顶得直跳。"
+    },
+    "usages": [
+      {
+        "chunk": "boil the kettle",
+        "sentence": "Could you boil the kettle for some tea?",
+        "translation": "你能烧一壶水来泡茶吗？",
+        "role": "烧水泡茶"
+      },
+      {
+        "chunk": "a watched kettle never boils",
+        "sentence": "Just relax and wait; a watched kettle never boils.",
+        "translation": "放松点耐心等吧，心急吃不了热豆腐（急着看水开反而觉得慢）。",
+        "role": "经典俗语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cattle",
+        "tip": "元音是a不是e，意思是“牛群”，千万别把水壶当成牛。"
+      },
+      {
+        "word": "bottle",
+        "tip": "尾缀一样但头是b，意思是装冷饮的“瓶子”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kettle",
+        "scenario": "专门指烧水用的金属或电热水壶。"
+      },
+      {
+        "word": "pot",
+        "scenario": "更广泛，指各种锅或壶（如茶壶、汤锅）。"
+      }
+    ],
+    "memory_hook": "ket（音似“开水”）加tle，发出鸣叫的大肚子烧水壶。",
+    "pos": "n."
+  },
+  {
+    "id": 3534,
+    "word": "lifetime",
+    "phonetic": "/ˈlaɪftaɪm/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "从出生到死亡的整整一辈子，漫长而唯一的时光",
+      "imagery": "老人坐在摇椅上回望自己的一生，从牙牙学语的小孩到满头白发，所有经历浓缩成了一生的记忆长河。"
+    },
+    "usages": [
+      {
+        "chunk": "once in a lifetime",
+        "sentence": "Seeing the aurora borealis is a once-in-a-lifetime experience.",
+        "translation": "亲眼目睹北极光是一生只有一次的难得体验。",
+        "role": "千载难逢"
+      },
+      {
+        "chunk": "lifetime warranty",
+        "sentence": "This luxury watch comes with a lifetime warranty.",
+        "translation": "这款奢侈手表享有终身质保服务。",
+        "role": "终身质保"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "parttime",
+        "tip": "前半截是part，意思是“兼职的”，别混淆成一辈子。"
+      },
+      {
+        "word": "fulltime",
+        "tip": "前半截是full，意思是“全职的”，和时间长度定义不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lifetime",
+        "scenario": "强调一个人一生的完整跨度。"
+      },
+      {
+        "word": "lifelong",
+        "scenario": "多作形容词，修饰持续终身的陪伴、友谊或事业。"
+      }
+    ],
+    "memory_hook": "life（生命）加time（时间），生命持续的时间就是一辈子。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 3535,
+    "word": "lorry",
+    "phonetic": "/ˈlɒri/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "英国人管大卡车叫lorry，专门运沉重货物的公路巨无霸。",
+      "imagery": "想象在英国狭窄的乡间小路上，一辆巨大的蓝色货车呼啸而过，车身写着物流公司名字，它满载着货物在运往伦敦的路上。"
+    },
+    "usages": [
+      {
+        "chunk": "a heavy lorry",
+        "sentence": "A heavy lorry blocked the narrow village road.",
+        "translation": "一辆重型大卡车堵住了狭窄的乡村公路。",
+        "role": "主语搭配"
+      },
+      {
+        "chunk": "drive a lorry",
+        "sentence": "He makes a living by driving a lorry across the country.",
+        "translation": "他靠开全国长途卡车谋生。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sorry",
+        "tip": "把首字母l换成s就是道歉的sorry，长得像但毫无关系。"
+      },
+      {
+        "word": "lazy",
+        "tip": "字母结构相似，但lorry是重型卡车，lazy是懒惰。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "truck",
+        "scenario": "美式英语中最常用的卡车称呼，全球通用。"
+      },
+      {
+        "word": "lorry",
+        "scenario": "英式英语特有的称呼，常指大型载货汽车。"
+      }
+    ],
+    "memory_hook": "联想“落雨（lorry）”天，大卡车（lorry）在雨中艰难运货。英式英语专属的大卡车词汇。",
+    "pos": "n."
+  },
+  {
+    "id": 3536,
+    "word": "installation",
+    "phonetic": "/ˌɪnstəˈleɪʃn/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "把设备装到位或者把软件装好，也指艺术装置。",
+      "imagery": "师傅带着工具箱上门，叮叮当当把一台崭新的空调死死固定在墙上，或者程序员在电脑上狂点下一步完成软件安装。"
+    },
+    "usages": [
+      {
+        "chunk": "easy installation",
+        "sentence": "The manual provides clear steps for easy installation.",
+        "translation": "说明书提供了清晰的步骤以便于安装。",
+        "role": "修饰搭配"
+      },
+      {
+        "chunk": "art installation",
+        "sentence": "The museum features a stunning modern art installation.",
+        "translation": "这家博物馆展出一个令人惊叹的现代艺术装置。",
+        "role": "名词复合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "instigation",
+        "tip": "拼写只差几个字母，instigation意为唆使、煽动，不要混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "installation",
+        "scenario": "强调设备固定安装或软件部署的过程与结果。"
+      },
+      {
+        "word": "setup",
+        "scenario": "更口语化，侧重于系统或设备的初步设置和调试。"
+      }
+    ],
+    "memory_hook": "来自动词install（安装），加上ion变成名词表示安装、装置。记住“in+stall（把东西放进摊位/位置）”的过程。",
+    "pos": "n."
+  },
+  {
+    "id": 3537,
+    "word": "heroic",
+    "phonetic": "/həˈrəʊɪk/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "像英雄一样无畏且壮烈，自带耀眼光环的行为。",
+      "imagery": "电影里消防员不顾烈火冲进大楼，或者普通人在危急关头挺身而出的那一幕，周围闪烁着金色的救援光芒。"
+    },
+    "usages": [
+      {
+        "chunk": "heroic effort",
+        "sentence": "They made a heroic effort to save the trapped miners.",
+        "translation": "他们做出了英勇的努力去营救被困的矿工。",
+        "role": "形容词修饰名词"
+      },
+      {
+        "chunk": "heroic deeds",
+        "sentence": "History will always remember their heroic deeds.",
+        "translation": "历史将永远铭记他们的英勇事迹。",
+        "role": "定语搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "heroin",
+        "tip": "词尾少了一个c，意思是毒品海洛因，千万别写错拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "heroic",
+        "scenario": "侧重于具有英雄气概的壮举、牺牲或史诗感。"
+      },
+      {
+        "word": "brave",
+        "scenario": "最基础的勇敢，日常生活中普通人面对恐惧时的表现。"
+      }
+    ],
+    "memory_hook": "词根就是hero（英雄），后面加形容词后缀ic，变成“英雄般的、英勇的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 3538,
+    "word": "look",
+    "phonetic": "/lʊk/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "把视线投过去，或者外表呈现出来的样子。",
+      "imagery": "你听到远处有人叫你的名字，立刻把头转过去寻找声音的来源；或者照镜子时打量自己今天穿的衣服。"
+    },
+    "usages": [
+      {
+        "chunk": "look forward to",
+        "sentence": "I look forward to hearing from you soon.",
+        "translation": "我期待着早日收到你的回信。",
+        "role": "高频动词短语"
+      },
+      {
+        "chunk": "have a look",
+        "sentence": "Let me have a look at your new smartphone.",
+        "translation": "让我看一眼你的新智能手机。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cook",
+        "tip": "只有首字母不同，cook是烹饪，look是看。"
+      },
+      {
+        "word": "lock",
+        "tip": "元音字母oo变成o，lock是锁上，look是看。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "look",
+        "scenario": "主动把目光投向某物，带有方向性。"
+      },
+      {
+        "word": "see",
+        "scenario": "强调睁开眼睛就能看到的结果，不需要刻意注视。"
+      }
+    ],
+    "memory_hook": "两个oo就像两只圆溜溜的大眼睛，正瞪大着看着前方。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3539,
+    "word": "loudly",
+    "phonetic": "/ˈlaʊdli/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "声音很大、吵闹地，毫无顾忌地传进别人耳朵里。",
+      "imagery": "在安静的图书馆里，有人突然大声讲电话，四周的人齐刷刷地转过头去行注目礼。"
+    },
+    "usages": [
+      {
+        "chunk": "laugh loudly",
+        "sentence": "He laughed loudly at the funny joke.",
+        "translation": "他听到这个有趣的笑话大声笑了起来。",
+        "role": "动副搭配"
+      },
+      {
+        "chunk": "speak loudly",
+        "sentence": "Please speak loudly so that everyone can hear you.",
+        "translation": "请大声说，好让每个人都能听见。",
+        "role": "修饰动词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lordly",
+        "tip": "字母d和r的区别，lordly意为高傲的、盛气凌人的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "loudly",
+        "scenario": "强调声音的分贝很高，吵闹或清晰可闻。"
+      },
+      {
+        "word": "aloud",
+        "scenario": "出声地（多用于朗读、说话让人听见，而不是指噪音大）。"
+      }
+    ],
+    "memory_hook": "loud（大声的）+ ly（副词后缀），合起来就是大声地、喧闹地。",
+    "pos": "adv."
+  },
+  {
+    "id": 3540,
+    "word": "learn",
+    "phonetic": "/lɜːn/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "把新的知识或技能塞进脑子里，变成自己的本事。",
+      "imagery": "你坐在桌前一遍遍临摹字帖，或者反复练习骑自行车，直到身体肌肉有了记忆，真正掌握了这项技能。"
+    },
+    "usages": [
+      {
+        "chunk": "learn a language",
+        "sentence": "It takes time and patience to learn a new language.",
+        "translation": "学习一门新语言需要时间和耐心。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "learn by heart",
+        "sentence": "Actors need to learn their lines by heart.",
+        "translation": "演员需要把台词背熟记在心里。",
+        "role": "核心短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lean",
+        "tip": "少了一个r，lean是倾斜或瘦的意思，注意拼写区分。"
+      },
+      {
+        "word": "ear",
+        "tip": "learn里面包含了ear（耳朵），用耳朵听才能学习。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "learn",
+        "scenario": "强调获取知识或掌握技能的过程。"
+      },
+      {
+        "word": "study",
+        "scenario": "侧重于为了考试或研究而付出的学习、钻研行为。"
+      }
+    ],
+    "memory_hook": "用耳朵（ear）去听，再加上l就是learn（学习）。",
+    "pos": "v."
+  },
+  {
+    "id": 3541,
+    "word": "least",
+    "phonetic": "/liːst/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "数量或程度降到了绝对的底线，最少、最小。",
+      "imagery": "一个大盘子里只剩下了最后一块孤零零的饼干，这就是全场最少、最触及底线的分量。"
+    },
+    "usages": [
+      {
+        "chunk": "at least",
+        "sentence": "You should at least apologize for being late.",
+        "translation": "你迟到了至少应该道个歉。",
+        "role": "高频固定搭配"
+      },
+      {
+        "chunk": "the least amount",
+        "sentence": "Try to use the least amount of water to wash the car.",
+        "translation": "尽量用最少的水洗车。",
+        "role": "修饰名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "last",
+        "tip": "元音字母e变成a，last是最后的，least是最少的。"
+      },
+      {
+        "word": "list",
+        "tip": "元音拼写不同，list是清单，least是最少。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "least",
+        "scenario": "little的最高级，用于指数量或程度的极小值。"
+      },
+      {
+        "word": "minimum",
+        "scenario": "正式用语，指法律或规则允许的最低限度。"
+      }
+    ],
+    "memory_hook": "联想little（少）的最高级。把t留着，中间变成eas，就是least（最少）。",
+    "pos": "adj. / adv. / n."
+  },
+  {
+    "id": 3542,
+    "word": "kind",
+    "phonetic": "/kaɪnd/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "内心柔软温柔，对人友善；或者指某一类东西。",
+      "imagery": "冬日里路边陌生人递过来的一杯热咖啡，带着暖烘烘的微笑，这就是最纯粹的善良与好意。"
+    },
+    "usages": [
+      {
+        "chunk": "be kind to",
+        "sentence": "Always be kind to animals and nature.",
+        "translation": "永远要对动物和大自然保持善良。",
+        "role": "形容词短语"
+      },
+      {
+        "chunk": "all kinds of",
+        "sentence": "The supermarket sells all kinds of fresh fruit.",
+        "translation": "这家超市卖各种各样的新鲜水果。",
+        "role": "名词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "find",
+        "tip": "首字母f和k的区别，find是找到，kind是善良或种类。"
+      },
+      {
+        "word": "kinda",
+        "tip": "口语中kind of的连读缩写，意为有点儿。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kind",
+        "scenario": "形容人温和、心地善良、乐于助人。"
+      },
+      {
+        "word": "friendly",
+        "scenario": "侧重于态度热情、好交际、好相处。"
+      }
+    ],
+    "memory_hook": "“开灯（kai deng）”照亮别人，这种人非常kind（善良）。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 3543,
+    "word": "jazz",
+    "phonetic": "/dʒæz/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "即兴、摇摆、充满复古迷幻色彩的爵士乐。",
+      "imagery": "昏暗的小酒馆里，萨克斯手闭着眼吹出慵懒随性的旋律，低沉的贝斯和着鼓点，空气中弥漫着微醺的复古调调。"
+    },
+    "usages": [
+      {
+        "chunk": "jazz music",
+        "sentence": "She loves listening to smooth jazz music in the evening.",
+        "translation": "她喜欢在傍晚听舒缓的爵士乐。",
+        "role": "名词复合"
+      },
+      {
+        "chunk": "jazz club",
+        "sentence": "They spent the weekend hanging out at a downtown jazz club.",
+        "translation": "他们周末在市中心的一家爵士俱乐部闲逛度过。",
+        "role": "复合名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "jaw",
+        "tip": "jaw是下巴，jazz是爵士乐，千万别混淆了发音和拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "jazz",
+        "scenario": "特指起源于美国的这种充满即兴和摇摆特色的音乐流派。"
+      },
+      {
+        "word": "blues",
+        "scenario": "布鲁斯音乐，通常比爵士更感伤、更压抑一些。"
+      }
+    ],
+    "memory_hook": "双写z的酷炫单词，发音像“杰兹”，代表着即兴随性的爵士乐文化。",
+    "pos": "n."
+  },
+  {
+    "id": 3544,
+    "word": "lamp",
+    "phonetic": "/læmp/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "放在桌上或床头能发光的小台灯，带来一团温馨的光晕。",
+      "imagery": "深夜书桌前，一盏暖黄色的护眼台灯静静亮着，照亮了摊开的课本和笔记，四周是一片安宁的深夜。"
+    },
+    "usages": [
+      {
+        "chunk": "desk lamp",
+        "sentence": "He turned on his desk lamp to finish reading the book.",
+        "translation": "他打开书桌上的台灯把书读完。",
+        "role": "复合名词"
+      },
+      {
+        "chunk": "bedside lamp",
+        "sentence": "A soft bedside lamp cast a warm glow across the room.",
+        "translation": "一盏柔和的床头灯在房间里洒下一团暖光。",
+        "role": "场景搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "jump",
+        "tip": "首字母j和l的区别，jump是跳跃，lamp是台灯。"
+      },
+      {
+        "word": "lamb",
+        "tip": "词尾是b而非p，lamb是小羊羔，lamp是灯。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lamp",
+        "scenario": "通常指带有灯罩、放在平面上的便携式台灯或落地灯。"
+      },
+      {
+        "word": "light",
+        "scenario": "泛指光线或任何光源，范围比lamp大得多。"
+      }
+    ],
+    "memory_hook": "联想阿拉丁神灯（magic lamp），里面住着能实现愿望的灯神。",
+    "pos": "n."
+  }
+]

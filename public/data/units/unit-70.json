@@ -1,0 +1,2334 @@
+[
+  {
+    "id": 3451,
+    "word": "just",
+    "phonetic": "/dʒʌst/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "恰好、仅仅，或者刚刚发生，给语气加上精准的分寸感。",
+      "imagery": "射击比赛中，子弹恰好死死卡在十环正中心的那条线上，分毫不差，那种“刚刚好”或“仅仅只有”的精确拿捏感。"
+    },
+    "usages": [
+      {
+        "chunk": "just in time",
+        "sentence": "We arrived at the train station just in time to catch the express.",
+        "translation": "我们刚刚好赶在发车前到达火车站，赶上了快车。",
+        "role": "时间刚好"
+      },
+      {
+        "chunk": "just a moment",
+        "sentence": "Please wait just a moment while I print your boarding pass.",
+        "translation": "请稍等片刻，我来帮您打印登机牌。",
+        "role": "礼貌等待"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "jest",
+        "tip": "jest 是玩笑（jester 是小丑），e 和 u 的区别导致意思完全南辕北辙。"
+      },
+      {
+        "word": "gust",
+        "tip": "gust 是一阵狂风，把首字母 j 改成 g 即可区分。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "just",
+        "scenario": "口语中表示“仅仅、刚才、恰好”的高频词。"
+      },
+      {
+        "word": "only",
+        "scenario": "纯粹指数量上的“仅仅、只有”，比 just 更书面一些。"
+      },
+      {
+        "word": "exactly",
+        "scenario": "强调完全精确、丝毫不差，对应 just 的“恰好”义。"
+      }
+    ],
+    "memory_hook": "背诵短语 just do it（放手去干/只管去做），瞬间掌握 just 表示“仅仅、就”的精髓。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 3452,
+    "word": "left",
+    "phonetic": "/left/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "方向盘左边的世界，或是离去后留下的背影。",
+      "imagery": "十字路口红绿灯亮起，交警指挥你向左打方向盘转弯；或者餐桌上吃剩的一半蛋糕，以及恋人头也不回离开（leave的过去式）的决绝背影。"
+    },
+    "usages": [
+      {
+        "chunk": "on the left",
+        "sentence": "The historic museum is located right on the left side of the street.",
+        "translation": "那座历史博物馆就坐落在街道的左侧。",
+        "role": "方位指引"
+      },
+      {
+        "chunk": "turn left",
+        "sentence": "Turn left at the second traffic light to find the coffee shop.",
+        "translation": "在第二个红绿灯处左转就能找到那家咖啡店。",
+        "role": "交通指令"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lift",
+        "tip": "lift 是电梯或举起，e 变成 i 声音和意思全变了。"
+      },
+      {
+        "word": "leaf",
+        "tip": "leaf 是树叶，f 和 t 的发音在结尾处要注意分别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "left",
+        "scenario": "日常指方向的“左边”，也是 leave 的过去式“离开”。"
+      },
+      {
+        "word": "departed",
+        "scenario": "指人已经离世或列车等正式出发、离去，比较正式。"
+      }
+    ],
+    "memory_hook": "l 代表 little（少），eft 谐音“F”代表 fail，剩下的东西变少或者方向向“左”，一词多义轻松记。",
+    "pos": "adj. / adv. / n."
+  },
+  {
+    "id": 3453,
+    "word": "line",
+    "phonetic": "/laɪn/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "一条连结两点的细长线条，无论是排队、写字还是边界。",
+      "imagery": "一张白纸上用黑笔划出的一道笔直直线，或者机场值机柜台前人们排成的一条长龙队伍，甚至地铁里纵横交错的轨道线路。"
+    },
+    "usages": [
+      {
+        "chunk": "wait in line",
+        "sentence": "Hundreds of fans waited in line for hours to buy concert tickets.",
+        "translation": "数以百计的歌迷排了好几个小时的队去买演唱会门票。",
+        "role": "排队场景"
+      },
+      {
+        "chunk": "online",
+        "sentence": "Most people prefer to buy grocery items online nowadays.",
+        "translation": "现在大多数人更喜欢在网上买日用品。",
+        "role": "网络搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lion",
+        "tip": "lion 是狮子，别把 n 和 o 的顺序写颠倒了。"
+      },
+      {
+        "word": "wine",
+        "tip": "wine 是红酒，首字母 w 和 l 的视觉区别很明显。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "line",
+        "scenario": "指几何直线、排队的队伍、电话线或文字的一行。"
+      },
+      {
+        "word": "queue",
+        "scenario": "英式英语中特指“排队”的队伍，像一条人龙。"
+      },
+      {
+        "word": "row",
+        "scenario": "指横向排成的一排（如座位排），区别于纵向队伍。"
+      }
+    ],
+    "memory_hook": "l（拉）+ ine（谐音“因”），把一条细线拉直“因”为需要对齐，这就是 line。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3454,
+    "word": "lion",
+    "phonetic": "/ˈlaɪən/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "草原上威风凛凛的万兽之王，自带金色鬃毛与霸气低吼。",
+      "imagery": "烈日下的非洲大草原，一头雄狮昂首阔步地走在草尖上，金色的鬃毛在风中狂野飘扬，它张开大口发出震撼整个山谷的怒吼，群兽退避三舍。"
+    },
+    "usages": [
+      {
+        "chunk": "the lion king",
+        "sentence": "The Lion King is a timeless animated masterpiece by Disney.",
+        "translation": "《狮子王》是迪士尼一部永恒的动画杰作。",
+        "role": "影视文化"
+      },
+      {
+        "chunk": "lion's share",
+        "sentence": "The manager took the lion's share of the project bonus.",
+        "translation": "经理拿走了项目奖金中最大、最厚的那份份额。",
+        "role": "经典习语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "line",
+        "tip": "line 是线条，lion 是狮子，n 和 o 换个位置就是完全不同的世界。"
+      },
+      {
+        "word": "loin",
+        "tip": "loin 是腰肉，元音组合 oi 与 io 的拼写极易看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lion",
+        "scenario": "哺乳动物食肉目猫科大猫“狮子”。"
+      },
+      {
+        "word": "big cat",
+        "scenario": "生物学或生态语境中对狮、虎、豹等大型猫科动物的统称。"
+      }
+    ],
+    "memory_hook": "联想音标和拼写：“来昂（li-on）”，这头雄狮大步“来昂”首阔步地巡视自己的草原领地。",
+    "pos": "n."
+  },
+  {
+    "id": 3455,
+    "word": "June",
+    "phonetic": "/dʒuːn/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "充满阳光与毕业季微风初夏的六月。",
+      "imagery": "想象烈日还没那么毒辣，蝉鸣刚开始响起，穿着白衬衫的年轻人抱着毕业证书在操场上笑，微风里满是青春和期待。"
+    },
+    "usages": [
+      {
+        "chunk": "in early June",
+        "sentence": "The project will kick off in early June.",
+        "translation": "这个项目将在六月初启动。",
+        "role": "时间状语"
+      },
+      {
+        "chunk": "June bride",
+        "sentence": "She always dreamed of being a June bride.",
+        "translation": "她一直梦想着做个六月新娘。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "joke",
+        "tip": "字母n换成k。june是月份，joke是开玩笑。"
+      },
+      {
+        "word": "tune",
+        "tip": "首字母j换成t。tune是曲调，june是六月。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "midsummer",
+        "scenario": "强调盛夏酷暑时节，比单纯的六月更有季节画面感。"
+      },
+      {
+        "word": "summer",
+        "scenario": "泛指整个夏天，而june特指初夏的特定月份。"
+      }
+    ],
+    "memory_hook": "联想谐音“就你”，六月毕业季表白最适合说“就你啦”。",
+    "pos": "n."
+  },
+  {
+    "id": 3456,
+    "word": "leg",
+    "phonetic": "/leɡ/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "支撑身体移动的大腿或腿部。",
+      "imagery": "脑海中浮现一个人迈开大步走路跑步的画面，或者桌子稳稳立在地上的四条腿，核心在于“支撑与延伸”。"
+    },
+    "usages": [
+      {
+        "chunk": "on one's legs",
+        "sentence": "He is finally back on his legs after the illness.",
+        "translation": "生病后他终于恢复健康了。",
+        "role": "状态短语"
+      },
+      {
+        "chunk": "pull someone's leg",
+        "sentence": "Stop pulling my leg, are you serious?",
+        "translation": "别开玩笑了，你是认真的吗？",
+        "role": "地道俗语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "let",
+        "tip": "g换成t。leg是腿，let是让。"
+      },
+      {
+        "word": "beg",
+        "tip": "l换成b。leg是腿，beg是乞求。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "limb",
+        "scenario": "指四肢中的任何一条，偏书面和生物学。"
+      },
+      {
+        "word": "foot",
+        "scenario": "指脚掌及脚踝部分，而leg指整条腿。"
+      }
+    ],
+    "memory_hook": "“勒个”腿，跑步跑太快把大腿给勒酸了。",
+    "pos": "n."
+  },
+  {
+    "id": 3457,
+    "word": "make",
+    "phonetic": "/meɪk/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "从无到有创造、制造或促成某事发生。",
+      "imagery": "想象双手揉面团做成面包，或者亲手拼好一个乐高模型，重点在于“动手把东西搞出来”的过程。"
+    },
+    "usages": [
+      {
+        "chunk": "make a decision",
+        "sentence": "It is time to make a final decision.",
+        "translation": "是时候做出最终决定了。",
+        "role": "高频动宾"
+      },
+      {
+        "chunk": "make sense",
+        "sentence": "His explanation finally makes sense.",
+        "translation": "他的解释现在总算说得通了。",
+        "role": "常用短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mate",
+        "tip": "k换成t。make是制作，mate是伙伴。"
+      },
+      {
+        "word": "cake",
+        "tip": "m换成c。make是做，cake是蛋糕。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "create",
+        "scenario": "强调创造艺术品或前所未有的事物，偏正式。"
+      },
+      {
+        "word": "build",
+        "scenario": "强调使用材料搭建物理建筑或结构。"
+      }
+    ],
+    "memory_hook": "“美客”，美容院给顾客“制作”美丽的面容。",
+    "pos": "v."
+  },
+  {
+    "id": 3458,
+    "word": "leather",
+    "phonetic": "/ˈleðər/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "坚韧有质感的动物皮革或皮具。",
+      "imagery": "摸上去冰凉厚实、带着独特气味的机车皮夹克，或是高级轿车里的真皮座椅，给人一种酷帅、耐用的成熟感。"
+    },
+    "usages": [
+      {
+        "chunk": "leather jacket",
+        "sentence": "He wore a black leather jacket to the party.",
+        "translation": "他穿着一件黑色皮夹克去参加派对。",
+        "role": "复合名词"
+      },
+      {
+        "chunk": "genuine leather",
+        "sentence": "This bag is made of genuine leather.",
+        "translation": "这个包是真皮做的。",
+        "role": "品质标签"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "feather",
+        "tip": "l换成f。leather是皮革（重），feather是羽毛（轻）。"
+      },
+      {
+        "word": "weather",
+        "tip": "l换成w。leather是皮革，weather是天气。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hide",
+        "scenario": "指刚剥下来的生兽皮，而leather是加工后可用的皮革。"
+      },
+      {
+        "word": "skin",
+        "scenario": "通常指活体动物或人的皮肤，不指衣物材质。"
+      }
+    ],
+    "memory_hook": "“累了额”，穿厚重的皮夹克走路，累得满头大汗。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 3459,
+    "word": "lose",
+    "phonetic": "/luːz/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "弄丢东西、迷失方向或输掉比赛。",
+      "imagery": "翻遍口袋和房间也找不到钥匙的焦虑感，或者看着心爱的球队在终场哨响时比分落后。"
+    },
+    "usages": [
+      {
+        "chunk": "lose weight",
+        "sentence": "She is trying to lose weight for summer.",
+        "translation": "她正在为夏天努力减肥。",
+        "role": "健康搭配"
+      },
+      {
+        "chunk": "lose control",
+        "sentence": "The car suddenly lost control on the ice.",
+        "translation": "车在冰面上突然失控了。",
+        "role": "状态短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "loose",
+        "tip": "多一个o。lose是动词（丢失），loose是形容词（松的）。"
+      },
+      {
+        "word": "host",
+        "tip": "l换成h。lose是丢失，host是主人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "misplace",
+        "scenario": "指把东西随手乱放导致暂时找不到，比lose文雅。"
+      },
+      {
+        "word": "drop",
+        "scenario": "指不小心把东西掉在地上，不一定找不回。"
+      }
+    ],
+    "memory_hook": "“路死”，在路上把钱包弄丢了，急得想死。",
+    "pos": "v."
+  },
+  {
+    "id": 3460,
+    "word": "hurt",
+    "phonetic": "/hɜːt/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "肉体上的疼痛或心灵上的受伤。",
+      "imagery": "运动时不小心扭伤脚踝瞬间钻心的痛，或者听到一句刻薄话时心里猛地被刺痛的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "get hurt",
+        "sentence": "Be careful not to get hurt while climbing.",
+        "translation": "爬山时小心别受伤了。",
+        "role": "常用短语"
+      },
+      {
+        "chunk": "hurt feelings",
+        "sentence": "I didn't mean to hurt your feelings.",
+        "translation": "我不是故意要伤害你的感情的。",
+        "role": "情感表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "heart",
+        "tip": "字母顺序不同。hurt是受伤，heart是心脏。"
+      },
+      {
+        "word": "hut",
+        "tip": "少个r。hurt是受伤，hut是小屋。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "injure",
+        "scenario": "通常指事故或运动中造成的较严重身体创伤。"
+      },
+      {
+        "word": "harm",
+        "scenario": "泛指对人或物造成损害，多用于抽象概念。"
+      }
+    ],
+    "memory_hook": "谐音“喝他”，喝了毒药内脏剧烈“疼痛”。",
+    "pos": "v. / adj."
+  },
+  {
+    "id": 3461,
+    "word": "hopeful",
+    "phonetic": "/ˈhəʊpfəl/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "对未来充满期待和乐观信心。",
+      "imagery": "乌云裂开一道缝隙，一束金色的阳光洒在脸上，眼睛里闪烁着光芒，相信明天会更好。"
+    },
+    "usages": [
+      {
+        "chunk": "remain hopeful",
+        "sentence": "We must remain hopeful during difficult times.",
+        "translation": "我们在困难时期必须保持希望。",
+        "role": "积极态度"
+      },
+      {
+        "chunk": "hopeful sign",
+        "sentence": "This economic data is a hopeful sign.",
+        "translation": "这项经济数据是一个充满希望的信号。",
+        "role": "事物特征"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "helpful",
+        "tip": "o换e。hopeful是充满希望的，helpful是有帮助的。"
+      },
+      {
+        "word": "hopeless",
+        "tip": "ful换less。hopeful是乐观的，hopeless是绝望的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "optimistic",
+        "scenario": "指一种长期的性格乐观，而hopeful侧重对某事的期待。"
+      },
+      {
+        "word": "positive",
+        "scenario": "指积极向上的心态，范围更广。"
+      }
+    ],
+    "memory_hook": "hope（希望）+ ful（充满），字面意思就是“充满希望的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 3462,
+    "word": "hide",
+    "phonetic": "/haɪd/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "把自己或东西藏起来不让人发现。",
+      "imagery": "玩捉迷藏时躲在窗帘后面屏住呼吸，或者把私房钱塞进书页深处的神秘动作。"
+    },
+    "usages": [
+      {
+        "chunk": "hide and seek",
+        "sentence": "The children are playing hide and seek.",
+        "translation": "孩子们正在玩捉迷藏。",
+        "role": "游戏名称"
+      },
+      {
+        "chunk": "hide the truth",
+        "sentence": "You cannot hide the truth forever.",
+        "translation": "你不可能永远隐瞒真相。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ride",
+        "tip": "h换r。hide是藏，ride是骑。"
+      },
+      {
+        "word": "wide",
+        "tip": "h换w。hide是藏，wide是宽的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "conceal",
+        "scenario": "偏正式，多用于掩盖真相、情绪或秘密。"
+      },
+      {
+        "word": "mask",
+        "scenario": "侧重用面具或伪装来掩饰真实面目。"
+      }
+    ],
+    "memory_hook": "“嗨的”，躲起来不让人找到，找到后大喊一声嗨的。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3463,
+    "word": "huge",
+    "phonetic": "/hjuːdʒ/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "体型或数量极其巨大、庞大。",
+      "imagery": "抬头仰望一头蓝鲸从身旁游过，或者看到账单上那一串令人震惊的数字，感受到巨大的压迫感。"
+    },
+    "usages": [
+      {
+        "chunk": "huge success",
+        "sentence": "The new movie was a huge success.",
+        "translation": "这部新电影取得了巨大的成功。",
+        "role": "程度修饰"
+      },
+      {
+        "chunk": "a huge mistake",
+        "sentence": "Trusting him was a huge mistake.",
+        "translation": "信任他是一个巨大的错误。",
+        "role": "常见搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "huge",
+        "tip": "注意发音是/dʒ/音，别读成/ɡ/音。"
+      },
+      {
+        "word": "hugo",
+        "tip": "e换o。huge是巨大的，Hugo是人名（雨果）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "massive",
+        "scenario": "强调规模宏大、质量重或数量多。"
+      },
+      {
+        "word": "enormous",
+        "scenario": "形容超出常规的巨大，偏书面表达。"
+      }
+    ],
+    "memory_hook": "“虎哥”，东北虎大哥体型“巨大的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 3464,
+    "word": "jungle",
+    "phonetic": "/ˈdʒʌŋɡl/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "热带雨林中藤蔓缠绕、野生动物密布的丛林。",
+      "imagery": "置身于亚马逊雨林，四周是遮天蔽日的绿色植物，湿热的空气中不时传来未知的鸟兽叫声。"
+    },
+    "usages": [
+      {
+        "chunk": "urban jungle",
+        "sentence": "Living in the urban jungle can be stressful.",
+        "translation": "生活在钢筋水泥的城市森林里压力很大。",
+        "role": "比喻用法"
+      },
+      {
+        "chunk": "jungle gym",
+        "sentence": "Kids love playing on the jungle gym.",
+        "translation": "孩子们喜欢在攀爬架上玩耍。",
+        "role": "复合名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "single",
+        "tip": "j换s。jungle是丛林，single是单身的。"
+      },
+      {
+        "word": "angle",
+        "tip": "jun换ang。jungle是丛林，angle是角度。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "forest",
+        "scenario": "指一般的森林，树木较疏，不如jungle原始茂密。"
+      },
+      {
+        "word": "rainforest",
+        "scenario": "专指热带雨林生态系统，科学色彩更浓。"
+      }
+    ],
+    "memory_hook": "“脏歌儿”，在热带“丛林”里土著居民唱的野性脏歌。",
+    "pos": "n."
+  },
+  {
+    "id": 3465,
+    "word": "however",
+    "phonetic": "/haʊˈevər/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "画风突变的转折神器，前面说得好好的，它一出场立马反转。",
+      "imagery": "你正兴高采烈地计划周末去海边露营，突然天边飘来一朵乌云，你话锋一转：“然而，天气预报说今天有暴雨。”这种硬生生刹车并甩尾的动作，就是 however 的味道。"
+    },
+    "usages": [
+      {
+        "chunk": "however, it is important to",
+        "sentence": "The plan sounds risky; however, it is important to try.",
+        "translation": "计划听起来很冒险，然而，尝试一下是很重要的。",
+        "role": "句首转折"
+      },
+      {
+        "chunk": "however hard you try",
+        "sentence": "However hard you try, some things take time.",
+        "translation": "不管你多么努力尝试，有些事情还是需要时间。",
+        "role": "让步状语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "whenever",
+        "tip": "把 ho 换成 whe。however 是转折“然而”，whenever 是时间“无论何时”，别混淆了意思。"
+      },
+      {
+        "word": "whatever",
+        "tip": "把 ho 换成 wha。however 表示方式“无论如何”，whatever 表示事物“无论什么”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "however",
+        "scenario": "最地道的书面及正式口语转折，常打头阵并用逗号隔开。"
+      },
+      {
+        "word": "but",
+        "scenario": "日常最常用的连词，轻量且口语化，直接连接两个分句。"
+      },
+      {
+        "word": "yet",
+        "scenario": "带有意外和戏剧性的“然而”，像是在说“尽管如此，意料之外的是……”"
+      }
+    ],
+    "memory_hook": "how（如何）加 ever（总是），不管情况如何，画风总要突变一下。记住它是转折大王。",
+    "pos": "adv."
+  },
+  {
+    "id": 3466,
+    "word": "mail",
+    "phonetic": "/meɪl/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "从传统的纸质信件到现代的电子邮件，承载着信息与包裹的传递。",
+      "imagery": "清晨邮递员把厚厚一叠信件和快递塞进你家信箱，那种拆开牛皮纸信封或者在电脑前刷新收件箱的期待感，就是 mail 的核心画面。"
+    },
+    "usages": [
+      {
+        "chunk": "check mail",
+        "sentence": "I need to check my mail before leaving the office.",
+        "translation": "我离开办公室前得查看一下邮件。",
+        "role": "高频动宾"
+      },
+      {
+        "chunk": "send by mail",
+        "sentence": "The contract was sent by mail this morning.",
+        "translation": "合同今天早上通过邮寄方式发出了。",
+        "role": "方式状语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "male",
+        "tip": "发音完全一样。mail 带 i，像信封内页，指邮件；male 带 e，代表男性。"
+      },
+      {
+        "word": "main",
+        "tip": "把 l 换成 n。main 是主要的，mail 是邮件，注意词尾字母的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mail",
+        "scenario": "美式英语中既可指实体信件，也可泛指电子邮件，非常通用。"
+      },
+      {
+        "word": "email",
+        "scenario": "专指电子邮箱和电子邮件，现代职场最高频的词汇。"
+      },
+      {
+        "word": "post",
+        "scenario": "英式英语更常用 post 来指代邮件和邮政系统。"
+      }
+    ],
+    "memory_hook": "买（mai）了东西就要收快递/邮件（l），连起来就是 mail。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3467,
+    "word": "head",
+    "phonetic": "/hed/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "人体最高指挥部，引申为团队领袖或朝着某个方向前进。",
+      "imagery": "排头兵昂首走在队伍最前面，脖子上顶着那个装满智慧的大脑袋，带领大家齐刷刷向某个目标出发。从头到带头人，都是它。"
+    },
+    "usages": [
+      {
+        "chunk": "head to",
+        "sentence": "Let's head to the cafe for a quick coffee.",
+        "translation": "我们去那家咖啡馆喝杯快咖啡吧。",
+        "role": "动词短语"
+      },
+      {
+        "chunk": "head of department",
+        "sentence": "She is the new head of the marketing department.",
+        "translation": "她是市场部的新主管。",
+        "role": "名词复合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dead",
+        "tip": "只把 h 换成 d。dead 是死的，head 是头，字形极像但意思天差地别。"
+      },
+      {
+        "word": "lead",
+        "tip": "把 h 换成 l。head 是头/带头，lead 是领导，两者在语义上有微妙的关联。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "head",
+        "scenario": "最日常的身体部位词，也常作动词表示“朝……方向走”。"
+      },
+      {
+        "word": "leader",
+        "scenario": "名词形式的“领导者”，专注于人的身份。"
+      },
+      {
+        "word": "dir",
+        "scenario": "direction 的缩写或 direction 本身，指方向或管理。"
+      }
+    ],
+    "memory_hook": "脑袋（head）指挥身体，带头（head）走向远方，记住这个管总的词。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3468,
+    "word": "if",
+    "phonetic": "/ɪf/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "脑洞大开的假设开关，推倒推导多米诺骨牌的第一步。",
+      "imagery": "你在脑海里导演一部科幻大片：“假如我有超能力……”这种给现实加上前提条件、开启平行世界的奇妙假设，就是 if 的特权。"
+    },
+    "usages": [
+      {
+        "chunk": "if possible",
+        "sentence": "Please finish the report today, if possible.",
+        "translation": "如果可能的话，请在今天完成这份报告。",
+        "role": "条件插入语"
+      },
+      {
+        "chunk": "wonder if",
+        "sentence": "I wonder if she will come to the party.",
+        "translation": "我在想她会不会来参加派对。",
+        "role": "宾语从句"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "of",
+        "tip": "元音字母相反。if 是条件“如果”，of 是所属“……的”，极短但不能混淆。"
+      },
+      {
+        "word": "it",
+        "tip": "结尾 f 变成 t。if 是连词“如果”，it 是代词“它”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "if",
+        "scenario": "最基础、最常用的条件连词，适用于各种假设场景。"
+      },
+      {
+        "word": "whether",
+        "scenario": "表示“是否”（A还是B），常用于涉及两难选择的不确定情况。"
+      },
+      {
+        "word": "provided",
+        "scenario": "更加正式的“只要……前提是……”，常用于合同或严肃条款。"
+      }
+    ],
+    "memory_hook": "如果（if）生活欺骗了你，别急着哭，先设想（if）各种逆袭的可能。",
+    "pos": "conj."
+  },
+  {
+    "id": 3469,
+    "word": "kilo",
+    "phonetic": "/ˈkiːləʊ/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "沉甸甸的重量单位，菜市场买菜和健身房撸铁的高频词。",
+      "imagery": "你站在菜市场摊位前，向老板大喊：“我要买两公斤新鲜排骨！”或者在健身房看着杠铃片上的数字，这就是 kilo 带来的沉实手感。"
+    },
+    "usages": [
+      {
+        "chunk": "a kilo of",
+        "sentence": "I need a kilo of apples for the pie.",
+        "translation": "我做派需要一公斤苹果。",
+        "role": "数量搭配"
+      },
+      {
+        "chunk": "loss of kilos",
+        "sentence": "She celebrated the loss of five kilos.",
+        "translation": "她为瘦了五公斤而庆祝。",
+        "role": "体重描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "king",
+        "tip": "前两个字母相同。kilo 是千克，king 是国王，完全不着边际但容易背串。"
+      },
+      {
+        "word": "kill",
+        "tip": "前三个字母 kil 相同。kilo 结尾是 o，kill 结尾是 ll，注意辨别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kilo",
+        "scenario": "kilogram 的口语缩写，日常生活中最为常用。"
+      },
+      {
+        "word": "kilogram",
+        "scenario": "完整的标准拼写，多用于正式文档或书面语中。"
+      },
+      {
+        "word": "pound",
+        "scenario": "英美常用的“磅”单位，约合 0.45 公斤。"
+      }
+    ],
+    "memory_hook": "平时买菜论千克（kilo），减肥盯着体重秤上的千克数，短小好记。",
+    "pos": "n."
+  },
+  {
+    "id": 3470,
+    "word": "its",
+    "phonetic": "/ɪts/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "属于它自己的小地盘，宣示主权时干脆利落的小词。",
+      "imagery": "一只小猫骄傲地抬起尾巴，蹭了蹭它自己的小窝，画面里的“它的窝”就是用 its 来宣示归属感的，千万别加撇号。"
+    },
+    "usages": [
+      {
+        "chunk": "in its own way",
+        "sentence": "Every book is special in its own way.",
+        "translation": "每一本书都有它自己独特的方式。",
+        "role": "固定搭配"
+      },
+      {
+        "chunk": "its core value",
+        "sentence": "The company focuses on its core value.",
+        "translation": "这家公司聚焦于其核心价值。",
+        "role": "主谓/定中"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "it's",
+        "tip": "带有撇号。it's 是 it is 或 it has 的缩写，而 its 是纯粹的形容词性物主代词，不加撇号！"
+      },
+      {
+        "word": "his",
+        "tip": "只差首字母。his 是他的，its 是它的，都是所有格。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "its",
+        "scenario": "专属非人类（动物、物品、国家等）的所有格形式。"
+      },
+      {
+        "word": "their",
+        "scenario": "当指代复数事物“它们的”时使用。"
+      },
+      {
+        "word": "our",
+        "scenario": "指代“我们的”所有格。"
+      }
+    ],
+    "memory_hook": "物主代词its从不带撇号（没有 apostrophe），因为它不需要伪装成 it is。",
+    "pos": "pron."
+  },
+  {
+    "id": 3471,
+    "word": "map",
+    "phonetic": "/mæp/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "纵横交错的纸张或屏幕，帮你破解迷路的上帝视角。",
+      "imagery": "你站在陌生的十字路口，手足无措地展开一张密密麻麻的城市交通图，手指在上面滑动寻找目的地。这种指引方向的全局图景就是 map。"
+    },
+    "usages": [
+      {
+        "chunk": "on the map",
+        "sentence": "Our small town is finally on the map.",
+        "translation": "我们的小镇终于出名（上地图）了。",
+        "role": "习语搭配"
+      },
+      {
+        "chunk": "map out",
+        "sentence": "We need to map out our strategy for next year.",
+        "translation": "我们需要详细规划明年的战略。",
+        "role": "动词短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mop",
+        "tip": "元音 a 变成 o。map 是地图，mop 是拖把，千万别拿拖把当地图看。"
+      },
+      {
+        "word": "cap",
+        "tip": "首字母 c 变成 m。cap 是帽子，map 是地图。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "map",
+        "scenario": "指代地理地图或思维导图，强调全景概览。"
+      },
+      {
+        "word": "chart",
+        "scenario": "多指数据图表、海图或星图，偏向数据和航海领域。"
+      },
+      {
+        "word": "plan",
+        "scenario": "当动词“详细规划”时，与 map out 意思相近。"
+      }
+    ],
+    "memory_hook": "拿着地图（map），妈妈（ma）再也不用担心我迷路了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3472,
+    "word": "heal",
+    "phonetic": "/hiːl/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "伤口慢慢结痂、心灵创伤被抚平的温柔复原过程。",
+      "imagery": "膝盖擦伤后，新长出的粉红色皮肤逐渐覆盖伤口；或者经历痛苦失落后，时间慢慢抚平你的焦虑，内心重新变得完整而有力量。"
+    },
+    "usages": [
+      {
+        "chunk": "time will heal",
+        "sentence": "Don't worry, time will heal all wounds.",
+        "translation": "别担心，时间会抚平所有的创伤。",
+        "role": "经典安慰"
+      },
+      {
+        "chunk": "heal the rift",
+        "sentence": "They are trying to heal the rift between the two families.",
+        "translation": "他们正试图修复两个家族之间的裂痕。",
+        "role": "抽象修复"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "heel",
+        "tip": "元音字母顺序颠倒（ee 变 ie 的反向错觉）。heel 是脚后跟，heal 是治愈。"
+      },
+      {
+        "word": "health",
+        "tip": "同源词根。heal 是动词“治愈/康复”，health 是名词“健康”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "heal",
+        "scenario": "侧重于伤口、骨折或心灵创伤的自然长好与彻底康复。"
+      },
+      {
+        "word": "cure",
+        "scenario": "侧重于医学上的“治愈某种疾病”，把病根彻底消灭。"
+      },
+      {
+        "word": "treat",
+        "scenario": "侧重于“治疗”的过程，医生给病人开药诊治，不一定马上痊愈。"
+      }
+    ],
+    "memory_hook": "健康的身体（health）需要靠时间去治愈（heal），带 e 的 heal 带来希望。",
+    "pos": "v."
+  },
+  {
+    "id": 3473,
+    "word": "life",
+    "phonetic": "/laɪf/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "从呱呱坠地到柴米油盐，那场独一无二的生命体验。",
+      "imagery": "清晨第一缕阳光照进窗户，你闻到咖啡的香气，听到街上的车水马龙，感受着心跳和呼吸——这就是活生生的 life。"
+    },
+    "usages": [
+      {
+        "chunk": "all my life",
+        "sentence": "I have lived in this city all my life.",
+        "translation": "我一辈子都住在这座城市里。",
+        "role": "时间状语"
+      },
+      {
+        "chunk": "way of life",
+        "sentence": "Living in the countryside is a peaceful way of life.",
+        "translation": "住在乡下是一种宁静的生活方式。",
+        "role": "复合名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "live",
+        "tip": "词尾 f 变成 ve。live 是动词/形容词“居住/现场的”，life 是名词“生命/生活”。"
+      },
+      {
+        "word": "like",
+        "tip": "中间 f 变成 k。life 是生命，like 是喜欢，拼写极像。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "life",
+        "scenario": "最宏大也最贴近日常的词，可指生命、生活或一生。"
+      },
+      {
+        "word": "existence",
+        "scenario": "偏向哲学或客观存在的“生存、存在”，比较严肃抽象。"
+      },
+      {
+        "word": "living",
+        "scenario": "侧重于“生计、谋生”，如 earn a living（谋生）。"
+      }
+    ],
+    "memory_hook": "来了（lai）福（fu），人这一辈子（life）有福气最重要。",
+    "pos": "n."
+  },
+  {
+    "id": 3474,
+    "word": "Jeep",
+    "phonetic": "/dʒiːp/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "风里雨里、翻山越岭的硬派越野车代名词。",
+      "imagery": "一辆沾满泥巴的绿色四驱越野车，咆哮着冲过湍急的小溪和陡峭的土坡，轮胎卷起无数泥沙。那种粗犷、自由、探险的硬汉气息就是 Jeep。"
+    },
+    "usages": [
+      {
+        "chunk": "drive a Jeep",
+        "sentence": "He loves to drive his Jeep in the mountains.",
+        "translation": "他喜欢开着他的吉普车去大山里兜风。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "Jeep Wrangler",
+        "sentence": "The new Jeep Wrangler is built for extreme terrains.",
+        "translation": "新款吉普牧马人专为极端地形打造。",
+        "role": "车型称呼"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "deep",
+        "tip": "首字母 d 换成 J。deep 是深的，Jeep 是吉普车，注意车名首字母要大写。"
+      },
+      {
+        "word": "jump",
+        "tip": "前两个字母相近。Jeep 是车，jump 是跳跃。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "Jeep",
+        "scenario": "特指吉普品牌或泛指硬派越野车。"
+      },
+      {
+        "word": "SUV",
+        "scenario": "现代城市和越野多功能运动车的统称。"
+      },
+      {
+        "word": "off-roader",
+        "scenario": "地道的英语说法，专门指代适合越野驾驶的车辆。"
+      }
+    ],
+    "memory_hook": "开着吉普（Jeep）去深（deep）山探险，首字母大写 J 记住车标。",
+    "pos": "n."
+  },
+  {
+    "id": 3475,
+    "word": "heavy",
+    "phonetic": "/ˈhevi/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "重得让人下坠的，负担沉重的",
+      "imagery": "想象你试图搬起一块浸满水的大木头，双腿直打颤、腰都快直不起来的那种肌肉酸胀感和沉甸甸的吃力感。"
+    },
+    "usages": [
+      {
+        "chunk": "heavy rain",
+        "sentence": "We had to cancel the trip because of heavy rain.",
+        "translation": "因为下暴雨，我们不得不取消了旅行。",
+        "role": "形容雨势大"
+      },
+      {
+        "chunk": "heavy workload",
+        "sentence": "She is feeling stressed due to a heavy workload.",
+        "translation": "由于工作量繁重，她感到压力很大。",
+        "role": "形容任务重"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "heaven",
+        "tip": "heaven多了一个en，意思是天堂；heavy则是沉重的。"
+      },
+      {
+        "word": "heavily",
+        "tip": "heavily是heavy的副词形式，把y变i加ly。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "heavy",
+        "scenario": "物理上的重，或者精神压力、负担的大。"
+      },
+      {
+        "word": "weighty",
+        "scenario": "多用于书面语，形容问题、责任极其重大严重。"
+      }
+    ],
+    "memory_hook": "联想记忆：hea（谐音“黑”）+ vy（谐音“喂一”）——黑天喂了一头大肥猪，沉得根本抬不动！",
+    "pos": "adj."
+  },
+  {
+    "id": 3476,
+    "word": "lock",
+    "phonetic": "/lɒk/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "锁上，卡住，不让人随便动",
+      "imagery": "把钥匙插进门锁里，用力一转“咔哒”一声彻底锁死，或者把自行车链条紧紧锁在栏杆上那种安全又固定的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "lock the door",
+        "sentence": "Don't forget to lock the door before you leave.",
+        "translation": "你离开前别忘了锁门。",
+        "role": "动作搭配"
+      },
+      {
+        "chunk": "lock in",
+        "sentence": "The company has locked in a low interest rate.",
+        "translation": "公司已经锁定了一个较低的利率。",
+        "role": "固定结果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lack",
+        "tip": "a变成u意思全变，lack是缺乏，lock是锁。"
+      },
+      {
+        "word": "look",
+        "tip": "oo发/ʊ/音是看，o发/ɒ/音是锁。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lock",
+        "scenario": "用锁具锁上或将某物固定住。"
+      },
+      {
+        "word": "secure",
+        "scenario": "侧重通过绑扎或防护来确保安全、弄牢固。"
+      }
+    ],
+    "memory_hook": "联想记忆：口诀“小偷（lo）来偷卡（ck），赶紧上锁！”",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3477,
+    "word": "kick",
+    "phonetic": "/kɪk/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "用脚猛地一踢，产生爆发力",
+      "imagery": "足球运动员后撤小腿，然后用鞋面狠狠抽中足球，“砰”的一声把球大力射向球门的瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "kick off",
+        "sentence": "The meeting will kick off at nine tomorrow morning.",
+        "translation": "会议将于明天上午九点正式开始。",
+        "role": "活动开始"
+      },
+      {
+        "chunk": "kick a goal",
+        "sentence": "He managed to kick a winning goal in the final minutes.",
+        "translation": "他在最后几分钟成功踢进了一个制胜球。",
+        "role": "体育动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "kiss",
+        "tip": "ss是亲吻，ck是踢，千万别把亲吻写成踢人。"
+      },
+      {
+        "word": "lick",
+        "tip": "把首字母l换成k，舔（lick）就变成了踢（kick）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kick",
+        "scenario": "用脚踢。"
+      },
+      {
+        "word": "punt",
+        "scenario": "美式橄榄球中用脚把手里的球踢出去。"
+      }
+    ],
+    "memory_hook": "谐音记忆：“客客（kick）”气气踢一脚，脚法相当标准。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3478,
+    "word": "lucky",
+    "phonetic": "/ˈlʌki/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "走运的，运气好到爆的",
+      "imagery": "买了一张随手刮的彩票，居然中了大奖，周围人满脸羡慕，自己高兴得原地蹦跳的幸运时刻。"
+    },
+    "usages": [
+      {
+        "chunk": "feel lucky",
+        "sentence": "Do you feel lucky today? Let's buy a ticket.",
+        "translation": "你今天觉得自己手气好吗？我们买张彩票吧。",
+        "role": "表达感觉"
+      },
+      {
+        "chunk": "lucky charm",
+        "sentence": "She carries a small crystal as her lucky charm.",
+        "translation": "她随身带着一块小水晶作为她的幸运符。",
+        "role": "物品搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lackey",
+        "tip": "lackey意思是走狗随从，和lucky长得很像但完全不同。"
+      },
+      {
+        "word": "lucid",
+        "tip": "lucid意思是清晰的，注意拼写末尾是d而不是ky。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lucky",
+        "scenario": "口语常用，形容人或事情很走运。"
+      },
+      {
+        "word": "fortunate",
+        "scenario": "更书面、更正式，形容因好运而带来幸福或成功。"
+      }
+    ],
+    "memory_hook": "拆解记忆：luck（运气）+ y（形容词后缀）= 幸运的，有运气罩着的。",
+    "pos": "adj."
+  },
+  {
+    "id": 3479,
+    "word": "hello",
+    "phonetic": "/həˈləʊ/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "嘿，你好，打招呼的万能开场白",
+      "imagery": "在街角偶遇老朋友，满脸笑容地挥手高喊一声“嗨，最近怎么样？”，瞬间拉近彼此距离的温暖氛围。"
+    },
+    "usages": [
+      {
+        "chunk": "say hello",
+        "sentence": "Make sure to say hello to your parents for me.",
+        "translation": "代我向你的父母问好。",
+        "role": "问候搭配"
+      },
+      {
+        "chunk": "hello there",
+        "sentence": "Hello there, are you looking for anything specific?",
+        "translation": "你好啊，你在找什么特定的东西吗？",
+        "role": "店员搭话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hallo",
+        "tip": "hallo是德语拼写或者英式罕见拼写，英语标准拼写是hello。"
+      },
+      {
+        "word": "halo",
+        "tip": "halo少了一个l，意思是圣徒头顶的光环。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hello",
+        "scenario": "最标准的通用问候语。"
+      },
+      {
+        "word": "hi",
+        "scenario": "比hello更随意、更年轻化的打招呼方式。"
+      }
+    ],
+    "memory_hook": "顺口溜记忆：黑（he）喽（llo），见到熟人大声喊你好！",
+    "pos": "int."
+  },
+  {
+    "id": 3480,
+    "word": "lot",
+    "phonetic": "/lɒt/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "一大堆，许多，或者一块地",
+      "imagery": "仓库里堆得满满当当、无边无际的货物箱，或者城市里围起来的一大片空置土地。"
+    },
+    "usages": [
+      {
+        "chunk": "a lot of",
+        "sentence": "There are a lot of people waiting outside.",
+        "translation": "外面有很多人在等候。",
+        "role": "表达数量多"
+      },
+      {
+        "chunk": "parking lot",
+        "sentence": "I left my car in the parking lot behind the mall.",
+        "translation": "我把车停在商场后面的停车场里了。",
+        "role": "固定场地"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pot",
+        "tip": "把首字母l换成p，lot（许多）就变成了pot（锅）。"
+      },
+      {
+        "word": "hot",
+        "tip": "把首字母l换成h，lot就变成了hot（热的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lot",
+        "scenario": "口语中极高频，表示大量（如a lot）。"
+      },
+      {
+        "word": "plenty",
+        "scenario": "强调数量充足、甚至绰绰有余。"
+      }
+    ],
+    "memory_hook": "拼写极简：l（来）+ ot（欧太）——来欧太地方看，这里有一大堆好东西！",
+    "pos": "n."
+  },
+  {
+    "id": 3481,
+    "word": "helpful",
+    "phonetic": "/ˈhelpfl/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "热心肠的，能帮上大忙的",
+      "imagery": "当你在陌生的城市拿着地图急得团团转时，一个路人热心地停下脚步，不仅给你指路还一路护送你过去的贴心画面。"
+    },
+    "usages": [
+      {
+        "chunk": "helpful advice",
+        "sentence": "Thank you so much for your helpful advice.",
+        "translation": "非常感谢你提出的宝贵建议。",
+        "role": "形容建议有用"
+      },
+      {
+        "chunk": "be helpful to",
+        "sentence": "This app can be very helpful to language learners.",
+        "translation": "这款应用对语言学习者非常有用。",
+        "role": "表达对…有帮助"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "helpless",
+        "tip": "helpful是充满帮助（有用的），helpless则是毫无助力的（无助的），ful和less反义。"
+      },
+      {
+        "word": "hopeful",
+        "tip": "hopeful是充满希望的，不要和helpful（有帮助的）混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "helpful",
+        "scenario": "强调乐于助人或事物具有实用价值。"
+      },
+      {
+        "word": "useful",
+        "scenario": "侧重物品或方法实用、管用。"
+      }
+    ],
+    "memory_hook": "拆解记忆：help（帮忙）+ ful（充满…的）= 充满帮助的、热心又管用的。",
+    "pos": "adj."
+  },
+  {
+    "id": 3482,
+    "word": "listen",
+    "phonetic": "/ˈlɪsn/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "竖起耳朵，专心听讲",
+      "imagery": "交响乐团演奏前全场瞬间安静，所有观众都闭上眼睛、全神贯注地捕捉空气中流淌的第一个微弱音符。"
+    },
+    "usages": [
+      {
+        "chunk": "listen to music",
+        "sentence": "I like to listen to music while running.",
+        "translation": "我喜欢边跑步边听音乐。",
+        "role": "日常动作"
+      },
+      {
+        "chunk": "listen carefully",
+        "sentence": "Please listen carefully to the instructions.",
+        "translation": "请仔细听说明。",
+        "role": "强调专注"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "silent",
+        "tip": "listen和silent字母完全一样，只是顺序换了！要听（listen）就得保持安静（silent）。"
+      },
+      {
+        "word": "list",
+        "tip": "list是清单，多加一个en变成了动词listen。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "listen",
+        "scenario": "主观上有意识地去“听”，强调注意力。"
+      },
+      {
+        "word": "hear",
+        "scenario": "客观上的“听见”，耳朵生理功能起作用，不一定专心。"
+      }
+    ],
+    "memory_hook": "字母 anagram 奇迹：把 listen 的字母重新排列，就是 silent（安静），听的时候必须安静！",
+    "pos": "v."
+  },
+  {
+    "id": 3483,
+    "word": "lens",
+    "phonetic": "/lenz/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "镜头，透镜，看世界的玻璃片",
+      "imagery": "摄影师单膝跪地，将单反相机沉重的专业镜头对准远处的飞鸟，转动对焦环让画面瞬间从模糊变得无比清晰。"
+    },
+    "usages": [
+      {
+        "chunk": "camera lens",
+        "sentence": "Make sure your camera lens is clean before shooting.",
+        "translation": "拍照前确保你的相机镜头是干净的。",
+        "role": "摄影器材"
+      },
+      {
+        "chunk": "contact lens",
+        "sentence": "She wears contact lenses instead of glasses.",
+        "translation": "她戴隐形眼镜而不是框架眼镜。",
+        "role": "眼科用品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "less",
+        "tip": "less是没有n的“更少”，lens带有n，是透镜镜头。"
+      },
+      {
+        "word": "lane",
+        "tip": "lane是小路，发音和拼写与lens有明显区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lens",
+        "scenario": "指光学透镜、眼镜片或照相机镜头。"
+      },
+      {
+        "word": "glass",
+        "scenario": "泛指玻璃材质或玻璃镜片。"
+      }
+    ],
+    "memory_hook": "谐音记忆：“连丝（lens）”——光学镜头上面有许多精密的连线和光丝。",
+    "pos": "n."
+  },
+  {
+    "id": 3484,
+    "word": "jacket",
+    "phonetic": "/ˈdʒækɪt/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "短夹克，外套，挡风的外衣",
+      "imagery": "深秋清晨出门时，随手抓起一件帅气的皮夹克或者棒球服套在身上，拉上拉链挡住阵阵凉风的舒适感。"
+    },
+    "usages": [
+      {
+        "chunk": "leather jacket",
+        "sentence": "He looks cool in that black leather jacket.",
+        "translation": "他穿那件黑色皮夹克看起来真酷。",
+        "role": "服饰搭配"
+      },
+      {
+        "chunk": "put on a jacket",
+        "sentence": "It's getting cold outside, you should put on a jacket.",
+        "translation": "外面变冷了，你应该穿件外套。",
+        "role": "动作搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "packet",
+        "tip": "packet是小包纸袋，把p换成j就成了衣服jacket。"
+      },
+      {
+        "word": "jet",
+        "tip": "jet是喷气式飞机，比jacket短得多。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "jacket",
+        "scenario": "通常指及腰或臀部的短款外套、夹克。"
+      },
+      {
+        "word": "coat",
+        "scenario": "一般指过膝的长大衣，比jacket更厚更长。"
+      }
+    ],
+    "memory_hook": "趣味拆解：jack（杰克）+ et（小后缀）——杰克穿的小号帅气短夹克。",
+    "pos": "n."
+  },
+  {
+    "id": 3485,
+    "word": "jewelry",
+    "phonetic": "/ˈdʒuːəlri/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "闪闪发光的首饰珠宝，自带一种贵气和精心打扮的仪式感。",
+      "imagery": "想象打开丝绒首饰盒，里面躺着金项链、钻石戒指和翡翠耳环，灯光一打，闪得人睁不开眼，这就是珠宝带来的贵妇感。"
+    },
+    "usages": [
+      {
+        "chunk": "wear jewelry",
+        "sentence": "She rarely wears jewelry except for her wedding ring.",
+        "translation": "她除了结婚戒指外，很少佩戴首饰。",
+        "role": "日常搭配"
+      },
+      {
+        "chunk": "expensive jewelry",
+        "sentence": "The thieves stole millions of dollars worth of expensive jewelry.",
+        "translation": "小偷盗走了价值数百万美元的昂贵珠宝。",
+        "role": "场景描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "jewel",
+        "tip": "少了个 ry。jewel 指单颗的“宝石”，jewelry 是总称“珠宝首饰”不可数。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "jewelry",
+        "scenario": "美式英语中最常用的首饰、珠宝总称。"
+      },
+      {
+        "word": "jewellery",
+        "scenario": "英式英语拼写，比美式多了一个 l，意思完全一样。"
+      },
+      {
+        "word": "gems",
+        "scenario": "侧重指未经雕琢或高价值的“宝石、宝石原石”。"
+      }
+    ],
+    "memory_hook": "联想 jewel（宝石）+ ry（后缀），把一堆宝石戴在身上就是 jewelry（首饰）。注意拼写中间有 jewel 再加 ry。",
+    "pos": "n."
+  },
+  {
+    "id": 3486,
+    "word": "into",
+    "phonetic": "/ˈɪntu/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "从外面进入内部，或者一头扎进某种状态里。",
+      "imagery": "就像一只小猫纵身一跃跳进纸箱里，或者你深深迷恋上一门爱好，整个人陷进去了，这就是 into 的空间和心理位移感。"
+    },
+    "usages": [
+      {
+        "chunk": "go into",
+        "sentence": "Let's go into the house; it's starting to rain.",
+        "translation": "我们进屋吧，开始下雨了。",
+        "role": "空间移动"
+      },
+      {
+        "chunk": "be into something",
+        "sentence": "He is really into rock music and plays the guitar.",
+        "translation": "他真的很迷摇滚乐，还弹吉他。",
+        "role": "兴趣爱好"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "in to",
+        "tip": "分开的 in to 通常是巧合连用（如 give in to），而 into 是一个整体介词表示“进入”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "into",
+        "scenario": "强调动作方向的“进入”或状态的“迷恋”。"
+      },
+      {
+        "word": "inside",
+        "scenario": "强调已经处于某个空间的“内部”，没有动态进入的过程。"
+      }
+    ],
+    "memory_hook": "in（在里面）加 to（朝向），合起来就是朝里面走，直奔内部或深深陷入。",
+    "pos": "prep."
+  },
+  {
+    "id": 3487,
+    "word": "mad",
+    "phonetic": "/mæd/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "脑子短路般的疯狂，或者气到七窍生烟的愤怒。",
+      "imagery": "画面是一个人因为气愤或者狂热，头发蓬乱、双眼通红地大喊大叫，既可以指情绪失控的愤怒，也可以指对某事狂热着迷。"
+    },
+    "usages": [
+      {
+        "chunk": "mad at",
+        "sentence": "Are you still mad at me for losing your keys?",
+        "translation": "你还在因为我弄丢你的钥匙而生我的气吗？",
+        "role": "情绪表达"
+      },
+      {
+        "chunk": "driving me mad",
+        "sentence": "The constant barking of the dog next door is driving me mad.",
+        "translation": "隔壁狗的狂吠快把我逼疯了。",
+        "role": "抓狂状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "made",
+        "tip": "make 的过去式，读音完全相同，但 mad 结尾是 d 且短音，made 结尾是长音带 e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mad",
+        "scenario": "口语中极常用，既表示“生气”也表示“疯狂”。"
+      },
+      {
+        "word": "angry",
+        "scenario": "更标准、正式的“生气、愤怒”，没有“疯狂”的意思。"
+      },
+      {
+        "word": "crazy",
+        "scenario": "美式英语中常用来代替 mad 表示疯狂或着迷。"
+      }
+    ],
+    "memory_hook": "买的（m-a-d）彩票没中，气得抓狂，整个人要“疯”了。",
+    "pos": "adj."
+  },
+  {
+    "id": 3488,
+    "word": "honey",
+    "phonetic": "/ˈhʌni/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "甜甜的蜂蜜，也是情侣之间腻歪的专属爱称。",
+      "imagery": "金黄黏稠的蜂蜜从木勺上缓缓滴落，散发着诱人的甜香，让人联想到爱人温柔的拥抱和甜言蜜语。"
+    },
+    "usages": [
+      {
+        "chunk": "honey and lemon",
+        "sentence": "Drinking warm water with honey and lemon helps soothe a sore throat.",
+        "translation": "喝加了蜂蜜和柠檬的温水有助于舒缓喉咙痛。",
+        "role": "饮食搭配"
+      },
+      {
+        "chunk": "call someone honey",
+        "sentence": "Could you pass me the salt, honey?",
+        "translation": "亲爱的，能把盐递给我吗？",
+        "role": "亲密称呼"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "money",
+        "tip": "把 h 换成 m 就成了“钱”。一个是吃的蜂蜜，一个是口袋的钱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "honey",
+        "scenario": "最经典的老式甜心称呼和真实食物蜂蜜。"
+      },
+      {
+        "word": "darling",
+        "scenario": "更偏英式或传统浪漫风格的“亲爱的”。"
+      },
+      {
+        "word": "sweetheart",
+        "scenario": "甜心，常用于对恋人或可爱小孩的亲昵称呼。"
+      }
+    ],
+    "memory_hook": "h（好）+ one（一个）+ y，大家都觉得好吃的“唯一”甜品就是蜂蜜。",
+    "pos": "n."
+  },
+  {
+    "id": 3489,
+    "word": "letter",
+    "phonetic": "/ˈletər/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "写满心意的信件，或者构成单词的每一个字母。",
+      "imagery": "一是指老式牛皮纸信封里装着手写信，二是指排版印刷里一个个精致的英文字母印章，它有两个截然不同但同样基础的含义。"
+    },
+    "usages": [
+      {
+        "chunk": "write a letter",
+        "sentence": "Grandma still prefers to write a letter by hand.",
+        "translation": "奶奶仍然喜欢亲手写信。",
+        "role": "日常动作"
+      },
+      {
+        "chunk": "capital letter",
+        "sentence": "Please start every sentence with a capital letter.",
+        "translation": "请每个句子都以大写字母开头。",
+        "role": "语法规范"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "latter",
+        "tip": "双写 t 后面的读音变了，latter 指“两者中的后者”，千万别拼混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "letter",
+        "scenario": "既指写给别人的书信，也指文字的字母。"
+      },
+      {
+        "word": "message",
+        "scenario": "现代通信中更常用的“信息、短信、留言”。"
+      },
+      {
+        "word": "character",
+        "scenario": "当指代“字母、文字符号”时比 letter 更书面。"
+      }
+    ],
+    "memory_hook": "let（让）+ ter，让特工送信，或者由一个个字母拼出情报。",
+    "pos": "n."
+  },
+  {
+    "id": 3490,
+    "word": "input",
+    "phonetic": "/ˈɪnpʊt/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "把数据或观点塞进系统或大脑，也就是“输入”。",
+      "imagery": "手指在键盘上疯狂敲击，将代码或文字喂给电脑，或者在开会时你发表自己的真知灼见，这都是在进行“输入”。"
+    },
+    "usages": [
+      {
+        "chunk": "user input",
+        "sentence": "The program crashed because of unexpected user input.",
+        "translation": "程序因为非预期的用户输入而崩溃了。",
+        "role": "技术场景"
+      },
+      {
+        "chunk": "valuable input",
+        "sentence": "Thank you for your valuable input during the project meeting.",
+        "translation": "感谢你在项目会议上提出的宝贵意见。",
+        "role": "职场沟通"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "output",
+        "tip": "in（进）变 out（出），input 是输入，output 是输出，是一对完美反义词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "input",
+        "scenario": "指信息、数据输入，或个人的意见、建议输入。"
+      },
+      {
+        "word": "contribution",
+        "scenario": "侧重指对团队或项目做出的实质性“贡献、意见”。"
+      }
+    ],
+    "memory_hook": "in（向内）+ put（放），把东西放进去，就是“输入”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3491,
+    "word": "league",
+    "phonetic": "/liːɡ/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "志同道合者抱团组成的联盟，或竞技体育里的联赛。",
+      "imagery": "各路英雄豪杰或顶级俱乐部聚在一起，穿上统一队服，成立一个垄断或统治级别的“大联盟”，随时准备开战。"
+    },
+    "usages": [
+      {
+        "chunk": "in a league of one's own",
+        "sentence": "When it comes to coding, she is in a league of her own.",
+        "translation": "说到编程，她简直是独一档的存在无人能敌。",
+        "role": "高手赞誉"
+      },
+      {
+        "chunk": "sports league",
+        "sentence": "He plays professional football in the national league.",
+        "translation": "他在国家联赛中踢职业足球。",
+        "role": "体育赛事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lug",
+        "tip": "元音完全不同，league 读长音 i，lug 表示用力拖拽，不要搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "league",
+        "scenario": "多指体育联赛或正式的组织联盟。"
+      },
+      {
+        "word": "alliance",
+        "scenario": "国家或集团之间更正式的“同盟、结盟”。"
+      },
+      {
+        "word": "association",
+        "scenario": "侧重指社会团体或协会组织。"
+      }
+    ],
+    "memory_hook": "谐音“里哥”，在道上混的都要加入“兄弟联盟（league）”。",
+    "pos": "n."
+  },
+  {
+    "id": 3492,
+    "word": "headmaster",
+    "phonetic": "/ˈhedmɑːstər/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "学校里那个气场两米八、管全校的校长大boss。",
+      "imagery": "身穿西装的中年男人站在校门口，手里拿着花名册，眼神犀利地巡视着全校师生，他是整个学校的绝对核心。"
+    },
+    "usages": [
+      {
+        "chunk": "speak to the headmaster",
+        "sentence": "Because of the fight, the boys were sent to the headmaster.",
+        "translation": "因为打架，几个男生被带去见了校长。",
+        "role": "校园场景"
+      },
+      {
+        "chunk": "office of the headmaster",
+        "sentence": "I was waiting outside the headmaster's office, feeling nervous.",
+        "translation": "我战战兢兢地等在校长办公室外面。",
+        "role": "场景描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "headmistress",
+        "tip": "后半部分 master 变成了 mistress，专指“女校长”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "headmaster",
+        "scenario": "英式英语中常用的中小学校长称呼。"
+      },
+      {
+        "word": "principal",
+        "scenario": "美式英语中更为通用的学校校长。"
+      },
+      {
+        "word": "headteacher",
+        "scenario": "英国现代学校中对校长的另一种常见称呼。"
+      }
+    ],
+    "memory_hook": "head（头，老大）+ master（大师，主人），管头管脑的大师就是“校长”。",
+    "pos": "n."
+  },
+  {
+    "id": 3493,
+    "word": "ice",
+    "phonetic": "/aɪs/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "冻得透心凉的冰块，或者让气氛瞬间变僵的冷酷。",
+      "imagery": "夏天饮料里漂浮的透明方块，咬下去嘎嘣脆；或者冬天结了厚冰的湖面，踩上去滑溜溜的，甚至能把热烈的气氛瞬间冰冻。"
+    },
+    "usages": [
+      {
+        "chunk": "ice cubes",
+        "sentence": "Could you add some ice cubes to my iced tea?",
+        "translation": "能给我的冰茶加几块冰块吗？",
+        "role": "饮食点单"
+      },
+      {
+        "chunk": "break the ice",
+        "sentence": "He told a funny joke to break the ice at the meeting.",
+        "translation": "他讲了个好笑的笑话来打破会议上的沉闷气氛。",
+        "role": "破冰交际"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rice",
+        "tip": "把首字母 i 改成 r 就成了“大米”，发音只差一个辅音 r。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ice",
+        "scenario": "最基础的固态水，冰块或冰面。"
+      },
+      {
+        "word": "frost",
+        "scenario": "指清晨草木上那层薄薄的“白霜”。"
+      }
+    ],
+    "memory_hook": "爱死（ice）夏天吃冰棍的爽快感觉，冰凉透顶。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3494,
+    "word": "kitchen",
+    "phonetic": "/ˈkɪtʃɪn/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "烟火气十足的厨房，家里的美食制造基地。",
+      "imagery": "空气中弥漫着油烟和饭菜香味，锅碗瓢盆叮当响，妈妈在灶台前忙碌翻炒，这里是每个家最温暖热闹的角落。"
+    },
+    "usages": [
+      {
+        "chunk": "in the kitchen",
+        "sentence": "My father is always busy cooking delicious meals in the kitchen.",
+        "translation": "我父亲总是在厨房里忙着做可口的饭菜。",
+        "role": "日常活动"
+      },
+      {
+        "chunk": "kitchen remodel",
+        "sentence": "They are planning a complete kitchen remodel for next month.",
+        "translation": "他们正计划下个月对厨房进行全面装修。",
+        "role": "家居生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chicken",
+        "tip": "字母极其相似！kitchen 是有 t 的“厨房”，chicken 是有 c 的“小鸡”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kitchen",
+        "scenario": "标准通用的家庭或餐厅厨房。"
+      },
+      {
+        "word": "galley",
+        "scenario": "特指轮船或飞机上极其狭窄紧凑的厨房。"
+      }
+    ],
+    "memory_hook": "客（ki）去（t）吃（chen），客人去厨房偷吃鸡肉（小心别跟 chicken 搞混）。",
+    "pos": "n."
+  },
+  {
+    "id": 3495,
+    "word": "hers",
+    "phonetic": "/hɜːz/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "属于她的那个东西，自带所有权归属标签",
+      "imagery": "想象你在桌上捡到一个精致的钱包，翻到背面看到写着她的名字，心想这就是‘她的’那块私人领地。"
+    },
+    "usages": [
+      {
+        "chunk": "a friend of hers",
+        "sentence": "She is a good friend of hers from college.",
+        "translation": "她是她大学时的一个好朋友。",
+        "role": "所有格双重所有格"
+      },
+      {
+        "chunk": "yours and hers",
+        "sentence": "This success belongs to both yours and hers.",
+        "translation": "这份成功属于你俩——你和她。",
+        "role": "并列所有格"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "her",
+        "tip": "her是代词宾格或形容词性物主代词，而hers自带s表示名词性所有格，后面不用加东西。"
+      },
+      {
+        "word": "here",
+        "tip": "here指地点‘这里’，hers指代‘她的’，结尾多了一个s，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hers",
+        "scenario": "独立指代属于某女性的物品，无需在名词前修饰。"
+      },
+      {
+        "word": "her own",
+        "scenario": "强调完全由她自己独占、不假他人之手的物品或权益。"
+      }
+    ],
+    "memory_hook": "her（她的）后面加个s，变成hers，就像在物品上盖了她的专属印章。",
+    "pos": "pron."
+  },
+  {
+    "id": 3496,
+    "word": "hotel",
+    "phonetic": "/həʊˈtel/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "异国他乡临时的家，提供床铺和热水的地方",
+      "imagery": "拉着沉重的行李箱推开旋转玻璃门，大堂的水晶灯闪烁着暖光，前台递来房卡，疲惫的神经瞬间放松。"
+    },
+    "usages": [
+      {
+        "chunk": "stay at a hotel",
+        "sentence": "We decided to stay at a luxury hotel downtown.",
+        "translation": "我们决定住在市中心的一家豪华酒店。",
+        "role": "常用住宿搭配"
+      },
+      {
+        "chunk": "hotel room",
+        "sentence": "The hotel room has a fantastic view of the ocean.",
+        "translation": "这间酒店房间拥有极佳的海景视野。",
+        "role": "核心房间搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hostel",
+        "tip": "hostel少了一个t，指的是经济实惠的青年旅舍，通常是上下铺和陌生人合住。"
+      },
+      {
+        "word": "motel",
+        "tip": "motel把h换成了m，是motor和hotel的结合，专供开车旅行者临时歇脚的汽车旅馆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hotel",
+        "scenario": "标准的、设施齐全的商业住宿酒店。"
+      },
+      {
+        "word": "inn",
+        "scenario": "更有乡村复古风情的小客栈或酒馆，规模通常较小。"
+      }
+    ],
+    "memory_hook": "ho（喝）te（特）l（了）去酒店庆祝，开一间房好好睡个觉。",
+    "pos": "n."
+  },
+  {
+    "id": 3497,
+    "word": "hurry",
+    "phonetic": "/ˈhʌri/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "火烧眉毛的急迫感，脚底生风往前冲",
+      "imagery": "看着手表指针疯狂倒走，嘴里叼着半块吐司，踩着高跟鞋在地铁口狂奔，生怕错过最后一班车。"
+    },
+    "usages": [
+      {
+        "chunk": "hurry up",
+        "sentence": "Hurry up, or we will miss the beginning of the movie.",
+        "translation": "快点，不然我们要错过电影开场了。",
+        "role": "催促常用语"
+      },
+      {
+        "chunk": "in a hurry",
+        "sentence": "I am in a hurry right now, let us talk later.",
+        "translation": "我现在赶时间，我们回头再聊。",
+        "role": "表状态词组"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hairy",
+        "tip": "hairy中间是air，意思是毛茸茸的，和‘赶时间’的hurry长得很像但完全无关。"
+      },
+      {
+        "word": "hungry",
+        "tip": "hungry多了一个ng，意思是饿了，别把‘肚子饿’看成‘去赶时间’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hurry",
+        "scenario": "强调因为时间紧迫而动作加快、神色慌张。"
+      },
+      {
+        "word": "rush",
+        "scenario": "更有冲击力、像潮水般一涌而上的冲刺和忙乱。"
+      }
+    ],
+    "memory_hook": "赶时间时大喊‘哈里（hurry）快跑！’，发音直接联想动作。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3498,
+    "word": "March",
+    "phonetic": "/mɑːtʃ/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "整齐划一的向前迈步，或者万物复苏的三月",
+      "imagery": "阅兵场上士兵们踢着正步，震天的皮靴落地声充满力量；或者日历翻到春风吹拂的三月，草木萌芽。"
+    },
+    "usages": [
+      {
+        "chunk": "in March",
+        "sentence": "The new project will start in March next year.",
+        "translation": "新项目将于明年三月启动。",
+        "role": "月份时间状语"
+      },
+      {
+        "chunk": "march on",
+        "sentence": "Despite the difficulties, the team decided to march on.",
+        "translation": "尽管困难重重，团队还是决定继续向前推进。",
+        "role": "比喻坚定向里"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "match",
+        "tip": "match中间是tc，意思是火柴或比赛，而march是ch，指行军或三月。"
+      },
+      {
+        "word": "market",
+        "tip": "market指市场，前缀和march有点像，但后面是ket，切勿张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "march",
+        "scenario": "军队或抗议人群步伐一致、浩浩荡荡地行进。"
+      },
+      {
+        "word": "walk",
+        "scenario": "普通人随意的、不慌不忙的日常步行散步。"
+      }
+    ],
+    "memory_hook": "士兵迈着整齐的步伐（march），在三月（March）迎着春风大步向前。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3499,
+    "word": "ladder",
+    "phonetic": "/ˈlædə(r)/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "一步步往高处爬的木梯，承载着登高的工具",
+      "imagery": "把两脚踩在结实的木梯横档上，双手扶着墙壁，抬头看着屋顶的天花板，身体慢慢往高处攀爬。"
+    },
+    "usages": [
+      {
+        "chunk": "climb a ladder",
+        "sentence": "He climbed up the ladder to clean the second-floor windows.",
+        "translation": "他爬上梯子去擦二楼的窗户。",
+        "role": "动作搭配"
+      },
+      {
+        "chunk": "corporate ladder",
+        "sentence": "She works hard to move up the corporate ladder.",
+        "translation": "她努力工作以在职场阶梯上不断晋升。",
+        "role": "职场晋升比喻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "latter",
+        "tip": "latter中间是tt，意思是‘后者’，而ladder中间是dd，指的是爬高的梯子。"
+      },
+      {
+        "word": "leather",
+        "tip": "leather是皮革，拼写有ea，发音也不同，形近但意义风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ladder",
+        "scenario": "通常指可以移动的、带横档的便携式梯子。"
+      },
+      {
+        "word": "stairs",
+        "scenario": "建筑物固定修建的、一级一级的楼梯台阶。"
+      }
+    ],
+    "memory_hook": "la（拉）de（的）r（人）用梯子往上爬，双d就像两个重叠的梯子横档。",
+    "pos": "n."
+  },
+  {
+    "id": 3500,
+    "word": "housewife",
+    "phonetic": "/ˈhaʊswaɪf/",
+    "unit": 70,
+    "core_vibe": {
+      "summary": "把家里打理得井井有条的全职家庭主妇",
+      "imagery": "系着印花围裙在厨房熬汤，转头又熟练地用吸尘器清理客厅地毯，把温馨的家经营得温暖而琐碎。"
+    },
+    "usages": [
+      {
+        "chunk": "full-time housewife",
+        "sentence": "She chose to be a full-time housewife after having a baby.",
+        "translation": "生完孩子后，她选择成为一名全职家庭主妇。",
+        "role": "职业身份"
+      },
+      {
+        "chunk": "housewife duties",
+        "sentence": "Her daily routine is filled with various housewife duties.",
+        "translation": "她的日常生活排满了各种家务活。",
+        "role": "生活状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "housework",
+        "tip": "housework把后半部分换成work，指的是‘家务劳动’本身，而不是指主妇这个人。"
+      },
+      {
+        "word": "husband",
+        "tip": "husband是丈夫，虽然前缀都有house的影子或家庭概念，但切勿混淆男女主人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "housewife",
+        "scenario": "传统的全职操持家务的女性称呼。"
+      },
+      {
+        "word": "homemaker",
+        "scenario": "现代更具尊重的称呼，强调其是经营和创造家庭氛围的人。"
+      }
+    ],
+    "memory_hook": "house（房子）+ wife（妻子），住在房子里的妻子，就是打理家务的主妇。",
+    "pos": "n."
+  }
+]
