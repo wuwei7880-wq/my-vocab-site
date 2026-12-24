@@ -1,0 +1,1098 @@
+[
+  {
+    "id": 2801,
+    "word": "along",
+    "phonetic": "/əˈlɔːŋ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "沿着某条边界、道路或方向一直往前走的状态。",
+      "imagery": "黄昏时分，一个人慢悠悠地顺着河边的柳树小路散步，脚步跟路延伸的方向完全平行。"
+    },
+    "usages": [
+      {
+        "chunk": "along the street",
+        "sentence": "She was walking her dog along the street.",
+        "translation": "她正沿着街道遛狗。",
+        "role": "空间位置"
+      },
+      {
+        "chunk": "come along",
+        "sentence": "Hurry up, the bus is coming along now.",
+        "translation": "快点，公交车这就开过来了。",
+        "role": "动态伴随"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "alone",
+        "tip": "along多了一个g，代表结伴或沿着路；alone结尾是e，代表形单影只孤单一人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "alongside",
+        "scenario": "侧重并排着、紧挨着，多用于实体或抽象概念的并存。"
+      }
+    ],
+    "memory_hook": "a（去）+ long（长路），沿着长长的路一直走，就是along。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 2802,
+    "word": "until",
+    "phonetic": "/ʌnˈtɪl/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "动作一直持续，直到某个时间点嘎然而止。",
+      "imagery": "熬夜写论文时，眼睛死死盯着屏幕，指针咔哒咔哒转，直到天亮（until dawn）那一刻才啪地合上电脑。"
+    },
+    "usages": [
+      {
+        "chunk": "until dawn",
+        "sentence": "We stayed up talking until dawn.",
+        "translation": "我们聊天聊到了天亮。",
+        "role": "时间持续"
+      },
+      {
+        "chunk": "not until",
+        "sentence": "I didn't realize my mistake until you pointed it out.",
+        "translation": "直到你指出来，我才意识到自己的错误。",
+        "role": "强调迟至"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "till",
+        "tip": "till是until的简写，意思完全一样，注意until只有一个l在结尾（与ill区分）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "up to",
+        "scenario": "常用于空间、数量或时间的极限截止点。"
+      }
+    ],
+    "memory_hook": "un（不）+ til（直到），不到那个点绝不罢休，这就是until。",
+    "pos": "prep. / conj."
+  },
+  {
+    "id": 2803,
+    "word": "whereas",
+    "phonetic": "/wɛərˈæz/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "一本正经的“然而、却、鉴于”，专门用来对比两边的反差。",
+      "imagery": "辩论赛分立两边：左边的人夸夸其谈说A很好，'whereas' 右边的人立刻甩出证据证明B才对，形成鲜明对比。"
+    },
+    "usages": [
+      {
+        "chunk": "whereas in fact",
+        "sentence": "He acts like he owns the place, whereas in fact he is just a guest.",
+        "translation": "他表现得好像他是这里的老板，而实际上他只是个客人。",
+        "role": "强力对比"
+      },
+      {
+        "chunk": "whereas some",
+        "sentence": "Some people love spicy food, whereas others hate it.",
+        "translation": "有些人喜欢吃辣，而另一些人则讨厌吃辣。",
+        "role": "观点对照"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wherever",
+        "tip": "wherever是无论哪里，whereas是然而、对比，长得像但用法完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "while",
+        "scenario": "更日常口语化的对比，相当于“然而 / 而”。"
+      },
+      {
+        "word": "on the other hand",
+        "scenario": "短语形式，适合长篇大论中转换视角。"
+      }
+    ],
+    "memory_hook": "where（哪里）加上as（当……时），合起来在句子里专门负责转折对比（然而）。",
+    "pos": "conj."
+  },
+  {
+    "id": 2804,
+    "word": "yet",
+    "phonetic": "/jɛt/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "心里一直挂着、还没发生，但随时准备发生的“还 / 却”。",
+      "imagery": "催稿现场：老板问“写完了吗？”你擦着汗说：“Not yet（还没呢）”，但手已经在键盘上疯狂敲击了。"
+    },
+    "usages": [
+      {
+        "chunk": "not yet",
+        "sentence": "Have you eaten dinner yet? - Not yet.",
+        "translation": "你吃过晚饭了吗？——还没呢。",
+        "role": "否定回答"
+      },
+      {
+        "chunk": "as yet",
+        "sentence": "No decision has been made as yet.",
+        "translation": "目前还没有做出任何决定。",
+        "role": "迄今为止"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yes",
+        "tip": "把尾巴的t换成s就从“还没(yet)”变成“好的(yes)”了，千万别弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "still",
+        "scenario": "侧重动作一直在持续，而yet侧重事情到现在还没发生。"
+      },
+      {
+        "word": "however",
+        "scenario": "作连词表示转折“然而”时，语气比yet更正式。"
+      }
+    ],
+    "memory_hook": "夜(ye)幕降临t(他)还没回家，所以用yet（还）来表达期待。",
+    "pos": "adv. / conj."
+  },
+  {
+    "id": 2805,
+    "word": "thereby",
+    "phonetic": "/ˌðeəˈbaɪ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "通过前面的动作，顺理成章地达成了后面的结果",
+      "imagery": "就像你按下了一个机关，由于这个动作的发生，旁边的齿轮立刻顺理成章地转动了起来，两件事被一根无形的因果线紧紧栓在了一起。"
+    },
+    "usages": [
+      {
+        "chunk": "thereby reducing costs",
+        "sentence": "The company automated the process, thereby reducing production costs by twenty percent.",
+        "translation": "公司实现了流程自动化，从而将生产成本降低了百分之二十。",
+        "role": "表结果"
+      },
+      {
+        "chunk": "thereby ensuring",
+        "sentence": "She signed the contract, thereby ensuring her stake in the project.",
+        "translation": "她签署了合同，从而确保了自己在该项目中的股份。",
+        "role": "表顺带达成的结果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "therefore",
+        "tip": "therefore 是“因此”（表因果推论），thereby 是“从而/借此”（表伴随产生的手段或结果）。"
+      },
+      {
+        "word": "hereby",
+        "tip": "hereby 意为“特此”，通常用于法律或正式声明中，而 thereby 侧重前因后果的连带。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thereby",
+        "scenario": "强调通过前文的举措顺带引发了某个具体结果。"
+      },
+      {
+        "word": "thus",
+        "scenario": "更常用于书面语中直接引出结论或结果，比 thereby 更简短通用。"
+      },
+      {
+        "word": "consequently",
+        "scenario": "侧重强调客观的因果报应或必然结果，语气更强。"
+      }
+    ],
+    "memory_hook": "拆解为 there（那里/那事）+ by（通过），通过那件事，从而搞定了这结果。",
+    "pos": "adv."
+  },
+  {
+    "id": 2806,
+    "word": "toward",
+    "phonetic": "/təˈwɔːd/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "身体、视线或心意正朝着某个方向靠拢",
+      "imagery": "你走在路上，突然闻到香味，于是整个人连同视线一起朝向那家包子铺走去，那种身体和心向着目标移动的势头。"
+    },
+    "usages": [
+      {
+        "chunk": "walk toward the door",
+        "sentence": "He smiled and walked toward the door to greet his guests.",
+        "translation": "他微笑着朝门口走去迎接他的客人们。",
+        "role": "表物理方向"
+      },
+      {
+        "chunk": "attitude toward life",
+        "sentence": "Her positive attitude toward life inspires everyone around her.",
+        "translation": "她对待生活的积极态度激励了身边每一个人。",
+        "role": "表对待、对于"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "towards",
+        "tip": "towards 是英式写法，toward 是美式写法，两者意思完全一样，均可互换。"
+      },
+      {
+        "word": "forward",
+        "tip": "forward 是“向前”，中间有 r，别和表示方向的 toward 混淆了词义。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "toward",
+        "scenario": "侧重朝向某个方向移动或对待某人/事的态度倾向。"
+      },
+      {
+        "word": "to",
+        "scenario": "强调最终抵达了终点，而 toward 只管朝那个方向走，不一定到头。"
+      },
+      {
+        "word": "regarding",
+        "scenario": "纯粹关于某个议题，没有 toward 那种物理或心意的朝向动态感。"
+      }
+    ],
+    "memory_hook": "to（到）+ ward（方向后缀），合起来就是“朝着……方向去”。",
+    "pos": "prep."
+  },
+  {
+    "id": 2807,
+    "word": "either",
+    "phonetic": "/ˈaɪðə(r)/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "二选其一，哪个都行，反正逃不出这俩",
+      "imagery": "你在甜品店面对橱窗里的提拉米苏和芝士蛋糕，老板说这两款你只能挑一个，或者“这两个我都爱，你随便给一个就行”的洒脱感。"
+    },
+    "usages": [
+      {
+        "chunk": "either... or...",
+        "sentence": "You can either stay with us or come along with them.",
+        "translation": "要么你跟我们待在一起，要么跟他们一起走。",
+        "role": "二选一连词"
+      },
+      {
+        "chunk": "I don't mind either",
+        "sentence": "Which movie do you want to watch? I don't mind either.",
+        "translation": "你想看哪部电影？我都行，哪部都可以。",
+        "role": "代词表两者之一"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "neither",
+        "tip": "neither 开头带 n，表示否定“两个都不”；either 表示肯定“两者之一”。"
+      },
+      {
+        "word": "ether",
+        "tip": "ether 是化学术语“乙醚”，拼写只差一个 i，注意认准 ei 组合。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "either",
+        "scenario": "限定在给定的两个选项中，任意选一个都可以。"
+      },
+      {
+        "word": "any",
+        "scenario": "用于三个或三个以上的群体中“任何一个”都可以。"
+      }
+    ],
+    "memory_hook": "ei 读“爱”，ther（这俩），这俩你“爱”选哪一个都行。",
+    "pos": "pron. / conj. / adv."
+  },
+  {
+    "id": 2808,
+    "word": "neither",
+    "phonetic": "/ˈnaɪðə(r)/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "两边都不沾，双双被否定",
+      "imagery": "两个朋友同时向你表白，你把头摇得像拨浪鼓：“A我不喜欢，B我也不感冒，两个全都被我pass掉。”"
+    },
+    "usages": [
+      {
+        "chunk": "neither... nor...",
+        "sentence": "Neither he nor I was aware of the change in schedule.",
+        "translation": "他和我都不知道日程安排变了。",
+        "role": "两者都不"
+      },
+      {
+        "chunk": "neither of them",
+        "sentence": "I tested both solutions, but neither of them worked.",
+        "translation": "这两个方案我都测试了，但没有一个管用的。",
+        "role": "主语表都不"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "either",
+        "tip": "去掉开头的 n 就是 either（二选一），加了 n 就是全部否定。"
+      },
+      {
+        "word": "nether",
+        "tip": "nether 表示“下方的、幽冥的”（如 netherworld），千万别和表示两不沾的 neither 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "neither",
+        "scenario": "专门针对两者进行双重否定。"
+      },
+      {
+        "word": "none",
+        "scenario": "用于三者或三者以上全部否定。"
+      }
+    ],
+    "memory_hook": "not + either = neither，把 either 的积极二选一前面加个 n 否定掉，就是两个都不要。",
+    "pos": "pron. / conj. / adv."
+  },
+  {
+    "id": 2809,
+    "word": "never",
+    "phonetic": "/ˈnevə(r)/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "门都没有，绝对没这回事",
+      "imagery": "你斩钉截铁地向发誓：“我这辈子、下辈子、任何时候都绝对不可能干这种蠢事！”那种百分之百的绝对否定感。"
+    },
+    "usages": [
+      {
+        "chunk": "never give up",
+        "sentence": "No matter how hard it gets, you must never give up your dream.",
+        "translation": "不管有多难，你绝不能放弃你的梦想。",
+        "role": "强烈劝诫"
+      },
+      {
+        "chunk": "have never seen",
+        "sentence": "I have never seen such a breathtaking sunset in my life.",
+        "translation": "我这辈子从来没见过这么震撼的日落。",
+        "role": "从未有过的经历"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ever",
+        "tip": "ever 是“曾经”，never 是在 ever 前面加了个表示否定的 n（不曾）。"
+      },
+      {
+        "word": "lever",
+        "tip": "lever 是“杠杆”，首字母 l 和 n 长得很像，切记不要拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "never",
+        "scenario": "绝对不，一次也没有，语气最强硬。"
+      },
+      {
+        "word": "seldom",
+        "scenario": "偶尔、难得几次（虽然少但还是有的，和 never 的绝不完全不同）。"
+      }
+    ],
+    "memory_hook": "n（不）+ ever（曾经），连起来就是“不曾、从不”。",
+    "pos": "adv."
+  },
+  {
+    "id": 2810,
+    "word": "nevertheless",
+    "phonetic": "/ˌnevəðəˈles/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "虽然前面状况百出，但该干嘛还是硬着头皮干",
+      "imagery": "外头下着倾盆大雨，还刮着大风，可以说是糟糕透顶；但是呢，你依然坚定地踩上自行车去上班，那种虽千万人吾往矣的强行转折感。"
+    },
+    "usages": [
+      {
+        "chunk": "nevertheless, we succeeded",
+        "sentence": "The task was extremely difficult; nevertheless, we finished it on time.",
+        "translation": "任务极其艰难，然而我们还是按时完成了。",
+        "role": "表转折让步"
+      },
+      {
+        "chunk": "it is raining, nevertheless...",
+        "sentence": "It was very cold, nevertheless she went out without a coat.",
+        "translation": "天气非常冷，尽管如此，她还是没穿外套就出门了。",
+        "role": "逆境坚持"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nonetheless",
+        "tip": "nonetheless 和 nevertheless 意思完全一样，只是后者在词形上多了一个 er 的过渡音节。"
+      },
+      {
+        "word": "unless",
+        "tip": "unless 是“除非”，不要把它当成 nevertheless 的简写版。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nevertheless",
+        "scenario": "学术或正式写作中最高级的“尽管如此、然而”。"
+      },
+      {
+        "word": "however",
+        "scenario": "口语和书面通用的 however 更轻巧，nevertheless 更有份量。"
+      },
+      {
+        "word": "anyway",
+        "scenario": "口语化的“反正不管怎样”，语气比 nevertheless 随意得多。"
+      }
+    ],
+    "memory_hook": "never（从不）+ the（那个）+ less（更少），虽然困难没有变少，但“Nevertheless（尽管如此）”我们依然冲。",
+    "pos": "adv."
+  },
+  {
+    "id": 2811,
+    "word": "moreover",
+    "phonetic": "/mɔːrˈəʊvə(r)/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "不仅如此，还有更厉害的要补充",
+      "imagery": "你在向朋友安利一家餐厅：“他家的牛排不仅分量大、价格便宜，而且（moreover）服务员个个长得像明星！”那种喋喋不休、拼命加码的语气。"
+    },
+    "usages": [
+      {
+        "chunk": "moreover, it is cheap",
+        "sentence": "The jacket is stylish and warm; moreover, it is on sale today.",
+        "translation": "这件夹克既时髦又保暖，而且今天还在搞促销。",
+        "role": "递进补充信息"
+      },
+      {
+        "chunk": "moreover, she proved",
+        "sentence": "He is a talented musician; moreover, he writes all his own lyrics.",
+        "translation": "他是个很有天赋的音乐人，不仅如此，他的歌词全都是自己写的。",
+        "role": "强化论点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "more or less",
+        "tip": "短语 more or less 意思是“或多或少”，而 moreover 是一个词，意思是“此外、而且”。"
+      },
+      {
+        "word": "moveover",
+        "tip": "没有 moveover 这个词，不要把 moreover 和动词 move 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "moreover",
+        "scenario": "用于正式写作或演讲中，用来顺理成章地叠加重量级论据。"
+      },
+      {
+        "word": "furthermore",
+        "scenario": "与 moreover 几乎是同义词，都可以互换用来递进补充。"
+      },
+      {
+        "word": "besides",
+        "scenario": "更日常口语化，既可以做介词也可以做副词，显得随性。"
+      }
+    ],
+    "memory_hook": "more（更多）+ over（超越/在上），在已有的好印象上“再来一层（moreover）”。",
+    "pos": "adv."
+  },
+  {
+    "id": 2812,
+    "word": "furthermore",
+    "phonetic": "/ˈfɜːðərmɔːr/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "顺着这个思路往前深挖，还有重磅证据",
+      "imagery": "你在开学术会议，讲完第一个论点觉得还不够过瘾，于是身体前倾，抛出更深层的硬核数据：“Furthermore（更进一步说），我们来看看……”"
+    },
+    "usages": [
+      {
+        "chunk": "furthermore, the data shows",
+        "sentence": "Smoking is harmful to health; furthermore, it is a waste of money.",
+        "translation": "吸烟有害健康，而且更进一步说，这完全是在浪费钱。",
+        "role": "严肃递进"
+      },
+      {
+        "chunk": "furthermore, we plan to",
+        "sentence": "The project is on schedule; furthermore, we are under budget.",
+        "translation": "项目进展顺利，不仅如此，我们的花销还低于预算。",
+        "role": "进阶补充"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "further",
+        "tip": "further 是“进一步的”，加了 more 变成 furthermore，专门用作“此外/再者”的连词。"
+      },
+      {
+        "word": "farther",
+        "tip": "farther 通常指物理距离的“更远”，而 furthermore 指逻辑论证的“更进一步”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "furthermore",
+        "scenario": "语气偏书面和正式，常用于议论文或商务演讲中增强说服力。"
+      },
+      {
+        "word": "moreover",
+        "scenario": "两者极像，furthermore 更强调“在远大进展之上的补充”。"
+      },
+      {
+        "word": "in addition",
+        "scenario": "最基础的“除此之外”，谁都能用，没有 furthermore 那么强的学术论证感。"
+      }
+    ],
+    "memory_hook": "further（更远/更深）+ more（更多），往更深处挖出更多干货。",
+    "pos": "adv."
+  },
+  {
+    "id": 2813,
+    "word": "even",
+    "phonetic": "/ˈiːvn/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "夸张到极点的“甚至”，或者出奇平整的状态",
+      "imagery": "副词时：大夏天你穿着棉袄出门，别人说：“你疯了，‘甚至（even）’连狗都热得吐舌头！”；形容词时：用尺子把木板推得平平整整、毫无高低。"
+    },
+    "usages": [
+      {
+        "chunk": "even better",
+        "sentence": "If you practice every day, your English will get even better.",
+        "translation": "如果你每天练习，你的英语会变得更好（甚至好上加好）。",
+        "role": "程度加剧"
+      },
+      {
+        "chunk": "even a child",
+        "sentence": "The puzzle is so simple that even a child can solve it.",
+        "translation": "这个谜题太简单了，甚至连小孩子都能解开。",
+        "role": "极端例子"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "event",
+        "tip": "event 是“事件”，末尾多了一个 t，不要把 even 当成 event 的半成品。"
+      },
+      {
+        "word": "seven",
+        "tip": "seven 是数字“七”，把 s 去掉就是 even，属于形近词小陷阱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "even",
+        "scenario": "用于出乎意料的极端对比（甚至……）。"
+      },
+      {
+        "word": "flat",
+        "scenario": "当作形容词表示“平坦”时，与 even（平整）意思相近。"
+      }
+    ],
+    "memory_hook": "谐音“硬稳”，地面要铺得“硬稳（even）”，才会平平整整；做事要夸张到“甚至（even）”让人惊掉下巴。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 2814,
+    "word": "although",
+    "phonetic": "/ɔːlˈðəʊ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "虽然有这个客观事实，但挡不住结果照样发生",
+      "imagery": "你出门前看着满天乌云（Although it was raining），心里叹了口气，但你依然高高兴兴地去约会了，那种先承认现实再做转折的妥协感。"
+    },
+    "usages": [
+      {
+        "chunk": "although it is hard",
+        "sentence": "Although the exam was difficult, she managed to pass with top grades.",
+        "translation": "虽然考试很难，但她还是设法以最高分通过了。",
+        "role": "表让步"
+      },
+      {
+        "chunk": "although she was tired",
+        "sentence": "Although she was exhausted, she finished her work before sleeping.",
+        "translation": "虽然她已经精疲力竭了，但还是在睡觉前完成了工作。",
+        "role": "对比让步"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "though",
+        "tip": "though 是 although 的精简版，口语中更常用，而 although 显得更正式一点。"
+      },
+      {
+        "word": "thought",
+        "tip": "thought 是 think 的过去式（想法/思考），末尾有字母 t，千万别和 although 的 ough 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "although",
+        "scenario": "引导让步状语从句，多用于句首或句中，语气较正式。"
+      },
+      {
+        "word": "though",
+        "scenario": "更加随性口语化，也可以放在句尾当副词用（不过……）。"
+      },
+      {
+        "word": "even though",
+        "scenario": "加强版虽然，语气比 although 更坚决、更有戏剧张力。"
+      }
+    ],
+    "memory_hook": "all（虽然全部）+ though（尽管），全都是为了引出那个“虽然但是”的转折。",
+    "pos": "conj."
+  },
+  {
+    "id": 2815,
+    "word": "August",
+    "phonetic": "/ɔːˈɡʌst/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "自带威严与尊贵感的，让人肃然起敬的宏大氛围。",
+      "imagery": "想象一座历经沧桑的古老宫殿，里面悬挂着开国元勋的巨幅画像，阳光透过彩色玻璃洒在沉稳的红木长桌上，那种庄严肃穆、让人不敢大声喘气的感觉就是它。"
+    },
+    "usages": [
+      {
+        "chunk": "august presence",
+        "sentence": "We were all silenced by his august presence in the room.",
+        "translation": "他那威严的气场让我们在房间里都噤若寒蝉。",
+        "role": "形容气场"
+      },
+      {
+        "chunk": "august institution",
+        "sentence": "This august institution has a history of over two centuries.",
+        "translation": "这个庄严的学府拥有两个多世纪的历史。",
+        "role": "形容机构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "August",
+        "tip": "虽然拼写完全一样，但首字母大写时指的是“八月”（名词），而小写则是形容词“威严的”。"
+      },
+      {
+        "word": "argue",
+        "tip": "长相有点像，但 argue 是“争吵、辩论”（动词），千万别把威严和吵架搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dignified",
+        "scenario": "强调行为举止庄重、有尊严，比较日常。"
+      },
+      {
+        "word": "majestic",
+        "scenario": "形容山河、建筑等自然或宏大的壮丽与威严。"
+      }
+    ],
+    "memory_hook": "联想八月（August）的天气骄阳似火、盛大无比，带着一股让人无法忽视的威严感。",
+    "pos": "adj."
+  },
+  {
+    "id": 2816,
+    "word": "airplane",
+    "phonetic": "/ˈeəpleɪn/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "在蓝天白云间穿梭的现代大型飞行交通工具。",
+      "imagery": "抬头望向蔚蓝的天空，一道银白色的机身拖着长长的白色尾迹云，发出轰鸣声从头顶呼啸而过，那是无数人看世界、去远方的翅膀。"
+    },
+    "usages": [
+      {
+        "chunk": "board an airplane",
+        "sentence": "Passengers are now asked to board the airplane at Gate 5.",
+        "translation": "现在请乘客们前往5号登机口登机。",
+        "role": "出行动作"
+      },
+      {
+        "chunk": "model airplane",
+        "sentence": "He spent the whole weekend building a model airplane.",
+        "translation": "他花了一整个周末拼装飞机模型。",
+        "role": "爱好物品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "aeroplane",
+        "tip": "英式英语拼法，比美式多了一个字母o，两者的发音和意思完全一样。"
+      },
+      {
+        "word": "airport",
+        "tip": "后缀不同，airplane 是指“飞机”本身，airport 则是指飞机起降的“机场”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "plane",
+        "scenario": "日常生活中最常用的口语简称，方便又顺口。"
+      },
+      {
+        "word": "aircraft",
+        "scenario": "更正式的词汇，可以泛指飞机、直升机等各种飞行器。"
+      }
+    ],
+    "memory_hook": "由 air（空气）加上 plane（平面）组合而成，能在空气中飞行的平面不就是飞机吗？",
+    "pos": "n."
+  },
+  {
+    "id": 2817,
+    "word": "ambiguous",
+    "phonetic": "/æmˈbɪɡjuəs/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "含糊不清的、让人摸不透真实意图的暧昧状态。",
+      "imagery": "大雾弥漫的清晨，你隐约看到前方有一个黑影，但你根本分不清那是路灯、树桩还是一个人，那种模棱两可、怎么解释都行的迷茫感。"
+    },
+    "usages": [
+      {
+        "chunk": "ambiguous attitude",
+        "sentence": "Her ambiguous attitude left us guessing what she really wanted.",
+        "translation": "她那含糊不清的态度让我们直犯嘀咕，不知道她到底想要什么。",
+        "role": "形容态度"
+      },
+      {
+        "chunk": "ambiguous statement",
+        "sentence": "The contract contains several ambiguous clauses.",
+        "translation": "合同里包含了几个模棱两可的条款。",
+        "role": "描述文本"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ambitious",
+        "tip": "长得极像！ambitious 是有野心的、胸怀大志的；而 ambiguous 是含糊不清的，千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vague",
+        "scenario": "最常用的口语词，指记忆、描述或概念很模糊、不具体。"
+      },
+      {
+        "word": "unclear",
+        "scenario": "大白话，直接指不清楚、看不清或听不清。"
+      }
+    ],
+    "memory_hook": "想象一辆车开到分叉路口（am-），两边都雾气蒙蒙的（-bigous），方向含糊不清，不知道该往哪走。",
+    "pos": "adj."
+  },
+  {
+    "id": 2818,
+    "word": "bride",
+    "phonetic": "/braɪd/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "婚礼当天全场瞩目的、满脸幸福笑容的新娘。",
+      "imagery": "婚礼进行曲响起，大门缓缓推开，身穿洁白拖地婚纱、手捧鲜花的女孩正一步步走向笑得合不拢嘴的新郎，那是她人生中最闪耀的时刻。"
+    },
+    "usages": [
+      {
+        "chunk": "beautiful bride",
+        "sentence": "Everyone cheered as the beautiful bride walked down the aisle.",
+        "translation": "当美丽的准新娘走过过道时，所有人都欢呼起来。",
+        "role": "婚礼场景"
+      },
+      {
+        "chunk": "bride-to-be",
+        "sentence": "The bride-to-be is busy planning her dream wedding.",
+        "translation": "这位准新娘正忙着筹划她梦幻般的婚礼。",
+        "role": "筹备阶段"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bridle",
+        "tip": "多了一个字母l，变成名词“马勒、缰绳”了，千万别把新娘给拴上缰绳。"
+      },
+      {
+        "word": "bread",
+        "tip": "元音字母组合不同，bread 是日常吃的“面包”，bride 是婚礼上的“新娘”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bride",
+        "scenario": "特指刚刚结婚或正在举行婚礼的女性。"
+      },
+      {
+        "word": "newlywed",
+        "scenario": "指新婚不久的夫妇中的任何一方，多用复数形式。"
+      }
+    ],
+    "memory_hook": "谐音“不来得”？不对，结婚这么大的事，新娘（bride）必须按时到场！",
+    "pos": "n."
+  },
+  {
+    "id": 2819,
+    "word": "age",
+    "phonetic": "/eɪdʒ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "岁月在人或物身上留下的痕迹，也就是年龄和变老的过程。",
+      "imagery": "切开一棵百年老树，密密麻麻的年轮记录着它经历过的风雨雷电；或者看着镜子里自己眼角的细纹，感叹时光飞逝、岁月催人老。"
+    },
+    "usages": [
+      {
+        "chunk": "at the age of",
+        "sentence": "She started learning to play the piano at the age of five.",
+        "translation": "她在五岁的时候开始学习弹钢琴。",
+        "role": "年龄表达"
+      },
+      {
+        "chunk": "age like fine wine",
+        "sentence": "Some actors seem to age like fine wine, getting better over time.",
+        "translation": "有些演员似乎越老越有味道，就像陈年好酒一样。",
+        "role": "岁月沉淀"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "agent",
+        "tip": "虽然开头都是 ag-，但 agent 是“代理人、经纪人”，和年龄一点关系都没有。"
+      },
+      {
+        "word": "ache",
+        "tip": "读音相似但意思完全不同，ache 是身体某处“隐隐作痛”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "years",
+        "scenario": "日常对话中常用来代替age询问或表达岁数。"
+      },
+      {
+        "word": "era",
+        "scenario": "指历史上的“时代、纪元”，属于 age 的引申含义。"
+      }
+    ],
+    "memory_hook": "太短太好记了！年纪大了（age），就要注意养生，别总熬夜。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2820,
+    "word": "cat",
+    "phonetic": "/kæt/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "傲娇、软萌、迈着优雅猫步的四脚吞金兽。",
+      "imagery": "午后的阳光懒洋洋地照在地毯上，一只胖乎乎的橘猫四脚朝天地躺着呼呼大睡，偶尔动一下耳朵，尾巴轻轻摇晃，可爱得让人忍不住想吸一口。"
+    },
+    "usages": [
+      {
+        "chunk": "pet cat",
+        "sentence": "She loves spending her weekends playing with her pet cat.",
+        "translation": "她喜欢把周末时间花跟自己的宠物猫玩耍上。",
+        "role": "宠物日常"
+      },
+      {
+        "chunk": "let the cat out of the bag",
+        "sentence": "Who let the cat out of the bag about the surprise party?",
+        "translation": "是谁把惊喜派对的秘密给说漏嘴了？",
+        "role": "经典习语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cut",
+        "tip": "元音字母换成了 u，cut 是“切割、剪”，千万别把猫咪给切了。"
+      },
+      {
+        "word": "cap",
+        "tip": "结尾是 p 不是 t，cap 是“帽子”，cat 是“猫咪”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kitty",
+        "scenario": "小猫、咪咪，带着满满的宠溺和喜爱之情的称呼。"
+      },
+      {
+        "word": "feline",
+        "scenario": "猫科动物的专业或书面说法，听起来比较高级。"
+      }
+    ],
+    "memory_hook": "C-A-T，每个猫奴都要背得滚瓜烂熟的终极萌物单词。",
+    "pos": "n."
+  },
+  {
+    "id": 2821,
+    "word": "brick",
+    "phonetic": "/brɪk/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "沉甸甸、红彤彤的、垒墙盖房子的硬邦邦方块砖头。",
+      "imagery": "建筑工地上一堆堆码得整整齐齐的红砖，表面粗糙带着泥土气息，拿在手里沉甸甸的，是砌起万丈高楼最基础、最结实的坚固基石。"
+    },
+    "usages": [
+      {
+        "chunk": "red brick",
+        "sentence": "The old university buildings are made of classic red brick.",
+        "translation": "这所老大学的建筑都是用经典的红砖建造的。",
+        "role": "建筑材质"
+      },
+      {
+        "chunk": "brick wall",
+        "sentence": "Trying to reason with him is like talking to a brick wall.",
+        "translation": "想跟他讲道理简直就像是对着一堵墙白费口舌。",
+        "role": "比喻用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bridge",
+        "tip": "多了一个 d 和 e，变成跨越河道的“桥梁”了，别和砖头混淆。"
+      },
+      {
+        "word": "brock",
+        "tip": "形近拼写，但brock是方言里对“獾”的称呼，考试基本不会考。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "block",
+        "scenario": "可以指代大块的砖石或木块，范围更广。"
+      }
+    ],
+    "memory_hook": "联想发音“不离客”，砖头砌的墙死死挡住客人，不让外人进来。",
+    "pos": "n."
+  },
+  {
+    "id": 2822,
+    "word": "airport",
+    "phonetic": "/ˈeəpɔːt/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "充满离别、重逢与行李箱滚轮声的庞大交通枢纽。",
+      "imagery": "灯火通明的候机大厅里人头攒动，大屏幕上航班信息不断滚动刷新，广播里播报着登机提示，人们拥抱、拭泪、拖着行李踏上未知的远方旅程。"
+    },
+    "usages": [
+      {
+        "chunk": "busy airport",
+        "sentence": "We arrived at the busy airport two hours before our flight.",
+        "translation": "我们在起飞前两个小时到达了这个繁忙的机场。",
+        "role": "出行场景"
+      },
+      {
+        "chunk": "airport shuttle",
+        "sentence": "You can take the free airport shuttle to reach downtown.",
+        "translation": "你可以坐免费的机场穿梭巴士去市中心。",
+        "role": "交通接驳"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "airplane",
+        "tip": "前半部分一样，但 airport 结尾是 port（港口），指飞机的港口即“机场”。"
+      },
+      {
+        "word": "seaport",
+        "tip": "把 air 换成 sea 就成了“海港”，词缀规律很好记。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "airfield",
+        "scenario": "偏向指飞机的跑道和起降场地，偏军事或专业。"
+      },
+      {
+        "word": "aerodrome",
+        "scenario": "比较古老或英式的词，现在基本都用 airport 了。"
+      }
+    ],
+    "memory_hook": "air（天空）+ port（港口）= 飞机停泊的港口，也就是飞机场。",
+    "pos": "n."
+  },
+  {
+    "id": 2823,
+    "word": "bank",
+    "phonetic": "/bæŋk/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "既能存钱取钱的金融大楼，也能指波光粼粼的河岸边。",
+      "imagery": "左边是身穿正装、在柜台前办理业务的银行业务大厅；右边是周末漫步的清澈河堤，两边青草依依。这两个看似无关的场景，竟然用同一个词完美包揽。"
+    },
+    "usages": [
+      {
+        "chunk": "local bank",
+        "sentence": "I need to go to the local bank to deposit some cash.",
+        "translation": "我需要去当地的银行存点现金。",
+        "role": "金融场所"
+      },
+      {
+        "chunk": "river bank",
+        "sentence": "We sat on the grassy river bank and watched the sunset.",
+        "translation": "我们坐在长满青草的河岸边看夕阳西下。",
+        "role": "自然地理"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bench",
+        "tip": "长相有点像，但 bench 是公园里那种长椅，bank 是银行或河岸。"
+      },
+      {
+        "word": "blank",
+        "tip": "多了一个 l，变成“空白的”意思了，别把钱存进空白里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shore",
+        "scenario": "特指大海或大湖的海岸、湖岸，比 river bank 更宏大。"
+      },
+      {
+        "word": "financial institution",
+        "scenario": "书面或新闻里对银行的高级统称。"
+      }
+    ],
+    "memory_hook": "把钱放在河岸（bank）边不安全，还是得存进金融银行（bank）里才放心！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2824,
+    "word": "ash",
+    "phonetic": "/æʃ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "熊熊烈火燃尽后留下的那一堆灰白色的灰烬。",
+      "imagery": "篝火晚会散去后，原本跳动的火苗熄灭了，只剩下一堆黑乎乎的炭块和踩上去轻飘飘、一吹就散的灰色粉末，空气中还弥漫着淡淡的焦糊味。"
+    },
+    "usages": [
+      {
+        "chunk": "cigarette ash",
+        "sentence": "He tapped the cigarette ash gently into the glass tray.",
+        "translation": "他轻轻把烟灰弹进玻璃烟灰缸里。",
+        "role": "生活细节"
+      },
+      {
+        "chunk": "rise from the ashes",
+        "sentence": "The historic town rose from the ashes after the devastating fire.",
+        "translation": "这座历史古镇在大火毁灭之后浴火重生。",
+        "role": "经典成语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ask",
+        "tip": "把尾巴的 sh 换成 k，意思就从“灰烬”变成“询问、请求”了。"
+      },
+      {
+        "word": "cash",
+        "tip": "前面加了个 c，cash 是“现金”，ash 是烧剩的“灰烬”，差之千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cinders",
+        "scenario": "指没有完全烧尽、还带着余温的蜂窝煤渣或小木炭块。"
+      },
+      {
+        "word": "dust",
+        "scenario": "指日常生活中无处不在的微小灰尘，和火灾余烬不同。"
+      }
+    ],
+    "memory_hook": "火烧完（a）变成什么（sh）？当然是变成灰烬（ash）啦！",
+    "pos": "n."
+  }
+]

@@ -1162,5 +1162,1095 @@
     ],
     "memory_hook": "over（跨越）+ night（夜晚），跨越了整个夜晚，也就是“隔夜的”或“一夜之间”。",
     "pos": "adv. / adj."
+  },
+  {
+    "id": 2725,
+    "word": "alone",
+    "phonetic": "/əˈloʊn/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "纯粹的物理独处，只剩你一个人在空间里，中性无悲喜。",
+      "imagery": "深夜诺大的房间里只有你独自亮着台灯敲键盘，周围静悄悄的，没有别人，但你很平静。"
+    },
+    "usages": [
+      {
+        "chunk": "all alone",
+        "sentence": "She was left all alone in the big house.",
+        "translation": "她一个人被留在那栋大房子里。",
+        "role": "强调独自一人"
+      },
+      {
+        "chunk": "live alone",
+        "sentence": "He prefers to live alone in the countryside.",
+        "translation": "他偏爱在乡下独自居住。",
+        "role": "独自生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "along",
+        "tip": "少了个e，意思是沿着、顺便，是个表示方向的小词，别和表示状态的alone搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "alone",
+        "scenario": "纯客观陈述“身边无他人”的物理状态，不带情感色彩。"
+      },
+      {
+        "word": "solitary",
+        "scenario": "强调主动选择或习惯性的孤独隐居状态，偏书面。"
+      }
+    ],
+    "memory_hook": "联想 a（一个）+ lone（孤立的）= 孤零零的一个人。只谈物理距离，不谈悲伤情绪。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 2726,
+    "word": "lonely",
+    "phonetic": "/ˈloʊnli/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "心里空落落的寂寞感，身边就算有人也觉得孤独。",
+      "imagery": "热闹的派对里所有人都在碰杯欢笑，你却拿着手机站在角落，觉得自己和这个世界格格不入。"
+    },
+    "usages": [
+      {
+        "chunk": "feel lonely",
+        "sentence": "It is normal to feel lonely when moving to a new city.",
+        "translation": "搬到一个新城市感到孤单是很正常的。",
+        "role": "感到孤独"
+      },
+      {
+        "chunk": "lonely place",
+        "sentence": "They walked through a lonely mountain path.",
+        "translation": "他们走过一条荒凉少人的山间小路。",
+        "role": "人迹罕至的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "alone",
+        "tip": "alone管物理上有没有人，lonely管心理上难受不难受，身边有人也可能lonely。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lonely",
+        "scenario": "强调主观上的寂寞、渴望陪伴的心理感受。"
+      },
+      {
+        "word": "lonesome",
+        "scenario": "带有乡村民谣般苍凉、忧伤的孤独感，较有文学色彩。"
+      }
+    ],
+    "memory_hook": "lone 加上形容词后缀 ly，把客观的孤单变成了主观心里酸溜溜的寂寞。",
+    "pos": "adj."
+  },
+  {
+    "id": 2727,
+    "word": "isolate",
+    "phonetic": "/ˈaɪsəleɪt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "人为地把某人或某物从大群体里隔离开，像筑起高墙。",
+      "imagery": "生病时被单独关进负压隔离病房，护士只能隔着玻璃和你说话，周围一切都被阻断了。"
+    },
+    "usages": [
+      {
+        "chunk": "isolate oneself",
+        "sentence": "Don't isolate yourself from your friends and family.",
+        "translation": "不要把自己和亲友隔离开来。",
+        "role": "自我孤立"
+      },
+      {
+        "chunk": "isolate the virus",
+        "sentence": "Scientists managed to isolate the virus in the lab.",
+        "translation": "科学家们设法在实验室里分离出了病毒。",
+        "role": "分离提取"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "insulate",
+        "tip": "中间多了一个n，指物理隔热、隔音（如电线绝缘），而isolate是隔离人或事物。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "isolate",
+        "scenario": "强调切断与外界的物理或社会联系，常用于防疫、心理闭锁。"
+      },
+      {
+        "word": "separate",
+        "scenario": "把混在一起的东西分开，不一定带有敌意或负面隔离感。"
+      }
+    ],
+    "memory_hook": "谐音“爱锁离他”：因为爱把门锁上，让他离大家远远的，实现彻底隔离。",
+    "pos": "v."
+  },
+  {
+    "id": 2728,
+    "word": "familiar",
+    "phonetic": "/fəˈmɪliər/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "看一眼或者听一声就觉得“哎呀，这老熟人/老地方嘛！”",
+      "imagery": "深夜加班走在回家的老街上，路灯昏黄，空气里飘着熟悉的烤红薯香味，心里一下子踏实了。"
+    },
+    "usages": [
+      {
+        "chunk": "be familiar with",
+        "sentence": "Are you familiar with this software?",
+        "translation": "你对这个软件熟悉吗？",
+        "role": "熟悉掌握"
+      },
+      {
+        "chunk": "a familiar face",
+        "sentence": "I saw a familiar face in the crowd.",
+        "translation": "我在人群中看到一张熟悉的脸。",
+        "role": "熟悉的面孔"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "family",
+        "tip": "前面部分就是family（家庭），家里的人和物当然都是最熟悉的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "familiar",
+        "scenario": "指因为经常接触而对人、事、物感到亲切、熟悉。"
+      },
+      {
+        "word": "accustomed",
+        "scenario": "强调通过长期习惯而适应了某种环境或做法。"
+      }
+    ],
+    "memory_hook": "词根就是 family（家庭），对家庭成员的感觉就是“熟悉”的感觉。",
+    "pos": "adj."
+  },
+  {
+    "id": 2729,
+    "word": "unfamiliar",
+    "phonetic": "/ˌʌnfəˈmɪliər/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "两眼一抹黑的生疏感，完全没见过、没听过、对不上号。",
+      "imagery": "第一次去异国他乡的超级大卖场，看着满货架看不懂的奇怪外文标签，完全不知道该往哪走。"
+    },
+    "usages": [
+      {
+        "chunk": "be unfamiliar to",
+        "sentence": "The culture was completely unfamiliar to him.",
+        "translation": "这种文化对他来说完全是陌生的。",
+        "role": "对某人陌生"
+      },
+      {
+        "chunk": "in unfamiliar surroundings",
+        "sentence": "Dogs can get anxious in unfamiliar surroundings.",
+        "translation": "狗狗在陌生的环境中会感到焦虑。",
+        "role": "陌生环境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unfortunate",
+        "tip": "同样以un-开头表否定，但unfortunate是不幸的，不要和表示不熟悉的unfamiliar搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unfamiliar",
+        "scenario": "强调缺乏了解、未曾接触过的陌生状态。"
+      },
+      {
+        "word": "strange",
+        "scenario": "不仅陌生，还可能带有一点点怪异、让人警惕的含义。"
+      }
+    ],
+    "memory_hook": "un（不）+ familiar（熟悉的）= 不熟悉的、生疏的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2730,
+    "word": "acquaint",
+    "phonetic": "/əˈkweɪnt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "主动去了解、去跟新环境或新情况“混个脸熟”。",
+      "imagery": "新员工入职第一天，主管拿着新人手册带你逐个部门打招呼，让你快速适应公司情况。"
+    },
+    "usages": [
+      {
+        "chunk": "acquaint oneself with",
+        "sentence": "Please take time to acquaint yourself with the safety rules.",
+        "translation": "请花点时间熟悉一下安全规章制度。",
+        "role": "使自己熟悉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "acquire",
+        "tip": "acquire是获得、买到，而acquaint是让思维上去熟悉、了解，别看错字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "acquaint",
+        "scenario": "使某人认识或了解新事物，多用于正式或书面语。"
+      },
+      {
+        "word": "familiarize",
+        "scenario": "口语和职场中更常用的“熟悉起来、掌握情况”。"
+      }
+    ],
+    "memory_hook": "谐音“阿奎因特”：阿奎因特地去了解新情况，跟新环境套近乎。",
+    "pos": "v."
+  },
+  {
+    "id": 2731,
+    "word": "acquaintance",
+    "phonetic": "/əˈkweɪntəns/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "点头之交的熟人，比陌生人好一点，但还没到交心朋友的程度。",
+      "imagery": "在小区遛狗时遇到经常碰面但叫不出真名的邻居，笑着打个招呼：“吃了吗？”然后各自走开。"
+    },
+    "usages": [
+      {
+        "chunk": "a casual acquaintance",
+        "sentence": "He is just a business acquaintance, not a close friend.",
+        "translation": "他只是个生意场上的点头之交，算不上密友。",
+        "role": "泛泛之交"
+      },
+      {
+        "chunk": "make the acquaintance of",
+        "sentence": "I am glad to make your acquaintance.",
+        "translation": "很高兴结识您。",
+        "role": "结识某人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "acceptance",
+        "tip": "长相有点像，但acceptance是接受、接纳，而acquaintance是泛泛之交的熟人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "acquaintance",
+        "scenario": "只见过几次、不深入了解的泛泛之交。"
+      },
+      {
+        "word": "colleague",
+        "scenario": "特指职场同事，有明确的合作关系。"
+      }
+    ],
+    "memory_hook": "acquaint（使熟悉）+ ance（名词后缀）= 互相熟悉但不太熟的人，即“熟人/泛泛之交”。",
+    "pos": "n."
+  },
+  {
+    "id": 2732,
+    "word": "probable",
+    "phonetic": "/ˈprɑːbəbl/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "八九不离十、很有可能会发生的，心里有底的预判。",
+      "imagery": "乌云密布，狂风大作，空气中满是土腥味，你看着天对同伴说：“看这架势，待会儿大概率要暴雨倾盆了。”"
+    },
+    "usages": [
+      {
+        "chunk": "probable cause",
+        "sentence": "The police had probable cause to search the car.",
+        "translation": "警方有充分的合理理由搜查这辆车。",
+        "role": "合理依据"
+      },
+      {
+        "chunk": "probable outcome",
+        "sentence": "That is the most probable outcome of the negotiation.",
+        "translation": "那是谈判最有可能的结果。",
+        "role": "最可能的结果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "problem",
+        "tip": "别把probable看成problem（问题），两者词根和意思完全不搭界。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "probable",
+        "scenario": "可能性极高，证据倾向明显，大约70%-80%的把握。"
+      },
+      {
+        "word": "likely",
+        "scenario": "更口语化、更常用的“很有可能的”。"
+      }
+    ],
+    "memory_hook": "probe（探究、探测）+ able（能……的）= 能被探测出来的，说明事情有迹可循、很有可能发生。",
+    "pos": "adj."
+  },
+  {
+    "id": 2733,
+    "word": "probably",
+    "phonetic": "/ˈprɑːbəbli/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "十有八九、大概齐会这样，日常聊天的高频口头禅。",
+      "imagery": "朋友问你周末去不去爬山，你看了看天气预报回他：“我周末大概率要加班，去不成了。”"
+    },
+    "usages": [
+      {
+        "chunk": "will probably",
+        "sentence": "It will probably rain this afternoon.",
+        "translation": "今天下午多半会下雨。",
+        "role": "大概会"
+      },
+      {
+        "chunk": "probably the best",
+        "sentence": "This is probably the best coffee in town.",
+        "translation": "这大概是全城最好喝的咖啡了。",
+        "role": "大抵是最好的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ably",
+        "tip": "ably是能干地，probably副词形式长得很长，注意别漏掉中间的bab。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "probably",
+        "scenario": "表示很有把握的推测（语气强于maybe，弱于certainly）。"
+      },
+      {
+        "word": "perhaps",
+        "scenario": "也许、说不定，可能性更低（50%对50%）。"
+      }
+    ],
+    "memory_hook": "probable（可能的）后面加上副词后缀 -ly，变成“很可能地、大概”。",
+    "pos": "adv."
+  },
+  {
+    "id": 2734,
+    "word": "possible",
+    "phonetic": "/ˈpɑːsəbl/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "理论上有门儿、有戏、办得到的，门还没彻底关死。",
+      "imagery": "虽然项目时间非常紧，但你仔细核算了人手和工期后咬咬牙说：“理论上只要加急赶工，还是有可能按时交货的。”"
+    },
+    "usages": [
+      {
+        "chunk": "as soon as possible",
+        "sentence": "Please reply as soon as possible.",
+        "translation": "请尽快回复。",
+        "role": "尽可能地"
+      },
+      {
+        "chunk": "make it possible",
+        "sentence": "Technology makes it possible to work from anywhere.",
+        "translation": "科技让在任何地方办公成为可能。",
+        "role": "使成为可能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "postal",
+        "tip": "别把possible认成邮政的postal，两个词长相相差十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "possible",
+        "scenario": "指理论上有实现的权利或空间，哪怕概率很低（只要不是零）。"
+      },
+      {
+        "word": "feasible",
+        "scenario": "强调方案切实可行、在实际操作中行得通。"
+      }
+    ],
+    "memory_hook": "poss（通过音变与能力相关）+ ible（可以……的）= 只要有能力，一切皆有可能。",
+    "pos": "adj."
+  },
+  {
+    "id": 2735,
+    "word": "possibility",
+    "phonetic": "/ˌpɒsəˈbɪləti/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "未来会发生的某种可能或选择的机会",
+      "imagery": "站在命运的分岔路口，看着眼前好几条通往未知方向的小路，每一条都有机会走通，心里充满期待。"
+    },
+    "usages": [
+      {
+        "chunk": "explore the possibility",
+        "sentence": "We need to explore every possibility before making a final decision.",
+        "translation": "在做出最终决定前，我们需要探索每一种可能。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "strong possibility",
+        "sentence": "There is a strong possibility that it will rain this afternoon.",
+        "translation": "今天下午很有可能会下雨。",
+        "role": "描述概率"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "probability",
+        "tip": "虽然都指可能，但 probability 更侧重用数学概率计算出的“发生的几率”，而 possibility 仅指有无“可能性”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "possibility",
+        "scenario": "指理论上存在这种发生的情况或机会。"
+      },
+      {
+        "word": "chance",
+        "scenario": "更日常口语化，常用于“碰运气”或“机会”的语境。"
+      }
+    ],
+    "memory_hook": "由 possible（可能的）变名词而来，把尾巴 -le 改成 -ility，代表从形容词变成了抽象名词“可能性”。",
+    "pos": "n."
+  },
+  {
+    "id": 2736,
+    "word": "possibly",
+    "phonetic": "/ˈpɒsəbli/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "也许、可能，带着一丝不确定和商量的余地",
+      "imagery": "别人问你周末有空吗，你摸着下巴，眼神游移，慢悠悠地吐出一句：“这个嘛……我可能行吧。”"
+    },
+    "usages": [
+      {
+        "chunk": "could possibly",
+        "sentence": "I couldn't possibly accept such a generous gift.",
+        "translation": "我无论如何也不能接受这么丰厚的礼物。",
+        "role": "加强语气"
+      },
+      {
+        "chunk": "possibly true",
+        "sentence": "What he said could possibly be true, though it sounds crazy.",
+        "translation": "他说的可能确实是真的，尽管听起来很疯狂。",
+        "role": "表示推测"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "probably",
+        "tip": "probably 把握极大（十拿九稳，大约80%），而 possibly 把握很小（说不准，也就30%）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "possibly",
+        "scenario": "用于持保留态度的推测，或委婉语气。"
+      },
+      {
+        "word": "perhaps",
+        "scenario": "书面或口语中常用的“也许”，语气比 possibly 更中性。"
+      }
+    ],
+    "memory_hook": "possible 加了副词尾巴 -ly，变成“可能地”，用来修饰动作或表不确定的语气。",
+    "pos": "adv."
+  },
+  {
+    "id": 2737,
+    "word": "impossible",
+    "phonetic": "/ɪmˈpɒsəbl/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "绝对办不到的，门都没有的死局",
+      "imagery": "面对一堵完全没有立足点、高达百米的垂直峭壁，你叹了口气：这根本不可能爬得上去。"
+    },
+    "usages": [
+      {
+        "chunk": "find it impossible",
+        "sentence": "I found it impossible to concentrate in such a noisy room.",
+        "translation": "我发现在这么吵的房间里根本无法集中注意力。",
+        "role": "主谓宾补结构"
+      },
+      {
+        "chunk": "virtually impossible",
+        "sentence": "Without proper training, this task is virtually impossible.",
+        "translation": "没有适当的培训，这项任务几乎是不可能完成的。",
+        "role": "强化形容词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "improbable",
+        "tip": "improbable 是“不大可能发生”（概率低），而 impossible 是“绝无可能”（根本办不到）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "impossible",
+        "scenario": "铁定不行，客观条件完全不支持。"
+      },
+      {
+        "word": "out of the question",
+        "scenario": "习惯用语，指商量都没得商量，免谈。"
+      }
+    ],
+    "memory_hook": "前缀 im- 表示否定（不），加上 possible（可能的），合起来就是“不可能的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2738,
+    "word": "sponsor",
+    "phonetic": "/ˈspɒnsə(r/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "出钱出力的金主爸爸，在背后撑腰赞助",
+      "imagery": "马拉松运动员胸前贴满了某品牌的巨大Logo，金主爸爸大手一挥：“跑吧，费用我全包了！”"
+    },
+    "usages": [
+      {
+        "chunk": "major sponsor",
+        "sentence": "The tech giant is the major sponsor of the global gaming event.",
+        "translation": "这家科技巨头是该全球游戏赛事的主要赞助商。",
+        "role": "做名词"
+      },
+      {
+        "chunk": "sponsor an event",
+        "sentence": "Our company decided to sponsor the local charity concert.",
+        "translation": "我们公司决定资助当地的慈善音乐会。",
+        "role": "做动词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spokesman",
+        "tip": "spokesman 是“发言人”（动嘴说话的），而 sponsor 是“赞助商”（掏钱支持的），千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sponsor",
+        "scenario": "商业活动、赛事、项目的资助者或赞助行为。"
+      },
+      {
+        "word": "patron",
+        "scenario": "更偏向于对艺术、慈善事业长期慷慨解囊的资助人、老主顾。"
+      }
+    ],
+    "memory_hook": "联想“死胖子（sponsor）”经常有钱去赞助别人，发音很像，画面感极强。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2739,
+    "word": "devote",
+    "phonetic": "/dɪˈvəʊt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "把时间和精力全部倾注进去，死心塌地",
+      "imagery": "老匠人正全神贯注地雕刻一块玉石，周围人声鼎沸他全听不见，眼里只有手中的作品，把所有心血都砸进去了。"
+    },
+    "usages": [
+      {
+        "chunk": "devote time to",
+        "sentence": "You should devote more time to learning English every day.",
+        "translation": "你应该每天花更多时间来学英语。",
+        "role": "投入时间"
+      },
+      {
+        "chunk": "devote oneself to",
+        "sentence": "She decided to devote herself to medical research.",
+        "translation": "她决定投身于医学研究事业。",
+        "role": "全心投入"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "default",
+        "tip": "default 是电脑里的“默认设置”，长相有曲线差异，注意词尾是 -ult 而不是 -ote。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "devote",
+        "scenario": "强调主动且充满激情地把宝贵资源奉献给某事。"
+      },
+      {
+        "word": "dedicate",
+        "scenario": "意思高度重合，dedicate 往往更宏大、更正式，常用于献身事业或建筑落成。"
+      }
+    ],
+    "memory_hook": "de（向下）+ vote（投票），把选票和心全投到一处去，死心塌地奉献。",
+    "pos": "v."
+  },
+  {
+    "id": 2740,
+    "word": "devotion",
+    "phonetic": "/dɪˈvəʊʃn/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "那份赤诚的爱、忠诚与全情付出的状态",
+      "imagery": "军人面对国旗庄严敬礼眼神坚毅，那种把一辈子都交给祖国的深沉热爱与忠诚，就是 devotion。"
+    },
+    "usages": [
+      {
+        "chunk": "show great devotion",
+        "sentence": "He showed remarkable devotion to his family throughout his life.",
+        "translation": "他一生对家庭都表现出了无比的忠诚与奉献。",
+        "role": "展现品质"
+      },
+      {
+        "chunk": "with complete devotion",
+        "sentence": "She practices the piano every day with complete devotion.",
+        "translation": "她每天都以百分之百的赤诚与专注练习钢琴。",
+        "role": "副词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "definition",
+        "tip": "definition 是定义，长相和 devotion 有点像，但中间字母完全不同，别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "devotion",
+        "scenario": "侧重狂热的爱戴、忠诚或极其虔诚的奉献精神。"
+      },
+      {
+        "word": "loyalty",
+        "scenario": "更偏向于对组织、朋友或国家的“忠诚”，不轻易背叛。"
+      }
+    ],
+    "memory_hook": "动词 devote 变名词把结尾改成 -tion，献身的行动化为了那种伟大的奉献精神。",
+    "pos": "n."
+  },
+  {
+    "id": 2741,
+    "word": "contribute",
+    "phonetic": "/kənˈtrɪbjuːt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "添砖加瓦，出一份力或捐一份钱",
+      "imagery": "社区募捐时，大家排着队把自己的零钱、旧衣服和力量汇聚到中央的大箱子里，人人都在贡献力量。"
+    },
+    "usages": [
+      {
+        "chunk": "contribute to",
+        "sentence": "Stress and poor diet can contribute to heart disease.",
+        "translation": "压力和不良饮食会导致（促成）心脏病。",
+        "role": "导致结果（负面或正面）"
+      },
+      {
+        "chunk": "contribute money",
+        "sentence": "Many local residents contributed money to rebuild the school.",
+        "translation": "许多当地居民出资重建学校。",
+        "role": "捐款出力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "distribute",
+        "tip": "distribute 是把东西“分发”给别人，contribute 是把东西“贡献/凑”出来，方向刚好相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contribute",
+        "scenario": "强调多方共同出一份力或资金，共同促成某事。"
+      },
+      {
+        "word": "donate",
+        "scenario": "专门指“捐赠”钱物给慈善机构，目的更单一明确。"
+      }
+    ],
+    "memory_hook": "con（共同）+ tribute（给予/贡品），大家把各自的东西一起贡献给集体。",
+    "pos": "v."
+  },
+  {
+    "id": 2742,
+    "word": "contribution",
+    "phonetic": "/ˌkɒntrɪˈbjuːʃn/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "你做出的贡献、交出的那份闪光成果",
+      "imagery": "公司年会上，老板把年度大奖颁给老张，表彰他多年来对团队立下的赫赫战功和卓越贡献。"
+    },
+    "usages": [
+      {
+        "chunk": "make a contribution",
+        "sentence": "Everyone should make a contribution to protecting the environment.",
+        "translation": "每个人都应该为保护环境做出贡献。",
+        "role": "固定搭配"
+      },
+      {
+        "chunk": "valuable contribution",
+        "sentence": "Her research made a valuable contribution to modern science.",
+        "translation": "她的研究对现代科学做出了宝贵的贡献。",
+        "role": "高频修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "distribution",
+        "tip": "来自 distribute（分发），指“分发、分布”，千万别和贡献 contribution 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contribution",
+        "scenario": "个人或团体为共同目标所做出的实质性贡献。"
+      },
+      {
+        "word": "input",
+        "scenario": "更偏向于工作、讨论中给出的观点、意见或资源输入。"
+      }
+    ],
+    "memory_hook": "contribute 的名词形式，把尾巴变成 -tion，指你付出的那份实实在在的贡献。",
+    "pos": "n."
+  },
+  {
+    "id": 2743,
+    "word": "attribute",
+    "phonetic": "/əˈtrɪbjuːt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "把功劳或原因归咎/归功于某人某事，或指事物的固有属性",
+      "imagery": "球队赢了比赛，教练拿着话筒说：“这场胜利我们要归功于全队每个人的拼搏。”（动词用法）"
+    },
+    "usages": [
+      {
+        "chunk": "attribute to",
+        "sentence": "She attributes her success to hard work and a bit of luck.",
+        "translation": "她把自己的成功归功于努力工作和一点点运气。",
+        "role": "动词核心搭配"
+      },
+      {
+        "chunk": "key attribute",
+        "sentence": "Patience is a key attribute for a good teacher.",
+        "translation": "耐心是一个好老师必备的核心特质。",
+        "role": "名词做属性"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contribute",
+        "tip": "两者的后缀都是 -tribute，但 at- 是归功于，con- 是共同贡献，词义完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "attribute",
+        "scenario": "指明原因、归结于某人某事（作动词时）。"
+      },
+      {
+        "word": "property",
+        "scenario": "作名词表示物品或物质的固有“属性、特性”。"
+      }
+    ],
+    "memory_hook": "at（朝向）+ tribute（给予），把结果朝某处一指：这都是因为你！即“归因于”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2744,
+    "word": "distribute",
+    "phonetic": "/dɪˈstrɪbjuːt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "把东西散发、分发到四面八方去",
+      "imagery": "志愿者手里抱着厚厚一叠传单或救灾物资，沿街挨家挨户地分发给需要的人。"
+    },
+    "usages": [
+      {
+        "chunk": "distribute flyers",
+        "sentence": "Students were hired to distribute flyers on the street corner.",
+        "translation": "学生们被雇佣去街角发传单。",
+        "role": "分发传单"
+      },
+      {
+        "chunk": "distribute evenly",
+        "sentence": "Make sure to distribute the weight evenly in the backpack.",
+        "translation": "确保背包里的重量分布均匀。",
+        "role": "分布/分配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contribute",
+        "tip": "dis- 是往四周“散开分发”，con- 是往中心“聚集贡献”，方向一外一内，注意区分。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "distribute",
+        "scenario": "将物品、传单、福利等从中心向各处批量派发。"
+      },
+      {
+        "word": "hand out",
+        "scenario": "日常口语中最常用的“分发、发下去”。"
+      }
+    ],
+    "memory_hook": "dis（向四面八方）+ tribute（给），把东西向四处散开给别人，就是“分发”。",
+    "pos": "v."
+  },
+  {
+    "id": 2745,
+    "word": "radar",
+    "phonetic": "/ˈreɪdɑːr/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "向四周发射无形信号并捕捉回音的侦测眼。",
+      "imagery": "想象你在漆黑的指挥室里，屏幕上绿色的光束像表针一样一圈圈扫描，转到特定方向时，黑暗中突然闪烁出一个代表目标的亮点，空气中满是科技侦测的紧张感。"
+    },
+    "usages": [
+      {
+        "chunk": "on the radar",
+        "sentence": "This project is finally on the radar of senior management.",
+        "translation": "这个项目终于进入高层管理者的视线了。",
+        "role": "进入视线"
+      },
+      {
+        "chunk": "radar screen",
+        "sentence": "The plane suddenly disappeared from the radar screen.",
+        "translation": "这架飞机突然从雷达屏幕上消失了。",
+        "role": "实体屏幕"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "raider",
+        "tip": "字母a在d前是radar（雷达），在d后是raider（突袭者、强盗）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "detector",
+        "scenario": "泛指各种探测器，不一定带旋转扫描的机械感。"
+      },
+      {
+        "word": "scanner",
+        "scenario": "强调快速扫描、读取信息的设备，如安检或文档扫描仪。"
+      }
+    ],
+    "memory_hook": "ra（像太阳光散开）+ dar（侦测），太阳光四射扫描周围，就是雷达。",
+    "pos": "n."
+  },
+  {
+    "id": 2746,
+    "word": "radiate",
+    "phonetic": "/ˈreɪdieɪt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "像太阳一样从中心向四面八方发射光芒或能量。",
+      "imagery": "想象夏日清晨刚升起的太阳，金色的光芒毫无保留地穿透薄雾，一根根向外喷射；或者一个开心的人，浑身散发着挡不住的快乐磁场。"
+    },
+    "usages": [
+      {
+        "chunk": "radiate heat",
+        "sentence": "The fireplace continued to radiate heat into the cold room.",
+        "translation": "壁炉继续向冰冷的房间散发热量。",
+        "role": "物理散热"
+      },
+      {
+        "chunk": "radiate confidence",
+        "sentence": "She walked into the interview room and seemed to radiate confidence.",
+        "translation": "她走进面试房间，整个人散发着满满的自信。",
+        "role": "抽象气质"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "radiation",
+        "tip": "radiate是动词（发射），radiation是其名词形式（辐射）。"
+      },
+      {
+        "word": "radical",
+        "tip": "radical指激进的、根本的，不要把后面的ate和ical搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "emit",
+        "scenario": "侧重向外释放、散发出光、热或气体，偏中性或物理过程。"
+      },
+      {
+        "word": "glow",
+        "scenario": "形容柔和地发光或洋溢着健康的红润，更有温度感。"
+      }
+    ],
+    "memory_hook": "radi（光芒、半径）+ ate（动词后缀），字面意思就是‘向半径四周发光’。",
+    "pos": "v."
+  },
+  {
+    "id": 2747,
+    "word": "radiation",
+    "phonetic": "/ˌreɪdiˈeɪʃn/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "能量、光线或微观粒子向外扩散的无形辐射。",
+      "imagery": "脑海中浮现科幻电影里带有荧光绿的危险标志，高能粒子或电磁波悄无声息地在空气中弥漫，虽然肉眼看不见，但对生物有着致命的影响。"
+    },
+    "usages": [
+      {
+        "chunk": "solar radiation",
+        "sentence": "Earth's atmosphere protects us from harmful solar radiation.",
+        "translation": "地球大气层保护我们免受有害太阳辐射的伤害。",
+        "role": "自然辐射"
+      },
+      {
+        "chunk": "radiation therapy",
+        "sentence": "She is currently undergoing radiation therapy for cancer.",
+        "translation": "她目前正在接受癌症放射治疗。",
+        "role": "医疗应用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "radiator",
+        "tip": "radiation是辐射，radiator是家里装的暖气片（散热器），别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "emission",
+        "scenario": "侧重指废气、光波等物质的排放或释放。"
+      },
+      {
+        "word": "ray",
+        "scenario": "指单条的光线，而radiation是广泛的辐射场。"
+      }
+    ],
+    "memory_hook": "动词radiate加上名词后缀-ion，就变成了看得见危险的‘辐射’名词。",
+    "pos": "n."
+  },
+  {
+    "id": 2748,
+    "word": "difficult",
+    "phonetic": "/ˈdɪfɪkəlt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "做起来像在泥潭里拔脚一样费劲、难搞。",
+      "imagery": "你推着一辆沉重的木板车上陡坡，石子不断滑落，肌肉酸痛，每向前挪动一寸都需要咬紧牙关，心里直犯嘀咕‘这太难了’。"
+    },
+    "usages": [
+      {
+        "chunk": "find it difficult to",
+        "sentence": "I find it difficult to wake up early in winter.",
+        "translation": "我发现在冬天早起太难了。",
+        "role": "表达吃力"
+      },
+      {
+        "chunk": "difficult situation",
+        "sentence": "He handled a very difficult situation with great calmness.",
+        "translation": "他非常冷静地处理了一个极其棘手的局面。",
+        "role": "棘手局面"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "difference",
+        "tip": "difference是差异，结构上容易把cult和ence拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hard",
+        "scenario": "最日常的‘难/硬’，既可以指物理硬，也可以指任务难。"
+      },
+      {
+        "word": "challenging",
+        "scenario": "褒义或中性，带有挑战性、能激发斗志的难。"
+      }
+    ],
+    "memory_hook": "dif（否定，不）+ ficult（顺畅），不顺畅、处处卡壳，当然就是‘困难的’。",
+    "pos": "adj."
+  },
+  {
+    "id": 2749,
+    "word": "difficulty",
+    "phonetic": "/ˈdɪfɪkəlti/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "让人头疼的难关、险阻或困境本身。",
+      "imagery": "你正走在一条长满荆棘的山路上，前方突然出现了一道滑溜溜的陡坡，这就是摆在你面前实实在在的‘困难’和麻烦。"
+    },
+    "usages": [
+      {
+        "chunk": "experience difficulty",
+        "sentence": "Some students experience difficulty with English pronunciation.",
+        "translation": "一些学生在英语发音方面感到困难。",
+        "role": "遇到难处"
+      },
+      {
+        "chunk": "financial difficulty",
+        "sentence": "The company ran into serious financial difficulty last year.",
+        "translation": "这家公司去年陷入了严重的财务困境。",
+        "role": "财务困境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "difficult",
+        "tip": "difficult是形容词，末尾加y变成名词difficulty（困难）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "trouble",
+        "scenario": "更口语化，指麻烦、困扰，偏向主观感受。"
+      },
+      {
+        "word": "obstacle",
+        "scenario": "具象化的‘障碍物、绊脚石’。"
+      }
+    ],
+    "memory_hook": "把difficult词尾的t变成ty，摇身一变就成了名词‘困难/困境’。",
+    "pos": "n."
+  },
+  {
+    "id": 2750,
+    "word": "puzzle",
+    "phonetic": "/ˈpʌzl/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "把脑子绕进死胡同的拼图或谜题。",
+      "imagery": "桌上散落着几百块没有边缘标识的拼图，你捏着一块卡片试了半天死活塞不进去，抓耳挠腮百思不得其解，脑门上写满了问号。"
+    },
+    "usages": [
+      {
+        "chunk": "jigsaw puzzle",
+        "sentence": "My grandfather loves doing 1000-piece jigsaw puzzles.",
+        "translation": "我爷爷特别喜欢拼一千片的大拼图。",
+        "role": "拼图玩具"
+      },
+      {
+        "chunk": "puzzle over",
+        "sentence": "Scientists are still puzzling over how the ancient ruins were built.",
+        "translation": "科学家们仍在苦苦思索这些古代遗迹是如何建造的。",
+        "role": "百思不解"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "puddle",
+        "tip": "z变成d就是puddle（水坑），下雨天踩水坑，动脑筋玩拼图。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "riddle",
+        "scenario": "侧重文字游戏或巧妙的谜语。"
+      },
+      {
+        "word": "mystery",
+        "scenario": "侧重神秘不可告人、一时无法解释的事件。"
+      }
+    ],
+    "memory_hook": "‘趴着’（pu）+‘捉’（zzle），趴在桌上苦苦捉摸那块拼图，就是puzzle。",
+    "pos": "n. / v."
   }
 ]
