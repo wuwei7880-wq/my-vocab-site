@@ -166,5 +166,937 @@
     ],
     "memory_hook": "co（共同）+ her（粘在一起）+ ent＝观点全粘在一块、前后严丝合缝，就是coherent。",
     "pos": "adj."
+  },
+  {
+    "id": 3105,
+    "word": "compel",
+    "phonetic": "/kəmˈpel/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "像有一只无形的大手在背后硬推着你，让你不得不照做。",
+      "imagery": "想象你本来想偷懒赖在沙发上，结果妈妈拿着扫帚站在旁边，眼神里写着“你今天必须把地扫了”。这种大势所趋、身不由己的强制感就是 compel。"
+    },
+    "usages": [
+      {
+        "chunk": "compel someone to do",
+        "sentence": "Circumstances compel me to make this difficult decision.",
+        "translation": "环境迫使我做出这个艰难的决定。",
+        "role": "客观迫使"
+      },
+      {
+        "chunk": "feel compelled to",
+        "sentence": "I felt compelled to speak out against the injustice.",
+        "translation": "我觉得自己不得不站出来反对这种不公平现象。",
+        "role": "内心情绪驱使"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "compete",
+        "tip": "后缀是 -ete，意思是竞争、比赛，别跟强制的 -pel 混了。"
+      },
+      {
+        "word": "compile",
+        "tip": "后缀是 -pile（堆积），意思是汇编、收集，注意拼写是 i 不是 e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "compel",
+        "scenario": "强调外部环境或强大力量造成的绝对无法抗拒的强制。"
+      },
+      {
+        "word": "force",
+        "scenario": "最常用的强迫，可以指武力或直接施压，比 compel 更口语化。"
+      },
+      {
+        "word": "oblige",
+        "scenario": "多指出于法律、合同、礼貌或道德义务而不得不做某事。"
+      }
+    ],
+    "memory_hook": "联想前缀 com（全部）+ pel（推），大家一起把你往前推，想不走都不行，硬生生被逼无奈。",
+    "pos": "v."
+  },
+  {
+    "id": 3106,
+    "word": "chart",
+    "phonetic": "/tʃɑːt/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "把乱七八糟的数据变成一目了然的图表或地图。",
+      "imagery": "就像船长拿着航海图在海星点点的海面上画航线，或者老板指着墙上业绩火箭上升的折线图，把复杂的现实情况画成直观的图形。"
+    },
+    "usages": [
+      {
+        "chunk": "top the charts",
+        "sentence": "Her new song quickly topped the charts.",
+        "translation": "她的新歌迅速冲上了排行榜榜首。",
+        "role": "音乐榜单"
+      },
+      {
+        "chunk": "flow chart",
+        "sentence": "Please draw a flow chart to explain the process.",
+        "translation": "请画一张流程图来解释这个过程。",
+        "role": "流程图表"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chat",
+        "tip": "少了字母 r，意思是聊天，两个人坐在那儿唠嗑可不需要 chart 图表。"
+      },
+      {
+        "word": "card",
+        "tip": "字母 d 结尾，意思是卡片，别和图表 chart 搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chart",
+        "scenario": "侧重以图形、表格或航海图的形式展示数据和路线。"
+      },
+      {
+        "word": "graph",
+        "scenario": "特指通过数学坐标画出的曲线图或柱状图。"
+      },
+      {
+        "word": "map",
+        "scenario": "专指地理上的地图，用来找地方而不是看数据。"
+      }
+    ],
+    "memory_hook": "音似“查他”，做图表就是为了“查他”的数据变化趋势，一目了然。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3107,
+    "word": "chairman",
+    "phonetic": "/ˈtʃeəmən/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "坐在会议室正中间主位上拍板的那个人。",
+      "imagery": "长条会议桌的最前端，一把豪华的老板椅上坐着全场最有话语权的大佬，大家开会都要看他的脸色举手发言，他就是主席或董事长。"
+    },
+    "usages": [
+      {
+        "chunk": "chairman of the board",
+        "sentence": "He was elected chairman of the board of directors.",
+        "translation": "他被选为董事会主席。",
+        "role": "董事会主席"
+      },
+      {
+        "chunk": "committee chairman",
+        "sentence": "The committee chairman called the meeting to order.",
+        "translation": "委员会主席宣布开会。",
+        "role": "委员会主席"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chairwoman",
+        "tip": "把后缀 man 改成 woman，专门指女性主席或董事长。"
+      },
+      {
+        "word": "chancellor",
+        "tip": "首字母开头的词，通常指大学校长或德国总理等政要，别跟主席搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chairman",
+        "scenario": "传统的主席、董事长称呼，现在也常中性使用或被 chairperson 代替。"
+      },
+      {
+        "word": "president",
+        "scenario": "常用于公司总裁、大学校长或国家元首，权力范围略有不同。"
+      },
+      {
+        "word": "leader",
+        "scenario": "泛指任何团队或群体的领导者，没有 chairman 那么正式和定语明确。"
+      }
+    ],
+    "memory_hook": "chair（椅子）+ man（男人），坐在大椅子上开会的主席先生。",
+    "pos": "n."
+  },
+  {
+    "id": 3108,
+    "word": "curtain",
+    "phonetic": "/ˈkɜːtn/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "挂在窗前或舞台前遮挡视线的那块厚布帘。",
+      "imagery": "剧场里大红色的天鹅绒帷幕缓缓拉开，演出正式开始；或者清晨拉开卧室的窗帘，让阳光洒满房间。它自带一种“隔绝”与“揭晓”的神秘感。"
+    },
+    "usages": [
+      {
+        "chunk": "draw the curtain",
+        "sentence": "She walked over to the window and drew the curtain.",
+        "translation": "她走到窗前拉上了窗帘。",
+        "role": "拉窗帘"
+      },
+      {
+        "chunk": "behind the curtain",
+        "sentence": "Let's see what is happening behind the curtain.",
+        "translation": "让我们看看幕后正在发生什么。",
+        "role": "幕后秘辛"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "certain",
+        "tip": "长得极像，但它是确定、肯定的意思，别把 curtain 的窗帘看成确定。"
+      },
+      {
+        "word": "captain",
+        "tip": "后缀都是 tain，但前缀是 cap（帽子/船长），代表队长或机长。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "curtain",
+        "scenario": "指家居窗帘或剧院舞台的布帷。"
+      },
+      {
+        "word": "blinds",
+        "scenario": "指百叶窗，通常由硬质片状材料组成，可以调节光线。"
+      },
+      {
+        "word": "drape",
+        "scenario": "通常指比较重、垂感好、高档的大型窗帘或布幔。"
+      }
+    ],
+    "memory_hook": "谐音“客厅”，客厅的窗户上挂着漂亮的窗帘 curtain。",
+    "pos": "n."
+  },
+  {
+    "id": 3109,
+    "word": "clearly",
+    "phonetic": "/ˈklɪəli/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "毫无遮挡、清清楚楚地，让人一眼就能看明白。",
+      "imagery": "擦干净蒙了一层灰的车窗玻璃，外面的风景瞬间变得清澈透亮；或者听对方说话逻辑极其严密，每个字都清清楚楚传入耳中，这就是 clearly 的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "clearly see",
+        "sentence": "I can clearly see the mountains in the distance.",
+        "translation": "我能清晰地看到远处的山峦。",
+        "role": "看得清楚"
+      },
+      {
+        "chunk": "clearly understand",
+        "sentence": "She explained the rules so clearly that everyone understood.",
+        "translation": "她把规则解释得如此清楚，每个人都听懂了。",
+        "role": "理解得透彻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cleverly",
+        "tip": "中间是 v 而不是 r，意思是聪明地、巧妙地，别弄混了。"
+      },
+      {
+        "word": "cleanly",
+        "tip": "意思是干净地、利落地，注意拼写是 clean 加 ly。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clearly",
+        "scenario": "强调清清楚楚、显而易见，没有模糊空间。"
+      },
+      {
+        "word": "obviously",
+        "scenario": "显而易见地、傻子都能看出来的，常带有一点“这还用说”的语气。"
+      },
+      {
+        "word": "plainly",
+        "scenario": "坦白地、朴素地、直截了当地表达清楚。"
+      }
+    ],
+    "memory_hook": "clear（清晰的）+ ly（副词后缀），清晰地、显而易见地。",
+    "pos": "adv."
+  },
+  {
+    "id": 3110,
+    "word": "cloudy",
+    "phonetic": "/ˈklaʊdi/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "天空灰蒙蒙的，被厚厚的云层遮住了太阳。",
+      "imagery": "抬头看天，原本湛蓝的晴空被大团大团的乌云塞满，太阳躲在云层后面透不出光，空气里仿佛也弥漫着阴沉沉的水汽。"
+    },
+    "usages": [
+      {
+        "chunk": "cloudy sky",
+        "sentence": "The cloudy sky suggests it might rain soon.",
+        "translation": "阴沉的天空暗示着可能快要下雨了。",
+        "role": "多云天气"
+      },
+      {
+        "chunk": "cloudy day",
+        "sentence": "It was a cloudy day, perfect for a walk in the park.",
+        "translation": "那是个阴天，非常适合在公园散步。",
+        "role": "阴天描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "crowdy",
+        "tip": "虽然听起来像，但正确拼写是 crowded（拥挤的），cloudy 是云。"
+      },
+      {
+        "word": "clumsy",
+        "tip": "长相有点像，意思是笨手笨脚的，注意千万别看成阴天。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cloudy",
+        "scenario": "多云的、阴天的，天空中布满云彩。"
+      },
+      {
+        "word": "overcast",
+        "scenario": "阴暗的、乌云密布的，比 cloudy 更沉闷，阳光全被挡住。"
+      },
+      {
+        "word": "gloomy",
+        "scenario": "阴郁的、沮丧的，多用来形容天气或心情十分压抑暗淡。"
+      }
+    ],
+    "memory_hook": "cloud（云）+ y（形容词后缀），满天都是云的，自然就是多云阴天啦。",
+    "pos": "adj."
+  },
+  {
+    "id": 3111,
+    "word": "daddy",
+    "phonetic": "/ˈdædi/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "小孩子嘴里奶声奶气、充满依恋的“爹地、爸爸”。",
+      "imagery": "蹒跚学步的小宝宝张开双手摇摇晃晃向大高个爸爸跑去，嘴里甜甜地喊着“Daddy”，那种被无条件宠溺和保护的温馨画面。"
+    },
+    "usages": [
+      {
+        "chunk": "ask daddy",
+        "sentence": "Go and ask your daddy if you can buy this toy.",
+        "translation": "去问问你爸爸能不能买这个玩具。",
+        "role": "征求意见"
+      },
+      {
+        "chunk": "daddy's girl",
+        "sentence": "She has always been her daddy's little girl.",
+        "translation": "她一直是她爸爸的掌上明珠（小宝贝）。",
+        "role": "昵称夸赞"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "data",
+        "tip": "意思是数据，发音和拼写完全不同，但打字时容易手误按错。"
+      },
+      {
+        "word": "daisy",
+        "tip": "意思是雏菊，别把小清新的花朵和爸爸搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "daddy",
+        "scenario": "亲切、幼儿或口语化的“爹地、爸爸”，常用于家庭内部。"
+      },
+      {
+        "word": "dad",
+        "scenario": "最常用的日常称呼“爸爸”，各个年龄段都可以用。"
+      },
+      {
+        "word": "father",
+        "scenario": "更正式、书面化的“父亲”，带有一种庄重感。"
+      }
+    ],
+    "memory_hook": "小婴儿学说话时最早发出的叠音之一，dad 重复一遍就成了亲昵的 daddy。",
+    "pos": "n."
+  },
+  {
+    "id": 3112,
+    "word": "deem",
+    "phonetic": "/diːm/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "官方或权威人士心里暗暗琢磨并正式裁定：“我认为这就是这样。”",
+      "imagery": "法官坐在高高的审判席上，听完各方陈述后，庄严地在文件上盖章，心里认定并宣布：“此行为违法。”这种带着权威视角的主观判定就是 deem。"
+    },
+    "usages": [
+      {
+        "chunk": "deem it necessary",
+        "sentence": "We will take action as we deem necessary.",
+        "translation": "我们将根据我们认为必要的情况采取行动。",
+        "role": "认为有必要"
+      },
+      {
+        "chunk": "deem appropriate",
+        "sentence": "You can spend the money as you deem appropriate.",
+        "translation": "你可以按你认为合适的方式花这笔钱。",
+        "role": "认为合适"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "deep",
+        "tip": "把字母 m 改成 p，意思是深邃的，千万别认错成动词认定。"
+      },
+      {
+        "word": "doom",
+        "tip": "元音是oo，意思是厄运、毁灭，和官方正式判定毫无关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deem",
+        "scenario": "书面或正式用语，表示官方或某人深思熟虑后作出的主观认定。"
+      },
+      {
+        "word": "consider",
+        "scenario": "考虑、认为，比 deem 更通用，侧重思考的过程。"
+      },
+      {
+        "word": "judge",
+        "scenario": "侧重于根据标准做出评判或审判，常带有客观或权威色彩。"
+      }
+    ],
+    "memory_hook": "联想 dream（梦想），人在做深思熟虑的判定（deem）时，眼神常常像在做白日梦（dream）一样专注深沉。",
+    "pos": "v."
+  },
+  {
+    "id": 3113,
+    "word": "copyright",
+    "phonetic": "/ˈkɒpiˌraɪt/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "法律盖戳认证：这是我的原创作品，别人不准抄袭！",
+      "imagery": "你在辛苦写完一本书或画完一幅画后，立刻去版权局申请登记，在作品首页盖上一个小圈圈带C的符号（©），宣示主权，这就是 copyright。"
+    },
+    "usages": [
+      {
+        "chunk": "copyright infringement",
+        "sentence": "Using this photo without permission is copyright infringement.",
+        "translation": "未经许可使用这张照片属于侵犯版权。",
+        "role": "侵权行为"
+      },
+      {
+        "chunk": "copyright holder",
+        "sentence": "You need permission from the copyright holder.",
+        "translation": "你需要获得版权持有人的许可。",
+        "role": "版权所有者"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "copywriter",
+        "tip": "多了一个字母 r，意思是文案撰稿人、广告写手，别把权利写成写文案的人。"
+      },
+      {
+        "word": "cooperate",
+        "tip": "意思是合作，长得很长但和版权一点边都不沾。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "copyright",
+        "scenario": "专指对文字、艺术、音乐作品的法定版权、著作权。"
+      },
+      {
+        "word": "trademark",
+        "scenario": "指商品的商标、品牌标志的法律保护，不是作品版权。"
+      },
+      {
+        "word": "patent",
+        "scenario": "指对发明创造、新技术新产品的专利权。"
+      }
+    ],
+    "memory_hook": "copy（复制）+ right（权利），保护你“不被别人随便复制”的权利，就是版权。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3114,
+    "word": "discount",
+    "phonetic": "/ˈdɪskaʊnt/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "价格往下砍一刀，花更少的钱买到心仪的东西。",
+      "imagery": "走进商场看到红色的大招牌写着“全场五折起”，你兴奋地拿着衣服去结账，原本100块的东西现在只要50块，那种省钱的爽感就是 discount。"
+    },
+    "usages": [
+      {
+        "chunk": "give a discount",
+        "sentence": "Can you give me a discount if I buy two?",
+        "translation": "如果我买两个，你能给我打个折吗？",
+        "role": "要求打折"
+      },
+      {
+        "chunk": "at a discount",
+        "sentence": "The winter clothes are now sold at a discount.",
+        "translation": "冬装现在正打折出售。",
+        "role": "打折促销"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "discontent",
+        "tip": "结尾是 tent（满意），意思是内心不满、不满足，小心看走眼。"
+      },
+      {
+        "word": "distant",
+        "tip": "意思是遥远的，中间是 tan 而不是 count，千万别把远距离当成打折。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "discount",
+        "scenario": "商业上最常用的打折、降价、折扣。"
+      },
+      {
+        "word": "reduction",
+        "scenario": "指价格或数量的削减、缩减，稍显正式。"
+      },
+      {
+        "word": "sale",
+        "scenario": "大促销、特卖活动，通常指商店整体在甩卖打折。"
+      }
+    ],
+    "memory_hook": "dis（去掉、向下）+ count（数数），把价格数字往下减掉一部分，这就是打折。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3115,
+    "word": "dial",
+    "phonetic": "/ˈdaɪəl/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "拨号盘转动时那种精确对准刻度或频率的操控感",
+      "imagery": "就像老式收音机上那个滑动的调频旋钮，你用手指轻轻旋转，直到杂音消失，音乐清晰流淌出来。"
+    },
+    "usages": [
+      {
+        "chunk": "dial a number",
+        "sentence": "Please dial the number of the front desk.",
+        "translation": "请拨打前台的电话号码。",
+        "role": "打电话拨号"
+      },
+      {
+        "chunk": "dial down",
+        "sentence": "We need to dial down our expectations.",
+        "translation": "我们需要调低我们的期望值。",
+        "role": "调低降低"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dual",
+        "tip": "字母a和u的位置区别，dial跟打电话的盘有关，dual表示双重的。"
+      },
+      {
+        "word": "deal",
+        "tip": "deal中间是ea表示交易，dial中间是ia表示拨号盘。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "turn",
+        "scenario": "最日常的旋转动作，范围比dial更广。"
+      },
+      {
+        "word": "adjust",
+        "scenario": "强调为了达到最佳效果而进行的精细调整。"
+      }
+    ],
+    "memory_hook": "联想：买手机（dial）都要先在键盘或拨号盘上拨号，记住“呆哦”转盘。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3116,
+    "word": "device",
+    "phonetic": "/dɪˈvaɪs/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "为解决某个特定麻烦而发明的小巧机械或电子玩艺",
+      "imagery": "就像007特工手里那些精巧的小玩意，看着不起眼，但一按开关就能变出各种神奇功能。"
+    },
+    "usages": [
+      {
+        "chunk": "electronic device",
+        "sentence": "Turn off all electronic devices during takeoff.",
+        "translation": "起飞期间请关闭所有电子设备。",
+        "role": "电子设备"
+      },
+      {
+        "chunk": "safety device",
+        "sentence": "This safety device prevents the machine from starting accidentally.",
+        "translation": "这个安全装置可防止机器意外启动。",
+        "role": "安全装置"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "devise",
+        "tip": "结尾是se的是动词（策划、设计），结尾是ce的是名词（设备）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gadget",
+        "scenario": "偏向好玩、新奇的小电子产品或工具。"
+      },
+      {
+        "word": "machine",
+        "scenario": "体积通常较大、结构较复杂的工业机械。"
+      }
+    ],
+    "memory_hook": "动词devise（设计）加上ce结尾就变成了被设计出来的“设备”。",
+    "pos": "n."
+  },
+  {
+    "id": 3117,
+    "word": "do",
+    "phonetic": "/duː/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "把手头的事真正干起来、落实下去的那种纯粹动作",
+      "imagery": "就像老板拍拍你肩膀说“干吧”，你卷起袖子开始做，不废话，直接上手搞定。"
+    },
+    "usages": [
+      {
+        "chunk": "do homework",
+        "sentence": "Children must do their homework before playing games.",
+        "translation": "孩子们玩游戏前必须写作业。",
+        "role": "做作业"
+      },
+      {
+        "chunk": "do me a favor",
+        "sentence": "Could you do me a huge favor?",
+        "translation": "你能帮我个大忙吗？",
+        "role": "帮个忙"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "due",
+        "tip": "due表示到期的，发音相似但拼写完全不同。"
+      },
+      {
+        "word": "dew",
+        "tip": "dew是露水，do是万能动词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "perform",
+        "scenario": "更正式，强调执行任务或进行表演。"
+      },
+      {
+        "word": "complete",
+        "scenario": "侧重于把事情彻底做完、收尾。"
+      }
+    ],
+    "memory_hook": "英语里最百搭的劳模动词，只要不知道用什么动作，选do准没错。",
+    "pos": "v. / aux."
+  },
+  {
+    "id": 3118,
+    "word": "drill",
+    "phonetic": "/drɪl/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "用旋转的钻头一遍遍死磕、打孔或者机械式重复训练",
+      "imagery": "就像装修时电钻在墙上“轰隆隆”硬生生钻出一个洞，或者消防员一遍遍枯燥演练逃生动作。"
+    },
+    "usages": [
+      {
+        "chunk": "fire drill",
+        "sentence": "We have a fire drill every semester.",
+        "translation": "我们每个学期都有一次消防演练。",
+        "role": "消防演习"
+      },
+      {
+        "chunk": "practice drill",
+        "sentence": "Basketball players spend hours on basic drills.",
+        "translation": "篮球运动员花好几个小时练习基本功。",
+        "role": "基础训练"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thrill",
+        "tip": "drill以d开头是钻孔/训练，thrill以t开头是刺激/兴奋。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "practice",
+        "scenario": "最普通的练习，没有drill那种机械重复的高强度感。"
+      },
+      {
+        "word": "train",
+        "scenario": "系统性、长期的技能培养过程。"
+      }
+    ],
+    "memory_hook": "联想：太冷了（dri），冷得直哆嗦，像电钻（drill）一样在抖。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3119,
+    "word": "church",
+    "phonetic": "/tʃɜːtʃ/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "尖顶高耸、氛围肃穆宁静的宗教圣殿与心灵避难所",
+      "imagery": "周末清晨阳光透过彩色玻璃窗，洒在安静的长椅上，空气中弥漫着淡淡的蜡烛香气。"
+    },
+    "usages": [
+      {
+        "chunk": "go to church",
+        "sentence": "My grandparents go to church every Sunday.",
+        "translation": "我的祖父母每个星期天都去教堂。",
+        "role": "做礼拜"
+      },
+      {
+        "chunk": "church bell",
+        "sentence": "The church bell rang in the distance.",
+        "translation": "远处传来了教堂的钟声。",
+        "role": "教堂钟声"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "church",
+        "tip": "注意前后都是ch，中间是urch，别漏写字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chapel",
+        "scenario": "规模较小的教堂，通常在学校或医院内部。"
+      },
+      {
+        "word": "cathedral",
+        "scenario": "城市里规模宏大、主教所在的主教堂。"
+      }
+    ],
+    "memory_hook": "吃（ch）完饭去喝（urch）茶，顺便路过尖顶的教堂。",
+    "pos": "n."
+  },
+  {
+    "id": 3120,
+    "word": "clothe",
+    "phonetic": "/kləʊð/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "给身体披上一层遮羞御寒的布料，赋予外在包装",
+      "imagery": "就像寒冬里妈妈亲手为你套上厚厚的大衣，整个人瞬间被温暖和安全感包裹起来。"
+    },
+    "usages": [
+      {
+        "chunk": "clothe and feed",
+        "sentence": "It is hard to clothe and feed a large family.",
+        "translation": "养活一个大家庭的穿衣吃饭很不容易。",
+        "role": "衣食供给"
+      },
+      {
+        "chunk": "clothe in",
+        "sentence": "She was clothed in a stunning red dress.",
+        "translation": "她穿着一件惊艳的红裙子。",
+        "role": "穿着打扮"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cloth",
+        "tip": "cloth是名词（布料），clothe加了e变成动词（给……穿衣）。"
+      },
+      {
+        "word": "clothes",
+        "tip": "clothes是名复数形式（衣服），注意词尾变化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dress",
+        "scenario": "最常用的穿衣动作，既可以作动词也可以作名词。"
+      },
+      {
+        "word": "wear",
+        "scenario": "强调“正穿着、戴着”的状态。"
+      }
+    ],
+    "memory_hook": "cloth（布料）加上e，变成动词“给……穿上布料（衣服）”。",
+    "pos": "v."
+  },
+  {
+    "id": 3121,
+    "word": "couch",
+    "phonetic": "/kaʊtʃ/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "深夜陷进去刷剧、彻底放松身体的长沙发",
+      "imagery": "劳累一天后，整个人像一滩泥一样瘫在客厅的软沙发里，怀里抱个抱垫，别提多惬意了。"
+    },
+    "usages": [
+      {
+        "chunk": "couch potato",
+        "sentence": "He became a couch potato during the weekend.",
+        "translation": "他周末成了个整天窝在沙发的懒汉。",
+        "role": "沙发土豆"
+      },
+      {
+        "chunk": "sleep on the couch",
+        "sentence": "I had to sleep on the couch after the argument.",
+        "translation": "吵架后我不得不睡在沙发上。",
+        "role": "睡沙发"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "coach",
+        "tip": "couch中间是ou表示沙发，coach中间是oa表示教练或长途汽车。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sofa",
+        "scenario": "更常用于指代高档、正式一些的客厅沙发。"
+      },
+      {
+        "word": "settee",
+        "scenario": "偏向复古或小型双人座位的沙发布艺椅。"
+      }
+    ],
+    "memory_hook": "音标谐音“靠吃”，躺在沙发（couch）上靠着吃零食。",
+    "pos": "n."
+  },
+  {
+    "id": 3122,
+    "word": "deficit",
+    "phonetic": "/ˈdefɪsɪt/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "账本上入不敷出、少了一大截的亏空与赤字感",
+      "imagery": "就像月底对账时发现银行卡余额不仅没了，还多出一个刺眼的负数，心里直冒冷汗。"
+    },
+    "usages": [
+      {
+        "chunk": "budget deficit",
+        "sentence": "The government is trying to reduce the budget deficit.",
+        "translation": "政府正试图减少预算赤字。",
+        "role": "预算赤字"
+      },
+      {
+        "chunk": "trade deficit",
+        "sentence": "The country has a huge trade deficit this year.",
+        "translation": "该国今年有巨大的贸易逆差。",
+        "role": "贸易逆差"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "decent",
+        "tip": "decent是正派的、得体的，不要跟表赤字的deficit搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shortage",
+        "scenario": "指物资或人手的短缺，不一定专指金钱赤字。"
+      },
+      {
+        "word": "loss",
+        "scenario": "泛指亏损或丢失，范围更广。"
+      }
+    ],
+    "memory_hook": "de（向下）+ fi（飞）+ cit，钱往下飞走了，导致了财务赤字。",
+    "pos": "n."
+  },
+  {
+    "id": 3123,
+    "word": "cloud",
+    "phonetic": "/klaʊd/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "天空中漂浮的水汽团，或者把视线搅浑的阴霾感",
+      "imagery": "抬头看天上一团团棉花般的白云慢悠悠飘过，或者大风刮起时乌云把太阳死死遮住。"
+    },
+    "usages": [
+      {
+        "chunk": "dark cloud",
+        "sentence": "Dark clouds are gathering; it's going to rain.",
+        "translation": "乌云正在聚集，快要下雨了。",
+        "role": "乌云"
+      },
+      {
+        "chunk": "in the cloud",
+        "sentence": "All our photos are stored in the cloud.",
+        "translation": "我们所有的照片都存放在云端。",
+        "role": "云端储存"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "crowd",
+        "tip": "cloud中间是l（云），crowd中间是r（人群），看清字母别眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overcast",
+        "scenario": "形容天空阴云密布、不见太阳的状态。"
+      },
+      {
+        "word": "fog",
+        "scenario": "贴近地面的雾气，而cloud在高空。"
+      }
+    ],
+    "memory_hook": "联想：“咳老得”像天上的云一样，转瞬即逝。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3124,
+    "word": "dance",
+    "phonetic": "/dɑːns/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "伴随着音乐节拍摇摆身体、释放快乐的欢快律动",
+      "imagery": "舞池里五光十色的灯光下，大家随着动感音乐尽情摇摆，把所有的烦恼都踩在脚下。"
+    },
+    "usages": [
+      {
+        "chunk": "dance to the music",
+        "sentence": "The kids started to dance to the lively music.",
+        "translation": "孩子们伴随着欢快的音乐跳起舞来。",
+        "role": "随音乐起舞"
+      },
+      {
+        "chunk": "dance party",
+        "sentence": "We are hosting a dance party this Saturday.",
+        "translation": "我们本周六要举办一个舞会。",
+        "role": "舞会派对"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "danger",
+        "tip": "danger是危险，dance是跳舞，千万别把跳舞当成了危险。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hop",
+        "scenario": "单脚或双脚轻巧地蹦跳，动作更随性。"
+      },
+      {
+        "word": "sway",
+        "scenario": "身体轻轻摇晃，幅度较小。"
+      }
+    ],
+    "memory_hook": "谐音“蛋丝”，踩着魔鬼的步伐，跳舞跳得像蛋壳在跳舞丝一样滑。",
+    "pos": "n. / v."
   }
 ]
