@@ -1094,5 +1094,1241 @@
     ],
     "memory_hook": "火烧完（a）变成什么（sh）？当然是变成灰烬（ash）啦！",
     "pos": "n."
+  },
+  {
+    "id": 2825,
+    "word": "assert",
+    "phonetic": "/əˈsɜːt/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "不卑不亢地亮明态度，把自己的立场硬气地拍在桌上。",
+      "imagery": "想象开会时大家争执不下，你突然双手撑在桌面上，眼神坚定地对所有人说：听我的，这事儿就这么定！这种理直气壮亮明观点的动作，就是assert。"
+    },
+    "usages": [
+      {
+        "chunk": "assert oneself",
+        "sentence": "You need to assert yourself more in meetings if you want a promotion.",
+        "translation": "如果你想升职，开会时需要表现得更有主见一些。",
+        "role": "展现自我"
+      },
+      {
+        "chunk": "assert control",
+        "sentence": "The government moved quickly to assert control over the crisis.",
+        "translation": "政府迅速采取行动以确立对危机的控制。",
+        "role": "确立控制"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assault",
+        "tip": "字母au长得像斧头（axe），assault是暴力袭击，而assert是动嘴皮子亮明态度。"
+      },
+      {
+        "word": "insert",
+        "tip": "in-是往里塞，insert是插入；as-是往外摆，assert是摆出观点。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "assert",
+        "scenario": "强调理直气壮地宣示权利或表达观点，不容忽视。"
+      },
+      {
+        "word": "claim",
+        "scenario": "侧重声称、索取某事属于自己，不一定那么强势。"
+      }
+    ],
+    "memory_hook": "联想谐音“阿瑟（King Arthur）特”威风凛凛地宣示主权，亮明观点。",
+    "pos": "v."
+  },
+  {
+    "id": 2826,
+    "word": "blast",
+    "phonetic": "/blɑːst/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "轰的一声巨响，或者放飞自我的狂欢爆爽感。",
+      "imagery": "脑海里浮现炸药库瞬间被炸飞的冲天火光，伴随着震耳欲聋的巨响；或者是周末开着车窗、把音乐音量开到最大在公路上狂飙的那种极度爽快感。"
+    },
+    "usages": [
+      {
+        "chunk": "have a blast",
+        "sentence": "We had an absolute blast at the amusement park yesterday.",
+        "translation": "我们昨天在游乐园玩得超级无敌开心。",
+        "role": "玩得痛快"
+      },
+      {
+        "chunk": "blast music",
+        "sentence": "He loves to blast heavy metal music in his bedroom.",
+        "translation": "他喜欢在卧室里把重金属音乐声音开得震天响。",
+        "role": "大声播放"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "boast",
+        "tip": "o代表吹牛皮的嘴巴（boast是吹牛），a代表炸药包（blast是爆炸/巨响）。"
+      },
+      {
+        "word": "blank",
+        "tip": "blank是空白的，没有爆破音st。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "blast",
+        "scenario": "强烈的爆炸或极其快乐、带劲的体验。"
+      },
+      {
+        "word": "explosion",
+        "scenario": "更偏向客观物理层面的剧烈爆炸，没有“好玩”的意思。"
+      }
+    ],
+    "memory_hook": "联想“不拉死它”，炸药威力太大，不拉开安全距离就要被炸飞了！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2827,
+    "word": "bay",
+    "phonetic": "/beɪ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "陆地向大海温柔凹进去的臂弯，波平浪静的海湾。",
+      "imagery": "站在地图前，看着海岸线划出一个优美的弧形，海水被两边的陆地环抱其中，形成一片风平浪静、停泊船只的避风港。"
+    },
+    "usages": [
+      {
+        "chunk": "at bay",
+        "sentence": "The police managed to keep the suspect at bay for hours.",
+        "translation": "警方设法将嫌疑人僵持/阻挡在外数小时之久。",
+        "role": "阻挡在外"
+      },
+      {
+        "chunk": "bay area",
+        "sentence": "Tech companies are heavily concentrated in the San Francisco Bay Area.",
+        "translation": "科技公司高度集中在旧金山湾区。",
+        "role": "地理区域"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "buy",
+        "tip": "buy是买东西，bay是海湾，元音字母组合完全不同。"
+      },
+      {
+        "word": "boy",
+        "tip": "boy是男孩，bay是海湾。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bay",
+        "scenario": "面积较大、开口较宽的海湾或港湾。"
+      },
+      {
+        "word": "gulf",
+        "scenario": "比bay更大的海湾，比如墨西哥湾（Gulf of Mexico）。"
+      }
+    ],
+    "memory_hook": "海湾（bay）里停满了帆船，船长正大喊：“背（bay）起行囊，准备出海！”",
+    "pos": "n."
+  },
+  {
+    "id": 2828,
+    "word": "brow",
+    "phonetic": "/braʊ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "情绪写在脸上的眉骨，或高高在上的山脊边缘。",
+      "imagery": "凝视一个人思考时紧锁的眉头，或者站在高山之巅，俯瞰那条像眉毛一样悬在山顶最上方的陡峭山脊边缘。"
+    },
+    "usages": [
+      {
+        "chunk": "wipe one's brow",
+        "sentence": "He stopped to wipe his brow after running up the hill.",
+        "translation": "他跑上山后停下来擦了擦额头上的汗。",
+        "role": "擦汗动作"
+      },
+      {
+        "chunk": "furrow one's brow",
+        "sentence": "The complex math problem made her furrow her brow.",
+        "translation": "这道复杂的数学题让她皱起了眉头。",
+        "role": "皱眉思索"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "brown",
+        "tip": "brown多了一个n，是棕色；brow没有n，是眉毛/额头。"
+      },
+      {
+        "word": "blow",
+        "tip": "blow是吹气，brow是眉毛。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "brow",
+        "scenario": "指眉毛、额头部位，或山崖的边缘。"
+      },
+      {
+        "word": "forehead",
+        "scenario": "泛指整个前额，面积比brow更大。"
+      }
+    ],
+    "memory_hook": "不挠（brow）头，因为皱紧了眉头（brow），所以显得很纠结。",
+    "pos": "n."
+  },
+  {
+    "id": 2829,
+    "word": "cashier",
+    "phonetic": "/kæˈʃɪə(r)/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "超市收银台后那个负责扫码收钱、麻利找零的人。",
+      "imagery": "站在便利店收银台前，听着机器不断发出“滴”的扫码声，收银员熟练地按下开钱箱按钮，把找零的硬币和纸币递给你。"
+    },
+    "usages": [
+      {
+        "chunk": "bank cashier",
+        "sentence": "She works as a cashier at a local commercial bank.",
+        "translation": "她在当地一家商业银行担任出纳员。",
+        "role": "银行出纳"
+      },
+      {
+        "chunk": "pay the cashier",
+        "sentence": "Please take your items to the cashier to pay.",
+        "translation": "请把你的商品拿到收银台去结账。",
+        "role": "结账付款"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cushion",
+        "tip": "cushion是沙发垫，cashier带cash（现金），是收银员。"
+      },
+      {
+        "word": "career",
+        "tip": "career是职业生涯，cashier是具体的收银员岗位。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cashier",
+        "scenario": "商店或银行里专门收钱、付钱的工作人员。"
+      },
+      {
+        "word": "teller",
+        "scenario": "特指银行里负责柜台存取款的业务员。"
+      }
+    ],
+    "memory_hook": "词根就是cash（现金），后面加er表示人——整天跟现金打交道的人就是收银员。",
+    "pos": "n."
+  },
+  {
+    "id": 2830,
+    "word": "beautiful",
+    "phonetic": "/ˈbjuːtɪfl/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "让人眼前一亮、心里赞叹“太好看了吧”的惊艳美。",
+      "imagery": "清晨推开窗，看到远处被金色阳光洒满的雪山，微风吹过湖面泛起涟漪，那一刻你由衷感叹的视觉享受就是beautiful。"
+    },
+    "usages": [
+      {
+        "chunk": "a beautiful mind",
+        "sentence": "She has a truly beautiful mind and generous heart.",
+        "translation": "她有着真正美丽的灵魂和慷慨的心灵。",
+        "role": "内在美丽"
+      },
+      {
+        "chunk": "beautiful weather",
+        "sentence": "It is such a beautiful day for a picnic.",
+        "translation": "今天天气这么好，正适合去野餐。",
+        "role": "大好天气"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dutiful",
+        "tip": "dutiful是尽职尽责的，beautiful是美丽的，注意前缀的区别。"
+      },
+      {
+        "word": "grateful",
+        "tip": "grateful是感恩的，不要把后缀ful写混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beautiful",
+        "scenario": "最通用、最高频的“美丽”，人事物皆可夸。"
+      },
+      {
+        "word": "gorgeous",
+        "scenario": "比beautiful更夸张、更惊艳的“绝美、太赞了”。"
+      }
+    ],
+    "memory_hook": "美（beauty）丽的ful（充满），浑身上下都充满着美丽。",
+    "pos": "adj."
+  },
+  {
+    "id": 2831,
+    "word": "behind",
+    "phonetic": "/bɪˈhaɪnd/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "藏在视线看不见的背面，或者落后于大部队进度。",
+      "imagery": "玩捉迷藏时，小伙伴紧紧贴着墙壁躲在大树后面；或者跑步时你体力不支，眼睁睁看着领头的人把你甩在身后。"
+    },
+    "usages": [
+      {
+        "chunk": "behind schedule",
+        "sentence": "The construction project is currently two weeks behind schedule.",
+        "translation": "这个建筑项目目前比原计划落后了两周。",
+        "role": "进度落后"
+      },
+      {
+        "chunk": "leave behind",
+        "sentence": "Make sure not to leave your phone behind in the taxi.",
+        "translation": "千万别把手机落在出租车上了。",
+        "role": "遗忘落下"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "blind",
+        "tip": "blind是瞎的，behind是后面，中间字母h代表躲在后面。"
+      },
+      {
+        "word": "beyond",
+        "tip": "beyond是超越、在……的那一边，behind是往后看、在后面。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "behind",
+        "scenario": "处于某物的正后方，或进度落后。"
+      },
+      {
+        "word": "at the back of",
+        "scenario": "更口语化地表达在……的最后方。"
+      }
+    ],
+    "memory_hook": "被（be）海鸥（hind）追着跑，结果落在了队伍的最“后面”。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 2832,
+    "word": "architecture",
+    "phonetic": "/ˈɑːkɪtektʃə(r)/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "凝固的音乐，兼具美感与力学的宏大建筑艺术。",
+      "imagery": "站在罗马斗兽场或现代超高层玻璃大厦前，仰头惊叹那充满几何美感、挑高穹顶和严丝合缝的建筑结构设计。"
+    },
+    "usages": [
+      {
+        "chunk": "gothic architecture",
+        "sentence": "Europe is famous for its stunning gothic architecture.",
+        "translation": "欧洲以其惊艳的哥特式建筑闻名于世。",
+        "role": "建筑风格"
+      },
+      {
+        "chunk": "software architecture",
+        "sentence": "The senior engineer redesigned the entire software architecture.",
+        "translation": "高级工程师重新设计了整个软件架构。",
+        "role": "技术架构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "agriculture",
+        "tip": "agri是种地的农业，archi是造房子的建筑业。"
+      },
+      {
+        "word": "architect",
+        "tip": "architect是建筑师（人），architecture是建筑学/建筑风格（名词统称）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "architecture",
+        "scenario": "侧重建筑的艺术风格、设计结构或整体架构。"
+      },
+      {
+        "word": "building",
+        "scenario": "单纯指一栋钢筋水泥的房子，不一定有艺术感。"
+      }
+    ],
+    "memory_hook": "阿奇（archi）是一名总建筑师（tecture），他设计了一栋震惊世界的建筑。",
+    "pos": "n."
+  },
+  {
+    "id": 2833,
+    "word": "away",
+    "phonetic": "/əˈweɪ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "从这里出发，渐行渐远直到消失在视线中。",
+      "imagery": "向挥手告别的朋友抛出飞吻，看着火车呜呜开动，载着亲人一点点驶向远方，距离你越来越远。"
+    },
+    "usages": [
+      {
+        "chunk": "right away",
+        "sentence": "I need you to send this email right away.",
+        "translation": "我需要你立刻马上把这封邮件发出去。",
+        "role": "立刻马上"
+      },
+      {
+        "chunk": "run away",
+        "sentence": "The frightened cat ran away as soon as I opened the door.",
+        "translation": "我一开门，受惊的猫嗖地一下跑开了。",
+        "role": "逃跑离开"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "always",
+        "tip": "always是总是，away是离开，千万别把l看漏或写错。"
+      },
+      {
+        "word": "awful",
+        "tip": "awful是糟糕的，away是离开。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "away",
+        "scenario": "表示离开某地或距离拉开的状态。"
+      },
+      {
+        "word": "off",
+        "scenario": "常用于开关关闭，或从表面脱离、走开。"
+      }
+    ],
+    "memory_hook": "阿伟（away）背起背包，头也不回地离家出走了。",
+    "pos": "adv."
+  },
+  {
+    "id": 2834,
+    "word": "ball",
+    "phonetic": "/bɔːl/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "圆溜溜能在地上疯狂滚动的球体，或盛大的化装舞会。",
+      "imagery": "踢足球时脚背绷直抽射的那颗皮球在空中划出弧线；或者画面一转，贵族男女穿着礼服在水晶吊灯下优雅旋转的高级舞会。"
+    },
+    "usages": [
+      {
+        "chunk": "play ball",
+        "sentence": "The two companies finally agreed to play ball after months of negotiation.",
+        "translation": "经过几个月的谈判，两家公司终于同意开始合作了。",
+        "role": "开始合作"
+      },
+      {
+        "chunk": "drop the ball",
+        "sentence": "I really dropped the ball on this project and missed the deadline.",
+        "translation": "我在这个项目上确实出了漏子，错过了截止日期。",
+        "role": "搞砸事情"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bowl",
+        "tip": "bowl是饭碗，ball是球，中间字母w代表凹进去的碗底。"
+      },
+      {
+        "word": "bell",
+        "tip": "bell是铃铛，ball是圆球。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ball",
+        "scenario": "泛指各种圆形的球类，也可指大型舞会。"
+      },
+      {
+        "word": "sphere",
+        "scenario": "更偏向几何数学上的完美球体概念。"
+      }
+    ],
+    "memory_hook": "把包（ba）顶（ll）成圆形的，那就是一个可以踢的球（ball）。",
+    "pos": "n."
+  },
+  {
+    "id": 2835,
+    "word": "cent",
+    "phonetic": "/sent/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "美国硬币中的一分钱，微不足道的最小货币单位",
+      "imagery": "想象你在地上看到一枚脏兮兮的铜色硬币，懒得弯腰去捡，那就是一枚 cent。它代表少得可怜、完全不值一提的零头。"
+    },
+    "usages": [
+      {
+        "chunk": "not worth a cent",
+        "sentence": "This old broken toy is not worth a cent.",
+        "translation": "这个破旧的玩具一文不值。",
+        "role": "表示毫无价值"
+      },
+      {
+        "chunk": "every cent",
+        "sentence": "I spent every cent of my savings on this camera.",
+        "translation": "我把这台相机的积蓄一分不剩地花光了。",
+        "role": "表示全部花光"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "scent",
+        "tip": "前面多了一个字母s，意思是气味、香味，联想“s（闻）+ cent（分钱）”：香水花钱买气味。"
+      },
+      {
+        "word": "sent",
+        "tip": "把c换成了t，是send的过去式，意思是寄出、发送。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cent",
+        "scenario": "指具体的货币单位“分”。"
+      },
+      {
+        "word": "penny",
+        "scenario": "英美口语中更常用的“一便士/一分钱”，常用于固定习语中。"
+      }
+    ],
+    "memory_hook": "发音像“分”，记作“分币 cent”，是英语里最小的财富颗粒。",
+    "pos": "n."
+  },
+  {
+    "id": 2836,
+    "word": "bedroom",
+    "phonetic": "/ˈbedruːm/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "专属于你的私密小窝，累了就躺的卧室",
+      "imagery": "深夜关上房门，扑向那张软乎乎的大床，四周是自己最喜欢的海报和台灯。这就是 bedroom，安全感爆棚的私人领地。"
+    },
+    "usages": [
+      {
+        "chunk": "master bedroom",
+        "sentence": "The master bedroom has its own private bathroom.",
+        "translation": "主卧带有独立的私家卫生间。",
+        "role": "主卧室"
+      },
+      {
+        "chunk": "clean up my bedroom",
+        "sentence": "My mom told me to clean up my bedroom before going out.",
+        "translation": "我妈叫我出门前先把卧室收拾干净。",
+        "role": "打扫房间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bathroom",
+        "tip": "把 bed（床）换成 bath（洗澡），就变成了浴室、厕所，千万别把床和马桶搞混了。"
+      },
+      {
+        "word": "mushroom",
+        "tip": "前缀从 bed 变成了 mush，意思是蘑菇，长相相似但意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bedroom",
+        "scenario": "标准的房屋功能间“卧室”。"
+      },
+      {
+        "word": "bedchamber",
+        "scenario": "带有古典、宫廷或是文学色彩的“寝宫/卧房”。"
+      }
+    ],
+    "memory_hook": "bed（床）+ room（房间），放着床的房间自然就是卧室啦。",
+    "pos": "n."
+  },
+  {
+    "id": 2837,
+    "word": "become",
+    "phonetic": "/bɪˈkʌm/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "从小毛孩蜕变成大人物的“变成、成为”",
+      "imagery": "毛毛虫在茧里慢慢蠕动，最后破茧成蝶展翅高飞。这个状态的大变活人、从小变老、从穷变富的过程，就是 become。"
+    },
+    "usages": [
+      {
+        "chunk": "become a reality",
+        "sentence": "With hard work, your dream can become a reality.",
+        "translation": "只要努力，你的梦想就能变成现实。",
+        "role": "成为现实"
+      },
+      {
+        "chunk": "become popular",
+        "sentence": "This little cafe has suddenly become popular online.",
+        "translation": "这家小咖啡馆最近在网上突然火了。",
+        "role": "变得流行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "welcome",
+        "tip": "虽然结尾都是 come，但开头是 wel（好），意思是欢迎；而 become 是变成。"
+      },
+      {
+        "word": "becoming",
+        "tip": "become 的现在分词/形容词形式，作形容词时意为“得体的、相配的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "become",
+        "scenario": "最常用的客观“变成、成为某种状态”。"
+      },
+      {
+        "word": "turn into",
+        "scenario": "强调彻底的形态转化，比如青蛙变成王子。"
+      },
+      {
+        "word": "grow",
+        "scenario": "强调随时间推移而“逐渐变得”，如变老、变高。"
+      }
+    ],
+    "memory_hook": "be（是）+ come（来），“来”到这个状态，不就是“变成了”吗？",
+    "pos": "v."
+  },
+  {
+    "id": 2838,
+    "word": "bench",
+    "phonetic": "/bentʃ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "公园里木质的长椅，适合坐着发呆或看风景",
+      "imagery": "深秋的公园，长长的木条长椅上落了几片枯叶，老爷爷正坐在上面晒太阳。这就是 bench，公共场所的长凳。"
+    },
+    "usages": [
+      {
+        "chunk": "park bench",
+        "sentence": "They sat on a park bench, eating ice cream together.",
+        "translation": "他们坐在公园的长椅上，一起吃着冰淇淋。",
+        "role": "公园长椅"
+      },
+      {
+        "chunk": "on the bench",
+        "sentence": "The star player was forced to sit on the bench due to injury.",
+        "translation": "由于受伤，这位明星球员被迫坐在替补席上。",
+        "role": "体育替补席"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "branch",
+        "tip": "把e换成a，就成了树枝（branch）。坐在 bench（长椅）上，看着 tree branch（树枝）。"
+      },
+      {
+        "word": "bunch",
+        "tip": "把e换成u，意思是束、串（如一束花 a bunch of flowers）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bench",
+        "scenario": "无靠背或简易的长条木椅、石椅，也指法官席或替补席。"
+      },
+      {
+        "word": "form",
+        "scenario": "英式英语中指学校里的长凳。"
+      }
+    ],
+    "memory_hook": "联想：笨驰（bench）车主坐在公园长椅上休息。",
+    "pos": "n."
+  },
+  {
+    "id": 2839,
+    "word": "better",
+    "phonetic": "/ˈbetə(r)/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "比原来更棒、更好的升级状态",
+      "imagery": "感冒发烧吃完药，躺了两天终于退烧了，长舒一口气觉得“好多了”。这种状态的提升和变好，就是 better。"
+    },
+    "usages": [
+      {
+        "chunk": "get better",
+        "sentence": "Take some rest and you will get better soon.",
+        "translation": "好好休息一下，你很快就会好起来的。",
+        "role": "身体康复/情况变好"
+      },
+      {
+        "chunk": "better late than never",
+        "sentence": "He finally apologized. Well, better late than never.",
+        "translation": "他终于道歉了。嗯，总比不道歉强。",
+        "role": "迟做总比不做好"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "butter",
+        "tip": "把中间的 e 换成 u，就成了抹面包的黄油（butter），千万别把 better 吃进嘴里。"
+      },
+      {
+        "word": "bitter",
+        "tip": "把第二个 e 改成 i，意思是苦的（如中药苦、苦命）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "better",
+        "scenario": "good/well 的比较级，指“更好”。"
+      },
+      {
+        "word": "superior",
+        "scenario": "更高级、品质或地位上超越常规的“优越的”。"
+      }
+    ],
+    "memory_hook": "音标谐音“贝特”：贝特（Better）曼表现得比别人更好！",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 2840,
+    "word": "badly",
+    "phonetic": "/ˈbædli/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "糟糕地，或者急切渴望到不行的程度",
+      "imagery": "不仅考试考得很烂（badly），还可以指沙漠里的旅行者极其、非常（badly）渴望一杯水，抓心挠肝的那种急迫感。"
+    },
+    "usages": [
+      {
+        "chunk": "need something badly",
+        "sentence": "I need a vacation badly after this brutal week.",
+        "translation": "经历了这个惨烈的一周后，我太需要一个假期了。",
+        "role": "极其渴望"
+      },
+      {
+        "chunk": "hurt badly",
+        "sentence": "The player fell off the bike and was hurt badly.",
+        "translation": "那个骑手从自行车上摔下来，伤得很重。",
+        "role": "严重地"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bad",
+        "tip": "bad 是形容词（坏的），加了 -ly 就变成了副词（糟糕地、严重地）。"
+      },
+      {
+        "word": "barely",
+        "tip": "形近字，意思是勉强、几乎不，千万别跟 badly（极度/糟糕）混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "badly",
+        "scenario": "程度很深地（急需）或方式很差地（表现糟糕）。"
+      },
+      {
+        "word": "severely",
+        "scenario": "偏正式的“严重地、严厉地”，如受重伤。"
+      },
+      {
+        "word": "desperately",
+        "scenario": "绝望地、极其渴望地，情绪更饱满。"
+      }
+    ],
+    "memory_hook": "bad（坏的）+ ly（副词后缀），坏透了、糟透了，或者对某事“坏”着急（极度渴望）。",
+    "pos": "adv."
+  },
+  {
+    "id": 2841,
+    "word": "ample",
+    "phonetic": "/ˈæmpl/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "多到用不完、甚至有点宽裕的充足",
+      "imagery": "去吃自助餐，眼前的盘子堆得像小山一样高，食物不仅够吃，甚至还绰绰有余。这种丰盛、充裕感就是 ample。"
+    },
+    "usages": [
+      {
+        "chunk": "ample time",
+        "sentence": "Don't rush; we have ample time to catch the flight.",
+        "translation": "别慌，我们有充足的时间赶飞机。",
+        "role": "时间充裕"
+      },
+      {
+        "chunk": "ample evidence",
+        "sentence": "The police gathered ample evidence to arrest the thief.",
+        "translation": "警察搜集了充足的证据来逮捕小偷。",
+        "role": "证据确凿/充足"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "apple",
+        "tip": "拼写只差一个字母（m换成p），apple 是苹果，ample 是充足，千万别把“吃苹果”看成“时间充足”。"
+      },
+      {
+        "word": "ample",
+        "tip": "注意结尾是 ple 而不是 pal。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ample",
+        "scenario": "不仅充足，而且往往还有富余，偏书面。"
+      },
+      {
+        "word": "enough",
+        "scenario": "最日常的“足够”，不一定有很多富余。"
+      },
+      {
+        "word": "abundant",
+        "scenario": "大量的、丰富的（多用于资源、水、产物等）。"
+      }
+    ],
+    "memory_hook": "谐音“俺刨”：俺在地里刨出ample（充足）的红薯，今年过冬不愁了！",
+    "pos": "adj."
+  },
+  {
+    "id": 2842,
+    "word": "aside",
+    "phonetic": "/əˈsaɪd/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "往旁边挪一挪，或者把私事暂且搁置一边",
+      "imagery": "你在狭窄的走廊迎面遇到快递小哥，赶紧往墙角“闪身”（aside）让路；或者聊天时说“咱们把这个话题先放一边（aside）”。"
+    },
+    "usages": [
+      {
+        "chunk": "step aside",
+        "sentence": "Please step aside and let the nurse pass through.",
+        "translation": "请往旁边让让，让护士过去。",
+        "role": "靠边站"
+      },
+      {
+        "chunk": "jokes aside",
+        "sentence": "Jokes aside, we need to focus on the project now.",
+        "translation": "说笑归说笑，我们现在得专注这个项目了。",
+        "role": "抛开玩笑不谈"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "inside",
+        "tip": "把前缀 a 改成 in，意思是里面；aside 是旁边、一旁。"
+      },
+      {
+        "word": "decide",
+        "tip": "词尾长得像，但它是动词“决定”，发音完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "aside",
+        "scenario": "空间上的靠一旁，或思想上的暂且搁置。"
+      },
+      {
+        "word": "apart",
+        "scenario": "分隔开、相距（如意见不合或物理距离）。"
+      }
+    ],
+    "memory_hook": "a（去）+ side（旁边），整个人去到旁边，就是“在旁边、靠边”。",
+    "pos": "adv."
+  },
+  {
+    "id": 2843,
+    "word": "bad",
+    "phonetic": "/bæd/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "让人直皱眉头的坏、糟糕、质量差",
+      "imagery": "咬了一口刚买的苹果，结果里面全是虫眼还发霉变苦，你立马呸掉并脱口而出：“Too bad!” 这就是最直观的 bad。"
+    },
+    "usages": [
+      {
+        "chunk": "bad luck",
+        "sentence": "Losing my wallet on payday was really bad luck.",
+        "translation": "发薪日这天丢了钱包，真是太倒霉了。",
+        "role": "倒霉/运气差"
+      },
+      {
+        "chunk": "bad habit",
+        "sentence": "Staying up late is a bad habit that is hard to break.",
+        "translation": "熬夜是一个很难戒掉的坏习惯。",
+        "role": "坏习惯"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bed",
+        "tip": "把中间的 a 改成 e，就是刚才学过的“床（bed）”，千万别把床当成坏东西。"
+      },
+      {
+        "word": "bag",
+        "tip": "把字母 d 改成 g，就变成了包包（bag）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bad",
+        "scenario": "最基础、最通用的“坏的、不好的”。"
+      },
+      {
+        "word": "awful",
+        "scenario": "极糟糕的、可怕的（语气比 bad 更重）。"
+      },
+      {
+        "word": "poor",
+        "scenario": "质量差的、逊色的（委婉表达不好，如 poor quality）。"
+      }
+    ],
+    "memory_hook": "拼写极其简单，3个字母，记住“爸（ba）的（d）脾气有时挺坏（bad）的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2844,
+    "word": "boss",
+    "phonetic": "/bɒs/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "公司里发工资、管考勤的大老板、顶头上司",
+      "imagery": "办公室里那个双手叉腰、拍板决定项目生死、眼神犀利的中年人，全公司员工都要看他脸色。这就是 boss。"
+    },
+    "usages": [
+      {
+        "chunk": "my direct boss",
+        "sentence": "I need to discuss my annual review with my direct boss.",
+        "translation": "我需要和我的直属上司讨论一下年度绩效考核。",
+        "role": "直属上司"
+      },
+      {
+        "chunk": "play the boss",
+        "sentence": "Stop trying to play the boss and listen to others.",
+        "translation": "别总是一副领导做派、对别人指手画脚的，听听大家的意见。",
+        "role": "摆老资格/瞎指挥"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "both",
+        "tip": "字母t和s的区别，both 是两者都，boss 是老板。"
+      },
+      {
+        "word": "loss",
+        "tip": "把开头的 b 换成 l，就成了损失（loss）。老板（boss）管理不善可能会导致损失（loss）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "boss",
+        "scenario": "口语中最常用的“老板、上司”。"
+      },
+      {
+        "word": "manager",
+        "scenario": "具体的“经理、管理者”，侧重行政管理。"
+      },
+      {
+        "word": "chief",
+        "scenario": "头儿、酋长、最高长官，偏向组织最高领导。"
+      }
+    ],
+    "memory_hook": "联想：“暴死（boss）”老板？打工人内心深处对严厉老板的吐槽暗号。",
+    "pos": "n."
+  },
+  {
+    "id": 2845,
+    "word": "basket",
+    "phonetic": "/ˈbæskɪt/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "用藤条编织的开口容器，装满日常杂物或投进篮筐。",
+      "imagery": "想象你手里提着一个竹编小篮子，去集市上挑拣新鲜的水果蔬菜，沉甸甸的很有生活气息。"
+    },
+    "usages": [
+      {
+        "chunk": "a basket of fruit",
+        "sentence": "She brought a basket of fruit to her sick friend.",
+        "translation": "她带了一篮子水果去探望生病的朋友。",
+        "role": "装东西的容器"
+      },
+      {
+        "chunk": "score a basket",
+        "sentence": "He managed to score a winning basket in the final seconds.",
+        "translation": "他在最后几秒钟成功投进了一个制胜球。",
+        "role": "篮球运动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "casket",
+        "tip": "首字母由b变成c，意思从装水果的篮子变成了装人的棺材，千万别用错。"
+      },
+      {
+        "word": "blanket",
+        "tip": "多了一个n和l，意思是盖在身上的毯子，长相相似但作用完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "basket",
+        "scenario": "指有编织纹理、通常无盖的筐或篮子。"
+      },
+      {
+        "word": "hamper",
+        "scenario": "多指有盖的大篮子，常用来装脏衣服或节日礼品。"
+      },
+      {
+        "word": "container",
+        "scenario": "泛指任何材质的容器，如塑料盒或金属箱。"
+      }
+    ],
+    "memory_hook": "联想记忆：bas（基础）+ ket（卡住），把基础杂物都卡在这个藤条篮子里。",
+    "pos": "n."
+  },
+  {
+    "id": 2846,
+    "word": "baby",
+    "phonetic": "/ˈbeɪbi/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "刚出生不久的人类幼崽，极其娇嫩需要百般呵护。",
+      "imagery": "一个粉雕玉琢的小婴儿躺在摇篮里，睁着大眼睛咿咿呀呀，让人瞬间心生保护欲。"
+    },
+    "usages": [
+      {
+        "chunk": "have a baby",
+        "sentence": "They are planning to have a baby next year.",
+        "translation": "他们计划明年要个孩子。",
+        "role": "生育规划"
+      },
+      {
+        "chunk": "cry like a baby",
+        "sentence": "He cried like a baby when he watched that sad movie.",
+        "translation": "看那部悲伤的电影时，他哭得像个孩子一样。",
+        "role": "情感表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hobby",
+        "tip": "结尾一样但开头是h，意思是个人爱好，别把兴趣当成小宝宝了。"
+      },
+      {
+        "word": "lobby",
+        "tip": "开头变成l，意思是酒店大堂，注意区分首字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "baby",
+        "scenario": "最日常的说法，指婴儿或亲密的爱称。"
+      },
+      {
+        "word": "infant",
+        "scenario": "医学或法律上的正式用语，指一岁以下的婴儿。"
+      },
+      {
+        "word": "newborn",
+        "scenario": "特指刚刚出生几周内的新生儿。"
+      }
+    ],
+    "memory_hook": "两个重复的be和by组合，发音就像婴儿刚学说话时发出的叠音。",
+    "pos": "n."
+  },
+  {
+    "id": 2847,
+    "word": "anywhere",
+    "phonetic": "/ˈeniwer/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "不限定具体地点，无论哪儿都可以。",
+      "imagery": "手里拿着一张无目的地的高铁票，心想只要能离开，去天涯海角哪里都行。"
+    },
+    "usages": [
+      {
+        "chunk": "go anywhere",
+        "sentence": "With this pass, you can travel anywhere in the city.",
+        "translation": "有了这张通行证，你可以在城里去任何地方。",
+        "role": "自由出行"
+      },
+      {
+        "chunk": "not ... anywhere",
+        "sentence": "I couldn't find my keys anywhere.",
+        "translation": "我到处都找不到我的钥匙。",
+        "role": "否定表达到处不"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nowhere",
+        "tip": "把any换成no，意思直接从‘随便哪里’变成‘哪里都不’，反义词要分清。"
+      },
+      {
+        "word": "everywhere",
+        "tip": "any换成every，意思是到处、处处，范围是全部。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anywhere",
+        "scenario": "最口语化的表达，常用于疑问句和否定句。"
+      },
+      {
+        "word": "everywhere",
+        "scenario": "强调每一个地方、到处都是。"
+      },
+      {
+        "word": "anyplace",
+        "scenario": "美式口语中与anywhere完全同义，更加随性。"
+      }
+    ],
+    "memory_hook": "any（任何）+ where（地方），拼在一起就是任何地方都可以。",
+    "pos": "adv."
+  },
+  {
+    "id": 2848,
+    "word": "bowling",
+    "phonetic": "/ˈboʊlɪŋ/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "将重球沿着木质球道滚出，击倒前方瓶子的室内运动。",
+      "imagery": "在灯光闪烁的保龄球馆里，你摆好姿势把沉甸甸的球扔出去，轰隆一声全中。"
+    },
+    "usages": [
+      {
+        "chunk": "go bowling",
+        "sentence": "Do you want to go bowling this Friday night?",
+        "translation": "你这周五晚上想去打保龄球吗？",
+        "role": "周末活动"
+      },
+      {
+        "chunk": "bowling alley",
+        "sentence": "They spent the whole afternoon at the local bowling alley.",
+        "translation": "他们整个下午都在当地的保龄球馆度过。",
+        "role": "场馆名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "boding",
+        "tip": "少了l，意思是预兆、凶兆，长相极其相似但含义大相径庭。"
+      },
+      {
+        "word": "borrowing",
+        "tip": "rr对ll，意思是借入，千万别把打保龄球认成借东西。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bowling",
+        "scenario": "专指这项用球击倒瓶子的室内体育项目。"
+      },
+      {
+        "word": "tenpin bowling",
+        "scenario": "标准十瓶保龄球的完整专业称呼。"
+      }
+    ],
+    "memory_hook": "bowl（碗/滚球）+ ing（动名词后缀），像把一个大碗在地上滚来滚去。",
+    "pos": "n."
+  },
+  {
+    "id": 2849,
+    "word": "calendar",
+    "phonetic": "/ˈkælɪndər/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "挂在墙上或放在桌上，罗列一整年日期的纸质本子。",
+      "imagery": "伸出手指在桌上的台历上翻过密密麻麻的格子，圈出那个令人期待的假期。"
+    },
+    "usages": [
+      {
+        "chunk": "mark your calendar",
+        "sentence": "Mark your calendar for our annual company party.",
+        "translation": "在你的日历上记下我们公司的年度聚会日期。",
+        "role": "提醒某人"
+      },
+      {
+        "chunk": "check the calendar",
+        "sentence": "Let me check my calendar before making any promises.",
+        "translation": "在我做出任何承诺之前，让我先查一下日程表。",
+        "role": "核对时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "colander",
+        "tip": "元音字母a变成o，意思是厨房沥水筛，极易拼错。"
+      },
+      {
+        "word": "cylinder",
+        "tip": "辅音完全不同，意思是圆柱体，视觉上容易混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "calendar",
+        "scenario": "指显示年月日、节日的传统日历或台历。"
+      },
+      {
+        "word": "schedule",
+        "scenario": "侧重指具体的日程安排表或时间表。"
+      },
+      {
+        "word": "planner",
+        "scenario": "指随身携带用来做记录和时间规划的手帐本。"
+      }
+    ],
+    "memory_hook": "注意结尾是dar不是der，记口诀：‘卡历耐达’，把日子卡在历本里。",
+    "pos": "n."
+  },
+  {
+    "id": 2850,
+    "word": "alongside",
+    "phonetic": "/əˌlɔːŋˈsaɪd/",
+    "unit": 57,
+    "core_vibe": {
+      "summary": "紧挨着边上，肩并肩或并排一起行动。",
+      "imagery": "两艘船并排停泊在港湾里，或者你和朋友并肩走在乡间的小路上，不离不弃。"
+    },
+    "usages": [
+      {
+        "chunk": "work alongside",
+        "sentence": "It is an honor to work alongside such talented people.",
+        "translation": "能和这么优秀的人并肩作战是我的荣幸。",
+        "role": "协作办公"
+      },
+      {
+        "chunk": "park alongside",
+        "sentence": "He parked his car alongside the curb.",
+        "translation": "他把车紧靠着路边停了下来。",
+        "role": "并排停放"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "alongst",
+        "tip": "英语里根本没有这个词，不要受along类比影响乱造词。"
+      },
+      {
+        "word": "along",
+        "tip": "少了一个side，意思是沿着，而alongside强调紧挨着的伴随状态。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "alongside",
+        "scenario": "强调并排紧靠或团队协作的‘并肩’。"
+      },
+      {
+        "word": "beside",
+        "scenario": "单纯表示在旁边，没有alongside那种动态的伴随感。"
+      },
+      {
+        "word": "next to",
+        "scenario": "最口语化的紧挨着、隔壁。"
+      }
+    ],
+    "memory_hook": "along（沿着）+ side（旁边），沿着旁边走，就是并肩紧挨着。",
+    "pos": "prep. / adv."
   }
 ]
