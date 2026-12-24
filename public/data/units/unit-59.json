@@ -1118,5 +1118,1219 @@
     ],
     "memory_hook": "联想音标和发音：嘴巴张开(ai)去咬(bite)苹果。短小有力，极度生活化的核心动词。",
     "pos": "v. / n."
+  },
+  {
+    "id": 2925,
+    "word": "all",
+    "phonetic": "/ɔːl/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "不漏掉任何一个，全部打包带走的完整感。",
+      "imagery": "就像你走进自助餐厅，环顾四周宣布：这所有的盘子、所有的食物，今天全归我们了！一种把视野内东西一网打尽的宏大感。"
+    },
+    "usages": [
+      {
+        "chunk": "all day long",
+        "sentence": "She has been studying for the exam all day long.",
+        "translation": "她为了这场考试整整学了一整天。",
+        "role": "时间持续"
+      },
+      {
+        "chunk": "first of all",
+        "sentence": "First of all, I want to thank everyone for coming.",
+        "translation": "首先，我要感谢大家的到来。",
+        "role": "逻辑顺承"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "allow",
+        "tip": "多了一个low，意思是允许，别把all当成允许的前缀。"
+      },
+      {
+        "word": "ball",
+        "tip": "头尾只差一个字母b，ball是球，all是全部。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "all",
+        "scenario": "强调无一例外的绝对整体，范围全包。"
+      },
+      {
+        "word": "every",
+        "scenario": "强调个体组成的每一个，后面通常接单数名词。"
+      },
+      {
+        "word": "whole",
+        "scenario": "强调单个事物的完整无缺，比如整块蛋糕。"
+      }
+    ],
+    "memory_hook": "小小的 a 加上 l-l，就像两根筷子把周围所有好吃的通通夹走：all（全部）。",
+    "pos": "det. / pron."
+  },
+  {
+    "id": 2926,
+    "word": "blackboard",
+    "phonetic": "/ˈblæk.bɔːd/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "教室里那块洒满粉笔灰、承载青春回忆的黑板。",
+      "imagery": "一进老教室，正面墙上那块黑漆漆、被擦得微微泛白的木板，上面还歪歪扭扭写着解题公式，粉笔沙沙作响。"
+    },
+    "usages": [
+      {
+        "chunk": "on the blackboard",
+        "sentence": "Please write the correct answer on the blackboard.",
+        "translation": "请把正确答案写在黑板上。",
+        "role": "动作位置"
+      },
+      {
+        "chunk": "clean the blackboard",
+        "sentence": "It is my turn to clean the blackboard today.",
+        "translation": "今天轮到我值日擦黑板了。",
+        "role": "日常行为"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "keyboard",
+        "tip": "都有board（板），但key是键盘，black是黑板。"
+      },
+      {
+        "word": "cupboard",
+        "tip": "cupboard是碗橱，别把board误解成木板的意思组合。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "blackboard",
+        "scenario": "传统的黑色或深绿色粉笔书写板。"
+      },
+      {
+        "word": "whiteboard",
+        "scenario": "现代办公室或教室用的白色水笔书写板。"
+      }
+    ],
+    "memory_hook": "black（黑的）加 board（木板），合起来就是上学天天见的黑板，毫无理解门槛。",
+    "pos": "n."
+  },
+  {
+    "id": 2927,
+    "word": "bulletin",
+    "phonetic": "/ˈbʊl.ə.tɪn/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "官方或团体贴在墙上、急需大家知道的简短公告。",
+      "imagery": "走廊尽头的公告栏前挤满了人，大家都在急切地看上面最新贴出来的放假通知或成绩单。"
+    },
+    "usages": [
+      {
+        "chunk": "bulletin board",
+        "sentence": "Check the bulletin board for club meeting times.",
+        "translation": "查看公告栏了解社团开会时间。",
+        "role": "固定搭配"
+      },
+      {
+        "chunk": "news bulletin",
+        "sentence": "We interrupt this program with a special news bulletin.",
+        "translation": "我们插播一条特别新闻简报。",
+        "role": "媒体广播"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bullet",
+        "tip": "bullet是子弹，bulletin结尾多了一串 -in，是指公告。"
+      },
+      {
+        "word": "buffet",
+        "tip": "字形容易混淆，buffet是自助餐，不要看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bulletin",
+        "scenario": "简短的官方通告或新闻快报。"
+      },
+      {
+        "word": "notice",
+        "scenario": "张贴出来的普通启事或注意事项。"
+      },
+      {
+        "word": "announcement",
+        "scenario": "口头或书面的正式宣告、通知。"
+      }
+    ],
+    "memory_hook": "子弹（bullet）射进布告栏（bulletin），大家都来看重磅通知。",
+    "pos": "n."
+  },
+  {
+    "id": 2928,
+    "word": "above",
+    "phonetic": "/əˈbʌv/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "悬在头顶上方，不接触但位置更高的状态。",
+      "imagery": "抬头看晴空万里的蓝云，飞机正高高地从云层上方呼啸而过，那种高高在上的空间距离感。"
+    },
+    "usages": [
+      {
+        "chunk": "above average",
+        "sentence": "His performance in math is well above average.",
+        "translation": "他的数学表现明显高于平均水平。",
+        "role": "程度比较"
+      },
+      {
+        "chunk": "fly above the clouds",
+        "sentence": "The airplane flew smoothly above the clouds.",
+        "translation": "飞机平稳地在云层上方飞行。",
+        "role": "空间位置"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "about",
+        "tip": "about是关于，above把t换成v变成了上面，千万别张冠李戴。"
+      },
+      {
+        "word": "active",
+        "tip": "形近但词义风马牛不相及，active是积极的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "above",
+        "scenario": "强调位置高于某物，不一定正上方，不接触。"
+      },
+      {
+        "word": "over",
+        "scenario": "通常指垂直正上方，或者有覆盖、跨越的动态感。"
+      },
+      {
+        "word": "high",
+        "scenario": "形容词偏多，指整体海拔或高度很高。"
+      }
+    ],
+    "memory_hook": "a + bove，联想：阿爸（a）站得高（bove）看得远，阿爸就在你上面。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 2929,
+    "word": "car",
+    "phonetic": "/kɑːr/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "现代人离不开的四个轮子的小轿车。",
+      "imagery": "周末在地下停车场，按下车钥匙，一辆亮着车灯的小汽车正静静地等着你开启一场公路旅行。"
+    },
+    "usages": [
+      {
+        "chunk": "drive a car",
+        "sentence": "She learned how to drive a car when she was eighteen.",
+        "translation": "她十八岁时就学会了开车。",
+        "role": "日常技能"
+      },
+      {
+        "chunk": "by car",
+        "sentence": "It is faster to get there by car than by bus.",
+        "translation": "开车去那里比坐公交车更快。",
+        "role": "交通方式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cat",
+        "tip": "r和t的区别，car是汽车，cat是猫，猫可不能开。"
+      },
+      {
+        "word": "card",
+        "tip": "多了一个d，card是卡片，car是汽车。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "car",
+        "scenario": "最日常、通用的美式轿车代名词。"
+      },
+      {
+        "word": "automobile",
+        "scenario": "比较正式、书面或工业感的汽车说法。"
+      },
+      {
+        "word": "vehicle",
+        "scenario": "泛指卡车、轿车等一切机动车辆的统称。"
+      }
+    ],
+    "memory_hook": "太短太基础了，卡（car）里有油，小汽车就能开走。",
+    "pos": "n."
+  },
+  {
+    "id": 2930,
+    "word": "backward",
+    "phonetic": "/ˈbæk.wəd/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "倒退着走，或者思想观念老旧跟不上时代。",
+      "imagery": "你在沙滩上玩，故意倒着走，留下一串脚印朝着反方向延伸；或者形容某个机器的设计停留在上个世纪。"
+    },
+    "usages": [
+      {
+        "chunk": "walk backward",
+        "sentence": "The comedian made us laugh by walking backward on stage.",
+        "translation": "喜剧演员在舞台上倒着走路把大家逗笑了。",
+        "role": "动作方向"
+      },
+      {
+        "chunk": "backward and forward",
+        "sentence": "He rocked backward and forward in his rocking chair.",
+        "translation": "他在摇椅里前前后后地晃悠着。",
+        "role": "往返动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "forward",
+        "tip": "for是向前，back是向后，这对反义词千万别写混。"
+      },
+      {
+        "word": "awkward",
+        "tip": "词尾长得像，但awkward是尴尬的，backward是向后的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "backward",
+        "scenario": "朝后退的方向，或指观念落后。"
+      },
+      {
+        "word": "retrograde",
+        "scenario": "专业术语，指天文上的逆行或倒退。"
+      }
+    ],
+    "memory_hook": "back（后面）+ ward（朝……方向），合起来就是脑洞大开地往后看、往后走。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 2931,
+    "word": "bone",
+    "phonetic": "/bəʊn/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "支撑身体的硬骨头，也是狗狗最爱的零食。",
+      "imagery": "金毛犬兴奋地叼着一根白生生、带点肉香味的大骨头，找个角落使劲啃得津津有味。"
+    },
+    "usages": [
+      {
+        "chunk": "bone dry",
+        "sentence": "The desert sand was bone dry after months without rain.",
+        "translation": "几个月没下雨，沙漠的沙子干透了。",
+        "role": "极度干旱"
+      },
+      {
+        "chunk": "break a bone",
+        "sentence": "He fell off his bike and broke a bone in his arm.",
+        "translation": "他从自行车上摔下来，摔断了胳膊上的一根骨头。",
+        "role": "身体受伤"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "zone",
+        "tip": "首字母z和b的区别，zone是区域，bone是骨头。"
+      },
+      {
+        "word": "phone",
+        "tip": "ph发f音，phone是手机，bone是骨头。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bone",
+        "scenario": "人体或动物体内的骨骼。"
+      },
+      {
+        "word": "skeleton",
+        "scenario": "指全身完整的骨架系统。"
+      }
+    ],
+    "memory_hook": "瘦得只剩下骨头（bone），风一吹就像要棒（bone谐音）打散一样。",
+    "pos": "n."
+  },
+  {
+    "id": 2932,
+    "word": "carry",
+    "phonetic": "/ˈkær.i/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "用手或身体托着、扛着东西移动的负重感。",
+      "imagery": "你搬家时双手紧紧抱一个大纸箱，虽然有点沉，但还是咬着牙把它稳稳地从车上搬进了新房间。"
+    },
+    "usages": [
+      {
+        "chunk": "carry a heavy load",
+        "sentence": "The porter had to carry a heavy load up the stairs.",
+        "translation": "搬运工不得不扛着沉重的货物上楼梯。",
+        "role": "负重搬运"
+      },
+      {
+        "chunk": "carry out",
+        "sentence": "We need to carry out the plan as soon as possible.",
+        "translation": "我们需要尽快把这个计划付诸实施。",
+        "role": "执行落实"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "curry",
+        "tip": "字母a和u的区别，curry是咖喱，carry是搬运。"
+      },
+      {
+        "word": "cherry",
+        "tip": "cherry是樱桃，拼写极其相似，注意元音字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "carry",
+        "scenario": "日常随身拿、抱、扛物品的通用词。"
+      },
+      {
+        "word": "transport",
+        "scenario": "用车辆或船只长距离运输货物。"
+      },
+      {
+        "word": "bear",
+        "scenario": "承受精神压力或担负重任。"
+      }
+    ],
+    "memory_hook": "卡里（carry谐音）没钱也要扛下所有重担，这就是生活。",
+    "pos": "v."
+  },
+  {
+    "id": 2933,
+    "word": "belt",
+    "phonetic": "/belt/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "勒在腰间防裤子掉落的皮带，或车上的安全带。",
+      "imagery": "上车第一件事，咔哒一声把安全带（seat belt）扣上；或者裤子有点松，顺手把皮带往紧里扣了一格。"
+    },
+    "usages": [
+      {
+        "chunk": "seat belt",
+        "sentence": "Please fasten your seat belt before the plane takes off.",
+        "translation": "飞机起飞前请系好您的安全带。",
+        "role": "交通安全"
+      },
+      {
+        "chunk": "black belt",
+        "sentence": "He has earned a black belt in karate.",
+        "translation": "他在空手道领域获得了黑带段位。",
+        "role": "武术段位"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bell",
+        "tip": "bell是门铃，belt后面多了一个t，变成皮带。"
+      },
+      {
+        "word": "bolt",
+        "tip": "e和o的区别，bolt是螺栓或闪电，belt是腰带。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "belt",
+        "scenario": "常规的腰带、皮带或带状物。"
+      },
+      {
+        "word": "strap",
+        "scenario": "指背包带、捆绑用的扁带子。"
+      }
+    ],
+    "memory_hook": "别（bel）偷懒，上车系好安全带（t），安全第一。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2934,
+    "word": "care",
+    "phonetic": "/keər/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "心里放不下、格外在乎并给予呵护的温柔关注。",
+      "imagery": "你深夜发烧躺在床上，妈妈端来温水，细心地帮你量体温、掖被子，那种满眼都是心疼和照顾的眼神。"
+    },
+    "usages": [
+      {
+        "chunk": "take care of",
+        "sentence": "Who will take care of your cat while you are on vacation?",
+        "translation": "你度假期间谁来照顾你的猫？",
+        "role": "照顾照看"
+      },
+      {
+        "chunk": "I don't care",
+        "sentence": "Whatever you decide to do, I really don't care.",
+        "translation": "无论你决定做什么，我其实根本不在乎。",
+        "role": "不在意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "car",
+        "tip": "care比car多了一个e，car是车，care是在乎。"
+      },
+      {
+        "word": "cure",
+        "tip": "cure是治愈，care是关心，元音字母发音完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "care",
+        "scenario": "强调情感上的在乎、牵挂或日常生活中的照料。"
+      },
+      {
+        "word": "mind",
+        "scenario": "多用于否定句或疑问句，介意、反对某事。"
+      },
+      {
+        "word": "concern",
+        "scenario": "更偏向理性的关心、关注或担忧。"
+      }
+    ],
+    "memory_hook": "客（car谐音）气什么，大家互相多关心（care）一点，世界更美好。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2935,
+    "word": "aunt",
+    "phonetic": "/ænt/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "指亲戚里的阿姨、姑姑、舅妈，自带长辈的热情和关心。",
+      "imagery": "过年回家一进门，手里抓着大白兔奶糖、拉着你问长问短、生怕你吃不饱穿不暖的亲切长辈。"
+    },
+    "usages": [
+      {
+        "chunk": "visit my aunt",
+        "sentence": "I am going to visit my aunt this weekend.",
+        "translation": "我这周末打算去拜访我的阿姨。",
+        "role": "拜访长辈"
+      },
+      {
+        "chunk": "my favorite aunt",
+        "sentence": "She is my favorite aunt in the family.",
+        "translation": "她是我家里最喜欢的阿姨。",
+        "role": "形容特定亲戚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ant",
+        "tip": "少了一个 u，ant 是地上的蚂蚁，aunt 是亲戚阿姨。"
+      },
+      {
+        "word": "auntie",
+        "tip": "多了一个 ie，是更亲切的口语称呼“阿姨、大妈”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "aunt",
+        "scenario": "最标准的称呼，适用于姑姑、姨妈、婶婶、舅妈。"
+      },
+      {
+        "word": "auntie",
+        "scenario": "更为亲呢可爱的口语叫法，常用于日常对话或对熟络长辈的称呼。"
+      }
+    ],
+    "memory_hook": "联想：阿姨（aunt）爱（au）吃糖（nt），所以长得胖乎乎的。",
+    "pos": "n."
+  },
+  {
+    "id": 2936,
+    "word": "brother",
+    "phonetic": "/ˈbrʌðər/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "不只是血缘兄弟，也可以是生死之交的好哥们、好兄弟。",
+      "imagery": "从小到大穿同一条裤子长大、一起打游戏挨打、关键时刻帮你两肋插手的铁哥们。"
+    },
+    "usages": [
+      {
+        "chunk": "older brother",
+        "sentence": "My older brother helps me with my homework.",
+        "translation": "我哥哥帮我做作业。",
+        "role": "家庭成员"
+      },
+      {
+        "chunk": "like a brother",
+        "sentence": "We grew up together and he is like a brother to me.",
+        "translation": "我们一起长大，他对我来说就像亲兄弟一样。",
+        "role": "深厚友谊"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bother",
+        "tip": "字母o和r的位置调换了，bother意思是打扰、烦扰。"
+      },
+      {
+        "word": "breather",
+        "tip": "多了一个e，意思是喘息、歇口气的时间。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "brother",
+        "scenario": "指亲兄弟，或非常铁的男性朋友。"
+      },
+      {
+        "word": "bro",
+        "scenario": "极其口语化的“老弟、兄弟”，现代社交中常用。"
+      },
+      {
+        "word": "buddy",
+        "scenario": "指玩得好的伙伴、死党。"
+      }
+    ],
+    "memory_hook": "bro（哥们）+ ther（后缀），连起来就是“总是和兄弟在一起的那个人”。",
+    "pos": "n."
+  },
+  {
+    "id": 2937,
+    "word": "a",
+    "phonetic": "/ə/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "泛指某一个具体但不知名的人或物，像是一个模糊的虚影。",
+      "imagery": "在一堆苹果里随手挑出一个，告诉别人“这是一个苹果”，不特指哪一个。"
+    },
+    "usages": [
+      {
+        "chunk": "have a dog",
+        "sentence": "I want to have a dog.",
+        "translation": "我想养一只狗。",
+        "role": "泛指可数名词"
+      },
+      {
+        "chunk": "take a break",
+        "sentence": "Let's take a break now.",
+        "translation": "我们现在休息一会儿吧。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "an",
+        "tip": "用于元音音标开头的词前面，意思相同，但拼写多了一个n。"
+      },
+      {
+        "word": "the",
+        "tip": "the 是特指这一个，而 a 是泛指任何一个。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "a",
+        "scenario": "用于辅音音标开头的单词前，表示“一个”。"
+      },
+      {
+        "word": "an",
+        "scenario": "用于元音音标开头的单词前，表示“一个”。"
+      },
+      {
+        "word": "one",
+        "scenario": "强调数量“一”，对比 a 更具数字概念。"
+      }
+    ],
+    "memory_hook": "最短却最常用的单词，记住辅音前用 a，元音前用 an。",
+    "pos": "art."
+  },
+  {
+    "id": 2938,
+    "word": "another",
+    "phonetic": "/əˈnʌðər/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "再来一个，或者换一个完全不同的新选择。",
+      "imagery": "吃完一块蛋糕觉得不够，指着盘子说：“老板，再来一块（another one）！”"
+    },
+    "usages": [
+      {
+        "chunk": "one more / another cup",
+        "sentence": "Would you like another cup of coffee?",
+        "translation": "你想再来一杯咖啡吗？",
+        "role": "表示再来一个"
+      },
+      {
+        "chunk": "find another way",
+        "sentence": "If this doesn't work, we must find another way.",
+        "translation": "如果这个行不通，我们必须找别的办法。",
+        "role": "表示另外的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "other",
+        "tip": "other 意思是其他的（通常修饰复数或特指剩余的），another 是 an + other，指“又一个、另一个（单数）”。"
+      },
+      {
+        "word": "others",
+        "tip": "others 是代词复数形式，指“其他人或物”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "another",
+        "scenario": "泛指同类中的“又一个、另一个”。"
+      },
+      {
+        "word": "one more",
+        "scenario": "更口语化的“再一个”。"
+      },
+      {
+        "word": "alternative",
+        "scenario": "更正式的“替代方案、另一个选择”。"
+      }
+    ],
+    "memory_hook": "an（一个）+ other（其他的）= 另一个，买完这个再买一个。",
+    "pos": "det. / pron."
+  },
+  {
+    "id": 2939,
+    "word": "airline",
+    "phonetic": "/ˈerlaɪn/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "经营飞机运输业务的公司，带你飞向世界各地的航空公司。",
+      "imagery": "机场里巨大的航班信息显示屏上，写着各大航空公司的名字和标志，准备承载旅客飞上云霄。"
+    },
+    "usages": [
+      {
+        "chunk": "major airline",
+        "sentence": "They booked a flight with a major airline.",
+        "translation": "他们订了一家主流航空公司的航班。",
+        "role": "商业航空"
+      },
+      {
+        "chunk": "airline ticket",
+        "sentence": "Please check your airline ticket details.",
+        "translation": "请核对你的机票详情。",
+        "role": "出行必备"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "airplane",
+        "tip": "airplane 是指飞机本身，airline 是指航空公司。"
+      },
+      {
+        "word": "align",
+        "tip": "拼写很像但意思是“使对齐、联合”，注意词尾不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "airline",
+        "scenario": "指具体的航空公司（如国航、美联航）。"
+      },
+      {
+        "word": "air carrier",
+        "scenario": "行业内的正式术语，指航空承运人。"
+      }
+    ],
+    "memory_hook": "air（空气/天空）+ line（线路）= 空中航线，也就是经营航线的航空公司。",
+    "pos": "n."
+  },
+  {
+    "id": 2940,
+    "word": "Bible",
+    "phonetic": "/ˈbaɪbəl/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "西方文化之根《圣经》，在特定领域也被奉为权威宝典。",
+      "imagery": "一本装订厚重、纸张发黄、摆在西方老教堂讲台上的大部头经典著作。"
+    },
+    "usages": [
+      {
+        "chunk": "read the Bible",
+        "sentence": "Some people read the Bible every morning.",
+        "translation": "有些人每天早晨读圣经。",
+        "role": "宗教阅读"
+      },
+      {
+        "chunk": "the programmer's Bible",
+        "sentence": "This book is considered the programmer's Bible.",
+        "translation": "这本书被视为程序员的圣经（权威宝典）。",
+        "role": "比喻用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bubble",
+        "tip": "把 i 换成 u 就变成了肥皂泡泡 bubble，千万别混淆。"
+      },
+      {
+        "word": "biber",
+        "tip": "形近但无此常用词，切勿拼错元音字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "Bible",
+        "scenario": "专指基督教圣经，首字母大写。"
+      },
+      {
+        "word": "scripture",
+        "scenario": "指各类宗教的经文、圣典。"
+      },
+      {
+        "word": "handbook",
+        "scenario": "比喻义中指某领域的权威指南或手册。"
+      }
+    ],
+    "memory_hook": "谐音“拜波”——大家顶礼膜拜的宝典大作，就是圣经。",
+    "pos": "n."
+  },
+  {
+    "id": 2941,
+    "word": "around",
+    "phonetic": "/əˈraʊnd/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "环绕着、在周围、或者大约在某个时间点。",
+      "imagery": "地球围着太阳转（around），或者你站在原地，转过头看四周的风景。"
+    },
+    "usages": [
+      {
+        "chunk": "walk around",
+        "sentence": "Let's walk around the park.",
+        "translation": "我们在公园四周走走吧。",
+        "role": "环绕运动"
+      },
+      {
+        "chunk": "around three o'clock",
+        "sentence": "I will meet you around three o'clock.",
+        "translation": "我大约三点钟左右跟你见面。",
+        "role": "大约时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "round",
+        "tip": "round 是圆的或周围，around 加上了前缀 a-，更强调围绕或大约。"
+      },
+      {
+        "word": "ground",
+        "tip": "首字母是gr，意思是地面，别跟 around 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "around",
+        "scenario": "最常用的“环绕、在周围、大约”。"
+      },
+      {
+        "word": "about",
+        "scenario": "作“大约”讲时，与 around 意思相近。"
+      },
+      {
+        "word": "surrounding",
+        "scenario": "形容词形式，指周围的、环绕的。"
+      }
+    ],
+    "memory_hook": "a + round（圆圈）= 绕着圆圈转，周围到处都是。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 2942,
+    "word": "bath",
+    "phonetic": "/bæθ/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "泡澡、洗澡，卸下一整天疲惫的放松时刻。",
+      "imagery": "浴缸里放满热水和泡泡，整个人舒服地躺进去，长舒一口气。"
+    },
+    "usages": [
+      {
+        "chunk": "take a bath",
+        "sentence": "I like to take a bath after a long day.",
+        "translation": "我喜欢在漫长的一天结束后泡个澡。",
+        "role": "日常放松"
+      },
+      {
+        "chunk": "give a baby a bath",
+        "sentence": "She is giving the baby a bath.",
+        "translation": "她正在给婴儿洗澡。",
+        "role": "照顾他人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bathe",
+        "tip": "多了一个不发音的 e，是动词（洗澡、沐浴），而 bath 是名词。"
+      },
+      {
+        "word": "path",
+        "tip": "把 b 换成 p 就是小路 path，注意长相极像。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bath",
+        "scenario": "通常指在浴缸中泡澡。"
+      },
+      {
+        "word": "shower",
+        "scenario": "指站立冲淋浴，更快捷省时。"
+      },
+      {
+        "word": "wash",
+        "scenario": "泛指清洗身体的动作。"
+      }
+    ],
+    "memory_hook": "把 bath（洗澡）的 b 换成 p 就是 path（小路），走累了小路就回家泡个澡。",
+    "pos": "n."
+  },
+  {
+    "id": 2943,
+    "word": "between",
+    "phonetic": "/bɪˈtwiːn/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "夹在两者之间，左右逢源或左右为难的中间状态。",
+      "imagery": "你坐在两个好朋友中间，左边看一眼，右边看一眼，正处于正中央。"
+    },
+    "usages": [
+      {
+        "chunk": "between you and me",
+        "sentence": "Between you and me, I don't like his new boss.",
+        "translation": "私下跟你说（跟你说句掏心窝的话），我不太喜欢他的新老板。",
+        "role": "表达私密"
+      },
+      {
+        "chunk": "between two buildings",
+        "sentence": "The cat ran between two buildings.",
+        "translation": "那只猫从两栋建筑之间跑过去了。",
+        "role": "空间夹在中间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "among",
+        "tip": "between 用于两者之间，among 用于三者或三者以上的群体中间。"
+      },
+      {
+        "word": "beneath",
+        "tip": "拼写有类似的前缀 be-，但 beneath 意思是“在……下方”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "between",
+        "scenario": "明确指出在“两项/两人”之间。"
+      },
+      {
+        "word": "intermediate",
+        "scenario": "形容词，指居于中间的、中级的。"
+      }
+    ],
+    "memory_hook": "be（是）+ tween（源自twain，意为二）= 在两者的中间。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 2944,
+    "word": "bowl",
+    "phonetic": "/boʊl/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "深口的中空容器，用来盛汤、盛饭的碗。",
+      "imagery": "热腾腾的牛肉面端上桌，满满一大碗，拿起筷子准备开吃。"
+    },
+    "usages": [
+      {
+        "chunk": "bowl of rice",
+        "sentence": "I want a bowl of rice, please.",
+        "translation": "请给我来一碗米饭。",
+        "role": "盛饭容器"
+      },
+      {
+        "chunk": "soup bowl",
+        "sentence": "Put the soup bowls on the table.",
+        "translation": "把汤碗摆到桌子上去。",
+        "role": "餐具名称"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bow",
+        "tip": "少了一个 l，bow 是鞠躬、蝴蝶结或船头，发音也不同。"
+      },
+      {
+        "word": "ball",
+        "tip": "球 ball 读音容易混淆，bowl 带一个圆圆的/oʊ/音，且多字母 l。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bowl",
+        "scenario": "指圆深形、开口较大的碗（盛汤面饭）。"
+      },
+      {
+        "word": "basin",
+        "scenario": "指洗脸盆、水盆等较大的盆状器皿。"
+      }
+    ],
+    "memory_hook": "bo（波浪形）+ wl = 像波浪一样凹进去的容器，就是碗（bowl）。",
+    "pos": "n."
+  },
+  {
+    "id": 2945,
+    "word": "body",
+    "phonetic": "/ˈbɒdi/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "不只是肉体，更是事物的核心主体与骨架结构",
+      "imagery": "想象人类的躯干支撑着四肢，延伸到车身、文章的正文、甚至人群聚集的团体，都是那不可或缺的核心大块头。"
+    },
+    "usages": [
+      {
+        "chunk": "somebody",
+        "sentence": "Somebody left their keys on the table.",
+        "translation": "有人把钥匙落在桌子上了。",
+        "role": "代名词后缀"
+      },
+      {
+        "chunk": "body of text",
+        "sentence": "The main body of the report is quite detailed.",
+        "translation": "这份报告的正文部分非常详细。",
+        "role": "文章主体"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "boty",
+        "tip": "拼写错误，正确拼写是 body，注意中间是字母 d 而不是 t。"
+      },
+      {
+        "word": "bold",
+        "tip": "字母 l 和 y 的区别，bold 是大胆的，body 是身体。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "body",
+        "scenario": "强调整体躯干、主体结构或组织。"
+      },
+      {
+        "word": "corpse",
+        "scenario": "特指失去生命的冰冷尸体，日常口语中慎用。"
+      }
+    ],
+    "memory_hook": "把 body 想象成机器人的主体，有躯干才有灵魂。",
+    "pos": "n."
+  },
+  {
+    "id": 2946,
+    "word": "call",
+    "phonetic": "/kɔːl/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "用声音大声呼唤，或是跨越时空的隔空致意与召唤",
+      "imagery": "你在街头扯着嗓子大喊朋友的名字，或者拿起手机远程拨号，声音穿透空气连接彼此。"
+    },
+    "usages": [
+      {
+        "chunk": "call me",
+        "sentence": "Call me whenever you reach home.",
+        "translation": "你一到家就给我打电话。",
+        "role": "高频交际"
+      },
+      {
+        "chunk": "call off",
+        "sentence": "They had to call off the outdoor event due to rain.",
+        "translation": "因为下雨，他们不得不取消了户外活动。",
+        "role": "动词短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ball",
+        "tip": "仅首字母不同，ball 是球，call 是呼叫。"
+      },
+      {
+        "word": "cell",
+        "tip": "发音相近但含义完全不同，cell 是细胞或单间牢房。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "call",
+        "scenario": "最日常的呼喊、打电话或称呼。"
+      },
+      {
+        "word": "shout",
+        "scenario": "强调嗓门极大、情绪激动的吼叫。"
+      }
+    ],
+    "memory_hook": "猫（cat）在叫（call），发出求救信号。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2947,
+    "word": "barber",
+    "phonetic": "/ˈbɑːbə(r)/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "专门伺候男人们头面生计的社区理发师",
+      "imagery": "社区拐角那家老派理发店里，老师傅拿着推子熟练地推着推子，空气里弥漫着须后水的味道。"
+    },
+    "usages": [
+      {
+        "chunk": "barber shop",
+        "sentence": "He goes to the local barber shop for a trim.",
+        "translation": "他去当地的男士理发店修剪头发。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "border",
+        "tip": "border 是边界，barber 是理发师，中间字母完全不同。"
+      },
+      {
+        "word": "burner",
+        "tip": "燃气炉，不要和理发师 barber 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "barber",
+        "scenario": "专指男士理发、修胡须的理发师。"
+      },
+      {
+        "word": "hairdresser",
+        "scenario": "男女通用的美发师，范围更广。"
+      }
+    ],
+    "memory_hook": "把头皮（bar）上的毛发（ber）除掉的人就是理发师。",
+    "pos": "n."
+  },
+  {
+    "id": 2948,
+    "word": "astronaut",
+    "phonetic": "/ˈæstrənɔːt/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "乘着飞船直奔星辰大海的太空远行者",
+      "imagery": "身穿笨重白色宇航员服的英雄，在失重的茫茫宇宙中漫步，脚下是蔚蓝透明的地球。"
+    },
+    "usages": [
+      {
+        "chunk": "become an astronaut",
+        "sentence": "Many kids dream of becoming an astronaut.",
+        "translation": "许多小孩子都梦想着成为一名宇航员。",
+        "role": "梦想职业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "astronomer",
+        "tip": "astronomer 是坐在地面看星星的天文学家，astronaut 是飞上天的宇航员。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "astronaut",
+        "scenario": "美国及西方通用的宇航员称呼。"
+      },
+      {
+        "word": "cosmonaut",
+        "scenario": "俄罗斯或前苏联体系对宇航员的特有称呼。"
+      }
+    ],
+    "memory_hook": "astro（星星）+ naut（水手）= 在星际航行的水手。",
+    "pos": "n."
+  },
+  {
+    "id": 2949,
+    "word": "beauty",
+    "phonetic": "/ˈbjuːti/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "让人眼前一亮、心生欢喜的美丽人事物",
+      "imagery": "清晨推开窗看到的漫山遍野繁花，或者惊鸿一瞥间让人心跳漏掉半拍的绝美面孔。"
+    },
+    "usages": [
+      {
+        "chunk": "natural beauty",
+        "sentence": "She prefers to enhance her natural beauty.",
+        "translation": "她更喜欢展现自己天生丽质的美丽。",
+        "role": "形容外观"
+      },
+      {
+        "chunk": "sleeping beauty",
+        "sentence": "Wake up, you sleeping beauty!",
+        "translation": "醒醒吧，你这个睡美人！",
+        "role": "经典童话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "duty",
+        "tip": "duty 是责任，beauty 是美丽，首字母不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beauty",
+        "scenario": "抽象的美丽、美人或美妙之处。"
+      },
+      {
+        "word": "prettiness",
+        "scenario": "偏向小家碧玉式的漂亮、可爱。"
+      }
+    ],
+    "memory_hook": "美（beauty）丽的姑娘在跳舞（beaut...）。",
+    "pos": "n."
+  },
+  {
+    "id": 2950,
+    "word": "afterward",
+    "phonetic": "/ˈɑːftəwəd/",
+    "unit": 59,
+    "core_vibe": {
+      "summary": "在这件倒霉或开心的事情过去之后，紧接着发生的后续",
+      "imagery": "吃完热气腾腾的火锅之后，几个人坐在椅子上摸着肚子消食的那段后续时光。"
+    },
+    "usages": [
+      {
+        "chunk": "shortly afterward",
+        "sentence": "We had dinner, and shortly afterward we left.",
+        "translation": "我们吃过晚饭，没过多久就离开了。",
+        "role": "时间副词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "forward",
+        "tip": "forward 是向前，afterward 是事后，注意前缀分别是 after 和 for。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "afterward",
+        "scenario": "正式或书面一点的“随后、后来”。"
+      },
+      {
+        "word": "later",
+        "scenario": "口语中最常用的“以后、过会儿”。"
+      }
+    ],
+    "memory_hook": "after（在……之后）+ ward（朝向）= 朝着这事儿之后的时间走去。",
+    "pos": "adv."
   }
 ]

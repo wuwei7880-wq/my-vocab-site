@@ -1,0 +1,1106 @@
+[
+  {
+    "id": 3001,
+    "word": "ambassador",
+    "phonetic": "/æmˈbæsədə(r)/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "代表国家门面的最高级别外交使节",
+      "imagery": "一个西装革履、谈吐优雅的外交官，正步入联合国大厅，用得体的言辞在异国他乡为自己的祖国争取最大利益。"
+    },
+    "usages": [
+      {
+        "chunk": "ambassador to",
+        "sentence": "She was appointed as the ambassador to France last month.",
+        "translation": "她上个月被任命为驻法国大使。",
+        "role": "外交官职位"
+      },
+      {
+        "chunk": "brand ambassador",
+        "sentence": "The famous actor signed a contract as the brand ambassador.",
+        "translation": "这位知名演员签合同成为了该品牌代言人。",
+        "role": "品牌代言人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "assassin",
+        "tip": "都有双s和长长的拼写，但assassin是刺客，ambassador是大使。"
+      },
+      {
+        "word": "ancestor",
+        "tip": "祖先(ancestor)跟大使(ambassador)长度差不多，注意区分中间的词根。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ambassador",
+        "scenario": "国家派驻外国的最高外交代表，也常引申为某领域的代言人。"
+      },
+      {
+        "word": "diplomat",
+        "scenario": "更泛指所有从事外交工作的人员，不一定是最高等级的大使。"
+      }
+    ],
+    "memory_hook": "安(am)把(bas)撒(sad)多(or)人派出去当外交大使。",
+    "pos": "n."
+  },
+  {
+    "id": 3002,
+    "word": "bring",
+    "phonetic": "/brɪŋ/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "把某物从远处“顺手带到”我眼前的动作",
+      "imagery": "你坐在沙发上对朋友喊：“顺便帮我从厨房带杯水过来！”朋友手里端着水杯朝你走近，这就是典型的 bring。"
+    },
+    "usages": [
+      {
+        "chunk": "bring something to",
+        "sentence": "Can you bring some snacks to the party tonight?",
+        "translation": "你今晚去派对能顺便带点零食吗？",
+        "role": "携带物品"
+      },
+      {
+        "chunk": "bring happiness",
+        "sentence": "Pets bring so much joy into our daily lives.",
+        "translation": "宠物给我们的日常生活带来了巨大的欢乐。",
+        "role": "带来抽象事物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "brand",
+        "tip": "只差一个字母n/d，brand是品牌，bring是带来。"
+      },
+      {
+        "word": "ring",
+        "tip": "韵脚词，ring是戒指/铃响，bring加上b就是带来。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bring",
+        "scenario": "强调把东西带到“说话者所在的地方”或向着这个方向来。"
+      },
+      {
+        "word": "take",
+        "scenario": "强调把东西从这里“带走”到别的地方去，方向相反。"
+      }
+    ],
+    "memory_hook": "手提着铃铛(ring)，一路小跑把它带(bring)过来。",
+    "pos": "v."
+  },
+  {
+    "id": 3003,
+    "word": "after",
+    "phonetic": "/ˈɑːftə(r)/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "时间或空间上永远排在后面的“随从”",
+      "imagery": "排队买奶茶时，你紧紧跟在前面那个大叔的身后；或者吃完晚饭后的那个悠闲傍晚，这就是 after 的先后次序感。"
+    },
+    "usages": [
+      {
+        "chunk": "after all",
+        "sentence": "Don't worry too much; it's just a game after all.",
+        "translation": "别太担心，毕竟这只是一场游戏嘛。",
+        "role": "毕竟/终究"
+      },
+      {
+        "chunk": "day after day",
+        "sentence": "He practiced the piano day after day until he mastered it.",
+        "translation": "他日复一日地练习钢琴，直到完全掌握。",
+        "role": "日复一日"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "actor",
+        "tip": "actor是演员，after是之后，字形容易一扫而过看错。"
+      },
+      {
+        "word": "alter",
+        "tip": "alter是改变，after是之后，字母l和f的区别要看仔细。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "after",
+        "scenario": "最常用的“在……之后”，既可作介词也可作连词。"
+      },
+      {
+        "word": "behind",
+        "scenario": "更多用于空间位置上的“在……后面”，虽然有时也用于时间。"
+      }
+    ],
+    "memory_hook": "老铁(ter)啊，你总是慢一步(aft)，永远排在after后面。",
+    "pos": "prep. / conj. / adv."
+  },
+  {
+    "id": 3004,
+    "word": "by",
+    "phonetic": "/baɪ/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "紧紧挨着、靠着，或者通过某种手段去搞定",
+      "imagery": "你坐在靠窗(by the window)的位子里，手里捧着热咖啡，看着窗外雨滴划过。或者通过(by)不懈努力通过考试，充满陪伴与途径感。"
+    },
+    "usages": [
+      {
+        "chunk": "by the way",
+        "sentence": "By the way, did you finish the report I asked for?",
+        "translation": "顺便问一句，我让你写的报告你写完了吗？",
+        "role": "顺便说一下"
+      },
+      {
+        "chunk": "by car",
+        "sentence": "We decided to travel across the country by car.",
+        "translation": "我们决定开车去全国旅行。",
+        "role": "通过某种交通工具"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "buy",
+        "tip": "同音词！buy是买东西，by是介词/在旁边，千万别拼错。"
+      },
+      {
+        "word": "bye",
+        "tip": "同音词，bye是再见，简短好记。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beside",
+        "scenario": "专门指空间位置上的“在……旁边”，比by更具体强调挨着。"
+      },
+      {
+        "word": "through",
+        "scenario": "强调通过某种复杂的中介或内部穿过，而by更侧重方式或靠近。"
+      }
+    ],
+    "memory_hook": "买(buy)东西要付钱，站在旁边(by)付，发音完全一样但要分清拼写。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 3005,
+    "word": "break",
+    "phonetic": "/breɪk/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "把原本完整的东西弄断或打破，也指中途暂停休息。",
+      "imagery": "想象你一拳砸碎了办公室的玻璃杯，碎片四溅；或者工作累了突然停下来喝杯咖啡，这就是打破和暂停的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "break a rule",
+        "sentence": "You can't break the rules just because you are special.",
+        "translation": "你不能因为特殊就破坏规则。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "take a break",
+        "sentence": "Let's take a ten-minute break and stretch our legs.",
+        "translation": "我们休息十分钟，活动一下腿脚吧。",
+        "role": "日常口语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "brake",
+        "tip": "虽然读音一模一样，但 brake 多了一个字母 e 在后面，意思是汽车的“刹车”。"
+      },
+      {
+        "word": "peak",
+        "tip": "山峰的 peak 字母完全不同，别把 break 的 ea 和 peak 的 ea 搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "break",
+        "scenario": "指强力的物理打破或规则破坏。"
+      },
+      {
+        "word": "smash",
+        "scenario": "强调粉碎性地砸烂，动作更暴力。"
+      },
+      {
+        "word": "pause",
+        "scenario": "指动作的暂停，比 take a break 更书面化。"
+      }
+    ],
+    "memory_hook": "谐音“不瑞克”——布雷克把盘子打破了（break），气得直叫。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3006,
+    "word": "can",
+    "phonetic": "/kæn/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "表示能力上“能做到”，或指装东西的金属罐头。",
+      "imagery": "左手拍着胸脯说“我行我上”是情态动词的自信；右手握着一个冰凉刺骨的铝制可乐罐，这就是名词的实体。"
+    },
+    "usages": [
+      {
+        "chunk": "can you help me",
+        "sentence": "Can you help me carry this heavy box to the car?",
+        "translation": "你能帮我把这个重箱子搬到车上吗？",
+        "role": "请求帮忙"
+      },
+      {
+        "chunk": "a can of soda",
+        "sentence": "He opened a can of soda and took a big gulp.",
+        "translation": "他打开一罐苏打水，大口喝了起来。",
+        "role": "日常生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cat",
+        "tip": "把尾巴的 n 改成 t 就成了可爱的猫咪 cat。"
+      },
+      {
+        "word": "man",
+        "tip": "首字母换成 m 就变成了男人 man，元音 a 完全一样。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "can",
+        "scenario": "最口语、最万能的“能、会”。"
+      },
+      {
+        "word": "be able to",
+        "scenario": "语气更正式，强调经过努力后具备的能力。"
+      }
+    ],
+    "memory_hook": "铁罐头（can）装满了“我能（can）”做到的能量饮料。",
+    "pos": "modal v. / n."
+  },
+  {
+    "id": 3007,
+    "word": "cattle",
+    "phonetic": "/ˈkæt.əl/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "成群结队养在农场里的牛，统称牛群。",
+      "imagery": "一望无际的美国西部大草原上，几十头黄牛和奶牛低头吃草，发沉闷的哞哞声，这就是 cattle。"
+    },
+    "usages": [
+      {
+        "chunk": "raise cattle",
+        "sentence": "His family has been raising cattle for three generations.",
+        "translation": "他的家族已经养了三代牛了。",
+        "role": "农牧生活"
+      },
+      {
+        "chunk": "cattle farm",
+        "sentence": "We drove past a huge cattle farm on the way to the town.",
+        "translation": "我们在去镇上的路上开过了一个巨大的养牛场。",
+        "role": "地点场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "kettle",
+        "tip": "烧水壶 kettle 把开头的 c 换成了 k，千万别把牛和水壶弄混了。"
+      },
+      {
+        "word": "castle",
+        "tip": "城堡 castle 里面有字母 s，发音和拼写都容易混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cattle",
+        "scenario": "专指饲养的牛群，自带复数属性。"
+      },
+      {
+        "word": "cows",
+        "scenario": "更日常的指代方式，可以单复数变化。"
+      }
+    ],
+    "memory_hook": "cat（猫）下面（ttle）踩了一头牛（cattle），这画面太荒诞一眼就能记住。",
+    "pos": "n."
+  },
+  {
+    "id": 3008,
+    "word": "auction",
+    "phonetic": "/ˈɔːk.ʃən/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "公开竞价、谁出钱高谁买走的拍卖活动。",
+      "imagery": "拍卖师拿着小木锤快速喊价，“两百万第一次，两百万第二次，成交！”台下买家疯狂举牌的紧张场面。"
+    },
+    "usages": [
+      {
+        "chunk": "at an auction",
+        "sentence": "She bought this vintage painting at an art auction.",
+        "translation": "她是在一场艺术品拍卖会上买下这幅复古画作的。",
+        "role": "交易场景"
+      },
+      {
+        "chunk": "put up for auction",
+        "sentence": "The rare diamond will be put up for auction next week.",
+        "translation": "这颗罕见的钻石将于下周被拿出来拍卖。",
+        "role": "商务动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "action",
+        "tip": "行动 action 少了一个 u，长得极像，切忌把 auction（拍卖）当成 action（行动）。"
+      },
+      {
+        "word": "addition",
+        "tip": "加法 addition 拼写更长，注意区分后缀。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "auction",
+        "scenario": "指公开竞拍、价高者得的正式场合。"
+      },
+      {
+        "word": "sale",
+        "scenario": "范围极广的普通大促销或出售。"
+      }
+    ],
+    "memory_hook": "au（哎哟）+ ction（行动）——看到心仪的宝贝拍卖，哎哟赶紧举牌行动！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3009,
+    "word": "always",
+    "phonetic": "/ˈɔːl.weɪz/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "从过去到现在、甚至未来都不会改变的永远、总是。",
+      "imagery": "日复一日从东边升起的太阳，或者那个无论多晚都会在楼下等你回家的笨蛋，这就叫 always。"
+    },
+    "usages": [
+      {
+        "chunk": "always remember",
+        "sentence": "I will always remember the kindness you showed me.",
+        "translation": "我将永远记住你对我的好意。",
+        "role": "情感表达"
+      },
+      {
+        "chunk": "always be late",
+        "sentence": "He is always late for our Monday morning meetings.",
+        "translation": "他开周一早会总是迟到。",
+        "role": "习惯吐槽"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "all ways",
+        "tip": "分开写 all ways 意思是“所有的方法/各种途径”，合在一起 always 才是“总是”。"
+      },
+      {
+        "word": "already",
+        "tip": "already 意思是“已经”，别把 al- 开头的这两个词张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "always",
+        "scenario": "100% 频率的总是。"
+      },
+      {
+        "word": "constantly",
+        "scenario": "强调接连不断、经常发生，偏烦躁语气。"
+      },
+      {
+        "word": "forever",
+        "scenario": "指时间上的永远，永远爱你的那种永远。"
+      }
+    ],
+    "memory_hook": "all（全部）+ ways（道路）= 所有的路都通向“总是（always）”发生的结果。",
+    "pos": "adv."
+  },
+  {
+    "id": 3010,
+    "word": "book",
+    "phonetic": "/bʊk/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "既指装订成册的书籍，也指提前预订机票酒店等。",
+      "imagery": "左手翻开一本散发着墨香的小说（名词）；右手疯狂在手机上敲击，把下个月去三亚的酒店房间锁定（动词）。"
+    },
+    "usages": [
+      {
+        "chunk": "book a flight",
+        "sentence": "It is cheaper to book a flight two months in advance.",
+        "translation": "提前两个月订机票会更便宜。",
+        "role": "出行必备"
+      },
+      {
+        "chunk": "read a book",
+        "sentence": "She loves to curl up on the sofa and read a good book.",
+        "translation": "她喜欢蜷缩在沙发里读一本好书。",
+        "role": "休闲时光"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "look",
+        "tip": "把开头的 b 换成 l 就成了看 look，两兄弟长得只差一笔。"
+      },
+      {
+        "word": "cook",
+        "tip": "做饭 cook 和 book 押韵，长相极其相似。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "book",
+        "scenario": "最日常的纸质书或动词预订。"
+      },
+      {
+        "word": "reserve",
+        "scenario": "更正式的动词预订，如订座位、订包厢。"
+      }
+    ],
+    "memory_hook": "不客气（bukè）的谐音，买书或订酒店时都要客客气气的。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3011,
+    "word": "and",
+    "phonetic": "/ænd/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "把两个平级的东西串联在一起的“和、又、并”。",
+      "imagery": "糖葫芦竹签上的第二颗山楂，紧紧粘在前一颗后面，不分彼此地连在一块儿。"
+    },
+    "usages": [
+      {
+        "chunk": "coffee and tea",
+        "sentence": "Would you like some coffee and tea for the meeting?",
+        "translation": "开会你要来点咖啡还是茶？",
+        "role": "并列连接"
+      },
+      {
+        "chunk": "safe and sound",
+        "sentence": "The lost kids were finally found safe and sound.",
+        "translation": "走失的孩子们最终被找到，安然无恙。",
+        "role": "成语俗语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "end",
+        "tip": "把中间的 a 变成 e 就成了结尾 end，千万别把连词写成结束了。"
+      },
+      {
+        "word": "ant",
+        "tip": "蚂蚁 ant 结尾是 t，和 and 只有最后一个字母的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "and",
+        "scenario": "最基础、最万能的并列连词。"
+      },
+      {
+        "word": "plus",
+        "scenario": "强调数学上的加号或额外的附加。"
+      }
+    ],
+    "memory_hook": "俺的（ande谐音）东西，加（and）上你的，就是咱俩的。",
+    "pos": "conj."
+  },
+  {
+    "id": 3012,
+    "word": "bus",
+    "phonetic": "/bʌs/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "载着许多乘客在城市街道上按路线跑的公共汽车。",
+      "imagery": "清晨拥挤的早高峰站点，一辆黄绿色的大公交车发出沉重的刹车声停在你面前，车窗里挤满了打工人。"
+    },
+    "usages": [
+      {
+        "chunk": "take the bus",
+        "sentence": "I usually take the bus to work to save on gas money.",
+        "translation": "我通常坐公交车上班以节省油钱。",
+        "role": "日常通勤"
+      },
+      {
+        "chunk": "miss the bus",
+        "sentence": "Run faster or we will miss the bus to the stadium!",
+        "translation": "跑快点，否则我们要错过前往体育场的公车了！",
+        "role": "紧急催促"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "buss",
+        "tip": "多加一个 s 的 buss 是古英语“亲吻”的意思，平时见不到。"
+      },
+      {
+        "word": "but",
+        "tip": "把结尾的 s 改成 t 就是转折连词 but，注意别敲错键盘。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bus",
+        "scenario": "最普通的城市公交车。"
+      },
+      {
+        "word": "coach",
+        "scenario": "长途大巴，通常座位更舒服、跑长途用。"
+      }
+    ],
+    "memory_hook": "搭死（bus谐音）——挤早高峰的公交车，简直要把人挤死在上面。",
+    "pos": "n."
+  },
+  {
+    "id": 3013,
+    "word": "ceiling",
+    "phonetic": "/ˈsiː.lɪŋ/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "屋子内部正上方、抬头能看到的顶棚、天花板。",
+      "imagery": "你躺在酒店大床上无聊数着白色的天花板上有几块污渍，或者指房价已经涨到了政策的“最高上限”。"
+    },
+    "usages": [
+      {
+        "chunk": "price ceiling",
+        "sentence": "The government imposed a strict price ceiling on essential goods.",
+        "translation": "政府对生活必需品实施了严格的最高限价。",
+        "role": "经济术语"
+      },
+      {
+        "chunk": "look up at the ceiling",
+        "sentence": "He lay on the floor, looking up at the ceiling in silence.",
+        "translation": "他躺在地板上，默默地望着天花板。",
+        "role": "动作描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sealing",
+        "tip": "密封、封条是 sealing（带 ea 的 seal 加 ing），而天花板是 ceiling（注意 i 和 e 的顺序是 ei）。"
+      },
+      {
+        "word": "healing",
+        "tip": "治愈 healing 把 c 换成 h，长相十分接近。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ceiling",
+        "scenario": "室内天花板，或抽象的最高极限。"
+      },
+      {
+        "word": "roof",
+        "scenario": "指建筑物的屋顶（在室外那层）。"
+      }
+    ],
+    "memory_hook": "门铃（ring）装在天花板（ceiling）上？cei 的发音像“C”形，顶棚呈弧形。",
+    "pos": "n."
+  },
+  {
+    "id": 3014,
+    "word": "bird",
+    "phonetic": "/bɜːd/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "身上长着羽毛、能在天空中自由翱翔的鸟类。",
+      "imagery": "清晨拉开窗帘，一只小麻雀正站在树枝上歪着头唱歌，随后扑棱着翅膀飞向蔚蓝的天空。"
+    },
+    "usages": [
+      {
+        "chunk": "early bird",
+        "sentence": "My grandpa is an early bird who wakes up at 5 a.m. every day.",
+        "translation": "我爷爷是个早起的人，每天早上五点就醒了。",
+        "role": "习惯用语"
+      },
+      {
+        "chunk": "singing bird",
+        "sentence": "We woke up to the sweet sound of singing birds.",
+        "translation": "我们在小鸟甜美的歌声中醒来。",
+        "role": "自然描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "birth",
+        "tip": "出生 birth 结尾多了一个 h，容易和 bird 混淆。"
+      },
+      {
+        "word": "beard",
+        "tip": "下巴上的胡子 beard 把中间的 ir 换成了 ar，千万别把小鸟看成大胡子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bird",
+        "scenario": "所有鸟类的统称。"
+      },
+      {
+        "word": "avian",
+        "scenario": "学术或新闻里用到的“鸟类的”高级形容词。"
+      }
+    ],
+    "memory_hook": "B（翅膀）+ ir（爱人）+ d（的）——比翼双飞的小鸟（bird）。",
+    "pos": "n."
+  },
+  {
+    "id": 3015,
+    "word": "camera",
+    "phonetic": "/ˈkæmərə/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "把眼前的动态瞬间定格成永恒画面的神奇小方块。",
+      "imagery": "想象你举起手机，框住夕阳下奔跑的小狗，手指按下快门的那一声“咔嚓”，所有的光影就被永远锁在这个精致的小盒子里面了。"
+    },
+    "usages": [
+      {
+        "chunk": "on camera",
+        "sentence": "Everything we say here is on camera.",
+        "translation": "我们在这里说的一切都在镜头记录中。",
+        "role": "镜头记录"
+      },
+      {
+        "chunk": "hidden camera",
+        "sentence": "The reality show was filmed with a hidden camera.",
+        "translation": "这个真人秀是用隐藏摄像机拍摄的。",
+        "role": "隐藏拍摄"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "channel",
+        "tip": "字母长度和发音完全不同，不要把camera拼成带有两个n的词。"
+      },
+      {
+        "word": "camp",
+        "tip": "前缀完全一样，但camera后面长了era，指的是照相机而不是露营。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "camera",
+        "scenario": "指代所有日常拍照或录像的常规设备。"
+      },
+      {
+        "word": "camcorder",
+        "scenario": "特指那种早期的手持式摄像机，带有录像带功能。"
+      }
+    ],
+    "memory_hook": "联想记忆：c(看见) + ame(阿妹) + ra(啦)，看见阿妹啦，赶紧拿相机拍下来！",
+    "pos": "n."
+  },
+  {
+    "id": 3016,
+    "word": "cargo",
+    "phonetic": "/ˈkɑːrɡoʊ/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "塞满巨轮舱底或卡车后斗、准备运往远方的沉重货物。",
+      "imagery": "码头上巨大的龙门吊正把集装箱稳稳吊起，里面塞满了密密麻麻的商品，伴随着发动机的轰鸣，准备跨越大洋运到地球的另一端。"
+    },
+    "usages": [
+      {
+        "chunk": "cargo ship",
+        "sentence": "The cargo ship crossed the Pacific Ocean in ten days.",
+        "translation": "这艘货轮用十天时间横渡了太平洋。",
+        "role": "远洋货轮"
+      },
+      {
+        "chunk": "air cargo",
+        "sentence": "Fresh salmon is transported by air cargo.",
+        "translation": "新鲜三文鱼是通过航空货运运输的。",
+        "role": "航空货运"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "car",
+        "tip": "虽然都有car开头，但cargo是指运货的大船或大卡车货物，不是小汽车。"
+      },
+      {
+        "word": "coco",
+        "tip": "拼写很像，但cargo中间多了一个r，注意别写成可可了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cargo",
+        "scenario": "侧重指通过船只、飞机或大卡车进行的大宗商业运输货物。"
+      },
+      {
+        "word": "freight",
+        "scenario": "多指铁路或大型货运物流中的货物运输总称。"
+      }
+    ],
+    "memory_hook": "联想记忆：车（car）去够（go）装货物，大卡车装满货物出发了。",
+    "pos": "n."
+  },
+  {
+    "id": 3017,
+    "word": "air conditioning",
+    "phonetic": "/ˈer kənˌdɪʃənɪŋ/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "夏天续命、冬天保暖的室内人工微气候制造机。",
+      "imagery": "外面是让人大汗淋漓的四十度酷暑，你一推开办公室大门，一阵冰爽清透的冷气扑面而来，瞬间让你觉得活了过来。"
+    },
+    "usages": [
+      {
+        "chunk": "turn on the air conditioning",
+        "sentence": "It is too hot, please turn on the air conditioning.",
+        "translation": "太热了，请把空调打开。",
+        "role": "开启设备"
+      },
+      {
+        "chunk": "central air conditioning",
+        "sentence": "The entire building has central air conditioning.",
+        "translation": "整栋大楼都装有中央空调。",
+        "role": "中央空调"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "condition",
+        "tip": "空调是动词condition（调节）加ing变来的，注意不要拼错后缀。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "air conditioning",
+        "scenario": "正式且完整的全称，常用于书面或规范表达。"
+      },
+      {
+        "word": "AC",
+        "scenario": "日常生活中最常用的口语缩写，直接念字母A-C即可。"
+      }
+    ],
+    "memory_hook": "拆解记忆：air（空气）+ conditioning（调节情况），把空气调节得舒舒服服的系统就是空调。",
+    "pos": "n."
+  },
+  {
+    "id": 3018,
+    "word": "arrow",
+    "phonetic": "/ˈæroʊ/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "直指目标的锋利箭矢或商场地面上的指路符号。",
+      "imagery": "弓箭手拉满弓，眼神锁定百米外的靶心，松手的一瞬间，长箭带着破空声呼啸而去；或者你在商场迷路时，地砖上闪烁着指向出口的粗大箭头。"
+    },
+    "usages": [
+      {
+        "chunk": "follow the arrows",
+        "sentence": "Just follow the arrows on the floor to find the exit.",
+        "translation": "跟着地上的箭头走就能找到出口。",
+        "role": "指路标识"
+      },
+      {
+        "chunk": "bow and arrow",
+        "sentence": "He hunted in the forest with a bow and arrow.",
+        "translation": "他带着弓箭在森林里打猎。",
+        "role": "弓箭武器"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "row",
+        "tip": "arrow前面加了ar，千万别把arrow当成划船的row。"
+      },
+      {
+        "word": "allow",
+        "tip": "字形极像，但allow是允许，arrow是箭头，中间字母完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "arrow",
+        "scenario": "泛指射击用的箭或各种指向符号。"
+      },
+      {
+        "word": "pointer",
+        "scenario": "多指电脑屏幕上的光标或指针类的指示物。"
+      }
+    ],
+    "memory_hook": "谐音联想：“阿柔”拿了一支飞箭，虽然名字叫阿柔，射出来的箭头却狠准快。",
+    "pos": "n."
+  },
+  {
+    "id": 3019,
+    "word": "busy",
+    "phonetic": "/ˈbɪzi/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "脚不沾地、消息不断、连轴转的超级大忙人状态。",
+      "imagery": "周一早上的格子间里，电话铃声此起彼伏，键盘被敲得噼啪作响，你手里端着冷掉的咖啡，眼睛死死盯著屏幕上改不完的PPT。"
+    },
+    "usages": [
+      {
+        "chunk": "busy schedule",
+        "sentence": "I cannot meet you this week because of a busy schedule.",
+        "translation": "因为行程排得太满，我这周见不了你。",
+        "role": "行程满档"
+      },
+      {
+        "chunk": "busy line",
+        "sentence": "I tried to call him, but the line was busy.",
+        "translation": "我试着给他打电话，但一直占线。",
+        "role": "电话占线"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "business",
+        "tip": "business是busy加上ness后缀变来的，注意i和u的拼写位置。"
+      },
+      {
+        "word": "buzzy",
+        "tip": "buzzy是指像蜜蜂一样嗡嗡叫的，而busy才是指大忙人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "busy",
+        "scenario": "最日常的忙碌，指手头有很多事情正在处理。"
+      },
+      {
+        "word": "swamped",
+        "scenario": "语气更夸张，像被工作淹没了一样脱不开身。"
+      }
+    ],
+    "memory_hook": "字母联想：不（bu）容易（sy），生活真不容易，整天忙得像陀螺。",
+    "pos": "adj."
+  },
+  {
+    "id": 3020,
+    "word": "arbitration",
+    "phonetic": "/ˌɑːrbɪˈtreɪʃn/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "双方吵得面红耳赤时，请德高望重的第三方来拍板做公正裁决。",
+      "imagery": "法庭或会议桌两边坐着互不相让的商业对手，中间坐着公正的调解人，仔细倾听双方证据后，一锤定音给出最终解决方案。"
+    },
+    "usages": [
+      {
+        "chunk": "go to arbitration",
+        "sentence": "The two companies decided to go to arbitration instead of court.",
+        "translation": "两家公司决定通过仲裁而不是上法庭来解决纠纷。",
+        "role": "进行仲裁"
+      },
+      {
+        "chunk": "binding arbitration",
+        "sentence": "The contract requires binding arbitration for any disputes.",
+        "translation": "合同规定任何争议都必须进行具有约束力的仲裁。",
+        "role": "约束性仲裁"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "artist",
+        "tip": "长相有点像，但arbitration是个严肃的法律词汇，和艺术家没关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "arbitration",
+        "scenario": "指由第三方介入并做出裁决的专业仲裁程序。"
+      },
+      {
+        "word": "mediation",
+        "scenario": "侧重于双方心平气和地坐下来调解，不一定强行裁决。"
+      }
+    ],
+    "memory_hook": "拆解记忆：arb（像area地盘）+ itrate（离子化）+ ion，在争议地盘上进行离子级的公平划分，即仲裁。",
+    "pos": "n."
+  },
+  {
+    "id": 3021,
+    "word": "being",
+    "phonetic": "/ˈbiːɪŋ/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "客观存在着的生命个体，或者活生生的实体灵魂。",
+      "imagery": "夜深人静时你仰望星空，突然深刻地感受到自己作为一个有血有肉、会思考的人类，真切地存在于这个浩瀚的宇宙中。"
+    },
+    "usages": [
+      {
+        "chunk": "human being",
+        "sentence": "Every human being has the right to express themselves.",
+        "translation": "每个人类都有表达自己的权利。",
+        "role": "人类个体"
+      },
+      {
+        "chunk": "living being",
+        "sentence": "We should protect every living being on Earth.",
+        "translation": "我们应该保护地球上的每一个生命。",
+        "role": "生物活物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "begin",
+        "tip": "g和n的位置经常写错，begin是开始，being是存在。"
+      },
+      {
+        "word": "bean",
+        "tip": "发音完全相同，但bean是吃的大豆，being是生命存在。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "being",
+        "scenario": "强调生命或意识的客观存在状态。"
+      },
+      {
+        "word": "creature",
+        "scenario": "多指有血有肉的生物、动物或虚构生灵。"
+      }
+    ],
+    "memory_hook": "词根记忆：be（是）+ ing（进行中），正在“是”的状态，也就是活生生的“存在”。",
+    "pos": "n."
+  },
+  {
+    "id": 3022,
+    "word": "about",
+    "phonetic": "/əˈbaʊt/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "围绕着核心话题打转，或者差不多快要发生的模糊状态。",
+      "imagery": "朋友聚会时大家围坐在一起，七嘴八舌地聊着关于周末去哪玩的话题；或者时钟指向晚上八点，你差不多该收拾东西准备出门了。"
+    },
+    "usages": [
+      {
+        "chunk": "about to do",
+        "sentence": "I was about to leave when the phone rang.",
+        "translation": "我正要离开时电话响了。",
+        "role": "正打算做"
+      },
+      {
+        "chunk": "what about",
+        "sentence": "What about going to the movies tonight?",
+        "translation": "今晚去去看电影怎么样？",
+        "role": "征求意见"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "above",
+        "tip": "v和t长得很像，above是……上方，about是关于/大约。"
+      },
+      {
+        "word": "out",
+        "tip": "不要把about少写了ab，变成出去了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "about",
+        "scenario": "口语中最常用的“关于”或“大约”。"
+      },
+      {
+        "word": "approximately",
+        "scenario": "非常正式的书面用语，表示精确的“大约”。"
+      }
+    ],
+    "memory_hook": "拆解记忆：a + bout（回合），在各个回合周围转悠，也就是“关于”某个话题。",
+    "pos": "prep. / adv."
+  },
+  {
+    "id": 3023,
+    "word": "curve",
+    "phonetic": "/kɜːrv/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "优雅优美的圆弧形线条，或者人生道路上突如其来的转弯。",
+      "imagery": "赛车手驾驶跑车以极高的时速冲向前方，在路口划出一道惊心动魄的完美弧线；或者数学考试里那条让人头疼的优美抛物线。"
+    },
+    "usages": [
+      {
+        "chunk": "learning curve",
+        "sentence": "There is a steep learning curve with this new software.",
+        "translation": "这款新软件的学习曲线很陡峭（很难上手）。",
+        "role": "学习曲线"
+      },
+      {
+        "chunk": "ahead of the curve",
+        "sentence": "Our company likes to stay ahead of the curve.",
+        "translation": "我们公司喜欢走在时代潮流的前面。",
+        "role": "领先潮流"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "carve",
+        "tip": "a和u一字之差，carve是拿刀雕刻，curve是弯曲的弧线。"
+      },
+      {
+        "word": "serve",
+        "tip": "首字母不同，但后面都带urve，注意区分s和c。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "curve",
+        "scenario": "平缓自然弯曲的线条或弧度。"
+      },
+      {
+        "word": "bend",
+        "scenario": "更口语化，多指道路或物体的实体弯折处。"
+      }
+    ],
+    "memory_hook": "谐音联想：“刻夫”在木头上刻出了一条优美的弧线。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3024,
+    "word": "cut",
+    "phonetic": "/kʌt/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "用利器咔嚓一下把东西分两半，或者冷酷无情地切断联系。",
+      "imagery": "你走进厨房，拿起锋利的菜刀利落地切开红彤彤的西红柿，汁水瞬间流了出来；或者理发师拿着剪刀在耳边咔嚓咔嚓修剪头发。"
+    },
+    "usages": [
+      {
+        "chunk": "cut down",
+        "sentence": "We need to cut down our daily coffee expenses.",
+        "translation": "我们需要削减日常的咖啡开销。",
+        "role": "削减降低"
+      },
+      {
+        "chunk": "cut in line",
+        "sentence": "It is rude to cut in line at the grocery store.",
+        "translation": "在超市排队时插队是不礼貌的。",
+        "role": "插队行为"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cat",
+        "tip": "元音字母a和u的区别，cat是小猫，cut是切割。"
+      },
+      {
+        "word": "cute",
+        "tip": "多了一个e，cute是可爱，cut是切。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cut",
+        "scenario": "最基础的切割动作，应用场景极其广泛。"
+      },
+      {
+        "word": "slice",
+        "scenario": "专门指把食物切成薄片。"
+      }
+    ],
+    "memory_hook": "象形联想：一把锋利的剪刀张开嘴（c），咔嚓一声把东西一刀两断（ut）。",
+    "pos": "v. / n."
+  }
+]
