@@ -2030,5 +2030,281 @@
     ],
     "memory_hook": "联想：g（个）+ lass（姑娘）：那个像玻璃（glass）一样纯净透明的姑娘。",
     "pos": "n."
+  },
+  {
+    "id": 3345,
+    "word": "farewell",
+    "phonetic": "/ˌfɛərˈwɛl/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "带着仪式感的郑重道别，多用于深情告别或正式场合。",
+      "imagery": "夕阳西下的车站月台，汽笛长鸣，隔着列车玻璃向挚爱用力挥手，口中无声吐出那个沉甸甸的告别。"
+    },
+    "usages": [
+      {
+        "chunk": "bid someone farewell",
+        "sentence": "We gathered at the port to bid them a final farewell.",
+        "translation": "我们聚集在港口，向他们做最后的道别。",
+        "role": "动词搭配"
+      },
+      {
+        "chunk": "a bittersweet farewell",
+        "sentence": "Graduation day was a bittersweet farewell to our carefree youth.",
+        "translation": "毕业那天是对我们无忧无虑青春的苦乐参半的告别。",
+        "role": "形容词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fare",
+        "tip": "少了个 well。fare 是车费、票价，farewell 是祝你走得好，即告别。"
+      },
+      {
+        "word": "fallwell",
+        "tip": "形近假词。注意 farewell 是 fare（远行）加 well（好），祝一路顺风。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "goodbye",
+        "scenario": "最日常、最口语的再见，随时随地可用。"
+      },
+      {
+        "word": "farewell",
+        "scenario": "更正式、更具文学色彩或带有一点伤感离别情绪的正式道别。"
+      }
+    ],
+    "memory_hook": "fare（路费/远行）+ well（好）= 祝你一路走好，也就是郑重的告别。",
+    "pos": "n. / int."
+  },
+  {
+    "id": 3346,
+    "word": "fish",
+    "phonetic": "/fɪʃ/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "水里游的滑溜动物，或者伸出手去捞东西的动作。",
+      "imagery": "清澈见底的小溪里，一条银色小鱼瞬间游过；或者把手伸进深口袋里像摸鱼一样掏来掏去。"
+    },
+    "usages": [
+      {
+        "chunk": "go fish",
+        "sentence": "Let's go fish this weekend if the weather is nice.",
+        "translation": "如果天气好的话，我们这周末去钓鱼吧。",
+        "role": "活动搭配"
+      },
+      {
+        "chunk": "fish for compliments",
+        "sentence": "She posted that photo just to fish for compliments.",
+        "translation": "她发那张照片纯粹是为了拐弯抹角讨夸奖。",
+        "role": "动词引申义"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dish",
+        "tip": "首字母不同。d 是盘子，f 是鱼，别把鱼装错了盘子。"
+      },
+      {
+        "word": "wish",
+        "tip": "首字母不同。w 是愿望，f 是鱼，吃鱼时许个愿吧。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fish",
+        "scenario": "统称鱼类或钓鱼动作。"
+      },
+      {
+        "word": "seafood",
+        "scenario": "泛指所有海鲜，不仅限于鱼。"
+      }
+    ],
+    "memory_hook": "最基础的初级词汇，记住猫最爱吃的那条游来游去的鱼。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3347,
+    "word": "embassy",
+    "phonetic": "/ˈɛmbəsi/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "异国他乡的祖国领地，办理签证和求助的官方机构。",
+      "imagery": "在陌生的海外街头突然迷路或护照丢失，抬头看到门口悬挂着自己国家国徽的庄严大楼，瞬间安心。"
+    },
+    "usages": [
+      {
+        "chunk": "visit the embassy",
+        "sentence": "I need to visit the US embassy tomorrow to renew my visa.",
+        "translation": "我明天得去美国大使馆办签证延期。",
+        "role": "核心动作"
+      },
+      {
+        "chunk": "embassy official",
+        "sentence": "An embassy official came out to address the media.",
+        "translation": "一位大使馆官员出来向媒体发表了讲话。",
+        "role": "名词复合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "emperor",
+        "tip": "虽然都有 emb 开头，但 emperor 是皇帝，embassy 是国家派驻的大使馆。"
+      },
+      {
+        "word": "empty",
+        "tip": "前半部分字母有点像，但 empty 是空的，embassy 里面可是有很多外交官的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "embassy",
+        "scenario": "设在首都的大使馆，处理国家级外交事务。"
+      },
+      {
+        "word": "consulate",
+        "scenario": "领事馆，通常设在非首都的其他重要城市，主要处理签证和侨民事务。"
+      }
+    ],
+    "memory_hook": "em-（进入）+ bass（像大本营）= 进入海外的祖国大本营（大使馆）。",
+    "pos": "n."
+  },
+  {
+    "id": 3348,
+    "word": "foreigner",
+    "phonetic": "/ˈfɒrɪnər/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "从远方国度来到这里的陌生面孔，外乡人。",
+      "imagery": "走在异国集市上，四周都是听不懂的语言和金发碧孔，你就是别人眼中的那个外来客。"
+    },
+    "usages": [
+      {
+        "chunk": "be a foreigner",
+        "sentence": "Being a foreigner in a new country can be challenging at first.",
+        "translation": "初到一个新国家当老外，一开始可能会挺有挑战的。",
+        "role": "状态描述"
+      },
+      {
+        "chunk": "friendly to foreigners",
+        "sentence": "The local community is very welcoming and friendly to foreigners.",
+        "translation": "当地社区对外国人非常热情友好。",
+        "role": "形容词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "forest",
+        "tip": "都有 fore- 前缀，但 forest 是森林，foreigner 是森林里走出来的人（外国人）。"
+      },
+      {
+        "word": "foreign",
+        "tip": "foreign 是形容词（外国的），加上 -er 就变成了名词（外国人）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "foreigner",
+        "scenario": "泛指外国来客，口语常用。"
+      },
+      {
+        "word": "expatriate",
+        "scenario": "指长期居住在国外的专业人士或侨民（常简称为 expat）。"
+      }
+    ],
+    "memory_hook": "foreign（外国的）+ -er（人）= 从国外来的人，即外国人。",
+    "pos": "n."
+  },
+  {
+    "id": 3349,
+    "word": "faint",
+    "phonetic": "/feɪnt/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "摇摇欲坠的晕厥，或是微弱得快看不见的声音/光线。",
+      "imagery": "夏日烈日下排队，眼前突然一片发白，双腿发软一头栽倒；或者远处传来的微弱呼救声。"
+    },
+    "usages": [
+      {
+        "chunk": "feel faint",
+        "sentence": "The heat was so intense that she began to feel faint.",
+        "translation": "天气太闷热了，她开始觉得有点头晕眼花想晕倒。",
+        "role": "身体感受"
+      },
+      {
+        "chunk": "a faint glow",
+        "sentence": "We could see a faint glow of light through the fog.",
+        "translation": "我们能透过大雾看到一丝微弱的微光。",
+        "role": "形容微弱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "paint",
+        "tip": "首字母 p 是画画，f 是 faint，头晕眼花时看世界就像水彩画糊掉了一样。"
+      },
+      {
+        "word": "feint",
+        "tip": "同音异义词。feint 是假动作、佯攻，faint 才是晕倒和微弱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dim",
+        "scenario": "形容光线或记忆暗淡。"
+      },
+      {
+        "word": "faint",
+        "scenario": "形容极度微弱的感官信号，或指人因缺氧晕倒。"
+      }
+    ],
+    "memory_hook": "太累了泛（faint）起晕眩，眼前一黑直接晕倒。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 3350,
+    "word": "find",
+    "phonetic": "/faɪnd/",
+    "unit": 67,
+    "core_vibe": {
+      "summary": "苦苦寻找后突然眼睛一亮的“找到了”或意外发现。",
+      "imagery": "在杂乱无章的房间里翻箱倒柜半天，突然在沙发缝里摸到了那张弄丢的银行卡。"
+    },
+    "usages": [
+      {
+        "chunk": "find a way",
+        "sentence": "If there's a will, we will find a way to solve this.",
+        "translation": "世上无难事，只要肯登攀，我们总会找到解决办法的。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "find out",
+        "sentence": "We need to find out who made this mistake.",
+        "translation": "我们需要查明究竟是谁犯了这错误。",
+        "role": "动词短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fine",
+        "tip": "只差一个字母 d。fine 是很好的、罚款，find 是找到。"
+      },
+      {
+        "word": "fond",
+        "tip": "o 和 i 的区别。fond 是喜欢的，find 是找到。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "discover",
+        "scenario": "侧重发现原本存在但未被人知的事物或规律。"
+      },
+      {
+        "word": "locate",
+        "scenario": "侧重通过搜寻精准定位某物或某人的具体位置。"
+      }
+    ],
+    "memory_hook": "找东西就像翻山越岭，find 里面藏着 find（发现）的喜悦。",
+    "pos": "v. / n."
   }
 ]
