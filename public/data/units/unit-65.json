@@ -1490,5 +1490,429 @@
     ],
     "memory_hook": "eight（8）加上 teen（青少年后缀），8+10=18岁，正值青春年少。",
     "pos": "num."
+  },
+  {
+    "id": 3235,
+    "word": "from",
+    "phonetic": "/frɒm/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "表示源头、起点或出发的地方",
+      "imagery": "想象你在一个车站的检票口，手里紧紧攥着一张写着出发地的车票，那个‘从哪儿来’的起点就是from。"
+    },
+    "usages": [
+      {
+        "chunk": "come from",
+        "sentence": "She comes from a small town in the south.",
+        "translation": "她来自南方的一个小镇。",
+        "role": "标明出处"
+      },
+      {
+        "chunk": "from time to time",
+        "sentence": "We still meet up for coffee from time to time.",
+        "translation": "我们还是会不时聚在一起喝杯咖啡。",
+        "role": "表示频率"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "form",
+        "tip": "字母o和r调换了位置。form是表格或形状，from是介词从。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "out of",
+        "scenario": "强调从内部向外部的运动方向。"
+      },
+      {
+        "word": "since",
+        "scenario": "强调从过去某一个具体时间点一直持续到现在。"
+      }
+    ],
+    "memory_hook": "联想‘from’发音像‘房门’，你从房门走出去，就是从家里出发。",
+    "pos": "prep."
+  },
+  {
+    "id": 3236,
+    "word": "flourish",
+    "phonetic": "/ˈflʌrɪʃ/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "像植物一样疯狂生长、大红大紫",
+      "imagery": "想象一株被浇了魔法营养液的向日葵，在阳光下叶子舒展、枝繁叶茂，开得热烈又招摇，这就是flourish的生命力。"
+    },
+    "usages": [
+      {
+        "chunk": "flourish in",
+        "sentence": "Business tends to flourish in this area during summer.",
+        "translation": "夏日里这片区域的商业往往十分繁荣。",
+        "role": "商业繁荣"
+      },
+      {
+        "chunk": "flourish and grow",
+        "sentence": "Children flourish when they receive enough love and encouragement.",
+        "translation": "得到足够的爱与鼓励时，孩子们会茁壮成长。",
+        "role": "成长状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nourish",
+        "tip": "头尾相似，nourish是滋养喂养，flourish是繁荣茂盛，注意n和fl的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thrive",
+        "scenario": "最常用的近义词，强调生物或生意的兴旺发达。"
+      },
+      {
+        "word": "prosper",
+        "scenario": "常用于形容国家、经济或事业的大规模昌盛。"
+      }
+    ],
+    "memory_hook": "联想‘发绿（flower-ish）’，到处都是绿油油的花草，可不就是繁荣茂盛吗。",
+    "pos": "v."
+  },
+  {
+    "id": 3237,
+    "word": "garden",
+    "phonetic": "/ˈɡɑːdn/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "屋旁种花种菜的小院子",
+      "imagery": "周末清晨，你穿着拖鞋在自家屋后的草坪上浇水，周围围着一圈开得正艳的雏菊和泥土的芬芳，这就是标准的garden。"
+    },
+    "usages": [
+      {
+        "chunk": "in the garden",
+        "sentence": "The children are playing hide and seek in the garden.",
+        "translation": "孩子们正在花园里玩捉迷藏。",
+        "role": "地点状语"
+      },
+      {
+        "chunk": "vegetable garden",
+        "sentence": "My grandfather spends his retirement tending his vegetable garden.",
+        "translation": "我爷爷退休后都在打理他的菜园。",
+        "role": "具体场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "guard",
+        "tip": "guard是警卫或防守，中间没有den，别把守卫和花园拼混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "yard",
+        "scenario": "指房屋周围的院子，不一定种花，也可能是水泥地。"
+      },
+      {
+        "word": "park",
+        "scenario": "指供公众休闲的大型公园，面积比garden大得多。"
+      }
+    ],
+    "memory_hook": "干（gar）完活去下蛋（den）的地方太荒谬？记住‘加个凳（gar-den）’在院子里赏花。",
+    "pos": "n."
+  },
+  {
+    "id": 3238,
+    "word": "frog",
+    "phonetic": "/frɒɡ/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "水边绿油油会跳的青蛙",
+      "imagery": "夏天的荷塘边，一只鼓着大眼睛蹲在荷叶上的绿青蛙，‘呱’地叫了一声后猛地窜入水中，水面荡起涟漪。"
+    },
+    "usages": [
+      {
+        "chunk": "a bullfrog",
+        "sentence": "We heard the deep croak of a bullfrog by the pond.",
+        "translation": "我们听到池塘边传来牛蛙低沉的叫声。",
+        "role": "具体动物"
+      },
+      {
+        "chunk": "frog in one's throat",
+        "sentence": "He had a frog in his throat and couldn't finish his speech.",
+        "translation": "他嗓子沙哑，说不出话来，没能完成演讲。",
+        "role": "惯用成语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fog",
+        "tip": "fog少了个r，意思是雾气，千万别把青蛙和浓雾弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "toad",
+        "scenario": "指癞蛤蟆，皮肤粗糙，多在陆地生活，与光滑水生的frog不同。"
+      }
+    ],
+    "memory_hook": "谐音‘发哥’，想象周润发蹲在荷叶上学青蛙跳，滑稽又好记。",
+    "pos": "n."
+  },
+  {
+    "id": 3239,
+    "word": "four",
+    "phonetic": "/fɔː/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "数字4，不多不少的正方形四条边",
+      "imagery": "想象一张正方形的桌子，东南西北四个方向各坐着一个人，稳稳当当的数字4。"
+    },
+    "usages": [
+      {
+        "chunk": "four seasons",
+        "sentence": "The year is divided into four seasons.",
+        "translation": "一年分为四个季节。",
+        "role": "固定搭配"
+      },
+      {
+        "chunk": "four corners",
+        "sentence": "Search the room from the four corners.",
+        "translation": "把这个房间的四个角落都搜一遍。",
+        "role": "方位描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "for",
+        "tip": "for是介词（为了），比four少了一个字母u。"
+      },
+      {
+        "word": "fore",
+        "tip": "fore指前部，发音和four一样，但拼写多了一个e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "quad",
+        "scenario": "作为前缀或简写表示四，如四胞胎quadruplet。"
+      }
+    ],
+    "memory_hook": "联想数字4的形状像一面倒过来的小旗子，四（four）处飘扬。",
+    "pos": "num."
+  },
+  {
+    "id": 3240,
+    "word": "fade",
+    "phonetic": "/feɪd/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "颜色变浅、声音变弱、慢慢消失",
+      "imagery": "一件深蓝色的旧T恤被太阳晒了整个夏天，颜色一点点变白、变模糊，最后像晨雾一样化为无形。"
+    },
+    "usages": [
+      {
+        "chunk": "fade away",
+        "sentence": "The sound of the music slowly faded away in the distance.",
+        "translation": "音乐声在远处慢慢减弱并消失了。",
+        "role": "声音消失"
+      },
+      {
+        "chunk": "fade out",
+        "sentence": "The movie scene will fade out to black.",
+        "translation": "电影画面将渐渐变暗直至黑屏。",
+        "role": "视觉淡出"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fate",
+        "tip": "d和t的差别。fate是命运，fade是褪色。"
+      },
+      {
+        "word": "face",
+        "tip": "face是脸，fade是褪色消失。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disappear",
+        "scenario": "强调人或物整体不见了，而fade强调过程的渐变。"
+      },
+      {
+        "word": "dim",
+        "scenario": "指光线变暗，或记忆变得模糊不清。"
+      }
+    ],
+    "memory_hook": "联想‘飞的（fade）’，气球飞得太高，颜色在蓝天里渐渐褪去消失。",
+    "pos": "v."
+  },
+  {
+    "id": 3241,
+    "word": "harmful",
+    "phonetic": "/ˈhɑːmfl/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "带有攻击性、会带来伤害的",
+      "imagery": "一瓶贴着骷髅头标志的化学试剂，散发着刺鼻的气味，稍微沾到一点就会腐蚀皮肤，这就是典型的harmful。"
+    },
+    "usages": [
+      {
+        "chunk": "harmful to",
+        "sentence": "Excessive sugar is harmful to our health.",
+        "translation": "过量的糖分对我们的健康有害。",
+        "role": "健康危害"
+      },
+      {
+        "chunk": "harmful effects",
+        "sentence": "We must consider the harmful effects of air pollution.",
+        "translation": "我们必须考虑空气污染带来的有害影响。",
+        "role": "负面影响"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "helpful",
+        "tip": "harmful是有害（harm），helpful是有帮助（help），中间三个字母决定了是天使还是恶魔。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "damaging",
+        "scenario": "强调对物体、声誉或结构造成了实质性的破坏。"
+      },
+      {
+        "word": "detrimental",
+        "scenario": "更正式的书面用语，常用于学术或商业报告中指有害的。"
+      }
+    ],
+    "memory_hook": "harm（伤害）+ ful（充满的）= 充满伤害的，一眼就能拆解记忆。",
+    "pos": "adj."
+  },
+  {
+    "id": 3242,
+    "word": "forty",
+    "phonetic": "/ˈfɔːti/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "数字40，步入不惑之年的年纪",
+      "imagery": "一个蛋糕上插着40根蜡烛，烛光把房间照得通亮，代表着人生走到一个成熟稳重的全新阶段。"
+    },
+    "usages": [
+      {
+        "chunk": "forty years old",
+        "sentence": "He is already forty years old and very successful.",
+        "translation": "他已经四十岁了，而且非常成功。",
+        "role": "年龄表达"
+      },
+      {
+        "chunk": "forty minutes",
+        "sentence": "The commute takes about forty minutes every day.",
+        "translation": "每天通勤大约需要四十分钟。",
+        "role": "时间跨度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "four",
+        "tip": "注意forty拼写时没有u！千万不要写成fourty。"
+      },
+      {
+        "word": "fourteen",
+        "tip": "fourteen是14，有u；forty是40，没有u，这是经典的易错点。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "forties",
+        "scenario": "指人的四十多岁，或指20世纪40年代。"
+      }
+    ],
+    "memory_hook": "避坑神记忆：four（4）变forty时，一定要‘把u气走’（去掉u），变成f-o-r-t-y。",
+    "pos": "num."
+  },
+  {
+    "id": 3243,
+    "word": "essay",
+    "phonetic": "/ˈeseɪ/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "表达个人看法的短篇议论文",
+      "imagery": "深夜台灯下，大学生敲击着键盘，屏幕上是一篇洋洋洒洒几千字、剖析社会现象的期末论文草稿。"
+    },
+    "usages": [
+      {
+        "chunk": "write an essay",
+        "sentence": "Students are required to write an essay on climate change.",
+        "translation": "学生们被要求写一篇关于气候变化的论文。",
+        "role": "写作任务"
+      },
+      {
+        "chunk": "essay competition",
+        "sentence": "She won first prize in the national English essay competition.",
+        "translation": "她获得了全国英语征文比赛的一等奖。",
+        "role": "文学竞赛"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "easy",
+        "tip": "字母s和y换了位置。easy是简单，essay是小论文。"
+      },
+      {
+        "word": "assay",
+        "tip": "assay是化验检测，essay是文章，首字母不同但高度形近。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "article",
+        "scenario": "指报纸或杂志上发表的纪实文章或新闻报道。"
+      },
+      {
+        "word": "paper",
+        "scenario": "更偏向于学术性、研究性较强的长篇论文。"
+      }
+    ],
+    "memory_hook": "写essay（议论文）一点都不easy（容易），每次期末交论文都要秃头。",
+    "pos": "n."
+  },
+  {
+    "id": 3244,
+    "word": "emperor",
+    "phonetic": "/ˈempərə(r)/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "统治整个帝国的最高君主",
+      "imagery": "金銮殿上，头戴冕旒、身穿龙袍的最高统治者高高坐在龙椅上，俯视着阶下跪拜的文武百官。"
+    },
+    "usages": [
+      {
+        "chunk": "Roman emperor",
+        "sentence": "Julius Caesar is one of the most famous figures in Roman history.",
+        "translation": "恺撒大帝是罗马历史上最著名的人物之一。",
+        "role": "历史人物"
+      },
+      {
+        "chunk": "the emperor's new clothes",
+        "sentence": "The story reminds me of 'The Emperor's New Clothes'.",
+        "translation": "这个故事让我想起了《皇帝的新装》。",
+        "role": "经典童话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "empire",
+        "tip": "empire是帝国（名词），emperor是皇帝（人），注意后缀的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "king",
+        "scenario": "指国王，统治一个王国（Kingdom），地位和权限通常比统领数个王国的emperor稍低。"
+      },
+      {
+        "word": "monarch",
+        "scenario": "君主的统称，包括国王、女王和皇帝等。"
+      }
+    ],
+    "memory_hook": "联想‘俺破了（emperor）’，古代暴君打仗把国库花光了，最后自嘲‘俺破了’。",
+    "pos": "n."
   }
 ]
