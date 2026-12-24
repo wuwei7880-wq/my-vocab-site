@@ -1962,5 +1962,301 @@
     ],
     "memory_hook": "联想阿拉丁神灯（magic lamp），里面住着能实现愿望的灯神。",
     "pos": "n."
+  },
+  {
+    "id": 3545,
+    "word": "hot",
+    "phonetic": "/hɒt/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "温度极高、刚出炉的，或者正当红、极具吸引力的状态。",
+      "imagery": "刚从烤箱里端出来、直冒白烟的披萨，或者夏天暴晒下滚烫的柏油马路，那种让人想要躲闪或者直咽口水的滚热感。"
+    },
+    "usages": [
+      {
+        "chunk": "a hot topic",
+        "sentence": "Artificial intelligence is a hot topic right now.",
+        "translation": "人工智能现在是个热门话题。",
+        "role": "形容话题极具热度"
+      },
+      {
+        "chunk": "hot water",
+        "sentence": "He got into hot water after missing the deadline.",
+        "translation": "他因为错过截止日期而陷入了大麻烦。",
+        "role": "形容处于困境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hut",
+        "tip": "元音由o变u，hut是小木屋，hot是热的。"
+      },
+      {
+        "word": "hat",
+        "tip": "元音由o变a，hat是帽子，hot是热的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hot",
+        "scenario": "最通用，既指物理高温，也指流行与辣。"
+      },
+      {
+        "word": "boiling",
+        "scenario": "强调水开的沸腾状态，比hot更热。"
+      },
+      {
+        "word": "scorching",
+        "scenario": "形容太阳毒辣、能把地表烤焦的酷热。"
+      }
+    ],
+    "memory_hook": "联想中文“好烫”的谐音，烫就是hot，瞬间记住发音和字面含义。",
+    "pos": "adj."
+  },
+  {
+    "id": 3546,
+    "word": "himself",
+    "phonetic": "/hɪmˈself/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "他自己，动作最终回落到他身上，强调主客体是同一个人。",
+      "imagery": "一个男生站在巨大的穿衣镜前，一边系领带一边看着镜子里的自己，确认仪容无误。"
+    },
+    "usages": [
+      {
+        "chunk": "by himself",
+        "sentence": "He fixed the broken bike by himself.",
+        "translation": "他自己一个人修好了那辆坏了的自行车。",
+        "role": "强调独立完成"
+      },
+      {
+        "chunk": "talk to himself",
+        "sentence": "The old man likes to talk to himself while walking.",
+        "translation": "那个老人散步时喜欢自言自语。",
+        "role": "反身动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "himslef",
+        "tip": "常见的字母拼写错误，注意标准拼写是self在后，l和f顺序别反。"
+      },
+      {
+        "word": "his",
+        "tip": "his是形容词性物主代词或名词性，后面不加self。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "himself",
+        "scenario": "男性第三人称的反身代词标准用法。"
+      },
+      {
+        "word": "personally",
+        "scenario": "强调亲力亲为，侧重主观动作。"
+      }
+    ],
+    "memory_hook": "由him（他）加上self（自己）组合而成，字面意思就是“他自己”。",
+    "pos": "pron."
+  },
+  {
+    "id": 3547,
+    "word": "impulse",
+    "phonetic": "/ˈɪmpʌls/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "内心里突然涌现的、毫无防备的冲动和刺激感。",
+      "imagery": "在商场结账时看到收银台旁边的巧克力，大脑还没来得及思考，手就已经伸出去把它拿起来放进购物篮了。"
+    },
+    "usages": [
+      {
+        "chunk": "on impulse",
+        "sentence": "I bought the expensive shoes on impulse.",
+        "translation": "我一时冲动买下了这双昂贵的鞋子。",
+        "role": "描述毫无计划的行动"
+      },
+      {
+        "chunk": "control the impulse",
+        "sentence": "It is hard to control the impulse to check your phone.",
+        "translation": "很难克制住去看手机的冲动。",
+        "role": "描述对欲望的克制"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "impose",
+        "tip": "impose是动词“强加”，不要和名词impulse混淆。"
+      },
+      {
+        "word": "pulse",
+        "tip": "pulse是脉搏，impulse前面加了im-前缀变成冲动。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "impulse",
+        "scenario": "突如其来的情绪冲动或下意识行动。"
+      },
+      {
+        "word": "urge",
+        "scenario": "强烈的生理或心理渴望，偏向内在需求。"
+      },
+      {
+        "word": "capriciousness",
+        "scenario": "反复无常的心态，偏向性格特征。"
+      }
+    ],
+    "memory_hook": "im（往里）+ pulse（跳动），心里有什么东西在猛烈跳动，这就是“冲动”。",
+    "pos": "n."
+  },
+  {
+    "id": 3548,
+    "word": "instead",
+    "phonetic": "/ɪnˈsted/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "顶替掉原来的那个，转而选择现在的这个。",
+      "imagery": "菜单上的红烧肉卖完了，服务员问你要不要换成糖醋排骨，你点了点头说“那就换这个吧”。"
+    },
+    "usages": [
+      {
+        "chunk": "instead of",
+        "sentence": "She drank tea instead of coffee this morning.",
+        "translation": "她今天早上喝了茶，而没有喝咖啡。",
+        "role": "用于替代关系的介词短语"
+      },
+      {
+        "chunk": "use this instead",
+        "sentence": "This pen is broken; use this one instead.",
+        "translation": "这支笔坏了，用这支代替吧。",
+        "role": "句尾副词用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "insted",
+        "tip": "容易漏掉中间的a，正确拼写是instead。"
+      },
+      {
+        "word": "indeed",
+        "tip": "indeed是“确实”，instead是“代替”，不要看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "instead",
+        "scenario": "口语和书面通用的“代替、反而”。"
+      },
+      {
+        "word": "alternatively",
+        "scenario": "更为正式的“或者、作为替代方案”。"
+      },
+      {
+        "word": "rather",
+        "scenario": "表示“宁愿、更喜欢”某事。"
+      }
+    ],
+    "memory_hook": "in（在……里面）+ stead（代替，场所），在原有位置上取而代之，就是“代替”。",
+    "pos": "adv."
+  },
+  {
+    "id": 3549,
+    "word": "interest",
+    "phonetic": "/ˈɪntrəst/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "让人眼前一亮、想一探究竟的好奇心，或者资金带来的利息。",
+      "imagery": "你在博物馆里闲逛，突然看到一个闪闪发光的古代面具，脚步立刻停了下来，眼睛死死盯住它移不开。"
+    },
+    "usages": [
+      {
+        "chunk": "lose interest",
+        "sentence": "He quickly lost interest in the video game.",
+        "translation": "他很快对这款电子游戏失去了兴趣。",
+        "role": "描述兴趣消退"
+      },
+      {
+        "chunk": "rate of interest",
+        "sentence": "The bank offers a high rate of interest on savings.",
+        "translation": "这家银行对储蓄提供很高的利率。",
+        "role": "金融利息义"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "intersect",
+        "tip": "intersect是相交，结尾是sect，而interest结尾是rest。"
+      },
+      {
+        "word": "incentive",
+        "tip": "incentive是激励，不要和interest记混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "interest",
+        "scenario": "最常见的兴趣、爱好、利益或利息。"
+      },
+      {
+        "word": "curiosity",
+        "scenario": "纯粹的求知欲、好奇心。"
+      },
+      {
+        "word": "passion",
+        "scenario": "充满热血和狂热的爱好或激情。"
+      }
+    ],
+    "memory_hook": "inter（在……中间）+ est（最高级后缀），在众多事物中你最想参与的，就是你的“兴趣”。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3550,
+    "word": "hence",
+    "phonetic": "/hens/",
+    "unit": 71,
+    "core_vibe": {
+      "summary": "因为前面这个原因，所以理所当然有了后面的结果。",
+      "imagery": "侦探在犯罪现场发现了嫌疑人的指纹，推导出了他的逃跑路线，于是自信地得出了最终结论。"
+    },
+    "usages": [
+      {
+        "chunk": "hence the name",
+        "sentence": "The town is built near a cliff; hence the name.",
+        "translation": "这个镇子建在悬崖附近，因此得名。",
+        "role": "解释命名原因"
+      },
+      {
+        "chunk": "ten years hence",
+        "sentence": "Where will we be ten years hence?",
+        "translation": "从今往后的十年，我们将会在哪里？",
+        "role": "表示此后多长时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fence",
+        "tip": "把首字母h换成f就是栅栏fence，注意词义毫无关系。"
+      },
+      {
+        "word": "henceforth",
+        "tip": "henceforth是“从今以后”，比hence更复杂。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hence",
+        "scenario": "书面语中常用的“因此、由此”。"
+      },
+      {
+        "word": "therefore",
+        "scenario": "最常见的“因此”，口语书面两相宜。"
+      },
+      {
+        "word": "thus",
+        "scenario": "学术或正式文本中表示“这样、因而”。"
+      }
+    ],
+    "memory_hook": "短小精悍的结论词，长得像here的远亲，记住它等于高级版的therefore。",
+    "pos": "adv."
   }
 ]
