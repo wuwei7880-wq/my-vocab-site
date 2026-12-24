@@ -2004,5 +2004,215 @@
     ],
     "memory_hook": "词根记忆：mine（矿山）+ eral（形容词后缀），从矿山里挖出来的宝贝自然就是矿物质。",
     "pos": "n. / adj."
+  },
+  {
+    "id": 3746,
+    "word": "net",
+    "phonetic": "/nɛt/",
+    "unit": 75,
+    "core_vibe": {
+      "summary": "编织交错的网，兜住你想抓住的一切东西",
+      "imagery": "想象你在湖边撒下一张网，网眼紧密地兜住扑腾的鱼，或者电脑屏幕上无形的网络把全世界连在一起。"
+    },
+    "usages": [
+      {
+        "chunk": "social net",
+        "sentence": "He built a strong professional net over the years.",
+        "translation": "这些年来他建立了一个强大的职业关系网。",
+        "role": "人际网络"
+      },
+      {
+        "chunk": "net profit",
+        "sentence": "The company reported a high net profit this quarter.",
+        "translation": "公司这季度报告了很高的净利润。",
+        "role": "纯利润"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "met",
+        "tip": "把首字母 n 改成 m，meet 的过去式，表示“遇见”而不是“网”"
+      },
+      {
+        "word": "pet",
+        "tip": "首字母从 n 变成 p，意思是“宠物”，注意词义完全不同"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "network",
+        "scenario": "强调复杂交织的系统或大型网络"
+      },
+      {
+        "word": "mesh",
+        "scenario": "侧重网眼结构的紧密配合"
+      }
+    ],
+    "memory_hook": "联想捕鱼的“网（net）”，不管是渔网还是互联网，核心都是把东西兜住连接起来。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3747,
+    "word": "oftentimes",
+    "phonetic": "/ˈɔf.tən.taɪmz/",
+    "unit": 75,
+    "core_vibe": {
+      "summary": "不紧不慢地常常发生，带有淡淡的故事感",
+      "imagery": "老人在摇椅上慢慢摇晃，嘴里念叨着“过去啊，往往总是这样……”那种略带文学色彩的经常。"
+    },
+    "usages": [
+      {
+        "chunk": "oftentimes forget",
+        "sentence": "We oftentimes forget to appreciate the small things.",
+        "translation": "我们常常忘记去感激那些微小的事情。",
+        "role": "常常发生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sometimes",
+        "tip": "少了一个 of，sometimes 是“有时”，oftentimes 是“常常”"
+      },
+      {
+        "word": "often",
+        "tip": "often 是普通副词，oftentimes 只是在词尾加了 times，意思更舒缓"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "often",
+        "scenario": "日常最常用的“经常”"
+      },
+      {
+        "word": "frequently",
+        "scenario": "偏正式、高频率的“频繁地”"
+      }
+    ],
+    "memory_hook": "字面就是 often（经常）加上 times（次数），连起来就是“常常、屡次”，多了一点古典文学的味道。",
+    "pos": "adv."
+  },
+  {
+    "id": 3748,
+    "word": "paragraph",
+    "phonetic": "/ˈpɛr.ə.ɡræf/",
+    "unit": 75,
+    "core_vibe": {
+      "summary": "文章里齐整整的一个小方块段落",
+      "imagery": "看着书本排版时，空了两格、自成一体的一小段文字，就像砖块堆砌出的文章。"
+    },
+    "usages": [
+      {
+        "chunk": "first paragraph",
+        "sentence": "Please read the first paragraph carefully.",
+        "translation": "请仔细阅读第一段。",
+        "role": "文章段落"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "photograph",
+        "tip": "中间拼写极易混淆，photo 是照片，para 是段落，千万别写错"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "section",
+        "scenario": "更广泛的章节或部分"
+      },
+      {
+        "word": "passage",
+        "scenario": "指文章中的一段或一小节文字"
+      }
+    ],
+    "memory_hook": "词根 para（旁边）加 graph（写），写在旁边成独立一块的，就是“段落”。",
+    "pos": "n."
+  },
+  {
+    "id": 3749,
+    "word": "memory",
+    "phonetic": "/ˈmɛm.ər.i/",
+    "unit": 75,
+    "core_vibe": {
+      "summary": "脑海里挥之不去的回忆与记忆库",
+      "imagery": "深夜翻看泛黄的老照片，那些以为忘掉的童年画面突然清晰地在脑子里放映。"
+    },
+    "usages": [
+      {
+        "chunk": "good memory",
+        "sentence": "She has a very good memory for faces.",
+        "translation": "她对记人脸很有一套（记性很好）。",
+        "role": "记忆力"
+      },
+      {
+        "chunk": "sweet memory",
+        "sentence": "That summer remains a sweet memory.",
+        "translation": "那个夏天依然是一个甜蜜的回忆。",
+        "role": "美好回忆"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mammoth",
+        "tip": "长毛象，别把 memory 的双 m 记成猛犸象的拼写"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "remembrance",
+        "scenario": "偏正式的纪念或回忆"
+      },
+      {
+        "word": "recollection",
+        "scenario": "指通过努力回忆起的事情"
+      }
+    ],
+    "memory_hook": "由 memo（备忘录）延伸而来，留在脑子里的备忘录就是“记忆”。",
+    "pos": "n."
+  },
+  {
+    "id": 3750,
+    "word": "own",
+    "phonetic": "/oʊn/",
+    "unit": 75,
+    "core_vibe": {
+      "summary": "真真切切属于你自己的绝对所有权",
+      "imagery": "你拍着胸脯说“这车、这房子、连这个主意都是我自己的”，那种完全掌控的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "on one's own",
+        "sentence": "She decided to live on her own.",
+        "translation": "她决定独立生活。",
+        "role": "独自/独立"
+      },
+      {
+        "chunk": "own car",
+        "sentence": "He bought his own car last week.",
+        "translation": "他上周买了自己的车。",
+        "role": "私人的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "on",
+        "tip": "少了一个 w，on 是介词“在……上”，own 是“自己的”"
+      },
+      {
+        "word": "owes",
+        "tip": "动词“欠（债）”，和 own 读音相近但含义截然相反"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "possess",
+        "scenario": "更书面、更强调拥有的动作"
+      },
+      {
+        "word": "personal",
+        "scenario": "私人的、个人的"
+      }
+    ],
+    "memory_hook": "联想中文谐音“哦，（这）我（的）”，属于我自己的东西，当然就是 own。",
+    "pos": "adj. / v."
   }
 ]

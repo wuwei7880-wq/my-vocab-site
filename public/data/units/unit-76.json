@@ -1,0 +1,2118 @@
+[
+  {
+    "id": 3751,
+    "word": "out",
+    "phonetic": "/aʊt/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "从里面走到外面，彻底露面或消失",
+      "imagery": "小鸡破壳而出，或者灯泡突然“out”（熄灭），从束缚中离开或向外扩散。"
+    },
+    "usages": [
+      {
+        "chunk": "go out",
+        "sentence": "Let's go out for dinner tonight.",
+        "translation": "我们今晚出去吃晚饭吧。",
+        "role": "外出"
+      },
+      {
+        "chunk": "find out",
+        "sentence": "We need to find out the truth.",
+        "translation": "我们需要弄清真相。",
+        "role": "查明"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "our",
+        "tip": "把 t 换成 r，our 是“我们的”，out 是“向外”"
+      },
+      {
+        "word": "not",
+        "tip": "加了个 n，意思变成“不”，拼写上容易多写或漏写"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "outside",
+        "scenario": "强调在外部的物理空间"
+      }
+    ],
+    "memory_hook": "最基础的词。脑补大喊一声“Out！（出去！）”，把东西赶到门外去。",
+    "pos": "adv. / prep."
+  },
+  {
+    "id": 3752,
+    "word": "oil",
+    "phonetic": "/ɔɪl/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "滑腻腻、能点燃或能润滑的油质液体",
+      "imagery": "厨房里煎炸用的食用油，或者工业机器上滑溜溜的润滑油，摸起来滑腻感十足。"
+    },
+    "usages": [
+      {
+        "chunk": "olive oil",
+        "sentence": "Add some olive oil to the salad.",
+        "translation": "在沙拉里加点橄榄油。",
+        "role": "食用油"
+      },
+      {
+        "chunk": "oil price",
+        "sentence": "Oil prices have increased again.",
+        "translation": "石油价格又上涨了。",
+        "role": "石油"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "soil",
+        "tip": "前面加了 s，变成“土壤”，别把油和土弄混"
+      },
+      {
+        "word": "boil",
+        "tip": "前面加了 b，变成“沸腾”，煮油可危险了"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "petroleum",
+        "scenario": "指未经提炼的石油"
+      },
+      {
+        "word": "lubricant",
+        "scenario": "强调润滑作用的工业油"
+      }
+    ],
+    "memory_hook": "三个字母极短，发音像“奥——油”，记住滑腻流动的现代黑色黄金——石油。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3753,
+    "word": "owner",
+    "phonetic": "/ˈoʊ.nɚ/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "东西的主人，拥有最终决定权的老板",
+      "imagery": "拴着大金毛在公园散步的人，咖啡馆里数钱笑开花的店老板，这就是 owner。"
+    },
+    "usages": [
+      {
+        "chunk": "business owner",
+        "sentence": "She is a successful business owner.",
+        "translation": "她是一个成功的企业主。",
+        "role": "企业主"
+      },
+      {
+        "chunk": "pet owner",
+        "sentence": "Pet owners should take good care of animals.",
+        "translation": "宠物主人应该好好照顾动物。",
+        "role": "主人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "onion",
+        "tip": "洋葱，字形有点像，但 owner 是主人，千万别认错"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "possessor",
+        "scenario": "强调占有者，偏书面"
+      },
+      {
+        "word": "proprietor",
+        "scenario": "多指店铺或产业的合法产权人"
+      }
+    ],
+    "memory_hook": "own（拥有）+ er（人）= own-er，拥有这东西的人不就是“主人、老板”嘛。",
+    "pos": "n."
+  },
+  {
+    "id": 3754,
+    "word": "nest",
+    "phonetic": "/nɛst/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "鸟儿精心筑起的温暖小窝",
+      "imagery": "树杈上用枯枝败叶编织成的大碗状鸟巢，里面躺着几颗带斑点的鸟蛋，透着温馨。"
+    },
+    "usages": [
+      {
+        "chunk": "bird's nest",
+        "sentence": "The bird built a nest in the tall tree.",
+        "translation": "那只鸟在大树上筑了个巢。",
+        "role": "鸟巢"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "next",
+        "tip": "中间加了 x，变成“下一个”，nest 是“巢穴”"
+      },
+      {
+        "word": "net",
+        "tip": "s 变成了 t，net 是网，nest 是窝"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hive",
+        "scenario": "蜜蜂或黄蜂的蜂巢"
+      },
+      {
+        "word": "lair",
+        "scenario": "野兽的巢穴或隐蔽处"
+      }
+    ],
+    "memory_hook": "音标发音像“内斯特”，想象鸟儿在树“内（ne）”安稳地“休息（st）”，就是鸟巢。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3755,
+    "word": "mist",
+    "phonetic": "/mɪst/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "山间弥漫的薄雾，朦胧了视线",
+      "imagery": "清晨推开窗，远处的山峦和树木全被一层薄薄的水汽轻柔地包裹着，仙气飘飘。"
+    },
+    "usages": [
+      {
+        "chunk": "morning mist",
+        "sentence": "The morning mist slowly faded away.",
+        "translation": "晨雾慢慢消散了。",
+        "role": "晨雾"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "must",
+        "tip": "i 改成 u，must 是“必须”，mist 是“薄雾”"
+      },
+      {
+        "word": "miss",
+        "tip": "结尾双 s，miss 是“想念/错过”，mist 带 t 是“雾”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fog",
+        "scenario": "比 mist 更浓厚、影响视线的“大雾”"
+      },
+      {
+        "word": "haze",
+        "scenario": "因尘埃或烟雾造成的朦胧雾霾"
+      }
+    ],
+    "memory_hook": "联想中文谐音“迷失”，起大雾（mist）的时候在山里最容易“迷失”方向。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3756,
+    "word": "notify",
+    "phonetic": "/ˈnəʊtɪfaɪ/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "正式且郑重地通知或告知对方某事",
+      "imagery": "像公司HR板着脸发正式邮件，或者警察叔叔正式通知你领快递。它不是私下闲聊，而是有官方、正式交底的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "notify someone of something",
+        "sentence": "Please notify us of any changes to your address.",
+        "translation": "请将您的住址变更情况通知我们。",
+        "role": "通知某人某事"
+      },
+      {
+        "chunk": "notify the police",
+        "sentence": "You should notify the police if your car is stolen.",
+        "translation": "如果车被偷了，你应该报警。",
+        "role": "通知警方"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "notice",
+        "tip": "notice是名词或动词'注意到'，而notify结尾是-fy（使……化），意思是'通知别人'。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inform",
+        "scenario": "最常用的正式或非正式告知，范围广。"
+      },
+      {
+        "word": "notify",
+        "scenario": "比inform更正式、带有官方或行政公文性质。"
+      }
+    ],
+    "memory_hook": "note（笔记）+ fy（使），把备忘录内容让对方知道，就是通知。",
+    "pos": "v."
+  },
+  {
+    "id": 3757,
+    "word": "meet",
+    "phonetic": "/miːt/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "人和人碰面，或者标准、需求被满足",
+      "imagery": "两个人从街角两头走过来，在路口笑脸相迎‘嘿，好久不见！’；也可以是货物或标准正好和要求严丝合缝地对上。"
+    },
+    "usages": [
+      {
+        "chunk": "meet someone",
+        "sentence": "Nice to meet you for the first time.",
+        "translation": "很高兴初次与你见面。",
+        "role": "见面"
+      },
+      {
+        "chunk": "meet expectations",
+        "sentence": "The movie didn't really meet my expectations.",
+        "translation": "这部电影其实没有达到我的预期。",
+        "role": "符合/满足"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "meat",
+        "tip": "都有双e，但meet是双e碰面，meat中间有a像一块排骨（meat是肉）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "meet",
+        "scenario": "日常碰面、约会或达标。"
+      },
+      {
+        "word": "encounter",
+        "scenario": "强调偶然、意外的狭路相逢。"
+      }
+    ],
+    "memory_hook": "双e就像两双眼睛在对视，这就是见面（meet）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3758,
+    "word": "paper",
+    "phonetic": "/ˈpeɪpə(r)/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "薄薄的纸张，引申为试卷、报纸或学术论文",
+      "imagery": "抽出洁白、沙沙作响的A4纸，或者清晨翻开油墨香味的报纸，也可以指大学里让人头秃的学术论文。"
+    },
+    "usages": [
+      {
+        "chunk": "piece of paper",
+        "sentence": "Can I borrow a piece of paper and a pen?",
+        "translation": "我能借张纸和一支笔吗？",
+        "role": "一张纸"
+      },
+      {
+        "chunk": "write a paper",
+        "sentence": "She has to write a research paper before Friday.",
+        "translation": "她必须在周五前写一篇研究论文。",
+        "role": "写论文"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pepper",
+        "tip": "pepper中间有pp像两粒胡椒粉，paper是a，别混淆了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "document",
+        "scenario": "指更正式、有法律或办公效力的文件。"
+      },
+      {
+        "word": "paper",
+        "scenario": "最日常的纸张、试卷或学术论文。"
+      }
+    ],
+    "memory_hook": "联想‘拍婆（paper）’，古时候在纸上写情书拍给心仪的人。",
+    "pos": "n."
+  },
+  {
+    "id": 3759,
+    "word": "oneself",
+    "phonetic": "/wʌnˈself/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "自己的本体，强调一个人独立完成或回归内心",
+      "imagery": "站在巨大的全身镜前，看着镜子里独一无二的自己，内心对话：这事儿只能靠自己了。"
+    },
+    "usages": [
+      {
+        "chunk": "by oneself",
+        "sentence": "The little boy can tie his shoes by oneself.",
+        "translation": "这个小男孩可以自己系鞋带了。",
+        "role": "独自、独立"
+      },
+      {
+        "chunk": "be true to oneself",
+        "sentence": "Always be true to yourself and never change for others.",
+        "translation": "永远做真实的自己，不要为别人改变。",
+        "role": "做自己"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "anyone",
+        "tip": "anyone指任何人，oneself是反身代词指自己，结构和词义完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "oneself",
+        "scenario": "泛指某人自己。"
+      },
+      {
+        "word": "myself",
+        "scenario": "特指我本人自己。"
+      }
+    ],
+    "memory_hook": "one（一个）+ self（自我），合起来就是一个人独处的自我。",
+    "pos": "pron."
+  },
+  {
+    "id": 3760,
+    "word": "meat",
+    "phonetic": "/miːt/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "可以食用的动物肉类",
+      "imagery": "菜市场案板上血红厚实的新鲜猪肉，或者烤肉架上滋滋冒油、香气扑鼻的牛排。"
+    },
+    "usages": [
+      {
+        "chunk": "eat meat",
+        "sentence": "Some people choose not to eat meat for health reasons.",
+        "translation": "有些人出于健康原因选择不吃肉。",
+        "role": "吃肉"
+      },
+      {
+        "chunk": "red meat",
+        "sentence": "Doctors often advise us to cut down on red meat.",
+        "translation": "医生经常建议我们减少红肉的摄入。",
+        "role": "红肉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "meet",
+        "tip": "meet是两个e手拉手去碰面，meat里面夹着个a（像苹果），别当成见面了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "flesh",
+        "scenario": "多指人或动物带血的肌肉组织，文学或生物色彩较浓。"
+      },
+      {
+        "word": "meat",
+        "scenario": "日常食用的肉类。"
+      }
+    ],
+    "memory_hook": "m（摸）+ eat（吃），摸到就能吃的美味，就是肉。",
+    "pos": "n."
+  },
+  {
+    "id": 3761,
+    "word": "memo",
+    "phonetic": "/ˈmeməʊ/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "简短的备忘录或办公室内部通知",
+      "imagery": "一张贴在电脑显示器上的黄色便利贴，上面潦草写着‘下午3点开会，别忘带报表’。"
+    },
+    "usages": [
+      {
+        "chunk": "write a memo",
+        "sentence": "The manager wrote a memo to all staff members.",
+        "translation": "经理给全体员工写了一份备忘录。",
+        "role": "写备忘录"
+      },
+      {
+        "chunk": "internal memo",
+        "sentence": "This is just an internal memo, not for public release.",
+        "translation": "这只是一份内部备忘录，不对外公开发布。",
+        "role": "内部通知"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "menu",
+        "tip": "menu是餐厅点菜的菜单，memo是办公桌上的备忘录。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "memorandum",
+        "scenario": "memo的完整全称，更加正式和官方。"
+      },
+      {
+        "word": "note",
+        "scenario": "更日常、手写的便条。"
+      }
+    ],
+    "memory_hook": "memorandum（备忘录）的简写，取前四个字母，好记又省事。",
+    "pos": "n."
+  },
+  {
+    "id": 3762,
+    "word": "name",
+    "phonetic": "/neɪm/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "人或事物的名字、称号，或者给……起名字",
+      "imagery": "新生儿诞生时父母深思熟虑给起的名，或者在表格第一栏工工整整写下自己的全名。"
+    },
+    "usages": [
+      {
+        "chunk": "what's your name",
+        "sentence": "Excuse me, what is your name?",
+        "translation": "请问你叫什么名字？",
+        "role": "询问姓名"
+      },
+      {
+        "chunk": "in the name of",
+        "sentence": "They saved the stray dog in the name of love.",
+        "translation": "他们以爱的名义救了这只流浪狗。",
+        "role": "以……的名义"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "game",
+        "tip": "押韵词，仅首字母不同，n代表name（名字），g代表game（游戏）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "title",
+        "scenario": "指书名、文章名、头衔或称号。"
+      },
+      {
+        "word": "name",
+        "scenario": "最普遍的人名或物名。"
+      }
+    ],
+    "memory_hook": "n（泥）+ ame（阿妈），阿妈从小到大叫你的名字。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3763,
+    "word": "myself",
+    "phonetic": "/maɪˈself/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "强烈的‘我本人’，强调自己独立搞定或亲力亲为",
+      "imagery": "拍拍胸脯自信地说：‘这事儿不用麻烦别人，我自己来！’"
+    },
+    "usages": [
+      {
+        "chunk": "by myself",
+        "sentence": "I finished the difficult project all by myself.",
+        "translation": "这个高难度项目全是我一个人独立完成的。",
+        "role": "靠自己"
+      },
+      {
+        "chunk": "I myself",
+        "sentence": "I myself saw him take the money.",
+        "translation": "我亲眼看到他拿了那笔钱。",
+        "role": "我本人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yourself",
+        "tip": "my指我，your指你，千万别在对别人说话时用错主语。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "myself",
+        "scenario": "强调自己承受动作或独自完成。"
+      },
+      {
+        "word": "me",
+        "scenario": "作为宾语的普通代词，不带强调色彩。"
+      }
+    ],
+    "memory_hook": "my（我的）+ self（自己），我的本体就是我自己。",
+    "pos": "pron."
+  },
+  {
+    "id": 3764,
+    "word": "nineteen",
+    "phonetic": "/ˌnaɪnˈtiːn/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "数字19，十加九的组合",
+      "imagery": "青春洋溢的19岁大学一年级，充满对未来的无限憧憬。"
+    },
+    "usages": [
+      {
+        "chunk": "nineteen years old",
+        "sentence": "She went abroad to study when she was nineteen.",
+        "translation": "她十九岁时就出国留学了。",
+        "role": "十九岁"
+      },
+      {
+        "chunk": "nineteen eighty-four",
+        "sentence": "George Orwell wrote a famous novel in nineteen eighty-four.",
+        "translation": "乔治·奥威尔在1984年写了一部著名小说。",
+        "role": "年份1984"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ninety",
+        "tip": "ninety是90（后面是ty），nineteen是19（后面是teen），小心看错尾缀。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nineteen",
+        "scenario": "专指数量或代号19。"
+      }
+    ],
+    "memory_hook": "nine（九）+ teen（十几），九加上十几就是十九。",
+    "pos": "num."
+  },
+  {
+    "id": 3765,
+    "word": "overcoat",
+    "phonetic": "/ˈəʊvəkəʊt/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "套在大衣外面御寒的长外套",
+      "imagery": "深秋寒风中，英伦绅士把厚重长呢大衣紧紧裹在西装外面，抵御萧瑟的冬意。"
+    },
+    "usages": [
+      {
+        "chunk": "wear an overcoat",
+        "sentence": "He buttoned up his overcoat against the cold wind.",
+        "translation": "他扣紧大衣扣子以抵御寒风。",
+        "role": "穿大衣"
+      },
+      {
+        "chunk": "heavy overcoat",
+        "sentence": "Take off your heavy overcoat when you come inside.",
+        "translation": "进屋后请把厚外套脱下来。",
+        "role": "厚大衣"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "coat",
+        "tip": "coat是一般的外套，overcoat特指穿在最外面的大衣。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overcoat",
+        "scenario": "较长、较正式厚重的男士或女士大衣。"
+      },
+      {
+        "word": "jacket",
+        "scenario": "通常指较短、比较轻便的夹克衫。"
+      }
+    ],
+    "memory_hook": "over（在……上面）+ coat（外套），穿在普通衣服最外面的大衣。",
+    "pos": "n."
+  },
+  {
+    "id": 3766,
+    "word": "northern",
+    "phonetic": "/ˈnɔːrðərn/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "指地理位置上朝向北方的、北边的",
+      "imagery": "站在中国地图前，手指顺着北京一直往上划，到达黑龙江一带，这种充满寒意与广袤的方位感就是它。"
+    },
+    "usages": [
+      {
+        "chunk": "northern hemisphere",
+        "sentence": "Most of the world's population lives in the northern hemisphere.",
+        "translation": "世界上大多数人口生活在北半球。",
+        "role": "地理方位"
+      },
+      {
+        "chunk": "northern lights",
+        "sentence": "We traveled to Iceland to see the northern lights.",
+        "translation": "我们去冰岛旅游是为了看北极光。",
+        "role": "自然景观"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "southern",
+        "tip": "首字母s开头代表南方，northern则是n开头代表北方。"
+      },
+      {
+        "word": "normal",
+        "tip": "虽然前半部分nor很像，但normal是指正常的，northern专指北方。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "northern",
+        "scenario": "专门指代行政区划或地理方位的北部。"
+      },
+      {
+        "word": "northerly",
+        "scenario": "更多用来形容风向或路线是朝北的。"
+      }
+    ],
+    "memory_hook": "north(北方)加上形容词后缀ern，组合起来就是北方的意思，看一眼北极熊就能秒懂。",
+    "pos": "adj."
+  },
+  {
+    "id": 3767,
+    "word": "neck",
+    "phonetic": "/nek/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "连接脑袋和身体的最细部位：脖子",
+      "imagery": "冬天出门时缩起脖子，或者低头看手机时后颈酸痛的那个生理位置。"
+    },
+    "usages": [
+      {
+        "chunk": "pain in the neck",
+        "sentence": "Doing taxes every year is a real pain in the neck.",
+        "translation": "每年报税真的是一件让人头疼讨厌的事。",
+        "role": "日常吐槽"
+      },
+      {
+        "chunk": "neck and neck",
+        "sentence": "The two runners were neck and neck as they approached the finish line.",
+        "translation": "两名赛跑运动员冲向终点时难分高下。",
+        "role": "激烈竞争"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "knock",
+        "tip": "neck中间是e表示脖子，knock中间是o表示敲门。"
+      },
+      {
+        "word": "nest",
+        "tip": "t代表鸟巢底部，k代表脖子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "neck",
+        "scenario": "人体解剖学上的脖子，或瓶颈等延伸含义。"
+      },
+      {
+        "word": "throat",
+        "scenario": "侧重于脖子内部的咽喉、嗓子眼部位。"
+      }
+    ],
+    "memory_hook": "记住它就像记英文里的人体拼图，n-e-c-k，连接脑袋的重要通道。",
+    "pos": "n."
+  },
+  {
+    "id": 3768,
+    "word": "palm",
+    "phonetic": "/pɑːm/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "手掌心，或者海边热带的高大棕榈树",
+      "imagery": "把手摊开，平坦的掌心既可以接住雨水，也能让人联想到海岛度假时的遮阳棕榈树。"
+    },
+    "usages": [
+      {
+        "chunk": "in the palm of one's hand",
+        "sentence": "He had the audience in the palm of his hand during the speech.",
+        "translation": "演讲期间，他把全场观众的情绪牢牢掌控在手中。",
+        "role": "绝对掌控"
+      },
+      {
+        "chunk": "palm tree",
+        "sentence": "We relaxed under a tall palm tree on the beach.",
+        "translation": "我们在海滩上一棵高大的棕榈树下放松休息。",
+        "role": "海滨风光"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "farm",
+        "tip": "f代表农场，p代表手掌palm，首字母不同含义完全不同。"
+      },
+      {
+        "word": "calm",
+        "tip": "都有alm结尾，但c开头是冷静，p开头是手掌。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "palm",
+        "scenario": "指手心或热带棕榈树。"
+      },
+      {
+        "word": "hand",
+        "scenario": "泛指整只手，包含手指和手背。"
+      }
+    ],
+    "memory_hook": "字母l不发音，想象你用手掌（palm）接住了一棵热带的小棕榈树。",
+    "pos": "n."
+  },
+  {
+    "id": 3769,
+    "word": "more",
+    "phonetic": "/mɔːr/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "表示数量的增加或程度的加深：更多",
+      "imagery": "吃完一碗饭还想再盛一勺，或者买东西时嫌不够还要追加的那个状态。"
+    },
+    "usages": [
+      {
+        "chunk": "more and more",
+        "sentence": "More and more people are working from home nowadays.",
+        "translation": "如今越来越多的人在家办公。",
+        "role": "趋势变化"
+      },
+      {
+        "chunk": "no more",
+        "sentence": "I can eat no more; I am completely full.",
+        "translation": "我再也吃不下了，我已经完全饱了。",
+        "role": "极限拒绝"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "move",
+        "tip": "move是移动，more是更多，别把中间的r和v搞混。"
+      },
+      {
+        "word": "core",
+        "tip": "core是核心，把c换成m就成了more。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "more",
+        "scenario": "用于比较级或单纯表示数量增加。"
+      },
+      {
+        "word": "additional",
+        "scenario": "多用于正式书面语中的额外、附加。"
+      }
+    ],
+    "memory_hook": "英语初学者都会的词，m-o-r-e，想要吃更多炸鸡时的口头禅。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 3770,
+    "word": "nephew",
+    "phonetic": "/ˈnefjuː/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "兄弟姐妹所生的男孩：侄子或外甥",
+      "imagery": "春节走亲戚时，那个管你叫叔叔阿姨、管你借压岁钱的淘气小男孩。"
+    },
+    "usages": [
+      {
+        "chunk": "proud uncle",
+        "sentence": "He bought a bicycle for his nephew's birthday.",
+        "translation": "他给他的侄子买了一辆自行车作为生日礼物。",
+        "role": "长辈关爱"
+      },
+      {
+        "chunk": "play with nephew",
+        "sentence": "I spent the weekend playing video games with my nephew.",
+        "translation": "我周末陪着外甥一起打电子游戏。",
+        "role": "家庭活动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "niece",
+        "tip": "nephew是男性的侄子外甥，niece则是女性的侄女外甥女。"
+      },
+      {
+        "word": "new",
+        "tip": "虽然读音有点像，但nephew是亲戚称呼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nephew",
+        "scenario": "特指男性的侄子或外甥。"
+      }
+    ],
+    "memory_hook": "谐音‘内福’，家里添了男丁是福气，这个内部的福气就是男侄子。",
+    "pos": "n."
+  },
+  {
+    "id": 3771,
+    "word": "mistake",
+    "phonetic": "/mɪˈsteɪk/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "由于判断失误或粗心做错了事：错误",
+      "imagery": "考试时把加号看成减号，或者走错路后看着导航懊恼地拍大腿。"
+    },
+    "usages": [
+      {
+        "chunk": "make a mistake",
+        "sentence": "It is okay to make mistakes as long as you learn from them.",
+        "translation": "犯错误没关系，只要你能从中吸取教训。",
+        "role": "安慰鼓励"
+      },
+      {
+        "chunk": "by mistake",
+        "sentence": "I took someone else's umbrella by mistake.",
+        "translation": "我错拿了别人的雨伞。",
+        "role": "无心之失"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "message",
+        "tip": "message是信息，mistake是错误，不要看错前缀。"
+      },
+      {
+        "word": "master",
+        "tip": "master是大师，mistake是错误。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mistake",
+        "scenario": "泛指日常生活或工作中的各种失误、错误。"
+      },
+      {
+        "word": "error",
+        "scenario": "偏向系统性、技术性或严肃规范中的错误。"
+      }
+    ],
+    "memory_hook": "mis（错误地）加上take（拿、做），做错了方向就等于犯了错误。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3772,
+    "word": "nor",
+    "phonetic": "/nɔːr/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "既不……也不……当中的否定递进：也不",
+      "imagery": "连环否定中冷冰冰的追加否定，表示‘这种情况同样也不行’。"
+    },
+    "usages": [
+      {
+        "chunk": "neither... nor...",
+        "sentence": "He neither drinks nor smokes.",
+        "translation": "他既不喝酒也不抽烟。",
+        "role": "双重否定"
+      },
+      {
+        "chunk": "nor do I",
+        "sentence": "I don't like horror movies. - Nor do I.",
+        "translation": "我不喜欢恐怖片。 - 我也是（我也不喜欢）。",
+        "role": "附和否定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "not",
+        "tip": "not是普通的否定，nor常用于neither...nor固定搭配中表示也不。"
+      },
+      {
+        "word": "or",
+        "tip": "or是或者，前面加个n就变成了表示否定的nor。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nor",
+        "scenario": "用于句中连接并列的否定项。"
+      },
+      {
+        "word": "neither",
+        "scenario": "通常作代词或副词，表示两者都不。"
+      }
+    ],
+    "memory_hook": "or（或者）的前面加上表示否定的n，就变成了‘两边都不’的nor。",
+    "pos": "conj. / adv."
+  },
+  {
+    "id": 3773,
+    "word": "parent",
+    "phonetic": "/ˈperənt/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "生养我们的爸爸或妈妈：父母",
+      "imagery": "小时候生病时守在床前彻夜未眠的疲惫身影，或者长大后反复唠叨的爸妈。"
+    },
+    "usages": [
+      {
+        "chunk": "single parent",
+        "sentence": "She raised her children successfully as a single parent.",
+        "translation": "她作为单亲妈妈成功地抚养了孩子们长大。",
+        "role": "家庭结构"
+      },
+      {
+        "chunk": "parental guidance",
+        "sentence": "This movie requires parental guidance for young children.",
+        "translation": "这部电影需要家长陪同指导观看。",
+        "role": "监护提醒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "patient",
+        "tip": "patient是病人或有耐心的，parent是父母。"
+      },
+      {
+        "word": "patent",
+        "tip": "patent是专利，parent是父母，中间字母不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "parent",
+        "scenario": "指父亲或母亲中的任意一方。"
+      },
+      {
+        "word": "guardian",
+        "scenario": "法律意义上的监护人，不一定是亲生父母。"
+      }
+    ],
+    "memory_hook": "谐音‘培人特’，父母最大的特长就是培育下一代人。",
+    "pos": "n."
+  },
+  {
+    "id": 3774,
+    "word": "permissible",
+    "phonetic": "/pərˈmɪsəbl/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "规则允许的、合法的、行得通的",
+      "imagery": "拿着通行证经过安检，工作人员微笑着点头说‘可以，完全合规，请通过’。"
+    },
+    "usages": [
+      {
+        "chunk": "legally permissible",
+        "sentence": "Such actions are not legally permissible in this country.",
+        "translation": "这种行为在这个国家是不合法的、不被允许的。",
+        "role": "法律合规"
+      },
+      {
+        "chunk": "permissible limit",
+        "sentence": "The noise level exceeded the permissible limit.",
+        "translation": "噪音水平超过了允许的上限标准。",
+        "role": "标准红线"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "possible",
+        "tip": "possible是可能发生的，permissible是规则上被允许的。"
+      },
+      {
+        "word": "persuade",
+        "tip": "persuade是劝说，permissible是允许的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "permissible",
+        "scenario": "强调符合规章制度或法律的允许。"
+      },
+      {
+        "word": "allowable",
+        "scenario": "多用于数量、标准或合同条款内被接受的。"
+      }
+    ],
+    "memory_hook": "来自动词permit（允许），后面加ible变成形容词，意为‘被允许的、合规的’。",
+    "pos": "adj."
+  },
+  {
+    "id": 3775,
+    "word": "namely",
+    "phonetic": "/ˈneɪmli/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "也就是、具体来说、即",
+      "imagery": "开会时领导说‘我们要重点抓两个人，也就是……’，话音刚落点出具体名字。"
+    },
+    "usages": [
+      {
+        "chunk": "namely",
+        "sentence": "We have one major problem to solve, namely the lack of funding.",
+        "translation": "我们有一个主要问题要解决，也就是资金的缺乏。",
+        "role": "解释说明"
+      },
+      {
+        "chunk": "namely that",
+        "sentence": "The core issue is clear, namely that we need more time.",
+        "translation": "核心问题很明显，即我们需要更多的时间。",
+        "role": "补充细节"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lonely",
+        "tip": "lonely是孤独的，namely是也就是、即。"
+      },
+      {
+        "word": "family",
+        "tip": "虽然都有ly结尾，但namely前面是name（名字）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "namely",
+        "scenario": "用于正式引出具体的人或物，起精确解释作用。"
+      },
+      {
+        "word": "that is",
+        "scenario": "口语和书面通用的‘也就是、换句话说’。"
+      }
+    ],
+    "memory_hook": "name（名字）加上后缀ly，字面意思就是‘点名道姓地说，也就是……’。",
+    "pos": "adv."
+  },
+  {
+    "id": 3776,
+    "word": "memorial",
+    "phonetic": "/məˈmɔːriəl/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "为了让大家别忘了过去而立的纪念碑或追悼仪式",
+      "imagery": "想象一座高高耸立的石碑，上面刻满了英雄的名字。每年清明时节，人们带着白菊站在碑前静静默哀，空气里都是肃穆和怀念的味道。"
+    },
+    "usages": [
+      {
+        "chunk": "war memorial",
+        "sentence": "The veterans gathered at the war memorial to pay their respects.",
+        "translation": "老兵们聚集在战争纪念碑前表达敬意。",
+        "role": "战争纪念碑"
+      },
+      {
+        "chunk": "memorial service",
+        "sentence": "A moving memorial service was held for the late scientist.",
+        "translation": "为已故科学家举行了一场感人的追悼会。",
+        "role": "追悼会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "memory",
+        "tip": "memory是抽象的记忆本身，memorial通常指看得见摸得着的纪念物或纪念活动。"
+      },
+      {
+        "word": "mortal",
+        "tip": "mortal指凡人、终有一死的人，不要和memorial的字母串搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "monument",
+        "scenario": "指更宏大的建筑物、雕像或遗址形式的纪念物。"
+      },
+      {
+        "word": "tribute",
+        "scenario": "更偏向于言语、行动或作品上的致敬和献礼。"
+      }
+    ],
+    "memory_hook": "memory（记忆）加上后缀 -ial 变成形容词/名词，合起来就是‘唤起集体记忆的纪念碑’。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 3777,
+    "word": "municipal",
+    "phonetic": "/mjuːˈnɪsɪpl/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "归整个城市或市政府管辖的公共事务",
+      "imagery": "走在干净的马路上，路灯是城市统一安装的，垃圾桶印着市政标志，自来水也是市政管网供应的，这一切都带有 municipal 的标签。"
+    },
+    "usages": [
+      {
+        "chunk": "municipal government",
+        "sentence": "The municipal government announced a new recycling policy.",
+        "translation": "市政府宣布了一项新的垃圾回收政策。",
+        "role": "市政府"
+      },
+      {
+        "chunk": "municipal swimming pool",
+        "sentence": "Kids love hanging out at the municipal swimming pool in summer.",
+        "translation": "孩子们夏天特别喜欢去市政游泳池玩。",
+        "role": "市政游泳池"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "musical",
+        "tip": "musical带 mu-si-，跟音乐有关；municipal带 mu-ni-ci-pal，属于城市管理。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "city",
+        "scenario": "口语中最常用的修饰词，直接指城市的。"
+      },
+      {
+        "word": "local",
+        "scenario": "范围更广，泛指当地的、社区的。"
+      }
+    ],
+    "memory_hook": "词根 municip 源自自治市镇，看到它就像看到写着‘市政公用’的城市大卡车。",
+    "pos": "adj."
+  },
+  {
+    "id": 3778,
+    "word": "mouth",
+    "phonetic": "/maʊθ/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "吃东西和说话的嘴巴，也能指洞口或河口",
+      "imagery": "张开嘴巴咬一口热气腾腾的包子，或者站在大河汇入大海的那个宽阔‘河口’吹海风， mouth 既指身体的嘴，也指地理上的豁口。"
+    },
+    "usages": [
+      {
+        "chunk": "open your mouth",
+        "sentence": "Open your mouth and say ah for the dentist.",
+        "translation": "张开嘴巴，给牙医说‘啊’。",
+        "role": "张开嘴"
+      },
+      {
+        "chunk": "mouth of the river",
+        "sentence": "A huge bridge was built at the mouth of the river.",
+        "translation": "在河口处修建了一座巨大的桥梁。",
+        "role": "河口"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "mouse",
+        "tip": "mouth 结尾是 th（咬舌音），mouse 结尾是 se（嘶嘶声），千万别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "opening",
+        "scenario": "泛指任何洞口或开口。"
+      }
+    ],
+    "memory_hook": "最基础的五官单词，记住末尾的 th 发咬舌音，可别念成老鼠 mouse 啦。",
+    "pos": "n."
+  },
+  {
+    "id": 3779,
+    "word": "monument",
+    "phonetic": "/ˈmɑːnjumənt/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "为了不让人忘记历史大事件而造的大型地标建筑",
+      "imagery": "站在天安门广场的人民英雄纪念碑前，仰头看着高耸的浮雕，那种历史厚重感扑面而来，这就是一座标准的 monument。"
+    },
+    "usages": [
+      {
+        "chunk": "historical monument",
+        "sentence": "The old castle is protected as a national historical monument.",
+        "translation": "这座古老城堡作为国家历史古迹受到保护。",
+        "role": "历史古迹"
+      },
+      {
+        "chunk": "a monument to",
+        "sentence": "Their success is a monument to hard work and perseverance.",
+        "translation": "他们的成功是刻苦和毅力的不朽见证。",
+        "role": "……的不朽见证"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "memorial",
+        "tip": "memorial侧重追思和精神怀念，monument更侧重宏伟的建筑实体或历史地标。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "landmark",
+        "scenario": "泛指任何地标建筑，不一定跟历史纪念有关。"
+      },
+      {
+        "word": "statue",
+        "scenario": "指具体的雕像形式的纪念物。"
+      }
+    ],
+    "memory_hook": "来自 moneo（提醒）+ ment（名词后缀），意思就是‘提醒世人别忘本的大建筑’。",
+    "pos": "n."
+  },
+  {
+    "id": 3780,
+    "word": "parliament",
+    "phonetic": "/ˈpɑːrləmənt/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "国家里吵架、辩论并投票通过法律的国家议会",
+      "imagery": "威严的大厅里，一排排议员正襟危坐，麦克风里传出激烈的质询声和辩论声，这就是国家最高权力机构议会开会的现场。"
+    },
+    "usages": [
+      {
+        "chunk": "member of parliament",
+        "sentence": "She was elected as a member of parliament last year.",
+        "translation": "她去年当选为国会议员。",
+        "role": "国会议员"
+      },
+      {
+        "chunk": "pass through parliament",
+        "sentence": "The controversial bill finally passed through parliament.",
+        "translation": "这项备受争议的法案最终通过了议会。",
+        "role": "通过议会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pavement",
+        "tip": "pavement是人行道，parliament是议会，字母长得很像但风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "congress",
+        "scenario": "美国等国家对国会的称呼。"
+      },
+      {
+        "word": "assembly",
+        "scenario": "泛指各种立法会议或集会。"
+      }
+    ],
+    "memory_hook": "谐音‘怕了民’——议会里的代表天天吵架，名义上可是怕了老百姓的监督哦。",
+    "pos": "n."
+  },
+  {
+    "id": 3781,
+    "word": "not",
+    "phonetic": "/nɑːt/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "最直接的否定词，表示‘不是、没有、别’",
+      "imagery": "就像红绿灯亮起红灯时那个大大的禁止标志，或者妈妈坚决摇头说‘不行’，一个简单的 not 就能瞬间把前面的话全盘否定。"
+    },
+    "usages": [
+      {
+        "chunk": "do not",
+        "sentence": "Please do not walk on the grass.",
+        "translation": "请不要踩踏草坪。",
+        "role": "切勿/不要"
+      },
+      {
+        "chunk": "not at all",
+        "sentence": "- Thank you so much! - Not at all.",
+        "translation": "- 太感谢了！- 不客气。",
+        "role": "不用谢"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nut",
+        "tip": "not 读短 o 音，nut 读短 u 音，吃坚果是 nut，表否定是 not。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "never",
+        "scenario": "表示从不、绝不，程度比单纯的 not 更强。"
+      }
+    ],
+    "memory_hook": "核心高频基础词，n-o-t 倒过来读就是 ton 的变体？不，闭眼直接记，闭上嘴巴就是 not。",
+    "pos": "adv."
+  },
+  {
+    "id": 3782,
+    "word": "our",
+    "phonetic": "/ˈaʊər/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "属于‘我们大家’的共同所有物",
+      "imagery": "一群好朋友指着一辆刚买的自驾游房车兴奋大喊：‘这是我们的车！’那种共享所有权的紧密感就是 our。"
+    },
+    "usages": [
+      {
+        "chunk": "our country",
+        "sentence": "We are proud of our country.",
+        "translation": "我们为我们的国家感到骄傲。",
+        "role": "我们的国家"
+      },
+      {
+        "chunk": "our goal",
+        "sentence": "Excellence is our goal in this project.",
+        "translation": "卓越是我们这个项目的目标。",
+        "role": "我们的目标"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hour",
+        "tip": "our 和 hour 发音完全一样（h不发音），但意义完全不同，书写千万别搞混。"
+      },
+      {
+        "word": "are",
+        "tip": "are 是be动词复数形式，our 是形容词性物主代词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "my",
+        "scenario": "单数第一人称‘我的’。"
+      }
+    ],
+    "memory_hook": "记住 h-our 是小时，把 h 扔掉就是 our（我们的），大家一起过日子不分彼此。",
+    "pos": "pron."
+  },
+  {
+    "id": 3783,
+    "word": "nice",
+    "phonetic": "/naɪs/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "让人感觉舒服、友善、美好的万能夸奖词",
+      "imagery": "春日下午喝到一杯温度刚刚好的奶茶，或者遇到一个对你微笑并帮忙指路的陌生人，心里暖洋洋地感叹一声：‘Nice!’"
+    },
+    "usages": [
+      {
+        "chunk": "have a nice day",
+        "sentence": "Thanks for shopping with us, have a nice day!",
+        "translation": "谢谢惠顾，祝您过愉快的一天！",
+        "role": "祝过得愉快"
+      },
+      {
+        "chunk": "nice to meet you",
+        "sentence": "Hi, I am Sarah. - Nice to meet you too.",
+        "translation": "嗨，我是萨拉。- 很高兴认识你。",
+        "role": "很高兴认识你"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ice",
+        "tip": "nice 前面加了个 n，冰块变成美好的事物，非常容易联想记忆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pleasant",
+        "scenario": "形容天气、环境或体验非常宜人。"
+      },
+      {
+        "word": "kind",
+        "scenario": "专门用来夸奖人心地善良、温和。"
+      }
+    ],
+    "memory_hook": "冰（ice）前面加个 n 变成 nice，冰爽的体验当然是很棒、很nice的。",
+    "pos": "adj."
+  },
+  {
+    "id": 3784,
+    "word": "palace",
+    "phonetic": "/ˈpæləs/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "国王和王室成员住的超级豪华大房子——宫殿",
+      "imagery": "金碧辉煌的宫殿大门缓缓推开，里面铺着红地毯，头顶挂着巨大的水晶吊灯，四周全是大理石柱，这是帝王专属的 palace。"
+    },
+    "usages": [
+      {
+        "chunk": "royal palace",
+        "sentence": "Tourists lined up outside the royal palace to watch the guards.",
+        "translation": "游客们排在王宫外观看卫兵换岗。",
+        "role": "王宫"
+      },
+      {
+        "chunk": "Buckingham Palace",
+        "sentence": "The King currently resides in Buckingham Palace.",
+        "translation": "国王目前居住在白金汉宫。",
+        "role": "白金汉宫"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "place",
+        "tip": "palace比place多了一个字母 a，palace是豪华宫殿，place只是普通地方。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "castle",
+        "scenario": "通常指带有防御城堡功能的军事防御性居所。"
+      },
+      {
+        "word": "mansion",
+        "scenario": "现代富豪住的豪华大宅，而非皇宫。"
+      }
+    ],
+    "memory_hook": "place（地方）中间塞进一个 a 变成 palace，意为‘皇帝住的那个特别高级的地方’。",
+    "pos": "n."
+  },
+  {
+    "id": 3785,
+    "word": "outcome",
+    "phonetic": "/ˈaʊtkʌm/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "事情折腾到最后得出的结果或结局",
+      "imagery": "漫长的足球比赛终于吹响了终场哨，记分牌上定格的数字就是这场比赛的 outcome，悬着的心终于落定了。"
+    },
+    "usages": [
+      {
+        "chunk": "final outcome",
+        "sentence": "We are still waiting for the final outcome of the election.",
+        "translation": "我们仍在等待大选的最终结果。",
+        "role": "最终结果"
+      },
+      {
+        "chunk": "positive outcome",
+        "sentence": "We are hoping for a positive outcome from the negotiation.",
+        "translation": "我们期待谈判能有一个积极的结果。",
+        "role": "积极的结果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "income",
+        "tip": "income是进来的钱（收入），outcome是事情出去/结束后的结果。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "result",
+        "scenario": "最通用、最口语化的结果表达。"
+      },
+      {
+        "word": "consequence",
+        "scenario": "多指不好的事情带来的后果、影响。"
+      }
+    ],
+    "memory_hook": "out（出去）+ come（来），事情发展到头‘走出来’的那个终点，就是结果。",
+    "pos": "n."
+  },
+  {
+    "id": 3786,
+    "word": "newspaper",
+    "phonetic": "/ˈnuːzpeɪpər/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "把天下新鲜事印在纸上的传统媒体，带有一股油墨香味。",
+      "imagery": "清晨坐在小摊前，手里展开一张沙沙作响的大纸，上面黑白相间印满了昨天的社会热点和八卦新闻。"
+    },
+    "usages": [
+      {
+        "chunk": "read the newspaper",
+        "sentence": "My grandfather still likes to read the newspaper every morning.",
+        "translation": "我爷爷仍然喜欢每天早上读报纸。",
+        "role": "日常动作"
+      },
+      {
+        "chunk": "local newspaper",
+        "sentence": "Her story was featured in the local newspaper.",
+        "translation": "她的故事被登在了当地的报纸上。",
+        "role": "媒体出处"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "newsletter",
+        "tip": "后缀不同。newsletter 是指发到邮箱里的内部通讯或简报，而 newspaper 是纸质报纸。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "paper",
+        "scenario": "口语中的简称，平时聊天说 paper 大家就知道是报纸。"
+      },
+      {
+        "word": "tabloid",
+        "scenario": "指那种满眼八卦绯闻的小报，和严肃的 newspaper 有所区别。"
+      }
+    ],
+    "memory_hook": "由 news（新闻）加上 paper（纸）复合而成，字面意思就是“装新闻的纸”，非常形象好记。",
+    "pos": "n."
+  },
+  {
+    "id": 3787,
+    "word": "maybe",
+    "phonetic": "/ˈmeɪbi/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "不好说、看情况，把话说一半留足余地的模糊态度。",
+      "imagery": "朋友问你周末来不来聚会，你耸耸肩、歪着头说“也许吧”，给出一个模棱两可、可去可不去的答案。"
+    },
+    "usages": [
+      {
+        "chunk": "maybe later",
+        "sentence": "I am a bit busy right now, maybe later.",
+        "translation": "我现在有点忙，过会儿再说吧。",
+        "role": "委婉拒绝"
+      },
+      {
+        "chunk": "maybe not",
+        "sentence": "I wanted to buy that coat, but maybe not.",
+        "translation": "我本来想买那件外套的，但还是算了吧。",
+        "role": "改变主意"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "may be",
+        "tip": "分开写是“可能是”，由情态动词 may 加系动词 be 构成，而 maybe 是副词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "perhaps",
+        "scenario": "语气更加正式、文雅，常用于书面语或客套场合。"
+      },
+      {
+        "word": "possibly",
+        "scenario": "强调客观上有这种可能性，语气比 maybe 更具科学或理性色彩。"
+      }
+    ],
+    "memory_hook": "由 may（可能）和 be（是）合在一起变成副词，字面就是“可能是”，用来表达不确定。",
+    "pos": "adv."
+  },
+  {
+    "id": 3788,
+    "word": "might",
+    "phonetic": "/maɪt/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "概率更低的“可能会”，像一团在风中飘忽不定的微弱火苗。",
+      "imagery": "抬头看阴沉的天空，感觉这云层随时会挤出雨水，但又不百分之百确定，心里嘀咕着“兴许要下雨”。"
+    },
+    "usages": [
+      {
+        "chunk": "might rain",
+        "sentence": "Take an umbrella with you because it might rain.",
+        "translation": "带把伞吧，因为可能会下雨。",
+        "role": "推测天气"
+      },
+      {
+        "chunk": "might as well",
+        "sentence": "Since we are here, we might as well check it out.",
+        "translation": "既然我们都到这儿了，不妨顺便去看看吧。",
+        "role": "顺便建议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "night",
+        "tip": "首字母 n 和 m 的区别。night 是夜晚，而 might 是情态动词“可能”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "may",
+        "scenario": "may 的语气比 might 更确定一些，might 的可能性更低、更没有把握。"
+      },
+      {
+        "word": "could",
+        "scenario": "侧重于理论上的可能性或能力，意思与 might 非常接近。"
+      }
+    ],
+    "memory_hook": "短小精悍的助动词，表示概率较低的推测，常用来给自己留后路。",
+    "pos": "modal v."
+  },
+  {
+    "id": 3789,
+    "word": "overhead",
+    "phonetic": "/ˌoʊvərˈhed/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "高高悬挂在头顶上方，抬头就能看见的空间压迫感。",
+      "imagery": "躺在草地上，看着一架飞机轰鸣着掠过头顶正上方的蓝天，或者抬头注意到商场天花板上悬挂的吊灯。"
+    },
+    "usages": [
+      {
+        "chunk": "overhead lights",
+        "sentence": "The overhead lights in the office were too bright.",
+        "translation": "办公室头顶上方的灯光太刺眼了。",
+        "role": "室内设施"
+      },
+      {
+        "chunk": "fly overhead",
+        "sentence": "A flock of birds flew overhead.",
+        "translation": "一群鸟从头顶上方飞过。",
+        "role": "动态描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "overhand",
+        "tip": "注意看倒数第二个字母。overhand 指“自上而下的（投掷等动作）”，而 overhead 指位置在头顶。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "above",
+        "scenario": "泛指在……上方，不一定非得在正头顶，而 overhead 更有“垂直悬在头顶”的画面感。"
+      },
+      {
+        "word": "aloft",
+        "scenario": "多用于文学或航海语境，指在高空中。"
+      }
+    ],
+    "memory_hook": "over（在……上方）+ head（头），合起来就是“在头顶上方”，字面意思完美对应画面。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 3790,
+    "word": "page",
+    "phonetic": "/peɪdʒ/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "书本或网页里平铺开来的那一页纸、那个界面。",
+      "imagery": "用手指轻轻翻过小说的一页，发出哗啦的声响，或者在手机屏幕上上下滑动浏览网页。"
+    },
+    "usages": [
+      {
+        "chunk": "turn the page",
+        "sentence": "Turn to page 45 in your textbook.",
+        "translation": "把课本翻到第45页。",
+        "role": "课堂指令"
+      },
+      {
+        "chunk": "web page",
+        "sentence": "This web page takes too long to load.",
+        "translation": "这个网页加载时间太长了。",
+        "role": "网络用语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "age",
+        "tip": "少了一个字母 p。age 是年龄，加了 p 就变成了书本的一页 page。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sheet",
+        "scenario": "指单张的纸张（如白纸），而 page 特指成册书刊或网页中的“页”。"
+      },
+      {
+        "word": "leaf",
+        "scenario": "书页的文学性说法，有时也指书页（源自树叶的形状）。"
+      }
+    ],
+    "memory_hook": "想象读书时，手指翻过一页（page）纸，上面写满了密密麻麻的文字。",
+    "pos": "n."
+  },
+  {
+    "id": 3791,
+    "word": "penny",
+    "phonetic": "/ˈpeni/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "不值钱的铜板零钱，代表微不足道的微小金额。",
+      "imagery": "在裤兜深处摸出几个生锈发黑的硬币，叮当作响，面值小得连一根棒棒糖都买不起。"
+    },
+    "usages": [
+      {
+        "chunk": "not a penny",
+        "sentence": "I lost my wallet and now I don't have a penny left.",
+        "translation": "我钱包丢了，现在连一文钱都不剩了。",
+        "role": "穷困潦倒"
+      },
+      {
+        "chunk": "cost a penny",
+        "sentence": "Good quality shoes don't have to cost a pretty penny.",
+        "translation": "质量好的鞋子不一定非得花大钱（俗语变体）。",
+        "role": "价格描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pen",
+        "tip": "pen 是钢笔，penny 是硬币，虽然前缀一样但完全是两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cent",
+        "scenario": "美分，在日常美语中常用来代替 penny 表示微小的钱。"
+      },
+      {
+        "word": "coin",
+        "scenario": "泛指所有硬币，而 penny 特指一便士或小面额硬币。"
+      }
+    ],
+    "memory_hook": "谐音“盆儿”，把铜板零钱随手扔进脸盆里，发出叮当的碎钱声。",
+    "pos": "n."
+  },
+  {
+    "id": 3792,
+    "word": "northwest",
+    "phonetic": "/ˌnɔːrθˈwest/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "介于正北和正西之间的那个西北方位，带着萧瑟的风沙感。",
+      "imagery": "站在地图中间，把目光投向左上方，那是寒冷的西北大漠或大风刮来的方向。"
+    },
+    "usages": [
+      {
+        "chunk": "in the northwest",
+        "sentence": "They live in the northwest of the country.",
+        "translation": "他们住在该国的西北部地区。",
+        "role": "地理方位"
+      },
+      {
+        "chunk": "northwest wind",
+        "sentence": "A chilly northwest wind blew across the fields.",
+        "translation": "阵阵西北寒风吹过田野。",
+        "role": "气象描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "northeast",
+        "tip": "不要把 west（西）和 east（东）搞混，northeast 是东北，northwest 才是西北。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "NW",
+        "scenario": "西北方向的缩写形式，常用于天气预报、地图导航或航海中。"
+      }
+    ],
+    "memory_hook": "north（北）+ west（西），两个方位词直接拼在一起，就是“西北”方向。",
+    "pos": "n. / adj. / adv."
+  },
+  {
+    "id": 3793,
+    "word": "only",
+    "phonetic": "/ˈoʊnli/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "就这么点、独一无二、没有别的了的排他感。",
+      "imagery": "冰柜里只剩最后一根冰棍，全场所有人只有你一个人通过了考试，那种“唯我独有”或“仅此而已”的极限状态。"
+    },
+    "usages": [
+      {
+        "chunk": "only child",
+        "sentence": "He is an only child and gets a lot of attention.",
+        "translation": "他是独生子，得到了很多关注。",
+        "role": "家庭成员"
+      },
+      {
+        "chunk": "only way",
+        "sentence": "Hard work is the only way to succeed.",
+        "translation": "努力工作是成功的唯一途径。",
+        "role": "绝对断言"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lonely",
+        "tip": "lonely 前面多了一个 l，意思是孤单的、寂寞的，容易和表示“仅仅”的 only 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "just",
+        "scenario": "在表示“仅仅、只是”时可以替换，但 only 更加强调“除此之外别无其他”。"
+      },
+      {
+        "word": "sole",
+        "scenario": "常作为形容词使用（如 sole survivor 唯一幸存者），比 only 更书面化。"
+      }
+    ],
+    "memory_hook": "one（一）变过来的衍生词，核心就是“只有一个、仅仅”，框定在极小的范围里。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 3794,
+    "word": "new",
+    "phonetic": "/nuː/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "刚出炉、闪闪发光、没有任何磨损痕迹的新鲜感。",
+      "imagery": "撕开崭新手机的塑料膜，闻到新车内饰皮革散发出的特殊气味，一切都是那么充满活力和期待。"
+    },
+    "usages": [
+      {
+        "chunk": "brand new",
+        "sentence": "She bought a brand new car last week.",
+        "translation": "她上周买了一辆崭新的汽车。",
+        "role": "强调全新"
+      },
+      {
+        "chunk": "new chapter",
+        "sentence": "Graduating college marks a new chapter in my life.",
+        "translation": "大学毕业标志着我人生新篇章的开始。",
+        "role": "抽象比喻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "knew",
+        "tip": "首字母不同。knew 是 know 的过去式（知道），而 new 是形容词（新的）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "recent",
+        "scenario": "指时间上发生在不久前的事情，比如最近的消息（recent news）。"
+      },
+      {
+        "word": "fresh",
+        "scenario": "强调新鲜、未变质或生机勃勃（如新鲜蔬菜、新鲜空气）。"
+      }
+    ],
+    "memory_hook": "最基础的初级词汇，代表“新的、未拆封的”，与老旧（old）完全对立。",
+    "pos": "adj."
+  },
+  {
+    "id": 3795,
+    "word": "of",
+    "phonetic": "/ʌv/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "万能的“属格纽带”，像看不见的胶水把两个名词粘在一起。",
+      "imagery": "想象一根无形的细绳，把杯子和水、把房子的主人、把部分与整体紧紧扣在一起。"
+    },
+    "usages": [
+      {
+        "chunk": "a cup of tea",
+        "sentence": "Would you like a cup of tea?",
+        "translation": "你想来杯茶吗？",
+        "role": "容器计量"
+      },
+      {
+        "chunk": "heart of gold",
+        "sentence": "She has a heart of gold and helps everyone.",
+        "translation": "她有一颗金子般的心，乐于助人。",
+        "role": "品质形容"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "off",
+        "tip": "多了一个 f，发音也更重（/ɒf/），表示脱离、关掉，而 of 发弱音 /ʌv/ 表示所属。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "'s",
+        "scenario": "所有格形式（如 Mary's book），在很多情况下可以和 of 结构（the book of Mary）互换。"
+      }
+    ],
+    "memory_hook": "英语中出现频率极高的虚词，用来表示所属、部分或内容，看到它就想到“……的”。",
+    "pos": "prep."
+  },
+  {
+    "id": 3796,
+    "word": "mathematical",
+    "phonetic": "/ˌmæθəˈmætɪkl/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "像数学公式般严丝合缝、精确无误的",
+      "imagery": "想象科学家在黑板上写满复杂的几何图形和数字，每一个推导都环环相扣，没有任何侥幸或模糊空间，这就是它给人的绝对精确感。"
+    },
+    "usages": [
+      {
+        "chunk": "mathematical precision",
+        "sentence": "The dancer moved across the stage with mathematical precision.",
+        "translation": "舞者在舞台上移动，带有数学般的精确度。",
+        "role": "形容动作极其精准"
+      },
+      {
+        "chunk": "mathematical proof",
+        "sentence": "He spent years trying to find a mathematical proof for the theory.",
+        "translation": "他花了多年时间试图为这个理论找到一个数学证明。",
+        "role": "学术研究中的证明"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "magic",
+        "tip": "虽然都有ma开头，但mathematical长得像数学，magic是魔术，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "precise",
+        "scenario": "强调客观上的精确和准确，适用范围更广。"
+      },
+      {
+        "word": "exact",
+        "scenario": "强调分毫不差，通常用于数据或事实。"
+      }
+    ],
+    "memory_hook": "联想 mathematics（数学），后缀 -ical 变成形容词，意为像数学一样严密准确的。",
+    "pos": "adj."
+  },
+  {
+    "id": 3797,
+    "word": "mile",
+    "phonetic": "/maɪl/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "一眼望不到头、让人脚酸的漫长距离",
+      "imagery": "顶着大太阳在公路边暴走，路边的里程碑一个接一个，每走一个都觉得双腿灌铅，那种累积起来的漫长感就是 mile。"
+    },
+    "usages": [
+      {
+        "chunk": "miles away",
+        "sentence": "She looked tired and her mind was miles away.",
+        "translation": "她看起来很累，心思早就飞到九霄云外去了。",
+        "role": "形容心不在焉"
+      },
+      {
+        "chunk": "go the extra mile",
+        "sentence": "We are always ready to go the extra mile for our customers.",
+        "translation": "我们总是乐意为客户付出额外的努力。",
+        "role": "表示付出加倍努力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "smile",
+        "tip": "mile 前面加个 s 就是 smile（微笑），丢了笑容就是 mile（英里路程）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "distance",
+        "scenario": "指一般的距离，不特指具体单位。"
+      },
+      {
+        "word": "stretch",
+        "scenario": "常用来形容一段连续的空间或路程。"
+      }
+    ],
+    "memory_hook": "走路走到迈（m）开腿（ile），每一步都是一个 mile（英里）。",
+    "pos": "n."
+  },
+  {
+    "id": 3798,
+    "word": "OK",
+    "phonetic": "/ˌəʊˈkeɪ/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "没问题、妥妥的、一切尽在掌握的轻松确认",
+      "imagery": "朋友问你事情办得怎么样，你随手比了个 OK 的手势，嘴角上扬，轻松吐出两个字，表示稳了、安全了。"
+    },
+    "usages": [
+      {
+        "chunk": "It is OK",
+        "sentence": "Don't worry about the mistake; it is OK.",
+        "translation": "别担心那个错误，没关系的。",
+        "role": "表示安慰或接受"
+      },
+      {
+        "chunk": "is everything OK?",
+        "sentence": "You look pale. Is everything OK?",
+        "translation": "你脸色看起来不太好，一切都还好吗？",
+        "role": "关心询问状况"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "key",
+        "tip": "字形完全不同，但口语中常作为语气词快速带过。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fine",
+        "scenario": "表示还不错，有时带有一点点勉强。"
+      },
+      {
+        "word": "alright",
+        "scenario": "口语中常与 OK 混用，表示没问题、好的。"
+      }
+    ],
+    "memory_hook": "全球通用的宇宙第一热词，看到它脑子里直接蹦出“稳了”两个字。",
+    "pos": "adj. / adv. / int."
+  },
+  {
+    "id": 3799,
+    "word": "nowadays",
+    "phonetic": "/ˈnaʊədeɪz/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "对比从前、今非昔比的“如今这个年代”",
+      "imagery": "老人坐在摇椅上摇着扇子感叹：“放我们那时候……不过现在啊，年轻人出门都不带现金了。”这种时代的跨越感就是 nowadays。"
+    },
+    "usages": [
+      {
+        "chunk": "nowadays people",
+        "sentence": "Nowadays people rely heavily on smartphones.",
+        "translation": "如今的人们极其依赖智能手机。",
+        "role": "引发现代现象"
+      },
+      {
+        "chunk": "hardly nowadays",
+        "sentence": "Hardly anyone uses film cameras nowadays.",
+        "translation": "如今几乎没人用胶片相机了。",
+        "role": "对比过去与现在"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nowhere",
+        "tip": "nowadays 结尾是 days（日子），nowhere 结尾是 where（地方），千万别把时间副词写成地点。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "today",
+        "scenario": "可以泛指现代，但不如 nowadays 强调“时代变迁”的对比。"
+      },
+      {
+        "word": "currently",
+        "scenario": "偏正式，指当前正在发生的状况。"
+      }
+    ],
+    "memory_hook": "now（现在）+ a + days（日子）= 现在的日子里，也就是“如今、现今”。",
+    "pos": "adv."
+  },
+  {
+    "id": 3800,
+    "word": "Monday",
+    "phonetic": "/ˈmʌndeɪ/",
+    "unit": 76,
+    "core_vibe": {
+      "summary": "周末狂欢结束、社畜集体叹气的周一综合征",
+      "imagery": "周日晚上躺在床上焦虑，闹钟一响，顶着黑眼圈挤进早高峰的地铁，满脸写着“生无可恋”，这就是星期一的特有氛围。"
+    },
+    "usages": [
+      {
+        "chunk": "Monday morning",
+        "sentence": "I hate Monday morning traffic jams.",
+        "translation": "我讨厌周一早上的交通堵塞。",
+        "role": "描述痛苦的开端"
+      },
+      {
+        "chunk": "Blue Monday",
+        "sentence": "He felt a sense of Blue Monday before the week even started.",
+        "translation": "一周还没开始，他就感到一阵星期一的忧郁。",
+        "role": "形容周一的沮丧情绪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "money",
+        "tip": "长得非常像，上班族常调侃“周一（Monday）来上班就是为了钱（money）”来安慰自己。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "the start of the week",
+        "scenario": "字面意思，常用于正式或书面表达中。"
+      }
+    ],
+    "memory_hook": "月亮（Moon）变过来的日子，周一总让人感觉冷冷清清、无精打采。",
+    "pos": "n."
+  }
+]
