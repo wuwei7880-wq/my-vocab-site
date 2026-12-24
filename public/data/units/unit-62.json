@@ -1058,5 +1058,965 @@
     ],
     "memory_hook": "cli（倾斜、依附）+ ent（人）。把钱倾注到你这里、依靠你提供专业服务的人，就是你的client（客户）。",
     "pos": "n."
+  },
+  {
+    "id": 3075,
+    "word": "chore",
+    "phonetic": "/tʃɔːr/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "非干不可却又让人提不起劲的琐碎家务或杂活",
+      "imagery": "周末清晨睡眼惺忪，面对堆成小山的脏衣服、擦不完的桌子和洗不完的碗，心里默默叹气，这就是那种让人头大又不得不做的小累活。"
+    },
+    "usages": [
+      {
+        "chunk": "household chores",
+        "sentence": "Doing household chores together makes the work go much faster.",
+        "translation": "一起做家务能让干活快得多。",
+        "role": "日常家务"
+      },
+      {
+        "chunk": "a daily chore",
+        "sentence": "Checking emails has become a daily chore for me.",
+        "translation": "查邮件对我来说已经变成了一项日常杂务。",
+        "role": "比喻杂务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chord",
+        "tip": "多了一个字母d，指音乐里的“和弦”，不要把弹吉他和扫地搞混了。"
+      },
+      {
+        "word": "core",
+        "tip": "少了字母h，意思是“核心、果核”，和干家务一点关系没有。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chore",
+        "scenario": "特指家里或单位那些琐碎、无趣但必须完成的体力杂活。"
+      },
+      {
+        "word": "task",
+        "scenario": "指具体的任务或工作，范围更广，不一定令人厌烦。"
+      }
+    ],
+    "memory_hook": "联想“车祸（ch）”太可怕，宁愿回家做“杂务（chore）”也不出门。",
+    "pos": "n."
+  },
+  {
+    "id": 3076,
+    "word": "dine",
+    "phonetic": "/daɪn/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "慢条斯理地享受一顿有仪式感的高质量正餐",
+      "imagery": "夕阳西下，高级餐厅里烛光摇曳，你优雅地切着牛排，配上一杯红酒，和朋友慢声细语地聊天，这画面就是 dine 的精髓——比普通的 eat 要讲究得多。"
+    },
+    "usages": [
+      {
+        "chunk": "dine out",
+        "sentence": "We rarely dine out on weekdays because of our busy schedules.",
+        "translation": "因为工作太忙，我们工作日很少出去下馆子。",
+        "role": "外出就餐"
+      },
+      {
+        "chunk": "dine in style",
+        "sentence": "The hotel restaurant allows guests to dine in style.",
+        "translation": "这家酒店餐厅让客人们能吃得极有情调与品味。",
+        "role": "精致用餐"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "line",
+        "tip": "首字母是 l 而不是 d，意思是“线条、排队”，注意不要误认。"
+      },
+      {
+        "word": "done",
+        "tip": "元音字母完全不同，意思是“做完了的”，千万别把吃饭和完成混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dine",
+        "scenario": "偏正式或高档，强调享受美食的过程和氛围，通常指晚饭。"
+      },
+      {
+        "word": "eat",
+        "scenario": "最日常、最口语的“吃”，不分场合，填饱肚子就行。"
+      }
+    ],
+    "memory_hook": "把 d 想象成 dinner 的首字母，只要看到 dine，脑子里立刻浮现烛光晚餐的画面。",
+    "pos": "v."
+  },
+  {
+    "id": 3077,
+    "word": "college",
+    "phonetic": "/ˈkɑːlɪdʒ/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "年轻人挥洒青春、独立学习和生活的大学校园",
+      "imagery": "秋高气爽的林荫道上，背着双肩包的年轻人手里拿着咖啡急匆匆赶去上课，草坪上有人在弹吉他，空气中弥漫着自由和对未来的迷茫与憧憬。"
+    },
+    "usages": [
+      {
+        "chunk": "go to college",
+        "sentence": "She decided to go to college right after graduating from high school.",
+        "translation": "她决定高中毕业后直接去读大学。",
+        "role": "上大学"
+      },
+      {
+        "chunk": "college student",
+        "sentence": "As a college student, he learned how to manage his own finances.",
+        "translation": "作为一名大学生，他学会了如何理财。",
+        "role": "大学生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cottage",
+        "tip": "中间是 tt 而不是 ll，意思是“村舍、小别墅”，别把大学读成乡间小屋了。"
+      },
+      {
+        "word": "collage",
+        "tip": "中间是 la 而不是 le，意思是“拼贴画”，拼写极其相似，注意辨析。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "college",
+        "scenario": "北美常指四年制本科院校或专业学院，也泛指大学。"
+      },
+      {
+        "word": "university",
+        "scenario": "通常指规模更大、包含多个研究生院和研究机构的综合性大学。"
+      }
+    ],
+    "memory_hook": "发音像“考乐治”，在大学里不仅要考试，还要乐在其中并治愈自己。",
+    "pos": "n."
+  },
+  {
+    "id": 3078,
+    "word": "class",
+    "phonetic": "/klæs/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "聚在一起的一群人、一堂课，或者由内而外的顶级气质",
+      "imagery": "既可以指教室里整齐坐着的几十个学生和讲台上的老师，也可以指一个人举手投足间流露出的高级感与优雅品味。"
+    },
+    "usages": [
+      {
+        "chunk": "attend a class",
+        "sentence": "I have to attend a morning class tomorrow.",
+        "translation": "我明天得去上一节早课。",
+        "role": "上课"
+      },
+      {
+        "chunk": "have class",
+        "sentence": "She has class until five o'clock this afternoon.",
+        "translation": "她今天下午有课一直到五点。",
+        "role": "有课"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "glass",
+        "tip": "首字母是 g 而不是 c，意思是“玻璃、玻璃杯”，两词只差一个字母。"
+      },
+      {
+        "word": "clash",
+        "tip": "结尾是 sh 而不是 ss，意思是“冲突、撞车”，别把上课和冲突搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "class",
+        "scenario": "既指学校里的班级和课程，也用来形容高端、有品位。"
+      },
+      {
+        "word": "lesson",
+        "scenario": "特指具体的某一堂教学内容或经验教训，不指集体班级。"
+      }
+    ],
+    "memory_hook": "c（看）+ lass（姑娘），在班里（class）看漂亮的姑娘，既学到了知识又饱了眼福。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 3079,
+    "word": "corner",
+    "phonetic": "/ˈkɔːrnər/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "两条线或两条街交汇产生的那个拐角、角落",
+      "imagery": "走在城市街头，走到十字路口的转角处，或者房间里堆满杂货阴暗的小角落，那种被包围或视线受阻的边缘感。"
+    },
+    "usages": [
+      {
+        "chunk": "around the corner",
+        "sentence": "The supermarket is just around the corner.",
+        "translation": "超市就在拐角处，离这儿不远。",
+        "role": "在附近"
+      },
+      {
+        "chunk": "street corner",
+        "sentence": "He waited for his friend at the busy street corner.",
+        "translation": "他在繁忙的街角等他的朋友。",
+        "role": "街角"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "corner",
+        "tip": "注意中间是 r 而不是 n，不要写成 conner。"
+      },
+      {
+        "word": "con",
+        "tip": "意思是“骗局、反对”，和代表街角的 corner 在词根上风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "corner",
+        "scenario": "指外部物体的尖角或内部房间的死角、街道转弯处。"
+      },
+      {
+        "word": "angle",
+        "scenario": "侧重几何学上的“角度”，或者看问题的立场和切入点。"
+      }
+    ],
+    "memory_hook": "谐音“靠哪儿”，到了死胡同不知道该靠哪儿，只能站在墙角（corner）思考人生。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3080,
+    "word": "daughter",
+    "phonetic": "/ˈdɔːtər/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "父母的心头肉、家里的贴心小棉袄——女儿",
+      "imagery": "慈祥的父亲下班回家，小女孩迈着碎步扑进怀里脆生生地喊爸爸，那种血脉相连的柔软与温暖。"
+    },
+    "usages": [
+      {
+        "chunk": "only daughter",
+        "sentence": "They are extremely proud of their only daughter.",
+        "translation": "他们对自己的独生女儿感到无比骄傲。",
+        "role": "独生女儿"
+      },
+      {
+        "chunk": "mother and daughter",
+        "sentence": "The mother and daughter went shopping together on Sunday.",
+        "translation": "周日那天，母女俩一起去逛街了。",
+        "role": "母女"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "doctor",
+        "tip": "拼写非常容易混淆，doctor 是医生，daughter 是女儿，千万别把医生叫成女儿。"
+      },
+      {
+        "word": "laughter",
+        "tip": "前面多了一个 l，意思是“笑声”，注意它们后缀都是 -aughter。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "daughter",
+        "scenario": "家庭称谓，指亲生或收养的女性后代。"
+      },
+      {
+        "word": "girl",
+        "scenario": "泛指年轻女性或女孩，不强调家庭血缘关系。"
+      }
+    ],
+    "memory_hook": "倒透了（dau-gh-ter）：生个女儿虽然平时让爸妈操心到“倒透了”，但依然是心头宝。",
+    "pos": "n."
+  },
+  {
+    "id": 3081,
+    "word": "compute",
+    "phonetic": "/kəmˈpjuːt/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "大脑或机器飞速运转、精准算账的硬核逻辑",
+      "imagery": "黑客电影里屏幕上滚动的绿色代码，或者面对复杂的数学题时，大脑里无数齿轮转动、最终得出绝对精确数字的那种理性震颤。"
+    },
+    "usages": [
+      {
+        "chunk": "compute the total",
+        "sentence": "Please compute the total cost including tax and shipping.",
+        "translation": "请计算包含税费和运费的总成本。",
+        "role": "计算总数"
+      },
+      {
+        "chunk": "compute a value",
+        "sentence": "The software is designed to compute complex values instantly.",
+        "translation": "这款软件旨在瞬间计算出复杂的数值。",
+        "role": "计算数值"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "commute",
+        "tip": "把 p 换成 m 就成了“通勤（上下班往返）”，这两个词长得太像了，千万别在地铁上把通勤算成 compute。"
+      },
+      {
+        "word": "computer",
+        "tip": "这是它的衍生词“电脑”，也就是负责 compute（计算）的机器。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "compute",
+        "scenario": "偏向使用算法或机器进行高难度、大数据的精确计算。"
+      },
+      {
+        "word": "calculate",
+        "scenario": "最常用的“计算”，涵盖日常生活和数学层面的算账。"
+      }
+    ],
+    "memory_hook": "computer（电脑）去掉 r 就是 compute（动词：计算），电脑干的活就是 compute。",
+    "pos": "v."
+  },
+  {
+    "id": 3082,
+    "word": "cycle",
+    "phonetic": "/ˈsaɪkl/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "周而复始、转个圈又回到原点的自然循环",
+      "imagery": "春生夏长、秋收冬藏的四季更迭，或者自行车轮在柏油路上无休止地转动，一切都在一个固定的圈子里不断重复。"
+    },
+    "usages": [
+      {
+        "chunk": "vicious cycle",
+        "sentence": "We need to break this vicious cycle of working too much and sleeping too little.",
+        "translation": "我们需要打破这种过度工作、睡眠过少的恶性循环。",
+        "role": "恶性循环"
+      },
+      {
+        "chunk": "natural cycle",
+        "sentence": "The seasons change according to a natural cycle.",
+        "translation": "四季遵循着大自然的周期在更迭。",
+        "role": "自然周期"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "circle",
+        "tip": "多了一个 r，意思是静态的“圆圈”，而 cycle 强调动态的“周期、循环”。"
+      },
+      {
+        "word": "psycho",
+        "tip": "发音有点像，意思是“神经病”，千万别把生态循环和精神病联系起来。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cycle",
+        "scenario": "强调按时间或规律不断重复的“周期、循环”。"
+      },
+      {
+        "word": "loop",
+        "scenario": "偏向技术或逻辑上的“循环、闭环”，如代码死循环。"
+      }
+    ],
+    "memory_hook": "cy（谐音“踩”）+ cle（车轮），骑自行车（bicycle）脚一直在踩车轮，转成一个循环（cycle）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3083,
+    "word": "earnest",
+    "phonetic": "/ˈɜːrnɪst/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "不敷衍、不油滑，眼睛里闪烁着极度认真与诚恳的光芒",
+      "imagery": "面试官面前那个坐得笔直、手里紧紧攥着简历、一脸真诚笃定说自己非常热爱这份工作的年轻人，那种绝对走心的态度。"
+    },
+    "usages": [
+      {
+        "chunk": "in earnest",
+        "sentence": "The negotiations began in earnest after the initial pleasantries.",
+        "translation": "寒暄过后，谈判正式且严肃地展开了。",
+        "role": "严肃地、真正地"
+      },
+      {
+        "chunk": "earnest desire",
+        "sentence": "He has an earnest desire to learn and improve every day.",
+        "translation": "他有一种渴望每天学习和进步的诚挚愿望。",
+        "role": "真挚的愿望"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "earnest",
+        "tip": "中间是 rn 而不是 nm，别误拼成 eamest。"
+      },
+      {
+        "word": "eastern",
+        "tip": "字母顺序稍作调整就是“东方的”，两词极易在视觉上混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "earnest",
+        "scenario": "形容人的态度无比真诚、严肃、全情投入，绝非开玩笑。"
+      },
+      {
+        "word": "serious",
+        "scenario": "侧重严肃或情况严重，不一定带有“诚恳”的褒义色彩。"
+      }
+    ],
+    "memory_hook": "ear（耳朵）+ nest（巢穴），像鸟儿在巢穴里竖起耳朵听讲一样“认真、诚恳”。",
+    "pos": "adj."
+  },
+  {
+    "id": 3084,
+    "word": "cold",
+    "phonetic": "/koʊld/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "从指尖一路凉到心里的那种物理低温或人情冷漠",
+      "imagery": "数九寒冬里迎面吹来的凛冽北风，冻得通红发僵的双手，或者面对陌生人时冷冰冰不带一丝温度的眼神。"
+    },
+    "usages": [
+      {
+        "chunk": "catch a cold",
+        "sentence": "Wear a warm coat, or you might catch a cold in this weather.",
+        "translation": "穿件厚外套吧，否则这种天气你可能会感冒。",
+        "role": "感冒"
+      },
+      {
+        "chunk": "cold winter",
+        "sentence": "Animals prepare for the long, cold winter months.",
+        "translation": "动物们为漫长而寒冷的冬日做好了准备。",
+        "role": "寒冬"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gold",
+        "tip": "只把 c 换成了 g，意思就从冰冷的“寒冷”变成了贵气的“黄金”。"
+      },
+      {
+        "word": "bold",
+        "tip": "把 c 换成 b 变成了“大胆的”，对比记忆：大胆的（bold）不怕冷（cold）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cold",
+        "scenario": "最基础的形容词，指温度低，也可形容态度冷淡。"
+      },
+      {
+        "word": "chilly",
+        "scenario": "形容微凉、阴冷，带有一点刺骨但不至于极度严寒的感觉。"
+      }
+    ],
+    "memory_hook": "“扣儿（cold）”掉了，大冬天的没有扣子保暖，冻得直打哆嗦，真冷！",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 3085,
+    "word": "correct",
+    "phonetic": "/kəˈrekt/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "把歪的扶正，指出错误或符合标准",
+      "imagery": "老师拿着红笔在满是红叉的试卷上逐字批改，把不标准的地方全部修正过来。"
+    },
+    "usages": [
+      {
+        "chunk": "correct mistakes",
+        "sentence": "It is important to correct mistakes early in the learning process.",
+        "translation": "在学习过程中尽早纠正错误是很重要的。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "the correct answer",
+        "sentence": "Can you tell me if this is the correct answer?",
+        "translation": "你能告诉我是不是这个正确的答案吗？",
+        "role": "修饰名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "collect",
+        "tip": "把 l 换成 r。collect 是收集，correct 是纠正。"
+      },
+      {
+        "word": "connect",
+        "tip": "n 变 r。connect 是连接，correct 是正确。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "correct",
+        "scenario": "最日常、通用的“正确”或“纠正”。"
+      },
+      {
+        "word": "right",
+        "scenario": "更口语化，既能表示正确，也能表示对错的对。"
+      },
+      {
+        "word": "accurate",
+        "scenario": "强调数据、计算等精准无误的高级词汇。"
+      }
+    ],
+    "memory_hook": "联想：cor（共同）+ rect（直）。大家一起把弯曲的东西拉直，就是正确和纠正。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 3086,
+    "word": "dad",
+    "phonetic": "/dæd/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "家里那个最亲切、最贴地的爸爸",
+      "imagery": "小时候骑在爸爸肩膀上抓他头发，厨房里传来他系着围裙做饭的声音。"
+    },
+    "usages": [
+      {
+        "chunk": "my dad",
+        "sentence": "My dad taught me how to ride a bike when I was six.",
+        "translation": "我爸爸在我六岁时教我骑自行车。",
+        "role": "主语常用"
+      },
+      {
+        "chunk": "ask dad",
+        "sentence": "If you want to go, you need to ask dad first.",
+        "translation": "如果你想去，得先问问爸爸。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bad",
+        "tip": "首字母 b 换成 d。bad 是坏的，dad 是爸爸。"
+      },
+      {
+        "word": "day",
+        "tip": "结尾不同。day 是日子，dad 是爸爸。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dad",
+        "scenario": "最亲切的日常称呼。"
+      },
+      {
+        "word": "father",
+        "scenario": "更正式或书面化的父亲。"
+      },
+      {
+        "word": "daddy",
+        "scenario": "小孩子的撒娇称呼。"
+      }
+    ],
+    "memory_hook": "全球婴儿发音的第一个叠音大多是da，所以爸爸的发音天生就这么亲切好记。",
+    "pos": "n."
+  },
+  {
+    "id": 3087,
+    "word": "cherish",
+    "phonetic": "/ˈtʃerɪʃ/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "把喜欢的东西小心翼翼地捧在手心里珍视",
+      "imagery": "双手捧着外婆留下的老旧怀表，生怕有一点磕碰，满眼都是不舍与温柔。"
+    },
+    "usages": [
+      {
+        "chunk": "cherish every moment",
+        "sentence": "We should cherish every moment spent with our family.",
+        "translation": "我们应该珍惜和家人在一起的每一个时刻。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "cherish the memory",
+        "sentence": "I will always cherish the memory of our first trip.",
+        "translation": "我会永远珍藏我们第一次旅行的回忆。",
+        "role": "情感表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cherry",
+        "tip": "结尾是 ry 而非 sh。cherry 是樱桃，cherish 是珍惜。"
+      },
+      {
+        "word": "perish",
+        "tip": "词尾相同，首字母 p 换成 ch。perish 是毁灭，cherish 是珍爱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cherish",
+        "scenario": "强调内心的珍爱、视若珍宝。"
+      },
+      {
+        "word": "treasure",
+        "scenario": "把……当成宝藏一样珍视。"
+      },
+      {
+        "word": "value",
+        "scenario": "重视其价值，偏向理性认可。"
+      }
+    ],
+    "memory_hook": "联想：车（ch）上（er）有（i）丝（sh）绸衣服，必须好好珍视。",
+    "pos": "v."
+  },
+  {
+    "id": 3088,
+    "word": "colorful",
+    "phonetic": "/ˈkʌləfl/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "五颜六色、热闹又生动的画面感",
+      "imagery": "走在充满涂鸦的街头，周围是红黄蓝绿的霓虹灯，空气中都弥漫着欢快的气息。"
+    },
+    "usages": [
+      {
+        "chunk": "colorful life",
+        "sentence": "She lives a colorful life full of travel and art.",
+        "translation": "她过着充满旅行和艺术的丰富多彩的生活。",
+        "role": "修饰名词"
+      },
+      {
+        "chunk": "colorful flowers",
+        "sentence": "The garden is full of colorful flowers in spring.",
+        "translation": "春天公园里开满了五颜六色的花朵。",
+        "role": "主谓表语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "careful",
+        "tip": "小心把 color 看成 care。careful 是小心的，colorful 是多彩的。"
+      },
+      {
+        "word": "cheerful",
+        "tip": "结构相似但词根是 cheer。cheerful 是高兴的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "colorful",
+        "scenario": "色彩斑斓的，引申为丰富有趣的。"
+      },
+      {
+        "word": "vibrant",
+        "scenario": "充满活力的、鲜艳的。"
+      },
+      {
+        "word": "bright",
+        "scenario": "明亮的、色彩鲜明的。"
+      }
+    ],
+    "memory_hook": "color（颜色）+ ful（充满的），满眼都是颜色，就是五彩缤纷。",
+    "pos": "adj."
+  },
+  {
+    "id": 3089,
+    "word": "designer",
+    "phonetic": "/dɪˈzaɪnə(r)/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "每天在图纸和电脑前折腾美感和创意的造物者",
+      "imagery": "一个扎着丸子头的年轻人坐在工作台前，对着电脑屏幕上的服装草图反复修改线条。"
+    },
+    "usages": [
+      {
+        "chunk": "fashion designer",
+        "sentence": "She works as a fashion designer in Milan.",
+        "translation": "她在米兰当一名时装设计师。",
+        "role": "职业身份"
+      },
+      {
+        "chunk": "interior designer",
+        "sentence": "We hired an interior designer for our new house.",
+        "translation": "我们为新房子请了一位室内设计师。",
+        "role": "主宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "resign",
+        "tip": "字母重组但完全不同意。designer 是设计师，resign 是辞职。"
+      },
+      {
+        "word": "dense",
+        "tip": "拼写有混淆可能，dense 是稠密的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "designer",
+        "scenario": "泛指各行各业的设计人员。"
+      },
+      {
+        "word": "architect",
+        "scenario": "专门设计建筑物的建筑师。"
+      },
+      {
+        "word": "creator",
+        "scenario": "更宏观的创作者、造物主。"
+      }
+    ],
+    "memory_hook": "design（设计）+ er（人），搞设计的那个人就是设计师。",
+    "pos": "n."
+  },
+  {
+    "id": 3090,
+    "word": "dancer",
+    "phonetic": "/ˈdɑːnsə(r)/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "用肢体和音乐讲故事的翩翩起舞者",
+      "imagery": "聚光灯下，舞者脚尖立起，身姿轻盈地在舞台中央旋转跳跃，带起一阵优雅的风。"
+    },
+    "usages": [
+      {
+        "chunk": "professional dancer",
+        "sentence": "Becoming a professional dancer requires years of hard training.",
+        "translation": "成为一名专业舞者需要多年刻苦的训练。",
+        "role": "职业身份"
+      },
+      {
+        "chunk": "backup dancer",
+        "sentence": "The pop star performed on stage with four backup dancers.",
+        "translation": "这位流行歌星和四个伴舞在舞台上表演。",
+        "role": "主谓搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "danger",
+        "tip": "nc 变成 ng。danger 是危险，dancer 是舞者。"
+      },
+      {
+        "word": "doner",
+        "tip": "拼写相似，常见于土耳其烤肉 kebab。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dancer",
+        "scenario": "跳舞的人，通称。"
+      },
+      {
+        "word": "ballet dancer",
+        "scenario": "特指跳芭蕾的舞者。"
+      },
+      {
+        "word": "performer",
+        "scenario": "泛指舞台表演者。"
+      }
+    ],
+    "memory_hook": "dance（跳舞）+ er（人），在台跳舞的人就是舞者。",
+    "pos": "n."
+  },
+  {
+    "id": 3091,
+    "word": "delete",
+    "phonetic": "/dɪˈliːt/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "狠狠按下键盘上的退格或删除键，让它彻底消失",
+      "imagery": "选中手机相册里那张模糊的照片，手指果断点下红色的删除按钮，瞬间清空。"
+    },
+    "usages": [
+      {
+        "chunk": "delete files",
+        "sentence": "Make sure to back up your data before you delete files.",
+        "translation": "在删除文件之前，确保备份你的数据。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "delete an account",
+        "sentence": "It is surprisingly hard to completely delete an account online.",
+        "translation": "在网上彻底注销一个账号难得让人意外。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "delicate",
+        "tip": "前缀一样但意思完全不同。delicate 是精致脆弱的。"
+      },
+      {
+        "word": "debate",
+        "tip": "b 换成 l。debate 是辩论，delete 是删除。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "delete",
+        "scenario": "电脑和日常中最通用的删除。"
+      },
+      {
+        "word": "remove",
+        "scenario": "移除、拿掉，范围更广。"
+      },
+      {
+        "word": "erase",
+        "scenario": "像用橡皮擦一样彻底抹去痕迹。"
+      }
+    ],
+    "memory_hook": "联想：de（去掉）+ lete（类似let让它走），让它离开并去掉，就是删除。",
+    "pos": "v."
+  },
+  {
+    "id": 3092,
+    "word": "chest",
+    "phonetic": "/tʃest/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "身体正面的胸膛，或者装秘密的大木箱",
+      "imagery": "运动过后大口喘气，起伏宽阔的胸膛；或者海盗电影里打开满是金币的沉重木箱。"
+    },
+    "usages": [
+      {
+        "chunk": "pain in the chest",
+        "sentence": "He felt a sharp pain in the chest and went to see a doctor.",
+        "translation": "他觉得胸口一阵剧痛，便去看医生了。",
+        "role": "身体部位"
+      },
+      {
+        "chunk": "treasure chest",
+        "sentence": "The kids pretended they had found a hidden treasure chest.",
+        "translation": "孩子们假装他们找到了一个藏宝箱。",
+        "role": "物品搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chess",
+        "tip": "st 变成 ss。chess 是国际象棋，chest 是胸口/箱子。"
+      },
+      {
+        "word": "jest",
+        "tip": "ch 变成 j。jest 是开玩笑。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chest",
+        "scenario": "人的胸腔上部或大箱子。"
+      },
+      {
+        "word": "breast",
+        "scenario": "更偏向生理或乳房部位。"
+      },
+      {
+        "word": "box",
+        "scenario": "普通的小盒子。"
+      }
+    ],
+    "memory_hook": "联想：车（ch）挂二档（est），开胸而过。或者记“胸口藏着一个宝箱”。",
+    "pos": "n."
+  },
+  {
+    "id": 3093,
+    "word": "diplomat",
+    "phonetic": "/ˈdɪpləmæt/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "谈判桌上笑里藏刀、左右逢源的官方外交官",
+      "imagery": "西装革履的男女在明亮的使馆大厅里优雅碰杯，用滴水不漏的话语在国际博弈中周旋。"
+    },
+    "usages": [
+      {
+        "chunk": "career diplomat",
+        "sentence": "He spent thirty years as a career diplomat representing his country.",
+        "translation": "他作为职业外交官代表国家度过了三十年生涯。",
+        "role": "职业身份"
+      },
+      {
+        "chunk": "diplomat's skill",
+        "sentence": "Dealing with angry customers requires the patience of a diplomat.",
+        "translation": "应付生气的客户需要外交官般的耐性。",
+        "role": "比喻用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dermatologist",
+        "tip": "字形极长且容易眼花，那是皮肤科医生。"
+      },
+      {
+        "word": "dilemma",
+        "tip": "前缀有点像，dilemma 是进退两难的困境。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "diplomat",
+        "scenario": "代表国家处理外交事务的官员。"
+      },
+      {
+        "word": "ambassador",
+        "scenario": "特命全权大使，级别更高。"
+      },
+      {
+        "word": "negotiator",
+        "scenario": "侧重于谈判桌上的谈判专家。"
+      }
+    ],
+    "memory_hook": "di（双重）+plo（折叠）+mat（垫子），外交官说话总是折叠两面、滴水不漏。",
+    "pos": "n."
+  },
+  {
+    "id": 3094,
+    "word": "Christian",
+    "phonetic": "/ˈkrɪstʃən/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "信奉基督、胸前划十字的基督教徒",
+      "imagery": "周日清晨阳光洒满教堂的彩色玻璃，信徒们安静地坐在木椅上低头虔诚祷告。"
+    },
+    "usages": [
+      {
+        "chunk": "Christian church",
+        "sentence": "They got married in a historic Christian church downtown.",
+        "translation": "他们市中心一座历史悠久的基督教堂里结了婚。",
+        "role": "修饰名词"
+      },
+      {
+        "chunk": "Christian name",
+        "sentence": "In English, your Christian name usually means your first name.",
+        "translation": "在英语中，你的洗礼名（教名）通常指你的名。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "Christmas",
+        "tip": "tian 变成 mas。Christmas 是圣诞节，Christian 是基督徒。"
+      },
+      {
+        "word": "curtain",
+        "tip": "形近易混，curtain 是窗帘。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "Christian",
+        "scenario": "泛指基督教信仰者。"
+      },
+      {
+        "word": "believer",
+        "scenario": "泛指任何宗教的信徒。"
+      },
+      {
+        "word": "Catholic",
+        "scenario": "更具体的天主教徒。"
+      }
+    ],
+    "memory_hook": "Christ（基督）后面加 ian（……的人），合起来就是信奉基督的基督徒。",
+    "pos": "n. / adj."
   }
 ]
