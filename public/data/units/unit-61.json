@@ -1102,5 +1102,1153 @@
     ],
     "memory_hook": "象形联想：一把锋利的剪刀张开嘴（c），咔嚓一声把东西一刀两断（ut）。",
     "pos": "v. / n."
+  },
+  {
+    "id": 3025,
+    "word": "donkey",
+    "phonetic": "/ˈdɒŋki/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "又倔又干活的毛驴，常用来代指固执或吃力不讨好的人。",
+      "imagery": "烈日下驮着重物一步步死倔前行的灰色毛驴，耳朵长长，不管你怎么鞭策它都一脸“我就不走”的表情。"
+    },
+    "usages": [
+      {
+        "chunk": "stubborn as a donkey",
+        "sentence": "He is as stubborn as a donkey when it comes to changing his mind.",
+        "translation": "说到改变主意，他倔得像头驴。",
+        "role": "比喻用法"
+      },
+      {
+        "chunk": "work like a donkey",
+        "sentence": "She works like a donkey every single day without complaining.",
+        "translation": "她每天像毛驴一样拼命干活，从不抱怨。",
+        "role": "日常口语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "monkey",
+        "tip": "把 d 换成 m 就成了猴子，尾巴变短但灵活性大增。"
+      },
+      {
+        "word": "don",
+        "tip": "去掉 key 就是大学导师或黑手党头目，别和毛驴搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "donkey",
+        "scenario": "指真实的动物或比喻人极其固执、吃苦耐劳。"
+      },
+      {
+        "word": "mule",
+        "scenario": "骡子，比 donkey 更强调暴脾气和不可理喻的固执。"
+      }
+    ],
+    "memory_hook": "驴子(donkey)背着钥匙(key)去开门，结果半路耍脾气死活不走了。",
+    "pos": "n."
+  },
+  {
+    "id": 3026,
+    "word": "dose",
+    "phonetic": "/dəʊs/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "一次性吃下去的药剂或某种猛烈的刺激分量。",
+      "imagery": "护士拿着小药杯，里面装着精准倒好的一小口深褐色苦药水，这就是你今天必须承受的一“剂”分量。"
+    },
+    "usages": [
+      {
+        "chunk": "a heavy dose of",
+        "sentence": "The movie gave him a heavy dose of reality.",
+        "translation": "这部电影让他狠狠地体验了一把现实的残酷。",
+        "role": "抽象比喻"
+      },
+      {
+        "chunk": "take a dose",
+        "sentence": "Remember to take this dose of medicine after meals.",
+        "translation": "记得饭后服用这剂药。",
+        "role": "医疗日常"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "does",
+        "tip": "do 的第三人称单数，读音完全不同，一个是/dəʊs/，一个是/dʌz/。"
+      },
+      {
+        "word": "dose",
+        "tip": "结尾是 se 而不是 ce，千万别写成 doce。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dose",
+        "scenario": "侧重医学上的药量或某种体验的“一剂”。"
+      },
+      {
+        "word": "portion",
+        "scenario": "侧重食物或整体被分割开的“一份”。"
+      }
+    ],
+    "memory_hook": "喝药要对(do)得起色(se)彩，每次只喝固定的一剂(dose)。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3027,
+    "word": "duck",
+    "phonetic": "/dʌk/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "水面嘎嘎叫的鸭子，动词时指瞬间缩头躲避飞来的横祸。",
+      "imagery": "胖乎乎的鸭子在水里优哉游哉，突然头上飞过一个网球，它本能地把脖子往水里一缩，完美避开。"
+    },
+    "usages": [
+      {
+        "chunk": "duck down",
+        "sentence": "I had to duck down quickly so nobody could see me.",
+        "translation": "我不得不迅速蹲下藏好，免得被人看见。",
+        "role": "动作描写"
+      },
+      {
+        "chunk": "sitting duck",
+        "sentence": "Without any backup, our team was a sitting duck.",
+        "translation": "没有任何支援，我们队成了任人宰割的活靶子。",
+        "role": "经典俗语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dark",
+        "tip": "把 u 换成 ar 就变成了黑暗，鸭子在黑夜里可看不清路。"
+      },
+      {
+        "word": "deck",
+        "tip": "甲板，把 u 换成 e 就从动物变成了轮船的一部分。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "duck",
+        "scenario": "指动物鸭子，或敏捷地“低头躲闪”。"
+      },
+      {
+        "word": "dodge",
+        "scenario": "强调侧身闪避、灵活走位躲开攻击。"
+      }
+    ],
+    "memory_hook": "打(du)球太快(ck)了，快蹲下像鸭子(duck)一样缩头！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3028,
+    "word": "cigar",
+    "phonetic": "/sɪˈɡɑː(r)/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "大佬嘴里叼着的那支粗壮浓烈的雪茄烟。",
+      "imagery": "老电影里黑帮大佬坐在皮沙发上，手里转着粗大黝黑的雪茄，吐出一团团浓密沉稳的蓝灰色烟雾。"
+    },
+    "usages": [
+      {
+        "chunk": "smoke a cigar",
+        "sentence": "He likes to celebrate big deals by smoking a fine cigar.",
+        "translation": "他喜欢抽上一支好雪茄来庆祝大买卖成交。",
+        "role": "商务生活"
+      },
+      {
+        "chunk": "cigar box",
+        "sentence": "The old letters were safely kept in a wooden cigar box.",
+        "translation": "那些旧信件被安全地保存在一个木制雪茄盒里。",
+        "role": "物品描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cigarette",
+        "tip": "这是细细的卷烟，比 cigar 贵重且体型大得多，别混淆。"
+      },
+      {
+        "word": "garlic",
+        "tip": "大蒜，词尾有 gar 但意思差了十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cigar",
+        "scenario": "专指纯烟叶卷成的粗大雪茄。"
+      },
+      {
+        "word": "smoke",
+        "scenario": "口语中泛指吸烟的动作或烟草制品。"
+      }
+    ],
+    "memory_hook": "西瓜(ci)不热(gar)，大佬正悠闲地抽着雪茄(cigar)。",
+    "pos": "n."
+  },
+  {
+    "id": 3029,
+    "word": "close",
+    "phonetic": "/kləʊs/ (adj.) /kləʊz/ (v.)",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "把门关上，或者形容两人的关系近得像连体婴。",
+      "imagery": "双手把窗户“咔哒”一声合上（动词），或者两个好朋友脸贴着脸、无话不谈的紧密感（形容词）。"
+    },
+    "usages": [
+      {
+        "chunk": "close friend",
+        "sentence": "She is one of my closest friends from high school.",
+        "translation": "她是我高中时最要好的朋友之一。",
+        "role": "社交高频"
+      },
+      {
+        "chunk": "close the door",
+        "sentence": "Please close the door gently as you leave.",
+        "translation": "离开时请随手轻轻关上门。",
+        "role": "日常指令"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clothes",
+        "tip": "衣服，比 close 多了 th，千万别把动词词尾当成衣服。"
+      },
+      {
+        "word": "loss",
+        "tip": "损失，只有开头的辅音不同，意思完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "close",
+        "scenario": "既可表示物理距离近，也可表示关系铁。"
+      },
+      {
+        "word": "shut",
+        "scenario": "更粗鲁或生硬地“啪”地关上。"
+      }
+    ],
+    "memory_hook": "关系很亲近(close)，所以才敢当面把门关上(close)不让你进。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 3030,
+    "word": "dialog",
+    "phonetic": "/ˈdaɪəlɒɡ/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "两个人或多方坐下来面对面的对话、交流。",
+      "imagery": "剧本里写着 A 和 B 的一问一答台词，或者两个部门领导在桌前严肃交谈的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "open a dialog",
+        "sentence": "Both sides agreed to open a dialog to resolve the conflict.",
+        "translation": "双方同意开展对话以解决冲突。",
+        "role": "政治/正式"
+      },
+      {
+        "chunk": "in dialog with",
+        "sentence": "We are currently in dialog with potential investors.",
+        "translation": "我们目前正与潜在投资者保持沟通。",
+        "role": "商务沟通"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dial",
+        "tip": "电话拨号盘，dialog 前半部分像 dial，但后面多了一个 log（日志/记录）。"
+      },
+      {
+        "word": "diary",
+        "tip": "日记，别把 dialog 的 log 记成写日记的 ry。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dialog",
+        "scenario": "侧重建设性的、平等的交流（美式拼写常用 dialog，英式常用 dialogue）。"
+      },
+      {
+        "word": "conversation",
+        "scenario": "最日常、随意的日常聊天交流。"
+      }
+    ],
+    "memory_hook": "打个电话(dial)写日志(log)，合起来就是两个人的对话(dialog)。",
+    "pos": "n."
+  },
+  {
+    "id": 3031,
+    "word": "clear",
+    "phonetic": "/klɪə(r)/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "看得清清楚楚、毫无杂质的透亮和明白。",
+      "imagery": "暴雨过后，天空蓝得像被水洗过一样，远处的山峰连纹理都一清二楚，脑子里也瞬间开窍了。"
+    },
+    "usages": [
+      {
+        "chunk": "make it clear",
+        "sentence": "I want to make it clear that I had nothing to do with it.",
+        "translation": "我想把话说清楚，这事儿跟我一点关系也没有。",
+        "role": "立场表态"
+      },
+      {
+        "chunk": "clear blue sky",
+        "sentence": "We had a clear blue sky for our weekend camping trip.",
+        "translation": "我们周末去露营时赶上了万里无云的晴空。",
+        "role": "景物描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clean",
+        "tip": "干净，把 r 换成 n 就从“看清/明白”变成了“打扫干净”。"
+      },
+      {
+        "word": "clever",
+        "tip": "聪明，前缀长得像，但意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clear",
+        "scenario": "强调一目了然、通透、无误解。"
+      },
+      {
+        "word": "obvious",
+        "scenario": "显而易见的，傻子都能看出来的。"
+      }
+    ],
+    "memory_hook": "客(c)里(lear)空气真好，连远处的风景都看得清清楚楚(clear)。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 3032,
+    "word": "deadly",
+    "phonetic": "/ˈdedli/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "具有致命危险的，或者像死人一样死寂无趣的。",
+      "imagery": "热带雨林里色彩斑斓的小毒蛇，虽然好看但咬一口就能致命；或者深夜办公室里死一般的寂静。"
+    },
+    "usages": [
+      {
+        "chunk": "deadly weapon",
+        "sentence": "The suspect was arrested for carrying a deadly weapon.",
+        "translation": "嫌疑人因携带致命武器而被捕。",
+        "role": "法律场景"
+      },
+      {
+        "chunk": "deadly silence",
+        "sentence": "A deadly silence fell over the room after the bad news.",
+        "translation": "听到这个坏消息后，房间里陷入了死一般的寂静。",
+        "role": "氛围描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "death",
+        "tip": "死亡的名词形式，deadly 是它的形容词/副词衍生版。"
+      },
+      {
+        "word": "daily",
+        "tip": "每天的，只差一个字母 e，但危险程度天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deadly",
+        "scenario": "强调会致命的、致死的危险。"
+      },
+      {
+        "word": "fatal",
+        "scenario": "常用于正式场合，指造成严重后果或死亡的。"
+      }
+    ],
+    "memory_hook": "死人(dead)加个副词后缀ly，直接变成致命的(deadly)狠角色。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 3033,
+    "word": "damp",
+    "phonetic": "/dæmp/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "摸上去湿漉漉、阴冷不舒服的潮湿感。",
+      "imagery": "南方的回南天，洗完的衣服晾在阳台一个星期都干不了，摸起来手感冰凉粘乎，让人浑身难受。"
+    },
+    "usages": [
+      {
+        "chunk": "damp weather",
+        "sentence": "I hate this damp weather; my joints always hurt.",
+        "translation": "我讨厌这种潮湿的天气，我的关节总是隐隐作痛。",
+        "role": "天气抱怨"
+      },
+      {
+        "chunk": "damp cloth",
+        "sentence": "Wipe the table clean with a damp cloth.",
+        "translation": "用湿布把桌子擦干净。",
+        "role": "家务日常"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lamp",
+        "tip": "台灯，把 d 换成 l 就从湿气变成了光明。"
+      },
+      {
+        "word": "damn",
+        "tip": "粗口感叹词，只差一个字母 p，千万别把潮湿骂出口了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "damp",
+        "scenario": "指微微发潮、不完全湿透的状态。"
+      },
+      {
+        "word": "humid",
+        "scenario": "专门指空气湿度大、闷热潮湿的气候。"
+      }
+    ],
+    "memory_hook": "呆(d)在营地(amp)里，外面下雨潮湿(damp)得衣服都湿透了。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 3034,
+    "word": "clothes",
+    "phonetic": "/kləʊðz/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "挂在衣柜里或穿在身上的各种衣物统称。",
+      "imagery": "换季时堆在床上的成山衣服，羽绒服、衬衫、牛仔裤混在一起，需要一件件叠好放进衣柜。"
+    },
+    "usages": [
+      {
+        "chunk": "put on clothes",
+        "sentence": "Hurry up and put on your clothes; we are going to be late.",
+        "translation": "快点把衣服穿上，我们要迟到了。",
+        "role": "日常动作"
+      },
+      {
+        "chunk": "wash clothes",
+        "sentence": "She spends her Saturday mornings doing laundry and washing clothes.",
+        "translation": "她周六早上用来洗衣服和做家务。",
+        "role": "生活琐事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "close",
+        "tip": "动词或形容词，clothes 后面多了一个 th 和复数 s，读音也带浊化。"
+      },
+      {
+        "word": "cloth",
+        "tip": "不可数名词“布料”，clothes 是做成成品的“衣服”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clothes",
+        "scenario": "最日常、涵盖所有种类的衣物统称。"
+      },
+      {
+        "word": "clothing",
+        "scenario": "更偏向集合名词，常用于商业、服装店标签或统称。"
+      }
+    ],
+    "memory_hook": "关上(close)衣柜门，里面塞满了各种各样的衣服(clothes)。",
+    "pos": "n."
+  },
+  {
+    "id": 3035,
+    "word": "child",
+    "phonetic": "/tʃaɪld/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "纯真无邪的幼小生命，需要被世界温柔托举的小人儿",
+      "imagery": "一个扎着羊角辫、刚学会跑的小家伙，跌跌撞撞地扑进大人展开的温暖怀抱里，眼睛里满是对世界的好奇与清澈。"
+    },
+    "usages": [
+      {
+        "chunk": "like a child",
+        "sentence": "He smiled like a child when he got the new toy.",
+        "translation": "他拿到新玩具时笑得像个孩子。",
+        "role": "比喻用法"
+      },
+      {
+        "chunk": "from a child",
+        "sentence": "She has loved painting from a child.",
+        "translation": "她从小就热爱画画。",
+        "role": "时间起点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chill",
+        "tip": "少了个d，多了一个l。chill是让人发凉的“寒意”，而child是有体温的“孩子”。"
+      },
+      {
+        "word": "chile",
+        "tip": "尾巴是le不是ld，这是南美洲国家“智利”的拼法。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "kid",
+        "scenario": "日常口语中最常用的“小孩”，更随性、亲切。"
+      },
+      {
+        "word": "infant",
+        "scenario": "医学或正式语境中的“婴儿”，通常指一岁以内的小宝。"
+      }
+    ],
+    "memory_hook": "联想记忆：车（ch）里（i）有老邓（ld），快看那车里坐着个可爱的孩子。",
+    "pos": "n."
+  },
+  {
+    "id": 3036,
+    "word": "dive",
+    "phonetic": "/daɪv/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "毫无保留地向下扎入，全身心投入未知的深处",
+      "imagery": "游泳健将站在跳板边缘，双臂一并，像一颗完美的鱼雷瞬间破开水面，水花四溅，整个人融入清凉的蔚蓝之中。"
+    },
+    "usages": [
+      {
+        "chunk": "dive into",
+        "sentence": "Let us dive straight into the main topic.",
+        "translation": "让我们直接切入正题吧。",
+        "role": "深入探讨"
+      },
+      {
+        "chunk": "take a dive",
+        "sentence": "The stock market took a dive this morning.",
+        "translation": "股市今天上午暴跌了。",
+        "role": "数值骤降"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "five",
+        "tip": "头一个字母不同，f是“五”，d是“往下跳”。"
+      },
+      {
+        "word": "dove",
+        "tip": "元音由i变成o，dove是和平的“鸽子”，dive是“潜水”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "plunge",
+        "scenario": "强调毫无准备地猛烈下坠或一头扎进。"
+      },
+      {
+        "word": "immerse",
+        "scenario": "强调长时间沉浸在某种状态或液体中。"
+      }
+    ],
+    "memory_hook": "读音像“呆服”，在水里呆服了就只能一个猛子扎下去潜水。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3037,
+    "word": "drop",
+    "phonetic": "/drɒp/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "重力失控的瞬间，有什么东西从指缝间滑落坠地",
+      "imagery": "刚洗完手，一颗晶莹的水珠从指尖不受控制地滴落，啪嗒一声砸在洗手池底，泛起一圈极小的涟漪后消失不见。"
+    },
+    "usages": [
+      {
+        "chunk": "drop by",
+        "sentence": "Feel free to drop by my office tomorrow.",
+        "translation": "明天有空顺便来我办公室坐坐。",
+        "role": "顺便拜访"
+      },
+      {
+        "chunk": "a drop in the ocean",
+        "sentence": "This money is just a drop in the ocean.",
+        "translation": "这点钱不过是沧海一粟。",
+        "role": "杯水车薪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "prop",
+        "tip": "首字母p是“道具/支撑”，d则是向下掉落。"
+      },
+      {
+        "word": "crop",
+        "tip": "首字母c是农田里的“庄稼”，drop是掉落。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fall",
+        "scenario": "通用的“落下、跌落”，范围最广。"
+      },
+      {
+        "word": "release",
+        "scenario": "强调主动松手释放，带有掌控感。"
+      }
+    ],
+    "memory_hook": "联想“兜儿跑（drop）”了，口袋没扎紧，东西从兜儿里掉跑了。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3038,
+    "word": "corridor",
+    "phonetic": "/ˈkɒrɪdɔː(r)/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "两旁林立着无数扇门的狭长通道，通往未知房间",
+      "imagery": "深夜静悄悄的酒店走廊里，头顶的壁灯散发着昏黄的光，两侧是一道道紧闭的房门，脚踩在地毯上几乎听不到脚步声。"
+    },
+    "usages": [
+      {
+        "chunk": "down the corridor",
+        "sentence": "His office is just down the corridor.",
+        "translation": "他的办公室就在这条走廊的尽头不远处。",
+        "role": "方位指引"
+      },
+      {
+        "chunk": "economic corridor",
+        "sentence": "The two countries plan to build an economic corridor.",
+        "translation": "两国计划共建经济走廊。",
+        "role": "宏观交通"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "odor",
+        "tip": "词尾像但意思是“气味”，corridor有长长的双r拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hallway",
+        "scenario": "更口语化，常指住宅或学校内部的过道。"
+      },
+      {
+        "word": "passage",
+        "scenario": "强调连接两地或两室的狭长通道。"
+      }
+    ],
+    "memory_hook": "谐音“靠丽多”，靠着美丽的长廊走道散步，两边全是房间门。",
+    "pos": "n."
+  },
+  {
+    "id": 3039,
+    "word": "dark",
+    "phonetic": "/dɑːk/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "光线被彻底吞噬的夜幕，藏着所有看不清的秘密",
+      "imagery": "夜里突然停电，房间里瞬间失去了所有光源，浓稠的黑暗从四面八方涌来，只能借着窗外微弱的月光摸索着前进。"
+    },
+    "usages": [
+      {
+        "chunk": "in the dark",
+        "sentence": "We are still completely in the dark about the plan.",
+        "translation": "我们对这个计划至今还完全蒙在鼓里。",
+        "role": "毫不知情"
+      },
+      {
+        "chunk": "after dark",
+        "sentence": "It is not safe to walk here after dark.",
+        "translation": "天黑之后在这里走路不太安全。",
+        "role": "夜幕降临后"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bark",
+        "tip": "把d换成b，就成了小狗的“叫声”或树的“树皮”。"
+      },
+      {
+        "word": "dart",
+        "tip": "把k换成t，就成了飞镖游戏里的“飞镖”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dim",
+        "scenario": "形容光线昏暗、微弱，没完全黑透。"
+      },
+      {
+        "word": "gloomy",
+        "scenario": "形容阴沉、昏暗，常用来形容天气或压抑的心情。"
+      }
+    ],
+    "memory_hook": "联想“呆（da）客（rk）”，呆头呆客的黑衣人总是潜伏在黑暗中。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 3040,
+    "word": "Christmas",
+    "phonetic": "/ˈkrɪsməs/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "飘着雪花的冬日节日，空气中弥漫着姜饼与爱的温暖",
+      "imagery": "温暖的壁炉旁竖着一棵挂满彩灯的圣诞树，袜子里塞满了礼物，窗外正纷纷扬扬地飘着雪花，一家人围坐在一起欢笑。"
+    },
+    "usages": [
+      {
+        "chunk": "Merry Christmas",
+        "sentence": "Merry Christmas and a Happy New Year!",
+        "translation": "圣诞快乐，新年快乐！",
+        "role": "节日祝福"
+      },
+      {
+        "chunk": "Christmas tree",
+        "sentence": "The kids are decorating the Christmas tree.",
+        "translation": "孩子们正在装饰圣诞树。",
+        "role": "节日物件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "Christ",
+        "tip": "词根是基督，Christmas就是基督的弥撒日（注意t虽然写了但通常不发音）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "Xmas",
+        "scenario": "非正式缩写，常用于商业广告或短信中。"
+      }
+    ],
+    "memory_hook": "拆解记忆：Christ（基督）+ mas（弥撒），基督降生的盛大弥撒节日。",
+    "pos": "n."
+  },
+  {
+    "id": 3041,
+    "word": "climb",
+    "phonetic": "/klaɪm/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "手脚并用向上攀爬，每一步都在挑战重力的极限",
+      "imagery": "一个登山者正紧紧抠住垂直岩壁上的岩石缝隙，肌肉紧绷，汗水顺着脸颊滑落，咬着牙一点点向山顶的高处挪动。"
+    },
+    "usages": [
+      {
+        "chunk": "climb up",
+        "sentence": "The cat managed to climb up the tall tree.",
+        "translation": "那只猫设法爬上了高树。",
+        "role": "向上攀登"
+      },
+      {
+        "chunk": "climb the ladder",
+        "sentence": "He worked hard to climb the corporate ladder.",
+        "translation": "他努力工作以在职场中步步高升。",
+        "role": "职位晋升"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "crime",
+        "tip": "把l换成r，climb是健康的“爬山”，crime是违法的“犯罪”。"
+      },
+      {
+        "word": "chime",
+        "tip": "把lb换成m，chime是钟表的“钟声”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "scale",
+        "scenario": "强调像攀登悬崖峭壁一样艰难地翻越。"
+      },
+      {
+        "word": "mount",
+        "scenario": "多用于骑上马背或登上高台、山峰。"
+      }
+    ],
+    "memory_hook": "注意字母b不发音！联想：客（c）来（l）一（i）米（m）高的台阶，得手脚并用爬上去。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3042,
+    "word": "cosmetic",
+    "phonetic": "/kɒzˈmetɪk/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "抹在脸上修饰容颜的粉黛，为生活添上一抹精致的伪装",
+      "imagery": "精致的梳妆台上摆满了瓶瓶罐罐，女孩正仔细地对着镜子刷着睫毛膏、涂抹口红，用色彩让面容焕发出自信的光彩。"
+    },
+    "usages": [
+      {
+        "chunk": "cosmetic surgery",
+        "sentence": "She decided to undergo cosmetic surgery.",
+        "translation": "她决定去做整容手术。",
+        "role": "医美整形"
+      },
+      {
+        "chunk": "cosmetic changes",
+        "sentence": "These are only cosmetic changes, nothing fundamental.",
+        "translation": "这些只是表面上的修饰，没有根本改变。",
+        "role": "表面功夫"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cosmic",
+        "tip": "少了met，cosmic是宏大的“宇宙的”，cosmetic是“化妆品的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "makeup",
+        "scenario": "日常最常用的“化妆品、彩妆”。"
+      },
+      {
+        "word": "superficial",
+        "scenario": "形容仅仅停留在表面的、不深刻的。"
+      }
+    ],
+    "memory_hook": "联想：靠死美特（cosmetic），为了美丽靠化妆品来死撑和修饰。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 3043,
+    "word": "dominate",
+    "phonetic": "/ˈdɒmɪneɪt/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "以绝对实力压制全场，成为无可撼动的主宰",
+      "imagery": "篮球场上的超级巨星全场飞奔，连续抢断、暴扣，一个人盘活了整场比赛，眼神里透着舍我其谁的霸气，把对手完全压制。"
+    },
+    "usages": [
+      {
+        "chunk": "dominate the game",
+        "sentence": "Our team completely dominated the game from start to finish.",
+        "translation": "我们队从头到尾完全掌控了整场比赛。",
+        "role": "主导比赛"
+      },
+      {
+        "chunk": "dominate the conversation",
+        "sentence": "He tends to dominate every conversation at the dinner table.",
+        "translation": "他总是在饭桌上滔滔不绝，主导所有谈话。",
+        "role": "垄断话题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "donate",
+        "tip": "少了一个mi，donate是慷慨解囊的“捐赠”，dominate是强势的“统治”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "control",
+        "scenario": "强调日常的管理和控制，语气相对温和。"
+      },
+      {
+        "word": "rule",
+        "scenario": "多用于政治或君主对国家、臣民的统治。"
+      }
+    ],
+    "memory_hook": "联想：“大米（domi）内（nate）特”，在家里大米都是由我特权来统治和支配的。",
+    "pos": "v."
+  },
+  {
+    "id": 3044,
+    "word": "condemn",
+    "phonetic": "/kənˈdem/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "站在道德制高点上，给予毫不留情的严厉谴责与判决",
+      "imagery": "法庭上法官表情严肃，手握法槌重重落下，宣读着对罪犯不可饶恕的严厉判决，台下所有人都投去了愤怒和谴责的目光。"
+    },
+    "usages": [
+      {
+        "chunk": "condemn violence",
+        "sentence": "Leaders from around the world strongly condemn the act of violence.",
+        "translation": "世界各国领导人强烈谴责这一暴力行为。",
+        "role": "强烈谴责"
+      },
+      {
+        "chunk": "be condemned to",
+        "sentence": "His injury condemned him to a wheelchair for life.",
+        "translation": "他的受伤注定使他终身与轮椅为伴。",
+        "role": "命运判处"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contemn",
+        "tip": "把d换成t，contemn表示带有轻蔑的“鄙视”，condemn则是正式的“谴责/判罪”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "criticize",
+        "scenario": "日常的“批评、挑剔”，语气比condemn轻得多。"
+      },
+      {
+        "word": "denounce",
+        "scenario": "公开的、严厉的谴责与声讨。"
+      }
+    ],
+    "memory_hook": "注意字母n后面跟着m且b不发音！联想：啃（con）得闷（dem），坏事做尽被人揪出来在闷声中严厉谴责。",
+    "pos": "v."
+  },
+  {
+    "id": 3045,
+    "word": "die",
+    "phonetic": "/daɪ/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "生命燃尽或机器彻底歇菜，走向终结",
+      "imagery": "想象手机电量从1%掉到0瞬间黑屏，或者老式蜡烛油尽灯枯最后一缕青烟熄灭。不仅是生物死亡，所有运转的东西彻底趴窝都能用它。"
+    },
+    "usages": [
+      {
+        "chunk": "die of",
+        "sentence": "He was on the verge of dying of laughter.",
+        "translation": "他当时快要笑死了。",
+        "role": "死于某种原因"
+      },
+      {
+        "chunk": "die down",
+        "sentence": "We waited for the wind to die down.",
+        "translation": "我们等风势渐渐平息下来。",
+        "role": "逐渐减弱平息"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dye",
+        "tip": "多了一个y代表颜料的颜色。dye是染色，die是死亡，千万别把头发染死了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "die",
+        "scenario": "最通用、直接的词，人和机器停止运作时都能用。"
+      },
+      {
+        "word": "expire",
+        "scenario": "带点官方、正式感，常指合同、护照或酸奶过了有效期。"
+      }
+    ],
+    "memory_hook": "死（die）字太短，就像生命戛然而止，连字母都只有三个。",
+    "pos": "v."
+  },
+  {
+    "id": 3046,
+    "word": "congress",
+    "phonetic": "/ˈkɑːŋɡrəs/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "大佬们聚在一起开的大型高层闭门会议",
+      "imagery": "长长的一张会议桌两边坐满了西装革履的代表，大家举手投票争论国家大事，透着一股严肃宏大的官方议事大厅味道。"
+    },
+    "usages": [
+      {
+        "chunk": "US Congress",
+        "sentence": "The bill was finally passed by Congress.",
+        "translation": "这项法案最终通过了国会审批。",
+        "role": "美国国会"
+      },
+      {
+        "chunk": "attend a congress",
+        "sentence": "She went to Geneva to attend an international medical congress.",
+        "translation": "她去日内瓦参加了一个国际医学大会。",
+        "role": "大型行业大会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cypress",
+        "tip": "把ngr换成pr就变成了柏树，别在国会大厦外面数树叶。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "congress",
+        "scenario": "尤指国家最高立法机关（如美国国会）或大型国际学术会议。"
+      },
+      {
+        "word": "conference",
+        "scenario": "日常工作中更常见的普通商业或学术会议。"
+      }
+    ],
+    "memory_hook": "con（共同）+ gress（走），大家一起走到同一个大厅开会，这就是国会或代表大会。",
+    "pos": "n."
+  },
+  {
+    "id": 3047,
+    "word": "deficiency",
+    "phonetic": "/dɪˈfɪʃnsi/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "身体缺营养或系统有漏洞，总之就是不够用",
+      "imagery": "想象体检报告上被红笔重重圈出的某项数值，低于及格线一大截，身体或者机制明显短了一截、空了一块。"
+    },
+    "usages": [
+      {
+        "chunk": "iron deficiency",
+        "sentence": "She felt tired all the time due to iron deficiency.",
+        "translation": "因为缺铁，她总是觉得浑身乏力。",
+        "role": "铁质缺乏"
+      },
+      {
+        "chunk": "dietary deficiency",
+        "sentence": "Vitamin deficiencies can lead to various health problems.",
+        "translation": "维生素缺乏会导致各种健康问题。",
+        "role": "营养素缺乏"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "efficiency",
+        "tip": "前缀从de（缺乏）换成ef（高效），意思直接从赤字变成效率，天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "deficiency",
+        "scenario": "侧重长期的缺乏、不足或内在缺陷（常用于营养、性能）。"
+      },
+      {
+        "word": "shortage",
+        "scenario": "侧重短期的物资、人手短缺（如水荒、米荒）。"
+      }
+    ],
+    "memory_hook": "de（向下）+ fici（做，制造）+ ency，做出来的东西不够用，制造了赤字和缺陷。",
+    "pos": "n."
+  },
+  {
+    "id": 3048,
+    "word": "drift",
+    "phonetic": "/drɪft/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "没绑安全绳似的不受控随风随水到处飘",
+      "imagery": "一片落叶在水面上打着旋儿顺流而下，或者雪花在风中毫无目的地漫天乱飘。人没目标随波逐流也是这感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "drift apart",
+        "sentence": "Over the years, the old friends slowly drifted apart.",
+        "translation": "这些年来，老朋友们慢慢疏远了。",
+        "role": "关系渐行渐远"
+      },
+      {
+        "chunk": "drift snow",
+        "sentence": "The wind caused the snow to drift across the road.",
+        "translation": "风把雪吹得到处堆积在路面上。",
+        "role": "雪被吹积"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "draft",
+        "tip": "draft有a字母是草稿、征兵，drift有i字母是漂移，赛车手漂移（drift）时靠灵感（draft）可不行。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "drift",
+        "scenario": "强调无动力地随波逐流或自然飘动。"
+      },
+      {
+        "word": "float",
+        "scenario": "强调浮在水面或空中，不一定在移动。"
+      }
+    ],
+    "memory_hook": "开车漂移（drift）就像树叶在风中随风飘散，主打一个不受控制。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3049,
+    "word": "decelerate",
+    "phonetic": "/diːˈseləreɪt/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "踩下刹车，让速度慢下来",
+      "imagery": "开车上高速准备下匝道，脚从油门移到刹车踏板上，车身往前一沉，仪表盘上的时速数字从120一路掉到40。"
+    },
+    "usages": [
+      {
+        "chunk": "decelerate rapidly",
+        "sentence": "The driver had to decelerate rapidly to avoid a crash.",
+        "translation": "司机不得不急刹车减速以避免撞车。",
+        "role": "急剧减速"
+      },
+      {
+        "chunk": "decelerate the pace",
+        "sentence": "We need to decelerate the pace of expansion.",
+        "translation": "我们需要放慢扩张的节奏了。",
+        "role": "放缓节奏"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "accelerate",
+        "tip": "ac是加速踩油门，de是减速踩刹车，车迷一眼分清这对反义词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "decelerate",
+        "scenario": "专业、正式的减速，常见于交通工具或物理科学语境。"
+      },
+      {
+        "word": "slow down",
+        "scenario": "口语万能搭配，生活中的放慢脚步、车速变慢都用它。"
+      }
+    ],
+    "memory_hook": "de（向下）+ accelerate（加速），反向加速就是踩刹车减速。",
+    "pos": "v."
+  },
+  {
+    "id": 3050,
+    "word": "club",
+    "phonetic": "/klʌb/",
+    "unit": 61,
+    "core_vibe": {
+      "summary": "志同道合的人抱团消遣的小圈子或棍棒",
+      "imagery": "夜店里闪烁的霓虹与震耳音乐，或者几个人组建的钓鱼俱乐部。名词里也指原始人手里那根粗壮的狼牙棒大木棍。"
+    },
+    "usages": [
+      {
+        "chunk": "join a club",
+        "sentence": "He decided to join a photography club.",
+        "translation": "他决定加入一个摄影俱乐部。",
+        "role": "加入俱乐部"
+      },
+      {
+        "chunk": "golf club",
+        "sentence": "He spent his Sunday afternoon at the golf club.",
+        "translation": "他周日下午在高尔夫球俱乐部度过。",
+        "role": "球杆/球会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cube",
+        "tip": "club是社团/大棒，cube是立方体冰块，别把社团塞进冰箱里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "club",
+        "scenario": "强调有共同兴趣或会员身份的固定社团、夜店。"
+      },
+      {
+        "word": "society",
+        "scenario": "更偏向学术、慈善或正式的高级社团、学会。"
+      }
+    ],
+    "memory_hook": "一群人聚在俱乐部里，手里拿着根棒球棍（club）在商量事，画面好记。",
+    "pos": "n. / v."
   }
 ]
