@@ -135410,5 +135410,393 @@
     ],
     "memory_hook": "对比记忆：few表示少（带否定），前面加个a变成a few，意思就变成‘还有几个、一些’了。",
     "pos": "adj. / pron."
+  },
+  "grip": {
+    "word": "grip",
+    "phonetic": "/ɡrɪp/",
+    "core_vibe": {
+      "summary": "死死抓牢，不放手",
+      "imagery": "想象你在悬崖边单手抠住一块岩石，指关节发白，手臂肌肉紧绷，那种拼尽全力不让自己掉下去的死死握住的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "lose one's grip",
+        "sentence": "He felt like he was starting to lose his grip on reality.",
+        "translation": "他觉得他对现实的掌控力开始流失了。",
+        "role": "失控/心智崩溃"
+      },
+      {
+        "chunk": "have a firm grip on",
+        "sentence": "She has a firm grip on the company's financial situation.",
+        "translation": "她对公司的财务状况掌控得死死的。",
+        "role": "牢牢掌握"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gripe",
+        "tip": "多了一个字母e，意思是牢骚、抱怨。记住抓（grip）得太紧让人想发牢骚（gripe）。"
+      },
+      {
+        "word": "group",
+        "tip": "字母o和i的区别。group是群体，grip是抓握，别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grasp",
+        "scenario": "强调理解或抓取，比grip更抽象一点，常用于抓住概念或机会。"
+      },
+      {
+        "word": "clutch",
+        "scenario": "强调在惊恐或紧急情况下拼命抱住、抓紧，画面感更慌乱。"
+      }
+    ],
+    "memory_hook": "联想“给力跑（geili pao）”，跑步时必须把鞋带抓（grip）紧才不会掉。",
+    "pos": "n. / v."
+  },
+  "frustrate": {
+    "word": "frustrate",
+    "phonetic": "/ˈfrʌstreɪt/",
+    "core_vibe": {
+      "summary": "气人又无力，百般阻挠让人抓狂",
+      "imagery": "就像打游戏时网络疯狂卡顿，或者钥匙怎么也插不进锁孔，那种憋屈、努力全白费、让人想砸键盘的挫败感。"
+    },
+    "usages": [
+      {
+        "chunk": "get frustrated",
+        "sentence": "It is easy to get frustrated when things don't go as planned.",
+        "translation": "当事情不按计划进行时，很容易感到沮丧。",
+        "role": "感到沮丧"
+      },
+      {
+        "chunk": "frustrate efforts",
+        "sentence": "Bad weather frustrated rescue efforts.",
+        "translation": "恶劣天气阻挠了救援工作。",
+        "role": "阻挠计划"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "prostrate",
+        "tip": "首字母不同，prostrate是俯卧、拜倒的意思，注意不要混淆词根。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "annoy",
+        "scenario": "仅仅是让人有点烦躁、生气，程度比frustrate轻得多。"
+      },
+      {
+        "word": "thwart",
+        "scenario": "专门指蓄意阻挠、使某人的计划彻底泡汤，偏正式。"
+      }
+    ],
+    "memory_hook": "“夫死踹特”——丈夫死后又被狠狠踹了一脚，真是诸事不顺、极其frustrate（受挫）。",
+    "pos": "v."
+  },
+  "eastern": {
+    "word": "eastern",
+    "phonetic": "/ˈiːstərn/",
+    "core_vibe": {
+      "summary": "东边的，带点东方神秘色彩的",
+      "imagery": "迎着清晨的第一缕红霞看向地图右侧，那是太阳升起的方向，充满东方特有的文化气息与地理定位。"
+    },
+    "usages": [
+      {
+        "chunk": "eastern hemisphere",
+        "sentence": "China is located in the eastern hemisphere.",
+        "translation": "中国位于东半球。",
+        "role": "地理方位"
+      },
+      {
+        "chunk": "eastern coast",
+        "sentence": "A powerful storm hit the eastern coast.",
+        "translation": "一场强烈的风暴袭击了东海岸。",
+        "role": "沿海地区"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "west",
+        "tip": "虽然长得有点像，但这是西边，完全相反的方向。"
+      },
+      {
+        "word": "easter",
+        "tip": "复活节，拼写只差一个n，注意复活节没有n结尾。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "oriental",
+        "scenario": "常用于指代具有亚洲或东方传统特色的人文、艺术风格。"
+      }
+    ],
+    "memory_hook": "east（东）后面加个ern（变成形容词后缀），就成了东部的、东方的。",
+    "pos": "adj."
+  },
+  "east": {
+    "word": "east",
+    "phonetic": "/iːst/",
+    "core_vibe": {
+      "summary": "正东方，太阳升起的地方",
+      "imagery": "清晨推开窗户，金灿灿的太阳正从地平线的那一端缓缓升起，那个方向就是east。"
+    },
+    "usages": [
+      {
+        "chunk": "head east",
+        "sentence": "Drive down this road and head east.",
+        "translation": "沿着这条路一直往东开。",
+        "role": "方向指引"
+      },
+      {
+        "chunk": "the Far East",
+        "sentence": "He traveled extensively in the Far East.",
+        "translation": "他在远东地区进行了广泛的旅行。",
+        "role": "区域称谓"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "easy",
+        "tip": "只差一个字母s和t的区别，easy是容易，east是东方，千万别眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "orient",
+        "scenario": "较书面或文学化的说法，指东方世界。"
+      }
+    ],
+    "memory_hook": "“易逝”的谐音，太阳东升西落，时光易逝（east）。",
+    "pos": "n. / adj. / adv."
+  },
+  "geometry": {
+    "word": "geometry",
+    "phonetic": "/dʒiˈɒmɪtri/",
+    "core_vibe": {
+      "summary": "让人头大的几何数学课",
+      "imagery": "课桌上画满了圆圈、三角形、辅助线和各种夹角，老师在黑板上疯狂推导证明题，勾起学生时代的恐惧。"
+    },
+    "usages": [
+      {
+        "chunk": "sacred geometry",
+        "sentence": "The building's design is based on sacred geometry.",
+        "translation": "这座建筑的设计基于神圣几何学。",
+        "role": "建筑/艺术设计"
+      },
+      {
+        "chunk": "geometry class",
+        "sentence": "I always struggled with geometry class in high school.",
+        "translation": "我高中时几何课一直学得很吃力。",
+        "role": "学科名称"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "geography",
+        "tip": "geo（地球）+ graphy（画图/记录），这是地理；而geometry是geo + metry（测量），是几何。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "math",
+        "scenario": "更宽泛的数学统称，geometry是其中一个分支。"
+      }
+    ],
+    "memory_hook": "geo（土地）+ metry（测量），古埃及人为了丈量被尼罗河淹没的土地发明了几何。",
+    "pos": "n."
+  },
+  "forecast": {
+    "word": "forecast",
+    "phonetic": "/ˈfɔːkɑːst/",
+    "core_vibe": {
+      "summary": "提前预报，看穿未来趋势",
+      "imagery": "电视屏幕上气象员拿着教鞭指着大风雨图，信誓旦旦地说明天有大暴雨，这就是最经典的forecast。"
+    },
+    "usages": [
+      {
+        "chunk": "weather forecast",
+        "sentence": "Did you check the weather forecast before packing?",
+        "translation": "你收拾行李前看天气预报了吗？",
+        "role": "天气预报"
+      },
+      {
+        "chunk": "economic forecast",
+        "sentence": "The latest economic forecast looks quite pessimistic.",
+        "translation": "最新的经济预测看起来相当悲观。",
+        "role": "商业预测"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "broadcast",
+        "tip": "broad（广泛）+ cast（投射），是广播；forecast是fore（提前）+ cast（投射），是预测。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "predict",
+        "scenario": "泛指任何对未来的预测，不一定基于专业数据。"
+      },
+      {
+        "word": "projection",
+        "scenario": "多用于商业或科学领域，基于现有数据推算出的未来趋势。"
+      }
+    ],
+    "memory_hook": "fore（在前面）+ cast（扔/投），把眼光投到未来前面，就是预测。",
+    "pos": "n. / v."
+  },
+  "eleventh": {
+    "word": "eleventh",
+    "phonetic": "/ɪˈlevənθ/",
+    "core_vibe": {
+      "summary": "排在第十一个，紧赶慢赶的压轴",
+      "imagery": "赛跑队伍里排在第十一个人，刚好卡在决赛圈的边缘，再慢一个名次就进不去了。"
+    },
+    "usages": [
+      {
+        "chunk": "the eleventh hour",
+        "sentence": "The deal was reached at the eleventh hour.",
+        "translation": "这项协议在最后一刻才达成。",
+        "role": "千钧一发之际"
+      },
+      {
+        "chunk": "eleventh floor",
+        "sentence": "His office is located on the eleventh floor.",
+        "translation": "他的办公室在十一楼。",
+        "role": "楼层定位"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "eleven",
+        "tip": "eleven是基数词11，eleventh是词尾加th变成序数词第11。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "11th",
+        "scenario": "数字缩写形式，常用于日常生活和日程表中。"
+      }
+    ],
+    "memory_hook": "eleven（11）去e加th，就变成了第11个。",
+    "pos": "adj. / n."
+  },
+  "feel": {
+    "word": "feel",
+    "phonetic": "/fiːl/",
+    "core_vibe": {
+      "summary": "用手摸，用心感受，全身体验",
+      "imagery": "闭上眼睛，指尖抚摸着刚出炉的温热面包，那种软绵绵、热乎乎的触感直接传达到内心的情绪波动。"
+    },
+    "usages": [
+      {
+        "chunk": "feel like",
+        "sentence": "I feel like going for a walk tonight.",
+        "translation": "我今晚想去散个步。",
+        "role": "想要/感觉想"
+      },
+      {
+        "chunk": "feel at home",
+        "sentence": "They made me feel completely at home.",
+        "translation": "他们让我感到就像在自己家里一样自在。",
+        "role": "感到舒适"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fall",
+        "tip": "双ee是感觉（feel），双a或单a是落下（fall），别搞混了发音和拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sense",
+        "scenario": "强调通过感官敏锐地察觉到某种迹象，比feel更理智。"
+      },
+      {
+        "word": "experience",
+        "scenario": "指经历某种情绪或事件，更加宏大和深入。"
+      }
+    ],
+    "memory_hook": "“飞哦”——飞一般的感觉（feel），身体和心灵都在起飞。",
+    "pos": "v. / n."
+  },
+  "everyday": {
+    "word": "everyday",
+    "phonetic": "/ˈevrideɪ/",
+    "core_vibe": {
+      "summary": "天天見的，土里土气的日常用品",
+      "imagery": "衣柜里那件洗得发白、随手抓起来就能穿出门的棉质T恤，没有半点隆重感，这就是最真实的日常。"
+    },
+    "usages": [
+      {
+        "chunk": "everyday life",
+        "sentence": "Art should be a part of everyday life.",
+        "translation": "艺术应该成为日常生活的一部分。",
+        "role": "日常生活"
+      },
+      {
+        "chunk": "everyday clothes",
+        "sentence": "These are just my everyday clothes.",
+        "translation": "这只是我平时穿的便服。",
+        "role": "日常便服"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "every day",
+        "tip": "连在一起（everyday）是形容词，修饰名词；分开（every day）是副词短语，表示频率“天天”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "daily",
+        "scenario": "强调每天发生一次的频率，比everyday更官方或更侧重时间规律。"
+      },
+      {
+        "word": "routine",
+        "scenario": "指刻板的、雷打不动的日常生活规程。"
+      }
+    ],
+    "memory_hook": "连写在一起当形容词，后面必跟名词（everyday life）；分开写则是副词（do it every day）。",
+    "pos": "adj."
+  },
+  "eighteen": {
+    "word": "eighteen",
+    "phonetic": "/ˌeɪˈtiːn/",
+    "core_vibe": {
+      "summary": "成年分水岭，18岁的美好与叛逆",
+      "imagery": "手握身份证，第一次觉得自己是个独立的大人了，对未来充满了既期待又迷茫的青春荷尔蒙气息。"
+    },
+    "usages": [
+      {
+        "chunk": "turn eighteen",
+        "sentence": "You can vote once you turn eighteen in this country.",
+        "translation": "在这个国家，你一满18岁就可以投票了。",
+        "role": "成年节点"
+      },
+      {
+        "chunk": "eighteen holes",
+        "sentence": "We played a full round of eighteen holes of golf.",
+        "translation": "我们打完了整整十八洞的高尔夫球。",
+        "role": "数量基数"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "eighty",
+        "tip": "eighty是80（重音在前），eighteen是18（重音在后），千万听清尾音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "18",
+        "scenario": "数字符号形式，在正式文件或非正式聊天中极为常见。"
+      }
+    ],
+    "memory_hook": "eight（8）加上 teen（青少年后缀），8+10=18岁，正值青春年少。",
+    "pos": "num."
   }
 }
