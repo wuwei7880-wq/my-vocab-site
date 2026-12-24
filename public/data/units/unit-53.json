@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 2601,
+    "word": "because",
+    "phonetic": "/bɪˈkɒz/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "因为……，直接甩出理由和前因后果。",
+      "imagery": "就像警察在查案时说：‘之所以这样，是因为……’，把因果链条紧紧锁在一起。"
+    },
+    "usages": [
+      {
+        "chunk": "just because",
+        "sentence": "Just because I'm quiet doesn't mean I'm angry.",
+        "translation": "仅仅因为我安静，并不代表我生气了。",
+        "role": "仅仅因为"
+      },
+      {
+        "chunk": "because of",
+        "sentence": "The flight was delayed because of the heavy rain.",
+        "translation": "由于大雨，航班延误了。",
+        "role": "因为（后接名词）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cause",
+        "tip": "because里面就藏着cause（原因），连起来be-cause就是‘是原因’的意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "because",
+        "scenario": "最口语、最常用的因果连词。"
+      },
+      {
+        "word": "since",
+        "scenario": "常用于双方都知道的显而易见的理由，相当于‘既然’。"
+      }
+    ],
+    "memory_hook": "be + cause（成为原因），合起来就是‘因为’。",
+    "pos": "conj."
+  },
+  {
+    "id": 2602,
+    "word": "due",
+    "phonetic": "/duː/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "到期的、预定的，或者归功于某人。",
+      "imagery": "手里拿着一张信用卡账单，上面红字写着‘今天必须还款’，那种期限压境的感觉就是due。"
+    },
+    "usages": [
+      {
+        "chunk": "due date",
+        "sentence": "What is the due date for this assignment?",
+        "translation": "这项作业的截止日期是什么时候？",
+        "role": "截止日期"
+      },
+      {
+        "chunk": "due to",
+        "sentence": "The match was canceled due to bad weather.",
+        "translation": "比赛因恶劣天气而取消。",
+        "role": "由于"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "do",
+        "tip": "发音完全一样，但意义不同。due有到期、应付的意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "due to",
+        "scenario": "常用于书面或正式语境中的‘由于’。"
+      },
+      {
+        "word": "because of",
+        "scenario": "更日常、口语化的‘由于’。"
+      }
+    ],
+    "memory_hook": "读音像‘督’，催办的事情到期（due）了，老板在疯狂督促。",
+    "pos": "adj."
+  },
+  {
+    "id": 2603,
+    "word": "increase",
+    "phonetic": "/ɪnˈkriːs/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "数量或程度往上蹭蹭涨，变得更多更大。",
+      "imagery": "气温计里的水银柱在炎炎夏日里不断往上爬，数值节节攀升。"
+    },
+    "usages": [
+      {
+        "chunk": "increase by",
+        "sentence": "Salaries will increase by five percent next month.",
+        "translation": "下个月薪水将增加百分之五。",
+        "role": "增加了多少"
+      },
+      {
+        "chunk": "increase in",
+        "sentence": "There has been an increase in online shopping.",
+        "translation": "网上购物量有所增加。",
+        "role": "……的增长"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "decrease",
+        "tip": "前缀de-是向下，in-是向上。decrease是减少，increase是增加。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "increase",
+        "scenario": "最通用的增加、增长。"
+      },
+      {
+        "word": "raise",
+        "scenario": "常用于提高价格、工资、标准等具体动作。"
+      }
+    ],
+    "memory_hook": "in（往里）+ crease（折痕），往里折叠衣服，堆得越来越高（增加）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2604,
+    "word": "increasingly",
+    "phonetic": "/ɪnˈkriːsɪŋli/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "越来越……，表示一种持续不断上升的趋势。",
+      "imagery": "就像滚雪球一样，不仅在变大，而且是以越来越快的速度滚向前方，势不可挡。"
+    },
+    "usages": [
+      {
+        "chunk": "increasingly difficult",
+        "sentence": "Finding a good job has become increasingly difficult.",
+        "translation": "找一份好工作变得越来越难了。",
+        "role": "越来越困难"
+      },
+      {
+        "chunk": "increasingly popular",
+        "sentence": "Remote work is becoming increasingly popular.",
+        "translation": "远程办公正变得越来越受欢迎。",
+        "role": "越来越流行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "decreasingly",
+        "tip": "反义词，表示越来越不……，注意词根变化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "increasingly",
+        "scenario": "修饰形容词，强调趋势的加剧。"
+      },
+      {
+        "word": "more and more",
+        "scenario": "更偏口语化的‘越来越……’。"
+      }
+    ],
+    "memory_hook": "increase（增加）+ ing + ly = 以不断增加的方式 = 越来越……",
+    "pos": "adv."
+  },
+  {
+    "id": 2605,
+    "word": "decrease",
+    "phonetic": "/dɪˈkriːs/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "像音量旋钮被往下拧了一样，慢慢变少。",
+      "imagery": "想象你坐在音响前，把音量旋钮一点点往左拧，音乐声和数字都在平稳地、一步步地往下降，这就是 decrease。"
+    },
+    "usages": [
+      {
+        "chunk": "decrease significantly",
+        "sentence": "Sales have decreased significantly over the last three months.",
+        "translation": "过去三个月内销售额显著下降。",
+        "role": "幅度大降"
+      },
+      {
+        "chunk": "decrease the risk of",
+        "sentence": "Regular exercise can help decrease the risk of heart disease.",
+        "translation": "规律锻炼有助于降低患心脏病的风险。",
+        "role": "降低风险"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "increase",
+        "tip": "前缀 in- 表示往里加，是 increase（增加），而 de- 表示往下，是 decrease（减少）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "decrease",
+        "scenario": "多用于数量、程度等稳步、逐渐的减少。"
+      },
+      {
+        "word": "drop",
+        "scenario": "更有画面感，像东西从高处掉落，常指价格或温度急剧下降。"
+      }
+    ],
+    "memory_hook": "de（向下）+ crease（增长的痕迹），原本往上长的不见了，一路向下走，当然就是减少。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2606,
+    "word": "reduce",
+    "phonetic": "/rɪˈduːs/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "主动去压榨、精简，把大坨的东西变小变轻。",
+      "imagery": "想象厨房里熬高汤，一大锅水在火上咕嘟咕嘟烧着，水分蒸发，最后浓缩成浓郁的一小碗精华。reduce 就是这种把体量强行缩减的过程。"
+    },
+    "usages": [
+      {
+        "chunk": "reduce waste",
+        "sentence": "We need to find ways to reduce plastic waste in our daily lives.",
+        "translation": "我们需要想办法减少日常生活中的塑料垃圾。",
+        "role": "减少浪费"
+      },
+      {
+        "chunk": "reduce the price",
+        "sentence": "The store decided to reduce the price of winter coats.",
+        "translation": "这家店决定下调冬衣的价格。",
+        "role": "打折降价"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "produce",
+        "tip": "pro- 是向前、生产出（产品），re- 是往回、压扁（减少），尾巴虽然一样，方向完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reduce",
+        "scenario": "强调人为去精简、缩减成本、体重或污染等。"
+      },
+      {
+        "word": "cut",
+        "scenario": "更加口语和粗暴，比如直接砍掉预算、裁员。"
+      }
+    ],
+    "memory_hook": "re（反复）+ duce（引导），把东西反复压缩引导到最小状态，即缩减、降低。",
+    "pos": "v."
+  },
+  {
+    "id": 2607,
+    "word": "reduction",
+    "phonetic": "/rɪˈdʌkʃn/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "reduce 的名词版，指砍价或缩减后的结果。",
+      "imagery": "看到超市标签上写着“50% OFF”，标价直接砍半，这个“被打折、被压缩”的状态就是 reduction。"
+    },
+    "usages": [
+      {
+        "chunk": "a significant reduction",
+        "sentence": "The company announced a significant reduction in staff.",
+        "translation": "公司宣布大幅裁员。",
+        "role": "大幅缩减"
+      },
+      {
+        "chunk": "price reduction",
+        "sentence": "Customers are always happy to see a price reduction.",
+        "translation": "顾客总是乐见价格下调。",
+        "role": "降价促销"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reproduction",
+        "tip": "多了一个 pro，变成“生殖、复制品”，别把 reduce 的名词变体和生产混淆了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reduction",
+        "scenario": "标准书面语，用于成本、人员、税收等的减少。"
+      },
+      {
+        "word": "cut",
+        "scenario": "名词形式，更常用于口语中的削减（如 tax cuts 减税）。"
+      }
+    ],
+    "memory_hook": "把动词 reduce 的 e 去掉加上 tion，就变成了名词“减少、缩减”。",
+    "pos": "n."
+  },
+  {
+    "id": 2608,
+    "word": "plus",
+    "phonetic": "/plʌs/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "数学里的加号，现实中的“额外加码”。",
+      "imagery": "脑海中浮现一个闪闪发光的十字架加号“+”，左边有一堆，右边再给你硬塞进来一堆，代表好上加好、或者附加的福利。"
+    },
+    "usages": [
+      {
+        "chunk": "plus tax",
+        "sentence": "The jacket costs fifty dollars plus tax.",
+        "translation": "这件夹克五十美元，外加税费。",
+        "role": "额外加税"
+      },
+      {
+        "chunk": "a big plus",
+        "sentence": "Speaking a second language is a big plus for this job.",
+        "translation": "会说第二语言对这份工作是个巨大的加分项。",
+        "role": "加分项"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pulse",
+        "tip": "中间字母是 l 和 s 调换了位置，pulse 是脉搏，plus 是加号。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "plus",
+        "scenario": "常用于列举附加条件或额外的好处。"
+      },
+      {
+        "word": "besides",
+        "scenario": "作为介词或连词时，侧重于“除……之外还有”。"
+      }
+    ],
+    "memory_hook": "看到 plus 就想到手机型号里的 Plus，代表比标准版“更大、更多、更强”。",
+    "pos": "prep. / conj. / n. / adj."
+  },
+  {
+    "id": 2609,
+    "word": "shrink",
+    "phonetic": "/ʃrɪŋk/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "羊毛衫洗坏后缩成一团的“缩水”感。",
+      "imagery": "想象你那件昂贵的纯羊毛毛衣不小心用热水洗了，拿出来一看，小得像童装一样缩成了一团，这就是 shrink 最形象的动态。"
+    },
+    "usages": [
+      {
+        "chunk": "shrink in the wash",
+        "sentence": "Does this cotton shirt shrink in the wash?",
+        "translation": "这件全棉衬衫洗的时候会缩水吗？",
+        "role": "洗后缩水"
+      },
+      {
+        "chunk": "shrink from",
+        "sentence": "He did not shrink from his responsibilities.",
+        "translation": "他没有逃避（畏缩）自己的责任。",
+        "role": "畏缩逃避"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sink",
+        "tip": "把 r 去掉就成了 sink（下沉），洗衣服缩水(shrink)可别直接沉(sink)底了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shrink",
+        "scenario": "专指物理尺寸、织物因受热或水分导致的缩小。"
+      },
+      {
+        "word": "contract",
+        "scenario": "偏科学和医学，指肌肉或金属遇冷收缩。"
+      }
+    ],
+    "memory_hook": "发音像“嘘——忍气吞声”，遇到困难身体不由自主往后缩，或者衣服缩水了让人无语。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2610,
+    "word": "home",
+    "phonetic": "/həʊm/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "卸下铠甲、充满安全感和烟火气的归宿。",
+      "imagery": "深夜拖着疲惫的身躯打开家门，玄关亮着暖黄色的灯，空气里有饭菜的香味，心瞬间落回了肚子里的那个地方。"
+    },
+    "usages": [
+      {
+        "chunk": "at home",
+        "sentence": "Make yourself at home while I finish cooking.",
+        "translation": "在我做饭的时候，请随意，别拘束。",
+        "role": "自如舒适"
+      },
+      {
+        "chunk": "work from home",
+        "sentence": "Many tech companies allow employees to work from home.",
+        "translation": "许多科技公司允许员工在家办公。",
+        "role": "居家办公"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dome",
+        "tip": "只把首字母 h 换成 d，dome 就变成了圆屋顶，别搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "home",
+        "scenario": "强调情感归属、温暖的家，不一定指实体房子。"
+      },
+      {
+        "word": "house",
+        "scenario": "指冷冰冰的建筑物本身，不一定有家的温馨感。"
+      }
+    ],
+    "memory_hook": "有爱（o）和妈妈（me）在的地方，就是心之所向的 home。",
+    "pos": "n. / adv."
+  },
+  {
+    "id": 2611,
+    "word": "homeless",
+    "phonetic": "/ˈhəʊmləs/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "流落街头、没有遮风避雨之所的凄凉状态。",
+      "imagery": "寒风凛冽的冬夜，街角一个无家可归的人裹着破旧的毯子，身旁只有一个纸箱子，连一盏属于自己的灯都没有。"
+    },
+    "usages": [
+      {
+        "chunk": "homeless shelter",
+        "sentence": "The charity organization provides food and beds at the homeless shelter.",
+        "translation": "这家慈善机构在无家可归者收容所提供食物和床铺。",
+        "role": "流浪汉收容所"
+      },
+      {
+        "chunk": "become homeless",
+        "sentence": "Thousands of people became homeless after the devastating earthquake.",
+        "translation": "毁灭性地震过后，成千上万的人无家可归。",
+        "role": "流离失所"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hopeless",
+        "tip": "中间是 p 而不是 m，hopeless 是毫无希望的，homeless 是无家可归的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "homeless",
+        "scenario": "标准用语，指长期或因灾难流落街头的人。"
+      },
+      {
+        "word": "unsed",
+        "scenario": "略带委婉的现代社会学用语，强调未拥有固定住所。"
+      }
+    ],
+    "memory_hook": "home（家）+ less（无、缺），合起来就是“没有家的人”，拼写极为直观。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2612,
+    "word": "homeland",
+    "phonetic": "/ˈhəʊmlænd/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "生于斯长于斯的祖国，刻在基因里的故土。",
+      "imagery": "海外游子在异国他乡听到国歌响起，眼眶湿润，脑海中浮现出千里之外那片辽阔的黄土地或青山绿水，那是生养自己的祖国。"
+    },
+    "usages": [
+      {
+        "chunk": "defend the homeland",
+        "sentence": "Soldiers are ready to fight and defend their homeland.",
+        "translation": "士兵们随时准备战斗以保卫祖国。",
+        "role": "保卫祖国"
+      },
+      {
+        "chunk": "return to one's homeland",
+        "sentence": "After decades abroad, he finally returned to his beloved homeland.",
+        "translation": "在海外漂泊几十年后，他终于回到了挚爱的故土。",
+        "role": "重回故土"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "headland",
+        "tip": "头部 head 加上土地 land，是地理上的海角岬角，千万别和 homeland（祖国）看混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "homeland",
+        "scenario": "带有浓厚的情感色彩，多用于文学或抒情语境中的祖国。"
+      },
+      {
+        "word": "motherland",
+        "scenario": "字面是“母亲之国”，常用于庄严宏大的爱国叙事中。"
+      }
+    ],
+    "memory_hook": "home（家）+ land（土地），承载着无数游子乡愁的那片巨大土地，就是祖国。",
+    "pos": "n."
+  },
+  {
+    "id": 2613,
+    "word": "house",
+    "phonetic": "/haʊs/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "钢筋水泥造的房子、砖瓦房本身。",
+      "imagery": "站在郊外看一栋独立的小别墅，有尖尖的屋顶、烟囱和院子围栏，这就是一个标准的 house，只管建筑本身，不管里面有没有温馨的家人。"
+    },
+    "usages": [
+      {
+        "chunk": "buy a house",
+        "sentence": "They are saving money to buy a house in the suburbs.",
+        "translation": "他们正在存钱在郊区买一套房子。",
+        "role": "买房置业"
+      },
+      {
+        "chunk": "house price",
+        "sentence": "The government is trying to control the rapid rise in house prices.",
+        "translation": "政府正试图控制房价的飞涨。",
+        "role": "房价走势"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "horse",
+        "tip": "中间多了一个 r，horse 是马，house 是房子，骑马可不能骑进房子里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "house",
+        "scenario": "指独立的一栋房屋（通常带院子）。"
+      },
+      {
+        "word": "apartment",
+        "scenario": "指高楼大厦里的一套公寓单元房。"
+      }
+    ],
+    "memory_hook": "hou 谐音“厚”，se 像“色”，这栋房子墙壁很厚，颜色刷得很漂亮。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2614,
+    "word": "private",
+    "phonetic": "/ˈpraɪvət/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "贴着“闲人免进”标签的个人专属领地。",
+      "imagery": "你合上日记本，锁上房间的门，拉上窗帘，这一刻没有任何人能打扰你，这种属于你自己的、隐秘的氛围就是 private。"
+    },
+    "usages": [
+      {
+        "chunk": "private property",
+        "sentence": "No trespassing! This is private property.",
+        "translation": "严禁擅入！这是私人财产。",
+        "role": "私人领地"
+      },
+      {
+        "chunk": "private life",
+        "sentence": "Celebrities also have the right to a private life.",
+        "translation": "名人们也有权拥有私生活。",
+        "role": "私生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pirate",
+        "tip": "字母 i 和 r 的位置稍微错位，pirate 是海盗，private 是私人的，海盗可不讲究私人财产。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "private",
+        "scenario": "强调不公开、个人专属的（如私家车、私人信件）。"
+      },
+      {
+        "word": "personal",
+        "scenario": "偏向于个人的、跟自己身体或隐私直接相关的（如个人观点）。"
+      }
+    ],
+    "memory_hook": "pri（首要的、自己的）+ vate，把最好的、最核心的东西藏起来，不让别人看，绝对私人。",
+    "pos": "adj."
+  },
+  {
+    "id": 2615,
+    "word": "privacy",
+    "phonetic": "/ˈprɪvəsi/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "属于你自己的安静私密空间，外人别来沾边。",
+      "imagery": "想象你在家里把卧室门反锁上，舒舒服服躺在床上看手机，拉上窗帘不让外面的人偷窥。这种不被打扰的安全感就是 privacy。"
+    },
+    "usages": [
+      {
+        "chunk": "invade someone's privacy",
+        "sentence": "Rumor-spreading tabloids often invade the privacy of famous actors.",
+        "translation": "散布谣言的小报经常侵犯知名演员的隐私。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "in the privacy of one's home",
+        "sentence": "She loves singing loudly in the privacy of her own room.",
+        "translation": "她喜欢在自己房间里无拘无束地大声唱歌。",
+        "role": "高频短语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "piracy",
+        "tip": "把i和v调换了位置，意思也变成了“海盗行为”或“盗版”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "privacy",
+        "scenario": "强调个人私生活和个人空间的边界不被干涉。"
+      },
+      {
+        "word": "secrecy",
+        "scenario": "侧重于保守秘密、不公开做某事的保密状态。"
+      }
+    ],
+    "memory_hook": "联想 private（私人的）加名词后缀 cy。关上房门就是享用你的私密空间 privacy。",
+    "pos": "n."
+  },
+  {
+    "id": 2616,
+    "word": "domestic",
+    "phonetic": "/dəˈmestɪk/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "圈在家里或国内的一亩三分地里，主打一个内部消化。",
+      "imagery": "想象一只被驯服的小猫在客厅里走来走去，或者家里日常的柴米油盐。它既可以指“家庭内部的”，也可以指一个国家“国内的”。"
+    },
+    "usages": [
+      {
+        "chunk": "domestic market",
+        "sentence": "The company decided to focus more on the domestic market this year.",
+        "translation": "这家公司今年决定把更多精力放在国内市场上。",
+        "role": "经济商业"
+      },
+      {
+        "chunk": "domestic violence",
+        "sentence": "The government is taking tougher actions to prevent domestic violence.",
+        "translation": "政府正在采取更严厉的行动来防止家庭暴力。",
+        "role": "社会热点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dramatic",
+        "tip": "长得有点像但尾巴不同，dramatic 意思是“戏剧性的、夸张的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "internal",
+        "scenario": "更偏向机构、组织或系统内部的。"
+      },
+      {
+        "word": "national",
+        "scenario": "当指“国内”时，侧重整个国家层面。"
+      }
+    ],
+    "memory_hook": "dome（圆顶屋）衍生出来的词，圆顶屋底下发生的事，自然就是家庭的、国内的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2617,
+    "word": "domestically",
+    "phonetic": "/dəˈmestɪkli/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "在自己家里，或者在自己国家的边界之内。",
+      "imagery": "货物不需要跨海远征出国，而是在国内的省市之间流动，或者事情全在自家院子里办妥。"
+    },
+    "usages": [
+      {
+        "chunk": "produced domestically",
+        "sentence": "All these organic vegetables are grown and produced domestically.",
+        "translation": "所有这些有机蔬菜都是在国內种植和生产的。",
+        "role": "产地说明"
+      },
+      {
+        "chunk": "domestically speaking",
+        "sentence": "Domestically speaking, the policy has received mixed reviews.",
+        "translation": "从国内情况来看，这项政策褒贬不一。",
+        "role": "议论文常用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dramatically",
+        "tip": "形近音近，但意思是“戏剧性地、急剧地”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "internationally",
+        "scenario": "反义词，指在国际上、全球范围内。"
+      }
+    ],
+    "memory_hook": "domestic + 副词后缀 ly，直接转化为“在国内地、在家庭内部地”。",
+    "pos": "adv."
+  },
+  {
+    "id": 2618,
+    "word": "dominant",
+    "phonetic": "/ˈdɑːmɪnənt/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "全场我最大，压制全场的气场和地位。",
+      "imagery": "动物园里体型最大、最凶猛的狮王站在岩石顶端，俯视着其他瑟瑟发抖的小动物。在游戏里拿了全场 MVP、掌控全局的那种主导地位。"
+    },
+    "usages": [
+      {
+        "chunk": "dominant position",
+        "sentence": "The tech giant maintains a dominant position in the smartphone industry.",
+        "translation": "这家科技巨头在智能手机行业保持着主导地位。",
+        "role": "商业竞争"
+      },
+      {
+        "chunk": "dominant player",
+        "sentence": "They want to become the dominant player in the global market.",
+        "translation": "他们想成为全球市场上的主导力量/巨头。",
+        "role": "职场雄心"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dormant",
+        "tip": "字母 r 和 n 的区别。dormant 意思是“休眠的、蛰伏的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "leading",
+        "scenario": "领先的，偏向排名第一，竞争意味没那么强硬。"
+      },
+      {
+        "word": "ruling",
+        "scenario": "统治的、执政的，带有权力支配色彩。"
+      }
+    ],
+    "memory_hook": "domain（地盘、领域）里称王称霸的那个，就是 dominant（主导的、占优势的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2619,
+    "word": "nation",
+    "phonetic": "/ˈneɪʃn/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "拥有共同文化和土地的命运共同体，即“国家”。",
+      "imagery": "奥运会开幕式上，全场挥舞着同一面国旗，齐声高唱国歌的人群，这种血脉相连的凝聚力就是 nation。"
+    },
+    "usages": [
+      {
+        "chunk": "across the nation",
+        "sentence": "Protests erupted across the nation after the new law was passed.",
+        "translation": "新法案通过后，全国各地爆发了抗议活动。",
+        "role": "地域广度"
+      },
+      {
+        "chunk": "developed nation",
+        "sentence": "It takes decades for a developing country to become a developed nation.",
+        "translation": "发展中国家需要几十年时间才能成为发达国家。",
+        "role": "国情分类"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nature",
+        "tip": "虽然前半部分像，但 nature 指的是“大自然、天性”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "country",
+        "scenario": "更偏向具体的地理疆域和政府所在地。"
+      },
+      {
+        "word": "state",
+        "scenario": "偏向政治实体和政府主权概念。"
+      }
+    ],
+    "memory_hook": "nati（诞生）+ on，在一个地方同一时期诞生的人，汇聚成了一个国家。",
+    "pos": "n."
+  },
+  {
+    "id": 2620,
+    "word": "national",
+    "phonetic": "/ˈnæʃnəl/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "上升到全国高度的，全国人民共同的。",
+      "imagery": "印着国徽、全国统一通用的标志，或者全国人民心系在一起的重大赛事（如全国运动会）。"
+    },
+    "usages": [
+      {
+        "chunk": "national security",
+        "sentence": "Protecting data privacy is crucial for national security.",
+        "translation": "保护数据隐私对国家安全至关重要。",
+        "role": "宏大叙事"
+      },
+      {
+        "chunk": "national holiday",
+        "sentence": "Tomorrow is a national holiday, so all banks will be closed.",
+        "translation": "明天是法定节假日，所以所有银行都将关门。",
+        "role": "生活实用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rational",
+        "tip": "首字母 r 和 n 的区别。rational 意思是“理性的、讲道理的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "federal",
+        "scenario": "联邦制的国家（如美国）特指中央政府层面的。"
+      },
+      {
+        "word": "domestic",
+        "scenario": "国内的，有时可以与 national 互换。"
+      }
+    ],
+    "memory_hook": "nation（国家）加上形容词后缀 al，直接变成“国家的、全国性的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2621,
+    "word": "native",
+    "phonetic": "/ˈneɪtɪv/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "打出生起就自带的，原汁原味本地的。",
+      "imagery": "你出生并长大的小镇，或者你一出生就会说、不用过脑子的母语。就像本地特有的植物，土生土长。"
+    },
+    "usages": [
+      {
+        "chunk": "native speaker",
+        "sentence": "He speaks English fluently, almost like a native speaker.",
+        "translation": "他英语说得很流利，几乎跟母语者一样。",
+        "role": "语言学习"
+      },
+      {
+        "chunk": "native to",
+        "sentence": "Kangaroos are native to Australia.",
+        "translation": "袋鼠是澳大利亚特有的动物。",
+        "role": "动植物科普"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "naive",
+        "tip": "拼写只差一个字母 t。naive 意思是“天真的、幼稚的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "local",
+        "scenario": "当地的，但未必是出生在那里。"
+      },
+      {
+        "word": "indigenous",
+        "scenario": "本土的、土著的，偏正式科学。"
+      }
+    ],
+    "memory_hook": "nati（出生）+ ve，从生下来那一刻就刻在基因里的，就是原生、本土的。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2622,
+    "word": "nationality",
+    "phonetic": "/ˌnæʃəˈnæləti/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "你是哪国人，护照上盖的国籍印章。",
+      "imagery": "过海关时，海关人员拿着你的护照大声问你：“你的国籍是什么？”表格里勾选中国籍、美国籍的那一栏。"
+    },
+    "usages": [
+      {
+        "chunk": "dual nationality",
+        "sentence": "Some countries allow their citizens to hold dual nationality.",
+        "translation": "一些国家允许其公民拥有双重国籍。",
+        "role": "法律政策"
+      },
+      {
+        "chunk": "regardless of nationality",
+        "sentence": "The hospital provides medical care to everyone regardless of nationality.",
+        "translation": "这家医院为所有人提供医疗救助，不论国籍如何。",
+        "role": "通用表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rationality",
+        "tip": "把 nash 改成 rati，意思就成了“理性、合理性”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "citizenship",
+        "scenario": "侧重法律上的公民身份和权利。"
+      }
+    ],
+    "memory_hook": "national（国家的）+ ity（名词后缀），把国家属性变成一个人的具体身份，即国籍。",
+    "pos": "n."
+  },
+  {
+    "id": 2623,
+    "word": "nationwide",
+    "phonetic": "/ˈneɪʃnwaɪd/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "风一样刮过全国每一个角落，无远弗届。",
+      "imagery": "一张覆盖全国地图的巨网，从最北的漠河到最南的曾母暗沙，全中国所有地方都在同步发生同一件事。"
+    },
+    "usages": [
+      {
+        "chunk": "nationwide search",
+        "sentence": "Police launched a nationwide search for the escaped criminal.",
+        "translation": "警方在全国范围内展开了对在逃罪犯的搜捕。",
+        "role": "社会新闻"
+      },
+      {
+        "chunk": "nationwide strike",
+        "sentence": "Railway workers went on a nationwide strike today.",
+        "translation": "铁路工人今天举行了全国性罢工。",
+        "role": "热点事件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "worldwide",
+        "tip": "把 nation 换成 world，范围就从“全国”扩大到了“全球”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "countrywide",
+        "scenario": "完全同义，指遍及整个国家。"
+      },
+      {
+        "word": "national",
+        "scenario": "national 更宽泛，nationwide 强调“处处都有”。"
+      }
+    ],
+    "memory_hook": "nation（国家）+ wide（宽广的），整个国家那么宽广的范围，也就是全国范围的。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 2624,
+    "word": "country",
+    "phonetic": "/ˈkʌntri/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "有山有水有政府的实体国家，或者是远离城市的乡下田园。",
+      "imagery": "它有两个极其经典的画面：一是地图上圈出来的祖国大好河山；二是周末开车去远郊、牛羊成群空气清新的乡下农村。"
+    },
+    "usages": [
+      {
+        "chunk": "foreign country",
+        "sentence": "It was her first time traveling to a foreign country.",
+        "translation": "这是她第一次去外国旅行。",
+        "role": "出国旅游"
+      },
+      {
+        "chunk": "in the country",
+        "sentence": "They bought a small cottage in the country to escape city noise.",
+        "translation": "他们在乡下买了一间小木屋，为了逃离城市的喧嚣。",
+        "role": "乡村生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "county",
+        "tip": "少了个 r，county 的意思是行政区划里的“县”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nation",
+        "scenario": "侧重人文精神和命运共同体。"
+      },
+      {
+        "word": "state",
+        "scenario": "侧重主权政府或美国的“州”。"
+      }
+    ],
+    "memory_hook": "既能指国家又能指乡下。想象你出了城（count），去看山看水，既到了乡下，也跨过了国家。",
+    "pos": "n."
+  }
+]
