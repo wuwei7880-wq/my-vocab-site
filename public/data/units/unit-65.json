@@ -1,0 +1,1086 @@
+[
+  {
+    "id": 3201,
+    "word": "duplicate",
+    "phonetic": "/ˈduːplɪkeɪt/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "一模一样地复制或复印一份。",
+      "imagery": "把合同放进复印机，咔哒一声，吐出了一张跟原件长得百分之百相同的复印件。"
+    },
+    "usages": [
+      {
+        "chunk": "duplicate a key",
+        "sentence": "I need to duplicate this house key.",
+        "translation": "我需要配一把这把房门钥匙的复制品。",
+        "role": "生活服务"
+      },
+      {
+        "chunk": "duplicate file",
+        "sentence": "Delete the duplicate file to save space.",
+        "translation": "删除重复的文件以节省空间。",
+        "role": "电脑办公"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "complicated",
+        "tip": "词尾有点像，但 complicated 是复杂的，duplicate 是复制。"
+      },
+      {
+        "word": "plicate",
+        "tip": "少见了前缀 du-，表示折叠。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "copy",
+        "scenario": "最口语、最常用的复印或抄写。"
+      },
+      {
+        "word": "replicate",
+        "scenario": "偏科学或实验复现，强调完全重现过程。"
+      }
+    ],
+    "memory_hook": "du（双份）+ plic（折叠/层叠）+ ate，把东西折叠出双份，也就是复制。",
+    "pos": "v. / n. / adj."
+  },
+  {
+    "id": 3202,
+    "word": "cry",
+    "phonetic": "/kraɪ/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "伤心难过时掉眼泪，或者扯开嗓子大声哭喊。",
+      "imagery": "小孩摔倒后瘪起嘴巴、眼泪哗哗往下流，或者是深夜委屈到极致时的大声痛哭。"
+    },
+    "usages": [
+      {
+        "chunk": "cry over",
+        "sentence": "There is no use crying over spilled milk.",
+        "translation": "覆水难收，哭也没用（覆水难收不必懊恼）。",
+        "role": "经典俗语"
+      },
+      {
+        "chunk": "burst into cry",
+        "sentence": "The little girl began to cry when she lost her doll.",
+        "translation": "小女孩弄丢洋娃娃时哭了起来。",
+        "role": "情绪爆发"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dry",
+        "tip": "首字母换成 d 就成了干燥的 dry，注意不要写混。"
+      },
+      {
+        "word": "try",
+        "tip": "首字母换成 t 是尝试 try。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weep",
+        "scenario": "书面语或悄悄流泪，没有 cry 那么大声和直白。"
+      },
+      {
+        "word": "scream",
+        "scenario": "指因惊恐或兴奋而尖叫，而不是伤心哭泣。"
+      }
+    ],
+    "memory_hook": "眼睛里进沙子或者受了委屈，忍不住发出 cry 的哭声。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3203,
+    "word": "cupboard",
+    "phonetic": "/ˈkʌbəd/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "厨房或饭厅里用来放碗碟、零食的壁橱。",
+      "imagery": "打开厨房墙上的木柜门，里面整整齐齐码着盘子、碗和各种茶叶罐。"
+    },
+    "usages": [
+      {
+        "chunk": "kitchen cupboard",
+        "sentence": "Put the plates back into the kitchen cupboard.",
+        "translation": "把盘子放回厨房的碗柜里。",
+        "role": "厨房收纳"
+      },
+      {
+        "chunk": "bare cupboard",
+        "sentence": "There is nothing in the cupboard.",
+        "translation": "碗柜里空空如也（什么吃的都没有了）。",
+        "role": "生活窘境"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "keyboard",
+        "tip": "别看词尾都是 board，keyboard 是打字键盘，cupboard 是碗橱。"
+      },
+      {
+        "word": "cardboard",
+        "tip": "是硬纸板的意思，注意区分前缀。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cabinet",
+        "scenario": "美式英语中更常用，指各种小柜子、储物柜。"
+      },
+      {
+        "word": "cupboard",
+        "scenario": "英式英语更偏爱，原意指放杯盘的木柜。"
+      }
+    ],
+    "memory_hook": "cup（杯子）+ board（木板），用来放杯子盘子的木板柜子就是碗橱（注意发音不读 cup-board，读作 /ˈkʌbəd/）。",
+    "pos": "n."
+  },
+  {
+    "id": 3204,
+    "word": "dear",
+    "phonetic": "/dɪə(r)/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "心里非常宝贝、亲爱的人，或者是价格贵得让人心疼。",
+      "imagery": "写信时亲昵地称呼对方为“亲爱的”，或者在商场看上一件大衣一看标价太贵了脱口而出“Oh dear!”。"
+    },
+    "usages": [
+      {
+        "chunk": "my dear",
+        "sentence": "Thank you so much for your help, my dear.",
+        "translation": "太谢谢你的帮忙了，亲爱的。",
+        "role": "亲密称呼"
+      },
+      {
+        "chunk": "Oh dear!",
+        "sentence": "Oh dear, I left my keys at home!",
+        "translation": "天哪，我把钥匙忘家里了！",
+        "role": "惊叹语气"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "deer",
+        "tip": "同音词，但双 e 的 deer 是森林里跑的小鹿。"
+      },
+      {
+        "word": "fear",
+        "tip": "首字母换成 f 就成了恐惧 fear。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beloved",
+        "scenario": "偏文学色彩的深爱、挚爱的人。"
+      },
+      {
+        "word": "expensive",
+        "scenario": "单纯指价格昂贵，没有 dear 那种亲密的双关含义。"
+      }
+    ],
+    "memory_hook": "把最珍贵的人当作 dear（亲爱的），如果东西太贵（dear）钱包就要哭泣了。",
+    "pos": "adj. / n. / interj."
+  },
+  {
+    "id": 3205,
+    "word": "coin",
+    "phonetic": "/kɔɪn/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "金属硬币，或者生造出一个全新的词汇。",
+      "imagery": "想象你手里正把玩着一枚刚出炉的金属硬币，叮当作响；顺便脑洞大开，随口创造了一个前所未有的新词。"
+    },
+    "usages": [
+      {
+        "chunk": "coin a new phrase",
+        "sentence": "He tried to coin a new phrase to describe the modern workplace.",
+        "translation": "他试图创造一个新的短语来描述现代职场。",
+        "role": "生造新词"
+      },
+      {
+        "chunk": "toss a coin",
+        "sentence": "We decided to toss a coin to see who would go first.",
+        "translation": "我们决定抛硬币来决定谁先去。",
+        "role": "抛硬币"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "corn",
+        "tip": "字母 i 变 r 就成了玉米（corn），吃货别把硬币啃了。"
+      },
+      {
+        "word": "join",
+        "tip": "首字母 c 换成 j 就是加入（join），硬币加入钱包。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mint",
+        "scenario": "强调像铸造硬币或钞票一样凭空产生新词或大量资金。"
+      },
+      {
+        "word": "invent",
+        "scenario": "侧重发明创造具体的事物，比 coin 生造词汇范围更广。"
+      }
+    ],
+    "memory_hook": "硬币（coin）在手里叮当作响，顺便还发明（coin）了一个新词，一石二鸟。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3206,
+    "word": "curb",
+    "phonetic": "/kɜːrb/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "路边马路牙子，或者死死勒住、控制住坏苗头。",
+      "imagery": "开车不小心轮胎蹭到了高高的马路牙子上，车身一震；或者像拉紧烈马的缰绳，硬生生把失控的局面拽住。"
+    },
+    "usages": [
+      {
+        "chunk": "curb inflation",
+        "sentence": "The government is taking strict measures to curb inflation.",
+        "translation": "政府正在采取严格措施来抑制通货膨胀。",
+        "role": "抑制情绪或膨胀"
+      },
+      {
+        "chunk": "park by the curb",
+        "sentence": "She signaled and parked her car right by the curb.",
+        "translation": "她打灯示意，并将车停在了马路牙子旁。",
+        "role": "马路边缘"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cube",
+        "tip": "字母 r 变成 e 变成了立方体（cube），形状完全不同别搞混。"
+      },
+      {
+        "word": "curve",
+        "tip": "多了一个 v 变成弯曲（curve），马路牙子往往也是带弯曲的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "control",
+        "scenario": "最日常的控制，语气平缓中性。"
+      },
+      {
+        "word": "restrain",
+        "scenario": "强调强力压制住冲动或暴涨的势头，像 curb 一样有力。"
+      }
+    ],
+    "memory_hook": "把车停在马路牙子（curb）旁，然后下车去控制（curb）一下脾气。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3207,
+    "word": "charter",
+    "phonetic": "/ˈtʃɑːrtər/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "官方特许状、宪章，或者大手笔包下一整架飞机船只。",
+      "imagery": "古代帝王盖章颁布的最高特许令，写满了特权；或者土豪大手一挥，把整架私人飞机给包租下来。"
+    },
+    "usages": [
+      {
+        "chunk": "charter a flight",
+        "sentence": "The pop band decided to charter a private flight for their tour.",
+        "translation": "这支流行乐队决定为巡演包下一架私人航班。",
+        "role": "包机/包船"
+      },
+      {
+        "chunk": "constitutional charter",
+        "sentence": "The new government drafted a democratic charter.",
+        "translation": "新政府起草了一份民主宪章。",
+        "role": "宪章/法规"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chapter",
+        "tip": "字母 r 换成 p 成了书本的章节（chapter），读音很像但意思差十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lease",
+        "scenario": "侧重普通的租用房屋或设备，没有 charter 包机那种高调感。"
+      },
+      {
+        "word": "constitution",
+        "scenario": "指国家的根本大法宪法，比 charter 更正式宏大。"
+      }
+    ],
+    "memory_hook": "读完书本的一章（chapter），马上签下宪章（charter）并包机（charter）度假。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3208,
+    "word": "earnings",
+    "phonetic": "/ˈɜːrnɪŋz/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "辛辛苦苦赚来的真金白银，企业的净利润。",
+      "imagery": "月底发工资时手机里弹出的到账短信，或者大企业财报发布会上公布的亮眼盈利数字。"
+    },
+    "usages": [
+      {
+        "chunk": "report strong earnings",
+        "sentence": "The tech giant is expected to report strong earnings this quarter.",
+        "translation": "这家科技巨头预计将在本季度公布强劲的盈利报告。",
+        "role": "公司财报收益"
+      },
+      {
+        "chunk": "average earnings",
+        "sentence": "Average earnings have risen slightly over the past year.",
+        "translation": "过去一年中，平均收入略有上升。",
+        "role": "个人收入"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "openings",
+        "tip": "长得很像但意思是职位空缺（openings），求职时千万别看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "income",
+        "scenario": "泛指所有的收入来源，比较日常口语化。"
+      },
+      {
+        "word": "profits",
+        "scenario": "特指商业经营中的纯利润，与企业 earnings 高度对等。"
+      }
+    ],
+    "memory_hook": "ear（耳朵）听见发工资的声音，ings 是名词后缀，赚到的钱（earnings）到账了。",
+    "pos": "n."
+  },
+  {
+    "id": 3209,
+    "word": "distort",
+    "phonetic": "/dɪˈstɔːrt/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "把原本好端端的事物扭曲、捏造得面目全非。",
+      "imagery": "透过哈哈镜看自己，身体变得奇形怪状；或者无良记者把别人的原话恶意篡改，颠倒黑白。"
+    },
+    "usages": [
+      {
+        "chunk": "distort the truth",
+        "sentence": "He tried to distort the truth to protect his own reputation.",
+        "translation": "他试图歪曲事实来保护自己的声誉。",
+        "role": "歪曲事实"
+      },
+      {
+        "chunk": "distort the image",
+        "sentence": "Poor network connection can distort the video image.",
+        "translation": "网络不好会使视频画面变形。",
+        "role": "画面变形"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "destroy",
+        "tip": "毁灭（destroy）是彻底砸烂，而 distort 是把它扭曲变形但还没完全毁掉。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "twist",
+        "scenario": "字面上有拧弯的动作，引申为歪曲观点，非常生动。"
+      },
+      {
+        "word": "warp",
+        "scenario": "指因受热或受潮导致的木头等材质严重变形。"
+      }
+    ],
+    "memory_hook": "dis（否定、向下）+ tort（扭转），往下狠命一拧，直接把真相扭曲（distort）了。",
+    "pos": "v."
+  },
+  {
+    "id": 3210,
+    "word": "code",
+    "phonetic": "/koʊd/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "只有少数人能看懂的密码、暗号，或者程序员敲的代码。",
+      "imagery": "谍战片里无线电发出的滴滴答答密码，或者电脑黑客屏幕上飞速滚动的绿色的程序代码。"
+    },
+    "usages": [
+      {
+        "chunk": "crack the code",
+        "sentence": "It took the team weeks to crack the secret code.",
+        "translation": "团队花了数周时间才破解这个秘密密码。",
+        "role": "破解密码"
+      },
+      {
+        "chunk": "dress code",
+        "sentence": "The luxury restaurant has a strict dress code for all guests.",
+        "translation": "这家高档餐厅对所有客人都有严格的着装规范。",
+        "role": "行业规范"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cone",
+        "tip": "字母 d 变成 n 就成了圆锥筒（cone），吃冰淇淋时别吃成代码了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cipher",
+        "scenario": "特指那种需要用密码本解密的古代或军事密码，比较专业。"
+      },
+      {
+        "word": "rule",
+        "scenario": "指日常的行为准则，对应 dress code 这种社会行为密码。"
+      }
+    ],
+    "memory_hook": "特工敲击着密码（code），遵守着行规（code），写着程序（code）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3211,
+    "word": "channel",
+    "phonetic": "/ˈtʃænl/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "电视频道、沟通渠道，或者引流的水渠。",
+      "imagery": "深夜无聊拿着遥控器疯狂按键切换电视台，或者水流在人工挖好的沟渠里哗啦啦流向田野。"
+    },
+    "usages": [
+      {
+        "chunk": "communication channel",
+        "sentence": "We need to keep the communication channels open.",
+        "translation": "我们需要保持沟通渠道的畅通。",
+        "role": "沟通渠道"
+      },
+      {
+        "chunk": "change the channel",
+        "sentence": "Can you change the channel? This show is boring.",
+        "translation": "你能换个频道吗？这个节目太无聊了。",
+        "role": "电视频道"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cancel",
+        "tip": "拼写长得很像，cancel 是取消，不要把电视频道给取消了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "medium",
+        "scenario": "指发布信息的媒介渠道，偏学术和传媒专业。"
+      },
+      {
+        "word": "pathway",
+        "scenario": "侧重具体的路径或通路，不如 channel 抽象和高频。"
+      }
+    ],
+    "memory_hook": "看电视要调好频道（channel），做业务要打通渠道（channel），两手都要抓。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3212,
+    "word": "dictation",
+    "phonetic": "/dɪkˈteɪʃn/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "老师在讲台上一句句报听写，学生埋头狂抄。",
+      "imagery": "梦回中小学语文或英语课堂，老师站在讲台拿着书念：apple, banana... 台下一片沙沙的写字声。"
+    },
+    "usages": [
+      {
+        "chunk": "take dictation",
+        "sentence": "The secretary sat quietly with a notebook to take dictation.",
+        "translation": "秘书拿着笔记本静静地坐着记录口授内容。",
+        "role": "听写记录"
+      },
+      {
+        "chunk": "vocabulary dictation",
+        "sentence": "We have a surprise vocabulary dictation this morning.",
+        "translation": "我们今天早上有一场突击单词听写。",
+        "role": "词汇听写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "direction",
+        "tip": "容易被自动脑补成方向（direction），千万看清字母是 tation 而不是 rection。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transcription",
+        "scenario": "把录音或讲话一字不差地转录成文字，比 dictation 更高级专业。"
+      }
+    ],
+    "memory_hook": "dict（词根：说）+ ation（名词后缀），老师口中说出什么，你就在纸上听写（dictation）什么。",
+    "pos": "n."
+  },
+  {
+    "id": 3213,
+    "word": "dwarf",
+    "phonetic": "/dwɔːrf/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "童话里的矮人，或者把旁边的事物衬托得像个小矮人。",
+      "imagery": "白雪公主身边的七个小矮人，个子矮小但性格各异；或者摩天大楼把旁边的小平房衬托得微不足道。"
+    },
+    "usages": [
+      {
+        "chunk": "dwarf the competition",
+        "sentence": "The tech giant's huge profits dwarf the competition.",
+        "translation": "这家科技巨头的巨额利润让竞争对手相形见绌。",
+        "role": "相形见绌/显得矮小"
+      },
+      {
+        "chunk": "seven dwarfs",
+        "sentence": "Snow White lived in the forest with the seven dwarfs.",
+        "translation": "白雪公主和七个小矮人住在森林里。",
+        "role": "小矮人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "warf",
+        "tip": "少了个 d，其实常见的是 wharf（码头），别把码头当成小矮人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "midget",
+        "scenario": "指个子极其矮小的人，现在在英语中带有一定的贬义色彩。"
+      },
+      {
+        "word": "eclipse",
+        "scenario": "光芒掩盖过他人，在动词用法上和 dwarf 衬托得黯然失色意思相近。"
+      }
+    ],
+    "memory_hook": "小矮人（dwarf）站在大树旁，直接把大树的威风给比下去了（dwarf）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3214,
+    "word": "copper",
+    "phonetic": "/ˈkɑːpər/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "红铜、紫铜这种金属，或者英国老百姓口中的警察叔叔。",
+      "imagery": "铜质水管散发出的红棕色金属光泽，或者英国街头穿着制服巡逻、被人亲切称为 bobby 的警察。"
+    },
+    "usages": [
+      {
+        "chunk": "copper wire",
+        "sentence": "Old electronics often contain valuable copper wire.",
+        "translation": "旧电子产品通常含有值钱的铜线。",
+        "role": "铜线"
+      },
+      {
+        "chunk": "call the coppers",
+        "sentence": "Hurry up, call the coppers before they escape!",
+        "translation": "快点，在他们逃跑前报警（叫警察）！",
+        "role": "警察（俚语）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "coffee",
+        "tip": "ff 换成 pp 差一点点，一个是苦涩的咖啡（coffee），一个是闪光的铜（copper）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "brass",
+        "scenario": "黄铜，颜色偏金黄，与红铜 copper 成分和外观有区别。"
+      },
+      {
+        "word": "cop",
+        "scenario": "美国口语里的警察，源自 copper 的简写，意思完全一样。"
+      }
+    ],
+    "memory_hook": "喝着咖啡（coffee）看着铜管（copper），顺便还瞥了一眼巡逻的警察（copper）。",
+    "pos": "n."
+  },
+  {
+    "id": 3215,
+    "word": "dairy",
+    "phonetic": "/ˈdeəri/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "跟牛奶、奶牛、奶制品直接挂钩的农场或铺子。",
+      "imagery": "清晨冒着热气的鲜奶坊，木质柜台上摆着沉甸甸的玻璃瓶装牛奶、新鲜的黄油和奶酪，空气里弥漫着淡淡的牧场草香。"
+    },
+    "usages": [
+      {
+        "chunk": "dairy products",
+        "sentence": "I'm trying to cut back on dairy products like cheese and butter.",
+        "translation": "我正试着减少芝士和黄油之类的奶制品摄入。",
+        "role": "日常饮食"
+      },
+      {
+        "chunk": "dairy farm",
+        "sentence": "His family has been running a dairy farm for generations.",
+        "translation": "他们家族世世代代都在经营奶牛场。",
+        "role": "产业场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "diary",
+        "tip": "字母位置大挪移。i在a前面是日记(diary)，a在i前面是奶制品(dairy)，记住喝牛奶dairy要带乳制品里的a。"
+      },
+      {
+        "word": "fairy",
+        "tip": "头字母不同。f开头的fairy是小精灵，d开头的dairy是牛奶厂。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "milk product",
+        "scenario": "最直接的同义解释，通常在成分表上更常见。"
+      },
+      {
+        "word": "creamery",
+        "scenario": "偏向制作黄油和奶酪的加工厂，复古感更强。"
+      }
+    ],
+    "memory_hook": "联想记忆：d-air-y，每天呼吸(air)着牧场新鲜空气的奶牛产出的就是dairy奶制品。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 3216,
+    "word": "comprehend",
+    "phonetic": "/ˌkɒmprɪˈhend/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "脑子转过弯来了，彻底搞懂、想通了。",
+      "imagery": "面对一团乱麻般的高深理论，你盯着看了半天，突然眼神一亮，大脑齿轮严丝合缝地咬合在一起，瞬间全想通了。"
+    },
+    "usages": [
+      {
+        "chunk": "fully comprehend",
+        "sentence": "It is hard to fully comprehend the scale of the universe.",
+        "translation": "很难完全理解宇宙的宏大尺度。",
+        "role": "抽象思维"
+      },
+      {
+        "chunk": "fail to comprehend",
+        "sentence": "I fail to comprehend why she made such a decision.",
+        "translation": "我实在无法理解她为什么会做出这种决定。",
+        "role": "情绪表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "apprehend",
+        "tip": "词根相同但前缀不同。ap-表示接近去逮捕，com-表示完全抓进脑子里即理解。"
+      },
+      {
+        "word": "comprehesive",
+        "tip": "拼写易错。全面的是comprehensive，动词则是带hend的comprehend。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "understand",
+        "scenario": "最日常的懂，适用于各种口语场景。"
+      },
+      {
+        "word": "grasp",
+        "scenario": "强调像手抓一样把精髓和核心抓在手里。"
+      },
+      {
+        "word": "figure out",
+        "scenario": "偏向动脑子把谜题或难题解开的过程。"
+      }
+    ],
+    "memory_hook": "拆解记忆：com（全部）+ prehend（抓取），把所有线索一把全抓进脑子里，就是彻底理解。",
+    "pos": "v."
+  },
+  {
+    "id": 3217,
+    "word": "fatigue",
+    "phonetic": "/fəˈtiːɡ/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "整个人被掏空，累到骨头缝里都发酸的极度疲惫。",
+      "imagery": "连续加班加点一周后的深夜，你双眼通红，身体像灌了铅一样沉重，只想一头栽倒在沙发上再也不动弹。"
+    },
+    "usages": [
+      {
+        "chunk": "mental fatigue",
+        "sentence": "Long hours of coding can lead to severe mental fatigue.",
+        "translation": "长时间写代码会导致严重的脑力疲劳。",
+        "role": "职场健康"
+      },
+      {
+        "chunk": "combat fatigue",
+        "sentence": "A short nap in the afternoon can help combat fatigue.",
+        "translation": "下午小睡一会儿有助于对抗疲劳。",
+        "role": "健康建议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fat",
+        "tip": "不要把fatigue当成肥胖的变体，它跟胖没关系，只跟累和疲劳有关。"
+      },
+      {
+        "word": "fatique",
+        "tip": "常见拼写错误，注意结尾是gue而不是que。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "exhaustion",
+        "scenario": "体力或精力被彻底榨干的极度疲惫状态。"
+      },
+      {
+        "word": "tiredness",
+        "scenario": "最普通的累，日常生活中最常用。"
+      },
+      {
+        "word": "burnout",
+        "scenario": "现代人由于压力过大导致的职业倦怠和心理枯竭。"
+      }
+    ],
+    "memory_hook": "谐音联想：‘伐提个’——别跟我提工作了，累得我提个包都费劲，纯粹的极度疲惫。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3218,
+    "word": "funeral",
+    "phonetic": "/ˈfjuːnərəl/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "亲友聚在一起送别逝者的葬礼仪式。",
+      "imagery": "雨天里，身穿黑色素服的人们撑着黑伞，神情肃穆地站在墓园旁，低头向逝去的亲人作最后的告别。"
+    },
+    "usages": [
+      {
+        "chunk": "attend a funeral",
+        "sentence": "Many old friends gathered to attend his funeral.",
+        "translation": "许多老朋友聚在一起参加他的葬礼。",
+        "role": "社交事件"
+      },
+      {
+        "chunk": "funeral service",
+        "sentence": "The funeral service will be held at 10 a.m. on Friday.",
+        "translation": "葬礼仪式将于周五上午十点举行。",
+        "role": "活动安排"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fever",
+        "tip": "不要把发烧fever和葬礼funeral弄混，虽然都是生老病死相关词汇。"
+      },
+      {
+        "word": "general",
+        "tip": "词尾长得像，但general将军和funeral葬礼风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "burial",
+        "scenario": "更侧重于下葬、埋葬这个动作本身。"
+      },
+      {
+        "word": "memorial service",
+        "scenario": "现在更常用，偏向追思会，氛围相对没有那么压抑。"
+      }
+    ],
+    "memory_hook": "词根记忆：funer（死，葬礼）+ al（名词后缀），全场气氛凝固，再没有fun（快乐）了。",
+    "pos": "n."
+  },
+  {
+    "id": 3219,
+    "word": "ecology",
+    "phonetic": "/iˈkɒlədʒi/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "生物与环境环环相扣、互相依存的生态系统。",
+      "imagery": "密林深处，溪水潺潺，狼吃鹿、鹿吃草、草吸收养分，大自然里每一个物种都按着无形的规律完美共生。"
+    },
+    "usages": [
+      {
+        "chunk": "protect the ecology",
+        "sentence": "We must take immediate action to protect the local ecology.",
+        "translation": "我们必须立即采取行动保护当地的生态环境。",
+        "role": "环保议题"
+      },
+      {
+        "chunk": "marine ecology",
+        "sentence": "Plastic pollution is doing great harm to marine ecology.",
+        "translation": "塑料污染正在对海洋生态造成巨大的破坏。",
+        "role": "自然科学"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "economy",
+        "tip": "长相极像的双胞胎。eco-开头，后面接nomy是经济，接logy是生态。"
+      },
+      {
+        "word": "geology",
+        "tip": "地质学geology主要研究石头地球，ecology研究的是生物与环境生态。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ecosystem",
+        "scenario": "特指包含生物与非生物在内的完整生态系统。"
+      },
+      {
+        "word": "environment",
+        "scenario": "泛指周围的自然环境，范围更广。"
+      }
+    ],
+    "memory_hook": "拆解记忆：eco（生态、家园）+ logy（学科），研究地球这个大自然之家的科学就是生态学。",
+    "pos": "n."
+  },
+  {
+    "id": 3220,
+    "word": "excuse",
+    "phonetic": "/ɪkˈskjuːz/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "给犯错或偷懒找的各种借口、理由，或者请求原谅。",
+      "imagery": "上学迟到的你站在班主任面前，支支吾吾地编造着‘路上堵车、闹钟没响’等一系列听上去不太高明的借口。"
+    },
+    "usages": [
+      {
+        "chunk": "make excuses",
+        "sentence": "Stop making excuses and start working on your project.",
+        "translation": "别再找借口了，开始干你的项目吧。",
+        "role": "职场日常"
+      },
+      {
+        "chunk": "excuse me",
+        "sentence": "Excuse me, could you tell me the way to the station?",
+        "translation": "不好意思，请问去车站怎么走？",
+        "role": "社交礼仪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "accuse",
+        "tip": "别弄混。accuse是当面指责控告别人，excuse是自己找借口脱身。"
+      },
+      {
+        "word": "execute",
+        "tip": "拼写长相有点像，但execute意思是执行或处决，完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pretence",
+        "scenario": "为了掩饰真实意图而做出的虚假借口。"
+      },
+      {
+        "word": "apology",
+        "scenario": "真诚的道歉，而excuse往往带点推卸责任的意味。"
+      },
+      {
+        "word": "reason",
+        "scenario": "客观的原因，不像excuse那样带有贬义的借口色彩。"
+      }
+    ],
+    "memory_hook": "谐音联想：‘衣裤死’——衣服洗坏了得赶紧找个借口搪塞过去。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3221,
+    "word": "elsewhere",
+    "phonetic": "/ˌelsˈweə(r)/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "不在这个地方，去到了别的不知名地方。",
+      "imagery": "你在拥挤的超市货架上找不到想要的咖啡，导购员微笑着对你说：‘去别家或者其他货架找找吧。’"
+    },
+    "usages": [
+      {
+        "chunk": "look elsewhere",
+        "sentence": "If they don't lower the rent, we will look elsewhere.",
+        "translation": "如果他们不降房租，我们就到别处去找房子了。",
+        "role": "生活决策"
+      },
+      {
+        "chunk": "somewhere else",
+        "sentence": "Let's go somewhere else, this café is too noisy.",
+        "translation": "我们去别的地方吧，这家咖啡馆太吵了。",
+        "role": "日常口语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nowhere",
+        "tip": "后缀都是where。nowhere是哪儿也没有，elsewhere是去别的地方。"
+      },
+      {
+        "word": "everywhere",
+        "tip": "every是到处，else是其他，别混淆了范围。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "somewhere else",
+        "scenario": "口语中最常用的替换表达，指代某个别的地方。"
+      },
+      {
+        "word": "other places",
+        "scenario": "书面或日常中直白的‘其他地方’。"
+      }
+    ],
+    "memory_hook": "组合记忆：else（别的）+ where（地方），合起来就是别的地方、去往他处。",
+    "pos": "adv."
+  },
+  {
+    "id": 3222,
+    "word": "enrich",
+    "phonetic": "/ɪnˈrɪtʃ/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "让精神、生活或内容变得更加富足、充实和高级。",
+      "imagery": "原本单调乏味的白水里被悄悄加入了一勺蜂蜜和柠檬片，瞬间变得有滋有味，营养丰富起来。"
+    },
+    "usages": [
+      {
+        "chunk": "enrich one's life",
+        "sentence": "Traveling is a great way to enrich your life experience.",
+        "translation": "旅行是丰富你人生经历的好方法。",
+        "role": "个人成长"
+      },
+      {
+        "chunk": "enrich the content",
+        "sentence": "We need more data to enrich the report content.",
+        "translation": "我们需要更多的数据来充实报告的内容。",
+        "role": "工作汇报"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reach",
+        "tip": "长相有点像，reach是伸手够到，enrich是让内涵变丰富。"
+      },
+      {
+        "word": "endure",
+        "tip": "en-前缀家族，endure是忍耐，enrich是变丰富。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enhance",
+        "scenario": "侧重于提升质量、增强效果。"
+      },
+      {
+        "word": "improve",
+        "scenario": "最普遍的变好、改善。"
+      },
+      {
+        "word": "augment",
+        "scenario": "偏向数量或规模上的扩大和增多。"
+      }
+    ],
+    "memory_hook": "拆解记忆：en（使……变得）+ rich（富裕），让空虚的内容或生活变得富裕充实。",
+    "pos": "v."
+  },
+  {
+    "id": 3223,
+    "word": "fiber",
+    "phonetic": "/ˈfaɪbə(r)/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "植物或织物里那些细细长长、有韧性的纤维素、纤维丝。",
+      "imagery": "掰开一根清脆的芹菜，能清晰地看到里面一根根紧密缠绕、坚韧不断的绿色细丝。"
+    },
+    "usages": [
+      {
+        "chunk": "dietary fiber",
+        "sentence": "Eating more whole grains can provide enough dietary fiber.",
+        "translation": "多吃全谷物可以提供足够的膳食纤维。",
+        "role": "健康饮食"
+      },
+      {
+        "chunk": "optical fiber",
+        "sentence": "Optical fiber cables enable high-speed internet connection.",
+        "translation": "光纤电缆实现了高速互联网连接。",
+        "role": "科技通信"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fever",
+        "tip": "发烧fever中间是e，纤维fiber中间是b，千万别写错。"
+      },
+      {
+        "word": "finger",
+        "tip": "手指finger和fiber长相微调，不要把纤维看成手指。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "roughage",
+        "scenario": "指粗粮中富含的粗纤维，利于肠道蠕动。"
+      },
+      {
+        "word": "strand",
+        "scenario": "强调一根根细丝、缕状的结构。"
+      }
+    ],
+    "memory_hook": "联想记忆：买衣服看标签，纯棉面料全是natural fiber（天然纤维）。",
+    "pos": "n."
+  },
+  {
+    "id": 3224,
+    "word": "few",
+    "phonetic": "/fjuː/",
+    "unit": 65,
+    "core_vibe": {
+      "summary": "数量少得可怜，屈指可数，几乎没剩几个。",
+      "imagery": "原本热闹的聚会到了深夜，偌大的客厅里稀稀拉拉只剩下两三个人坐在角落，显得有些冷清。"
+    },
+    "usages": [
+      {
+        "chunk": "a few days",
+        "sentence": "I will be back in a few days.",
+        "translation": "我过几天就会回来。",
+        "role": "时间表达"
+      },
+      {
+        "chunk": "very few",
+        "sentence": "Very few people knew the secret.",
+        "translation": "极少有人知道这个秘密。",
+        "role": "数量强调"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flew",
+        "tip": "同音词陷阱。flew是fly的过去式（飞过），few是表示数量少。"
+      },
+      {
+        "word": "view",
+        "tip": "只差一个首字母，v开头是风景，f开头是几个。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "scarcely any",
+        "scenario": "强调几乎没有，带有强烈的否定色彩。"
+      },
+      {
+        "word": "a handful of",
+        "scenario": "形象地表示‘一把就能抓过来’的极少数人或物。"
+      }
+    ],
+    "memory_hook": "对比记忆：few表示少（带否定），前面加个a变成a few，意思就变成‘还有几个、一些’了。",
+    "pos": "adj. / pron."
+  }
+]

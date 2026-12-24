@@ -1,0 +1,2334 @@
+[
+  {
+    "id": 3151,
+    "word": "dot",
+    "phonetic": "/dɒt/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "纸上或屏幕上极其微小的一个圆黑点，或者星罗棋布的点缀。",
+      "imagery": "用圆珠笔尖在白纸上轻轻戳一下留下的墨水圆点，或者网页网址里那个关键的“点（dot com）”。"
+    },
+    "usages": [
+      {
+        "chunk": "on the dotted line",
+        "sentence": "Please sign your name on the dotted line at the bottom.",
+        "translation": "请在底部的虚线处签名。",
+        "role": "虚线签名处"
+      },
+      {
+        "chunk": "dotcom",
+        "sentence": "He made a fortune during the dotcom boom.",
+        "translation": "他在互联网泡沫时期发了大财。",
+        "role": "网络公司"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dog",
+        "tip": "结尾是g，意思是狗。dot是t，像一根针戳出来的小点。"
+      },
+      {
+        "word": "data",
+        "tip": "数据，字形有点像但读音和意思完全不搭界。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spot",
+        "scenario": "spot通常指有面积的斑点或污渍，dot则是几何上的小圆点。"
+      },
+      {
+        "word": "period",
+        "scenario": "美式英语中句末的那个句号，也可以用dot来指代网址里的点。"
+      }
+    ],
+    "memory_hook": "长得就像一个圆圆的句点（dot），按下去就是一个像素的小圆点。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3152,
+    "word": "commute",
+    "phonetic": "/kəˈmjuːt/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "打工人每天在郊区家和市区公司之间两点一线的长途奔波。",
+      "imagery": "清晨挤进沙丁鱼罐头般的地铁或开着车在高速长龙里缓缓蠕动，风雨无阻地在两地之间来回画通勤线。"
+    },
+    "usages": [
+      {
+        "chunk": "daily commute",
+        "sentence": "My daily commute takes about an hour each way.",
+        "translation": "我每天单程上下班通勤大约需要一个小时。",
+        "role": "日常通勤"
+      },
+      {
+        "chunk": "commute to work",
+        "sentence": "He prefers to take the train to commute to work.",
+        "translation": "他更喜欢坐火车上下班。",
+        "role": "通勤方式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "compute",
+        "tip": "把m换成p就成了计算。用电脑（computer）去compute，别跟通勤搞混。"
+      },
+      {
+        "word": "communicate",
+        "tip": "虽然前半部分长得像，但它是指交流沟通，字数多出一大截。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "travel",
+        "scenario": "travel泛指所有旅行，而commute专指固定路线的上下班/上学往返。"
+      }
+    ],
+    "memory_hook": "com（共同）+ mute（哑巴），在早高峰拥挤的车厢里大家累得像哑巴一样默默通勤。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3153,
+    "word": "clever",
+    "phonetic": "/ˈklevə(r)/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "脑子转得飞快、机灵古怪且总能想出好点子的聪明劲。",
+      "imagery": "小孩子眼睛一转就设计出一个恶作剧，或者同事三两下用巧妙的代码解决了一个大难题，透着一股灵气。"
+    },
+    "usages": [
+      {
+        "chunk": "clever idea",
+        "sentence": "That is a clever idea to solve the storage problem.",
+        "translation": "那是个解决收纳问题的绝妙好主意。",
+        "role": "绝妙点子"
+      },
+      {
+        "chunk": "clever boy",
+        "sentence": "What a clever boy you are to fix that toy!",
+        "translation": "你能修好那个玩具，真是个聪明的孩子！",
+        "role": "夸奖机灵"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clean",
+        "tip": "意思是干净的，尾巴不一样，不要把聪明和干净混为一谈。"
+      },
+      {
+        "word": "clover",
+        "tip": "三叶草，只把中间的e换成o，大自然和聪明可不是一回事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "smart",
+        "scenario": "smart最常用，既可以指聪明也可以指衣着精干；clever更强调机智和灵巧。"
+      },
+      {
+        "word": "intelligent",
+        "scenario": "偏向高智商、学术研究或深度思考的聪明，比较严肃。"
+      }
+    ],
+    "memory_hook": "音标谐音“克里福”，这个小伙子脑子转得极快，非常clever（机灵）。",
+    "pos": "adj."
+  },
+  {
+    "id": 3154,
+    "word": "down",
+    "phonetic": "/daʊn/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "顺着地心引力往下掉、情绪低落或者电源关闭的状态。",
+      "imagery": "一片落叶从枝头盘旋着往下飘落；或者电脑突然死机屏幕变黑，整个人心情跌到谷底。"
+    },
+    "usages": [
+      {
+        "chunk": "sit down",
+        "sentence": "Please sit down and make yourself comfortable.",
+        "translation": "请坐下来，不用客气。",
+        "role": "向下坐的动作"
+      },
+      {
+        "chunk": "feel down",
+        "sentence": "She has been feeling a bit down since she lost her pet.",
+        "translation": "自从宠物丢失后，她一直觉得有点情绪低落。",
+        "role": "情绪低落"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "town",
+        "tip": "首字母换成t就是城镇，发音只差一个声母，切记别写错。"
+      },
+      {
+        "word": "crown",
+        "tip": "多了一个r和c，意思是皇冠，和向下的方向没有任何关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "downward",
+        "scenario": "强调向下的方向和趋势，比单纯的down更正式一点。"
+      },
+      {
+        "word": "sad",
+        "scenario": "sad是直白的伤心，feel down则是指整个人状态低迷、情绪下沉。"
+      }
+    ],
+    "memory_hook": "重力总是把物体往下拉（down），心情不好也是情绪沉了下去。",
+    "pos": "adv. / prep. / adj."
+  },
+  {
+    "id": 3155,
+    "word": "chapter",
+    "phonetic": "/ˈtʃæptər/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "书籍的篇章，也比喻人生或历史的一个新阶段。",
+      "imagery": "想象你手里拿厚厚的一本大部头小说，翻过这一章，不仅故事场景换了，连主角的心境也进入了完全不同的下一关。"
+    },
+    "usages": [
+      {
+        "chunk": "a new chapter in life",
+        "sentence": "Graduating from college marks a new chapter in my life.",
+        "translation": "大学毕业标志着我人生新篇章的开启。",
+        "role": "人生阶段"
+      },
+      {
+        "chunk": "read the next chapter",
+        "sentence": "Let's read the next chapter before going to bed.",
+        "translation": "咱们睡觉前把下一章读完吧。",
+        "role": "阅读书籍"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "captor",
+        "tip": "字母p和t位置对调，captor指绑架者、抓捕者，别和代表书章节的chapter弄混。"
+      },
+      {
+        "word": "charter",
+        "tip": "charter是宪章或包租，里面没有字母p，注意拼写细节。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chapter",
+        "scenario": "指书本里的具体章节或人生特定阶段。"
+      },
+      {
+        "word": "phase",
+        "scenario": "强调发展过程中的某个时期或阶段，偏科学或抽象。"
+      },
+      {
+        "word": "stage",
+        "scenario": "强调演变过程中的台阶或舞台表现，范围更广。"
+      }
+    ],
+    "memory_hook": "聊天（chat）加个er变成chapter，边聊天边看书，一章一章读过去。",
+    "pos": "n."
+  },
+  {
+    "id": 3156,
+    "word": "charming",
+    "phonetic": "/ˈtʃɑːrmɪŋ/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "迷人的，像自带磁场一样让人一见倾心、无法抗拒。",
+      "imagery": "想象你在咖啡馆里，对面坐着一个笑起来眼睛弯弯、谈吐优雅的人，周围所有嘈杂的声音仿佛都消失了，你满眼都是对方的迷人风采。"
+    },
+    "usages": [
+      {
+        "chunk": "a charming smile",
+        "sentence": "She won everyone over with her charming smile.",
+        "translation": "她用迷人的微笑赢得了所有人的好感。",
+        "role": "外在特质"
+      },
+      {
+        "chunk": "a charming old town",
+        "sentence": "We visited a charming old town in the south of France.",
+        "translation": "我们参观了法国南部一个迷人的古镇。",
+        "role": "环境氛围"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "challenging",
+        "tip": "不要把charming认成challenging（具有挑战性的），它们意思天差地别。"
+      },
+      {
+        "word": "harming",
+        "tip": "charming去掉了开头ch就是harming（伤害），迷人和伤害完全是反义，记清词头。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "charming",
+        "scenario": "日常高频，形容人有魅力、讨人喜欢，或地方古朴迷人。"
+      },
+      {
+        "word": "captivating",
+        "scenario": "强调像被迷住了一样，具有强烈的吸引力。"
+      },
+      {
+        "word": "attractive",
+        "scenario": "更偏向外表或条件的吸引力，比较中规中矩。"
+      }
+    ],
+    "memory_hook": "用 charm（魅力）作词根，后面加 ing 变成形容词，浑身散发着让人着迷的魅力。",
+    "pos": "adj."
+  },
+  {
+    "id": 3157,
+    "word": "diagnose",
+    "phonetic": "/ˈdaɪəɡnoʊs/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "医学上的确诊，或者一眼看穿问题的病根所在。",
+      "imagery": "想象医生拿着听诊器表情严肃地检查，或者修车师傅一眼看出汽车熄火的病根，这种精准指出“毛病在哪”的过程就是诊断。"
+    },
+    "usages": [
+      {
+        "chunk": "diagnose with cancer",
+        "sentence": "He was diagnosed with lung cancer last month.",
+        "translation": "他上个月被确诊患有肺癌。",
+        "role": "医学诊断"
+      },
+      {
+        "chunk": "diagnose a problem",
+        "sentence": "The mechanic is trying to diagnose the engine problem.",
+        "translation": "机修工正在努力找出引擎的故障所在。",
+        "role": "排查问题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "diagonal",
+        "tip": "diagonal是斜对角线，别跟动词diagnose（诊断）搞混了。"
+      },
+      {
+        "word": "design",
+        "tip": "虽然都有diag开头部分视觉相似，但design是设计，绝不是治病诊断。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "diagnose",
+        "scenario": "专指医生对疾病的确诊，或技术人员对故障的排查。"
+      },
+      {
+        "word": "identify",
+        "scenario": "泛指识别、认出是什么，不一定涉及专业病情。"
+      },
+      {
+        "word": "detect",
+        "scenario": "侧重发现、察觉隐藏的问题或痕迹。"
+      }
+    ],
+    "memory_hook": "dia（穿透）+ gnose（知道），透过表象一眼穿透核心，彻底查出病因。",
+    "pos": "v."
+  },
+  {
+    "id": 3158,
+    "word": "cloth",
+    "phonetic": "/klɔːθ/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "织物、布料，或者用来擦拭的抹布。",
+      "imagery": "想象裁缝手里那大卷没做成衣服的棉麻布料，或者你吃完饭顺手抓起桌上一块湿抹布去擦油渍的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "a piece of cloth",
+        "sentence": "He used a damp cloth to wipe the table clean.",
+        "translation": "他用一块湿布把桌子擦干净了。",
+        "role": "实用工具"
+      },
+      {
+        "chunk": "cotton cloth",
+        "sentence": "This shirt is made of pure cotton cloth.",
+        "translation": "这件衬衫是用纯棉布料做的。",
+        "role": "纺织材质"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clothes",
+        "tip": "cloth是不可数或单数布料，clothes后面多加了es专门指穿在身上的衣服。"
+      },
+      {
+        "word": "clothe",
+        "tip": "结尾加e变成动词clothe，意思是给……穿衣。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cloth",
+        "scenario": "指具体的布料材质或抹布。"
+      },
+      {
+        "word": "fabric",
+        "scenario": "偏向工业、设计领域的织物或面料。"
+      },
+      {
+        "word": "material",
+        "scenario": "更广泛的材料概念，不仅指布料。"
+      }
+    ],
+    "memory_hook": "cloth是不带es的光板布料，clothes则是做成成衣穿在身上的衣服。",
+    "pos": "n."
+  },
+  {
+    "id": 3159,
+    "word": "curse",
+    "phonetic": "/kɜːrs/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "诅咒，或满口脏话地大声咒骂。",
+      "imagery": "想象电影里巫师愤怒地对坏人下恶毒的咒语，或者真人生气时气急败坏地爆粗口、摔东西的抓狂场景。"
+    },
+    "usages": [
+      {
+        "chunk": "a family curse",
+        "sentence": "They believe their family has lived under an ancient curse.",
+        "translation": "他们相信自己的家族一直活在古老的诅咒之下。",
+        "role": "灵异玄幻"
+      },
+      {
+        "chunk": "curse under one's breath",
+        "sentence": "He began to curse under his breath when his phone broke.",
+        "translation": "手机坏了时，他开始低声咒骂起来。",
+        "role": "情绪发泄"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "course",
+        "tip": "course是课程或路线，中间有ou，而curse中间是ur，千万别拼错。"
+      },
+      {
+        "word": "purse",
+        "tip": "除了首字母不同，urse组合完全一样，purse是钱包，curse是诅咒。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "curse",
+        "scenario": "指邪恶的诅咒或口头爆粗口咒骂。"
+      },
+      {
+        "word": "swear",
+        "scenario": "更常用于发誓或日常说脏话。"
+      },
+      {
+        "word": "hex",
+        "scenario": "多指非正式的魔法诅咒或倒霉运。"
+      }
+    ],
+    "memory_hook": "把 purse（钱包）的 p 换成 c 就成了 curse，钱包空了简直像遭了诅咒一样。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3160,
+    "word": "color",
+    "phonetic": "/ˈkʌlər/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "颜色，或者给原本单调的生活、观点涂上主观色彩。",
+      "imagery": "想象黑白老照片被神奇地涂上绚丽的红黄蓝色，世界瞬间活了过来，充满了生机与情绪。"
+    },
+    "usages": [
+      {
+        "chunk": "bright colors",
+        "sentence": "Children usually prefer toys with bright colors.",
+        "translation": "小孩子通常更喜欢颜色鲜艳的玩具。",
+        "role": "视觉色彩"
+      },
+      {
+        "chunk": "add color to life",
+        "sentence": "Travel can really add color to our daily routine.",
+        "translation": "旅行确实能为我们日常的枯燥生活增添色彩。",
+        "role": "生活情趣"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cooler",
+        "tip": "cooler是冷柜或更凉爽的，不要把color的u写成oo。"
+      },
+      {
+        "word": "collar",
+        "tip": "collar是衬衫领子，中间是ol，而color中间是ol前的u，拼写极易混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "color",
+        "scenario": "最基础的颜色统称。"
+      },
+      {
+        "word": "hue",
+        "scenario": "偏文学或绘画色彩的色调、色彩倾向。"
+      },
+      {
+        "word": "tint",
+        "scenario": "指淡淡的浅色、色泽或染上的色彩。"
+      }
+    ],
+    "memory_hook": "美式拼写 color（英式 colour），给单调的世界加上 u（你）的个性色彩。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3161,
+    "word": "contradict",
+    "phonetic": "/ˌkɑːntrəˈdɪkt/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "反驳、顶嘴，或者两件事自相矛盾、对不上号。",
+      "imagery": "想象一个人刚斩钉截铁说了一句话，紧接着他的另一个行为却狠狠打了自己的脸，或者法庭上辩护律师直接大声反驳对方的证词。"
+    },
+    "usages": [
+      {
+        "chunk": "contradict oneself",
+        "sentence": "His latest statement completely contradicts what he said earlier.",
+        "translation": "他最近的言论完全和之前说的话自相矛盾。",
+        "role": "逻辑冲突"
+      },
+      {
+        "chunk": "contradict a teacher",
+        "sentence": "Don't contradict your elders when they are talking.",
+        "translation": "长辈说话时不要当面顶嘴反驳。",
+        "role": "社交礼仪"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "contract",
+        "tip": "contract是合同或收缩，里面没有dict（说）这个词根，注意辨别。"
+      },
+      {
+        "word": "contribute",
+        "tip": "contribute是贡献，不要跟长相复杂的contradict搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contradict",
+        "scenario": "指言论前后矛盾或直接反驳他人。"
+      },
+      {
+        "word": "deny",
+        "scenario": "侧重否认某事发生过，不承认事实。"
+      },
+      {
+        "word": "refute",
+        "scenario": "用证据有力地反驳、驳倒对方的观点。"
+      }
+    ],
+    "memory_hook": "contra（反对）+ dict（说），站在对立面反着说，就是反驳与矛盾。",
+    "pos": "v."
+  },
+  {
+    "id": 3162,
+    "word": "ditch",
+    "phonetic": "/dɪtʃ/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "路边的排水沟，或者口语里指甩掉、逃课、抛弃不想要的烂摊子。",
+      "imagery": "想象乡村土路旁边那条积满雨水的泥沟，汽车一不小心开偏就会陷进去；或者年轻人临时决定“放鸽子”把同伴给甩了。"
+    },
+    "usages": [
+      {
+        "chunk": "fall into a ditch",
+        "sentence": "The car skidded off the icy road and fell into a ditch.",
+        "translation": "汽车从结冰的路上打滑冲进了一条沟里。",
+        "role": "地理环境"
+      },
+      {
+        "chunk": "ditch a class",
+        "sentence": "Some students decided to ditch class and go to the cinema.",
+        "translation": "几个学生决定逃课去看电影。",
+        "role": "口语甩掉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "itch",
+        "tip": "itch是发痒，前面加个d就成了ditch（沟/甩掉），别漏掉d。"
+      },
+      {
+        "word": "dish",
+        "tip": "dish是盘子或菜肴，把t换成s意思完全变了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ditch",
+        "scenario": "口语中指甩掉某人、逃避课程或丢弃废物。"
+      },
+      {
+        "word": "abandon",
+        "scenario": "正式且严肃地抛弃、放弃人或计划。"
+      },
+      {
+        "word": "dump",
+        "scenario": "随手扔掉垃圾，或冷酷地甩掉恋爱对象。"
+      }
+    ],
+    "memory_hook": "车开进 ditch（沟里）太倒霉，干脆把坏车直接 ditch（抛弃、甩掉）算了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3163,
+    "word": "craft",
+    "phonetic": "/kræft/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "手工艺，或者花心思精心雕琢、构思某样东西。",
+      "imagery": "老工匠坐在木作台前，手里拿着刻刀精细打磨着木雕，一凿一刻都倾注了极高的手艺和时间心血。"
+    },
+    "usages": [
+      {
+        "chunk": "arts and crafts",
+        "sentence": "Children love doing arts and crafts in kindergarten.",
+        "translation": "幼儿园的孩子们非常喜欢做美工手艺活。",
+        "role": "手工艺术"
+      },
+      {
+        "chunk": "craft a message",
+        "sentence": "The politician carefully crafted his speech to avoid controversy.",
+        "translation": "这位政客精心雕琢了他的演讲辞以避免引起争议。",
+        "role": "精心创作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "draft",
+        "tip": "draft是草稿或起草，把首字母c换成d即可，别混淆。"
+      },
+      {
+        "word": "crave",
+        "tip": "crave是渴望，和依靠手艺的craft长得很像但意思完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "craft",
+        "scenario": "强调需要灵巧双手的传统手艺或精雕细琢的创作。"
+      },
+      {
+        "word": "skill",
+        "scenario": "泛指通过学习获得的技能或本领。"
+      },
+      {
+        "word": "art",
+        "scenario": "侧重精神层面的艺术表达，比craft更宏大。"
+      }
+    ],
+    "memory_hook": "c + raft（木筏）：用手艺把木头做成木筏，这就是最初的匠人 craft。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3164,
+    "word": "coat",
+    "phonetic": "/koʊt/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "外套，或者像刷漆一样在物体表面均匀地涂上一层。",
+      "imagery": "寒风凛冽的冬天出门前，你郑重地把厚厚的大衣裹在身上；或者油漆工拿滚筒在墙上稳稳刷上厚厚的一层白漆。"
+    },
+    "usages": [
+      {
+        "chunk": "wear a winter coat",
+        "sentence": "Remember to wear a heavy coat; it's freezing outside.",
+        "translation": "记得穿件厚外套，外面冷极了。",
+        "role": "服饰穿搭"
+      },
+      {
+        "chunk": "coated with chocolate",
+        "sentence": "These strawberries are coated with delicious dark chocolate.",
+        "translation": "这些草莓表面裹上了一层美味的黑巧克力。",
+        "role": "表面涂层"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "boat",
+        "tip": "boat是小船，把b换成c就是coat，拼写非常简单易记。"
+      },
+      {
+        "word": "caught",
+        "tip": "caught是catch的过去式，发音相似但拼写完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "coat",
+        "scenario": "指长款外套，或物体表面的薄厚涂层。"
+      },
+      {
+        "word": "jacket",
+        "scenario": "通常指比较短身、休闲的夹克衫。"
+      },
+      {
+        "word": "layer",
+        "scenario": "泛指各种材质的层，不限于衣物或涂层。"
+      }
+    ],
+    "memory_hook": "冬天冷得像个大冰箱，必须穿上暖和的 coat（大衣）把自己包起来。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3165,
+    "word": "durable",
+    "phonetic": "/ˈdʊrəbl/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "超抗造、经得起时间折腾的硬核耐用品",
+      "imagery": "想象你买了一口生铁锅，搬家摔过、火烧过、钢丝球刷过，依然完好无损，十年后还在天天用，这就是最抗造的 durable。"
+    },
+    "usages": [
+      {
+        "chunk": "durable goods",
+        "sentence": "Economic conditions are getting worse, so people are spending less on durable goods.",
+        "translation": "经济状况在变差，所以人们在耐用品上的花销变少了。",
+        "role": "耐用消费品"
+      },
+      {
+        "chunk": "durable material",
+        "sentence": "This backpack is made of a durable material that can withstand heavy rain.",
+        "translation": "这款双肩包采用耐磨材质制成，能够经受住大雨的考验。",
+        "role": "耐磨材质"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "adorable",
+        "tip": "多了个 a，变成“可爱的”；durable 核心是耐用。"
+      },
+      {
+        "word": "disable",
+        "tip": "形近但意思是使残疾或禁用；注意中间是 ab 而非 ur。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "durable",
+        "scenario": "强调抗磨损、寿命长，多用于工业、产品。"
+      },
+      {
+        "word": "lasting",
+        "scenario": "强调持久的影响或效果，常用于记忆、印象等抽象事物。"
+      }
+    ],
+    "memory_hook": "读音联想“度日堡”：能度过无数日子的城堡，肯定特别结实、耐用。",
+    "pos": "adj."
+  },
+  {
+    "id": 3166,
+    "word": "dislike",
+    "phonetic": "/dɪsˈlaɪk/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "温和的讨厌，没到恨的程度但就是不想靠近",
+      "imagery": "吃饭时发现盘子里有香菜，你默默用筷子把它夹到一边，心里默默嘀咕“真难吃”，这种不剧烈但坚决的排斥就是 dislike。"
+    },
+    "usages": [
+      {
+        "chunk": "strongly dislike",
+        "sentence": "I strongly dislike people who talk loudly in movie theaters.",
+        "translation": "我很讨厌在电影院大声说话的人。",
+        "role": "强烈讨厌"
+      },
+      {
+        "chunk": "take a dislike to",
+        "sentence": "The cat took an instant dislike to the new sofa.",
+        "translation": "这只猫一见新沙发就开始讨厌它。",
+        "role": "开始反感"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "display",
+        "tip": "词尾是 play 而非 like，意思是陈列、展示。"
+      },
+      {
+        "word": "distike",
+        "tip": "没有这个词，不要受 k 的影响误拼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dislike",
+        "scenario": "日常生活中普通的不喜欢、看不惯。"
+      },
+      {
+        "word": "hate",
+        "scenario": "情绪强烈得多，带有愤怒和敌意的“恨”。"
+      }
+    ],
+    "memory_hook": "前缀 dis-（不）加 like（喜欢），合起来就是“不喜欢的状态”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3167,
+    "word": "cup",
+    "phonetic": "/kʌp/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "带把的圆口小容器，装咖啡茶水专属",
+      "imagery": "清晨坐在办公桌前，双手捧着一个印着搞怪表情的陶瓷马克杯，闻着热拿铁的香气，这就是最标准的 cup。"
+    },
+    "usages": [
+      {
+        "chunk": "a cup of coffee",
+        "sentence": "Can I grab a cup of coffee with you after work?",
+        "translation": "下班后能一起喝杯咖啡吗？",
+        "role": "一杯咖啡"
+      },
+      {
+        "chunk": "cup of tea",
+        "sentence": "Horror movies are really not my cup of tea.",
+        "translation": "恐怖电影真的不是我的菜。",
+        "role": "喜好所属（常用习语）"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cap",
+        "tip": "元音是 a，指鸭舌帽或瓶盖；cup 元音是 u，指有把手的杯子。"
+      },
+      {
+        "word": "cut",
+        "tip": "结尾是 t 而不是 p，意思是切割。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cup",
+        "scenario": "特指有把手的杯子（如茶杯、马克杯）。"
+      },
+      {
+        "word": "mug",
+        "scenario": "指大号的圆柱形马克杯，通常用来喝热饮。"
+      }
+    ],
+    "memory_hook": "开口像 U 字形的容器，用来喝东西就是 cup。",
+    "pos": "n."
+  },
+  {
+    "id": 3168,
+    "word": "compact",
+    "phonetic": "/kəmˈpækt/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "把东西浓缩压缩，小巧而紧凑的结构",
+      "imagery": "女生的粉饼盒，或者折叠后能塞进口袋的超薄雨伞，里面空间被压榨得毫无浪费，这就是 compact 的精髓。"
+    },
+    "usages": [
+      {
+        "chunk": "compact car",
+        "sentence": "A compact car is much easier to park in crowded downtown areas.",
+        "translation": "紧凑型轿车在拥挤的市中心更好停车。",
+        "role": "紧凑型车"
+      },
+      {
+        "chunk": "compact design",
+        "sentence": "The camera features a compact design for easy travel.",
+        "translation": "这款相机采用小巧紧凑的设计，方便出行携带。",
+        "role": "紧凑设计"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "impact",
+        "tip": "开头是 im，意思是冲击或影响；compact 开头是 com。"
+      },
+      {
+        "word": "contract",
+        "tip": "结尾是 act 但中间是 ntr，意思是合同或收缩。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "compact",
+        "scenario": "强调体积小但功能全、结构紧密。"
+      },
+      {
+        "word": "dense",
+        "scenario": "强调物质紧密、拥挤，不留空隙。"
+      }
+    ],
+    "memory_hook": "com（共同）+ pact（压紧）＝把一堆东西紧紧压在一起，变得小巧紧凑。",
+    "pos": "adj."
+  },
+  {
+    "id": 3169,
+    "word": "dumb",
+    "phonetic": "/dʌm/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "像个哑巴说不出话，或指人脑回路短路的愚蠢",
+      "imagery": "被朋友开玩笑捉弄时，你气得翻了个白眼，站在原地一句话也憋不出来，心里暗骂自己刚才怎么那么傻（dumb）。"
+    },
+    "usages": [
+      {
+        "chunk": "play dumb",
+        "sentence": "Don't try to play dumb with me, I know you broke the vase.",
+        "translation": "别想在我面前装傻，我知道花瓶是你打破的。",
+        "role": "装傻充愣"
+      },
+      {
+        "chunk": "dumb question",
+        "sentence": "There is no such thing as a dumb question in this class.",
+        "translation": "在这节课上，没有什么是愚蠢的问题。",
+        "role": "愚蠢的问题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dam",
+        "tip": "没有 b，意思是水坝；dumb 的 b 不发音但绝对不能漏写。"
+      },
+      {
+        "word": "dome",
+        "tip": "元音是 o-e，意思是圆顶建筑。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dumb",
+        "scenario": "口语中常指暂时的装傻或思维短路，有时也指生理失语。"
+      },
+      {
+        "word": "stupid",
+        "scenario": "标准的“笨、蠢”，带有贬义。"
+      }
+    ],
+    "memory_hook": "字面结尾有个字母 b（闭嘴的手势），所以最后的 b 不发音，表示“闭嘴不说/变哑”。",
+    "pos": "adj."
+  },
+  {
+    "id": 3170,
+    "word": "diary",
+    "phonetic": "/ˈdaɪəri/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "每天锁在抽屉里的私人内心碎碎念小本本",
+      "imagery": "深夜台灯下，你盘腿坐在床上，拿出一本带小锁的笔记本，一笔一划写下今天暗恋某人的小心思，这就是 diary。"
+    },
+    "usages": [
+      {
+        "chunk": "keep a diary",
+        "sentence": "She has kept a diary since she was ten years old.",
+        "translation": "她从十岁起就一直坚持写日记。",
+        "role": "写日记"
+      },
+      {
+        "chunk": "diary entry",
+        "sentence": "Reading my old diary entries always makes me laugh.",
+        "translation": "读我以前写的日记总是让我忍俊不禁。",
+        "role": "日记条目"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dairy",
+        "tip": "极易拼错！i 和 a 换了位置，dairy 是奶制品场，diary 是日记。"
+      },
+      {
+        "word": "daily",
+        "tip": "少了个 r，意思是每天的、日报。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "diary",
+        "scenario": "主要记录个人日常生活和私密心情。"
+      },
+      {
+        "word": "journal",
+        "scenario": "更偏向学术、行业志，或指比 diary 更深度反思的个人手记。"
+      }
+    ],
+    "memory_hook": "日记（diary）里天天有我（I）和日（di），千万别写成牛奶（dairy）!",
+    "pos": "n."
+  },
+  {
+    "id": 3171,
+    "word": "council",
+    "phonetic": "/ˈkaʊnsl/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "一帮人围坐在一起开会商量大事的官方组织",
+      "imagery": "社区大妈和物业经理围坐在大圆桌旁，争论小区要不要加装电梯，这种开会决策的议事机构就是 council。"
+    },
+    "usages": [
+      {
+        "chunk": "city council",
+        "sentence": "The city council decided to build a new public park downtown.",
+        "translation": "市议会决定在市中心修建一个新的公共公园。",
+        "role": "市议会"
+      },
+      {
+        "chunk": "student council",
+        "sentence": "She was elected as the president of the student council.",
+        "translation": "她被选为学生会主席。",
+        "role": "学生会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "counsel",
+        "tip": "结尾是 sel 而不是 cil，意思是法律顾问或心理咨询。"
+      },
+      {
+        "word": "cancel",
+        "tip": "意思是取消，不要和开会的 council 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "council",
+        "scenario": "指行政、地方或学校的正式议事团体、委员会。"
+      },
+      {
+        "word": "committee",
+        "scenario": "为特定任务专门组建的委员会。"
+      }
+    ],
+    "memory_hook": "开会商量（coun-）时大家都坐在圆桌旁开小会（cil）。",
+    "pos": "n."
+  },
+  {
+    "id": 3172,
+    "word": "chair",
+    "phonetic": "/tʃer/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "坐着办公或瘫着休息的靠背椅子，也能当主席",
+      "imagery": "下班回家，你像一滩烂泥一样重重地陷进书房的转椅里，长舒了一口气，这把椅子就是拯救你的 chair。"
+    },
+    "usages": [
+      {
+        "chunk": "take a chair",
+        "sentence": "Please take a chair and I will be with you in a minute.",
+        "translation": "请坐，我马上就来接待您。",
+        "role": "请坐"
+      },
+      {
+        "chunk": "chair the meeting",
+        "sentence": "Who is going to chair the meeting tomorrow morning?",
+        "translation": "明天上午的会议由谁来主持？",
+        "role": "主持会议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "air",
+        "tip": "前面加了 ch 就是椅子，去掉 ch 变成空气。"
+      },
+      {
+        "word": "cheer",
+        "tip": "元音是 ee，意思是欢呼；chair 是椅子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chair",
+        "scenario": "普通带靠背的单人椅子，动词可指代主席或主持。"
+      },
+      {
+        "word": "seat",
+        "scenario": "泛指任何可以坐的地方（如车座、座位）。"
+      }
+    ],
+    "memory_hook": "在空气（air）上面加个 ch，就是让你坐在上面休息的椅子。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3173,
+    "word": "dead",
+    "phonetic": "/ded/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "彻底凉凉、失去生命迹象或罢工停摆的状态",
+      "imagery": "手机屏幕突然黑掉，狂按开机键毫无反应，显示电量耗尽彻底关机，这种没电的状态我们常说“it's dead”。"
+    },
+    "usages": [
+      {
+        "chunk": "battery is dead",
+        "sentence": "I missed your call because my phone battery was dead.",
+        "translation": "我没接你电话因为我手机没电了。",
+        "role": "手机没电"
+      },
+      {
+        "chunk": "dead tired",
+        "sentence": "After hiking for eight hours, I was completely dead tired.",
+        "translation": "爬了八小时山后，我累得快瘫痪了。",
+        "role": "累得要死"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "deed",
+        "tip": "元音是 ee，意思是事迹、契约；dead 元音是 ea，指死亡。"
+      },
+      {
+        "word": "deal",
+        "tip": "结尾是 l 而不是 d，意思是交易。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dead",
+        "scenario": "生命终止，或设备彻底死机、停用。"
+      },
+      {
+        "word": "lifeless",
+        "scenario": "形容缺乏生机、死气沉沉的样子。"
+      }
+    ],
+    "memory_hook": "德语发音既视感：得（de）啊（a）死（d）了，生命彻底结束。",
+    "pos": "adj."
+  },
+  {
+    "id": 3174,
+    "word": "champion",
+    "phonetic": "/ˈtʃæmpiən/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "把所有竞争对手都熬死、站在金字塔尖的冠军",
+      "imagery": "领奖台上，运动员高举金光闪闪的金杯，接受全场观众的尖叫和香槟雨洗礼，他就是全场的 champion。"
+    },
+    "usages": [
+      {
+        "chunk": "world champion",
+        "sentence": "He worked hard for ten years to become the world champion.",
+        "translation": "他刻苦训练十年，终于成为了世界冠军。",
+        "role": "世界冠军"
+      },
+      {
+        "chunk": "defending champion",
+        "sentence": "The defending champion was knocked out in the first round.",
+        "translation": "卫冕冠军在第一轮比赛中就被淘汰了。",
+        "role": "卫冕冠军"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "champagne",
+        "tip": "拼写很像，但多了一截，意思是香槟（庆祝时喝的酒）。"
+      },
+      {
+        "word": "option",
+        "tip": "后缀虽都是 -ion，但前面是 opt（选择），champion 是冠军。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "champion",
+        "scenario": "体育或竞赛中名副其实的第一名、冠军。"
+      },
+      {
+        "word": "winner",
+        "scenario": "泛指任何比赛或竞争中的获胜者，没那么强调含金量。"
+      }
+    ],
+    "memory_hook": "抢（champ）冰（i）冻（on）奖杯的人，最后成了冠军。",
+    "pos": "n."
+  },
+  {
+    "id": 3175,
+    "word": "duration",
+    "phonetic": "/duːˈreɪʃn/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "事情从头到尾持续的时长或时间段",
+      "imagery": "想象你在电影院看一场大电影，从灯光熄灭到片尾字幕升起，这段坐在此处看屏幕的时间长短，就是duration。"
+    },
+    "usages": [
+      {
+        "chunk": "for the duration of",
+        "sentence": "The office will be closed for the duration of the storm.",
+        "translation": "暴风雨持续期间，办公室将关闭。",
+        "role": "介词短语"
+      },
+      {
+        "chunk": "short duration",
+        "sentence": "The delay was of short duration, so we arrived on time.",
+        "translation": "延误时间很短，所以我们按时到达了。",
+        "role": "形容词修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "donation",
+        "tip": "少了个r。donation是捐赠，duration是持续时间，不要把时间当钱捐出去。"
+      },
+      {
+        "word": "direction",
+        "tip": "字母拼写相似。direction指方向，duration指时长，一个是空间一个是时间。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "duration",
+        "scenario": "强调客观消耗的具体时间长度。"
+      },
+      {
+        "word": "length",
+        "scenario": "常用于抽象事物的长短，如讲话或会议的长度。"
+      },
+      {
+        "word": "period",
+        "scenario": "指一段通用的时间段，不一定强调持续多久。"
+      }
+    ],
+    "memory_hook": "联想dur（硬，持久）+ ation（名词后缀），能硬撑着坚持多久，就是持续时间。",
+    "pos": "n."
+  },
+  {
+    "id": 3176,
+    "word": "dusk",
+    "phonetic": "/dʌsk/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "太阳刚落山、天还没完全黑的傍晚昏暗时刻",
+      "imagery": "夕阳刚刚沉入地平线下方，天空抹上一层深蓝色，路灯还没亮起，万物轮廓变得模糊的那一瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "at dusk",
+        "sentence": "We need to head back home before dusk.",
+        "translation": "我们得在天黑前赶回家。",
+        "role": "时间状语"
+      },
+      {
+        "chunk": "from dawn till dusk",
+        "sentence": "The farmers worked in the fields from dawn till dusk.",
+        "translation": "农民们从日出到日落一直在地里劳作。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "disk",
+        "tip": "元音字母不同。disk是磁盘或圆盘，dusk是傍晚，别把光盘当成天黑。"
+      },
+      {
+        "word": "dust",
+        "tip": "尾字母不同。dust是灰尘，dusk是黄昏，别在黄昏里吃灰尘。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dusk",
+        "scenario": "特指日落后的那一抹傍晚黄昏。"
+      },
+      {
+        "word": "twilight",
+        "scenario": "文学色彩更浓，可指黄昏也可指黎明时的微光。"
+      },
+      {
+        "word": "sunset",
+        "scenario": "强调太阳落山的那一个具体动作或景观。"
+      }
+    ],
+    "memory_hook": "读音像“大叔”，傍晚时分，夕阳下一位大叔正孤单地往家走。",
+    "pos": "n."
+  },
+  {
+    "id": 3177,
+    "word": "draft",
+    "phonetic": "/drɑːft/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "非最终版的草稿，或屋里悄悄吹进来的微风",
+      "imagery": "你写文章时胡乱涂改的第一版手稿是draft；或者你坐在窗前，感觉后颈凉飕飕进风，也是draft。"
+    },
+    "usages": [
+      {
+        "chunk": "first draft",
+        "sentence": "Don't worry about grammar in your first draft.",
+        "translation": "写初稿时先别纠结语法。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "feel a draft",
+        "sentence": "Close the window, I can feel a cold draft.",
+        "translation": "把窗户关上，我感觉有股冷风吹进来。",
+        "role": "身体感受"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "draught",
+        "tip": "英式传统拼写，跟draft完全同音同义，只是英国人更喜欢加gh。"
+      },
+      {
+        "word": "drift",
+        "tip": "元音不同。drift是漂移、随波逐流，draft是草稿或气流。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "draft",
+        "scenario": "指需要修改的初稿或文档草案。"
+      },
+      {
+        "word": "outline",
+        "scenario": "指更精简的提纲或大纲，不包含具体细节。"
+      },
+      {
+        "word": "sketch",
+        "scenario": "多用于绘画或设计的初步素描或草图。"
+      }
+    ],
+    "memory_hook": "联想“拽夫特”：赶快拽出（draft）一份初稿，老板马上要看。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3178,
+    "word": "crew",
+    "phonetic": "/kruː/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "一起干活的全体船员、机组或工作团队",
+      "imagery": "飞机上忙前忙后的空乘人员，或者大船上齐心协力拉缆绳的水手们，他们作为一个整体就是crew。"
+    },
+    "usages": [
+      {
+        "chunk": "cabin crew",
+        "sentence": "The cabin crew welcomed passengers aboard with a smile.",
+        "translation": "机组人员微笑着欢迎乘客登机。",
+        "role": "航空搭配"
+      },
+      {
+        "chunk": "film crew",
+        "sentence": "A film crew is shooting a movie on our street.",
+        "translation": "一个摄制组正在我们这条街拍电影。",
+        "role": "影视搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "crow",
+        "tip": "元音完全不同。crow是乌鸦或大叫，crew是团队。"
+      },
+      {
+        "word": "cue",
+        "tip": "发音虽然类似，但cue是提示、线索，crew是乌合之众（褒义指团队）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "crew",
+        "scenario": "特指飞机、轮船上的工作人员或专业摄制团队。"
+      },
+      {
+        "word": "team",
+        "scenario": "最普通的团队，指为了共同目标协作的一群人。"
+      },
+      {
+        "word": "staff",
+        "scenario": "强调公司或机构里雇佣的全体员工。"
+      }
+    ],
+    "memory_hook": "读音像“酷噜”，酷酷的一群人（crew）开着游艇在海上巡游。",
+    "pos": "n."
+  },
+  {
+    "id": 3179,
+    "word": "diameter",
+    "phonetic": "/daɪˈæmɪtər/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "穿过圆心、连接两边边缘的直径长度",
+      "imagery": "拿一把尺子横跨一个大圆饼，笔直穿过正中间的圆心，从这头到那头的总长度就是diameter。"
+    },
+    "usages": [
+      {
+        "chunk": "measure the diameter",
+        "sentence": "You need to measure the diameter of the pipe before buying.",
+        "translation": "买管子之前你得量一下它的直径。",
+        "role": "动宾搭配"
+      },
+      {
+        "chunk": "two meters in diameter",
+        "sentence": "The ancient tree trunk is over two meters in diameter.",
+        "translation": "这棵古树的树干直径超过两米。",
+        "role": "尺寸修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "perimeter",
+        "tip": "前缀不同。perimeter是周长（围着边），diameter是直径（穿过心）。"
+      },
+      {
+        "word": "kilometer",
+        "tip": "后缀一样但前缀不同。kilometer是千米/公里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "diameter",
+        "scenario": "数学和物理中专指圆或球体的直径。"
+      },
+      {
+        "word": "width",
+        "scenario": "泛指一般物体的宽度，不限于圆形。"
+      }
+    ],
+    "memory_hook": "dia（穿过）+ meter（测量），从圆的一头穿到另一头去测量，就是直径。",
+    "pos": "n."
+  },
+  {
+    "id": 3180,
+    "word": "disguise",
+    "phonetic": "/dɪsˈɡaɪz/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "乔装打扮换个模样，或者藏起真实的意图",
+      "imagery": "特工为了不被认出来，贴上假胡子、戴上墨镜和假发；或者你脸上强装镇定掩饰内心的慌乱，这就是disguise。"
+    },
+    "usages": [
+      {
+        "chunk": "in disguise",
+        "sentence": "The detective went into the casino in disguise.",
+        "translation": "侦探乔装打扮后进入了赌场。",
+        "role": "介词短语"
+      },
+      {
+        "chunk": "disguise one's voice",
+        "sentence": "He tried to disguise his voice on the phone.",
+        "translation": "他在电话里试图伪装自己的声音。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "discuss",
+        "tip": "词尾完全不同。discuss是讨论，disguise是伪装。"
+      },
+      {
+        "word": "design",
+        "tip": "长相有点像。design是设计，disguise是伪装，千万别把伪装当成搞设计。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "disguise",
+        "scenario": "强调通过伪装外表或声音来隐瞒真实身份。"
+      },
+      {
+        "word": "hide",
+        "scenario": "最普通的藏匿，不一定指乔装。"
+      },
+      {
+        "word": "mask",
+        "scenario": "用面具或伪装来遮盖真相或情绪。"
+      }
+    ],
+    "memory_hook": "dis（否定）+ guise（外表），把原本的外表否定掉，不就是乔装伪装吗？",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3181,
+    "word": "dog",
+    "phonetic": "/dɔːɡ/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "人类最忠诚的朋友，汪汪叫的狗狗",
+      "imagery": "摇着尾巴向你跑来、吐着舌头要你抛飞盘的毛茸茸四脚吞金兽。"
+    },
+    "usages": [
+      {
+        "chunk": "walk the dog",
+        "sentence": "It is my turn to walk the dog tonight.",
+        "translation": "今晚轮到我遛狗了。",
+        "role": "日常动宾"
+      },
+      {
+        "chunk": "a lucky dog",
+        "sentence": "He won the lottery—what a lucky dog!",
+        "translation": "他中彩票了——真是个幸运儿！",
+        "role": "习惯用语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "god",
+        "tip": "把dog反过来写就是god（上帝），信仰瞬间颠倒。"
+      },
+      {
+        "word": "dig",
+        "tip": "元音不同。dig是挖洞，dog是狗，狗最喜欢dig。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dog",
+        "scenario": "最通用的狗的称呼。"
+      },
+      {
+        "word": "hound",
+        "scenario": "多指用于打猎的猎犬。"
+      },
+      {
+        "word": "pup",
+        "scenario": "指可爱的小狗、幼犬。"
+      }
+    ],
+    "memory_hook": "太基础了，GOD倒过来就是DOG，上帝创造了人类，人类创造了狗。",
+    "pos": "n."
+  },
+  {
+    "id": 3182,
+    "word": "dealer",
+    "phonetic": "/ˈdiːlər/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "倒买倒卖赚差价的商人，或赌场里发牌的人",
+      "imagery": "坐在汽车4S店里笑脸迎人卖车的销售经理，或者澳门赌场里飞速洗牌发牌的荷官。"
+    },
+    "usages": [
+      {
+        "chunk": "car dealer",
+        "sentence": "We bought our new SUV from a local car dealer.",
+        "translation": "我们从本地一家汽车经销商那里买了一辆新SUV。",
+        "role": "身份搭配"
+      },
+      {
+        "chunk": "drug dealer",
+        "sentence": "The police finally caught the major drug dealer.",
+        "translation": "警察终于抓获了那个大毒贩。",
+        "role": "违法人员"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dollar",
+        "tip": "元音和拼写有差异。dollar是美元，dealer是做生意或发牌的人。"
+      },
+      {
+        "word": "leader",
+        "tip": "仅首字母不同。leader是领袖，dealer是商人/贩子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dealer",
+        "scenario": "侧重于商品的买卖商贩或特定行业的经营者。"
+      },
+      {
+        "word": "merchant",
+        "scenario": "指规模较大的商人或批发商。"
+      },
+      {
+        "word": "trader",
+        "scenario": "指从事金融交易或跨国货易的交易员。"
+      }
+    ],
+    "memory_hook": "deal（交易）+ er（人），天天做交易、发牌倒腾东西的人就是商人。",
+    "pos": "n."
+  },
+  {
+    "id": 3183,
+    "word": "chicken",
+    "phonetic": "/ˈtʃɪkɪn/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "咯咯叫的母鸡/小鸡，或者骂人胆小怕事",
+      "imagery": "农场里啄米的母鸡和毛茸茸小鸡，或者你在高空蹦极前犹豫不决，朋友笑话你是个胆小鬼（chicken）。"
+    },
+    "usages": [
+      {
+        "chunk": "fried chicken",
+        "sentence": "Nothing beats a bucket of crispy fried chicken on Friday night.",
+        "translation": "周五晚上没有什么比一桶香脆炸鸡更爽的了。",
+        "role": "美食搭配"
+      },
+      {
+        "chunk": "don't be chicken",
+        "sentence": "Come on, jump into the pool, don't be chicken!",
+        "translation": "来吧，跳进泳池里，别当怂包！",
+        "role": "口语形容词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "kitchen",
+        "tip": "首字母不同。kitchen是厨房，chicken是鸡，千万别把鸡关在厨房做饭。"
+      },
+      {
+        "word": "checkin",
+        "tip": "check-in是酒店或机场登记入住，跟鸡没有半毛钱关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chicken",
+        "scenario": "既指鸡肉/鸡，口语中又常形容人胆小。"
+      },
+      {
+        "word": "coward",
+        "scenario": "正式且严厉地骂人是懦夫、胆小鬼。"
+      },
+      {
+        "word": "poultry",
+        "scenario": "餐桌上或农业上的统称，指家禽肉类。"
+      }
+    ],
+    "memory_hook": "去厨房（kitchen）偷吃炸鸡（chicken），千万别被发现。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 3184,
+    "word": "drastic",
+    "phonetic": "/ˈdræstɪk/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "下手极狠、变化极大的猛烈和激进",
+      "imagery": "公司面临倒闭，新老板上台直接开除了一半员工并砍掉所有亏损业务，这种大刀阔斧、不留情面的改革就是drastic。"
+    },
+    "usages": [
+      {
+        "chunk": "drastic measures",
+        "sentence": "The government had to take drastic measures to stop the crisis.",
+        "translation": "政府不得不采取激进的果断措施来制止危机。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "drastic change",
+        "sentence": "There was a drastic change in weather overnight.",
+        "translation": "一夜之间天气发生了剧烈变化。",
+        "role": "程度形容词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "plastic",
+        "tip": "押韵但首字母不同。plastic是塑料，drastic是激烈的。"
+      },
+      {
+        "word": "elastic",
+        "tip": "elastic是有弹性的，drastic是激进剧烈的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "drastic",
+        "scenario": "强调手段或变化极其强烈、果断、甚至有些极端。"
+      },
+      {
+        "word": "extreme",
+        "scenario": "指达到极端的、过度的程度。"
+      },
+      {
+        "word": "radical",
+        "scenario": "指从根本上彻底改变的激进做法。"
+      }
+    ],
+    "memory_hook": "发音像“抓死踢”，为了赢对方，采取了又抓又死踢的极端激烈手段。",
+    "pos": "adj."
+  },
+  {
+    "id": 3185,
+    "word": "decay",
+    "phonetic": "/dɪˈkeɪ/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "有机物从内部慢慢烂掉、失去活力的过程",
+      "imagery": "想象一个放在冰箱角落被遗忘的苹果，表面开始发黑、变软，最后瘪掉散发酸腐气味，这就是decay那种无声腐烂的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "tooth decay",
+        "sentence": "Eating too much sugar can lead to tooth decay.",
+        "translation": "吃太多糖会导致牙齿龋坏。",
+        "role": "医疗健康"
+      },
+      {
+        "chunk": "urban decay",
+        "sentence": "The once-bustling neighborhood is now suffering from urban decay.",
+        "translation": "这个曾经热闹的街区现在正遭受着城市衰败之苦。",
+        "role": "社会现象"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "delay",
+        "tip": "少了个c。delay是时间上的“拖延”，decay是质量上的“腐烂”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rot",
+        "scenario": "多用于形容食物、木头等有机物彻底烂掉"
+      },
+      {
+        "word": "decompose",
+        "scenario": "偏科学和生物学角度，指分解或腐解"
+      }
+    ],
+    "memory_hook": "联想de（向下）+ cay（谐音“开”），好花往下开最后就腐烂掉了。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3186,
+    "word": "cheap",
+    "phonetic": "/tʃiːp/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "花钱少物超所值，或东西很劣质让人觉得没面子",
+      "imagery": "在夜市地摊上淘到一件十块钱的T恤，虽然便宜但洗两次就变形了，那种又省钱又透着一股寒酸劲儿的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "cheap and cheerful",
+        "sentence": "This local diner is cheap and cheerful.",
+        "translation": "这家本地小餐馆经济实惠又让人开心。",
+        "role": "口语赞美"
+      },
+      {
+        "chunk": "feel cheap",
+        "sentence": "The plastic handles make the phone feel cheap.",
+        "translation": "塑料手柄让这款手机摸起来显得很廉价。",
+        "role": "品质评价"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cheat",
+        "tip": "t结尾是动词“作弊”，p结尾是形容词“便宜的”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inexpensive",
+        "scenario": "正式且中性的表达，指价格不贵很划算"
+      },
+      {
+        "word": "budget",
+        "scenario": "常用于商业或出行，指符合预算的高性价比"
+      }
+    ],
+    "memory_hook": "小鸡小鸡(chick)走路发出cheap cheap声，买东西像小鸡一样挑便宜的。",
+    "pos": "adj."
+  },
+  {
+    "id": 3187,
+    "word": "compress",
+    "phonetic": "/kəmˈpres/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "把蓬松杂乱的东西用力压扁、浓缩成小块",
+      "imagery": "用双膝死死压在塞满羽绒服的真空压缩袋上，听着嘶嘶的抽气声，大体积的衣服瞬间变成薄薄一块。"
+    },
+    "usages": [
+      {
+        "chunk": "compress files",
+        "sentence": "You need to compress these images before sending them.",
+        "translation": "你发送这些图片之前需要先把它们压缩。",
+        "role": "电脑办公"
+      },
+      {
+        "chunk": "compressor",
+        "sentence": "The air conditioner uses a powerful compressor.",
+        "translation": "这台空调使用的是一个强力的压缩机。",
+        "role": "机械设备"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "express",
+        "tip": "前缀不同。ex是向外“表达/快递”，com是往内“压缩”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "squeeze",
+        "scenario": "强调通过外力挤压出空间或液体"
+      },
+      {
+        "word": "condense",
+        "scenario": "多指把文章、讲话或气体浓缩提炼"
+      }
+    ],
+    "memory_hook": "com（共同）+ press（压），大家一起用力往下压，就是压缩。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3188,
+    "word": "compatible",
+    "phonetic": "/kəmˈpætəbl/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "硬件软件或人脾气合得来，能毫无冲突地搁一块儿",
+      "imagery": "把新买的苹果充电线插进安卓手机口发现根本插不进去，这就是in-compatible（不兼容）；插上了就能完美充电，就是compatible。"
+    },
+    "usages": [
+      {
+        "chunk": "fully compatible",
+        "sentence": "This app is fully compatible with the new operating system.",
+        "translation": "这款应用与新操作系统完全兼容。",
+        "role": "科技数码"
+      },
+      {
+        "chunk": "compatible with",
+        "sentence": "We are looking for someone whose goals are compatible with ours.",
+        "translation": "我们在寻找一个目标与我们合拍的人。",
+        "role": "职场合作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "comparable",
+        "tip": "长得很像。comparable是“可比较的”，compatible是“兼容的”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "matching",
+        "scenario": "偏向视觉或属性上的匹配"
+      },
+      {
+        "word": "harmonious",
+        "scenario": "偏向人际关系或风格上的和谐融洽"
+      }
+    ],
+    "memory_hook": "com（一起）+ pat（拍拍）+ ible（能……的），能拍着肩膀一起走的人，说明合得来、兼容。",
+    "pos": "adj."
+  },
+  {
+    "id": 3189,
+    "word": "early",
+    "phonetic": "/ˈɜːrli/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "在预定时间、流程或生命周期的前半截到来",
+      "imagery": "天还蒙蒙亮、太阳刚从地平线探出头的时候，环卫工人在空旷的街道上扫地，周围一切都处于清晨的开始阶段。"
+    },
+    "usages": [
+      {
+        "chunk": "early bird",
+        "sentence": "My dad is an early bird who wakes up at 5 AM.",
+        "translation": "我爸爸是个早起鸟，早上五点就醒了。",
+        "role": "生活习惯"
+      },
+      {
+        "chunk": "early stages",
+        "sentence": "The project is still in its early stages.",
+        "translation": "这个项目目前仍处于初期阶段。",
+        "role": "商务进度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "earn",
+        "tip": "字母顺序微调。ear开头，但early多了一个ly作后缀"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "premature",
+        "scenario": "指发生或完成得过早、不成熟"
+      },
+      {
+        "word": "initial",
+        "scenario": "指事物刚开始的阶段"
+      }
+    ],
+    "memory_hook": "ear（耳朵）+ ly（副词后缀），起得早耳朵能听到清晨第一声鸟鸣。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 3190,
+    "word": "dissolve",
+    "phonetic": "/dɪˈzɑːlv/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "固体颗粒在液体里化开消失，或者组织机构正式解散",
+      "imagery": "把一颗白色的泡腾片扔进装满水的玻璃杯里，它滋滋冒泡，几秒钟后彻底融化进水里，连渣都不剩。"
+    },
+    "usages": [
+      {
+        "chunk": "dissolve in water",
+        "sentence": "Salt will dissolve quickly in hot water.",
+        "translation": "盐在热水里会迅速溶解。",
+        "role": "科学常识"
+      },
+      {
+        "chunk": "dissolve parliament",
+        "sentence": "The Prime Minister decided to dissolve parliament.",
+        "translation": "首相决定解散议会。",
+        "role": "政治时事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "resolve",
+        "tip": "前缀不同。re是“解决/下定决心”，dis是“溶解/解散”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "melt",
+        "scenario": "多指固体受热后融化成液体，如冰淇淋"
+      },
+      {
+        "word": "disband",
+        "scenario": "特指团队、组织或乐队的解散"
+      }
+    ],
+    "memory_hook": "dis（向下/分离）+ solve（松开），把结构松开弄散，就是溶解或解散。",
+    "pos": "v."
+  },
+  {
+    "id": 3191,
+    "word": "diagram",
+    "phonetic": "/ˈdaɪəɡræm/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "用线条和方框把复杂关系画清楚的示意图",
+      "imagery": "组装宜家书柜说明书上那种画着螺丝怎么拧、木板怎么对扣的黑白分解步骤图，看图比看文字直观多了。"
+    },
+    "usages": [
+      {
+        "chunk": "flow diagram",
+        "sentence": "Draw a flow diagram to show the workflow.",
+        "translation": "画一个流程图来展示工作流。",
+        "role": "职场办公"
+      },
+      {
+        "chunk": "diagram of",
+        "sentence": "This is a diagram of the human heart.",
+        "translation": "这是一张人体心脏结构示意图。",
+        "role": "学术教育"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "program",
+        "tip": "尾缀都是gram，但dia-表示图形图表，pro-表示程序计划"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chart",
+        "scenario": "偏向用数据表格或图表展示统计结果"
+      },
+      {
+        "word": "illustration",
+        "scenario": "偏向带有艺术或视觉说明性质的插图"
+      }
+    ],
+    "memory_hook": "dia（穿过/通过）+ gram（图表），通过图形把问题一眼看穿的图表。",
+    "pos": "n."
+  },
+  {
+    "id": 3192,
+    "word": "deed",
+    "phonetic": "/diːd/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "实打实做出来的具体行为或房产契约文件",
+      "imagery": "超级英雄在暗夜里扶老奶奶过马路或者勇斗歹徒，事后不留名默默离开，这就是一件实实在在的好事（good deed）。"
+    },
+    "usages": [
+      {
+        "chunk": "good deed",
+        "sentence": "Try to do at least one good deed every day.",
+        "translation": "尽量每天做一件好事。",
+        "role": "日常品德"
+      },
+      {
+        "chunk": "title deed",
+        "sentence": "He finally got the title deed to his new house.",
+        "translation": "他终于拿到了新房子的房产契约。",
+        "role": "法律房产"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dead",
+        "tip": "元音字母不同。ee是名词“行为/契约”，ea是形容词“死去的”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "action",
+        "scenario": "最普通的词，泛指一切行动和行为"
+      },
+      {
+        "word": "act",
+        "scenario": "指某一个具体的、短暂的动作或行为表现"
+      }
+    ],
+    "memory_hook": "把 do（做）的过去式 did 联想成已完成的 deed（丰功伟绩/契约）。",
+    "pos": "n."
+  },
+  {
+    "id": 3193,
+    "word": "day",
+    "phonetic": "/deɪ/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "太阳升起到落下这段有光亮的时间，或24小时的周期",
+      "imagery": "清晨闹钟响起拉开窗帘，刺眼的阳光洒满房间，开启了一整天上班、吃饭、摸鱼、下班的忙碌轮回。"
+    },
+    "usages": [
+      {
+        "chunk": "day by day",
+        "sentence": "Her health is improving day by day.",
+        "translation": "她的身体一天天地好起来了。",
+        "role": "日常表达"
+      },
+      {
+        "chunk": "call it a day",
+        "sentence": "We've worked for eight hours, let's call it a day.",
+        "translation": "我们已经干了八小时活了，今天就到这儿吧。",
+        "role": "职场口语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "die",
+        "tip": "元音拼写完全不同。day是白天，die是死亡"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "daytime",
+        "scenario": "特指太阳落山以前的白天时间段"
+      },
+      {
+        "word": "date",
+        "scenario": "指具体的某一天或日期"
+      }
+    ],
+    "memory_hook": "音标就是拼音dei，每天（day）都得过得带劲。",
+    "pos": "n."
+  },
+  {
+    "id": 3194,
+    "word": "cool",
+    "phonetic": "/kuːl/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "温度微凉舒服，或者人很淡定、做事帅气时髦",
+      "imagery": "炎热夏日吹着微微发凉的空调风，手里握着一杯加冰可乐，斜眼看着朋友玩滑板一跃而过，心里觉得帅呆了。"
+    },
+    "usages": [
+      {
+        "chunk": "keep cool",
+        "sentence": "No matter what happens, try to keep cool.",
+        "translation": "不管发生什么，尽量保持冷静。",
+        "role": "情绪管理"
+      },
+      {
+        "chunk": "cool down",
+        "sentence": "Let the soup cool down before you eat it.",
+        "translation": "等汤凉一点了你再喝。",
+        "role": "日常生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pool",
+        "tip": "首字母不同。p开头是“水池”，c开头是“凉爽/酷”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chilly",
+        "scenario": "形容天气或温度冷得让人有点发抖"
+      },
+      {
+        "word": "awesome",
+        "scenario": "强调事物太棒了、令人惊叹"
+      }
+    ],
+    "memory_hook": "太热了，吹点风扇（cuo cuo）降温，变得cool（凉爽/酷）了。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 3195,
+    "word": "clockwise",
+    "phonetic": "/ˈklɒkwaɪz/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "像时钟指针那样按正确的顺时针方向转动。",
+      "imagery": "闭上眼想象你站在一个大挂钟前，你的手指顺着1点、2点、3点的方向一圈圈转动，这就是最正宗的顺时针。"
+    },
+    "usages": [
+      {
+        "chunk": "turn clockwise",
+        "sentence": "Turn the screw clockwise to tighten it.",
+        "translation": "顺时针旋转螺丝把它拧紧。",
+        "role": "动作方向"
+      },
+      {
+        "chunk": "move clockwise",
+        "sentence": "The children walked clockwise around the tree.",
+        "translation": "孩子们顺时针绕着树走。",
+        "role": "移动轨迹"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "counterclockwise",
+        "tip": "多了一个前缀 counter-（反方向），意思是逆时针。"
+      },
+      {
+        "word": "clock",
+        "tip": "词根就是 clock（时钟）加上表示方向的 -wise。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clockwise",
+        "scenario": "标准日常英语中表示顺时针方向的唯一词。"
+      },
+      {
+        "word": "in a circle",
+        "scenario": "指绕圈子，但没有明确规定是顺时针还是逆时针。"
+      }
+    ],
+    "memory_hook": "clock（时钟）+ wise（……的方向），合起来就是“像时钟走的方向一样”——顺时针。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 3196,
+    "word": "cream",
+    "phonetic": "/kriːm/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "液体里最精华、最好吃的奶皮或乳霜。",
+      "imagery": "刚挤出来的牛奶放着不动，表面浮起来的那层最厚、最香的奶皮，或者是抹在蛋糕上甜甜的奶油。"
+    },
+    "usages": [
+      {
+        "chunk": "ice cream",
+        "sentence": "I would love a bowl of ice cream right now.",
+        "translation": "我现在很想来一碗冰淇淋。",
+        "role": "美食搭配"
+      },
+      {
+        "chunk": "face cream",
+        "sentence": "She applies face cream every night before bed.",
+        "translation": "她每晚睡前都会涂面霜。",
+        "role": "护肤用品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dream",
+        "tip": "首字母把 c 换成 d 就成了“做梦”，长相极像。"
+      },
+      {
+        "word": "stream",
+        "tip": "前面加了 str，变成小溪，注意区分词首辅音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cream",
+        "scenario": "指质地细腻的奶制品、护肤霜或食物的精华部分。"
+      },
+      {
+        "word": "lotion",
+        "scenario": "偏向稀薄一点的身体乳液，没有 cream 那么厚重。"
+      }
+    ],
+    "memory_hook": "吃着 ice cream（冰淇淋），脸上抹着 face cream（面霜），感觉生活甜美丝滑。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3197,
+    "word": "classmate",
+    "phonetic": "/ˈklɑːsmeɪt/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "在同一个教室里一起上课的同班同学。",
+      "imagery": "坐在你前后左右、每天一起写作业、一起吐槽老师的那群人。"
+    },
+    "usages": [
+      {
+        "chunk": "old classmate",
+        "sentence": "I ran into an old classmate at the supermarket.",
+        "translation": "我在超市偶遇了一位老同学。",
+        "role": "日常社交"
+      },
+      {
+        "chunk": "high school classmate",
+        "sentence": "We have been classmates since high school.",
+        "translation": "我们从高中起就是同班同学了。",
+        "role": "学业经历"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "roommate",
+        "tip": "把 class（班级）换成 room（房间），意思就变成了室友。"
+      },
+      {
+        "word": "playmate",
+        "tip": "把 class 换成 play（玩耍），意思是一起玩的玩伴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "classmate",
+        "scenario": "特指同一个班级的同学，偏重中小学或特定班级。"
+      },
+      {
+        "word": "schoolmate",
+        "scenario": "范围更大，指同一个学校的校友或同学。"
+      }
+    ],
+    "memory_hook": "class（班级/课堂）+ mate（伙伴），一个教室里的好伙伴就是同班同学。",
+    "pos": "n."
+  },
+  {
+    "id": 3198,
+    "word": "commission",
+    "phonetic": "/kəˈmɪʃn/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "委任一项重要任务，或者指卖货拿到的提成佣金。",
+      "imagery": "老板郑重其事地交给你一个大项目（委任），或者你辛辛苦苦帮人卖出豪车后拿到的那一厚沓现金（提成）。"
+    },
+    "usages": [
+      {
+        "chunk": "earn a commission",
+        "sentence": "Salesmen earn a commission on every car they sell.",
+        "translation": "销售员每卖出一辆车都能拿提成。",
+        "role": "商业薪酬"
+      },
+      {
+        "chunk": "set up a commission",
+        "sentence": "The government set up a commission to investigate the accident.",
+        "translation": "政府成立了一个委员会来调查这起事故。",
+        "role": "官方机构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "permission",
+        "tip": "长得很像，但 permission 是允许、批准，而 commission 是委员会或提成。"
+      },
+      {
+        "word": "commitment",
+        "tip": "容易混淆的职场长单词，commitment 是承诺、投入。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fee",
+        "scenario": "普通的固定服务费，不像 commission 那样按比例提成。"
+      },
+      {
+        "word": "committee",
+        "scenario": "指委员会这个组织本身，commission 既指组织也指佣金。"
+      }
+    ],
+    "memory_hook": "com（共同）+ miss（派遣）+ ion，大家共同被派出去做事，或者把钱分给中间人当佣金。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3199,
+    "word": "clock",
+    "phonetic": "/klɒk/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "挂在墙上或摆在桌上专门看时间的钟。",
+      "imagery": "指针滴答滴答转动、提醒你该赶快出门或者下班打卡的那个圆形计时器。"
+    },
+    "usages": [
+      {
+        "chunk": "wall clock",
+        "sentence": "There is a large wall clock in the living room.",
+        "translation": "客厅里有一个大挂钟。",
+        "role": "家居物品"
+      },
+      {
+        "chunk": "clock in",
+        "sentence": "Workers must clock in before 9 AM.",
+        "translation": "工人们必须在早上9点前打卡上班。",
+        "role": "职场考勤"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "click",
+        "tip": "元音由 o 变成了 i，click 是鼠标点击声，clock 是时钟。"
+      },
+      {
+        "word": "cloak",
+        "tip": "中间多了个 a，变成斗篷，别拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clock",
+        "scenario": "指固定的挂钟、座钟，不随身携带。"
+      },
+      {
+        "word": "watch",
+        "scenario": "戴在手腕上的手表。"
+      }
+    ],
+    "memory_hook": "听着 clock（时钟）滴答滴答的声音，时间一分一秒地溜走。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3200,
+    "word": "cook",
+    "phonetic": "/kʊk/",
+    "unit": 64,
+    "core_vibe": {
+      "summary": "在厨房开火做饭，或者指厨师本人。",
+      "imagery": "围着围裙在热气腾腾的灶台前翻炒煎炸，把生菜变成喷香饭菜的动作。"
+    },
+    "usages": [
+      {
+        "chunk": "cook dinner",
+        "sentence": "My dad loves to cook dinner for the family.",
+        "translation": "我爸爸喜欢为家人做晚饭。",
+        "role": "日常烹饪"
+      },
+      {
+        "chunk": "cook a meal",
+        "sentence": "Can you cook a simple meal by yourself?",
+        "translation": "你自己能做一顿简单的饭吗？",
+        "role": "生活能力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "book",
+        "tip": "首字母 b 换成 c，book 是书，cook 是做饭。"
+      },
+      {
+        "word": "cool",
+        "tip": "结尾是 l 而不是 k，cool 是酷或凉爽。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "prepare",
+        "scenario": "偏正式，指准备食物，范围比 cook 更广。"
+      },
+      {
+        "word": "bake",
+        "scenario": "特指放进烤箱里烘焙面包或蛋糕，不用油炒。"
+      }
+    ],
+    "memory_hook": "两个 o 就像两口炒锅，坐在灶台前用锅（cook）做饭。",
+    "pos": "v. / n."
+  }
+]

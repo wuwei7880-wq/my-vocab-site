@@ -1098,5 +1098,1097 @@
     ],
     "memory_hook": "谐音“蛋丝”，踩着魔鬼的步伐，跳舞跳得像蛋壳在跳舞丝一样滑。",
     "pos": "n. / v."
+  },
+  {
+    "id": 3125,
+    "word": "cock",
+    "phonetic": "/kɒk/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "公鸡或是翘起、扳动某个机械开关的动作。",
+      "imagery": "想象清晨农场里引吭高歌的公鸡，或者像射击前把手枪击锤‘咔哒’一声往后扳起的神态。"
+    },
+    "usages": [
+      {
+        "chunk": "cock an ear",
+        "sentence": "He stopped to cock an ear, listening for the faint sound of music.",
+        "translation": "他停下来侧耳倾听，寻找那微弱的音乐声。",
+        "role": "侧耳细听"
+      },
+      {
+        "chunk": "cock a snook",
+        "sentence": "She decided to cock a snook at the traditional rules.",
+        "translation": "她决定公开蔑视传统规则。",
+        "role": "公然蔑视"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "clock",
+        "tip": "多了一个字母l，指时钟，别漏掉了中间的那个圈圈。"
+      },
+      {
+        "word": "cook",
+        "tip": "把o换成oo，意思就从公鸡变成做饭或厨师了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rooster",
+        "scenario": "美式英语中更常用的公鸡说法，文雅且无歧义。"
+      },
+      {
+        "word": "tilt",
+        "scenario": "表示头部或物体的倾斜、翘起时更通用。"
+      }
+    ],
+    "memory_hook": "公鸡(cock)总是高高昂起头，就像你扣动扳机或侧耳倾听时‘翘起’的动作一样。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3126,
+    "word": "computer",
+    "phonetic": "/kəmˈpjuːtə(r)/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "现代人须臾不可离的电子计算机或电脑。",
+      "imagery": "深夜泛着微光的屏幕前，密密麻麻的代码在闪烁，指尖在键盘上飞速敲击的办公场景。"
+    },
+    "usages": [
+      {
+        "chunk": "work on a computer",
+        "sentence": "I spend all day working on a computer for my job.",
+        "translation": "我整天都在电脑上处理工作。",
+        "role": "电脑办公"
+      },
+      {
+        "chunk": "computer screen",
+        "sentence": "Please don't stare at the computer screen for too long.",
+        "translation": "请不要盯着电脑屏幕看太久。",
+        "role": "电脑屏幕"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "commuter",
+        "tip": "把p换成m，就成了挤地铁上下班的‘通勤者’，注意拼写细节。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "PC",
+        "scenario": "个人电脑的缩写，日常生活中非常口语化的代称。"
+      },
+      {
+        "word": "machine",
+        "scenario": "极度口语化时，程序员也会直接用这个词来指代自己的电脑。"
+      }
+    ],
+    "memory_hook": "由compute（计算）加er变来的，字面意思就是‘会计算的机器’，也就是电脑。",
+    "pos": "n."
+  },
+  {
+    "id": 3127,
+    "word": "discharge",
+    "phonetic": "/dɪsˈtʃɑːdʒ/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "把体内、容器里或职责中的东西彻底排出去、释放掉。",
+      "imagery": "就像蓄电池终于通电放电，或者医院准许病人康复出院、工厂向河流排放废水的动作。"
+    },
+    "usages": [
+      {
+        "chunk": "discharge a patient",
+        "sentence": "The doctor decided to discharge the patient tomorrow morning.",
+        "translation": "医生决定明天早上让病人出院。",
+        "role": "准许出院"
+      },
+      {
+        "chunk": "discharge waste",
+        "sentence": "Factories are banned from discharging waste into the river.",
+        "translation": "工厂被禁止向河里排放废弃物。",
+        "role": "排放废物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "charge",
+        "tip": "加上前缀dis（表示相反或去除），充电charge变成了放电discharge。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "release",
+        "scenario": "强调释放囚犯、压力或信息，范围更广。"
+      },
+      {
+        "word": "dismiss",
+        "scenario": "侧重于解雇员工或遣散人群。"
+      }
+    ],
+    "memory_hook": "dis（去掉）+ charge（充电/负担），把负担和电量都‘卸载、排放’出去就是discharge。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3128,
+    "word": "cousin",
+    "phonetic": "/ˈkʌzn/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "姑表或姨表、叔伯兄弟姐妹的统称。",
+      "imagery": "过年回家串门时，那一群年纪相仿、聚在一起打游戏或斗嘴的平辈亲戚。"
+    },
+    "usages": [
+      {
+        "chunk": "first cousin",
+        "sentence": "She is my first cousin on my mother's side.",
+        "translation": "她是我母亲那边的亲表妹。",
+        "role": "堂/表兄弟姐妹"
+      },
+      {
+        "chunk": "visit cousins",
+        "sentence": "We are going to visit our cousins during the summer holiday.",
+        "translation": "我们打算在暑假去拜访堂亲们。",
+        "role": "走亲戚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "curse",
+        "tip": "形近但意思天差地别，curse是诅咒，cousin是亲戚。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "relative",
+        "scenario": "泛指所有的亲戚，不如cousin具体指代平辈。"
+      }
+    ],
+    "memory_hook": "谐音‘咖森’，表哥表妹经常聚在一起喝咖喱汤或吃零食，记住了就是平辈亲戚。",
+    "pos": "n."
+  },
+  {
+    "id": 3129,
+    "word": "each",
+    "phonetic": "/iːtʃ/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "把群体拆开，看清并强调每一个单独的个体。",
+      "imagery": "老师给全班发苹果，一个接一个地递到每个人手上，确保没有任何一个人被落下。"
+    },
+    "usages": [
+      {
+        "chunk": "each other",
+        "sentence": "They looked at each other and started to laugh.",
+        "translation": "他们互相看了一眼，然后笑了起来。",
+        "role": "互相"
+      },
+      {
+        "chunk": "each time",
+        "sentence": "Each time I visit this city, it feels brand new.",
+        "translation": "每次我访问这座城市，它都让我感觉焕然一新。",
+        "role": "每次"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "peach",
+        "tip": "前面加个p就是桃子，别把each当成水果了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "every",
+        "scenario": "every强调全体中的所有，each侧重逐个逐个的单体。"
+      },
+      {
+        "word": "both",
+        "scenario": "指两者都，而each指每一个。"
+      }
+    ],
+    "memory_hook": "e-a-c-h，每个（each）人都要吃（eat）早饭，字母长得也很像。",
+    "pos": "det. / pron."
+  },
+  {
+    "id": 3130,
+    "word": "chase",
+    "phonetic": "/tʃeɪs/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "急吼吼地在后面紧追不舍，试图抓住某人或某物。",
+      "imagery": "小区里小狗在后面疯狂追着大白猫跑，或者是为了追求梦想在后面一路狂奔的背影。"
+    },
+    "usages": [
+      {
+        "chunk": "chase dreams",
+        "sentence": "It takes courage to leave hometown and chase your dreams.",
+        "translation": "离开家乡去追逐梦想需要巨大的勇气。",
+        "role": "追逐梦想"
+      },
+      {
+        "chunk": "chase after",
+        "sentence": "The police car chased after the speeding thief.",
+        "translation": "警车在后面紧紧追赶超速的小偷。",
+        "role": "追赶"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cheese",
+        "tip": "把a换成ee，chase追逐就变成了香浓的奶酪。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pursue",
+        "scenario": "更偏向书面语，常用于追求抽象的目标或事业。"
+      },
+      {
+        "word": "run after",
+        "scenario": "口语中常用的追赶动作，画面感极强。"
+      }
+    ],
+    "memory_hook": "猫咪去追（chase）老鼠，跑得太快连车（car）都险些撞上，发音像‘切丝’。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3131,
+    "word": "crucial",
+    "phonetic": "/ˈkruːʃl/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "决定成败、生死攸关的超级关键时刻。",
+      "imagery": "拆弹专家面对剪红线还是蓝线的最后十秒钟，这就是决定全局命运的决定性瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "crucial moment",
+        "sentence": "He always performs best at the crucial moment.",
+        "translation": "他总是在关键时刻表现得最出色。",
+        "role": "关键时刻"
+      },
+      {
+        "chunk": "play a crucial role",
+        "sentence": "Good communication plays a crucial role in a team.",
+        "translation": "良好的沟通在团队中起着至关重要的作用。",
+        "role": "起关键作用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "casual",
+        "tip": "字母顺序容易眼花，casual是随意的，crucial是关键的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vital",
+        "scenario": "表示生命攸关或不可或缺，语气同样强烈。"
+      },
+      {
+        "word": "critical",
+        "scenario": "既可指至关重要，也可指批判性的，语境更多变。"
+      }
+    ],
+    "memory_hook": "十字路口（cross谐音）非常关键，走错一步就全盘皆输，这就叫crucial。",
+    "pos": "adj."
+  },
+  {
+    "id": 3132,
+    "word": "comply",
+    "phonetic": "/kəmˈplaɪ/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "虽然心里可能不完全乐意，但还是乖乖照办、遵纪守法。",
+      "imagery": "交警叔叔让你出示驾照，你虽然有些无奈，但还是老老实实把证件递过去并点头称是。"
+    },
+    "usages": [
+      {
+        "chunk": "comply with rules",
+        "sentence": "All employees must comply with company safety regulations.",
+        "translation": "所有员工都必须遵守公司的安全规章制度。",
+        "role": "遵守规则"
+      },
+      {
+        "chunk": "refuse to comply",
+        "sentence": "The company was fined for refusing to comply with the order.",
+        "translation": "该公司因拒绝服从命令而被罚款。",
+        "role": "拒绝服从"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "supply",
+        "tip": "后缀一样，但su是供应，com是顺从和遵守。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "obey",
+        "scenario": "更常用于听从命令、服从长官或父母，带有上下级色彩。"
+      },
+      {
+        "word": "conform",
+        "scenario": "指行为或思想上去迎合主流社会或群体的标准。"
+      }
+    ],
+    "memory_hook": "com（共同）+ ply（折叠），大家一起‘折腰’妥协，自然就是遵从、照办了。",
+    "pos": "v."
+  },
+  {
+    "id": 3133,
+    "word": "coarse",
+    "phonetic": "/kɔːs/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "质地粗糙扎人，或者言语粗俗不堪。",
+      "imagery": "摸上去像砂纸一样拉手的老茧，或者是听到有人在大街上满嘴脏话的粗鲁感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "coarse sand",
+        "sentence": "The path was covered with coarse sand and small stones.",
+        "translation": "这条小路上铺满了粗沙和小石头。",
+        "role": "粗糙的沙子"
+      },
+      {
+        "chunk": "coarse language",
+        "sentence": "He was scolded by the teacher for using coarse language.",
+        "translation": "他因为满嘴脏话而遭到老师的训斥。",
+        "role": "粗俗的语言"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "course",
+        "tip": "中间多了一个u，意思是课程或路线，而coarse没有u，指粗糙。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rough",
+        "scenario": "最常用的粗糙、不平坦，生活中到处可用。"
+      },
+      {
+        "word": "vulgar",
+        "scenario": "专门用来形容言行低俗、没品位。"
+      }
+    ],
+    "memory_hook": "里面藏着个ear（耳朵），听到粗俗（coarse）的话，耳朵（ear）会觉得很不舒服。",
+    "pos": "adj."
+  },
+  {
+    "id": 3134,
+    "word": "donate",
+    "phonetic": "/dəʊˈneɪt/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "主动把自己的钱、血或物资无偿捐献出去。",
+      "imagery": "献血车里卷起袖子伸出手臂的市民，或者在灾难发生后默默把现金投进捐款箱的背影。"
+    },
+    "usages": [
+      {
+        "chunk": "donate money",
+        "sentence": "She decided to donate money to the local animal shelter.",
+        "translation": "她决定向当地的动物收容所捐款。",
+        "role": "捐钱"
+      },
+      {
+        "chunk": "donate blood",
+        "sentence": "It is a noble act to donate blood regularly.",
+        "translation": "定期献血是一种高尚的行为。",
+        "role": "无偿献血"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "done",
+        "tip": "虽然长得像do的过去分词，但donate是一个独立的动词，意为捐赠。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "contribute",
+        "scenario": "可以指捐款，也可以指贡献时间、才华和建议。"
+      },
+      {
+        "word": "give away",
+        "scenario": "更生活化，指把东西白白送人或捐掉。"
+      }
+    ],
+    "memory_hook": "do（做）+ nate（谐音‘你的’），把‘你的’东西拿出来做慈善，就是捐赠。",
+    "pos": "v."
+  },
+  {
+    "id": 3135,
+    "word": "crush",
+    "phonetic": "/krʌʃ/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "用力压碎某物，或者暗恋某人时内心小鹿乱撞的甜蜜触电感。",
+      "imagery": "想象你一脚把易拉罐踩成纸片，那种彻底被压扁、粉碎的物理画面；也可以联想青春期对某人怦然心动、快要呼吸不过来的炙热情感。"
+    },
+    "usages": [
+      {
+        "chunk": "crush a goal",
+        "sentence": "She went to the meeting fully prepared to crush her goals.",
+        "translation": "她做好了充分准备去会议上大显身手、圆满完成目标。",
+        "role": "气场全开"
+      },
+      {
+        "chunk": "have a crush on",
+        "sentence": "I used to have a crush on my high school physics teacher.",
+        "translation": "我以前暗恋过我的高中物理老师。",
+        "role": "情窦初开"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "brush",
+        "tip": "把 c 换成 b 就变成了“刷子/刷牙”，注意首字母决定动作是压碎还是刷洗。"
+      },
+      {
+        "word": "crash",
+        "tip": "把 u 换成 a 就变成了“坠毁/撞车”，crash 是瞬间的轰然巨响，crush 是持续的用力压扁。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "crush",
+        "scenario": "最地道地表示对某人的狂热迷恋或碾压式击败。"
+      },
+      {
+        "word": "squeeze",
+        "scenario": "侧重从四周向中心挤压，比如挤牙膏或挤橙汁。"
+      }
+    ],
+    "memory_hook": "用脚踩易拉罐（crush）发出咔嚓声，既能压扁物体，又能压碎芳心。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3136,
+    "word": "downward",
+    "phonetic": "/ˈdaʊnwəd/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "顺着重力一路向下坠落或滑落的发展趋势。",
+      "imagery": "站在山顶看着一块石头咕噜噜往山下滚，或者盯着股市大盘一路跳水，那种不可逆转的向下走势。"
+    },
+    "usages": [
+      {
+        "chunk": "downward trend",
+        "sentence": "House prices have finally shown a downward trend this month.",
+        "translation": "房价这个月终于呈现出下跌的趋势了。",
+        "role": "行情分析"
+      },
+      {
+        "chunk": "spiral downward",
+        "sentence": "His mental health began to spiral downward after losing his job.",
+        "translation": "失业后，他的心理健康状况开始急转直下。",
+        "role": "状态滑坡"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "forward",
+        "tip": "for- 代表朝前，down- 代表朝下，后缀都是 -ward（向……方向）。"
+      },
+      {
+        "word": "downstairs",
+        "tip": "downstairs 指楼下具体地点，downward 是抽象或具体的向下方向。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "downward",
+        "scenario": "最标准的“朝下、向下”的方向词。"
+      },
+      {
+        "word": "declining",
+        "scenario": "强调数量、质量或经济水平的持续下降。"
+      }
+    ],
+    "memory_hook": "down（下）+ ward（往……方向），合起来就是一直往下的趋势。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 3137,
+    "word": "dozen",
+    "phonetic": "/ˈdʌzn/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "一打，也就是整整十二个的打包计量单位。",
+      "imagery": "在超市冷柜前顺手拎起一盒整整齐齐码着十二枚的鲜鸡蛋，这就是一个标准的 dozen。"
+    },
+    "usages": [
+      {
+        "chunk": "a dozen eggs",
+        "sentence": "Please pick up a dozen eggs and some milk on your way home.",
+        "translation": "回家路上顺便买一打鸡蛋和一些牛奶吧。",
+        "role": "日常购物"
+      },
+      {
+        "chunk": "dozens of",
+        "sentence": "There were dozens of people waiting outside the concert hall.",
+        "translation": "音乐厅外面有好几十个人在排队等待。",
+        "role": "数量众多"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "frozen",
+        "tip": "字母组合相似，但 frozen 是 freeze 的过去分词“冷冻的”，dozen 是数字 12。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "twelve",
+        "scenario": "单纯的数字 12，而 dozen 带有按打计量的打包感。"
+      }
+    ],
+    "memory_hook": "买鸡蛋习惯论打买，dozen 就是那个神奇的数字 12。",
+    "pos": "n."
+  },
+  {
+    "id": 3138,
+    "word": "colony",
+    "phonetic": "/ˈkɒləni/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "一群同类聚在一起安营扎寨的群体，或历史上的殖民地。",
+      "imagery": "纪录片里镜头拉远，密密麻麻数万只企鹅在南极冰原上抱团扎堆，或者蚂蚁在地下建立的庞大王国。"
+    },
+    "usages": [
+      {
+        "chunk": "ant colony",
+        "sentence": "An ant colony can work together to build complex underground tunnels.",
+        "translation": "一个蚂蚁群落可以齐心协力建造复杂的地下隧道。",
+        "role": "生物社群"
+      },
+      {
+        "chunk": "space colony",
+        "sentence": "Scientists are dreaming of setting up a human colony on Mars.",
+        "translation": "科学家们正梦想着在火星上建立人类定居点。",
+        "role": "科幻未来"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "company",
+        "tip": "形近易混，company 是公司或陪伴，colony 专指生物群体或殖民地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "community",
+        "scenario": "强调人类社会的社区或共享生态圈。"
+      },
+      {
+        "word": "settlement",
+        "scenario": "指人类开荒建立的定居点或村落。"
+      }
+    ],
+    "memory_hook": "可乐（cola）妮（ni）在蚂蚁群落（colony）里开派对。",
+    "pos": "n."
+  },
+  {
+    "id": 3139,
+    "word": "crop",
+    "phonetic": "/krɒp/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "地里长出的庄稼，或者把照片多余边缘裁剪掉的动作。",
+      "imagery": "秋收时节金灿灿的麦田，沉甸甸的庄稼随风起伏；或者你在手机相册里狠心把合影里前男友的脸切掉的动作。"
+    },
+    "usages": [
+      {
+        "chunk": "crop failure",
+        "sentence": "The drought led to a severe crop failure across the entire region.",
+        "translation": "干旱导致整个地区农作物严重绝收。",
+        "role": "农业灾害"
+      },
+      {
+        "chunk": "crop an image",
+        "sentence": "You can easily crop this photo to make it fit Instagram.",
+        "translation": "你可以轻松裁剪这张照片，让它适合发在Instagram上。",
+        "role": "修图常用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "drop",
+        "tip": "把 c 换成 d 就成了 drop（掉落），注意 c 像镰刀，用来收割 crop。"
+      },
+      {
+        "word": "creep",
+        "tip": "不要把 crop 拼成 creep（悄悄潜行），两者的元音完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "harvest",
+        "scenario": "侧重丰收的成果或收割的时节。"
+      },
+      {
+        "word": "trim",
+        "scenario": "修剪头发或修整边缘，与图片裁剪功能类似。"
+      }
+    ],
+    "memory_hook": "用镰刀（c）去收割土地上长出来的庄稼（crop）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3140,
+    "word": "cushion",
+    "phonetic": "/ˈkʊʃn/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "软乎乎的靠垫，或者生活中用来缓冲风险的财务安全网。",
+      "imagery": "累了一天扑倒在沙发上，把软绵绵的抱枕塞在腰后面那种被温柔托住、卸掉所有冲击力的舒适感。"
+    },
+    "usages": [
+      {
+        "chunk": "financial cushion",
+        "sentence": "It is wise to have a financial cushion before quitting your job.",
+        "translation": "裸辞之前最好存下一笔备用金作为财务缓冲。",
+        "role": "职场理财"
+      },
+      {
+        "chunk": "throw pillow",
+        "sentence": "She arranged several plush cushions on the living room sofa.",
+        "translation": "她在客厅沙发上摆了几个毛茸茸的靠垫。",
+        "role": "家居软装"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "condition",
+        "tip": "词形较长容易眼花，condition 是条件，cushion 是垫子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pillow",
+        "scenario": "睡觉时垫在头底下的枕头。"
+      },
+      {
+        "word": "buffer",
+        "scenario": "技术或生活中的缓冲垫、缓冲带。"
+      }
+    ],
+    "memory_hook": "屁股（push 的谐音）坐在软垫（cushion）上，舒舒服服解乏。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3141,
+    "word": "drum",
+    "phonetic": "/drʌm/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "咚咚作响的鼓，或者用手指在桌面上无聊敲击的动作。",
+      "imagery": "摇滚乐队里鼓手挥舞着鼓槌，伴随着震耳欲聋的重低音节奏，全场跟着热血沸腾的音乐狂欢。"
+    },
+    "usages": [
+      {
+        "chunk": "play the drums",
+        "sentence": "He has been playing the drums in a local rock band for years.",
+        "translation": "他多年来一直在当地的一支摇滚乐队里打鼓。",
+        "role": "音乐才艺"
+      },
+      {
+        "chunk": "drum up support",
+        "sentence": "The politician traveled across the country to drum up support.",
+        "translation": "这位政治家全国奔波，以博取各方支持。",
+        "role": "游说拉票"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dumb",
+        "tip": "dumb 少了 r，意思是哑的或愚蠢的，不要把打鼓的 drum 拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beat",
+        "scenario": "侧重音乐节奏或敲打的动作。"
+      }
+    ],
+    "memory_hook": "听见咚咚咚的击鼓（drum）声，忍不住跟着节奏摇摆。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3142,
+    "word": "downstairs",
+    "phonetic": "/ˌdaʊnˈsteəz/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "顺着楼梯往底下去的那个楼下空间。",
+      "imagery": "你在二楼卧室听到一楼厨房飘来红烧肉的香味，于是快步咚咚咚跑下楼去饭桌找吃的。"
+    },
+    "usages": [
+      {
+        "chunk": "wait downstairs",
+        "sentence": "I am waiting for you downstairs, hurry up!",
+        "translation": "我在楼下等你呢，快点儿！",
+        "role": "催促见面"
+      },
+      {
+        "chunk": "go downstairs",
+        "sentence": "She went downstairs to grab a glass of water in the middle of the night.",
+        "translation": "她半夜下楼去拿了一杯水喝。",
+        "role": "日常动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "upstairs",
+        "tip": "up（上）对应 down（下），stairs 是楼梯，两者是一对反义词兄弟。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "below",
+        "scenario": "更广泛的下方，而 downstairs 特指建筑内的楼下。"
+      }
+    ],
+    "memory_hook": "down（下）+ stairs（楼梯），合起来就是顺着楼梯去楼下。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 3143,
+    "word": "complacent",
+    "phonetic": "/kəmˈpleɪsnt/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "取得一点小成绩就沾沾自喜、不思进取的飘飘然状态。",
+      "imagery": "期中考试考了个全班第一就开始翘二郎腿打游戏，完全无视周围人正在疯狂内卷，眼里满是对现状的迷之自信。"
+    },
+    "usages": [
+      {
+        "chunk": "grow complacent",
+        "sentence": "We cannot afford to grow complacent after winning just one match.",
+        "translation": "我们赢了一场比赛绝对不能沾沾自喜、骄傲自满。",
+        "role": "居安思危"
+      },
+      {
+        "chunk": "complacent attitude",
+        "sentence": "His complacent attitude towards safety standards caused the accident.",
+        "translation": "他对安全标准麻木大意、盲目乐观的态度导致了这起事故。",
+        "role": "深刻反思"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "compliment",
+        "tip": "compliment 是“赞美/夸奖”（i 代表表扬），complacent 是“自满的”（a 结尾）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "smug",
+        "scenario": "形容神情傲慢、洋洋自得的样子。"
+      },
+      {
+        "word": "self-satisfied",
+        "scenario": "字面意思就是自我感觉良好、沾沾自喜。"
+      }
+    ],
+    "memory_hook": "考了第一就“康普”（com）太自信（plac）了，结果乐极生悲变自满。",
+    "pos": "adj."
+  },
+  {
+    "id": 3144,
+    "word": "cheque",
+    "phonetic": "/tʃek/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "写着具体金额、可以去银行兑换现金的纸质支票（英式拼写）。",
+      "imagery": "老电影里富豪潇洒地掏出支票本，刷刷几笔签下巨额数字，撕下来递给对方作为买下豪宅的凭证。"
+    },
+    "usages": [
+      {
+        "chunk": "pay by cheque",
+        "sentence": "Would you prefer to pay by cash, credit card, or cheque?",
+        "translation": "您倾向于付现金、刷信用卡还是用支票支付？",
+        "role": "付款方式"
+      },
+      {
+        "chunk": "cash a cheque",
+        "sentence": "I need to go to the bank this afternoon to cash a cheque.",
+        "translation": "我今天下午得去银行把支票兑换成现金。",
+        "role": "银行业务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "check",
+        "tip": "check 是美式拼写（查验、核对、打勾），cheque 是英式拼写（专指银行支票）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bill",
+        "scenario": "餐厅消费或日常开销的账单。"
+      }
+    ],
+    "memory_hook": "英式英语里带 que 的 cheque 专门用来开支票，美式则简写为 check。",
+    "pos": "n."
+  },
+  {
+    "id": 3145,
+    "word": "drive",
+    "phonetic": "/draɪv/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "在背后推着、逼着某人往前走，或者掌控方向带队向前冲。",
+      "imagery": "就像坐在驾驶座上死死踩着油门，方向盘由你掌控；或者像牧羊人拿着鞭子在后面赶着羊群往前跑，有一股催逼和前行的强劲力量。"
+    },
+    "usages": [
+      {
+        "chunk": "drive someone crazy",
+        "sentence": "The constant noise from the street is driving me crazy.",
+        "translation": "街上源源不断的噪音快把我逼疯了。",
+        "role": "情绪推向崩溃"
+      },
+      {
+        "chunk": "drive a car",
+        "sentence": "She learned how to drive a car when she was eighteen.",
+        "translation": "她十八岁时学会了开车。",
+        "role": "操控车辆前行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dive",
+        "tip": "少了字母r，变成跳水。drive有r（车轮的r），所以是开车。"
+      },
+      {
+        "word": "derive",
+        "tip": "多了一个前缀de，意思是源于、衍生，不要和单纯的驱使混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "push",
+        "scenario": "强调短距离的推搡或催促，没有drive那种持续掌舵的感觉。"
+      },
+      {
+        "word": "operate",
+        "scenario": "强调像技术人员一样机械地操作机器，不如drive生动。"
+      }
+    ],
+    "memory_hook": "开车（drive）需要握紧方向盘并不断驱动引擎，它既能指开车，也能指“把人逼疯”。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3146,
+    "word": "cough",
+    "phonetic": "/kɒf/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "气管里有异物时，身体本能地用力把气喷出来的声音。",
+      "imagery": "喉咙像卡了一根刺或者吸入了冷空气，胸口一缩，伴随着“咳咳”的破音，把胸腔里的废气和不适狠狠震出来。"
+    },
+    "usages": [
+      {
+        "chunk": "cough and cold",
+        "sentence": "Drink plenty of water when you have a cough and cold.",
+        "translation": "感冒咳嗽时要多喝水。",
+        "role": "常见病症搭配"
+      },
+      {
+        "chunk": "cough loudly",
+        "sentence": "He coughed loudly to catch my attention.",
+        "translation": "他大声咳嗽了一下以引起我的注意。",
+        "role": "刻意发出声音"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rough",
+        "tip": "虽然结尾都是-ough，但rough开头是r，意思是粗糙的，发音完全不同。"
+      },
+      {
+        "word": "dough",
+        "tip": "面团的意思，gh不发音，发音像doh，切忌读成咳嗽音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clear one's throat",
+        "scenario": "指为了说话前清理嗓子而发出的轻咳，比cough更刻意。"
+      }
+    ],
+    "memory_hook": "读音就像你嗓子不舒服时的“咳（cough）”声，尾音是清脆的f音。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3147,
+    "word": "downtown",
+    "phonetic": "/ˈdaʊntaʊn/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "城市里霓虹闪烁、高楼林立、人头攒动的心脏商业区。",
+      "imagery": "从安静的住宅区坐地铁往市中心“往下（down）”走，进入地价最贵、商场最多、车水马龙的核心繁华闹市区。"
+    },
+    "usages": [
+      {
+        "chunk": "go downtown",
+        "sentence": "Let us go downtown this weekend to do some shopping.",
+        "translation": "我们这周末去市中心逛街吧。",
+        "role": "前往商业中心"
+      },
+      {
+        "chunk": "downtown area",
+        "sentence": "Property prices in the downtown area are extremely high.",
+        "translation": "市中心地区的房价极其昂贵。",
+        "role": "市中心区域"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "uptown",
+        "tip": "up代表往上/高档住宅区，downtown是商业市中心，两者方位和调性相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "city center",
+        "scenario": "英式英语更常用city center，美式英语习惯用downtown。"
+      },
+      {
+        "word": "commercial district",
+        "scenario": "偏向正式的公文或地理表述，不如downtown生活化。"
+      }
+    ],
+    "memory_hook": "down（下）+ town（城镇），地图上习惯把市中心画在下方，或者从郊区往下走去大商场。",
+    "pos": "n. / adv."
+  },
+  {
+    "id": 3148,
+    "word": "dress",
+    "phonetic": "/dres/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "从头到脚把自己包裹起来的衣裳，或者精心装扮自己的动作。",
+      "imagery": "衣柜里那条剪裁优雅的连衣长裙；或者早上站在镜子前，一件件把衣服穿好、整理妥当的仪式感。"
+    },
+    "usages": [
+      {
+        "chunk": "wear a dress",
+        "sentence": "She wore a stunning red dress to the party.",
+        "translation": "她穿着一件惊艳的红裙去参加派对。",
+        "role": "穿着裙子"
+      },
+      {
+        "chunk": "get dressed",
+        "sentence": "Hurry up and get dressed; we are going to be late.",
+        "translation": "快点穿衣服，我们要迟到了。",
+        "role": "穿衣动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "address",
+        "tip": "前面加了ad变成地址或演讲，不要误以为跟裙子有亲戚关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clothing",
+        "scenario": "泛指所有的服装统称，而dress可以特指女性连衣裙或特定正装。"
+      },
+      {
+        "word": "attire",
+        "scenario": "比较正式的书面用语，常指礼服或特定场合的行头。"
+      }
+    ],
+    "memory_hook": "美丽的女孩穿着dress（裙子），每天出门前都要精心dress（打扮）自己。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3149,
+    "word": "disorder",
+    "phonetic": "/dɪsˈɔːdə(r)/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "原本整齐的秩序彻底崩塌，变得乱七八糟、失控生病的状态。",
+      "imagery": "书桌上的文件被狂风吹得满天飞，或者大脑和身体的系统出了故障，乱成一团麻，完全没有规矩可言。"
+    },
+    "usages": [
+      {
+        "chunk": "in complete disorder",
+        "sentence": "After the earthquake, the city was left in complete disorder.",
+        "translation": "地震过后，整个城市陷入了一片混乱。",
+        "role": "极其混乱"
+      },
+      {
+        "chunk": "sleep disorder",
+        "sentence": "Working night shifts often leads to sleep disorders.",
+        "translation": "上夜班经常会导致睡眠障碍。",
+        "role": "生理失调"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "discover",
+        "tip": "词尾是cover（覆盖），意思是发现，千万别把disorder的order（秩序）认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chaos",
+        "scenario": "强调彻底的无政府或世界大战般的极大混乱，程度比disorder深。"
+      },
+      {
+        "word": "mess",
+        "scenario": "日常口语中更随意的脏乱差，disorder则显得稍微正式一点。"
+      }
+    ],
+    "memory_hook": "dis（否定前缀）+ order（秩序），没有了秩序，自然就是混乱和失调。",
+    "pos": "n."
+  },
+  {
+    "id": 3150,
+    "word": "cheese",
+    "phonetic": "/tʃiːz/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "牛奶浓缩发酵后散发浓郁奶香、拉丝微咸的黄色美味。",
+      "imagery": "披萨饼上一拉老长的金黄细丝；或者西方人拍照时嘴里喊着的那个能让嘴角自动上扬的词汇。"
+    },
+    "usages": [
+      {
+        "chunk": "cream cheese",
+        "sentence": "I like to spread cream cheese on my morning bagel.",
+        "translation": "我喜欢在早晨的贝果上抹奶油奶酪。",
+        "role": "奶酪种类"
+      },
+      {
+        "chunk": "say cheese",
+        "sentence": "Everyone look at the camera and say cheese!",
+        "translation": "大家看镜头，茄子（笑）！",
+        "role": "拍照微笑暗号"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chase",
+        "tip": "元音字母是a，意思是追赶，拍照可不能喊chase。"
+      },
+      {
+        "word": "choose",
+        "tip": "双o发u音，意思是选择，不要跟奶酪搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dairy product",
+        "scenario": "泛指所有乳制品，而cheese是具体到奶酪这种硬的或软的块状食物。"
+      }
+    ],
+    "memory_hook": "拍照时大喊一声“cheese（奶酪）”，嘴角就会不由自主地咧开微笑。",
+    "pos": "n."
   }
 ]
