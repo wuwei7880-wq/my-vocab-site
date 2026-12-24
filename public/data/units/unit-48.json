@@ -166,5 +166,2049 @@
     ],
     "memory_hook": "abuse（虐待、骂人）+ ive（形容词后缀），变成 abusive（辱骂的、虐待的）。",
     "pos": "adj."
+  },
+  {
+    "id": 2355,
+    "word": "enormous",
+    "phonetic": "/ɪˈnɔːrməs/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "大得超出想象，像怪兽般夸张的巨大",
+      "imagery": "想象一只史前巨兽突然出现在小区停车场，把所有小轿车都衬托得像玩具一样，那种大得离谱、带有压迫感的视觉冲击。"
+    },
+    "usages": [
+      {
+        "chunk": "enormous amount of money",
+        "sentence": "Building the new stadium cost an enormous amount of money.",
+        "translation": "建造这座新体育场花费了巨额资金。",
+        "role": "描述数量极大"
+      },
+      {
+        "chunk": "enormous pressure",
+        "sentence": "She was under enormous pressure to finish the project on time.",
+        "translation": "她面临着按时完成项目的巨大压力。",
+        "role": "描述压力巨大"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "anonymous",
+        "tip": "字母 a 开头，意思是匿名的，别和 enormous 的巨大搞混了。"
+      },
+      {
+        "word": "enormity",
+        "tip": "虽然是同根词，但 enormity 通常指罪恶滔天或灾难的严重性，不单纯指物理大。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enormous",
+        "scenario": "强调规模、数量或程度大得离谱，带有视觉或心理冲击。"
+      },
+      {
+        "word": "huge",
+        "scenario": "最日常的“大”，口语和书面都能用，没有 enormous 那么强的戏剧张力。"
+      },
+      {
+        "word": "massive",
+        "scenario": "强调沉甸甸的厚重感和扎实的庞大，常用于建筑、数据量或肌肉。"
+      }
+    ],
+    "memory_hook": "e（出）+ normal（正常）= 超出正常标准的大，大得不正常，就是 enormous 巨大的意思。",
+    "pos": "adj."
+  },
+  {
+    "id": 2356,
+    "word": "vast",
+    "phonetic": "/væst/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "一望无际的空旷辽阔，视线尽头都是它",
+      "imagery": "站在内蒙古大草原或者一望无际的大海边，四周空无一人，只有天地连成一片，那种视线极度开阔、胸怀为之一震的感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "vast majority",
+        "sentence": "The vast majority of people agreed with the new policy.",
+        "translation": "绝大多数人都同意这项新政策。",
+        "role": "表示绝大多数"
+      },
+      {
+        "chunk": "vast ocean",
+        "sentence": "Sailors crossed the vast ocean in a small wooden boat.",
+        "translation": "水手们乘着一艘小木船横渡了浩瀚的海洋。",
+        "role": "形容海洋辽阔"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fast",
+        "tip": "只差首字母 v 和 f，fast 是快，vast 是大而平坦辽阔。"
+      },
+      {
+        "word": "vest",
+        "tip": "vest 是背心，少了一个 a，注意不要拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vast",
+        "scenario": "侧重二维平面上的无边无际、辽阔空旷。"
+      },
+      {
+        "word": "immense",
+        "scenario": "侧重三维空间里的巨大、无垠，常带有宏伟感。"
+      },
+      {
+        "word": "broad",
+        "scenario": "指横向的宽阔，如宽阔的街道或肩膀。"
+      }
+    ],
+    "memory_hook": "联想单词“花式”的发音，广袤的草原上可以玩出“vast（花式）”的各种风景，广阔无垠。",
+    "pos": "adj."
+  },
+  {
+    "id": 2357,
+    "word": "immense",
+    "phonetic": "/ɪˈmens/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "大到无边无际，深不见底的磅礴宏大",
+      "imagery": "深夜抬头仰望浩瀚的星空，银河横跨天际，你会觉得自己极其渺小，周围全是被无形力量撑满的巨大空间，这就是 immense。"
+    },
+    "usages": [
+      {
+        "chunk": "immense pleasure",
+        "sentence": "It gives me immense pleasure to introduce our guest speaker.",
+        "translation": "我怀着极大的喜悦介绍我们的演讲嘉宾。",
+        "role": "表达极大的感受"
+      },
+      {
+        "chunk": "immense value",
+        "sentence": "This ancient manuscript has immense historical value.",
+        "translation": "这份古代手稿具有巨大的历史价值。",
+        "role": "强调价值宏大"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "intense",
+        "tip": "intense 是强烈的、紧张的；immense 是巨大的、宏大的，注意中间的 mm 和 nt 区别。"
+      },
+      {
+        "word": "incense",
+        "tip": "incense 是寺庙里烧的香，形近但意思完全无关。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "immense",
+        "scenario": "强调规模、程度达到不可限量的宏大境界。"
+      },
+      {
+        "word": "vast",
+        "scenario": "偏向平面面积的空旷、辽阔。"
+      },
+      {
+        "word": "tremendous",
+        "scenario": "偏向程度极深、震撼人心的巨大。"
+      }
+    ],
+    "memory_hook": "im（否定前缀，不）+ mens（测量）= 大到根本无法用尺子测量，极其巨大。",
+    "pos": "adj."
+  },
+  {
+    "id": 2358,
+    "word": "giant",
+    "phonetic": "/ˈdʒaɪənt/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "顶天立地的巨人，同类里傲视群雄的巨无霸",
+      "imagery": "童话里踩着大地轰隆隆走路的独眼巨人，或者现实中垄断整个行业的商业巨头公司，自带一种高高在上、高大威猛的压迫感。"
+    },
+    "usages": [
+      {
+        "chunk": "tech giant",
+        "sentence": "Apple is one of the biggest tech giants in the world.",
+        "translation": "苹果公司是全球最大的科技巨头之一。",
+        "role": "指行业巨头"
+      },
+      {
+        "chunk": "giant panda",
+        "sentence": "The giant panda is beloved by people all over the world.",
+        "translation": "大熊猫深受全世界人民的喜爱。",
+        "role": "作定语修饰大体型生物"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gent",
+        "tip": "gent 是绅士（gentleman 的简称），字母顺序是 i 在前还是 a 在前要看清。"
+      },
+      {
+        "word": "grant",
+        "tip": "grant 是给予或补助金，不要把 gi 错写成 gr。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "giant",
+        "scenario": "强调具有实体形象的巨人，或比喻行业中的龙头老大。"
+      },
+      {
+        "word": "monster",
+        "scenario": "带有贬义或怪异恐怖色彩的庞然大物。"
+      },
+      {
+        "word": "titan",
+        "scenario": "泰坦巨神，比 giant 更具神话感和不可战胜的力量感。"
+      }
+    ],
+    "memory_hook": "谐音“宰相”——古代宰相肚里能撑船，气场像 giant 巨人一样顶天立地。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2359,
+    "word": "large",
+    "phonetic": "/lɑːrdʒ/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "个头不小、空间宽敞的日常大号",
+      "imagery": "去奶茶店买饮料，习惯性喊一声“我要大杯（large）”，或者买衣服挑 L 码，就是生活中那种普普通通、中规中矩的大。"
+    },
+    "usages": [
+      {
+        "chunk": "in large part",
+        "sentence": "His success was due in large part to his hard work.",
+        "translation": "他的成功在很大程度上归功于他的努力工作。",
+        "role": "表示很大程度上"
+      },
+      {
+        "chunk": "a large number of",
+        "sentence": "A large number of tourists visit the museum every day.",
+        "translation": "每天都有大量游客参观这座博物馆。",
+        "role": "修饰可数名词表大量"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "lunge",
+        "tip": "lunge 是击剑或健身时的弓步，字母 u 和 ar 别混淆。"
+      },
+      {
+        "word": "urge",
+        "tip": "urge 是强烈欲望或催促，少了一个 l。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "large",
+        "scenario": "最通用、最口语化的“大”，用于尺寸、数量和规模。"
+      },
+      {
+        "word": "big",
+        "scenario": "比 large 更接地气、更口语化，还常用于抽象层面（如 big news）。"
+      },
+      {
+        "word": "grand",
+        "scenario": "宏大的、豪华的，侧重气派和威严。"
+      }
+    ],
+    "memory_hook": "联想中文拼音“la（拉）+ rge（热鸽）”——拉来一只很大很肥的鸽子，就是 large。",
+    "pos": "adj."
+  },
+  {
+    "id": 2360,
+    "word": "largely",
+    "phonetic": "/ˈlɑːrdʒli/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "基本上就是这样，大部分原因在于它",
+      "imagery": "拨开事情层层迷雾，发现核心驱动力其实就是那两三点，大部分功劳或原因都被它包揽了，给人一种“十有八九”的确定感。"
+    },
+    "usages": [
+      {
+        "chunk": "largely depends on",
+        "sentence": "Your success in life largely depends on your attitude.",
+        "translation": "你在生活中的成功很大程度上取决于你的态度。",
+        "role": "表示主要取决于"
+      },
+      {
+        "chunk": "largely unspoken",
+        "sentence": "There was a largely unspoken rule between them.",
+        "translation": "他们之间存在着一条基本没明说的潜规则。",
+        "role": "修饰形容词表大体上"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "largesse",
+        "tip": "largesse 指慷慨施舍的金钱或礼物，词尾完全不同。"
+      },
+      {
+        "word": "lately",
+        "tip": "lately 是最近，不要因为长得像就误以为 largely 也是最近的意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "largely",
+        "scenario": "强调在很大程度上、基本上，用于客观分析原因或现状。"
+      },
+      {
+        "word": "mainly",
+        "scenario": "最直接的“主要地”，指最核心的因素。"
+      },
+      {
+        "word": "mostly",
+        "scenario": "强调比例高、大部分时间或情况如此。"
+      }
+    ],
+    "memory_hook": "large（大）+ ly（副词后缀）= 大部分地，基本上就是这么个大方向。",
+    "pos": "adv."
+  },
+  {
+    "id": 2361,
+    "word": "tremendous",
+    "phonetic": "/trɪˈmendəs/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "震撼心灵的巨大，好到或多到让人惊叹",
+      "imagery": "站在摇滚音乐会现场，全场几万人同时呐喊震耳欲聋，那种让人心脏骤停、直呼“太夸张了”的震撼与能量感。"
+    },
+    "usages": [
+      {
+        "chunk": "tremendous success",
+        "sentence": "The movie turned out to be a tremendous success.",
+        "translation": "这部电影结果取得了巨大的成功。",
+        "role": "形容成功极巨大"
+      },
+      {
+        "chunk": "tremendous impact",
+        "sentence": "The internet has had a tremendous impact on modern society.",
+        "translation": "互联网对现代社会产生了巨大的冲击。",
+        "role": "形容影响极深远"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tremor",
+        "tip": "tremor 是微小的颤抖、地震，tremendous 虽然前缀像但意思是巨大的。"
+      },
+      {
+        "word": "transparent",
+        "tip": "transparent 是透明的，千万别眼花看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tremendous",
+        "scenario": "强调程度深、能量大，带有惊叹和赞叹的语气。"
+      },
+      {
+        "word": "huge",
+        "scenario": "单纯描述体积或数量大，不够震撼。"
+      },
+      {
+        "word": "fabulous",
+        "scenario": "极好的、美妙的，偏向赞美质量。"
+      }
+    ],
+    "memory_hook": "联想“特热门的动词/大咖”——特别热门的东西，往往具有 tremendous（震撼人心的巨大）影响力。",
+    "pos": "adj."
+  },
+  {
+    "id": 2362,
+    "word": "heaven",
+    "phonetic": "/ˈhevn/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "神仙居住的云端天堂，极致快乐的极乐世界",
+      "imagery": "累了一周周五晚上躺在松软大床上，吹着空调吃着西瓜，脑子里瞬间飘过四个字：“这简直就是天堂！”那种无忧无虑的极度舒适感。"
+    },
+    "usages": [
+      {
+        "chunk": "made in heaven",
+        "sentence": "They are a match made in heaven.",
+        "translation": "他们是天作之合。",
+        "role": "形容完美般配"
+      },
+      {
+        "chunk": "shout to the heavens",
+        "sentence": "He shouted his joy to the heavens.",
+        "translation": "他向着天空大声欢呼他的喜悦。",
+        "role": "向天空抒发情感"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "heavy",
+        "tip": "heavy 是沉重的，heaven 是天堂，v 和 n 的位置与发音完全不同。"
+      },
+      {
+        "word": "haven",
+        "tip": "haven 是避风港，少了一个 e，读音也更短（/ˈheɪvn/）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "heaven",
+        "scenario": "宗教意义上的天堂，或口语中比喻绝佳的享受环境。"
+      },
+      {
+        "word": "paradise",
+        "scenario": "人间乐园、度假胜地，强调美丽与安宁。"
+      },
+      {
+        "word": "nirvana",
+        "scenario": "佛教的涅槃，精神上的极乐与解脱。"
+      }
+    ],
+    "memory_hook": "谐音“黑文”——在黑暗的文章里寻找光明，就像在苦日子里向往 heaven（天堂）。",
+    "pos": "n."
+  },
+  {
+    "id": 2363,
+    "word": "victory",
+    "phonetic": "/ˈvɪktəri/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "浴血奋战后赢了对手的高光胜利瞬间",
+      "imagery": "世界杯决赛点球大战扑出那一瞬间，全场队员疯狂冲向守门员叠罗汉，高举奖杯泪流满面的燃情高光时刻。"
+    },
+    "usages": [
+      {
+        "chunk": "sweet victory",
+        "sentence": "After years of hard work, the sweet victory was worth it.",
+        "translation": "经过多年的努力，这来之不易的胜利太值得了。",
+        "role": "形容胜利的甘美"
+      },
+      {
+        "chunk": "claim victory",
+        "sentence": "The candidate claimed victory before all votes were counted.",
+        "translation": "这位候选人在所有选票统计完之前就宣布获胜了。",
+        "role": "宣布取得胜利"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "history",
+        "tip": "history 是历史，把 h 换成 v 就是 victory（胜利），别写错字母。"
+      },
+      {
+        "word": "factory",
+        "tip": "factory 是工厂，后缀都是 ory，前缀别搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "victory",
+        "scenario": "正式且激动人心的胜利，多用于比赛、战争或选举。"
+      },
+      {
+        "word": "win",
+        "scenario": "最日常的赢，口语中常用（get a win）。"
+      },
+      {
+        "word": "triumph",
+        "scenario": "凯旋、巨大的胜利，比 victory 更具文学色彩和史诗感。"
+      }
+    ],
+    "memory_hook": "v 代表胜利的手势（V字手势），ictory 联想“赢球啦”——打出 V 手势，就是 victory 胜利。",
+    "pos": "n."
+  },
+  {
+    "id": 2364,
+    "word": "victorious",
+    "phonetic": "/vɪkˈtɔːriəs/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "打了胜仗凯旋归来、趾高气扬的赢家姿态",
+      "imagery": "古代大将军骑着高头大马，身披战袍带兵凯旋进城，两边百姓欢呼雀跃，将军脸上带着那种“老子赢了”的自信微笑。"
+    },
+    "usages": [
+      {
+        "chunk": "victorious army",
+        "sentence": "The victorious army marched proudly back to the capital.",
+        "translation": "凯旋的军队骄傲地行进着返回首都。",
+        "role": "形容获胜的队伍"
+      },
+      {
+        "chunk": "emerge victorious",
+        "sentence": "Despite many obstacles, she finally emerged victorious.",
+        "translation": "尽管遭遇重重阻碍，她最终还是取得了胜利。",
+        "role": "最终获胜"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "nutritious",
+        "tip": "nutritious 是有营养的，长得像但含义风马牛不相及。"
+      },
+      {
+        "word": "ambitious",
+        "tip": "ambitious 是有野心的，词尾的 -tious 很容易让人和 victorious 的 -rious 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "victorious",
+        "scenario": "专门形容人、团队或国家处于赢得胜利、凯旋的状态。"
+      },
+      {
+        "word": "winning",
+        "scenario": "正在赢的、占优势的，语气较平缓。"
+      },
+      {
+        "word": "triumphant",
+        "scenario": "欢欣鼓舞的、胜利的，带有强烈的骄傲与喜悦感。"
+      }
+    ],
+    "memory_hook": "victory（胜利）加上形容词后缀 ous = victorious（获得胜利的、凯旋的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2365,
+    "word": "triumph",
+    "phonetic": "/ˈtraɪʌmf/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "历经千辛万苦后赢得的伟大胜利，带有一种狂喜和高光时刻的自豪感。",
+      "imagery": "就像运动员在雨中拼尽全力冲过终点线，全场沸腾，他双膝跪地高举双手仰天长啸，那种把所有质疑踩在脚下的爽感。"
+    },
+    "usages": [
+      {
+        "chunk": "a triumph of",
+        "sentence": "The new bridge is a triumph of modern engineering.",
+        "translation": "这座新桥是现代工程学的伟大胜利。",
+        "role": "某事物的巨大成功"
+      },
+      {
+        "chunk": "in triumph",
+        "sentence": "The team returned home in triumph after winning the championship.",
+        "translation": "球队夺冠后凯旋而归。",
+        "role": "胜利地"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trumpet",
+        "tip": "虽然都有 tr 开头，但 trumpet 是小号，triumph 是胜利，别把乐器吹成了打胜仗。"
+      },
+      {
+        "word": "trauma",
+        "tip": "字形前缀很像，但 trauma 是心灵创伤，triumph 是扬眉吐气的胜利，心情完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "victory",
+        "scenario": "最普通的赢，打败对手即可，而 triumph 偏向历经艰难的伟大胜局。"
+      },
+      {
+        "word": "conquest",
+        "scenario": "强调通过武力或强力手段对领土或人群的征服。"
+      }
+    ],
+    "memory_hook": "tri（三连胜）+ umph（哎呀妈呀的语气词）= 连赢三场，全场大喊哎呀妈呀，太爽了，这就是胜利！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2366,
+    "word": "win",
+    "phonetic": "/wɪn/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "最基础最直接的“赢”，搞定奖品、比赛或别人的芳心。",
+      "imagery": "就像小孩子抽奖刮出“特等奖”那一瞬间，高兴得跳起来手舞足蹈，手里紧紧攥着属于自己的战利品。"
+    },
+    "usages": [
+      {
+        "chunk": "win a prize",
+        "sentence": "She managed to win a prize in the national drawing competition.",
+        "translation": "她设法在全国绘画比赛中赢得了一个奖项。",
+        "role": "获奖"
+      },
+      {
+        "chunk": "win over",
+        "sentence": "He used his charm to win over the skeptical audience.",
+        "translation": "他用自己的魅力赢得了持怀疑态度的观众的支持。",
+        "role": "争取并说服某人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wine",
+        "tip": "多了一个 e，wine 是葡萄酒，win 是动词赢，喝酒可不能写成赢酒。"
+      },
+      {
+        "word": "wind",
+        "tip": "wind 是风，win 是赢，注意词尾的发音和拼写差别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "win",
+        "scenario": "口语中最万能的赢，适用范围极广，从比赛到博弈都可以。"
+      },
+      {
+        "word": "succeed",
+        "scenario": "强调事业或宏大目标的成功，而 win 更聚焦于具体事件的胜出。"
+      }
+    ],
+    "memory_hook": "最短小精悍的词，看见 w-i-n 脑子里就直接闪现“稳赢”两个大字。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2367,
+    "word": "winner",
+    "phonetic": "/ˈwɪnər/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "笑到最后的赢家，自带主角光环的优胜者。",
+      "imagery": "领奖台上站在最高处、脖子上挂着金牌、正仰头开香槟喷洒全场的那个主角。"
+    },
+    "usages": [
+      {
+        "chunk": "born winner",
+        "sentence": "People often say she is a born winner because she never gives up.",
+        "translation": "人们常说她是天生的赢家，因为她永不言弃。",
+        "role": "天生的赢家"
+      },
+      {
+        "chunk": "and the winner is",
+        "sentence": "And the winner of the best actor award is Leo.",
+        "translation": "获得最佳男演员奖的是……里奥。",
+        "role": "宣布获奖者的经典台词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "winter",
+        "tip": "把两个 n 换成 n 和 t，winner 是赢家，winter 是冬天，数九寒天可别冻成赢家了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "winner",
+        "scenario": "任何竞争或比赛中的最终获胜者。"
+      },
+      {
+        "word": "champion",
+        "scenario": "特指各项体育赛事的冠军得主，分量比一般 winner 更重。"
+      }
+    ],
+    "memory_hook": "win（赢）+ ner（人）= 赢了比赛的人，也就是赢家。",
+    "pos": "n."
+  },
+  {
+    "id": 2368,
+    "word": "vary",
+    "phonetic": "/ˈveri/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "因人、因时而“变”、有差异，不千篇一律。",
+      "imagery": "就像一棵大树上的叶子，虽然都是树叶，但找不出完全一模一样的两片，有的圆润，有的带锯齿。"
+    },
+    "usages": [
+      {
+        "chunk": "vary from person to person",
+        "sentence": "The side effects of this medicine can vary from person to person.",
+        "translation": "这种药的副作用因人而异。",
+        "role": "因人而异"
+      },
+      {
+        "chunk": "vary in size",
+        "sentence": "The apartments vary in size and price.",
+        "translation": "这些公寓在面积和价格上各不相同。",
+        "role": "在某方面有差异"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "very",
+        "tip": "字母位置大挪移！e 在中间是 very（非常），a 在中间是 vary（变化），千万别把“非常”写成“变化”。"
+      },
+      {
+        "word": "bar",
+        "tip": "首字母 b 和 v 的区别，bar 是酒吧，vary 是变化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "differ",
+        "scenario": "强调事物之间存在客观的不同和差异。"
+      },
+      {
+        "word": "fluctuate",
+        "scenario": "多指数据、价格等上下起伏、变动不居的状态。"
+      }
+    ],
+    "memory_hook": "把 very（非常）里的 e 改成 a，事物变得太“非常”了，所以它开始 vary（变化、各不相同）了。",
+    "pos": "v."
+  },
+  {
+    "id": 2369,
+    "word": "variable",
+    "phonetic": "/ˈveriəbl/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "变幻莫测的、不稳定的，或者数学里的“变量”。",
+      "imagery": "就像春天的天气，刚才还阳光灿烂，转眼乌云密布下起暴雨，让人根本摸不准下一秒会怎样。"
+    },
+    "usages": [
+      {
+        "chunk": "variable weather",
+        "sentence": "Spring in this mountain area is known for its variable weather.",
+        "translation": "这个山区春季的天气以多变著称。",
+        "role": "多变的天气"
+      },
+      {
+        "chunk": "key variable",
+        "sentence": "Cost is a key variable in our business plan.",
+        "translation": "成本是我们商业计划中的一个关键变量。",
+        "role": "关键变量"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "valuable",
+        "tip": "形近字魔鬼！valuable 有价值的（有价值的宝贝：value + able），variable 是可变的（vary + able），少写一个 i 意思全变。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "changeable",
+        "scenario": "日常生活中形容人或天气容易变来变去。"
+      },
+      {
+        "word": "unpredictable",
+        "scenario": "强调无法预料、充满不确定性的多变。"
+      }
+    ],
+    "memory_hook": "vary（变化）+ able（能……的）= 能够变来变去的，即变量或多变的事物。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2370,
+    "word": "various",
+    "phonetic": "/ˈveriəs/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "形形色色的、各种各样的，种类繁多。",
+      "imagery": "大型超市的零食货架上，薯片、糖果、饼干、果冻琳琅满目，摆得满满当当，看得人眼花缭乱。"
+    },
+    "usages": [
+      {
+        "chunk": "various reasons",
+        "sentence": "She resigned from her job for various reasons.",
+        "translation": "她因为各种原因辞去了工作。",
+        "role": "各种原因"
+      },
+      {
+        "chunk": "various kinds of",
+        "sentence": "The supermarket sells various kinds of fresh fruit.",
+        "translation": "这家超市出售各种各样的新鲜水果。",
+        "role": "各种各样的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "generous",
+        "tip": "词尾有点像，但 generous 是慷慨的，various 是各种各样的，风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "diverse",
+        "scenario": "强调多样性，多用于文化、背景或生物种类的丰富多元。"
+      },
+      {
+        "word": "different",
+        "scenario": "仅指不同，而 various 侧重于不仅不同，而且种类繁多。"
+      }
+    ],
+    "memory_hook": "vary（变化）延伸出来的形容词，长着各种不同样子的，就是 various（各种各样的）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2371,
+    "word": "variety",
+    "phonetic": "/vəˈraɪəti/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "丰富多彩的花样、品种与多样性。",
+      "imagery": "自助餐厅里从热菜、海鲜到甜品、沙拉，足足有上百个品种，让人口水直流、每样都想夹一点。"
+    },
+    "usages": [
+      {
+        "chunk": "a wide variety of",
+        "sentence": "The menu offers a wide variety of vegetarian dishes.",
+        "translation": "菜单提供种类繁多的素食菜肴。",
+        "role": "种类繁多的"
+      },
+      {
+        "chunk": "for a change of variety",
+        "sentence": "We went to a new restaurant for a change of variety.",
+        "translation": "为了换个口味，我们去了一家新餐厅。",
+        "role": "为了变换花样"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vegetable",
+        "tip": "都是 v 开头且长得密密麻麻，vegetable 是蔬菜，variety 是品种多样性，别把品种炒成菜。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "diversity",
+        "scenario": "常指生态、文化或人群组成的高度多样性。"
+      },
+      {
+        "word": "selection",
+        "scenario": "强调可供挑选的范围和品种，多用于商业或商品展示。"
+      }
+    ],
+    "memory_hook": "vary 的名词亲戚，带有一堆（ety）不同花样，这就是 variety（品种、多样性）。",
+    "pos": "n."
+  },
+  {
+    "id": 2372,
+    "word": "alter",
+    "phonetic": "/ˈɔːltər/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "对原有样貌、计划或衣服进行局部的修改和改变。",
+      "imagery": "裁缝店里，师傅拿着粉笔和剪刀，在顾客刚买的裤脚上比划，准备把长裤改短一点。"
+    },
+    "usages": [
+      {
+        "chunk": "alter a plan",
+        "sentence": "Due to the heavy rain, we had to alter our travel plan.",
+        "translation": "由于大雨，我们不得不改变旅行计划。",
+        "role": "改变计划"
+      },
+      {
+        "chunk": "alter clothes",
+        "sentence": "I need to take this skirt to the tailor to alter it.",
+        "translation": "我得把这条裙子拿到裁缝店去改改大小。",
+        "role": "修改衣服"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "altar",
+        "tip": "字母 a 和 e 的对调，altar 是教堂圣坛，alter 是动词改变，千万别在圣坛上“改变”信仰。"
+      },
+      {
+        "word": "after",
+        "tip": "f 和 l 的区别，after 是在……之后，alter 是改变。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "modify",
+        "scenario": "偏向技术性、细节上的微调，比如修改代码或条款。"
+      },
+      {
+        "word": "change",
+        "scenario": "最通用的改变，既可以是整体巨变，也可以是局部修改。"
+      }
+    ],
+    "memory_hook": "al（全）+ ter（转）= 全部转过一个方向，也就是彻底 alter（改变）了。",
+    "pos": "v."
+  },
+  {
+    "id": 2373,
+    "word": "alternate",
+    "phonetic": "/ˈɔːltərneɪt/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "你方唱罢我登场，像跷跷板一样交替、轮流进行。",
+      "imagery": "两个好朋友开车长途旅行，一个人开两小时累了，两人在服务区换座位，另一个人接着开，如此循环交替。"
+    },
+    "usages": [
+      {
+        "chunk": "alternate between",
+        "sentence": "His mood would alternate between extreme joy and deep sadness.",
+        "translation": "他的情绪总是在极度快乐和深深的悲伤之间交替。",
+        "role": "在……之间交替"
+      },
+      {
+        "chunk": "on alternate days",
+        "sentence": "The gym is open to men and women on alternate days.",
+        "translation": "这家健身房隔天分别对男女开放。",
+        "role": "每隔一天"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "alternative",
+        "tip": "这两个长得像亲兄弟的词最容易混淆！alternate 是交替（动词/形容词），alternative 是替代方案（名词/形容词），别用错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "take turns",
+        "scenario": "口语中最常用的“轮流、依次做某事”。"
+      },
+      {
+        "word": "rotate",
+        "scenario": "多指按固定顺序轮换岗位或职务。"
+      }
+    ],
+    "memory_hook": "alter（改变）+ nate（动词后缀）= 变来变去地换着来，即 alternate（交替、轮流）。",
+    "pos": "v. / adj."
+  },
+  {
+    "id": 2374,
+    "word": "alternative",
+    "phonetic": "/ɔːlˈtɜːrnətɪv/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "此路不通时的“备选方案”或不走寻常路的另类风格。",
+      "imagery": "导航突然提示“前方拥堵已为您重新规划路线”，那条新规划的小路就是摆在你面前的替代方案。"
+    },
+    "usages": [
+      {
+        "chunk": "have no alternative but to",
+        "sentence": "We had no alternative but to cancel the outdoor event.",
+        "translation": "我们别无选择，只能取消户外活动。",
+        "role": "别无选择只能……"
+      },
+      {
+        "chunk": "alternative energy",
+        "sentence": "The government is investing heavily in alternative energy sources.",
+        "translation": "政府正在大力投资替代能源（如太阳能、风能）。",
+        "role": "替代能源"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "alternate",
+        "tip": "再次强调：alternate 尾巴短是交替，alternative 尾巴长（ive结尾）是替代方案，考试必考陷阱！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "option",
+        "scenario": "泛指各种可供挑选的选择，侧重自由度。"
+      },
+      {
+        "word": "substitute",
+        "scenario": "强调可以完美顶替原物的人或物（替代品）。"
+      }
+    ],
+    "memory_hook": "alter（变）+ native（天生的）= 当原来那条路行不通时，天生自带的另一条备选出路，即 alternative。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 2375,
+    "word": "shift",
+    "phonetic": "/ʃɪft/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "位置、重心或观点的悄然位移与切换",
+      "imagery": "想象你在沙发上坐累了，扭动屁股往旁边挪了个位置；或者开车时把挡位从一档推到二档，这种轻巧的位移就是 shift。"
+    },
+    "usages": [
+      {
+        "chunk": "shift the focus to",
+        "sentence": "Let's shift the focus to our next topic.",
+        "translation": "让我们把焦点转移到下一个话题上。",
+        "role": "转移焦点"
+      },
+      {
+        "chunk": "shift in attitude",
+        "sentence": "There has been a dramatic shift in public attitude.",
+        "translation": "公众的态度发生了戏剧性的转变。",
+        "role": "态度转变"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shirt",
+        "tip": "衬衫。shift 把 r 换成 i 就成了穿在身上的 shirt。"
+      },
+      {
+        "word": "swift",
+        "tip": "敏捷的。shift 前面加个 w 变成 swift（像雨燕一样快）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "change",
+        "scenario": "最普通的改变，指完全变成不同的事物。"
+      },
+      {
+        "word": "transfer",
+        "scenario": "强调人或物的空间转移、过户或调动。"
+      }
+    ],
+    "memory_hook": "联想键盘上的 Shift 键，按下去就能切换大小写或上档字符，完美对应 shift 的切换位移之意。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 2376,
+    "word": "rapid",
+    "phonetic": "/ˈræpɪd/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "动作或发展快得带风的迅猛状态",
+      "imagery": "脑海中浮现一条湍急的山间河流，水流哗啦啦地飞奔而下，或者像快进键按下去那样，变化发生得飞快。"
+    },
+    "usages": [
+      {
+        "chunk": "rapid growth",
+        "sentence": "The company experienced rapid growth last year.",
+        "translation": "这家公司去年经历了迅猛的增长。",
+        "role": "快速增长"
+      },
+      {
+        "chunk": "rapid pace",
+        "sentence": "We need to keep up with the rapid pace of technology.",
+        "translation": "我们需要跟上日新月异的技术步伐。",
+        "role": "迅猛节奏"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rabid",
+        "tip": "狂热的、患狂犬病的。把中间的 p 换成 b 就变成了危险的 rabid。"
+      },
+      {
+        "word": "rigid",
+        "tip": "刻板的、僵硬的。g 和 p 的区别，rigid 是死板不懂变通。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fast",
+        "scenario": "最日常的快，形容人或物跑得快。"
+      },
+      {
+        "word": "quick",
+        "scenario": "强调反应快、动作敏捷、用时短。"
+      }
+    ],
+    "memory_hook": "联想汉语拼音里的拉皮(la pi)，做拉面时师傅把面条拉得飞快，既快又猛就是 rapid。",
+    "pos": "adj."
+  },
+  {
+    "id": 2377,
+    "word": "rapidly",
+    "phonetic": "/ˈræpɪdli/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "以飞快带风的速度发生着的状态",
+      "imagery": "看着计时器上的数字像飞一样往上跳，或者看着冰淇淋在夏日阳光下以肉眼可见的速度飞快融化。"
+    },
+    "usages": [
+      {
+        "chunk": "increase rapidly",
+        "sentence": "Housing prices are rising rapidly in this city.",
+        "translation": "这座城市的房价正在飞涨。",
+        "role": "飞速增长"
+      },
+      {
+        "chunk": "change rapidly",
+        "sentence": "The situation is changing rapidly.",
+        "translation": "局势正在发生急剧变化。",
+        "role": "急剧变化"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "randomly",
+        "tip": "随机地。虽然都是 ly 结尾，但 random 是乱来，rapid 是快。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "quickly",
+        "scenario": "普通地快，多修饰具体动作。"
+      },
+      {
+        "word": "swiftly",
+        "scenario": "带着优雅与敏捷的迅速，常用于书面语。"
+      }
+    ],
+    "memory_hook": "在形容词 rapid 后面直接加副词后缀 -ly，意思就是“飞快地、迅速地”，闭着眼睛也能拼对。",
+    "pos": "adv."
+  },
+  {
+    "id": 2378,
+    "word": "speed",
+    "phonetic": "/spiːd/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "客观的速度指标或踩油门狂飙的动作",
+      "imagery": "脚底猛踩油门，汽车仪表盘上的指针瞬间从 60 飙到 120，耳边呼呼生风的那种速度感。"
+    },
+    "usages": [
+      {
+        "chunk": "at top speed",
+        "sentence": "The train was running at top speed.",
+        "translation": "列车正以最高速度行驶。",
+        "role": "全速"
+      },
+      {
+        "chunk": "speed up",
+        "sentence": "We need to speed up the delivery process.",
+        "translation": "我们需要加快配送流程。",
+        "role": "加速"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "seed",
+        "tip": "种子。把中间的 p 拿掉就成了发芽的 seed。"
+      },
+      {
+        "word": "spell",
+        "tip": "拼写、咒语。长相完全不同，不要和 speed 的双 ee 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "velocity",
+        "scenario": "偏物理学的专业词汇，强调带方向的速度（矢量）。"
+      },
+      {
+        "word": "pace",
+        "scenario": "指步伐、节奏或办事的速度。"
+      }
+    ],
+    "memory_hook": "赛车手在赛道上追求的就是 speed，双 e 就像两个赛车轮子在飞速旋转。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2379,
+    "word": "rate",
+    "phonetic": "/reɪt/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "衡量快慢、比率或好坏的标准等级",
+      "imagery": "想象去餐馆吃饭后在美团上打分给星级，或者看银行存款的年化收益率是多少，这就是 rate 的核心。"
+    },
+    "usages": [
+      {
+        "chunk": "at any rate",
+        "sentence": "At any rate, we must finish the project today.",
+        "translation": "无论如何，我们今天必须完成这个项目。",
+        "role": "无论如何"
+      },
+      {
+        "chunk": "unemployment rate",
+        "sentence": "The unemployment rate has dropped slightly.",
+        "translation": "失业率略有下降。",
+        "role": "失业率"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "late",
+        "tip": "迟到的。把 r 换成 l 变成了 late，注意形近但意思风马牛不相及。"
+      },
+      {
+        "word": "ratio",
+        "tip": "比例。词根有点像，但 ratio 是静态的比值。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "speed",
+        "scenario": "纯粹指物理上的快慢速度。"
+      },
+      {
+        "word": "percentage",
+        "scenario": "强调具体的百分比数值。"
+      }
+    ],
+    "memory_hook": "打折季买衣服，先看 discount rate（折扣率），rate 就是衡量比例和等级的标尺。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2380,
+    "word": "accelerate",
+    "phonetic": "/əkˈseləreɪt/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "从平稳到猛踩油门、越来越快的全过程",
+      "imagery": "开着车载着朋友，突然一脚地板油踩下去，强大的推背感把人死死压在座椅靠背上，车子呼啸着向前冲。"
+    },
+    "usages": [
+      {
+        "chunk": "accelerate the process",
+        "sentence": "This new technology will accelerate the development process.",
+        "translation": "这项新技术将加速开发进程。",
+        "role": "加速进程"
+      },
+      {
+        "chunk": "accelerate growth",
+        "sentence": "The government took measures to accelerate economic growth.",
+        "translation": "政府采取措施来加速经济增长。",
+        "role": "促进增长"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "celebrate",
+        "tip": "庆祝。拼写很容易和 accelerate 交叉看错，注意前缀是 ac- 开头的是加速。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "speed up",
+        "scenario": "最口语化的加速说法。"
+      },
+      {
+        "word": "quickening",
+        "scenario": "形容节奏或心跳变得越来越快。"
+      }
+    ],
+    "memory_hook": "ac（去向）+ celer（速度，类比 celerity）+ ate（动词后缀），合起来就是“向着速度去”，疯狂加速！",
+    "pos": "v."
+  },
+  {
+    "id": 2381,
+    "word": "penetrate",
+    "phonetic": "/ˈpenətreɪt/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "硬生生刺破、穿透防线进入内部的动作",
+      "imagery": "一支利箭啪地射穿坚硬的盾牌；或者大雨透过单薄的雨伞缝隙，湿透了里面的衣服，这就是 penetrate。"
+    },
+    "usages": [
+      {
+        "chunk": "penetrate the market",
+        "sentence": "It is hard for foreign brands to penetrate the local market.",
+        "translation": "外国品牌很难打入当地市场。",
+        "role": "打入市场"
+      },
+      {
+        "chunk": "penetrate the dark",
+        "sentence": "A single flashlight beam penetrated the dark room.",
+        "translation": "一束手电筒的光线刺透了黑暗的房间。",
+        "role": "穿透黑暗"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "generate",
+        "tip": "产生。虽然后缀都是 -erate，但开头不同，千万别混淆含义。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pierce",
+        "scenario": "强调尖锐物体瞬间扎破、刺穿。"
+      },
+      {
+        "word": "enter",
+        "scenario": "最普通的进入，没有刺破的力度感。"
+      }
+    ],
+    "memory_hook": "联想盆地（pen）里面有特工（trate），特工悄悄潜入并穿透了防线，顺利 penetrate。",
+    "pos": "v."
+  },
+  {
+    "id": 2382,
+    "word": "exaggerate",
+    "phonetic": "/ɪɡˈzædʒəreɪt/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "把事情的饼画得比实际大得多的夸大行为",
+      "imagery": "钓鱼时明明只钓到一条手掌大的小鲫鱼，给朋友讲的时候双手却比划成一米多长，满嘴跑火车地吹牛。"
+    },
+    "usages": [
+      {
+        "chunk": "exaggerate the danger",
+        "sentence": "There is no need to exaggerate the danger of the situation.",
+        "translation": "没必要把局势的危险性过度夸大。",
+        "role": "夸大危险"
+      },
+      {
+        "chunk": "do not exaggerate",
+        "sentence": "I am not exaggerating; it was the best movie ever!",
+        "translation": "我可没夸张，这绝对是有史以来最好的电影！",
+        "role": "绝非夸大"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "examines",
+        "tip": "检查。完全不相关的词，别因为字母多就看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overstate",
+        "scenario": "书面语中正式的过度陈述或夸大。"
+      },
+      {
+        "word": "boast",
+        "scenario": "强调自吹自擂、吹牛皮。"
+      }
+    ],
+    "memory_hook": "ex（往外）+ gger（想象）+ ate，把想象力无限往外扩充，不就是吹牛和夸大吗？",
+    "pos": "v."
+  },
+  {
+    "id": 2383,
+    "word": "evolve",
+    "phonetic": "/ɪˈvɒlv/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "生物或事物经历漫长岁月的进化与蜕变",
+      "imagery": "宝可梦游戏里的小火龙，积攒经验后伴随着耀眼的光芒，一步步长成巨大的喷火龙，这种由内而外的升级就是 evolve。"
+    },
+    "usages": [
+      {
+        "chunk": "evolve over time",
+        "sentence": "Language continues to evolve over time.",
+        "translation": "语言随着时间的推移不断演变。",
+        "role": "随时间演变"
+      },
+      {
+        "chunk": "evolve into",
+        "sentence": "A simple idea evolved into a successful business.",
+        "translation": "一个简单的想法演变成了一项成功的业务。",
+        "role": "演变成"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "involve",
+        "tip": "涉及、卷入。e 换成 in 就成了 involve，注意前缀的区别。"
+      },
+      {
+        "word": "solve",
+        "tip": "解决。词尾长得一样，但含义是解决问题。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "develop",
+        "scenario": "泛指一般的发展和成长。"
+      },
+      {
+        "word": "progress",
+        "scenario": "强调向着更好的方向取得进展。"
+      }
+    ],
+    "memory_hook": "e（向外）+ volve（滚动旋转），像滚雪球一样不断向外翻滚变大，这就是进化的过程。",
+    "pos": "v."
+  },
+  {
+    "id": 2384,
+    "word": "evolution",
+    "phonetic": "/ˌiːvəˈluːʃn/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "达尔文式的宏大演化史与物种升级过程",
+      "imagery": "人类从远古时期弯腰驼背的猿猴，历经几百万年直立行走、使用工具，最终变成现代智慧人类的历史长卷。"
+    },
+    "usages": [
+      {
+        "chunk": "theory of evolution",
+        "sentence": "Darwin proposed the theory of evolution.",
+        "translation": "达尔文提出了进化论。",
+        "role": "进化论"
+      },
+      {
+        "chunk": "evolution of technology",
+        "sentence": "We can see the evolution of technology in our daily lives.",
+        "translation": "我们能在日常生活中看到科技的演变。",
+        "role": "科技演变"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "revolution",
+        "tip": "革命。比 evolution 多了个 r，代表流血或彻底颠覆的革命。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "development",
+        "scenario": "侧重过程的发展与完善。"
+      },
+      {
+        "word": "transformation",
+        "scenario": "强调形态或性质的彻底改变。"
+      }
+    ],
+    "memory_hook": "evolve 的名词形式，去掉 e 加 -ution，达尔文的《物种起源》讲的就是万物演化的 evolution。",
+    "pos": "n."
+  },
+  {
+    "id": 2385,
+    "word": "evolutionary",
+    "phonetic": "/ˌiːvəˈluːʃəneri/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "生物或事物经历漫长岁月、一点点变先进的演化过程。",
+      "imagery": "脑海中浮现野生动物在数万年间褪去毛发、直立行走的慢动作，或者手机软件从黑白屏迭代到全面屏的漫长过程。"
+    },
+    "usages": [
+      {
+        "chunk": "evolutionary biology",
+        "sentence": "Evolutionary biology helps us understand why humans developed language.",
+        "translation": "进化生物学帮助我们理解人类为什么会发展出语言。",
+        "role": "学科领域"
+      },
+      {
+        "chunk": "evolutionary step",
+        "sentence": "Remote work is a natural evolutionary step for modern companies.",
+        "translation": "远程办公是现代公司顺理成章的演进步伐。",
+        "role": "商业趋势"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "revolutionary",
+        "tip": "前者多了一个l（evolutionary），意思完全不同。evolutionary是慢慢进化，revolutionary是像暴动一样的彻底革命。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "developmental",
+        "scenario": "指循序渐进的发展过程，比evolutionary日常。"
+      },
+      {
+        "word": "gradual",
+        "scenario": "强调速度慢、一步步来。"
+      }
+    ],
+    "memory_hook": "由 evolution（演变）加形容词后缀ary而来，记住它代表的是慢工出细活的生物进化感。",
+    "pos": "adj."
+  },
+  {
+    "id": 2386,
+    "word": "revolve",
+    "phonetic": "/rɪˈvɑːlv/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "像地球绕着太阳转圈一样，以某事为绝对核心打转。",
+      "imagery": "闭上眼想象一个旋转木马，或者月亮围着地球一圈一圈永不停歇地转动，圆圈的中心就是它依附的重心。"
+    },
+    "usages": [
+      {
+        "chunk": "revolve around",
+        "sentence": "Her entire life seems to revolve around her work.",
+        "translation": "她的整个生活似乎都围绕着工作转。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "revolve in mind",
+        "sentence": "Dozens of ideas began to revolve in my mind.",
+        "translation": "几十个想法开始在我的脑海里盘旋。",
+        "role": "抽象思索"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "resolve",
+        "tip": "revolve是转圈圈，resolve是下定决心或解决问题，字母v与s的区别带来完全不同的命运。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rotate",
+        "scenario": "纯物理层面的自转或旋转，不一定有中心。"
+      },
+      {
+        "word": "center",
+        "scenario": "强调以某事为圆心和焦点。"
+      }
+    ],
+    "memory_hook": "re（反复）+volve（滚动），就像车轮在原地或以某个中心不断打转。",
+    "pos": "v."
+  },
+  {
+    "id": 2387,
+    "word": "revolution",
+    "phonetic": "/ˌrevəˈluːʃn/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "把旧世界彻底砸烂、改朝换代或引发巨变的惊天革命。",
+      "imagery": "画面中是高举旗帜的人群冲上街头推翻高墙，或者AI技术一夜之间颠覆所有行业的那种电闪雷鸣般的颠覆感。"
+    },
+    "usages": [
+      {
+        "chunk": "digital revolution",
+        "sentence": "The digital revolution changed how we communicate forever.",
+        "translation": "数字革命永远改变了我们的沟通方式。",
+        "role": "时代变革"
+      },
+      {
+        "chunk": "spark a revolution",
+        "sentence": "This new invention could spark a revolution in medicine.",
+        "translation": "这项新发明可能会在医学界引发一场大革命。",
+        "role": "引发巨变"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "evolution",
+        "tip": "少了一个r，evolution是温水煮青蛙式的慢慢演变，revolution是火山爆发式的剧烈革命。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "upheaval",
+        "scenario": "动荡剧变，常伴随痛苦的社会转型。"
+      },
+      {
+        "word": "transformation",
+        "scenario": "彻底的转型，语气比revolution中性一些。"
+      }
+    ],
+    "memory_hook": "re（重新）+volution（转动），天翻地覆的转动就是革命。",
+    "pos": "n."
+  },
+  {
+    "id": 2388,
+    "word": "revolutionary",
+    "phonetic": "/ˌrevəˈluːʃəneri/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "具有颠覆性、划时代意义的，或者指闹革命的革命者。",
+      "imagery": "一个穿着皮夹克的人掏出一个能改变人类生活方式的神奇小发明，全场惊呼这太颠覆了！"
+    },
+    "usages": [
+      {
+        "chunk": "revolutionary idea",
+        "sentence": "Steve Jobs introduced a revolutionary idea to the phone industry.",
+        "translation": "史蒂夫·乔布斯向手机行业引入了一个颠覆性的理念。",
+        "role": "创新设计"
+      },
+      {
+        "chunk": "revolutionary forces",
+        "sentence": "The revolutionary forces marched into the capital.",
+        "translation": "革命力量开进了首都。",
+        "role": "历史军事"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "evolutionary",
+        "tip": "e开头的是温和进化，r开头的是激进革命，千万别把产品升级说成revolutionary当成常规更新。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "groundbreaking",
+        "scenario": "开创性的，常用于科技或学术突破。"
+      },
+      {
+        "word": "radical",
+        "scenario": "激进的、彻底的改变。"
+      }
+    ],
+    "memory_hook": "revolution（革命）的形容词/名词形式，自带炸裂和颠覆全场的光环。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2389,
+    "word": "involve",
+    "phonetic": "/ɪnˈvɑːlv/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "把人或事卷进来、包含在内，谁也别想独善其身。",
+      "imagery": "就像一团乱麻把你缠绕进去，或者团队做项目时，每个人都被名字点到、必须参与其中脱不开身。"
+    },
+    "usages": [
+      {
+        "chunk": "involve sb in sth",
+        "sentence": "Try not to involve the kids in our arguments.",
+        "translation": "尽量别把小孩子卷入我们的争吵中。",
+        "role": "牵涉他人"
+      },
+      {
+        "chunk": "involve a lot of work",
+        "sentence": "This project will involve a lot of late nights.",
+        "translation": "这个项目会涉及许多个熬夜的夜晚。",
+        "role": "包含代价"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "evolve",
+        "tip": "词尾长得很像，involve是往里卷（包涵），evolve是往外展开（进化）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "include",
+        "scenario": "客观包含，不一定涉及强制参与。"
+      },
+      {
+        "word": "entail",
+        "scenario": "必然伴随、需要消耗代价或步骤。"
+      }
+    ],
+    "memory_hook": "in（往里）+volve（卷），把人或事卷进来，就是涉及、包含。",
+    "pos": "v."
+  },
+  {
+    "id": 2390,
+    "word": "innovation",
+    "phonetic": "/ˌɪnəˈveɪʃn/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "把新点子变成现实的硬核创新，搞点从没见过的新花样。",
+      "imagery": "一个灰暗的工厂里突然亮起一束蓝光，工人们不再用锤子，而是用上了悬浮机械臂，这就是科技带来的耳目一新。"
+    },
+    "usages": [
+      {
+        "chunk": "product innovation",
+        "sentence": "Continuous product innovation keeps the company ahead of rivals.",
+        "translation": "持续的产品创新让公司保持领先于竞争对手。",
+        "role": "商业竞争"
+      },
+      {
+        "chunk": "drive innovation",
+        "sentence": "Competition helps drive innovation in the tech sector.",
+        "translation": "竞争有助于推动科技领域的创新。",
+        "role": "推动变革"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "invitation",
+        "tip": "长得很像但意思风马牛不相及，invitation是派对请柬，innovation是技术发明。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "invention",
+        "scenario": "创造出世界上原本没有的新东西。"
+      },
+      {
+        "word": "creativity",
+        "scenario": "侧重脑子里的奇思妙想和艺术创造力。"
+      }
+    ],
+    "memory_hook": "in（进入）+nov（新鲜的，像novel）+ation，把新鲜玩意儿搞出来，就是创新。",
+    "pos": "n."
+  },
+  {
+    "id": 2391,
+    "word": "innovative",
+    "phonetic": "/ˈɪnəveɪtɪv/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "脑洞大开、极具创意的，总能想出点让人拍案叫绝的新点子。",
+      "imagery": "一个穿着休闲的设计师在白板上画出从未有人见过的产品草图，大家看完直呼：还能这么玩！"
+    },
+    "usages": [
+      {
+        "chunk": "innovative approach",
+        "sentence": "We need an innovative approach to solve this traffic issue.",
+        "translation": "我们需要用创新的方法来解决这个交通问题。",
+        "role": "解决问题"
+      },
+      {
+        "chunk": "innovative design",
+        "sentence": "The eco-friendly house features an innovative design.",
+        "translation": "这座环保房屋采用了极具创意的设计。",
+        "role": "产品设计"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "informative",
+        "tip": "只差几个字母，informative是信息量很大的，innovative是富有创新精神的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "creative",
+        "scenario": "更有艺术感和发散思维的创造力。"
+      },
+      {
+        "word": "original",
+        "scenario": "原创的、独一无二的。"
+      }
+    ],
+    "memory_hook": "innovation的形容词版，形容人或点子贼有新意、不落俗套。",
+    "pos": "adj."
+  },
+  {
+    "id": 2392,
+    "word": "universe",
+    "phonetic": "/ˈjuːnɪvɜːrs/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "包罗万象的整个宇宙，所有时空和星辰的终极集合。",
+      "imagery": "深夜抬头仰望漫天繁星，那种无边无际的深邃黑暗，以及人类在浩瀚星海中如同尘埃般的渺小感。"
+    },
+    "usages": [
+      {
+        "chunk": "the universe",
+        "sentence": "Scientists are still trying to figure out how the universe began.",
+        "translation": "科学家们仍在努力弄清楚宇宙是如何起源的。",
+        "role": "宏大科学"
+      },
+      {
+        "chunk": "parallel universe",
+        "sentence": "Some sci-fi movies explore the concept of a parallel universe.",
+        "translation": "一些科幻电影探讨了平行宇宙的概念。",
+        "role": "科幻设定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "university",
+        "tip": "长得像双胞胎，university多了一个ity后缀，是大学生上课的地方，universe是外太空。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cosmos",
+        "scenario": "指秩序井然的宇宙，偏向文学或科学高级感。"
+      },
+      {
+        "word": "space",
+        "scenario": "更侧重指太空环境或物理空间。"
+      }
+    ],
+    "memory_hook": "uni（单一，全）+verse（转动/诗篇），万物归于一体的那个大转盘就是宇宙。",
+    "pos": "n."
+  },
+  {
+    "id": 2393,
+    "word": "universal",
+    "phonetic": "/ˌjuːnɪˈvɜːrsl/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "全人类通用的、走到哪儿都百分之百灵光的普遍真理。",
+      "imagery": "一个灿烂的微笑或者对美和爱的向往，无论你是黄皮肤还是白皮肤，全世界所有人都瞬间能懂。"
+    },
+    "usages": [
+      {
+        "chunk": "universal truth",
+        "sentence": "Kindness is a universal language that everyone understands.",
+        "translation": "善良是每个人都能懂的通用语言。",
+        "role": "普遍共识"
+      },
+      {
+        "chunk": "universal health care",
+        "sentence": "Many countries strive to provide universal health care for citizens.",
+        "translation": "许多国家努力为公民提供全民医保。",
+        "role": "社会福利"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "university",
+        "tip": "又是容易看错的词。universal是形容词（全人类的），university是名词（大学）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "global",
+        "scenario": "全球范围的，强调地理上的全世界。"
+      },
+      {
+        "word": "common",
+        "scenario": "共同的、常见的，语气比universal弱。"
+      }
+    ],
+    "memory_hook": "universe（宇宙）的形容词，能管到整个宇宙、全人类的，自然是普适的、通用的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2394,
+    "word": "space",
+    "phonetic": "/speɪs/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "物理上的空间、空地，或者头顶那个冰冷神秘的外太空。",
+      "imagery": "房间里空无一人的白墙和留白角落，或者字里行间那段让人喘息的空白格子。"
+    },
+    "usages": [
+      {
+        "chunk": "personal space",
+        "sentence": "Please respect my personal space; don't stand too close.",
+        "translation": "请尊重我的个人空间，别站得太近。",
+        "role": "人际距离"
+      },
+      {
+        "chunk": "outer space",
+        "sentence": "Astronauts travel to outer space in rockets.",
+        "translation": "宇航员乘火箭去外太空。",
+        "role": "浩瀚太空"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spice",
+        "tip": "把a换成i就变成了香料（spice），去厨房做饭可别加错了料。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "room",
+        "scenario": "日常生活中指可供活动的空地方或余地。"
+      },
+      {
+        "word": "area",
+        "scenario": "具体的区域或面积。"
+      }
+    ],
+    "memory_hook": "键盘上最长的那个键就是空格键（space），它代表了空隙和空间。",
+    "pos": "n."
+  },
+  {
+    "id": 2395,
+    "word": "conversation",
+    "phonetic": "/ˌkɑːnvərˈseɪʃn/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "几个人围坐在一起，你一言我一语地闲聊扯淡",
+      "imagery": "想象在咖啡馆的卡座里，几个人端着咖啡，眼神交汇，嘴里自然地来回切磋着八卦和想法，这就是最地道的日常对话。"
+    },
+    "usages": [
+      {
+        "chunk": "have a conversation",
+        "sentence": "I had a great conversation with her about movies.",
+        "translation": "我和她就电影进行了一次很棒的交谈。",
+        "role": "日常交流"
+      },
+      {
+        "chunk": "spark a conversation",
+        "sentence": "His weird hat sparked a lively conversation.",
+        "translation": "他那顶奇怪的帽子引发了一场热烈的闲聊。",
+        "role": "引发话题"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conservation",
+        "tip": "把 ers 改成 ersv? 不对，注意中间是 ver 还是 serv，conservation 是 serve（保护、服务）变来的，意思是自然资源保护。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "chat",
+        "scenario": "更随意的熟人闲聊，不拘泥于正经话题。"
+      },
+      {
+        "word": "discussion",
+        "scenario": "为了解决某个具体问题而进行的深入探讨。"
+      }
+    ],
+    "memory_hook": "con（共同）+ vers（转圈）+ ation（名词后缀），大家围成一圈转着圈聊天，就是 conversation。",
+    "pos": "n."
+  },
+  {
+    "id": 2396,
+    "word": "convert",
+    "phonetic": "/kənˈvɜːrt/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "彻底变个样，无论是信仰、身份还是文件格式",
+      "imagery": "想象你把手里的美元一张张塞进机器，吐出来全变成了人民币；或者孙悟空摇身一变，从道士变成大树，这就是 convert 的形态大反转。"
+    },
+    "usages": [
+      {
+        "chunk": "convert into",
+        "sentence": "You can convert PDF files into Word documents easily.",
+        "translation": "你可以轻松地把PDF文件转换成Word文档。",
+        "role": "格式转变"
+      },
+      {
+        "chunk": "convert to",
+        "sentence": "He decided to convert to a plant-based diet.",
+        "translation": "他决定转为吃全素饮食。",
+        "role": "生活习惯改变"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "control",
+        "tip": "control 是掌控、控制；convert 尾巴是 rt，表示转动变化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transform",
+        "scenario": "侧重外表或形态的巨大改变，通常是物理上的脱胎换骨。"
+      },
+      {
+        "word": "change",
+        "scenario": "最日常通用的改变，范围最广，没有太多戏剧性。"
+      }
+    ],
+    "memory_hook": "con（全部）+ vert（转），整个人或东西掉了个个儿，彻底被转化了。",
+    "pos": "v."
+  },
+  {
+    "id": 2397,
+    "word": "conversion",
+    "phonetic": "/kənˈvɜːrʒn/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "变身、改头换面这个过程本身的产物与动作",
+      "imagery": "盯着网页后台的数据面板，看着访客一步步点进购物车并最终付款下单，这个转化率（conversion rate）的瞬间就是商业上的华丽转身。"
+    },
+    "usages": [
+      {
+        "chunk": "currency conversion",
+        "sentence": "Check the currency conversion rate before traveling.",
+        "translation": "出国旅行前先查一下货币兑换汇率。",
+        "role": "货币兑换"
+      },
+      {
+        "chunk": "conversion rate",
+        "sentence": "We need to improve our website's sales conversion rate.",
+        "translation": "我们需要提高网站的销售转化率。",
+        "role": "商业转化"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conversation",
+        "tip": "这两个长得太像了！conversation 里面有个 sa（说话），conversion 里面是 rzh（转）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transformation",
+        "scenario": "侧重脱胎换骨式的整体改造。"
+      },
+      {
+        "word": "changeover",
+        "scenario": "系统、设备或制度的交替和过渡。"
+      }
+    ],
+    "memory_hook": "动词 convert 把末尾的 t 改成 sion 就变成了它的名词形式「转换、大变身」。",
+    "pos": "n."
+  },
+  {
+    "id": 2398,
+    "word": "convertible",
+    "phonetic": "/kənˈvɜːrtəbl/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "能随时变形或掀开顶棚的，灵活多变",
+      "imagery": "脑海里浮现一辆拉风的红色敞篷跑车，头顶的顶棚只要按个钮就能自动折叠收起来；或者一张沙发床，白天坐晚上拉开当床睡。"
+    },
+    "usages": [
+      {
+        "chunk": "convertible car",
+        "sentence": "Driving a convertible along the coast with wind in your hair is amazing.",
+        "translation": "开着敞篷车沿着海岸兜风，风吹过头发的感觉太棒了。",
+        "role": "敞篷汽车"
+      },
+      {
+        "chunk": "convertible sofa",
+        "sentence": "This small apartment is equipped with a convertible sofa.",
+        "translation": "这间小公寓配备了一张可以折叠变身的沙发床。",
+        "role": "可变形家具"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "comfortable",
+        "tip": "不要把 convertible 拼成 comfortable，虽然后缀都是 ible，但前半截一个是转(vert)，一个是舒服(fort)。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "flexible",
+        "scenario": "指规则或计划可以灵活调整，不那么死板。"
+      },
+      {
+        "word": "adaptable",
+        "scenario": "指人或物能够适应不同环境或用途。"
+      }
+    ],
+    "memory_hook": "convert（转变）+ ible（能……的），能够随时变身折叠的，不管是车还是沙发。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2399,
+    "word": "satellite",
+    "phonetic": "/ˈsætəlaɪt/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "围绕着大家伙默默转圈的科技小跟班",
+      "imagery": "深夜抬头发射场，一枚火箭把黑乎乎的人造卫星送入浩瀚太空，它从此像个不知疲倦的电子保镖一样，死死咬住地球轨道不放。"
+    },
+    "usages": [
+      {
+        "chunk": "satellite TV",
+        "sentence": "We get hundreds of channels through satellite TV.",
+        "translation": "我们通过卫星电视收看几百个频道。",
+        "role": "卫星信号"
+      },
+      {
+        "chunk": "satellite navigation",
+        "sentence": "Most modern cars have built-in satellite navigation.",
+        "translation": "大多数现代汽车都内置了卫星导航系统。",
+        "role": "卫星导航"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "salad",
+        "tip": "前面 sate 容易写成 salad（沙拉），注意后面的 lite 是发光或轻巧的意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "orbiting body",
+        "scenario": "天文学上更学术的说法，指所有在轨道上运行的天体。"
+      }
+    ],
+    "memory_hook": "沙特（sate）人买了很多 lite（轻便）的手机，其实是在看卫星电视。",
+    "pos": "n."
+  },
+  {
+    "id": 2400,
+    "word": "planet",
+    "phonetic": "/ˈplænɪt/",
+    "unit": 48,
+    "core_vibe": {
+      "summary": "在太空中漫无目的但有轨可循的大圆球",
+      "imagery": "仰望深邃的星空，土星带着耀眼的光环，木星裹挟着红斑，它们这些巨型球体在冰冷的真空里孤独而规律地转圈圈。"
+    },
+    "usages": [
+      {
+        "chunk": "on the planet",
+        "sentence": "This is the best restaurant on the planet.",
+        "translation": "这是地球上最好吃的餐厅了。",
+        "role": "宇宙范围"
+      },
+      {
+        "chunk": "save the planet",
+        "sentence": "We all need to do our part to save the planet.",
+        "translation": "我们都需要尽自己的一份力来拯救地球家园。",
+        "role": "环保呼吁"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "plant",
+        "tip": "别漏了中间的 e！plant 是植物或工厂，planet 尾巴多了一个 et，变成行星。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "world",
+        "scenario": "带有人文色彩的表达，强调上面居住着生命和文明。"
+      },
+      {
+        "word": "heavenly body",
+        "scenario": "包含恒星、行星、彗星在内的所有广义天体。"
+      }
+    ],
+    "memory_hook": "plan（计划）+ et（小后缀），宇宙中按照既定轨道周密运转的球体就是 planet。",
+    "pos": "n."
   }
 ]

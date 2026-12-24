@@ -1,0 +1,170 @@
+[
+  {
+    "id": 2451,
+    "word": "rare",
+    "phonetic": "/reər/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "物以稀为贵的罕见与珍贵。",
+      "imagery": "夜空中突然划过一颗流星，几十年难得一遇，所有人赶紧放下手机仰头惊叹。"
+    },
+    "usages": [
+      {
+        "chunk": "rare opportunity",
+        "sentence": "This is a rare opportunity that you shouldn't miss.",
+        "translation": "这是一个你不应该错过的难得机遇。",
+        "role": "难得机遇"
+      },
+      {
+        "chunk": "rare disease",
+        "sentence": "Scientists are working hard to cure rare diseases.",
+        "translation": "科学家们正在努力治愈罕见病。",
+        "role": "罕见疾病"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "roar",
+        "tip": "roar是狮子吼叫，rare是罕见的，发音和拼写都要分清。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rare",
+        "scenario": "强调因为数量少或发生频率低而珍贵。"
+      },
+      {
+        "word": "uncommon",
+        "scenario": "指不常见、非同寻常，程度比rare轻一些。"
+      }
+    ],
+    "memory_hook": "熟肉煮成半生不熟(rare)的牛排需要高超技巧，这种吃法很罕见。",
+    "pos": "adj."
+  },
+  {
+    "id": 2452,
+    "word": "rarely",
+    "phonetic": "/ˈreəli/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "平时难得一见的低频动作状态。",
+      "imagery": "那个平时总在加班的同事，今天居然破天荒地在六点钟准时拎包下班了。"
+    },
+    "usages": [
+      {
+        "chunk": "rarely seen",
+        "sentence": "Such kind gestures are rarely seen nowadays.",
+        "translation": "这种善良的举动现在已经很难看到了。",
+        "role": "难得一见"
+      },
+      {
+        "chunk": "rarely happens",
+        "sentence": "It rarely snows in this coastal city.",
+        "translation": "这座海滨城市很少下雪。",
+        "role": "极少发生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "really",
+        "tip": "really是真正地，rarely是罕见地，拼写只差几个字母但意思完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rarely",
+        "scenario": "频率极低，基本相当于 seldom。"
+      },
+      {
+        "word": "seldom",
+        "scenario": "书面色彩较强，表示很少发生。"
+      }
+    ],
+    "memory_hook": "由 rare(罕见的) 加上副词后缀 -ly 构成，罕见地发生 = 难得、很少。",
+    "pos": "adv."
+  },
+  {
+    "id": 2453,
+    "word": "hardly",
+    "phonetic": "/ˈhɑːdli/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "费了老大劲却依然几乎没达到目标。",
+      "imagery": "连续熬夜刷了三套模拟卷，考场上看到最后一道压轴题还是两眼一抹黑，脑子里几乎一片空白。"
+    },
+    "usages": [
+      {
+        "chunk": "hardly know",
+        "sentence": "We are new here and hardly know anyone.",
+        "translation": "我们刚来这里，几乎谁都不认识。",
+        "role": "几乎不认识"
+      },
+      {
+        "chunk": "hardly work",
+        "sentence": "He is so lazy that he hardly works at all.",
+        "translation": "他太懒了，几乎什么活都不干。",
+        "role": "几乎不干活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hard",
+        "tip": "hard是努力地或困难的，hardly是几乎不，千万别望文生义理解成‘努力地’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hardly",
+        "scenario": "口语和书面均高频使用，表否定程度极高。"
+      },
+      {
+        "word": "scarcely",
+        "scenario": "更偏向客观数量或程度的不足。"
+      }
+    ],
+    "memory_hook": "硬(hard)加上否定后缀 -ly，硬气不起来，也就是‘几乎不’行了。",
+    "pos": "adv."
+  },
+  {
+    "id": 2454,
+    "word": "seldom",
+    "phonetic": "/ˈseldəm/",
+    "unit": 50,
+    "core_vibe": {
+      "summary": "一年到头见不到几次的冷清疏离感。",
+      "imagery": "那封尘已久的木质信箱，挂在门前风吹日晒，一个月也难得投递进来一封信。"
+    },
+    "usages": [
+      {
+        "chunk": "seldom seen",
+        "sentence": "He is a quiet man who is seldom seen in public.",
+        "translation": "他是个安静的人，很少在公共场合露面。",
+        "role": "鲜少露面"
+      },
+      {
+        "chunk": "seldom talks",
+        "sentence": "She is shy and seldom talks to strangers.",
+        "translation": "她很害羞，很少和陌生人说话。",
+        "role": "很少说话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sell",
+        "tip": "sell是卖，seldom是很少，别把商业买卖和频度副词搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "seldom",
+        "scenario": "带有书面和正式色彩的‘很少、难得’。"
+      },
+      {
+        "word": "rarely",
+        "scenario": "现代英语中比 seldom 更常用、更自然的同义词。"
+      }
+    ],
+    "memory_hook": "塞进(se)洞里(ldom)的东西，藏得很深，平时很少(seldom)能拿出来。",
+    "pos": "adv."
+  }
+]
