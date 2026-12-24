@@ -27613,5 +27613,705 @@
     "phonetic": "/paɪn/",
     "summary": "四季常青的傲骨松树，或者是因思念某人而日渐消瘦。",
     "unit": 79
+  },
+  {
+    "id": 3946,
+    "word": "rush",
+    "phonetic": "/rʌʃ/",
+    "summary": "像一头脱缰野马般火急火燎地猛冲向前",
+    "unit": 79
+  },
+  {
+    "id": 3947,
+    "word": "rice",
+    "phonetic": "/raɪs/",
+    "summary": "中国胃最离不开的白米饭与稻谷",
+    "unit": 79
+  },
+  {
+    "id": 3948,
+    "word": "piano",
+    "phonetic": "/piˈænəʊ/",
+    "summary": "黑白键交织出的高雅乐器之王",
+    "unit": 79
+  },
+  {
+    "id": 3949,
+    "word": "rat",
+    "phonetic": "/ræt/",
+    "summary": "阴暗角落里鬼鬼祟祟的大老鼠",
+    "unit": 79
+  },
+  {
+    "id": 3950,
+    "word": "scissors",
+    "phonetic": "/ˈsɪzəz/",
+    "summary": "咔嚓咔嚓剪纸裁布的手握剪刀",
+    "unit": 79
+  },
+  {
+    "id": 3951,
+    "word": "pot",
+    "phonetic": "/pɒt/",
+    "summary": "咕嘟咕嘟煮着好料的深底锅与陶罐",
+    "unit": 80
+  },
+  {
+    "id": 3952,
+    "word": "repetitive",
+    "phonetic": "/rɪˈpetətɪv/",
+    "summary": "像复读机一样没完没了的枯燥重复",
+    "unit": 80
+  },
+  {
+    "id": 3953,
+    "word": "poem",
+    "phonetic": "/ˈpəʊɪm/",
+    "summary": "字字珠玑、充满浪漫诗意的抒情短诗",
+    "unit": 80
+  },
+  {
+    "id": 3954,
+    "word": "seventy",
+    "phonetic": "/ˈsevnti/",
+    "summary": "饱经沧桑、慈祥温和的古稀之年70",
+    "unit": 80
+  },
+  {
+    "id": 3955,
+    "word": "same",
+    "phonetic": "/seɪm/",
+    "summary": "复制粘贴般一模一样的毫无二致",
+    "unit": 80
+  },
+  {
+    "id": 3956,
+    "word": "playground",
+    "phonetic": "/ˈpleɪɡraʊnd/",
+    "summary": "充满欢声笑语和放飞自我的露天游乐场地",
+    "unit": 80
+  },
+  {
+    "id": 3957,
+    "word": "referee",
+    "phonetic": "/ˌrefəˈriː/",
+    "summary": "球场上吹着哨子维持秩序的铁面裁判",
+    "unit": 80
+  },
+  {
+    "id": 3958,
+    "word": "salt",
+    "phonetic": "/sɔːlt/",
+    "summary": "厨房里离不开的白色调味晶体盐",
+    "unit": 80
+  },
+  {
+    "id": 3959,
+    "word": "plate",
+    "phonetic": "/pleɪt/",
+    "summary": "盛着热腾腾饭菜的扁平盘子",
+    "unit": 80
+  },
+  {
+    "id": 3960,
+    "word": "poet",
+    "phonetic": "/ˈpəʊɪt/",
+    "summary": "用文字捕捉星空与眼泪的浪漫诗人",
+    "unit": 80
+  },
+  {
+    "id": 3961,
+    "word": "search",
+    "phonetic": "/sɜːtʃ/",
+    "summary": "翻箱倒柜或者在全网疯狂寻找的搜寻动作",
+    "unit": 80
+  },
+  {
+    "id": 3962,
+    "word": "rust",
+    "phonetic": "/rʌst/",
+    "summary": "铁制品被岁月中雨水侵蚀出的红褐色锈迹",
+    "unit": 80
+  },
+  {
+    "id": 3963,
+    "word": "pessimist",
+    "phonetic": "/ˈpesɪmɪst/",
+    "summary": "遇到什么事都先做最坏打算的悲观主义者",
+    "unit": 80
+  },
+  {
+    "id": 3964,
+    "word": "rich",
+    "phonetic": "/rɪtʃ/",
+    "summary": "银行卡里躺着巨款或者资源极其丰富的富有状态",
+    "unit": 80
+  },
+  {
+    "id": 3965,
+    "word": "pocket",
+    "phonetic": "/ˈpɒkɪt/",
+    "summary": "衣服上用来揣零钱和手机的贴身小口袋",
+    "unit": 80
+  },
+  {
+    "id": 3966,
+    "word": "rabbit",
+    "phonetic": "/ˈræbɪt/",
+    "summary": "蹦蹦跳跳的长耳小萌兽，代表机敏可爱的小动物。",
+    "unit": 80
+  },
+  {
+    "id": 3967,
+    "word": "quarantine",
+    "phonetic": "/ˈkwɒrəntiːn/",
+    "summary": "为了安全而把人或动物隔离起来的封闭状态。",
+    "unit": 80
+  },
+  {
+    "id": 3968,
+    "word": "road",
+    "phonetic": "/rəʊd/",
+    "summary": "连接远方、供车马行驶的宽阔大马路。",
+    "unit": 80
+  },
+  {
+    "id": 3969,
+    "word": "Saturday",
+    "phonetic": "/ˈsætədeɪ/",
+    "summary": "卸下工作包袱、可以疯狂放松的周六时光。",
+    "unit": 80
+  },
+  {
+    "id": 3970,
+    "word": "quite",
+    "phonetic": "/kwaɪt/",
+    "summary": "程度刚刚好，既不是极端，但也绝不含糊的“相当”。",
+    "unit": 80
+  },
+  {
+    "id": 3971,
+    "word": "pitch",
+    "phonetic": "/pɪtʃ/",
+    "summary": "高低音高、运动场地，或是商业路演的推销腔调。",
+    "unit": 80
+  },
+  {
+    "id": 3972,
+    "word": "princess",
+    "phonetic": "/ˌprɪnˈses/",
+    "summary": "城堡里养尊处优、万众瞩目的皇室小公主。",
+    "unit": 80
+  },
+  {
+    "id": 3973,
+    "word": "petroleum",
+    "phonetic": "/pəˈtrəʊliəm/",
+    "summary": "地底下挖出来的黑乎乎、能提炼汽油的石油宝藏。",
+    "unit": 80
+  },
+  {
+    "id": 3974,
+    "word": "sheet",
+    "phonetic": "/ʃiːt/",
+    "summary": "薄薄的一大张平面，比如床单、纸张或冰面。",
+    "unit": 80
+  },
+  {
+    "id": 3975,
+    "word": "school",
+    "phonetic": "/skuːl/",
+    "summary": "承载青春记忆、读书学习的校园或流派。",
+    "unit": 80
+  },
+  {
+    "id": 3976,
+    "word": "restaurant",
+    "phonetic": "/ˈrɛstərənt/",
+    "summary": "出门不用自己做饭、花钱买现成快乐的地方。",
+    "unit": 80
+  },
+  {
+    "id": 3977,
+    "word": "pessimistic",
+    "phonetic": "/ˌpɛsɪˈmɪstɪk/",
+    "summary": "看啥都觉得要完蛋、习惯性往最坏处想的悲观。",
+    "unit": 80
+  },
+  {
+    "id": 3978,
+    "word": "rag",
+    "phonetic": "/ræɡ/",
+    "summary": "破破烂烂、被嫌弃只能用来擦桌子的破布头。",
+    "unit": 80
+  },
+  {
+    "id": 3979,
+    "word": "rub",
+    "phonetic": "/rʌb/",
+    "summary": "两样东西贴在一起、来回用力地摩擦生热。",
+    "unit": 80
+  },
+  {
+    "id": 3980,
+    "word": "rotate",
+    "phonetic": "/roʊˈteɪt/",
+    "summary": "围绕着一个中心轴，像个风车一样转圈圈。",
+    "unit": 80
+  },
+  {
+    "id": 3981,
+    "word": "seventeen",
+    "phonetic": "/ˌsɛvənˈtiːn/",
+    "summary": "10加上7，青春正好、介于青涩与成熟之间的数字。",
+    "unit": 80
+  },
+  {
+    "id": 3982,
+    "word": "pose",
+    "phonetic": "/poʊz/",
+    "summary": "为了拍照摆造型，或者暗中带来隐患和麻烦。",
+    "unit": 80
+  },
+  {
+    "id": 3983,
+    "word": "rocket",
+    "phonetic": "/ˈrɑːkɪt/",
+    "summary": "拖着巨大尾焰、嗖的一声直冲云霄的火箭。",
+    "unit": 80
+  },
+  {
+    "id": 3984,
+    "word": "reparable",
+    "phonetic": "/ˈrɛpərəbəl/",
+    "summary": "东西坏了或者关系破裂了，但还能抢救修好。",
+    "unit": 80
+  },
+  {
+    "id": 3985,
+    "word": "rose",
+    "phonetic": "/roʊz/",
+    "summary": "带刺的美丽玫瑰花，或者过去太阳升起的动作。",
+    "unit": 80
+  },
+  {
+    "id": 3986,
+    "word": "revolt",
+    "phonetic": "/rɪˈvəʊlt/",
+    "summary": "内心的反感大爆发，或者被压迫后的武装造反。",
+    "unit": 80
+  },
+  {
+    "id": 3987,
+    "word": "renovate",
+    "phonetic": "/ˈrenəveɪt/",
+    "summary": "把老旧破烂的东西重新整修，搞得像新的一样。",
+    "unit": 80
+  },
+  {
+    "id": 3988,
+    "word": "sensation",
+    "phonetic": "/senˈseɪʃn/",
+    "summary": "身体上的某种感官知觉，或者轰动全城的大新闻。",
+    "unit": 80
+  },
+  {
+    "id": 3989,
+    "word": "picture",
+    "phonetic": "/ˈpɪktʃə(r)/",
+    "summary": "用眼睛看到的画面、照片，或者在脑海里想象出的情景。",
+    "unit": 80
+  },
+  {
+    "id": 3990,
+    "word": "pigeon",
+    "phonetic": "/ˈpɪdʒɪn/",
+    "summary": "公园里咕咕叫、到处啄面包渣的肥胖鸽子。",
+    "unit": 80
+  },
+  {
+    "id": 3991,
+    "word": "shop",
+    "phonetic": "/ʃɒp/",
+    "summary": "街边买东西的小店铺，或者疯狂“买买买”的行为。",
+    "unit": 80
+  },
+  {
+    "id": 3992,
+    "word": "queen",
+    "phonetic": "/kwiːn/",
+    "summary": "头戴皇冠、雍容华贵的国王妻子或女性君主。",
+    "unit": 80
+  },
+  {
+    "id": 3993,
+    "word": "repair",
+    "phonetic": "/rɪˈpeə(r)/",
+    "summary": "把坏掉、破损的东西修好，让它恢复正常运作。",
+    "unit": 80
+  },
+  {
+    "id": 3994,
+    "word": "ship",
+    "phonetic": "/ʃɪp/",
+    "summary": "能在海里远航的大轮船，或者把快递货物运送出去。",
+    "unit": 80
+  },
+  {
+    "id": 3995,
+    "word": "resultant",
+    "phonetic": "/rɪˈzʌltənt/",
+    "summary": "由前面那一堆原因或动作，自然而然引发出来的结果。",
+    "unit": 80
+  },
+  {
+    "id": 3996,
+    "word": "rule",
+    "phonetic": "/ruːl/",
+    "summary": "划定界限，说了算数",
+    "unit": 80
+  },
+  {
+    "id": 3997,
+    "word": "say",
+    "phonetic": "/seɪ/",
+    "summary": "把心里话说出口",
+    "unit": 80
+  },
+  {
+    "id": 3998,
+    "word": "photo",
+    "phonetic": "/ˈfəʊtəʊ/",
+    "summary": "光影定格的瞬间",
+    "unit": 80
+  },
+  {
+    "id": 3999,
+    "word": "rubber",
+    "phonetic": "/ˈrʌbə(r)/",
+    "summary": "软乎乎能擦掉痕迹的材质",
+    "unit": 80
+  },
+  {
+    "id": 4000,
+    "word": "rebel",
+    "phonetic": "/ˈrebl/",
+    "summary": "不服管教，反抗到底",
+    "unit": 80
+  },
+  {
+    "id": 4001,
+    "word": "roll",
+    "phonetic": "/rəʊl/",
+    "summary": "咕噜噜向前滚，裹成圆筒",
+    "unit": 81
+  },
+  {
+    "id": 4002,
+    "word": "shell",
+    "phonetic": "/ʃel/",
+    "summary": "硬硬的保护壳",
+    "unit": 81
+  },
+  {
+    "id": 4003,
+    "word": "repetition",
+    "phonetic": "/ˌrepəˈtɪʃn/",
+    "summary": "一遍又一遍地重复",
+    "unit": 81
+  },
+  {
+    "id": 4004,
+    "word": "pop",
+    "phonetic": "/pɒp/",
+    "summary": "轻脆的一声‘啵’，突然出现",
+    "unit": 81
+  },
+  {
+    "id": 4005,
+    "word": "second",
+    "phonetic": "/ˈsekənd/",
+    "summary": "排在老二，或者极短的瞬间",
+    "unit": 81
+  },
+  {
+    "id": 4006,
+    "word": "real",
+    "phonetic": "/riːəl/",
+    "summary": "不是假的，不是做梦，实实在在摸得到的真实。",
+    "unit": 81
+  },
+  {
+    "id": 4007,
+    "word": "pole",
+    "phonetic": "/pəʊl/",
+    "summary": "一根长长的杆子，或是地球冷冰冰的南北两极。",
+    "unit": 81
+  },
+  {
+    "id": 4008,
+    "word": "seven",
+    "phonetic": "/ˈsevn/",
+    "summary": "数字7，神秘而常见的幸运数字。",
+    "unit": 81
+  },
+  {
+    "id": 4009,
+    "word": "quick",
+    "phonetic": "/kwɪk/",
+    "summary": "动作或反应极快，像闪电一样利落。",
+    "unit": 81
+  },
+  {
+    "id": 4010,
+    "word": "proverb",
+    "phonetic": "/ˈprɒvɜːb/",
+    "summary": "老祖宗流传下来的精辟俗语、谚语。",
+    "unit": 81
+  },
+  {
+    "id": 4011,
+    "word": "put",
+    "phonetic": "/pʊt/",
+    "summary": "把某物稳稳地安放到指定位置。",
+    "unit": 81
+  },
+  {
+    "id": 4012,
+    "word": "secret",
+    "phonetic": "/ˈsiːkrət/",
+    "summary": "不能对外声张的秘密，藏在心底的隐私。",
+    "unit": 81
+  },
+  {
+    "id": 4013,
+    "word": "policeman",
+    "phonetic": "/pəˈliːsmən/",
+    "summary": "维持治安、抓坏人的男警察叔叔。",
+    "unit": 81
+  },
+  {
+    "id": 4014,
+    "word": "sandwich",
+    "phonetic": "/ˈsænwɪtʃ/",
+    "summary": "两片面包夹着肉和菜的三明治，或者被夹在中间动弹不得。",
+    "unit": 81
+  },
+  {
+    "id": 4015,
+    "word": "player",
+    "phonetic": "/ˈpleɪə(r)/",
+    "summary": "在场上玩游戏、踢比赛的运动员，或者音乐播放器。",
+    "unit": 81
+  },
+  {
+    "id": 4016,
+    "word": "shirt",
+    "phonetic": "/ʃɜːt/",
+    "summary": "穿在身上的标准上衣，最基础的日常衣物。",
+    "unit": 81
+  },
+  {
+    "id": 4017,
+    "word": "remember",
+    "phonetic": "/rɪˈmembər/",
+    "summary": "把事情重新装进脑子里，没有忘记。",
+    "unit": 81
+  },
+  {
+    "id": 4018,
+    "word": "sector",
+    "phonetic": "/ˈsektər/",
+    "summary": "把一个大圆饼切成不同的扇形区域，指代经济或社会的某个板块。",
+    "unit": 81
+  },
+  {
+    "id": 4019,
+    "word": "return",
+    "phonetic": "/rɪˈtɜːrn/",
+    "summary": "原路回到出发的地方，或者把东西物归原主。",
+    "unit": 81
+  },
+  {
+    "id": 4020,
+    "word": "sea",
+    "phonetic": "/siː/",
+    "summary": "无边无际的湛蓝海水，充满汹涌与平静。",
+    "unit": 81
+  },
+  {
+    "id": 4021,
+    "word": "row",
+    "phonetic": "/roʊ/",
+    "summary": "整整齐齐的一排队伍，或者一下下划动船桨。",
+    "unit": 81
+  },
+  {
+    "id": 4022,
+    "word": "preface",
+    "phonetic": "/ˈprefɪs/",
+    "summary": "一本书翻开正文前作者写的前言导语。",
+    "unit": 81
+  },
+  {
+    "id": 4023,
+    "word": "retail",
+    "phonetic": "/ˈriːteɪl/",
+    "summary": "把货物直接一件件卖给普通消费者的零售生意。",
+    "unit": 81
+  },
+  {
+    "id": 4024,
+    "word": "salutation",
+    "phonetic": "/ˌsæluˈteɪʃn/",
+    "summary": "信件开头或见面时打招呼的礼貌称呼。",
+    "unit": 81
+  },
+  {
+    "id": 4025,
+    "word": "sadness",
+    "phonetic": "/ˈsædnəs/",
+    "summary": "内心泛起的挥之不去的哀伤与忧郁感觉。",
+    "unit": 81
+  },
+  {
+    "id": 4026,
+    "word": "plant",
+    "phonetic": "/plɑːnt/",
+    "summary": "向下扎根的植物，或者暗中偷偷安置的阴谋。",
+    "unit": 81
+  },
+  {
+    "id": 4027,
+    "word": "shoe",
+    "phonetic": "/ʃuː/",
+    "summary": "套在脚上保护出行的鞋子。",
+    "unit": 81
+  },
+  {
+    "id": 4028,
+    "word": "petrol",
+    "phonetic": "/ˈpetrəl/",
+    "summary": "汽车离不开的燃料汽油。",
+    "unit": 81
+  },
+  {
+    "id": 4029,
+    "word": "scent",
+    "phonetic": "/sent/",
+    "summary": "空气中弥漫的淡淡香气或气味。",
+    "unit": 81
+  },
+  {
+    "id": 4030,
+    "word": "pillar",
+    "phonetic": "/ˈpɪlə(r)/",
+    "summary": "顶天立地的支撑柱子或精神支柱。",
+    "unit": 81
+  },
+  {
+    "id": 4031,
+    "word": "spade",
+    "phonetic": "/speɪd/",
+    "summary": "用来挖土的铁锹或扑克牌里的黑桃。",
+    "unit": 81
+  },
+  {
+    "id": 4032,
+    "word": "student",
+    "phonetic": "/ˈstjuːdnt/",
+    "summary": "坐在教室里孜孜不倦求学的学生。",
+    "unit": 81
+  },
+  {
+    "id": 4033,
+    "word": "sun",
+    "phonetic": "/sʌn/",
+    "summary": "高悬空中散发光和热的太阳。",
+    "unit": 81
+  },
+  {
+    "id": 4034,
+    "word": "sometimes",
+    "phonetic": "/ˈsʌmtaɪmz/",
+    "summary": "偶尔、有时，不是经常发生但确实有那么几次。",
+    "unit": 81
+  },
+  {
+    "id": 4035,
+    "word": "son",
+    "phonetic": "/sʌn/",
+    "summary": "血脉相承的亲生儿子。",
+    "unit": 81
+  },
+  {
+    "id": 4036,
+    "word": "ten",
+    "phonetic": "/ten/",
+    "summary": "十个数量，最完美完整的双手指之数。",
+    "unit": 81
+  },
+  {
+    "id": 4037,
+    "word": "suck",
+    "phonetic": "/sʌk/",
+    "summary": "用力吸吮，或者倒霉透顶、太烂了。",
+    "unit": 81
+  },
+  {
+    "id": 4038,
+    "word": "three",
+    "phonetic": "/θriː/",
+    "summary": "数字三，三角形的稳定基石。",
+    "unit": 81
+  },
+  {
+    "id": 4039,
+    "word": "site",
+    "phonetic": "/saɪt/",
+    "summary": "地点、现场，或者网页的阵地。",
+    "unit": 81
+  },
+  {
+    "id": 4040,
+    "word": "speak",
+    "phonetic": "/spiːk/",
+    "summary": "张开嘴巴说话、发表观点或语言交流。",
+    "unit": 81
+  },
+  {
+    "id": 4041,
+    "word": "telescope",
+    "phonetic": "/ˈtelɪskəʊp/",
+    "summary": "伸缩望远镜，把遥远星空拉到眼前的神仙仪器。",
+    "unit": 81
+  },
+  {
+    "id": 4042,
+    "word": "surpass",
+    "phonetic": "/səˈpɑːs/",
+    "summary": "超越、胜过，把对手远远甩在身后。",
+    "unit": 81
+  },
+  {
+    "id": 4043,
+    "word": "stuff",
+    "phonetic": "/stʌf/",
+    "summary": "万能统称“东西、玩意儿”，或者把东西塞得满满当当。",
+    "unit": 81
+  },
+  {
+    "id": 4044,
+    "word": "study",
+    "phonetic": "/ˈstʌdi/",
+    "summary": "埋头学习、刻苦钻研，或者一间安静的书房。",
+    "unit": 81
+  },
+  {
+    "id": 4045,
+    "word": "snack",
+    "phonetic": "/snæk/",
+    "summary": "解馋的小零食、加餐，快速吃一口。",
+    "unit": 81
   }
 ]

@@ -1984,5 +1984,219 @@
     ],
     "memory_hook": "排（pi）恩（ne）爱的情侣异地分隔，只能在松树下痛苦地思念对方。",
     "pos": "n. / v."
+  },
+  {
+    "id": 3946,
+    "word": "rush",
+    "phonetic": "/rʌʃ/",
+    "unit": 79,
+    "core_vibe": {
+      "summary": "像一头脱缰野马般火急火燎地猛冲向前",
+      "imagery": "想象早高峰快要迟到时，你在地铁站里疯狂拨开人群往前狂奔，心跳加速、气喘吁吁的那种手忙脚乱的慌张感。"
+    },
+    "usages": [
+      {
+        "chunk": "rush to do sth",
+        "sentence": "Don't rush to make a decision before hearing all the facts.",
+        "translation": "在听完所有事实之前，别急着做决定。",
+        "role": "急于做某事"
+      },
+      {
+        "chunk": "rush hour",
+        "sentence": "I hate driving during the morning rush hour.",
+        "translation": "我讨厌在早高峰时段开车。",
+        "role": "高峰期"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "push",
+        "tip": "首字母不同。push 是推，rush 是冲。"
+      },
+      {
+        "word": "brush",
+        "tip": "多了一个 b。brush 是刷子，rush 是冲。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hurry",
+        "scenario": "日常生活中最常用的匆忙，语气比较温和。"
+      },
+      {
+        "word": "dash",
+        "scenario": "强调短距离内的猛烈冲刺或逃跑。"
+      }
+    ],
+    "memory_hook": "发音谐音“拉轰”，开着跑车在路上冲刺，非常拉风也极其 rush。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3947,
+    "word": "rice",
+    "phonetic": "/raɪs/",
+    "unit": 79,
+    "core_vibe": {
+      "summary": "中国胃最离不开的白米饭与稻谷",
+      "imagery": "端起热气腾腾的碗，里面装着一颗颗晶莹剔透、冒着香气的白米饭，伴着菜汁吃上一大口，满足感扑面而来。"
+    },
+    "usages": [
+      {
+        "chunk": "a bowl of rice",
+        "sentence": "Can I have another bowl of rice, please?",
+        "translation": "请问能再给我来一碗米饭吗？",
+        "role": "一碗米饭"
+      },
+      {
+        "chunk": "fried rice",
+        "sentence": "Egg fried rice is a classic comfort food.",
+        "translation": "蛋炒饭是一道经典治愈系美食。",
+        "role": "炒饭"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ice",
+        "tip": "少了开头的 r。ice 是冰，rice 是米饭。"
+      },
+      {
+        "word": "nice",
+        "tip": "把 r 换成 n。nice 是美好，rice 是米饭。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grain",
+        "scenario": "泛指谷物，比 rice 涵盖范围更广。"
+      },
+      {
+        "word": "paddy",
+        "scenario": "指还长在水田里的稻谷。"
+      }
+    ],
+    "memory_hook": "音标有 i 的发音，像筷子夹起白米饭：r（人）吃 ice（冰）变成吃 rice（米饭）。",
+    "pos": "n."
+  },
+  {
+    "id": 3948,
+    "word": "piano",
+    "phonetic": "/piˈænəʊ/",
+    "unit": 79,
+    "core_vibe": {
+      "summary": "黑白键交织出的高雅乐器之王",
+      "imagery": "坐在高档音乐厅的黑三角钢琴前，修长的手指在黑白琴键上优雅地流淌出肖邦的夜曲，空气中弥漫着艺术气息。"
+    },
+    "usages": [
+      {
+        "chunk": "play the piano",
+        "sentence": "She has been learning to play the piano since she was five.",
+        "translation": "她从五岁起就开始学弹钢琴了。",
+        "role": "弹钢琴"
+      },
+      {
+        "chunk": "piano keys",
+        "sentence": "Wiping dust off the piano keys is a daily habit.",
+        "translation": "擦拭钢琴键上的灰尘是每天的习惯。",
+        "role": "琴键"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "plane",
+        "tip": "形近易混。plane 是飞机，piano 是钢琴，别把乐器开上天。"
+      },
+      {
+        "word": "plant",
+        "tip": "尾缀不同。plant 是植物，piano 是钢琴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "keyboard",
+        "scenario": "泛指键盘乐器或电子琴，不如 piano 专属古典三角钢琴。"
+      }
+    ],
+    "memory_hook": "联想：pi（拍）+ a（啊）+ no（不）= 弹琴弹错了，老师拍着头说“啊，no！”",
+    "pos": "n."
+  },
+  {
+    "id": 3949,
+    "word": "rat",
+    "phonetic": "/ræt/",
+    "unit": 79,
+    "core_vibe": {
+      "summary": "阴暗角落里鬼鬼祟祟的大老鼠",
+      "imagery": "深夜厨房里突然传来悉悉索索的声音，手电筒一照，一只肥大的灰色老鼠正贼眉鼠眼地啃着面包屑，然后哧溜一下钻进洞里。"
+    },
+    "usages": [
+      {
+        "chunk": "smell a rat",
+        "sentence": "He started to smell a rat when the deal seemed too good to be true.",
+        "translation": "当这笔交易好得令人难以置信时，他开始起疑心了。",
+        "role": "感到有蹊跷"
+      },
+      {
+        "chunk": "lab rat",
+        "sentence": "Scientists used a lab rat for the medical experiment.",
+        "translation": "科学家们用一只实验室小白鼠来做医学实验。",
+        "role": "实验室老鼠"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cat",
+        "tip": "首字母换成 c。cat 是猫，rat 是老鼠，天敌关系。"
+      },
+      {
+        "word": "rate",
+        "tip": "多了一个 e。rate 是比率，rat 是老鼠。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mouse",
+        "scenario": "指体型较小的可爱或常见老鼠，rat 通常指大且面目可憎的鼠。"
+      }
+    ],
+    "memory_hook": "老鼠（rat）偷吃肉（meat）时，发出了刺耳的 rrrr 声。",
+    "pos": "n."
+  },
+  {
+    "id": 3950,
+    "word": "scissors",
+    "phonetic": "/ˈsɪzəz/",
+    "unit": 79,
+    "core_vibe": {
+      "summary": "咔嚓咔嚓剪纸裁布的手握剪刀",
+      "imagery": "美术课上你拿着一把锋利的小铁剪刀，聚精会神地顺着黑线把彩纸剪成一个完美的小星星，两片刀刃一开一合。"
+    },
+    "usages": [
+      {
+        "chunk": "a pair of scissors",
+        "sentence": "Please hand me a pair of scissors on the desk.",
+        "translation": "请把桌上那把剪刀递给我。",
+        "role": "一把剪刀"
+      },
+      {
+        "chunk": "use scissors",
+        "sentence": "Be careful when kids use scissors for crafting.",
+        "translation": "孩子们做手工用剪刀时一定要小心。",
+        "role": "使用剪刀"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "season",
+        "tip": "前缀相似容易拼错。season 是季节，scissors 是剪刀（自带双数复数 s）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shears",
+        "scenario": "指修剪花草或大块织物用的大剪刀。"
+      }
+    ],
+    "memory_hook": "自带 s 的复数尾巴，因为剪刀永远有两片刃，就像双胞胎一样形影不离。",
+    "pos": "n."
   }
 ]
