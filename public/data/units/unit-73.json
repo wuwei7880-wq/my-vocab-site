@@ -1980,5 +1980,261 @@
     ],
     "memory_hook": "拆解：our（我们的）+ selves（self 的复数，自己们）= 我们自己。",
     "pos": "pron."
+  },
+  {
+    "id": 3645,
+    "word": "perhaps",
+    "phonetic": "/pərˈhæps/",
+    "unit": 73,
+    "core_vibe": {
+      "summary": "可能、也许，带着一丝不确定的优雅试探",
+      "imagery": "说话时微微耸肩，双手一摊，语气不把话说死，给双方都留出余地的优雅试探。"
+    },
+    "usages": [
+      {
+        "chunk": "perhaps we could",
+        "sentence": "Perhaps we could discuss this tomorrow morning.",
+        "translation": "也许我们可以明天早上再讨论这个。",
+        "role": "委婉建议"
+      },
+      {
+        "chunk": "perhaps the best",
+        "sentence": "This is perhaps the best movie I have ever seen.",
+        "translation": "这大概是我看过的最好的电影了。",
+        "role": "温和推测"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "perch",
+        "tip": "少了个 haps，意思是鸟类栖息或高处的位置，别眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "maybe",
+        "scenario": "口语中更随意、更常见，适合日常闲聊。"
+      },
+      {
+        "word": "perhaps",
+        "scenario": "比 maybe 稍微正式一点点，显得更有礼貌或文雅。"
+      }
+    ],
+    "memory_hook": "per（每个）+ haps（发生的事情）= 每件事都说不准，也许会发生，也就是“也许”。",
+    "pos": "adv."
+  },
+  {
+    "id": 3646,
+    "word": "needle",
+    "phonetic": "/ˈniːdl/",
+    "unit": 73,
+    "core_vibe": {
+      "summary": "细细长长、尖锐扎人的针",
+      "imagery": "妈妈拿着细小的银针在灯光下穿线，或者不小心被仙人掌上的小刺狠狠扎了一下手指。"
+    },
+    "usages": [
+      {
+        "chunk": "a needle in a haystack",
+        "sentence": "Finding the missing file is like looking for a needle in a haystack.",
+        "translation": "找那个丢失的文件就像大海捞针一样难。",
+        "role": "经典俗语"
+      },
+      {
+        "chunk": "sewing needle",
+        "sentence": "She used a fine sewing needle to fix the button.",
+        "translation": "她用一根细缝衣针把纽扣缝好了。",
+        "role": "具体物品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "noodle",
+        "tip": "把中间的 ee 换成 oo 就成了面条，吃面可别把针吃进去！"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "needle",
+        "scenario": "泛指缝纫针、注射针或指南针的针。"
+      },
+      {
+        "word": "pin",
+        "scenario": "指别针、大头针，没有针眼，常用于固定纸张或衣物。"
+      }
+    ],
+    "memory_hook": "nei 读音像“内”，dle 像“带”，拿针在衣服“内”侧“带”线缝补。",
+    "pos": "n."
+  },
+  {
+    "id": 3647,
+    "word": "outward",
+    "phonetic": "/ˈaʊtwərd/",
+    "unit": 73,
+    "core_vibe": {
+      "summary": "向外的、表面的，肉眼可见的外在表现",
+      "imagery": "一个人虽然内心慌得一批，但外在表现（outward appearance）依然装得镇定自若。"
+    },
+    "usages": [
+      {
+        "chunk": "outward appearance",
+        "sentence": "His outward appearance was calm, but his heart was racing.",
+        "translation": "他表面上看起来很平静，但内心其实心跳加速。",
+        "role": "外在表现"
+      },
+      {
+        "chunk": "outward bound",
+        "sentence": "The ship is outward bound for Europe.",
+        "translation": "这艘船正驶往欧洲方向。",
+        "role": "向外航行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "onward",
+        "tip": "字母 a 换成 o，onward 是向前，outward 是向外。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "external",
+        "scenario": "更偏学术或正式，指外界的、外部的。"
+      },
+      {
+        "word": "outward",
+        "scenario": "指朝外的方向或表面的状态，很生活化。"
+      }
+    ],
+    "memory_hook": "out（外面）+ ward（向……方向）= 朝着外面的方向，也就是向外的、表面的。",
+    "pos": "adj."
+  },
+  {
+    "id": 3648,
+    "word": "open",
+    "phonetic": "/ˈoʊpən/",
+    "unit": 73,
+    "core_vibe": {
+      "summary": "敞开的、营业中的，毫无遮掩的坦诚",
+      "imagery": "清晨推开咖啡馆的大门，挂上“Open”的牌子，迎面吹来毫无保留的新鲜空气。"
+    },
+    "usages": [
+      {
+        "chunk": "keep an open mind",
+        "sentence": "It is important to keep an open mind when meeting new people.",
+        "translation": "认识新朋友时，保持开放的心态很重要。",
+        "role": "思维开放"
+      },
+      {
+        "chunk": "open a bank account",
+        "sentence": "I need to go to the bank to open an account.",
+        "translation": "我需要去银行开个户。",
+        "role": "开办业务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "oven",
+        "tip": "p 变成 v，oven 是烤箱，open 是打开，千万别把烤箱打开说成 open oven 烤箱开（虽然也能这么说，但意思完全不同）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "open",
+        "scenario": "最基础、最通用的打开、敞开。"
+      },
+      {
+        "word": "unlocked",
+        "scenario": "特指门窗等没上锁的状态。"
+      }
+    ],
+    "memory_hook": "噢（o）喷（pen）水枪——把瓶盖“打开”才能喷水。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 3649,
+    "word": "notebook",
+    "phonetic": "/ˈnoʊtbʊk/",
+    "unit": 73,
+    "core_vibe": {
+      "summary": "随时记录灵感和知识的笔记本",
+      "imagery": "学生时代上课时，随手翻开一本写满重点、带有折痕的纸质笔记本。"
+    },
+    "usages": [
+      {
+        "chunk": "take out a notebook",
+        "sentence": "Please take out a notebook and a pen for today's quiz.",
+        "translation": "请拿出笔记本和笔，准备今天的随堂测验。",
+        "role": "课堂行为"
+      },
+      {
+        "chunk": "digital notebook",
+        "sentence": "I prefer using a digital notebook to sync notes across devices.",
+        "translation": "我更喜欢用电子笔记本在多设备间同步笔记。",
+        "role": "现代应用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cookbook",
+        "tip": "把 note（笔记）换成 cook（烹饪），就变成了菜谱。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "notebook",
+        "scenario": "指普通的空白笔记本，常用于手写记录。"
+      },
+      {
+        "word": "notepad",
+        "scenario": "指那种可以撕纸的记事本或便签本。"
+      }
+    ],
+    "memory_hook": "note（笔记）+ book（书）= 记笔记的书，也就是笔记本。",
+    "pos": "n."
+  },
+  {
+    "id": 3650,
+    "word": "pear",
+    "phonetic": "/per/",
+    "unit": 73,
+    "core_vibe": {
+      "summary": "水分超多、清甜爽脆的梨子",
+      "imagery": "一口咬下去满嘴都是清甜汁水的、下端大上端小的金黄大鸭梨。"
+    },
+    "usages": [
+      {
+        "chunk": "fresh pear",
+        "sentence": "She likes to eat a fresh pear after lunch every day.",
+        "translation": "她喜欢每天午饭后吃一个新鲜的梨。",
+        "role": "饮食习惯"
+      },
+      {
+        "chunk": "pear shape",
+        "sentence": "The dress design flatters a pear-shaped figure.",
+        "translation": "这款裙子的设计很适合梨形身材。",
+        "role": "身材描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "peach",
+        "tip": "peach 是毛桃，pear 是梨，形状和口感完全不一样。"
+      },
+      {
+        "word": "bear",
+        "tip": "只把首字母 b 换成 p，但一个是动物熊，一个是水果梨。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pear",
+        "scenario": "特指梨这种特定水果。"
+      },
+      {
+        "word": "fruit",
+        "scenario": "泛指所有水果的大类统称。"
+      }
+    ],
+    "memory_hook": "苹果（apple）切掉字母 a，剩下的 p-p-e-a-r 读音像“配儿”，梨和苹果是水果界的绝配儿。",
+    "pos": "n."
   }
 ]

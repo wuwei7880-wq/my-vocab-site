@@ -25508,10 +25508,710 @@
     "unit": 73
   },
   {
+    "id": 3645,
+    "word": "perhaps",
+    "phonetic": "/pərˈhæps/",
+    "summary": "可能、也许，带着一丝不确定的优雅试探",
+    "unit": 73
+  },
+  {
+    "id": 3646,
+    "word": "needle",
+    "phonetic": "/ˈniːdl/",
+    "summary": "细细长长、尖锐扎人的针",
+    "unit": 73
+  },
+  {
+    "id": 3647,
+    "word": "outward",
+    "phonetic": "/ˈaʊtwərd/",
+    "summary": "向外的、表面的，肉眼可见的外在表现",
+    "unit": 73
+  },
+  {
+    "id": 3648,
+    "word": "open",
+    "phonetic": "/ˈoʊpən/",
+    "summary": "敞开的、营业中的，毫无遮掩的坦诚",
+    "unit": 73
+  },
+  {
+    "id": 3649,
+    "word": "notebook",
+    "phonetic": "/ˈnoʊtbʊk/",
+    "summary": "随时记录灵感和知识的笔记本",
+    "unit": 73
+  },
+  {
+    "id": 3650,
+    "word": "pear",
+    "phonetic": "/per/",
+    "summary": "水分超多、清甜爽脆的梨子",
+    "unit": 73
+  },
+  {
+    "id": 3651,
+    "word": "north",
+    "phonetic": "/nɔːrθ/",
+    "summary": "指南针永远指向上方的北方",
+    "unit": 74
+  },
+  {
+    "id": 3652,
+    "word": "o'clock",
+    "phonetic": "/əˈklɑːk/",
+    "summary": "钟表整点报时的精准时刻",
+    "unit": 74
+  },
+  {
+    "id": 3653,
+    "word": "other",
+    "phonetic": "/ˈʌðər/",
+    "summary": "剩下的、别的，人群里除了我之外的另一个人",
+    "unit": 74
+  },
+  {
+    "id": 3654,
+    "word": "memorandum",
+    "phonetic": "/ˌmeməˈrændəm/",
+    "summary": "办公室里严肃正式的备忘录、便签",
+    "unit": 74
+  },
+  {
+    "id": 3655,
+    "word": "moment",
+    "phonetic": "/ˈmoʊmənt/",
+    "summary": "指极其短暂的一瞬间，或者恰到好处的时机。",
+    "unit": 74
+  },
+  {
+    "id": 3656,
+    "word": "mill",
+    "phonetic": "/mɪl/",
+    "summary": "指磨坊、加工厂，或者人群像磨坊里一样团团转。",
+    "unit": 74
+  },
+  {
+    "id": 3657,
+    "word": "per",
+    "phonetic": "/pɜːr/",
+    "summary": "表示每一个、按照每单位来计算分配。",
+    "unit": 74
+  },
+  {
+    "id": 3658,
+    "word": "ours",
+    "phonetic": "/aʊrz/",
+    "summary": "绝对的归属感，宣告这是“我们的”东西。",
+    "unit": 74
+  },
+  {
+    "id": 3659,
+    "word": "money",
+    "phonetic": "/ˈmʌni/",
+    "summary": "人类社会通用的硬通货，财富与钞票的代名词。",
+    "unit": 74
+  },
+  {
+    "id": 3660,
+    "word": "noise",
+    "phonetic": "/nɔɪz/",
+    "summary": "任何不受欢迎、刺耳或者嘈杂的声音。",
+    "unit": 74
+  },
+  {
+    "id": 3661,
+    "word": "orient",
+    "phonetic": "/ˈɔːrient/",
+    "summary": "确定方向，或者让某人适应新的环境和状况。",
+    "unit": 74
+  },
+  {
+    "id": 3662,
+    "word": "nut",
+    "phonetic": "/nʌt/",
+    "summary": "指坚果、螺母，或者形容某人疯狂痴迷。",
+    "unit": 74
+  },
+  {
+    "id": 3663,
+    "word": "outbreak",
+    "phonetic": "/ˈaʊtbreɪk/",
+    "summary": "指坏事或情绪突然大规模爆发、失控。",
+    "unit": 74
+  },
+  {
+    "id": 3664,
+    "word": "nine",
+    "phonetic": "/naɪn/",
+    "summary": "数字 9，排在十位之前的一个充满变化的数字。",
+    "unit": 74
+  },
+  {
+    "id": 3665,
+    "word": "or",
+    "phonetic": "/ɔːr/",
+    "summary": "二选一的分叉路口，不是这样就是那样",
+    "unit": 74
+  },
+  {
+    "id": 3666,
+    "word": "merry",
+    "phonetic": "/ˈmeri/",
+    "summary": "手里端着热红酒，开开心心笑出声的热闹氛围",
+    "unit": 74
+  },
+  {
+    "id": 3667,
+    "word": "memorize",
+    "phonetic": "/ˈmeməraɪz/",
+    "summary": "把知识硬生生敲进大脑硬盘里永久保存",
+    "unit": 74
+  },
+  {
+    "id": 3668,
+    "word": "orchestra",
+    "phonetic": "/ˈɔːrkɪstrə/",
+    "summary": "几十人手里拿着不同乐器，听指挥棒起落的大型交响乐队",
+    "unit": 74
+  },
+  {
     "id": 3669,
     "word": "panel",
     "phonetic": "/ˈpænl/",
     "summary": "一块独立规整的“面/板”，或一排坐定发声的“专家席”",
     "unit": 74
+  },
+  {
+    "id": 3670,
+    "word": "millimeter",
+    "phonetic": "/ˈmɪlimiːtər/",
+    "summary": "尺子上紧密贴在一起、极其微小的毫米刻度",
+    "unit": 74
+  },
+  {
+    "id": 3671,
+    "word": "often",
+    "phonetic": "/ˈɔːfn/",
+    "summary": "隔三差五总会发生的家常便饭",
+    "unit": 74
+  },
+  {
+    "id": 3672,
+    "word": "me",
+    "phonetic": "/miː/",
+    "summary": "把聚光灯毫不客气地打在自己身上的‘我’",
+    "unit": 74
+  },
+  {
+    "id": 3673,
+    "word": "near",
+    "phonetic": "/nɪr/",
+    "summary": "伸手就能够得着的近距离陪伴",
+    "unit": 74
+  },
+  {
+    "id": 3674,
+    "word": "mountain",
+    "phonetic": "/ˈmaʊntn/",
+    "summary": "高耸入云、需要抬头仰望的巍峨大山",
+    "unit": 74
+  },
+  {
+    "id": 3675,
+    "word": "match",
+    "phonetic": "/mætʃ/",
+    "summary": "天作之合的绝配，或者擦一下就着火的小火柴",
+    "unit": 74
+  },
+  {
+    "id": 3676,
+    "word": "monkey",
+    "phonetic": "/ˈmʌŋki/",
+    "summary": "上蹿下跳的灵长类动物，也用来形容淘气好动的小孩或瞎胡闹。",
+    "unit": 74
+  },
+  {
+    "id": 3677,
+    "word": "one",
+    "phonetic": "/wʌn/",
+    "summary": "数字一，或者泛指某一个具体的人或事物，非常基础却处处藏坑。",
+    "unit": 74
+  },
+  {
+    "id": 3678,
+    "word": "nail",
+    "phonetic": "/neɪl/",
+    "summary": "铁钉或者指甲，动词则是把东西钉牢或精确定位、干得漂亮。",
+    "unit": 74
+  },
+  {
+    "id": 3679,
+    "word": "newsletter",
+    "phonetic": "/ˈnuːzletər/",
+    "summary": "定期发送的简报或电子刊物，用来向订阅者汇报最新动态。",
+    "unit": 74
+  },
+  {
+    "id": 3680,
+    "word": "onto",
+    "phonetic": "/ˈɑːntu/",
+    "summary": "从运动到接触，表示‘到……上面去’，强调动态的转移过程。",
+    "unit": 74
+  },
+  {
+    "id": 3681,
+    "word": "past",
+    "phonetic": "/pæst/",
+    "summary": "超越时间或空间的限制，指过去的岁月，或者从某物旁边‘走过’。",
+    "unit": 74
+  },
+  {
+    "id": 3682,
+    "word": "okay",
+    "phonetic": "/oʊˈkeɪ/",
+    "summary": "行、可以、没问题，全球通用的一句安全感满满的妥协与认可。",
+    "unit": 74
+  },
+  {
+    "id": 3683,
+    "word": "mount",
+    "phonetic": "/maʊnt/",
+    "summary": "爬上高处、安装固定，或者指规模和气势越来越大、不断攀升。",
+    "unit": 74
+  },
+  {
+    "id": 3684,
+    "word": "online",
+    "phonetic": "/ˈɑːnlaɪn/",
+    "summary": "连上网络的、在线的，现代人须臾不可离开的数字生存状态。",
+    "unit": 74
+  },
+  {
+    "id": 3685,
+    "word": "metric",
+    "phonetic": "/ˈmetrɪk/",
+    "summary": "用来衡量和评估成效的指标、数据标准，或是指公制的。",
+    "unit": 74
+  },
+  {
+    "id": 3686,
+    "word": "monthly",
+    "phonetic": "/ˈmʌnθli/",
+    "summary": "每个月雷打不动发生一次的规律周期",
+    "unit": 74
+  },
+  {
+    "id": 3687,
+    "word": "noun",
+    "phonetic": "/naʊn/",
+    "summary": "万物皆有名字，用来称呼人事物的基础词汇",
+    "unit": 74
+  },
+  {
+    "id": 3688,
+    "word": "month",
+    "phonetic": "/mʌnθ/",
+    "summary": "月亮的阴晴圆缺，人生三十天的刻度",
+    "unit": 74
+  },
+  {
+    "id": 3689,
+    "word": "morning",
+    "phonetic": "/ˈmɔːrnɪŋ/",
+    "summary": "太阳刚露头、充满咖啡香和希望的清晨",
+    "unit": 74
+  },
+  {
+    "id": 3690,
+    "word": "muscle",
+    "phonetic": "/ˈmʌsl/",
+    "summary": "撑起力量与线条的身体紧致肉块",
+    "unit": 74
+  },
+  {
+    "id": 3691,
+    "word": "motor",
+    "phonetic": "/ˈmoʊtər/",
+    "summary": "藏在机器内部、永不停歇的动力源泉",
+    "unit": 74
+  },
+  {
+    "id": 3692,
+    "word": "parameter",
+    "phonetic": "/pəˈræmɪtər/",
+    "summary": "框定边界、不能随便越界的设定条件",
+    "unit": 74
+  },
+  {
+    "id": 3693,
+    "word": "park",
+    "phonetic": "/pɑːrk/",
+    "summary": "让车歇息的车位，或让人放松的绿地",
+    "unit": 74
+  },
+  {
+    "id": 3694,
+    "word": "microscope",
+    "phonetic": "/ˈmaɪkrəskoʊp/",
+    "summary": "把肉眼看不见的微小世界放大百倍的神奇镜子",
+    "unit": 74
+  },
+  {
+    "id": 3695,
+    "word": "on",
+    "phonetic": "/ɑːn/",
+    "summary": "稳稳当当贴在表面、产生接触的依靠感",
+    "unit": 74
+  },
+  {
+    "id": 3696,
+    "word": "naval",
+    "phonetic": "/ˈneɪvəl/",
+    "summary": "和海军、战舰相关的，自带一种冰冷钢铁与大海的军事威严感。",
+    "unit": 74
+  },
+  {
+    "id": 3697,
+    "word": "need",
+    "phonetic": "/niːd/",
+    "summary": "缺了它你就会活不下去或者事情卡壳的绝对刚需。",
+    "unit": 74
+  },
+  {
+    "id": 3698,
+    "word": "onion",
+    "phonetic": "/ˈʌnjən/",
+    "summary": "让你一边切一边流泪、剥开一层还有一层的神奇蔬菜。",
+    "unit": 74
+  },
+  {
+    "id": 3699,
+    "word": "meal",
+    "phonetic": "/miːl/",
+    "summary": "一天当中按时端上桌、能填饱肚子的那一餐饭。",
+    "unit": 74
+  },
+  {
+    "id": 3700,
+    "word": "nerve",
+    "phonetic": "/nɜːrv/",
+    "summary": "身体里的神经线，或者面对挑战时那股死撑到底的勇气。",
+    "unit": 74
+  },
+  {
+    "id": 3701,
+    "word": "mate",
+    "phonetic": "/meɪt/",
+    "summary": "可以把后背交给他、一起喝酒吹牛的死党或搭档。",
+    "unit": 75
+  },
+  {
+    "id": 3702,
+    "word": "movie",
+    "phonetic": "/ˈmuːvi/",
+    "summary": "关掉灯、抱着爆米花在大银幕前沉浸两个小时的光影造梦世界。",
+    "unit": 75
+  },
+  {
+    "id": 3703,
+    "word": "path",
+    "phonetic": "/pæθ/",
+    "summary": "脚下被踩出来的小路，或者人生中选择的那条前行方向。",
+    "unit": 75
+  },
+  {
+    "id": 3704,
+    "word": "member",
+    "phonetic": "/ˈmembər/",
+    "summary": "某个圈子、俱乐部或家庭里挂了号、有身份的其中一员。",
+    "unit": 75
+  },
+  {
+    "id": 3705,
+    "word": "mechanism",
+    "phonetic": "/ˈmɛkəˌnɪzəm/",
+    "summary": "精密机器内部咬合的齿轮，或者事物运作的底层逻辑与套路。",
+    "unit": 75
+  },
+  {
+    "id": 3706,
+    "word": "nowhere",
+    "phonetic": "/ˈnoʊwɛr/",
+    "summary": "天地茫茫，连个鬼影都没有，彻底没地儿去。",
+    "unit": 75
+  },
+  {
+    "id": 3707,
+    "word": "nothing",
+    "phonetic": "/ˈnʌθɪŋ/",
+    "summary": "干净得连一根毛都没有，绝对的空空如也。",
+    "unit": 75
+  },
+  {
+    "id": 3708,
+    "word": "much",
+    "phonetic": "/mʌtʃ/",
+    "summary": "量大管饱，堆成小山似的一大把。",
+    "unit": 75
+  },
+  {
+    "id": 3709,
+    "word": "mortgage",
+    "phonetic": "/ˈmɔːrɡɪdʒ/",
+    "summary": "向银行借巨款买房，从此开启每月当房奴的血汗日子。",
+    "unit": 75
+  },
+  {
+    "id": 3710,
+    "word": "people",
+    "phonetic": "/ˈpiːpəl/",
+    "summary": "熙熙攘攘的人群，热热闹闹的烟火气。",
+    "unit": 75
+  },
+  {
+    "id": 3711,
+    "word": "mommy",
+    "phonetic": "/ˈmɑːmi/",
+    "summary": "奶声奶气的呼唤，全世界最安全温暖的怀抱。",
+    "unit": 75
+  },
+  {
+    "id": 3712,
+    "word": "overhear",
+    "phonetic": "/ˌoʊvərˈhɪr/",
+    "summary": "无意中竖起耳朵，把别人藏着的秘密全偷听去了。",
+    "unit": 75
+  },
+  {
+    "id": 3713,
+    "word": "melon",
+    "phonetic": "/ˈmɛlən/",
+    "summary": "夏天里冰镇切开、汁水四溅的香甜大西瓜或甜瓜。",
+    "unit": 75
+  },
+  {
+    "id": 3714,
+    "word": "meeting",
+    "phonetic": "/ˈmiːtɪŋ/",
+    "summary": "大家齐聚一堂，开始漫长而又让人犯困的开会时间。",
+    "unit": 75
+  },
+  {
+    "id": 3715,
+    "word": "old",
+    "phonetic": "/oʊld/",
+    "summary": "饱经风霜、泛着岁月包浆的老旧模样。",
+    "unit": 75
+  },
+  {
+    "id": 3716,
+    "word": "method",
+    "phonetic": "/ˈmeθəd/",
+    "summary": "办事有条不紊的套路，按部就班的绝招",
+    "unit": 75
+  },
+  {
+    "id": 3717,
+    "word": "note",
+    "phonetic": "/nəʊt/",
+    "summary": "快速记下的便签，或者心里留意的细节",
+    "unit": 75
+  },
+  {
+    "id": 3718,
+    "word": "math",
+    "phonetic": "/mæθ/",
+    "summary": "让人头疼的数学，数字和公式的烧脑游戏",
+    "unit": 75
+  },
+  {
+    "id": 3719,
+    "word": "niece",
+    "phonetic": "/niːs/",
+    "summary": "兄弟姐妹的女儿，软萌可爱的侄女外甥女",
+    "unit": 75
+  },
+  {
+    "id": 3720,
+    "word": "opening",
+    "phonetic": "/ˈəʊpənɪŋ/",
+    "summary": "新事物的开端，或者空缺出来的职位/洞口",
+    "unit": 75
+  },
+  {
+    "id": 3721,
+    "word": "now",
+    "phonetic": "/naʊ/",
+    "summary": "此时此刻，就是当下，别磨蹭",
+    "unit": 75
+  },
+  {
+    "id": 3722,
+    "word": "October",
+    "phonetic": "/ɒkˈtəʊbə(r)/",
+    "summary": "秋高气爽的十月，国庆长假与金黄落叶",
+    "unit": 75
+  },
+  {
+    "id": 3723,
+    "word": "passerby",
+    "phonetic": "/ˈpɑːsəbaɪ/",
+    "summary": "路过的人，生命中匆匆的过客",
+    "unit": 75
+  },
+  {
+    "id": 3724,
+    "word": "overseas",
+    "phonetic": "/ˌəʊvəˈsiːz/",
+    "summary": "跨越大海，远在异国他乡的海外",
+    "unit": 75
+  },
+  {
+    "id": 3725,
+    "word": "no",
+    "phonetic": "/nəʊ/",
+    "summary": "斩钉截铁的拒绝，绝对的不行",
+    "unit": 75
+  },
+  {
+    "id": 3726,
+    "word": "mouse",
+    "phonetic": "/maʊs/",
+    "summary": "不只是会吱吱叫的小老鼠，桌上那只带线带滚轮的点击神器也是它。",
+    "unit": 75
+  },
+  {
+    "id": 3727,
+    "word": "pass",
+    "phonetic": "/pɑːs/",
+    "summary": "动起来穿过障碍，或者把手里的东西顺利递给身旁的人。",
+    "unit": 75
+  },
+  {
+    "id": 3728,
+    "word": "night",
+    "phonetic": "/naɪt/",
+    "summary": "太阳落山后万籁俱寂的黑夜，人们卸下防备进入梦乡的时段。",
+    "unit": 75
+  },
+  {
+    "id": 3729,
+    "word": "pencil",
+    "phonetic": "/ˈpensl/",
+    "summary": "写错了能用橡皮擦掉的木质铅笔，学生时代的标配文具。",
+    "unit": 75
+  },
+  {
+    "id": 3730,
+    "word": "otherwise",
+    "phonetic": "/ˈʌðəwaɪz/",
+    "summary": "如果不这样做的话，就会发生另外一种不太妙的结果。",
+    "unit": 75
+  },
+  {
+    "id": 3731,
+    "word": "Olympics",
+    "phonetic": "/əˈlɪmpɪks/",
+    "summary": "全球顶尖运动员汇聚一堂、四年一次的体育狂欢盛会。",
+    "unit": 75
+  },
+  {
+    "id": 3732,
+    "word": "ninety",
+    "phonetic": "/ˈnaɪnti/",
+    "summary": "9后面加个0，代表90这个大数字，通常离100只有一步之遥。",
+    "unit": 75
+  },
+  {
+    "id": 3733,
+    "word": "partner",
+    "phonetic": "/ˈpɑːtnə(r)/",
+    "summary": "一块儿组队打怪、开公司或者走入婚姻殿堂的并肩战友。",
+    "unit": 75
+  },
+  {
+    "id": 3734,
+    "word": "optimal",
+    "phonetic": "/ˈɒptɪml/",
+    "summary": "挑不出半点毛病、各项指标全拉满的最完美状态。",
+    "unit": 75
+  },
+  {
+    "id": 3735,
+    "word": "offer",
+    "phonetic": "/ˈɒfə(r)/",
+    "summary": "主动伸出手去提供帮助，或者把一份工作机会和价格摆在对方面前。",
+    "unit": 75
+  },
+  {
+    "id": 3736,
+    "word": "November",
+    "phonetic": "/nəʊˈvembə(r)/",
+    "summary": "深秋初冬的交替月，自带萧瑟与感恩节的烟火气",
+    "unit": 75
+  },
+  {
+    "id": 3737,
+    "word": "matter",
+    "phonetic": "/ˈmætə(r)/",
+    "summary": "事情的本质或要紧程度，一句It doesn't matter挂在嘴边",
+    "unit": 75
+  },
+  {
+    "id": 3738,
+    "word": "middle",
+    "phonetic": "/ˈmɪdl/",
+    "summary": "不偏不倚的中央，三明治最诱人的夹心带",
+    "unit": 75
+  },
+  {
+    "id": 3739,
+    "word": "museum",
+    "phonetic": "/mjuˈziːəm/",
+    "summary": "装着人类文明和历史记忆的巨大宝库",
+    "unit": 75
+  },
+  {
+    "id": 3740,
+    "word": "next",
+    "phonetic": "/nekst/",
+    "summary": "紧挨着的那一个，队伍里排在我后面的接力者",
+    "unit": 75
+  },
+  {
+    "id": 3741,
+    "word": "ought to",
+    "phonetic": "/ɔːt tu/",
+    "summary": "讲道理、按规矩‘理应如此’的内心道德律",
+    "unit": 75
+  },
+  {
+    "id": 3742,
+    "word": "ninth",
+    "phonetic": "/naɪnθ/",
+    "summary": "数字9排排坐变成了优雅的序数词",
+    "unit": 75
+  },
+  {
+    "id": 3743,
+    "word": "oxygen",
+    "phonetic": "/ˈɒksɪdʒən/",
+    "summary": "看不见摸不着但吸一口就能续命的生命之气",
+    "unit": 75
+  },
+  {
+    "id": 3744,
+    "word": "pair",
+    "phonetic": "/peə(r)/",
+    "summary": "天生一对的打包组合，少一个都不完整的伴侣感",
+    "unit": 75
+  },
+  {
+    "id": 3745,
+    "word": "mineral",
+    "phonetic": "/ˈmɪnərəl/",
+    "summary": "大地深处沉睡亿年的无机精华与矿物质",
+    "unit": 75
   }
 ]
