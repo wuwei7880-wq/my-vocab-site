@@ -2068,5 +2068,243 @@
     ],
     "memory_hook": "river 里藏着 live（生活）：依水而居，河流（river）孕育了人类最初的文明与生活。",
     "pos": "n."
+  },
+  {
+    "id": 3846,
+    "word": "shameless",
+    "phonetic": "/ˈʃeɪmləs/",
+    "unit": 77,
+    "core_vibe": {
+      "summary": "人不要脸，天下无敌，彻底撕掉面具的厚脸皮。",
+      "imagery": "想象一个人在大庭广众之下当众出丑，却不仅不脸红，还咧着嘴冲你笑，甚至觉得错的是你，那种毫无廉耻心的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "shameless behavior",
+        "sentence": "His shameless behavior at the party shocked everyone.",
+        "translation": "他在派对上不知羞耻的行为震惊了所有人。",
+        "role": "形容行为极度无耻"
+      },
+      {
+        "chunk": "completely shameless",
+        "sentence": "She is completely shameless when it comes to stealing credit.",
+        "translation": "在抢功劳这件事上，她简直厚颜无耻到了极点。",
+        "role": "形容人毫无底线"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "shameful",
+        "tip": "带ful的是“让人觉得丢脸的（事情）”，带less的是自己“不知羞耻的（人）”。"
+      },
+      {
+        "word": "homeless",
+        "tip": "词尾都是less，但home是无家可归，shame是无脸见人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shameless",
+        "scenario": "指人厚颜无耻、毫无道德廉耻。"
+      },
+      {
+        "word": "brazen",
+        "scenario": "指明目张胆、大摇大摆地做坏事，毫无畏惧。"
+      }
+    ],
+    "memory_hook": "shame（羞耻）加上表否定的后缀less，合起来就是“毫无羞耻心、不知羞耻”的厚脸皮。",
+    "pos": "adj."
+  },
+  {
+    "id": 3847,
+    "word": "salad",
+    "phonetic": "/ˈsæləd/",
+    "unit": 77,
+    "core_vibe": {
+      "summary": "把各种蔬菜水果混在一起拌着吃的清爽生冷拼盘。",
+      "imagery": "夏天中午，大木碗里装满了脆生的绿生菜、红西红柿和紫甘蓝，淋上酸甜的酱汁，用叉子一大口塞进嘴里的清脆感觉。"
+    },
+    "usages": [
+      {
+        "chunk": "green salad",
+        "sentence": "I usually order a green salad with my steak.",
+        "translation": "我通常会点一份蔬菜沙拉配我的牛排。",
+        "role": "经典餐饮搭配"
+      },
+      {
+        "chunk": "salad dressing",
+        "sentence": "What kind of salad dressing do you prefer?",
+        "translation": "你更喜欢哪种沙拉酱？",
+        "role": "调味品高频词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "solid",
+        "tip": "字母a变o，salad是清脆的沙拉，solid是坚固的实体。"
+      },
+      {
+        "word": "scalar",
+        "tip": "形近但完全不沾边，不要把吃生菜看成了数学标量。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "salad",
+        "scenario": "特指由生鲜蔬菜或水果拌成的冷盘。"
+      },
+      {
+        "word": "greens",
+        "scenario": "口语中泛指绿叶蔬菜或简易蔬菜沙拉。"
+      }
+    ],
+    "memory_hook": "萨拉（salad）爱吃草，绿色健康少不了，记住这个词就像在吃草。",
+    "pos": "n."
+  },
+  {
+    "id": 3848,
+    "word": "railroad",
+    "phonetic": "/ˈreɪlrəʊd/",
+    "unit": 77,
+    "core_vibe": {
+      "summary": "铺在地上的铁轨，也引申为强行推进某事。",
+      "imagery": "两条长长的铁轨延伸到远方，火车轰隆隆地顺着既定轨道疾驰，谁也无法轻易让它改变方向。"
+    },
+    "usages": [
+      {
+        "chunk": "by railroad",
+        "sentence": "Goods are often transported by railroad across the country.",
+        "translation": "货物通常通过铁路运往全国各地。",
+        "role": "交通运输方式"
+      },
+      {
+        "chunk": "railroad a bill",
+        "sentence": "The government tried to railroad the new law through parliament.",
+        "translation": "政府试图强行让这项新法律在议会通过。",
+        "role": "动词：草率强推"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "railway",
+        "tip": "railway更偏英式，railroad更偏美式，意思基本相同。"
+      },
+      {
+        "word": "road",
+        "tip": "就是rail（铁轨）+ road（路），合起来就是铁路线。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "railroad",
+        "scenario": "美式英语中指铁路系统，也可作动词表示强行通过。"
+      },
+      {
+        "word": "railway",
+        "scenario": "英式英语中最常用的铁路统称。"
+      }
+    ],
+    "memory_hook": "rail（铁轨）加 road（路），铁轨铺成的路不就是铁路吗？",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3849,
+    "word": "prominent",
+    "phonetic": "/ˈprɒmɪnənt/",
+    "unit": 77,
+    "core_vibe": {
+      "summary": "鹤立鸡群，突出来让人一眼就能看到的显眼包。",
+      "imagery": "在一群平平无奇的小房子里，突然竖起了一座高耸入云的摩天大楼，或者人群里站着一个身高两米的大明星，极其显眼。"
+    },
+    "usages": [
+      {
+        "chunk": "prominent position",
+        "sentence": "He placed the trophy in a prominent position on the shelf.",
+        "translation": "他把奖杯放在了架子上显眼的位置。",
+        "role": "形容位置突出"
+      },
+      {
+        "chunk": "prominent figure",
+        "sentence": "She is a prominent figure in the local business community.",
+        "translation": "她是当地商界的一位杰出人物。",
+        "role": "形容人物显赫著名"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "permanent",
+        "tip": "长得很像但意思是永久的，prominent是突出的、杰出的。"
+      },
+      {
+        "word": "imminent",
+        "tip": "imminent指即将来临的，不要和突出的prominent搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "prominent",
+        "scenario": "强调由于突出而引人注目，或人很有名望。"
+      },
+      {
+        "word": "noticeable",
+        "scenario": "指事物很明显、容易被注意到，偏物理层面。"
+      },
+      {
+        "word": "eminent",
+        "scenario": "指人在某个领域极其杰出、声望极高。"
+      }
+    ],
+    "memory_hook": "pro（向前）+ min（突出）+ ent，像山峰一样向前凸出来，当然显眼又著名。",
+    "pos": "adj."
+  },
+  {
+    "id": 3850,
+    "word": "sack",
+    "phonetic": "/sæk/",
+    "unit": 77,
+    "core_vibe": {
+      "summary": "大麻袋，或者职场上一巴掌把你炒鱿鱼开除。",
+      "imagery": "扛着一个沉甸甸的粗麻布袋子去装土豆；或者老板黑着脸甩给你一个大麻袋，让你把东西收拾打包滚蛋。"
+    },
+    "usages": [
+      {
+        "chunk": "get the sack",
+        "sentence": "If you keep coming in late, you'll get the sack.",
+        "translation": "如果你老是迟到，你就会被炒鱿鱼的。",
+        "role": "地道职场俚语"
+      },
+      {
+        "chunk": "potato sack",
+        "sentence": "He carried a heavy potato sack on his shoulder.",
+        "translation": "他肩膀上扛着一个沉重的土豆麻袋。",
+        "role": "名词基本用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sock",
+        "tip": "a变o，sack是装货的大麻袋，sock是穿在脚上的袜子。"
+      },
+      {
+        "word": "rack",
+        "tip": "s变成r，sack是麻袋，rack是置物架。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sack",
+        "scenario": "既指麻袋，又口语化地指开除、解雇。"
+      },
+      {
+        "word": "fire",
+        "scenario": "最常用的正式开除、解雇用语。"
+      },
+      {
+        "word": "bag",
+        "scenario": "泛指各种包，比sack小得多、精致得多。"
+      }
+    ],
+    "memory_hook": "上班摸鱼被老板抓到，直接发个大麻袋（sack）让你卷铺盖走人。",
+    "pos": "n. / v."
   }
 ]
