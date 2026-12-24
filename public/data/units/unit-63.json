@@ -1,0 +1,170 @@
+[
+  {
+    "id": 3101,
+    "word": "come",
+    "phonetic": "/kʌm/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "朝着说话人的方向移动，或某个时刻终于到来。",
+      "imagery": "你站在车站出口使劲招手，看着远方那个熟悉的身影一路小跑着向你奔来。"
+    },
+    "usages": [
+      {
+        "chunk": "come on",
+        "sentence": "Come on, we are going to be late!",
+        "translation": "快点，我们要迟到了！",
+        "role": "催促打气"
+      },
+      {
+        "chunk": "come true",
+        "sentence": "Her childhood dream finally came true.",
+        "translation": "她童年的梦想终于实现了。",
+        "role": "愿望实现"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "some",
+        "tip": "some是一些，把c换成s就是另一个极其高频的词了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "arrive",
+        "scenario": "指正式抵达某地，侧重终点而不是移动过程。"
+      },
+      {
+        "word": "approach",
+        "scenario": "慢慢靠近，带有一定的试探性或物理距离缩短。"
+      }
+    ],
+    "memory_hook": "遇到困难别怕，心若向阳，好运就会自动“来（come）”敲门。",
+    "pos": "v."
+  },
+  {
+    "id": 3102,
+    "word": "chocolate",
+    "phonetic": "/ˈtʃɑːklət/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "带来甜蜜慰藉与幸福感的浓郁可可甜品。",
+      "imagery": "疲惫的深夜剥开一块丝滑的黑巧，浓郁的甜香在舌尖慢慢化开，瞬间治愈了所有的不开心。"
+    },
+    "usages": [
+      {
+        "chunk": "hot chocolate",
+        "sentence": "I like to drink a cup of hot chocolate on winter nights.",
+        "translation": "我喜欢在冬夜里喝一杯热巧克力。",
+        "role": "冬日热饮"
+      },
+      {
+        "chunk": "dark chocolate",
+        "sentence": "Dark chocolate is known for its health benefits.",
+        "translation": "黑巧克力以其健康益处而闻名。",
+        "role": "健康食品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "chocolat",
+        "tip": "结尾没有e的是法式拼写，标准英语拼写一定要带上结尾的e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cocoa",
+        "scenario": "偏向于可可粉或可可饮料，没有巧克力块那么浓郁。"
+      },
+      {
+        "word": "candy",
+        "scenario": "泛指所有糖果，而chocolate专指巧克力。"
+      }
+    ],
+    "memory_hook": "谐音“巧克力特”，记住它是由可可豆精心打造的甜蜜特产。",
+    "pos": "n."
+  },
+  {
+    "id": 3103,
+    "word": "dump",
+    "phonetic": "/dʌmp/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "毫不留情地把一大堆废弃物或情绪全倒掉、甩开。",
+      "imagery": "一辆大卡车倒着开到垃圾场边缘，轰的一声把满满一车破烂杂物全倾倒在地上。"
+    },
+    "usages": [
+      {
+        "chunk": "dump data",
+        "sentence": "The system will automatically dump the cache data.",
+        "translation": "系统将自动转储并清空缓存数据。",
+        "role": "技术清理"
+      },
+      {
+        "chunk": "dump someone",
+        "sentence": "She decided to dump her lazy boyfriend.",
+        "translation": "她决定甩掉她那个懒惰的男友。",
+        "role": "情感抛弃"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "damp",
+        "tip": "damp是潮湿的，u换成a意思就从垃圾场变成潮湿空气了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "discard",
+        "scenario": "正式地丢弃、抛弃无用之物。"
+      },
+      {
+        "word": "abandon",
+        "scenario": "强调彻底放弃人、计划或地方，带有遗弃感。"
+      }
+    ],
+    "memory_hook": "把不需要的东西像倒垃圾一样“单凭（dump）”直觉直接倒掉。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 3104,
+    "word": "coherent",
+    "phonetic": "/koʊˈhɪrənt/",
+    "unit": 63,
+    "core_vibe": {
+      "summary": "逻辑严密、前后连贯，让人一听就懂的表达。",
+      "imagery": "一个教授在黑板前条理清晰地推导公式，每一步都环环相扣，绝不杂乱无章。"
+    },
+    "usages": [
+      {
+        "chunk": "coherent argument",
+        "sentence": "He failed to present a coherent argument in the debate.",
+        "translation": "他在辩论中没能陈述出一个逻辑连贯的论点。",
+        "role": "逻辑表达"
+      },
+      {
+        "chunk": "coherent plan",
+        "sentence": "We need to turn these ideas into a coherent strategy.",
+        "translation": "我们需要把这些想法变成一个连贯的战略。",
+        "role": "规划统筹"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "inherent",
+        "tip": "inherent是内在的、固有的，前缀不同，切勿混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "logical",
+        "scenario": "强调符合逻辑，而coherent更强调整体的连贯和粘合度。"
+      },
+      {
+        "word": "consistent",
+        "scenario": "前后保持一致，不自相矛盾。"
+      }
+    ],
+    "memory_hook": "co（共同）+ her（粘在一起）+ ent＝观点全粘在一块、前后严丝合缝，就是coherent。",
+    "pos": "adj."
+  }
+]

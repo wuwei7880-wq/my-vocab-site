@@ -2018,5 +2018,257 @@
     ],
     "memory_hook": "Christ（基督）后面加 ian（……的人），合起来就是信奉基督的基督徒。",
     "pos": "n. / adj."
+  },
+  {
+    "id": 3095,
+    "word": "date",
+    "phonetic": "/deɪt/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "既是日历上的固定日期，也是浪漫的约会时光。",
+      "imagery": "想象你在撕日历时突然看到明天被红笔圈出写着约会，这就是它把时间和人完美绑在一起的画面。"
+    },
+    "usages": [
+      {
+        "chunk": "save the date",
+        "sentence": "Please save the date for our wedding in June.",
+        "translation": "请留出我们六月份婚礼的日子。",
+        "role": "活动预告"
+      },
+      {
+        "chunk": "go on a date",
+        "sentence": "He asked her to go on a date with him.",
+        "translation": "他约她出去约会。",
+        "role": "浪漫约会"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "data",
+        "tip": "data是数据的意思，中间多了一个a，读音也有所不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "appointment",
+        "scenario": "指严肃的商务或看病预约，没有date的浪漫感。"
+      },
+      {
+        "word": "engagement",
+        "scenario": "正式的会面安排或订婚状态。"
+      }
+    ],
+    "memory_hook": "谈恋爱约会（date）需要看日历上的日期（date），两个意思其实是同一个词的浪漫延伸。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3096,
+    "word": "could",
+    "phonetic": "/kʊd/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "满怀可能性的委婉假设，带着一点‘也许行’的余地。",
+      "imagery": "就像你站在冰激凌店门口，手里摸着钱包，心里琢磨着‘我其实可以买两个球’那种留有余地的语气。"
+    },
+    "usages": [
+      {
+        "chunk": "could you please",
+        "sentence": "Could you please help me with this heavy box?",
+        "translation": "你能帮我搬一下这个重箱子吗？",
+        "role": "礼貌请求"
+      },
+      {
+        "chunk": "could be",
+        "sentence": "It could be a great opportunity for us.",
+        "translation": "这对我们来说可能是一个绝佳的机会。",
+        "role": "推测可能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cold",
+        "tip": "cold是寒冷，中间是o，而could中间有ou，千万别拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "can",
+        "scenario": "语气更直接、更有把握，而could更加客气和委婉。"
+      },
+      {
+        "word": "might",
+        "scenario": "表示可能性时，might比could概率更低一些。"
+      }
+    ],
+    "memory_hook": "把can放过去时就成了could，专门用来在说话时留退路或者表达委婉的客套。",
+    "pos": "modal v."
+  },
+  {
+    "id": 3097,
+    "word": "door",
+    "phonetic": "/dɔːr/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "连接室内与广阔世界的物理通道与出入口。",
+      "imagery": "你深夜加班回家，伸手推开吱呀作响的木门，暖黄色的灯光从缝隙里倾泻出来，这就是门带给人的安全感。"
+    },
+    "usages": [
+      {
+        "chunk": "next door",
+        "sentence": "My best friend lives right next door.",
+        "translation": "我最好的朋友就住在隔壁。",
+        "role": "位置相邻"
+      },
+      {
+        "chunk": "open the door",
+        "sentence": "She opened the door to welcome the guests.",
+        "translation": "她开门迎接客人。",
+        "role": "动作场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "floor",
+        "tip": "floor是地板，把d换成fl就是地板了，注意别搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gate",
+        "scenario": "指院子、园区或机场比较大的大门或闸门。"
+      },
+      {
+        "word": "entrance",
+        "scenario": "偏向建筑物的正门或入口通道。"
+      }
+    ],
+    "memory_hook": "多读两遍就会发现它和中文里“夺”开门有点像，推开门的一瞬间仿佛夺门而出。",
+    "pos": "n."
+  },
+  {
+    "id": 3098,
+    "word": "construct",
+    "phonetic": "/kənˈstrʌkt/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "像搭积木一样从无到有地建造、搭构宏大结构。",
+      "imagery": "几个头戴安全帽的工人正在烈日下挥汗如雨，用钢筋水泥一砖一瓦地盖起高楼大厦。"
+    },
+    "usages": [
+      {
+        "chunk": "construct a building",
+        "sentence": "They plan to construct a new bridge over the river.",
+        "translation": "他们计划在河上建造一座新桥。",
+        "role": "工程建设"
+      },
+      {
+        "chunk": "construct an argument",
+        "sentence": "It is important to construct a logical argument.",
+        "translation": "构建一个合乎逻辑的论点非常重要。",
+        "role": "抽象构思"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "destruct",
+        "tip": "destruct是毁灭，con-是共同建造，de-是向下摧毁，完全相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "build",
+        "scenario": "最日常的造房子或搭东西，口语中更常用。"
+      },
+      {
+        "word": "establish",
+        "scenario": "偏向于建立抽象的机构、制度或关系。"
+      }
+    ],
+    "memory_hook": "con（共同）+ struct（建造结构）＝大家一起动手搭建，建筑工人盖楼就是construct。",
+    "pos": "v."
+  },
+  {
+    "id": 3099,
+    "word": "chip",
+    "phonetic": "/tʃɪp/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "一块小碎片、脆薯片或高科技微型硅片。",
+      "imagery": "你一边看电影一边把手伸进袋子，抓出一把香脆的薯片丢进嘴里，咔嚓一声咬碎。"
+    },
+    "usages": [
+      {
+        "chunk": "computer chip",
+        "sentence": "Modern smartphones rely heavily on advanced computer chips.",
+        "translation": "现代智能手机极度依赖先进的电脑芯片。",
+        "role": "科技硬件"
+      },
+      {
+        "chunk": "fish and chips",
+        "sentence": "We had traditional fish and chips by the seaside.",
+        "translation": "我们在海边吃了传统的炸鱼薯条。",
+        "role": "经典美食"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cheap",
+        "tip": "cheap是便宜的，中间是ea发长音，而chip是短音i。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "crisp",
+        "scenario": "英式英语中专门指薯片，美式通常叫potato chip。"
+      },
+      {
+        "word": "fragment",
+        "scenario": "指破碎后的小碎片，没有chip那么生活化。"
+      }
+    ],
+    "memory_hook": "吃薯片时发出“切普（chip）”的碎裂声，它既是薯片也是切下来的微小芯片。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 3100,
+    "word": "courteous",
+    "phonetic": "/ˈkɜːrtiəs/",
+    "unit": 62,
+    "core_vibe": {
+      "summary": "举止优雅、彬彬有礼，让人如沐春风的教养。",
+      "imagery": "一个身穿西装的绅士面带微笑，微微躬身帮你拉开餐厅大门并做了个请的手势。"
+    },
+    "usages": [
+      {
+        "chunk": "always courteous",
+        "sentence": "The hotel staff were always courteous and helpful.",
+        "translation": "酒店员工总是彬彬有礼、乐于助人。",
+        "role": "服务态度"
+      },
+      {
+        "chunk": "courteous behavior",
+        "sentence": "His courteous behavior left a deep impression on us.",
+        "translation": "他彬彬有礼的举止给我们留下了深刻印象。",
+        "role": "优雅风度"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "curious",
+        "tip": "curious是好奇的，长得很像但意思是求知欲，千万别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "polite",
+        "scenario": "最基础的礼貌，而courteous更有贵族般的优雅感。"
+      },
+      {
+        "word": "civil",
+        "scenario": "勉强算是有礼貌，但往往带有冷淡或底线之意。"
+      }
+    ],
+    "memory_hook": "court（宫廷）出来的人，自然是满口礼貌、举止极具宫廷风度的courteous。",
+    "pos": "adj."
   }
 ]
