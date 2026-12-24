@@ -1,0 +1,1166 @@
+[
+  {
+    "id": 2701,
+    "word": "singular",
+    "phonetic": "/ˈsɪŋɡjələr/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "奇特得独一无二，或者语法里的单数形式",
+      "imagery": "在茫茫人海中，突然走过来一个穿着中世纪铠甲、行为极其古怪的怪人，全场所有人都在看他这独一无二的奇葩。"
+    },
+    "usages": [
+      {
+        "chunk": "singular form",
+        "sentence": "What is the singular form of this noun?",
+        "translation": "这个名词的单数形式是什么？",
+        "role": "语法专用"
+      },
+      {
+        "chunk": "singular achievement",
+        "sentence": "It was a singular achievement in science.",
+        "translation": "这是科学界一项无与伦比的成就。",
+        "role": "非凡卓越"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "similar",
+        "tip": "similar 是“相似的”，singular 是“单数的/卓越奇特的”，别凭视觉惯性认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "singular",
+        "scenario": "强调非凡、独特、语法单数。"
+      },
+      {
+        "word": "unique",
+        "scenario": "强调独一无二、绝无仅有。"
+      }
+    ],
+    "memory_hook": "single（单个）升级版，多了一段后缀，指“独一无二的、非凡的”或“单数”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2702,
+    "word": "unique",
+    "phonetic": "/juˈniːk/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "普天之下仅此一家，绝无第二件克隆品",
+      "imagery": "茫茫雪地里找不到两片完全相同的雪花，你手里那枚孤品戒指也是宇宙中独一无二的存在。"
+    },
+    "usages": [
+      {
+        "chunk": "unique opportunity",
+        "sentence": "This is a unique opportunity you shouldn't miss.",
+        "translation": "这是一个你绝不能错过的绝佳机会。",
+        "role": "绝佳机遇"
+      },
+      {
+        "chunk": "be unique to",
+        "sentence": "This custom is unique to this region.",
+        "translation": "这种风俗是该地区独有的。",
+        "role": "独占特色"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unit",
+        "tip": "unit 是“单元、单位”，unique 是“独特的”，词头很像但词义差很远。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unique",
+        "scenario": "绝对的独一无二，不能加 very 修饰。"
+      },
+      {
+        "word": "rare",
+        "scenario": "指稀少，但世上可能还有同类。"
+      }
+    ],
+    "memory_hook": "uni（唯一）+ que（法语后缀），独一无二的宝藏就是 unique。",
+    "pos": "adj."
+  },
+  {
+    "id": 2703,
+    "word": "particular",
+    "phonetic": "/pərˈtɪkjələr/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "挑三拣四、吹毛求疵，或者特别指出的某一个",
+      "imagery": "一个吃货面对菜单挑剔得不行，只要微辣不要香菜，对每一个细枝末节都要求极其严苛。"
+    },
+    "usages": [
+      {
+        "chunk": "in particular",
+        "sentence": "Is there anything in particular you'd like to eat?",
+        "translation": "你有什么特别想吃的东西吗？",
+        "role": "特指某事"
+      },
+      {
+        "chunk": "be particular about",
+        "sentence": "He is very particular about what he wears.",
+        "translation": "他对穿衣打扮非常挑剔讲究。",
+        "role": "挑剔讲究"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "particle",
+        "tip": "particle 指物理上的微粒、颗粒，particular 则是特别的/挑剔的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "particular",
+        "scenario": "强调细致、挑剔或特指某一个。"
+      },
+      {
+        "word": "specific",
+        "scenario": "强调明确、具体，不含挑剔意味。"
+      }
+    ],
+    "memory_hook": "part（部分）变出来的词，对某一部分抠得极细，就是“挑剔的、特定的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 2704,
+    "word": "particularly",
+    "phonetic": "/pərˈtɪkjələrli/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "极其、格外出众地，把某个点单独拿出来强调",
+      "imagery": "在一堆平庸的电影评价里，你突然指着其中一部大喊：“这部电影真的格外精彩，尤其是它的配乐！”"
+    },
+    "usages": [
+      {
+        "chunk": "particularly interested in",
+        "sentence": "I am particularly interested in art history.",
+        "translation": "我对艺术史格外感兴趣。",
+        "role": "格外关注"
+      },
+      {
+        "chunk": "not particularly",
+        "sentence": "Do you like him? - Not particularly.",
+        "translation": "你喜欢他吗？——谈不上特别喜欢。",
+        "role": "委婉否定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "partially",
+        "tip": "partially 是“部分地”，particularly 是“特别地/尤其”，别眼花看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "particularly",
+        "scenario": "书面或口语中常用的“尤其、格外”。"
+      },
+      {
+        "word": "especially",
+        "scenario": "几乎完全同义，常可互换的“尤其”。"
+      }
+    ],
+    "memory_hook": "particular（挑剔的/特别的）加了 ly，变成“特别地、尤其”。",
+    "pos": "adv."
+  },
+  {
+    "id": 2705,
+    "word": "especially",
+    "phonetic": "/ɪˈspeʃəli/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "万花丛中挑出一朵最亮眼的，格外偏心",
+      "imagery": "想象你在一个巨大的水果摊前，指着那一堆苹果说：‘这些都行，尤其是中间这个大红苹果，必须给我留着！’那种在一群里单拎出来的偏爱感。"
+    },
+    "usages": [
+      {
+        "chunk": "especially when",
+        "sentence": "I love outdoor activities, especially when the weather is nice.",
+        "translation": "我喜欢户外活动，特别是天气好的时候。",
+        "role": "表条件递进"
+      },
+      {
+        "chunk": "especially for",
+        "sentence": "This gift was made especially for you.",
+        "translation": "这份礼物是特地为你制作的。",
+        "role": "表专属定制"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "specially",
+        "tip": "specially 指‘为了特定目的’，especially 指‘程度上的尤为、格外’。"
+      },
+      {
+        "word": "peacefully",
+        "tip": "词尾都是 -ly，但开头大不同，别把‘特别’看成‘和平地’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "especially",
+        "scenario": "最常用的口语和书面词，强调程度更深。"
+      },
+      {
+        "word": "particularly",
+        "scenario": "更偏正式一点，强调具体到某一个细节或方面。"
+      },
+      {
+        "word": "in particular",
+        "scenario": "短语形式，通常放在名词后面或句尾，语气自然。"
+      }
+    ],
+    "memory_hook": "e（出）+ special（特殊的）+ ly（地），从特殊里再拔尖，特别的就是它！",
+    "pos": "adv."
+  },
+  {
+    "id": 2706,
+    "word": "peculiar",
+    "phonetic": "/pɪˈkjuːliər/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "怪异得让人多看两眼，透着说不出的古怪",
+      "imagery": "走在路上突然闻到一股说不上来是什么味的焦糊香，或者看到邻居穿着冬天的羽绒服吃雪糕，那种‘这人/这事儿有点不对劲但又说不上来’的微妙异样感。"
+    },
+    "usages": [
+      {
+        "chunk": "a peculiar smell",
+        "sentence": "There is a peculiar smell coming from the fridge.",
+        "translation": "冰箱里传出一种怪怪的味道。",
+        "role": "形容气味异常"
+      },
+      {
+        "chunk": "feel peculiar",
+        "sentence": "I've been feeling a bit peculiar all day.",
+        "translation": "我一整天都觉得浑身不得劲、怪怪的。",
+        "role": "形容身体状态微妙"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "popular",
+        "tip": "长相有点像，但 popular 是受欢迎的‘大众情人’，peculiar 是古怪的‘怪咖’。"
+      },
+      {
+        "word": "particular",
+        "tip": "不要把词根拼混，peculiar 多了一个‘怪’字音符。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "peculiar",
+        "scenario": "偏向带有神秘色彩或微微不舒服的古怪。"
+      },
+      {
+        "word": "weird",
+        "scenario": "日常口语中最常用的‘怪异、离谱’。"
+      },
+      {
+        "word": "strange",
+        "scenario": "最基础的‘陌生、奇怪’，范围最广。"
+      }
+    ],
+    "memory_hook": "拼写像‘屁区溜儿’，从放屁的奇怪区域溜出来，整个人都变古怪了。",
+    "pos": "adj."
+  },
+  {
+    "id": 2707,
+    "word": "odd",
+    "phonetic": "/ɒd/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "落单的袜子或不对劲的怪事，打破常规",
+      "imagery": "洗衣服时总会少一只的袜子，或者一排整齐的椅子里突然倒插着一把扫帚，那种格格不入、单出来的‘奇特感’。"
+    },
+    "usages": [
+      {
+        "chunk": "an odd number",
+        "sentence": "Three is an odd number.",
+        "translation": "三是一个奇数。",
+        "role": "数学概念：单数"
+      },
+      {
+        "chunk": "find it odd",
+        "sentence": "I find it odd that she didn't call.",
+        "translation": "我觉得她没打电话这事儿挺奇怪的。",
+        "role": "表达主观觉得不对劲"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "old",
+        "tip": "只差一个字母 d 和 l，old 是老的，odd 是奇怪或奇数的。"
+      },
+      {
+        "word": "add",
+        "tip": "add 是双写 d 表示加法，odd 是单 d 表示奇数或奇怪。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "odd",
+        "scenario": "常用来形容行为古怪或数字单双的‘单’。"
+      },
+      {
+        "word": "unusual",
+        "scenario": "中性词，指‘不寻常的、少见的’。"
+      },
+      {
+        "word": "bizarre",
+        "scenario": "程度很深，指荒诞不经、极其离谱的怪。"
+      }
+    ],
+    "memory_hook": "两个d像两只不对称的耳朵，看着就觉得怪怪的（odd）。",
+    "pos": "adj."
+  },
+  {
+    "id": 2708,
+    "word": "specific",
+    "phonetic": "/spəˈsɪfɪk/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "别整虚的，说具体点、指名道姓那种",
+      "imagery": "老板说‘明天开会’你一头雾水；老板说‘明天早上九点在三楼大会议室开产品复盘会’，这就是 specific——精准、毫无废话。"
+    },
+    "usages": [
+      {
+        "chunk": "specific details",
+        "sentence": "Can you give me some specific details?",
+        "translation": "你能给我一些具体的细节吗？",
+        "role": "要求提供详细信息"
+      },
+      {
+        "chunk": "for a specific purpose",
+        "sentence": "This tool was designed for a specific purpose.",
+        "translation": "这个工具是为特定目的设计的。",
+        "role": "限定专属用途"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pacific",
+        "tip": "太平洋（Pacific）开头没有 s，specific 开头有 s（像是在指定某个目标）。"
+      },
+      {
+        "word": "scientific",
+        "tip": "科学的词尾也是 -cific，但前缀是 science，别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "specific",
+        "scenario": "强调点对点的明确、不含糊。"
+      },
+      {
+        "word": "detailed",
+        "scenario": "强调包含了很多细枝末节的内容。"
+      },
+      {
+        "word": "concrete",
+        "scenario": "强调像水泥一样‘具象的、看得见摸得着的’。"
+      }
+    ],
+    "memory_hook": "speci（种类）+ fic（做），做出特定种类的东西，所以是具体的。",
+    "pos": "adj."
+  },
+  {
+    "id": 2709,
+    "word": "specify",
+    "phonetic": "/ˈspesɪfaɪ/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "把话挑明、白纸黑字写死，不给瞎猜留余地",
+      "imagery": "买新手机时，在订单备注栏里一字一句敲下：‘我要128G远峰蓝，必须顺丰包邮’，这就是在 specify（明确规定）。"
+    },
+    "usages": [
+      {
+        "chunk": "specify the time",
+        "sentence": "Please specify the time and place of the meeting.",
+        "translation": "请明确会议的时间和地点。",
+        "role": "动作指令：说清细则"
+      },
+      {
+        "chunk": "as specified",
+        "sentence": "The goods were delivered as specified in the contract.",
+        "translation": "货物已按合同规定（指定的要求）交付。",
+        "role": "契约合规用语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "specialty",
+        "tip": "specialty 是名词‘特产、专长’，specify 是动词‘明确指出’。"
+      },
+      {
+        "word": "satisfy",
+        "tip": "长相都是 -ify 结尾，但 satisfy 是‘满足’，specify 是‘指明’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "specify",
+        "scenario": "正式动词，指书面或口头明确列出要求。"
+      },
+      {
+        "word": "state",
+        "scenario": "陈述，语气较平缓，不一定带强烈的细节限定。"
+      },
+      {
+        "word": "define",
+        "scenario": "下定义，强调划定边界和本质。"
+      }
+    ],
+    "memory_hook": "specific（具体的）加上动词后缀 -fy，变成动词就是‘把话说具体、明确规定’。",
+    "pos": "v."
+  },
+  {
+    "id": 2710,
+    "word": "detail",
+    "phonetic": "/ˈdiːteɪl/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "显微镜底下的边角料，往往决定成败",
+      "imagery": "看一幅油画，远看是风景，拿放大镜凑近看，连花瓣上的露珠脉络都清晰可见，这些微不足道却勾魂摄魄的小地方就是 detail。"
+    },
+    "usages": [
+      {
+        "chunk": "in detail",
+        "sentence": "Let's discuss this project in detail tomorrow.",
+        "translation": "我们明天详细讨论这个项目吧。",
+        "role": "介词短语表深入"
+      },
+      {
+        "chunk": "pay attention to detail",
+        "sentence": "A good designer always pays attention to detail.",
+        "translation": "优秀的设计师总是注重细节。",
+        "role": "职场品质赞美"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "retail",
+        "tip": "retail 是‘零售’，detail 是‘细节’，只差首字母 r 和 d。"
+      },
+      {
+        "word": "data",
+        "tip": "data 是大方向的数据，detail 是里面的微观细节。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "detail",
+        "scenario": "最日常、最万能的‘细节、详情’。"
+      },
+      {
+        "word": "particular",
+        "scenario": "作为名词复数（particulars）时，指详细情况。"
+      },
+      {
+        "word": "nuance",
+        "scenario": "高级词，指语气或外表极其微妙的细微差别。"
+      }
+    ],
+    "memory_hook": "de（向下）+ tail（尾巴），连动物尾巴尖儿上的毛都不放过，这就是扣细节。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2711,
+    "word": "detailed",
+    "phonetic": "/ˈdiːteɪld/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "事无巨细、扒开揉碎了给你讲的",
+      "imagery": "拿到一份旅游攻略，不仅写了去哪，连每个景点的厕所位置、避坑指南、优惠码都罗列得整整四页纸，这就是一份 detailed 的攻略。"
+    },
+    "usages": [
+      {
+        "chunk": "a detailed plan",
+        "sentence": "She presented a detailed plan for the new campaign.",
+        "translation": "她为新活动呈交了一份详细的计划书。",
+        "role": "形容计划严密"
+      },
+      {
+        "chunk": "detailed report",
+        "sentence": "We need a detailed report on the financial loss.",
+        "translation": "我们需要一份关于财务亏损的详尽报告。",
+        "role": "公文写作常用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "detail",
+        "tip": "detail 是名词/动词，加了 -ed 变成形容词‘详细的’。"
+      },
+      {
+        "word": "delayed",
+        "tip": "delayed 是‘延误的’，别把 detailed 读成延误了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "detailed",
+        "scenario": "强调内容多而全、面面俱到。"
+      },
+      {
+        "word": "comprehensive",
+        "scenario": "更书面、更宏大，指包罗万象的‘综合、全面’。"
+      },
+      {
+        "word": "thorough",
+        "scenario": "强调做事彻底、没有遗漏的。"
+      }
+    ],
+    "memory_hook": "detail 加上 ed 变成形容词，浑身长满细节的自然就是‘详细的’。",
+    "pos": "adj."
+  },
+  {
+    "id": 2712,
+    "word": "tailor",
+    "phonetic": "/ˈteɪlər/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "量体裁衣，按你的身材或需求私人订制",
+      "imagery": "老裁缝拿着皮尺在你身上前前后后比划，把宽大的布料一剪一缝，变成一件严丝合缝贴着你身形的西装。"
+    },
+    "usages": [
+      {
+        "chunk": "tailor-made",
+        "sentence": "The course is tailor-made for beginners.",
+        "translation": "这门课程是专为初学者量身定做的。",
+        "role": "高频合成形容词"
+      },
+      {
+        "chunk": "tailor to",
+        "sentence": "We need to tailor our services to customer needs.",
+        "translation": "我们需要调整服务以适应客户的需求。",
+        "role": "动词短语：因人而异调整"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sailor",
+        "tip": "sailor 是开船的水手（s开头的帆船），tailor 是拿尺子的裁缝（t开头的量尺）。"
+      },
+      {
+        "word": "tally",
+        "tip": "长相有点像，但 tally 是记账、点数。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tailor",
+        "scenario": "强调为了迎合特定对象而进行精准修改或设计。"
+      },
+      {
+        "word": "customize",
+        "scenario": "现代科技感更强，常用于‘定制软件、定制汽车’。"
+      },
+      {
+        "word": "adapt",
+        "scenario": "适应、改编，偏向被动或宏观的调整。"
+      }
+    ],
+    "memory_hook": "谐音‘太乐’，衣服让裁缝量体裁衣做出来，穿上身合体得‘太乐’了。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2713,
+    "word": "summary",
+    "phonetic": "/ˈsʌməri/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "长篇大论的浓缩精华，两分钟看完核心",
+      "imagery": "老板开会讲了两小时废话，最后秘书在投影上放出了三行核心要点，全场瞬间清醒，这就是 summary（总结）。"
+    },
+    "usages": [
+      {
+        "chunk": "in summary",
+        "sentence": "In summary, we need to cut costs immediately.",
+        "translation": "总之，我们需要立刻削减成本。",
+        "role": "段落结尾引出总结"
+      },
+      {
+        "chunk": "a brief summary",
+        "sentence": "Can you give me a brief summary of the book?",
+        "translation": "你能给我简单总结一下这本书吗？",
+        "role": "索要简报"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "summer",
+        "tip": "发音几乎一样！但 summer 是夏天，summary 是总结（夏天过完要做个年终总结）。"
+      },
+      {
+        "word": "sympathy",
+        "tip": "不要把 summary 和同情心混为一谈。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "summary",
+        "scenario": "最常用的名词，指文字或讲话的‘总结、概要’。"
+      },
+      {
+        "word": "recap",
+        "scenario": "口语和播客中极常用，指‘快速回顾、划重点’。"
+      },
+      {
+        "word": "abstract",
+        "scenario": "多用于学术论文的‘摘要’。"
+      }
+    ],
+    "memory_hook": "夏天（summer）过完了，老师叫大家写一份暑假生活‘总结’（summary，只差一个r和y的变体）。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 2714,
+    "word": "summarize",
+    "phonetic": "/ˈsʌməraɪz/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "把千头万绪揉成一团，几句话吐出干货",
+      "imagery": "你读了一本五百页的厚书，合上书本，提炼出三条核心金句讲给朋友听，这个提炼的动作就是在 summarize。"
+    },
+    "usages": [
+      {
+        "chunk": "summarize the main points",
+        "sentence": "Let me summarize the main points of today's meeting.",
+        "translation": "让我来总结一下今天会议的要点。",
+        "role": "发言控场标准句"
+      },
+      {
+        "chunk": "to summarize",
+        "sentence": "To summarize, hard work pays off.",
+        "translation": "总而言之，努力终有回报。",
+        "role": "经典收尾句式"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "summary",
+        "tip": "summary 是名词，summarize 是带 -ize 后缀的动词‘去总结’。"
+      },
+      {
+        "word": "sympathize",
+        "tip": "长相都是 -ize 结尾，但 sympathize 是同情，summarize 是总结。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "summarize",
+        "scenario": "最标准的动词，指提取大意并精炼表达。"
+      },
+      {
+        "word": "sum up",
+        "scenario": "极其地道的动词短语，口语中使用频率极高。"
+      },
+      {
+        "word": "outline",
+        "scenario": "侧重于列出框架或大纲式的总结。"
+      }
+    ],
+    "memory_hook": "summary（名词总结）+ ize（动词后缀），合起来就是‘动口去总结’。",
+    "pos": "v."
+  },
+  {
+    "id": 2715,
+    "word": "daily",
+    "phonetic": "/ˈdeɪli/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "太阳升起一次就发生一次的日常节奏感",
+      "imagery": "想象你每天清晨雷打不动地打开家门，从报箱里拿出一份散发着油墨香的新鲜早报，那种一天不落的规律感和重复感。"
+    },
+    "usages": [
+      {
+        "chunk": "daily routine",
+        "sentence": "Going for a morning jog is part of my daily routine.",
+        "translation": "晨跑是我日常生活的一部分。",
+        "role": "固定搭配"
+      },
+      {
+        "chunk": "daily life",
+        "sentence": "Smartphones have become essential in our daily life.",
+        "translation": "智能手机已经成为我们日常生活中的必需品。",
+        "role": "常用短语"
+      },
+      {
+        "chunk": "daily basis",
+        "sentence": "I check my email on a daily basis.",
+        "translation": "我每天都查看电子邮件。",
+        "role": "高频状语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "dairy",
+        "tip": "字母 i 和 r 位置对调。dairy 是牛奶厂或奶制品，千万别把 daily（日常的）错写成喝牛奶。"
+      },
+      {
+        "word": "dally",
+        "tip": "把 i 换成 l。dally 是磨蹭、调情的意思，长相很像但完全是两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "daily",
+        "scenario": "强调每24小时发生一次的高频日常活动"
+      },
+      {
+        "word": "everyday",
+        "scenario": "作为形容词时意为“平常的、普通的”，如 everyday clothes（便服）"
+      },
+      {
+        "word": "routine",
+        "scenario": "更偏向于一成不变的固定程序或生活轨道"
+      }
+    ],
+    "memory_hook": "day（天）加上后缀 -ly 就变成“每天的、日常的”，一天一循环，简单好记。",
+    "pos": "adj. / adv. / n."
+  },
+  {
+    "id": 2716,
+    "word": "during",
+    "phonetic": "/ˈdʊrɪŋ/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "在大事件发生的那段期间内一直待在里面",
+      "imagery": "想象你在看一场激烈的足球比赛，比赛的90分钟就是一段容器，你的呐喊、欢呼和紧张都全部装在这个时间容器之内。"
+    },
+    "usages": [
+      {
+        "chunk": "during the summer",
+        "sentence": "I plan to travel abroad during the summer vacation.",
+        "translation": "我计划在暑假期间出国旅游。",
+        "role": "时间介词短语"
+      },
+      {
+        "chunk": "during the meeting",
+        "sentence": "Please turn off your phone during the meeting.",
+        "translation": "开会期间请关闭手机。",
+        "role": "场景限定"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "duration",
+        "tip": "这是 during 的同源名词形式，表示“持续时间”，长得像但词性不同。"
+      },
+      {
+        "word": "daring",
+        "tip": "字母 u 变成 a。daring 是大胆的、勇敢的，千万别把介词 during 看成形容词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "during",
+        "scenario": "后接具体的事件或持续的一段时期，侧重“在……期间”"
+      },
+      {
+        "word": "throughout",
+        "scenario": "强调动作自始至终贯穿整个时间段，没有中断"
+      },
+      {
+        "word": "while",
+        "scenario": "是连词，后面必须接完整的句子（主谓结构），而 during 后面只能接名词"
+      }
+    ],
+    "memory_hook": "dur 词根有“持续、坚固”的意思（比如 durex）。during 就是在某个持续的过程里面。",
+    "pos": "prep."
+  },
+  {
+    "id": 2717,
+    "word": "period",
+    "phonetic": "/ˈpɪəriəd/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "一段有头有尾、画上句号的完整时间段",
+      "imagery": "想象你在写文章，一段话写完了，在末尾重重地画上一个小圆点（句号）。这个从开头到句号落笔的区间，就是一段完整的时期。"
+    },
+    "usages": [
+      {
+        "chunk": "a critical period",
+        "sentence": "Youth is a critical period in one's personal growth.",
+        "translation": "青年时期是一个人个人成长的关键时期。",
+        "role": "核心名词搭配"
+      },
+      {
+        "chunk": "trial period",
+        "sentence": "The new software offers a 30-day free trial period.",
+        "translation": "这款新软件提供30天的免费试用期。",
+        "role": "商务场景"
+      },
+      {
+        "chunk": "historical period",
+        "sentence": "We are studying this historical period in class.",
+        "translation": "我们正在课堂上学习这个历史时期。",
+        "role": "学术场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "periodic",
+        "tip": "这是 period 的形容词形式（周期的、定期的），多了一个 -ic 后缀。"
+      },
+      {
+        "word": "parrot",
+        "tip": "字母完全不同，但发音有时被中式发音带偏。注意 period 的重音在第一个音节。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "period",
+        "scenario": "泛指任何有明确起止的一段时间或历史时期"
+      },
+      {
+        "word": "phase",
+        "scenario": "侧重于事物发展过程中的某一个“阶段”或“状态”"
+      },
+      {
+        "word": "term",
+        "scenario": "常用于学校的学期或合同的期限"
+      }
+    ],
+    "memory_hook": "peri（周围）+ od（道路）。在周围转完一圈，事情就告一段落，句号一打，就是一个 period。",
+    "pos": "n."
+  },
+  {
+    "id": 2718,
+    "word": "week",
+    "phonetic": "/wiːk/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "从周一到周日那连着的整整七天循环",
+      "imagery": "想象日历上那横着的一排七个格子，你用手指从星期一稳稳地划到星期日，刚好是一整周的长度。"
+    },
+    "usages": [
+      {
+        "chunk": "next week",
+        "sentence": "I have an important presentation next week.",
+        "translation": "我下周有一个重要的演讲。",
+        "role": "时间状语"
+      },
+      {
+        "chunk": "for weeks",
+        "sentence": "I haven't seen him for weeks.",
+        "translation": "我已经好几周没见到他了。",
+        "role": "时间段搭配"
+      },
+      {
+        "chunk": "once a week",
+        "sentence": "We clean the house once a week.",
+        "translation": "我们一周打扫一次房间。",
+        "role": "频率表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "weak",
+        "tip": "同音词！weak 里面有 ea（吃得少就虚弱），week 里面是 ee（双周连在一起）。拼写千万别搞混。"
+      },
+      {
+        "word": "wick",
+        "tip": "蜡烛芯。长相很像，但意思差十万八千里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "week",
+        "scenario": "标准的七天时间单位"
+      },
+      {
+        "word": "weekend",
+        "scenario": "特指周六和周日这两天休息日"
+      }
+    ],
+    "memory_hook": "记住双 e（ee）就像日历上连着的两个工作日，七天连在一起就是 week（周）。",
+    "pos": "n."
+  },
+  {
+    "id": 2719,
+    "word": "weekday",
+    "phonetic": "/ˈwiːkdeɪ/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "闹钟响起、必须早起上班上学的普通工作日",
+      "imagery": "想象周一到周五清晨，街上突然涌现出密密麻麻的上班族和背着书包的学生，大家脚步匆匆地赶地铁，这就是典型的 weekday 氛围。"
+    },
+    "usages": [
+      {
+        "chunk": "on weekdays",
+        "sentence": "I usually wake up at 6:30 AM on weekdays.",
+        "translation": "工作日我通常早上6点半起床。",
+        "role": "高频时间状语"
+      },
+      {
+        "chunk": "weekday rates",
+        "sentence": "Hotel prices are much lower on weekdays.",
+        "translation": "工作日的酒店价格要便宜得多。",
+        "role": "消费场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "weekend",
+        "tip": "别把 weekday（周一至周五的工作日）和 weekend（周末）搞混了，它们俩是截然相反的概念。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weekday",
+        "scenario": "周一至周五的任何一天"
+      },
+      {
+        "word": "workday",
+        "scenario": "强调需要上班干活的日子，有时同义但 weekday 更强调日历属性"
+      }
+    ],
+    "memory_hook": "week（周）+ day（天），拼起来就是“属于工作周的那几天”，即工作日。",
+    "pos": "n."
+  },
+  {
+    "id": 2720,
+    "word": "weekend",
+    "phonetic": "/ˌwiːkˈend/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "辛劳五天后终于迎来的双休日自由时光",
+      "imagery": "想象周五下班打卡的那一刻，你把电脑合上，脑子里瞬间切换到躺在沙发上追剧、吃火锅、睡懒觉的愉快画面，这就是 weekend。"
+    },
+    "usages": [
+      {
+        "chunk": "have a good weekend",
+        "sentence": "Have a good weekend, everyone!",
+        "translation": "大家周末过得愉快！",
+        "role": "日常问候"
+      },
+      {
+        "chunk": "spend the weekend",
+        "sentence": "How are you going to spend the weekend?",
+        "translation": "你打算怎么度过这个周末？",
+        "role": "高频交际"
+      },
+      {
+        "chunk": "weekend getaway",
+        "sentence": "We are planning a weekend getaway to the mountains.",
+        "translation": "我们正计划去山区进行一次周末短途度假。",
+        "role": "休闲搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "weekday",
+        "tip": "词尾一个是 end（末端，即周末），一个是 day（天，即工作日）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weekend",
+        "scenario": "特指周六和周日"
+      },
+      {
+        "word": "days off",
+        "scenario": "泛指任何休息不工作的日子"
+      }
+    ],
+    "memory_hook": "week（周）的 end（末端），一周到了尽头不就是周末吗？",
+    "pos": "n."
+  },
+  {
+    "id": 2721,
+    "word": "weekly",
+    "phonetic": "/ˈwiːkli/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "每七天雷打不动重复一次的规律节奏",
+      "imagery": "想象公司每周一上午雷打不动的那场例会，或者每周五准时送到报箱里的周刊杂质，那种按周循环的规律感。"
+    },
+    "usages": [
+      {
+        "chunk": "weekly report",
+        "sentence": "Don't forget to submit your weekly report by Friday.",
+        "translation": "别忘了在周五前提交你的周报。",
+        "role": "职场高频"
+      },
+      {
+        "chunk": "weekly meeting",
+        "sentence": "We discuss project progress in our weekly meeting.",
+        "translation": "我们在周会上讨论项目进展。",
+        "role": "会议场景"
+      },
+      {
+        "chunk": "weekly allowance",
+        "sentence": "The kids receive a small weekly allowance.",
+        "translation": "孩子们每周领到一点零花钱。",
+        "role": "生活场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "weakly",
+        "tip": "发音一模一样！weakly 是虚弱地（来自 weak），weekly 是每週地（来自 week）。千万别把周报写成“虚弱的报告”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "weekly",
+        "scenario": "每星期一次的"
+      },
+      {
+        "word": "every week",
+        "scenario": "用短语形式表达相同的频率"
+      }
+    ],
+    "memory_hook": "week（周）+ -ly（每一个的），合起来就是“每周一次的”。注意不要和 weakly（虚弱地）混淆。",
+    "pos": "adj. / adv. / n."
+  },
+  {
+    "id": 2722,
+    "word": "tonight",
+    "phonetic": "/təˈnaɪt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "当太阳完全落山、马上要过夜的这个当晚",
+      "imagery": "想象夕阳西下、华灯初上时，你对朋友说：“咱们今晚去吃烧烤吧！”那个即将降临的夜晚就是 tonight。"
+    },
+    "usages": [
+      {
+        "chunk": "tonight's dinner",
+        "sentence": "What's on the menu for tonight's dinner?",
+        "translation": "今晚的晚餐吃什么？",
+        "role": "生活日常"
+      },
+      {
+        "chunk": "stay up tonight",
+        "sentence": "I might stay up tonight to finish my project.",
+        "translation": "我今晚可能会熬夜完成项目。",
+        "role": "动作搭配"
+      },
+      {
+        "chunk": "free tonight",
+        "sentence": "Are you free tonight?",
+        "translation": "你今晚有空吗？",
+        "role": "社交邀约"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tomorrow",
+        "tip": "容易把今晚（tonight）和明天（tomorrow）在口语快说时搞混，注意词根的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tonight",
+        "scenario": "特指今天晚上的这段时间"
+      },
+      {
+        "word": "this evening",
+        "scenario": "稍微正式一点，指今天傍晚或晚上"
+      }
+    ],
+    "memory_hook": "to（在……方向/现在）+ night（夜晚），组合起来就是“在今天这个夜晚”，即今晚。",
+    "pos": "adv. / n."
+  },
+  {
+    "id": 2723,
+    "word": "midnight",
+    "phonetic": "/ˈmɪdnaɪt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "黑夜正中央、万籁俱寂的十二点整",
+      "imagery": "想象外面漆黑一片，墙上的挂钟指针咔哒一声重合在正上方12点，整个世界安静得只能听到自己的呼吸声，这就是午夜。"
+    },
+    "usages": [
+      {
+        "chunk": "at midnight",
+        "sentence": "Cinderella had to return before midnight.",
+        "translation": "灰姑娘必须在午夜之前赶回去。",
+        "role": "时间点搭配"
+      },
+      {
+        "chunk": "midnight oil",
+        "sentence": "He likes to burn the midnight oil while studying.",
+        "translation": "他喜欢深夜开灯刻苦学习（开夜车）。",
+        "role": "习语搭配"
+      },
+      {
+        "chunk": "midnight snack",
+        "sentence": "Eating a midnight snack can lead to weight gain.",
+        "translation": "吃夜宵容易导致体重增加。",
+        "role": "生活场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "midday",
+        "tip": "mid（中间）+ day（白天），是中午，而 midnight 是午夜，注意区分 day 和 night。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "midnight",
+        "scenario": "夜晚十二点整"
+      },
+      {
+        "word": "twelve o'clock",
+        "scenario": "泛指十二点（可能是中午也可能是半夜）"
+      }
+    ],
+    "memory_hook": "mid（中间）+ night（夜晚），黑夜的中间正中央，不就是午夜十二点吗？",
+    "pos": "n."
+  },
+  {
+    "id": 2724,
+    "word": "overnight",
+    "phonetic": "/ˌoʊvərˈnaɪt/",
+    "unit": 55,
+    "core_vibe": {
+      "summary": "睡个觉的功夫，一觉醒来事情就发生了",
+      "imagery": "想象你昨晚种下一颗种子，或者把一篇文章发到网上，睡了个大觉，第二天一早醒来发现它居然发芽了或者火遍全网了，这就是“一夜之间”的神奇魔力。"
+    },
+    "usages": [
+      {
+        "chunk": "overnight success",
+        "sentence": "Nobody becomes an overnight success without hard work.",
+        "translation": "不付出努力，没有人能随随便便一夜成功。",
+        "role": "经典成语"
+      },
+      {
+        "chunk": "stay overnight",
+        "sentence": "You can stay overnight at my place if it rains.",
+        "translation": "如果下雨的话，你可以在我这儿过夜。",
+        "role": "住宿搭配"
+      },
+      {
+        "chunk": "overnight delivery",
+        "sentence": "I need this package sent by overnight delivery.",
+        "translation": "我需要这个包裹隔夜寄到（加急快递）。",
+        "role": "物流场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "overweight",
+        "tip": "把 n 换成 w。overweight 是超重，overnight 是通宵或一夜，别看错字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overnight",
+        "scenario": "强调“在夜间发生”或“一夜之间、突然间”"
+      },
+      {
+        "word": "suddenly",
+        "scenario": "侧重于突发性，没有 overnight 那种伴随夜晚流逝的画面感"
+      }
+    ],
+    "memory_hook": "over（跨越）+ night（夜晚），跨越了整个夜晚，也就是“隔夜的”或“一夜之间”。",
+    "pos": "adv. / adj."
+  }
+]

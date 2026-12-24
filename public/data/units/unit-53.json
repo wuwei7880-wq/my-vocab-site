@@ -998,5 +998,1181 @@
     ],
     "memory_hook": "既能指国家又能指乡下。想象你出了城（count），去看山看水，既到了乡下，也跨过了国家。",
     "pos": "n."
+  },
+  {
+    "id": 2625,
+    "word": "countryside",
+    "phonetic": "/ˈkʌntriˌsaɪd/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "远离城市喧嚣的大片大自然乡野风光。",
+      "imagery": "周末开车逃离水泥森林，摇下车窗迎面扑来的是泥土青草香，满眼望去都是金黄的麦田和零星的农舍。"
+    },
+    "usages": [
+      {
+        "chunk": "in the countryside",
+        "sentence": "I prefer to spend my weekends in the countryside.",
+        "translation": "我更喜欢去乡下度过周末。",
+        "role": "地点状语"
+      },
+      {
+        "chunk": "beautiful countryside",
+        "sentence": "The hotel is surrounded by beautiful countryside.",
+        "translation": "这家酒店被美丽的乡间风光所环绕。",
+        "role": "定语修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "country",
+        "tip": "少了一个 side。country 是国家或乡村的泛称，加上 side 专门指那片乡村旷野。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "countryside",
+        "scenario": "强调大面积的自然乡野和风景。"
+      },
+      {
+        "word": "rural area",
+        "scenario": "偏学术或官方用语，常用于统计和政策报告中。"
+      }
+    ],
+    "memory_hook": "country（国家/乡下）+ side（边），国家的边缘不就是人烟稀少的大自然乡下吗？",
+    "pos": "n."
+  },
+  {
+    "id": 2626,
+    "word": "village",
+    "phonetic": "/ˈvɪlɪdʒ/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "邻里间鸡犬相闻的小聚落村庄。",
+      "imagery": "炊烟袅袅升起，村头的大榕树下坐着摇扇子的老人，几只小狗在狭窄的土路上欢快地跑来跑去。"
+    },
+    "usages": [
+      {
+        "chunk": "a remote village",
+        "sentence": "He was born in a remote mountain village.",
+        "translation": "他出生在一个偏远的小山村。",
+        "role": "宾语补足"
+      },
+      {
+        "chunk": "local village",
+        "sentence": "The local village elders made the decision.",
+        "translation": "当地村里的长老们做出了决定。",
+        "role": "定语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vantage",
+        "tip": "字母相似但含义无关。village 结尾是 lage（像村庄聚集），vantage 是优势。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "village",
+        "scenario": "指规模较小、居民彼此熟悉的聚居村庄。"
+      },
+      {
+        "word": "hamlet",
+        "scenario": "比 village 更小、只有几户人家的村庄或小村社。"
+      }
+    ],
+    "memory_hook": "谐音“微立体”——小村庄就像微缩的立体小社会，大家抬头不见低头见。",
+    "pos": "n."
+  },
+  {
+    "id": 2627,
+    "word": "urban",
+    "phonetic": "/ˈɜːrbən/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "高楼林立、节奏飞快的都市气息。",
+      "imagery": "站在摩天大楼的落地窗前俯瞰车水马龙，霓虹灯闪烁，空气里弥漫着咖啡因和快节奏的压迫感。"
+    },
+    "usages": [
+      {
+        "chunk": "urban life",
+        "sentence": "Many young people enjoy the fast pace of urban life.",
+        "translation": "许多年轻人喜欢都市生活的快节奏。",
+        "role": "主语或宾语"
+      },
+      {
+        "chunk": "urban areas",
+        "sentence": "Traffic congestion is a major problem in urban areas.",
+        "translation": "交通拥堵是城市地区的一个大问题。",
+        "role": "主语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "urbane",
+        "tip": "多了一个 e。urban 是城市的，urbane 指人温文尔雅、温润如玉。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "urban",
+        "scenario": "专指大城市的、都市的。"
+      },
+      {
+        "word": "metropolitan",
+        "scenario": "强调超级大都市、国际大都会级别的。"
+      }
+    ],
+    "memory_hook": "把 ur 想象成 “U are”，你在城市里（urban）过着繁华又忙碌的生活。",
+    "pos": "adj."
+  },
+  {
+    "id": 2628,
+    "word": "urbanize",
+    "phonetic": "/ˈɜːrbənaɪz/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "大片农田变身水泥高楼的城市化进程。",
+      "imagery": "挖掘机轰鸣着推平了菜地，一栋栋商业综合体拔地而起，原本安静的小镇飞速披上了现代化外衣。"
+    },
+    "usages": [
+      {
+        "chunk": "rapidly urbanize",
+        "sentence": "The region continues to urbanize at a stunning speed.",
+        "translation": "该地区正以惊人的速度继续城市化。",
+        "role": "状语修饰动词"
+      },
+      {
+        "chunk": "urbanize rural areas",
+        "sentence": "The government plans to urbanize several rural areas.",
+        "translation": "政府计划将几个农村地区进行城市化改造。",
+        "role": "动宾结构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "organize",
+        "tip": "别和 organize（组织）搞混，urbanize 是 urban（城市）加动词后缀 ize。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "urbanize",
+        "scenario": "指地区或国家向城市化方向发展。"
+      },
+      {
+        "word": "metropolitanize",
+        "scenario": "向更大规模的国际化大都市演变。"
+      }
+    ],
+    "memory_hook": "urban（城市）+ ize（使……化），合起来就是“使之城市化”。",
+    "pos": "v."
+  },
+  {
+    "id": 2629,
+    "word": "urbanization",
+    "phonetic": "/ˌɜːrbənəˈzeɪʃn/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "全社会向城市汇聚的不可逆巨浪。",
+      "imagery": "无数年轻人拖着行李箱从四面八方涌入一线城市，写字楼彻夜灯火通明，城市边界像膨胀的面团一样不断向外扩散。"
+    },
+    "usages": [
+      {
+        "chunk": "rapid urbanization",
+        "sentence": "Rapid urbanization brings both opportunities and challenges.",
+        "translation": "快速的城市化既带来了机遇也带来了挑战。",
+        "role": "主语"
+      },
+      {
+        "chunk": "process of urbanization",
+        "sentence": "We need to manage the process of urbanization wisely.",
+        "translation": "我们需要明智地管理城市化进程。",
+        "role": "介词短语修饰"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "organization",
+        "tip": "词尾虽都是 ation，但前面主干不同。一个是 urban（城市），一个是 organize（组织）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "urbanization",
+        "scenario": "标准的社会学经济学词汇，指城市化现象。"
+      },
+      {
+        "word": "city growth",
+        "scenario": "更通俗、口语化的城市膨胀与增长。"
+      }
+    ],
+    "memory_hook": "urbanize 的名次形式，把动词尾巴变成 ation，定格为城市化这一宏大趋势。",
+    "pos": "n."
+  },
+  {
+    "id": 2630,
+    "word": "rural",
+    "phonetic": "/ˈrʊrəl/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "泥土气息浓厚、节奏缓慢的乡村专属。",
+      "imagery": "清晨公鸡打鸣唤醒薄雾，老农牵着老黄牛走在田埂上，没有车水马龙，只有虫鸣鸟叫的宁静。"
+    },
+    "usages": [
+      {
+        "chunk": "rural development",
+        "sentence": "The government invests heavily in rural development.",
+        "translation": "政府在农村发展上投入了大量资金。",
+        "role": "定语"
+      },
+      {
+        "chunk": "rural community",
+        "sentence": "Everyone knows each other in this tight-knit rural community.",
+        "translation": "在这个联系紧密的乡村社区里，每个人都互相认识。",
+        "role": "定语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "coral",
+        "tip": "首字母不同。rural 开头是 r（像长长的乡村小路），coral 是珊瑚。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rural",
+        "scenario": "标准的形容词，指乡村的、田园的。"
+      },
+      {
+        "word": "rustic",
+        "scenario": "强调质朴的、粗犷的乡村风情（如农家乐风格）。"
+      }
+    ],
+    "memory_hook": "读音像“儒弱的”？不，联想“入日”，日出而作、日落而息的典型乡村生活。",
+    "pos": "adj."
+  },
+  {
+    "id": 2631,
+    "word": "suburb",
+    "phonetic": "/ˈsʌbɜːrb/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "离市中心不远不近、家家户户带小花园的居民区。",
+      "imagery": "一排排整齐的两层独栋别墅，修剪得整整齐齐的草坪上停着私家车，孩子们在安静的街道上踩滑板。"
+    },
+    "usages": [
+      {
+        "chunk": "live in the suburb",
+        "sentence": "They decided to move to the suburb for a quieter life.",
+        "translation": "为了过上更安静的生活，他们决定搬到郊区去。",
+        "role": "动宾结构"
+      },
+      {
+        "chunk": "suburban train",
+        "sentence": "He takes the suburban train to work every morning.",
+        "translation": "他每天早晨坐郊区火车去上班。",
+        "role": "定语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "super",
+        "tip": "形近但意思天差地别。suburb 带有 sub（在……下面/边缘），指城市边缘的郊区。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "suburb",
+        "scenario": "指大城市周边的住宅卫星城或郊区。"
+      },
+      {
+        "word": "outskirts",
+        "scenario": "偏向地理概念上的城市边缘地带。"
+      }
+    ],
+    "memory_hook": "sub（在……下面/边缘）+ urb（城市），紧挨着城市底座边缘的地方，不就是卫星郊区吗？",
+    "pos": "n."
+  },
+  {
+    "id": 2632,
+    "word": "province",
+    "phonetic": "/ˈprɑːvɪns/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "国家下面管辖的大块行政区域（省）。",
+      "imagery": "翻开中国地图，每一块被省界线划定的大色块，比如四川省、广东省，就是承载着几千万人口的行政大省。"
+    },
+    "usages": [
+      {
+        "chunk": "in the province",
+        "sentence": "Tourism is a major industry in this province.",
+        "translation": "旅游业是该省的一大支柱产业。",
+        "role": "地点状语"
+      },
+      {
+        "chunk": "province capital",
+        "sentence": "We are heading to the province capital tomorrow.",
+        "translation": "我们明天出发去省会。",
+        "role": "名词所有格前置"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "provide",
+        "tip": "容易把词尾看错。province 是省份，provide 是提供。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "province",
+        "scenario": "国家下辖的标准行政省份。"
+      },
+      {
+        "word": "state",
+        "scenario": "常用于美国、澳大利亚等联邦制国家的州。"
+      }
+    ],
+    "memory_hook": "pro（向前/赞同）+ vince（征服），当年开疆拓土拿下的每一个大行政区就是省。",
+    "pos": "n."
+  },
+  {
+    "id": 2633,
+    "word": "island",
+    "phonetic": "/ˈaɪlənd/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "四周被蔚蓝海水环抱的世外桃源陆地。",
+      "imagery": "细软的白沙滩上留下一串脚印，海浪轻轻拍打着椰子树，远处只有碧海蓝天，仿佛与世隔绝。"
+    },
+    "usages": [
+      {
+        "chunk": "tropical island",
+        "sentence": "They spent their honeymoon on a tropical island.",
+        "translation": "他们在热带小岛上度过了蜜月。",
+        "role": "定语修饰"
+      },
+      {
+        "chunk": "deserted island",
+        "sentence": "What would you take to a deserted island?",
+        "translation": "如果去一个荒岛，你会带什么东西？",
+        "role": "定语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "iceland",
+        "tip": "注意拼写！island 的 s 不发音，iceland 是冰岛这个国家，千万别写错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "island",
+        "scenario": "四面环水的普通岛屿。"
+      },
+      {
+        "word": "islet",
+        "scenario": "指面积很小的屿或小岛。"
+      }
+    ],
+    "memory_hook": "中间的 s 绝对不发音！记住它是“爱（i）土地（land）”被水包围的地方，就是岛屿。",
+    "pos": "n."
+  },
+  {
+    "id": 2634,
+    "word": "landlord",
+    "phonetic": "/ˈlændlɔːrd/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "掌握房契、每月催收租金的房东大人。",
+      "imagery": "月初微信弹出一条消息：“该交房租了哈。”那个拿着钥匙、掌握你房子生杀大权的男人/女人就是房东。"
+    },
+    "usages": [
+      {
+        "chunk": "strict landlord",
+        "sentence": "Our landlord is very strict about keeping the place clean.",
+        "translation": "我们的房东对保持屋子清洁这事要求很严格。",
+        "role": "主语"
+      },
+      {
+        "chunk": "pay the landlord",
+        "sentence": "Don't forget to pay the landlord by Friday.",
+        "translation": "别忘了在周五前把房租付给房东。",
+        "role": "动宾结构"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "landmark",
+        "tip": "前半部分一样（land）。landmark 是地标，landlord 是地主/房东。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "landlord",
+        "scenario": "指房屋的出租人、房东，也指拥有大量土地的地主。"
+      },
+      {
+        "word": "property owner",
+        "scenario": "偏商业或正式的物业产权所有人。"
+      }
+    ],
+    "memory_hook": "land（土地/房子）+ lord（领主/主人），拥有这片土地或房子的人，不就是收租的房东吗？",
+    "pos": "n."
+  },
+  {
+    "id": 2635,
+    "word": "landlady",
+    "phonetic": "/ˈlændˌleɪdi/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "手握你房租生死大权的房东太太。",
+      "imagery": "想象一个戴着围裙、拿着账本站在门口的包租婆，每个月准时收租，顺便检查你有没有偷偷养猫。"
+    },
+    "usages": [
+      {
+        "chunk": "strict landlady",
+        "sentence": "Our strict landlady raised the rent again this month.",
+        "translation": "我们严厉的房东太太这个月又涨房租了。",
+        "role": "日常吐槽"
+      },
+      {
+        "chunk": "talk to the landlady",
+        "sentence": "You need to talk to the landlady about the leaking tap.",
+        "translation": "你得去和房东太太谈谈水龙头漏水的事。",
+        "role": "报修沟通"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "landlord",
+        "tip": "lord 是男领主/男房东，lady 是女房东，注意性别后缀的替换。"
+      },
+      {
+        "word": "landscape",
+        "tip": "虽然前半部分都是 land，但 landscape 指风景，landlady 指人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "landlady",
+        "scenario": "特指女性房东或女房东兼旅馆老板娘。"
+      },
+      {
+        "word": "landlord",
+        "scenario": "泛指房东，不论男女，也可以指大地主。"
+      },
+      {
+        "word": "owner",
+        "scenario": "更偏向房产的法律所有人，不一定直接管理出租。"
+      }
+    ],
+    "memory_hook": "land（土地、房子）加 lady（女士），合起来就是管这块地和房子的女老大——房东太太。",
+    "pos": "n."
+  },
+  {
+    "id": 2636,
+    "word": "continent",
+    "phonetic": "/ˈkɒntɪnənt/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "地球上连成一大片的陆地大洲。",
+      "imagery": "把地球仪转到平面，那几个超级巨大的、手拉手连在一起的陆地板块，就是大洲。"
+    },
+    "usages": [
+      {
+        "chunk": "across the continent",
+        "sentence": "They drove all the way across the continent.",
+        "translation": "他们一路开车横跨了整个大洲。",
+        "role": "长途旅行"
+      },
+      {
+        "chunk": "the European continent",
+        "sentence": "Cultural ties connect the island nation to the European continent.",
+        "translation": "文化纽带将这个岛国与欧洲大陆紧密相连。",
+        "role": "地理描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "continuous",
+        "tip": "长得极像，但 continuous 是形容词“连续不断的”，注意结尾是 ous。"
+      },
+      {
+        "word": "content",
+        "tip": "虽然拼写少了几字母，但 content 是“内容”或“满足的”，完全两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "continent",
+        "scenario": "指地球上的七大洲等大型陆地实体。"
+      },
+      {
+        "word": "mainland",
+        "scenario": "相对于周围岛屿而言的大陆本土。"
+      },
+      {
+        "word": "landmass",
+        "scenario": "更偏向纯地理或地质学概念的大片陆地。"
+      }
+    ],
+    "memory_hook": "contain（包含）的变体，大陆就是把无数的山川河流全都‘包含’在内的大地盘。",
+    "pos": "n."
+  },
+  {
+    "id": 2637,
+    "word": "enter",
+    "phonetic": "/ˈentə(r)/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "迈腿走进某个空间或系统里。",
+      "imagery": "推开咖啡馆的玻璃门，或者在电脑键盘上敲击回车，把脚踏进去或把信息输进去。"
+    },
+    "usages": [
+      {
+        "chunk": "enter the room",
+        "sentence": "Please knock before you enter the room.",
+        "translation": "进房间之前请先敲门。",
+        "role": "日常行为"
+      },
+      {
+        "chunk": "enter a password",
+        "sentence": "You need to enter a password to unlock the phone.",
+        "translation": "你需要输入密码才能解锁手机。",
+        "role": "数码操作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "entire",
+        "tip": "字母顺序容易眼花，entire 是“整个的”，enter 是“进入”。"
+      },
+      {
+        "word": "center",
+        "tip": "都有 n-t-e-r 结尾，但 center 是中心，enter 是进入。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "enter",
+        "scenario": "最标准的“进入”，物理空间和抽象系统（如数据、比赛）均可。"
+      },
+      {
+        "word": "go into",
+        "scenario": "口语中更常用的“走进去”，语气比 enter 随意。"
+      },
+      {
+        "word": "step into",
+        "scenario": "带有明显抬脚迈步动作的进入，画面感极强。"
+      }
+    ],
+    "memory_hook": "en（进入）+ ter，想象你踩着特制的门槛踏进新世界，这就是 enter。",
+    "pos": "v."
+  },
+  {
+    "id": 2638,
+    "word": "entrance",
+    "phonetic": "/ˈentrəns/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "供人进出的那道门或大门口。",
+      "imagery": "去商场时看到头顶写着‘Entrance’的那个闪闪发光的大门，大家都在那里排队往里涌。"
+    },
+    "usages": [
+      {
+        "chunk": "main entrance",
+        "sentence": "We will meet at the main entrance of the museum.",
+        "translation": "我们在博物馆的正门碰头。",
+        "role": "约见面地点"
+      },
+      {
+        "chunk": "entrance exam",
+        "sentence": "She is studying hard for the college entrance exam.",
+        "translation": "她正在为大学入学考试刻苦学习。",
+        "role": "教育场景"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "entrust",
+        "tip": "前缀都是 entr，但 trust 是信任，entrance 是门。"
+      },
+      {
+        "word": "extrance",
+        "tip": "注意没有这个词，不要受 exit 或 extra 的干扰拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "entrance",
+        "scenario": "最通用的入口、大门。"
+      },
+      {
+        "word": "entry",
+        "scenario": "可以指入口，但更常指条目、参赛或进入的行为。"
+      },
+      {
+        "word": "way in",
+        "scenario": "口语化表达，指‘进去的路’。"
+      }
+    ],
+    "memory_hook": "enter（进入）加名词后缀 ance，变成了‘进门的地方’——入口。",
+    "pos": "n."
+  },
+  {
+    "id": 2639,
+    "word": "entry",
+    "phonetic": "/ˈentri/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "小到日记本的一行字，大到参赛报名的那次动作。",
+      "imagery": "你在字典里查到一个新词写在小本本上，或者在网站表格里填好个人信息点击提交，这每一笔都叫 entry。"
+    },
+    "usages": [
+      {
+        "chunk": "diary entry",
+        "sentence": "Today's diary entry is about her new pet dog.",
+        "translation": "今天的日记内容是关于她新养的宠物狗的。",
+        "role": "日常书写"
+      },
+      {
+        "chunk": "free entry",
+        "sentence": "The art gallery offers free entry on Tuesdays.",
+        "translation": "这家美术馆周二免费入场。",
+        "role": "活动福利"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "entropy",
+        "tip": "物理词汇‘熵’，千万别把 entry 和它搞混了。"
+      },
+      {
+        "word": "entirely",
+        "tip": "副词‘完全地’，和 entry 毫无亲戚关系。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "entry",
+        "scenario": "指日记条目、词典词条、或者获准进入/参赛。"
+      },
+      {
+        "word": "item",
+        "scenario": "清单里的单项、条目。"
+      },
+      {
+        "word": "submission",
+        "scenario": "提交上去的作品或表格文件。"
+      }
+    ],
+    "memory_hook": "enter 变个身加 ry，不仅能指‘进入’这个行为，还能指你记下的‘每一个条目’。",
+    "pos": "n."
+  },
+  {
+    "id": 2640,
+    "word": "permanent",
+    "phonetic": "/ˈpɜːmənənt/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "打算一辈子不换、永远生效的永久性状态。",
+      "imagery": "纹身店里扎进皮肤洗不掉的墨水，或者是签了十年铁饭碗的长期合同，主打一个‘地久天长’。"
+    },
+    "usages": [
+      {
+        "chunk": "permanent job",
+        "sentence": "He is hoping to get a permanent job after the internship.",
+        "translation": "他希望能通过实习转正，拿到一份长期的正式工作。",
+        "role": "职场规划"
+      },
+      {
+        "chunk": "permanent damage",
+        "sentence": "Loud noises can cause permanent damage to your hearing.",
+        "translation": "刺耳的噪音会对你的听力造成不可逆的永久损伤。",
+        "role": "健康警告"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "prominent",
+        "tip": "拼写只差中间一个元母，prominent 是突出的、杰出的，permanent 是永久的。"
+      },
+      {
+        "word": "perishable",
+        "tip": "意思完全相反，perishable 指易腐烂的食物。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "permanent",
+        "scenario": "永久的、长期不变的。"
+      },
+      {
+        "word": "lasting",
+        "scenario": "强调能持续很长时间、给人深刻印象的。"
+      },
+      {
+        "word": "eternal",
+        "scenario": "永恒的，多用于文学或抽象概念（如 eternal love）。"
+      }
+    ],
+    "memory_hook": "per（始终）+ man（人）+ ent，人一直都在，所以关系是‘永久的’。",
+    "pos": "adj."
+  },
+  {
+    "id": 2641,
+    "word": "potential",
+    "phonetic": "/pəˈtenʃl/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "目前还没完全爆发、但体内藏着无限可能的潜力。",
+      "imagery": "一个穿着破旧运动鞋的瘦高个男孩，在野球场上轻轻一跃就扣了篮，所有人都在他身上看到了巨星的潜力。"
+    },
+    "usages": [
+      {
+        "chunk": "full potential",
+        "sentence": "Teachers should help students reach their full potential.",
+        "translation": "老师应该帮助学生发挥出他们的全部潜能。",
+        "role": "教育理念"
+      },
+      {
+        "chunk": "potential customer",
+        "sentence": "We are calling to pitch our new service to potential customers.",
+        "translation": "我们打电话向潜在客户推销我们的新服务。",
+        "role": "销售业务"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "patient",
+        "tip": "虽然都有 t 和 i，但 patient 是病人或耐心的，potential 是潜力。"
+      },
+      {
+        "word": "essential",
+        "tip": "后缀都是 ential，但 essential 是必不可少的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "potential",
+        "scenario": "作名词指潜力，作形容词指潜在的、可能发生的。"
+      },
+      {
+        "word": "possible",
+        "scenario": "仅仅是可能的，不带有‘未来能变强’的成长意味。"
+      },
+      {
+        "word": "promising",
+        "scenario": "形容人或事物很有前途、大有希望。"
+      }
+    ],
+    "memory_hook": "谐音‘破天者’，有潜力打破天花板的人，就是潜力股。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 2642,
+    "word": "spot",
+    "phonetic": "/spɒt/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "地图上的一个小圆点，或者一眼精准锁定的那个地方/人。",
+      "imagery": "白色衬衫上不小心滴到的一小团咖啡渍，或者你在茫茫人海中一眼‘揪出’老朋友的那个高光瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "on the spot",
+        "sentence": "He had to make a decision right on the spot.",
+        "translation": "他不得不当场立刻做出决定。",
+        "role": "紧急应对"
+      },
+      {
+        "chunk": "nice spot",
+        "sentence": "This quiet park is a really nice spot for a picnic.",
+        "translation": "这个安静的公园是个野餐的好地方。",
+        "role": "休闲推荐"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "slot",
+        "tip": "把首字母 s 改成 sl 就成了狭长的‘狭缝、槽’，spot 是圆点或地点。"
+      },
+      {
+        "word": "sport",
+        "tip": "sport 比 spot 多了一个 r，千万别把运动写成了斑点。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spot",
+        "scenario": "日常口语中指某个具体地点、斑点，或动词‘发现’。"
+      },
+      {
+        "word": "place",
+        "scenario": "更宏观的‘地方’，不如 spot 具体精确定位。"
+      },
+      {
+        "word": "location",
+        "scenario": "偏正式的地理位置或拍摄场地。"
+      }
+    ],
+    "memory_hook": "看到衣服上有个斑点（spot），你‘啪’地用手指头定点戳上去（spot 发现）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2643,
+    "word": "plot",
+    "phonetic": "/plɒt/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "小说里九曲回肠的剧情脉络，或者是偷偷摸摸策划的阴谋。",
+      "imagery": "反派角色深夜在昏暗的地下室里，在一张密密麻麻的地图上画圈圈，策划着一场惊天大阴谋。"
+    },
+    "usages": [
+      {
+        "chunk": "plot twist",
+        "sentence": "The movie ended with an unexpected plot twist.",
+        "translation": "电影以一个意想不到的剧情反转结束。",
+        "role": "观影评价"
+      },
+      {
+        "chunk": "garden plot",
+        "sentence": "They bought a small plot of land to grow vegetables.",
+        "translation": "他们买了一小块地用来种蔬菜。",
+        "role": "生活种植"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pot",
+        "tip": "少了一个字母 l，pot 是锅，plot 是剧情或地块。"
+      },
+      {
+        "word": "plate",
+        "tip": "plate 是盘子，千万别把 plot（剧情/阴谋）和盘子混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "plot",
+        "scenario": "指故事主线情节，或背后密谋的计划。"
+      },
+      {
+        "word": "storyline",
+        "scenario": "纯指影视剧、小说故事的发展线索。"
+      },
+      {
+        "word": "scheme",
+        "scenario": "偏向贬义的阴谋、诡计。"
+      }
+    ],
+    "memory_hook": "p（泼）+ lot（许多），在故事里泼出超多反转套路，这就是 plot（剧情）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2644,
+    "word": "stain",
+    "phonetic": "/steɪn/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "洗也洗不干净、让人头疼的顽固污渍。",
+      "imagery": "白衬衫胸前不小心滴落的红酒渍，或者木桌上擦不掉的陈年茶印，看着就让人想叹气。"
+    },
+    "usages": [
+      {
+        "chunk": "remove a stain",
+        "sentence": "Lemon juice can help remove a tough ink stain.",
+        "translation": "柠檬汁有助于去除顽固的墨水渍。",
+        "role": "生活小窍门"
+      },
+      {
+        "chunk": "stain the carpet",
+        "sentence": "Don't eat chocolate on the sofa, you might stain the carpet.",
+        "translation": "别在沙发上吃巧克力，你可能会弄脏地毯。",
+        "role": "家长唠叨"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "strain",
+        "tip": "多了一个 r，strain 是拉伤、筋疲力尽，stain 是污渍。"
+      },
+      {
+        "word": "stay",
+        "tip": "stay 是停留，stain 是留下了洗不掉的脏印子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stain",
+        "scenario": "指难以清除的污迹、污点（物理或名誉上的）。"
+      },
+      {
+        "word": "spot",
+        "scenario": "比较好清理的小斑点、小污点。"
+      },
+      {
+        "word": "mark",
+        "scenario": "泛指任何痕迹，中性词，不一定是脏污。"
+      }
+    ],
+    "memory_hook": "stain 听起来像‘死贴’，脏东西死死贴在衣服上，变成洗不掉的污渍。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 2645,
+    "word": "fluent",
+    "phonetic": "/ˈfluːənt/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "像水流一样顺畅无阻地表达或运转。",
+      "imagery": "想象清澈的泉水在溪流里毫无阻碍地哗啦啦流淌，说话和语言就像这股水一样，字词连着往外蹦，中间完全不卡壳。"
+    },
+    "usages": [
+      {
+        "chunk": "fluent in English",
+        "sentence": "She is fluent in both English and Mandarin.",
+        "translation": "她英语和普通话都说得很流利。",
+        "role": "语言熟练"
+      },
+      {
+        "chunk": "a fluent design",
+        "sentence": "The website features a fluent navigation system.",
+        "translation": "该网站具有流畅的导航系统。",
+        "role": "动作顺畅"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fluence",
+        "tip": "结尾是名词后缀 -ence，表示“通量、流”；而 fluent 是形容词。"
+      },
+      {
+        "word": "fluent",
+        "tip": "里面藏着词根 flu（流），联想 fluid（液体）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fluent",
+        "scenario": "指语言或动作像水流般自然顺畅。"
+      },
+      {
+        "word": "proficient",
+        "scenario": "强调通过练习达到的熟练与精通，偏专业技术。"
+      }
+    ],
+    "memory_hook": "词根 flu（流）+ ent（形容词后缀，正在……的）= 像水一样流出来的，形容语言或动作无比流利顺畅。",
+    "pos": "adj."
+  },
+  {
+    "id": 2646,
+    "word": "fluently",
+    "phonetic": "/ˈfluːəntli/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "以行云流水般的速度和语感做某事。",
+      "imagery": "听母语者聊天时，嘴皮子像抹了油一样飞速运转，噼里啪啦一气呵成，听不出一丝一毫的磕巴。"
+    },
+    "usages": [
+      {
+        "chunk": "speak fluently",
+        "sentence": "If you practice daily, you will speak English fluently.",
+        "translation": "如果你每天练习，你就能把英语说得很流利。",
+        "role": "熟练表达"
+      },
+      {
+        "chunk": "read fluently",
+        "sentence": "The child is now able to read fluently.",
+        "translation": "这孩子现在能够流利地阅读了。",
+        "role": "顺畅动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "frequently",
+        "tip": "容易和表示“频繁”的 frequently 混淆，注意 fluent 里面有流动的 flu。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fluently",
+        "scenario": "侧重语言表达的连贯、不卡壳。"
+      },
+      {
+        "word": "smoothly",
+        "scenario": "泛指一切事情或动作的进展非常顺利、没有阻碍。"
+      }
+    ],
+    "memory_hook": "在 fluent 后面直接加副词后缀 -ly，变成副词，专门用来修饰“说、读、写”得很流利。",
+    "pos": "adv."
+  },
+  {
+    "id": 2647,
+    "word": "smooth",
+    "phonetic": "/smuːð/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "表面没有疙瘩，或者过程极其顺当。",
+      "imagery": "用手抚摸一块被打磨得发亮的鹅卵石，或者刚抹过黄油的吐司面包，丝滑无比，没有任何阻碍感。"
+    },
+    "usages": [
+      {
+        "chunk": "smooth surface",
+        "sentence": "Glass has a very smooth surface.",
+        "translation": "玻璃的表面非常光滑。",
+        "role": "触感平滑"
+      },
+      {
+        "chunk": "smooth transition",
+        "sentence": "We need a smooth transition of power.",
+        "translation": "我们需要权力的平稳过渡。",
+        "role": "过程顺利"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sooth",
+        "tip": "少了一个 m，sooth 是古英语“真实、安慰”的意思（衍生出 soothe 安慰）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "smooth",
+        "scenario": "强调触感平滑或计划推进毫无波折。"
+      },
+      {
+        "word": "even",
+        "scenario": "指表面平坦、均匀，没有高低起伏。"
+      }
+    ],
+    "memory_hook": "读音就像“死木子”在冰面上滑过，又顺又滑。记住它既能形容实物摸着滑，也能形容事情办得顺。",
+    "pos": "adj."
+  },
+  {
+    "id": 2648,
+    "word": "agent",
+    "phonetic": "/ˈeɪdʒənt/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "拿人钱财、替人办事的中间人或特工。",
+      "imagery": "电影里戴墨镜的007特工，或者坐在电话旁帮你谈片酬的明星经纪人，他们都在幕后代表别人处理各种关键事务。"
+    },
+    "usages": [
+      {
+        "chunk": "real estate agent",
+        "sentence": "She works as a real estate agent.",
+        "translation": "她是一名房地产经纪人。",
+        "role": "行业代理"
+      },
+      {
+        "chunk": "secret agent",
+        "sentence": "The secret agent intercepted the message.",
+        "translation": "秘密特工拦截了这条消息。",
+        "role": "特工人员"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "agenda",
+        "tip": "多了一个 da，指的是会议“议程”，不要和 agent（代理人）弄混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "agent",
+        "scenario": "侧重代办业务的经纪人或代表官方的特工。"
+      },
+      {
+        "word": "representative",
+        "scenario": "正规的大型商业代表或代言人，偏正式。"
+      }
+    ],
+    "memory_hook": "ag（做）+ ent（人）= 做事的人。专门代别人去跑腿、谈业务或执行任务的“代理人/特工”。",
+    "pos": "n."
+  },
+  {
+    "id": 2649,
+    "word": "agency",
+    "phonetic": "/ˈeɪdʒənsi/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "一群代理人凑在一起开的机构或事务所。",
+      "imagery": "写字楼里挂着某某广告公司、旅游代理公司牌子的办公室，里面坐满了帮你处理具体业务的工作人员。"
+    },
+    "usages": [
+      {
+        "chunk": "travel agency",
+        "sentence": "We booked our flights through a travel agency.",
+        "translation": "我们通过一家旅行社预订了机票。",
+        "role": "服务机构"
+      },
+      {
+        "chunk": "advertising agency",
+        "sentence": "He got a job at a creative advertising agency.",
+        "translation": "他在一家创意广告公司找到了一份工作。",
+        "role": "公司企业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "agenda",
+        "tip": "词形相似但后缀不同，agency 是机构，agenda 是议程。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "agency",
+        "scenario": "通常指提供特定服务的专门机构、事务所。"
+      },
+      {
+        "word": "bureau",
+        "scenario": "常指政府部门或官方局、署。"
+      }
+    ],
+    "memory_hook": "agent（代理人）去掉 t 加上 -cy 后缀，变成了由这些人组成的“代理机构、局、社”。",
+    "pos": "n."
+  },
+  {
+    "id": 2650,
+    "word": "include",
+    "phonetic": "/ɪnˈkluːd/",
+    "unit": 53,
+    "core_vibe": {
+      "summary": "把某样东西圈进自己的大本营里。",
+      "imagery": "你买了一个超大的盲盒套装，打开后发现里面不仅有主体公仔，连隐藏款小配件也被一把搂进盒子里打包带走了。"
+    },
+    "usages": [
+      {
+        "chunk": "include tax",
+        "sentence": "The price includes all taxes and service fees.",
+        "translation": "这个价格包含了所有税费和服务费。",
+        "role": "包含在内"
+      },
+      {
+        "chunk": "include me",
+        "sentence": "Please include me in the project team.",
+        "translation": "请把我也算进项目团队里。",
+        "role": "纳入其中"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "conclude",
+        "tip": "前缀换成了 con-，意思是“推断、总结、结束”，不要和 include 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "include",
+        "scenario": "作为整体的一部分将其包含进来。"
+      },
+      {
+        "word": "contain",
+        "scenario": "强调容器内部装有什么东西或成分。"
+      }
+    ],
+    "memory_hook": "in（往里）+ clude（关闭、锁住）= 把……锁在里面，也就是“包含、把……算作一部分”。",
+    "pos": "v."
   }
 ]
