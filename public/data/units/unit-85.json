@@ -2042,5 +2042,219 @@
     ],
     "memory_hook": "up（向上）+ right（笔直/正确），向上且直，人当然就又直立又正直啦。",
     "pos": "adj. / adv."
+  },
+  {
+    "id": 4246,
+    "word": "upwards",
+    "phonetic": "/ˈʌpwədz/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "朝着天空或更高的数字方向不断延伸。",
+      "imagery": "想象你在山坡上放飞一只彩色气球，它咕噜噜地往上飘，越飞越高，数字或高度都在往上走。"
+    },
+    "usages": [
+      {
+        "chunk": "upwards of",
+        "sentence": "The project will cost upwards of ten million dollars.",
+        "translation": "这个项目将耗资一千万美元以上。",
+        "role": "表示超过"
+      },
+      {
+        "chunk": "drift upwards",
+        "sentence": "Smoke began to drift upwards into the sky.",
+        "translation": "烟雾开始向空中飘去。",
+        "role": "方向动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "backward",
+        "tip": "结尾带s表示方向的副词延伸，而backward指倒退，注意词尾和方向区别。"
+      },
+      {
+        "word": "upward",
+        "tip": "upward通常作形容词或副词，而upwards带s更常作为纯副词使用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "upward",
+        "scenario": "可以互换，但upward常作形容词修饰名词。"
+      },
+      {
+        "word": "higher",
+        "scenario": "更口语化，直接指更高的位置。"
+      }
+    ],
+    "memory_hook": "up（向上）+ wards（向着……方向），合起来就是向着高处不断延伸。",
+    "pos": "adv."
+  },
+  {
+    "id": 4247,
+    "word": "TV",
+    "phonetic": "/ˌtiːˈviː/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "发光的方盒子，连接客厅与外部世界的娱乐窗口。",
+      "imagery": "晚上全家人盘腿坐在沙发上，盯着客厅那个闪烁着画面和声音的屏幕看电视剧或新闻。"
+    },
+    "usages": [
+      {
+        "chunk": "watch TV",
+        "sentence": "The kids are sitting on the floor watching TV.",
+        "translation": "孩子们正坐在地板上看电视。",
+        "role": "日常动作"
+      },
+      {
+        "chunk": "on TV",
+        "sentence": "Did you see that amazing goal on TV last night?",
+        "translation": "你昨晚在电视上看到那个精彩的进球了吗？",
+        "role": "媒介渠道"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pc",
+        "tip": "同为两个字母的缩写，pc指个人电脑，tv指电视。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "television",
+        "scenario": "TV的全称，更正式一点，但口语中几乎都用TV。"
+      },
+      {
+        "word": "screen",
+        "scenario": "泛指屏幕，包含手机电脑等。"
+      }
+    ],
+    "memory_hook": "television的缩写，念头一到电视机，直接说TV最省事。",
+    "pos": "n."
+  },
+  {
+    "id": 4248,
+    "word": "utmost",
+    "phonetic": "/ˈʌtməʊst/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "油箱见底前的最后一滴力气，极限的程度。",
+      "imagery": "拔河比赛的最后一秒，所有人脸红脖子粗，把吃奶的劲都用出来了，这就是到了极限。"
+    },
+    "usages": [
+      {
+        "chunk": "with the utmost care",
+        "sentence": "Please handle this fragile vase with the utmost care.",
+        "translation": "请极其小心地处理这个易碎的花瓶。",
+        "role": "表示程度最高"
+      },
+      {
+        "chunk": "do one's utmost",
+        "sentence": "We will do our utmost to resolve this issue.",
+        "translation": "我们将尽最大努力解决这个问题。",
+        "role": "竭尽全力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "almost",
+        "tip": "长相极其相似，但almost是“几乎”，utmost是“极度的、最大的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "maximum",
+        "scenario": "侧重物理或数学上的最大值。"
+      },
+      {
+        "word": "extreme",
+        "scenario": "侧重极端的程度。"
+      }
+    ],
+    "memory_hook": "ut（谐音“屋顶”）+ most（最），站在屋顶的最顶端，就是达到了极限。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 4249,
+    "word": "used",
+    "phonetic": "/juːzd/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "别人盘过、留下使用痕迹的二手货。",
+      "imagery": "你去二手市场淘到一本学长用过的旧书，书角卷起，里面还有密密麻麻的荧光笔笔记。"
+    },
+    "usages": [
+      {
+        "chunk": "used car",
+        "sentence": "He bought a reliable used car to save money.",
+        "translation": "他买了一辆可靠的二手车来省钱。",
+        "role": "二手商品"
+      },
+      {
+        "chunk": "be used to",
+        "sentence": "I am used to getting up early in the morning.",
+        "translation": "我习惯了早起。",
+        "role": "习惯于"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "useful",
+        "tip": "useful是“有用的”，而used是“旧的、用过的”或“习惯的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "second-hand",
+        "scenario": "更直观地指二手物品。"
+      },
+      {
+        "word": "pre-owned",
+        "scenario": "商家营销时常用的委婉说法，指二手但成色好。"
+      }
+    ],
+    "memory_hook": "use的过去分词，被用过了不就是二手的吗？",
+    "pos": "adj."
+  },
+  {
+    "id": 4250,
+    "word": "tropical",
+    "phonetic": "/ˈtrɒpɪkl/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "椰风海韵、闷热潮湿的热带风情。",
+      "imagery": "你穿着大花衬衫躺在三亚的海滩上，头顶巨大的椰子树，吹着湿热的海风，手捧一个冰镇椰青。"
+    },
+    "usages": [
+      {
+        "chunk": "tropical rain forest",
+        "sentence": "The Amazon is the largest tropical rain forest in the world.",
+        "translation": "亚马逊是世界上最大的热带雨林。",
+        "role": "地理生态"
+      },
+      {
+        "chunk": "tropical fruit",
+        "sentence": "Mangos and pineapples are delicious tropical fruits.",
+        "translation": "芒果和菠萝是美味的热带水果。",
+        "role": "特色物产"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "typical",
+        "tip": "典型与热带，别看字母只差一个r和p，意思天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "equatorial",
+        "scenario": "更偏地理学术，指赤道附近的。"
+      },
+      {
+        "word": "hot and humid",
+        "scenario": "口语化描述热带的气候特征。"
+      }
+    ],
+    "memory_hook": "tropi（回归线）+ cal（形容词后缀），夹在两条回归线中间的地方不就是热带嘛。",
+    "pos": "adj."
   }
 ]

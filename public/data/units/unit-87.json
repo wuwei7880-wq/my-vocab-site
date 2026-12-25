@@ -1,0 +1,1972 @@
+[
+  {
+    "id": 4301,
+    "word": "tomorrow",
+    "phonetic": "/təˈmɑːroʊ/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "今天还没过完，那充满无限可能与拖延借口的“明天”。",
+      "imagery": "当你想偷懒时，脑海里闪过的那个万能词。老板让你加班，你笑着说：“明天做吧！”仿佛所有的烦恼和计划都能顺理成章地推到明天。"
+    },
+    "usages": [
+      {
+        "chunk": "until tomorrow",
+        "sentence": "Let's call it a day and finish the rest of the work tomorrow.",
+        "translation": "今天就到这吧，剩下的工作明天再干。",
+        "role": "时间推延"
+      },
+      {
+        "chunk": "tomorrow morning",
+        "sentence": "We have an important client meeting scheduled for tomorrow morning.",
+        "translation": "我们明天早上安排了一场重要的客户会议。",
+        "role": "具体时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tomorow",
+        "tip": "常见拼写错误，注意中间必须是双写rr（orrow），像滚雪球一样。"
+      },
+      {
+        "word": "tonight",
+        "tip": "tonight是今晚，tomorrow是明天，前缀都是to-开头。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "the next day",
+        "scenario": "用于过去时态中的“第二天/次日”，而tomorrow纯粹指未来的明天。"
+      },
+      {
+        "word": "future",
+        "scenario": "指更宏大、更长远的时间概念（未来），而tomorrow就指明天一天。"
+      }
+    ],
+    "memory_hook": "拆解记忆：to（向着）+ morrow（早晨），朝着下一个早晨走去，不就是“明天”吗？",
+    "pos": "adv. / n."
+  },
+  {
+    "id": 4302,
+    "word": "tongue",
+    "phonetic": "/tʌŋ/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "嘴里灵活软烂、既管品尝美食又负责口吐莲花的舌头。",
+      "imagery": "吃火锅时涮得脆嫩的鸭肠毛肚旁边，那块时刻在嘴里搅动、说话发音甚至舔冰淇淋时必不可少的主角——舌头。"
+    },
+    "usages": [
+      {
+        "chunk": "bite your tongue",
+        "sentence": "I wanted to argue back, but I decided to bite my tongue to keep the peace.",
+        "translation": "我本想顶嘴，但为了维持和平，我还是决定把话咽回去。",
+        "role": "忍住不说"
+      },
+      {
+        "chunk": "native tongue",
+        "sentence": "No matter how fluent you are in English, your native tongue always feels the most natural.",
+        "translation": "不管你的英语多流利，你的母语总是感觉最自然。",
+        "role": "母语母音"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tounge",
+        "tip": "经典的拼写陷阱！千万别把u和n写反了，正确拼法是tongue（尾巴是ue）。"
+      },
+      {
+        "word": "tune",
+        "tip": "tune是曲调，舌头是tongue，发音和拼写完全不同但容易眼花。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "language",
+        "scenario": "当表示“语言、腔调”时，language更正式，而tongue常用于“mother tongue（母语）”。"
+      },
+      {
+        "word": "speech",
+        "scenario": "侧重说话的能力或发表的演讲，不指器官。"
+      }
+    ],
+    "memory_hook": "防错口诀：舌头（tongue）拼写很“奇葩”，中间n和g别颠倒，最后一定带ue。",
+    "pos": "n."
+  },
+  {
+    "id": 4303,
+    "word": "whenever",
+    "phonetic": "/wenˈevər/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "无论是哪个时间点，只要那个时刻一到，就必然发生。",
+      "imagery": "像手机设置的无敌闹钟，或者妈妈对你的承诺：“无论你什么时候饿了、受委屈了，家的大门随时为你敞开。”"
+    },
+    "usages": [
+      {
+        "chunk": "whenever you're ready",
+        "sentence": "We can start the presentation whenever you're ready, no rush.",
+        "translation": "只要你准备好了，我们随时可以开始演示，不急。",
+        "role": "时间自由"
+      },
+      {
+        "chunk": "whenever possible",
+        "sentence": "Try to use public transportation whenever possible to reduce carbon emissions.",
+        "translation": "只要有可能，尽量乘坐公共交通以减少碳排放。",
+        "role": "条件允许"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wherever",
+        "tip": "where是地点（无论哪里），when是时间（无论何时），千万别混淆。"
+      },
+      {
+        "word": "however",
+        "tip": "however是转折（然而），whenever是时间状语（无论何时）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "at any time",
+        "scenario": "直接表达“在任何时候”，更书面直白。"
+      },
+      {
+        "word": "every time",
+        "scenario": "强调“每一次当……的时候”，带有规律性重复意味。"
+      }
+    ],
+    "memory_hook": "when（什么时候）+ ever（无论），组合起来就是“无论什么时候，只要你来”。",
+    "pos": "conj. / adv."
+  },
+  {
+    "id": 4304,
+    "word": "voice",
+    "phonetic": "/vɔɪs/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "从喉咙里震动发出的声音，或者你内心真实的想法与态度。",
+      "imagery": "微信语音条里那熟悉的磁性嗓音；或者在会议上大家都不敢说话时，你勇敢举手、把内心的真实诉求大声表达出来的那个“声音”。"
+    },
+    "usages": [
+      {
+        "chunk": "raise your voice",
+        "sentence": "There is no need to raise your voice; I can hear you perfectly well.",
+        "translation": "没必要提高音量，我听得一清二楚。",
+        "role": "提高嗓门"
+      },
+      {
+        "chunk": "voice your opinion",
+        "sentence": "Employees are encouraged to voice their opinions during the weekly meetings.",
+        "translation": "鼓励员工在每周例会上大胆表达自己的意见。",
+        "role": "表达心声"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "choice",
+        "tip": "只差一个首字母！ch是选择，v是声音。别把“做选择”写成“发声音”。"
+      },
+      {
+        "word": "noise",
+        "tip": "noise是嘈杂噪音，voice通常指有意义的人声或好听的嗓音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sound",
+        "scenario": "泛指听到的任何声音（如风声、机器声），不特指人类声带发出的嗓音。"
+      },
+      {
+        "word": "opinion",
+        "scenario": "当voice引申为“意见、发言权”时，与opinion意思相近。"
+      }
+    ],
+    "memory_hook": "用v（胜利的手势V）发出自信的声音（voice），在人群中勇敢发声！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4305,
+    "word": "wheat",
+    "phonetic": "/wiːt/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "金灿灿、压弯了腰，磨成面粉用来做面包面条的麦子。",
+      "imagery": "秋天北方一望无际的华北平原上，微风吹过，成片沉甸甸的小麦随风起伏，宛如金色的海洋，那是北方人面食的灵魂根基。"
+    },
+    "usages": [
+      {
+        "chunk": "wheat field",
+        "sentence": "The painting captures a breathtaking sunset over a golden wheat field.",
+        "translation": "这幅画捕捉到了金色麦田上令人惊叹的落日美景。",
+        "role": "自然风景"
+      },
+      {
+        "chunk": "whole wheat bread",
+        "sentence": "Eating whole wheat bread is a great way to add more fiber to your diet.",
+        "translation": "吃全麦面包是给饮食增加膳食纤维的好方法。",
+        "role": "健康食品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "white",
+        "tip": "white是白色，wheat是小麦。两者的元音字母组合完全不同（i-t对e-a-t）。"
+      },
+      {
+        "word": "heat",
+        "tip": "heat是热量，把h换成w就是小麦wheat，可以联想“小麦在热烈的阳光下成熟”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grain",
+        "scenario": "泛指各种“谷物、颗粒”，如大米、玉米、小麦的总称。"
+      },
+      {
+        "word": "corn",
+        "scenario": "美式英语中常指玉米，英式英语中则泛指谷物。"
+      }
+    ],
+    "memory_hook": "谐音梗/画面记忆：金色的wheat（麦子）在热（heat）带阳光下成熟，变成白（white）面粉。",
+    "pos": "n."
+  },
+  {
+    "id": 4306,
+    "word": "today",
+    "phonetic": "/təˈdeɪ/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "就是此时此刻的今天，只有当下的这一天",
+      "imagery": "你站在巨大的日历前，一把撕掉昨天的旧纸，大大的红字‘今天’正对你的双眼，提醒你把握当下。"
+    },
+    "usages": [
+      {
+        "chunk": "live for today",
+        "sentence": "We should always live for today instead of worrying too much about tomorrow.",
+        "translation": "我们应该活在当下，而不是过度担忧明天。",
+        "role": "享受当下"
+      },
+      {
+        "chunk": "as of today",
+        "sentence": "As of today, the new traffic rules are officially in effect.",
+        "translation": "从今天起，新的交通规则正式生效。",
+        "role": "从今日起"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tonight",
+        "tip": "多了一个 night，意思是今天晚上，不要把今天和今晚混淆了。"
+      },
+      {
+        "word": "totally",
+        "tip": "虽然前半部分像，但意思是完全地，词根完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "today",
+        "scenario": "最日常的今天，指代今天这整个24小时。"
+      },
+      {
+        "word": "present day",
+        "scenario": "侧重现代、当今这个时代，比today更宏观。"
+      }
+    ],
+    "memory_hook": "to（向着）+ day（天），向着今天走来，不就是今天吗？",
+    "pos": "n. / adv."
+  },
+  {
+    "id": 4307,
+    "word": "vapor",
+    "phonetic": "/ˈveɪpər/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "看得见却抓不住的虚无气雾",
+      "imagery": "冬天你大口喘气时嘴里冒出的白烟，或者刚烧开的水壶嘴喷出的滚烫水汽，一晃眼就消散在空气里。"
+    },
+    "usages": [
+      {
+        "chunk": "water vapor",
+        "sentence": "Clouds are formed when water vapor in the air cools down.",
+        "translation": "当空气中的水蒸气冷却时，就形成了云。",
+        "role": "水蒸气"
+      },
+      {
+        "chunk": "vanish into vapor",
+        "sentence": "His grand plans seemed to vanish into vapor overnight.",
+        "translation": "他那宏伟的计划似乎在一夜之间化为乌有。",
+        "role": "化为乌有"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "paper",
+        "tip": "把 v 换成 p 就成了纸（paper），别把冒出的蒸汽看成是纸张。"
+      },
+      {
+        "word": "vigor",
+        "tip": "只差一个字母，vigor 是活力、精力，vapor 是气雾，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vapor",
+        "scenario": "特指液体或固体受热后蒸发出来的气体。"
+      },
+      {
+        "word": "steam",
+        "scenario": "指水沸腾时产生的高温白汽，比vapor更具体。"
+      },
+      {
+        "word": "mist",
+        "scenario": "指空气中悬浮的细小水滴，像薄雾一样。"
+      }
+    ],
+    "memory_hook": "联想 vape（电子烟），抽电子烟吐出来的就是 vapor（烟雾/气雾）。",
+    "pos": "n."
+  },
+  {
+    "id": 4308,
+    "word": "volleyball",
+    "phonetic": "/ˈvɑːlibɔːl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "在空中飞来飞去、绝不落地的大气球运动",
+      "imagery": "阳光沙滩上，两队人隔着一张网，高高跃起狠狠把球拍向对方场地，大家一起追着一颗球跑。"
+    },
+    "usages": [
+      {
+        "chunk": "play volleyball",
+        "sentence": "Do you want to play volleyball at the beach this weekend?",
+        "translation": "这周末你想去沙滩打排球吗？",
+        "role": "体育活动"
+      },
+      {
+        "chunk": "volleyball match",
+        "sentence": "The national women's volleyball match was incredibly thrilling.",
+        "translation": "那场女排比赛真是扣人心弦。",
+        "role": "排球比赛"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "basketball",
+        "tip": "都是 ball 结尾，前面一个是 basket（篮筐），排球则是 volley（截击）。"
+      },
+      {
+        "word": "football",
+        "tip": "足式足球，foot 是脚，volley 是空中击球，运动方式完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "volleyball",
+        "scenario": "标准的室内或沙滩排球运动。"
+      }
+    ],
+    "memory_hook": "volley（空中击球）+ ball（球），在空中飞来飞去打来打去的球，就是排球。",
+    "pos": "n."
+  },
+  {
+    "id": 4309,
+    "word": "tobacco",
+    "phonetic": "/təˈbækoʊ/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "能让人上瘾、点燃冒烟的苦涩叶子",
+      "imagery": "金黄色的烟叶堆在农场里，散发着刺鼻的特殊气味，被卷进烟卷里一点点燃烧。"
+    },
+    "usages": [
+      {
+        "chunk": "tobacco product",
+        "sentence": "Smoking tobacco is harmful to almost every organ in the body.",
+        "translation": "吸食烟草制品对身体几乎每个器官都有害。",
+        "role": "烟草制品"
+      },
+      {
+        "chunk": "tobacco industry",
+        "sentence": "Governments impose heavy taxes on the tobacco industry.",
+        "translation": "政府对烟草行业征收重税。",
+        "role": "烟草行业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tomato",
+        "tip": "拼写长得很像，但 tomato 是红红的西红柿，tobacco 是用来抽的烟草。"
+      },
+      {
+        "word": "taboo",
+        "tip": "读音相似，taboo 是禁忌，tobacco 是烟草，注意字母b和c的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tobacco",
+        "scenario": "指未加工或加工后的烟草原料及植物本身。"
+      },
+      {
+        "word": "weed",
+        "scenario": "口语中常用来指大麻，带点俚语色彩。"
+      }
+    ],
+    "memory_hook": "土拨鼠（toba）抽雪茄（cco），谐音‘土拔草’，烟草植物就是从地里拔出来的。",
+    "pos": "n."
+  },
+  {
+    "id": 4310,
+    "word": "uncle",
+    "phonetic": "/ˈʌŋkl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "逢年过节总爱塞零花钱的亲切长辈",
+      "imagery": "微胖、带着慈祥微笑的叔叔伯伯，每次见面都会热情地拍拍你的肩膀问你长高了没。"
+    },
+    "usages": [
+      {
+        "chunk": "my uncle",
+        "sentence": "My uncle works as an engineer in a big car company.",
+        "translation": "我的叔叔在一家大汽车公司当工程师。",
+        "role": "亲属称呼"
+      },
+      {
+        "chunk": "uncle Sam",
+        "sentence": "Uncle Sam wants you to pay your taxes on time.",
+        "translation": "山姆大叔（美国政府）要你按时交税。",
+        "role": "美国代称"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ankle",
+        "tip": "把 u 换成 a 就成了脚踝（ankle），走路扭到的是 ankle 不是 uncle。"
+      },
+      {
+        "word": "uncles",
+        "tip": "复数形式直接加s，注意不要写成双写字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "uncle",
+        "scenario": "对叔叔、伯伯、姑父、姨父的统称。"
+      },
+      {
+        "word": "aunt",
+        "scenario": "对应的女性长辈，即阿姨、姑姑、舅妈。"
+      }
+    ],
+    "memory_hook": "安哥（uncle），安稳的哥，就是家里让人安心的叔叔、伯伯。",
+    "pos": "n."
+  },
+  {
+    "id": 4311,
+    "word": "viewpoint",
+    "phonetic": "/ˈvjuːpɔɪnt/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "你站在哪个位置、朝哪个方向看世界的视角",
+      "imagery": "高山之巅的观景台，你站在这里向远处眺望，眼前的风景因为你的站位而变得与众不同。"
+    },
+    "usages": [
+      {
+        "chunk": "from my viewpoint",
+        "sentence": "From my viewpoint, honesty is the most important trait in a friend.",
+        "translation": "在我看来，诚实是朋友身上最重要的品质。",
+        "role": "依我之见"
+      },
+      {
+        "chunk": "different viewpoint",
+        "sentence": "We should learn to respect people with a different viewpoint.",
+        "translation": "我们应该学会尊重持有不同观点的人。",
+        "role": "不同观点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "checkpoint",
+        "tip": "都是 point 结尾，check 是检查站，view 是观点，看清前缀。"
+      },
+      {
+        "word": "breakpoint",
+        "tip": "编程里的断点，和表达看法的 viewpoint 完全风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "viewpoint",
+        "scenario": "强调看问题时所处的位置和视角。"
+      },
+      {
+        "word": "opinion",
+        "scenario": "更偏向个人的主观想法和态度。"
+      },
+      {
+        "word": "perspective",
+        "scenario": "偏向深思熟虑后形成的宏观全局看法。"
+      }
+    ],
+    "memory_hook": "view（看）+ point（点），看东西的一个个落脚点，就是你的观点。",
+    "pos": "n."
+  },
+  {
+    "id": 4312,
+    "word": "tire",
+    "phonetic": "/ˈtaɪər/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "要么是车轮外圈那层黑橡胶，要么是累得精疲力竭的状态",
+      "imagery": "高速路上卡车那滚烫厚重的轮胎，或者深夜加班到眼皮打架、恨不得直接倒地大睡的你。"
+    },
+    "usages": [
+      {
+        "chunk": "flat tire",
+        "sentence": "We had to stop on the side of the road because of a flat tire.",
+        "translation": "因为车胎瘪了，我们不得不把车停在路边。",
+        "role": "车胎爆了"
+      },
+      {
+        "chunk": "never tire of",
+        "sentence": "I will never tire of listening to this beautiful song.",
+        "translation": "我听这首动听的歌怎么也听不腻。",
+        "role": "乐此不疲"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tier",
+        "tip": "读音一样，但 tier 是层级（如蛋糕塔的层），不要和车胎或疲劳混淆。"
+      },
+      {
+        "word": "fire",
+        "tip": "首字母不同，fire 是火，tire 是轮胎或劳累。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tire",
+        "scenario": "动词时指让人感到疲惫、精疲力竭。"
+      },
+      {
+        "word": "exhaust",
+        "scenario": "比 tire 程度更深，指彻底被榨干最后一丝力气。"
+      },
+      {
+        "word": "fatigue",
+        "scenario": "多用作名词，指长期的慢性疲劳和倦怠。"
+      }
+    ],
+    "memory_hook": "汽车跑长途累坏了轮胎（tire），人跑长途也累得想罢工（tire）。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4313,
+    "word": "ton",
+    "phonetic": "/tʌn/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "重得让人直不起腰的超级大分量",
+      "imagery": "一辆满载货物的重型卡车从你身边驶过，那种沉甸甸、压迫感十足的一吨重量。"
+    },
+    "usages": [
+      {
+        "chunk": "a ton of",
+        "sentence": "I have a ton of homework to finish before Monday.",
+        "translation": "我在周一前有一大堆（成吨的）作业要写。",
+        "role": "极多、大量"
+      },
+      {
+        "chunk": "weight tons",
+        "sentence": "The giant whale weighs several tons.",
+        "translation": "这条巨鲸重达好几吨。",
+        "role": "重量单位"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tone",
+        "tip": "多了一个 e，tone 是语气或色调，ton 是沉重的吨。"
+      },
+      {
+        "word": "turn",
+        "tip": "形状有点像，turn 是转弯，ton 是吨，千万别看走眼。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "ton",
+        "scenario": "标准的重量单位，口语中也常泛指巨量。"
+      },
+      {
+        "word": "mass",
+        "scenario": "物理上的质量，或指一大团、一大块东西。"
+      }
+    ],
+    "memory_hook": "太重（tai zhong）了，谐音就是 ton（吨），重到像扛了一吨石头。",
+    "pos": "n."
+  },
+  {
+    "id": 4314,
+    "word": "waitress",
+    "phonetic": "/ˈweɪtrəs/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "餐厅里端茶送水、笑容甜美的女服务员",
+      "imagery": "她手里稳稳托着冒着热气的托盘，在热闹的餐桌间穿梭，亲切地问你合不合胃口。"
+    },
+    "usages": [
+      {
+        "chunk": "friendly waitress",
+        "sentence": "The waitress recommended the special seafood pasta of the day.",
+        "translation": "女服务员推荐了今天特供的海鲜意面。",
+        "role": "女服务员"
+      },
+      {
+        "chunk": "tip the waitress",
+        "sentence": "We left a generous tip for the hardworking waitress.",
+        "translation": "我们给这位勤劳的女服务员留了一笔丰厚的小费。",
+        "role": "给小费"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "waiter",
+        "tip": "去掉后缀 -ress 就成了男服务员 waiter，注意性别后缀的区别。"
+      },
+      {
+        "word": "witness",
+        "tip": "长得很像，witness 是目击证人，waitress 是端盘子的服务员。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "waitress",
+        "scenario": "特指女性服务员。"
+      },
+      {
+        "word": "server",
+        "scenario": "现代更常用、更中性且不分性别的服务员称呼。"
+      }
+    ],
+    "memory_hook": "wait（等待）+ t + ress（女性后缀），在餐厅里一直等候客人点单的女性，就是女服务员。",
+    "pos": "n."
+  },
+  {
+    "id": 4315,
+    "word": "torch",
+    "phonetic": "/tɔːrtʃ/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "驱散黑暗、带来光明与希望的火把",
+      "imagery": "古老的石洞里，一个人高举着燃烧的木制火把，昏黄的火光把潮湿的岩壁照得通亮。"
+    },
+    "usages": [
+      {
+        "chunk": "olympic torch",
+        "sentence": "The Olympic torch relay brings people from all over the world together.",
+        "translation": "奥运火炬传递把世界各地的人们连结在了一起。",
+        "role": "奥运火炬"
+      },
+      {
+        "chunk": "carry the torch",
+        "sentence": "She decided to carry the torch for environmental protection.",
+        "translation": "她决定继承环保事业的火炬（肩负重任）。",
+        "role": "继承火炬/事业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "touch",
+        "tip": "把 r 换成 u 就成了触摸（touch），火把（torch）里必须卷着一卷火（r）。"
+      },
+      {
+        "word": "tortoise",
+        "tip": "前缀长得像乌龟（tortoise），但后面完全不同，别把火把认成乌龟。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "torch",
+        "scenario": "英式英语中指手电筒，美式中多指燃烧的火把。"
+      },
+      {
+        "word": "flashlight",
+        "scenario": "美式英语中专指现代的手电筒。"
+      }
+    ],
+    "memory_hook": "脱去（to）衣服去烤火（rch），手里高举的就是燃烧的火把（torch）。",
+    "pos": "n."
+  },
+  {
+    "id": 4316,
+    "word": "while",
+    "phonetic": "/waɪl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "在……期间或同时，也常用来形成鲜明的对比",
+      "imagery": "就像你一边走在林荫道上，手里边吃着冰淇淋，两件事在同一个时间段里慢悠悠地并排发生。"
+    },
+    "usages": [
+      {
+        "chunk": "for a while",
+        "sentence": "Can you wait for me here for a while?",
+        "translation": "你能在这里等我一会儿吗？",
+        "role": "表示一段时间"
+      },
+      {
+        "chunk": "while others",
+        "sentence": "Some people love running while others prefer swimming.",
+        "translation": "有些人喜欢跑步，而其他人则更喜欢游泳。",
+        "role": "表示对比"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wheel",
+        "tip": "多了两个ee，指汽车的“车轮”，而while是“当……时”或“一会儿”。"
+      },
+      {
+        "word": "white",
+        "tip": "t和l的差别，white是“白色”，while是连词“当……时候”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "during",
+        "scenario": "后面直接跟名词，表示在某个时期内。"
+      },
+      {
+        "word": "meanwhile",
+        "scenario": "作为副词，强调与此同时，通常单独作状语。"
+      }
+    ],
+    "memory_hook": "联想白（white）走了一会儿（while），时间就悄悄溜走了。",
+    "pos": "conj. / n."
+  },
+  {
+    "id": 4317,
+    "word": "without",
+    "phonetic": "/wɪðˈaʊt/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "身边缺了某样东西，心里空落落的没有着落",
+      "imagery": "就像你出门吃火锅却发现没有带手机，那种两手空空、心里没底又无依无靠的状态。"
+    },
+    "usages": [
+      {
+        "chunk": "without saying a word",
+        "sentence": "He left the room without saying a word.",
+        "translation": "他一句话也没说就离开房间了。",
+        "role": "表示伴随状态"
+      },
+      {
+        "chunk": "live without",
+        "sentence": "I cannot live without my morning coffee.",
+        "translation": "我的早晨咖啡一天都不能少。",
+        "role": "表示没有某物无法生活"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "within",
+        "tip": "out变成in，意思直接反过来，from“没有”变成“在……之内”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lacking",
+        "scenario": "形容词性质，侧重于缺乏某种必需品。"
+      },
+      {
+        "word": "minus",
+        "scenario": "口语中常用来表示减去或缺少某物。"
+      }
+    ],
+    "memory_hook": "with（带有）加上out（外面），好东西都在外面，自己手里一点没有，就是“没有”。",
+    "pos": "prep."
+  },
+  {
+    "id": 4318,
+    "word": "tube",
+    "phonetic": "/tuːb/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "长长的圆管子，能装牙膏也能通地铁",
+      "imagery": "脑子里浮现出一支被你快捏扁的牙膏，或者伦敦那四通八达、像管子一样的地下铁隧道。"
+    },
+    "usages": [
+      {
+        "chunk": "toothpaste tube",
+        "sentence": "Squeeze the tube from the bottom.",
+        "translation": "从底部开始挤牙膏管。",
+        "role": "软管容器"
+      },
+      {
+        "chunk": "the Tube",
+        "sentence": "Let us take the Tube to central London.",
+        "translation": "我们坐地铁去伦敦市中心吧。",
+        "role": "伦敦地铁的昵称"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "cube",
+        "tip": "首字母c变成t，cube是四四方方的“立方体”，tube是圆筒“管子”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pipe",
+        "scenario": "通常指硬质的管道，用来通水、气等。"
+      },
+      {
+        "word": "subway",
+        "scenario": "美国对地铁的通用称呼，对应英国的Tube。"
+      }
+    ],
+    "memory_hook": "tu发音像“图”，be像“杯”，像个长筒杯一样的管子就是tube。",
+    "pos": "n."
+  },
+  {
+    "id": 4319,
+    "word": "wish",
+    "phonetic": "/wɪʃ/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "心里直犯嘀咕的美好愿望，巴不得它马上实现",
+      "imagery": "就像你在生日蛋糕前闭上眼睛，双手合十，对着烛光默默许下今年暴富的愿望。"
+    },
+    "usages": [
+      {
+        "chunk": "wish someone well",
+        "sentence": "I wish you well in your new job.",
+        "translation": "祝你在新工作一切顺利。",
+        "role": "表达良好祝愿"
+      },
+      {
+        "chunk": "make a wish",
+        "sentence": "Close your eyes and make a wish.",
+        "translation": "闭上眼睛许个愿吧。",
+        "role": "许愿动作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "fish",
+        "tip": "f换成w，fish是水里的“鱼”，wish是心里的“愿望”。"
+      },
+      {
+        "word": "wash",
+        "tip": "i变成a，wash是“洗涤”，wish是“希望”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hope",
+        "scenario": "更有可能实现的期待，不像wish有时带有假设语气。"
+      },
+      {
+        "word": "desire",
+        "scenario": "更强烈、更赤裸的渴望与欲望。"
+      }
+    ],
+    "memory_hook": "看流星划过时，心里大喊一句“喂！死火（wish谐音）？不对，是许愿！”",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4320,
+    "word": "virus",
+    "phonetic": "/ˈvaɪrəs/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "肉眼看不见的隐形破坏分子，专搞破坏",
+      "imagery": "就像电脑屏幕突然弹出的骇客骷髅头，或者感冒时你鼻涕一把、浑身无力的痛苦病菌。"
+    },
+    "usages": [
+      {
+        "chunk": "computer virus",
+        "sentence": "My laptop got a virus and crashed.",
+        "translation": "我的笔记本电脑中毒死机了。",
+        "role": "电脑病毒"
+      },
+      {
+        "chunk": "spread like a virus",
+        "sentence": "The funny video spread like a virus online.",
+        "translation": "这个搞笑视频在网上病毒式传播。",
+        "role": "比喻传播极快"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "various",
+        "tip": "字母顺序容易眼花，various意思是“各种各样的”，virus是“病毒”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bug",
+        "scenario": "多指软件里的小程序漏洞或昆虫，语气较轻。"
+      },
+      {
+        "word": "germ",
+        "scenario": "泛指日常生活中导致生病的细菌或微生物。"
+      }
+    ],
+    "memory_hook": "“歪了（vi）的乳鸽（rus）”含有病毒，吃了要生病。",
+    "pos": "n."
+  },
+  {
+    "id": 4321,
+    "word": "tower",
+    "phonetic": "/ˈtaʊə(r)/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "高高耸立的巨型建筑，直插云霄很有压迫感",
+      "imagery": "抬头看那座高耸入云的电视塔，脖子都要酸了，它傲视群雄地站在城市中央。"
+    },
+    "usages": [
+      {
+        "chunk": "Eiffel Tower",
+        "sentence": "Thousands of tourists visit the Eiffel Tower daily.",
+        "translation": "每天都有成千上万的游客参观埃菲尔铁塔。",
+        "role": "著名地标"
+      },
+      {
+        "chunk": "tower over",
+        "sentence": "He towers over all his classmates.",
+        "translation": "他的身高比所有同班同学都高出一截。",
+        "role": "高出许多"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "towel",
+        "tip": "结尾是el，指洗脸用的“毛巾”，而tower是高高的“塔”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "skyscraper",
+        "scenario": "特指现代摩天大楼，比tower更强调商业办公属性。"
+      },
+      {
+        "word": "column",
+        "scenario": "指柱状的结构，不如tower高大宏伟。"
+      }
+    ],
+    "memory_hook": "“套娃（tower）”一个叠一个，就像建塔一样越堆越高。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4322,
+    "word": "worst",
+    "phonetic": "/wɜːst/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "底线被彻底击穿，再也没有比这更糟糕的了",
+      "imagery": "就像你期末考试考了全班倒数第一，外面还偏偏下着暴雨，钱包又丢了的至暗时刻。"
+    },
+    "usages": [
+      {
+        "chunk": "at worst",
+        "sentence": "At worst, we can just take a bus.",
+        "translation": "最坏的情况，我们大不了坐公交车去。",
+        "role": "最坏打底"
+      },
+      {
+        "chunk": "the worst case",
+        "sentence": "Let us prepare for the worst case.",
+        "translation": "让我们为最坏的情况做准备吧。",
+        "role": "最坏情况"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "worse",
+        "tip": "少了个t，worse是“更坏”（两者比较），worst是“最坏”（全场垫底）。"
+      },
+      {
+        "word": "first",
+        "tip": "f换成w，first是“第一”，worst是“倒数第一”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lowest",
+        "scenario": "指位置或标准降到了最低点。"
+      },
+      {
+        "word": "bottom",
+        "scenario": "指处于事物的最底层。"
+      }
+    ],
+    "memory_hook": "发音像“窝死特”，在最糟糕的窝里憋屈死了，绝对是最差的（worst）。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 4323,
+    "word": "wipe",
+    "phonetic": "/waɪp/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "拿布或手用力一抹，把脏东西彻底擦干净",
+      "imagery": "就像你吃完油腻的火锅，抽出一张纸巾在嘴巴上狠狠一抹，瞬间清爽干净。"
+    },
+    "usages": [
+      {
+        "chunk": "wipe the table",
+        "sentence": "Could you help me wipe the table?",
+        "translation": "你能帮我擦一下桌子吗？",
+        "role": "擦拭动作"
+      },
+      {
+        "chunk": "wipe out",
+        "sentence": "The storm wiped out the entire crop.",
+        "translation": "这场暴风雨摧毁了所有的庄稼。",
+        "role": "彻底消灭"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wine",
+        "tip": "p换成n，wine是让人陶醉的“红酒”，wipe是搞卫生的“擦”。"
+      },
+      {
+        "word": "pipe",
+        "tip": "w换成p，pipe是“管子”，wipe是“擦拭”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "clean",
+        "scenario": "泛指清理，不一定强调“用布抹”这个动作。"
+      },
+      {
+        "word": "brush",
+        "scenario": "指用刷子扫去灰尘，手法不同于wipe。"
+      }
+    ],
+    "memory_hook": "歪铺（wipe）地上的水，赶紧拿布去擦干净。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4324,
+    "word": "twentieth",
+    "phonetic": "/ˈtwentɪəθ/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "排在第二十个的那个，不多不少刚刚好",
+      "imagery": "就像你在长长的排队队伍里，无聊地数着号码牌，终于数到了第20个数字。"
+    },
+    "usages": [
+      {
+        "chunk": "the twentieth century",
+        "sentence": "Many great inventions appeared in the twentieth century.",
+        "translation": "许多伟大的发明出现在二十世纪。",
+        "role": "世纪表达"
+      },
+      {
+        "chunk": "twentieth floor",
+        "sentence": "His office is on the twentieth floor.",
+        "translation": "他的办公室在二十楼。",
+        "role": "楼层顺序"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "twenty",
+        "tip": "twenty是基数词“二十”，后面加th变成顺序的“第二十”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "20th",
+        "scenario": "书面和数字表达中最常见的缩写形式。"
+      }
+    ],
+    "memory_hook": "twenty（二十）去（ti）死（th），把二十结尾改掉就成了第二十。",
+    "pos": "num."
+  },
+  {
+    "id": 4325,
+    "word": "wind",
+    "phonetic": "/wɪnd/ /waɪnd/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "既是吹过耳边的风，也能指弯弯曲曲缠绕",
+      "imagery": "名次读/wɪnd/时是迎面吹乱你头发的清风；动词读/waɪnd/时像一条盘山公路弯弯绕绕向上爬。"
+    },
+    "usages": [
+      {
+        "chunk": "strong wind",
+        "sentence": "The strong wind blew my hat away.",
+        "translation": "大风把我的帽子刮跑了。",
+        "role": "自然风"
+      },
+      {
+        "chunk": "wind down",
+        "sentence": "Listen to soft music to wind down after work.",
+        "translation": "下班后听听轻音乐来放松解压。",
+        "role": "放松休息"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "window",
+        "tip": "window比wind多了一个ow，意思是“窗户”，风就是从window吹进来的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "breeze",
+        "scenario": "指让人感到舒适的微风，比wind更温柔。"
+      },
+      {
+        "word": "twist",
+        "scenario": "当wind表示盘旋缠绕时，和twist意思相近。"
+      }
+    ],
+    "memory_hook": "“温的（wind）”风吹在脸上很舒服；另外当动词时，弯弯曲曲像条蛇在盘绕。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4326,
+    "word": "torture",
+    "phonetic": "/ˈtɔːrtʃər/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "肉体或精神上的极度折磨与煎熬",
+      "imagery": "想象一个人被绑在刑具上受刑，每一秒都是无尽的痛苦，那种度日如年的感觉就是肉体和精神的双重折磨。"
+    },
+    "usages": [
+      {
+        "chunk": "physical torture",
+        "sentence": "He suffered years of physical torture in prison.",
+        "translation": "他在监狱里遭受了多年的身体折磨。",
+        "role": "肉体痛苦"
+      },
+      {
+        "chunk": "torture to watch",
+        "sentence": "Watching our team lose the game was absolute torture.",
+        "translation": "看着我们的队伍输掉比赛简直是一种煎熬。",
+        "role": "精神煎熬"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ture",
+        "tip": "torture中间多了一个r和t，注意不要把发音拼漏了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "torment",
+        "scenario": "更偏向精神上的痛苦和心理折磨"
+      },
+      {
+        "word": "suffering",
+        "scenario": "最普通的受苦、痛苦，不一定是故意折磨"
+      }
+    ],
+    "memory_hook": "联想“拖(tor)去(ture)刑场”——被拖去刑场受尽折磨。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4327,
+    "word": "tremble",
+    "phonetic": "/ˈtrembəl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "因为害怕、寒冷或激动而浑身发抖",
+      "imagery": "站在冬天的雪地里，寒风刺骨，你冻得直哆嗦；或者面对凶狠的恶霸时，双腿忍不住地筛糠发抖。"
+    },
+    "usages": [
+      {
+        "chunk": "tremble with fear",
+        "sentence": "The little boy began to tremble with fear in the dark room.",
+        "translation": "小男孩在黑暗的房间里害怕得直发抖。",
+        "role": "恐惧发抖"
+      },
+      {
+        "chunk": "hands tremble",
+        "sentence": "Her hands trembled as she opened the important letter.",
+        "translation": "当她打开那封重要的信时，她的双手在颤抖。",
+        "role": "动作颤抖"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trouble",
+        "tip": "tremble有b和l发音，而trouble表示麻烦，不要看错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shiver",
+        "scenario": "多指因为寒冷或发烧引起的身体发抖"
+      },
+      {
+        "word": "shake",
+        "scenario": "最通用的摇晃或发抖，范围很广"
+      }
+    ],
+    "memory_hook": "“特别饱(tremble)”吃撑了在寒风中冻得浑身发抖。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4328,
+    "word": "wall",
+    "phonetic": "/wɔːl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "垂直阻隔空间的墙壁或障碍",
+      "imagery": "推开房门，四周都是水泥砌成的坚固墙壁，把房间内外隔得清清楚楚。"
+    },
+    "usages": [
+      {
+        "chunk": "on the wall",
+        "sentence": "There is a big clock hanging on the wall.",
+        "translation": "墙上挂着一个大钟表。",
+        "role": "位置表达"
+      },
+      {
+        "chunk": "build a wall",
+        "sentence": "They plan to build a wall around the garden.",
+        "translation": "他们计划在花园周围砌一堵墙。",
+        "role": "动作搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "well",
+        "tip": "wall是a字母发“奥”音，well是e字母发“诶”音，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "barrier",
+        "scenario": "多指抽象的障碍或物理上的隔离栏"
+      },
+      {
+        "word": "partition",
+        "scenario": "室内用于隔断空间的隔墙或屏风"
+      }
+    ],
+    "memory_hook": "“挖喽(wall)”一声，在地上砌了一堵墙。",
+    "pos": "n."
+  },
+  {
+    "id": 4329,
+    "word": "writing",
+    "phonetic": "/ˈraɪtɪŋ/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "用文字表达思想的书写作品或写作行为",
+      "imagery": "深夜台灯下，桌子散落着稿纸，笔尖在纸上沙沙作响，一行行文字流淌出来。"
+    },
+    "usages": [
+      {
+        "chunk": "creative writing",
+        "sentence": "She takes a class in creative writing.",
+        "translation": "她报了一个创意写作班。",
+        "role": "学科分类"
+      },
+      {
+        "chunk": "improve writing",
+        "sentence": "Reading more books can help improve your writing skills.",
+        "translation": "多读书可以帮助提高你的写作技巧。",
+        "role": "技能提升"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ighting",
+        "tip": "注意writing前面是w开头，来自write去e加ing。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "composition",
+        "scenario": "指具体的作文或文章作品"
+      },
+      {
+        "word": "authoring",
+        "scenario": "偏向书籍或软件代码的撰写创作"
+      }
+    ],
+    "memory_hook": "write（写）加上ing变成名词，表示写作或字迹。",
+    "pos": "n."
+  },
+  {
+    "id": 4330,
+    "word": "vocabulary",
+    "phonetic": "/vəˈkæbjuləri/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "一个人掌握的所有词汇量或词表",
+      "imagery": "脑子里就像装了一个巨大的百宝箱，里面塞满了各种各样的英语单词，随用随取。"
+    },
+    "usages": [
+      {
+        "chunk": "expand vocabulary",
+        "sentence": "Reading news articles is a great way to expand your vocabulary.",
+        "translation": "阅读新闻文章是扩充词汇量的好方法。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "vocabulary list",
+        "sentence": "The teacher gave us a new vocabulary list to memorize.",
+        "translation": "老师给我们发了一份要背诵的新词汇表。",
+        "role": "学习资料"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "volcano",
+        "tip": "不要把长长的vocabulary和火山volcano记混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lexicon",
+        "scenario": "多指某个专业领域或整个语言的词汇总集"
+      },
+      {
+        "word": "words",
+        "scenario": "最口语化的单词总称"
+      }
+    ],
+    "memory_hook": "vocal（声音的）延伸出的词汇量，大声读出来增加词汇量。",
+    "pos": "n."
+  },
+  {
+    "id": 4331,
+    "word": "waste",
+    "phonetic": "/weɪst/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "白白消耗或没有发挥价值的浪费",
+      "imagery": "水龙头一直哗哗流水却没人用，或者买了一大堆食物最后全倒进垃圾桶，白白糟蹋了好东西。"
+    },
+    "usages": [
+      {
+        "chunk": "waste of time",
+        "sentence": "Waiting in this long line is a complete waste of time.",
+        "translation": "排这么长的队简直是在浪费时间。",
+        "role": "高频贬义"
+      },
+      {
+        "chunk": "waste water",
+        "sentence": "Don't leave the tap running and waste water.",
+        "translation": "别让水龙头一直开着浪费水。",
+        "role": "日常行为"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "waist",
+        "tip": "同音词！waist是腰，waste是浪费，注意中间有s和t的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "squander",
+        "scenario": "大把挥霍金钱、机会等奢侈性的浪费"
+      },
+      {
+        "word": "misuse",
+        "scenario": "没有正确使用导致资源被滥用或白费"
+      }
+    ],
+    "memory_hook": "胃(waste)口太好把食物都浪费了（注意它和腰waist同音）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4332,
+    "word": "year",
+    "phonetic": "/jɪr/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "地球绕太阳一周的完整十二个月周期",
+      "imagery": "挂历上从1月1日翻到12月31日，四季更迭了一轮，时光又悄悄溜走了一整年。"
+    },
+    "usages": [
+      {
+        "chunk": "all year round",
+        "sentence": "The weather here is warm all year round.",
+        "translation": "这里的气候一年四季都很温暖。",
+        "role": "时间跨度"
+      },
+      {
+        "chunk": "next year",
+        "sentence": "We are planning to travel abroad next year.",
+        "translation": "我们计划明年出国旅游。",
+        "role": "未来时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ear",
+        "tip": "year前面加了y，少了一个字母就是耳朵ear。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "twelvemonth",
+        "scenario": "文学或正式用法中指整整十二个月"
+      },
+      {
+        "word": "annual",
+        "scenario": "形容词形式，指每年的"
+      }
+    ],
+    "memory_hook": "ear（耳朵）前面加y，听了一整年(year)的故事。",
+    "pos": "n."
+  },
+  {
+    "id": 4333,
+    "word": "valley",
+    "phonetic": "/ˈvæli/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "两座高山之间夹着的低洼地带",
+      "imagery": "站在山顶往下看，崇山峻岭中间蜿蜒着一条翠绿的峡谷，一条小溪从谷底静静流过。"
+    },
+    "usages": [
+      {
+        "chunk": "hidden valley",
+        "sentence": "They discovered a beautiful hidden valley behind the mountains.",
+        "translation": "他们在群山背后发现了一个美丽的人间秘境山谷。",
+        "role": "地理景观"
+      },
+      {
+        "chunk": "river valley",
+        "sentence": "Ancient civilizations often grew up in the river valley.",
+        "translation": "古代文明通常在河谷地带兴起。",
+        "role": "地理术语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "value",
+        "tip": "valley是双l结尾，value是l-u-e结尾，容易拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "canyon",
+        "scenario": "指由河流切割而成的深陡狭长的峡谷"
+      },
+      {
+        "word": "dale",
+        "scenario": "文学色彩较浓的幽静小山谷"
+      }
+    ],
+    "memory_hook": "发音像“挖里”，在群山里面挖出来的山谷。",
+    "pos": "n."
+  },
+  {
+    "id": 4334,
+    "word": "verbal",
+    "phonetic": "/ˈvɜːrbəl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "用嘴巴说出来的口头言语交流",
+      "imagery": "不是通过写字发邮件，而是两个人面对面用声音和语言进行激烈的沟通和交谈。"
+    },
+    "usages": [
+      {
+        "chunk": "verbal agreement",
+        "sentence": "We have a verbal agreement, but nothing is in writing yet.",
+        "translation": "我们达成了一个口头协议，但还没落实在纸面上。",
+        "role": "口头约定"
+      },
+      {
+        "chunk": "verbal abuse",
+        "sentence": "He suffered verbal abuse from his boss.",
+        "translation": "他遭受了老板的语言暴力。",
+        "role": "语言伤害"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "herbal",
+        "tip": "verbal首字母是v，herbal是h，千万别把草本植物当成口头的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "oral",
+        "scenario": "偏向口腔发音的或口试类的口头表达"
+      },
+      {
+        "word": "spoken",
+        "scenario": "最日常的口语化的、说出来的"
+      }
+    ],
+    "memory_hook": "verb（动词）变形容词，跟动词（语言核心）相关的当然是“口头的”。",
+    "pos": "adj."
+  },
+  {
+    "id": 4335,
+    "word": "will",
+    "phonetic": "/wɪl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "坚定的意志力或对未来的确定推测",
+      "imagery": "内心像铁块一样硬，认定了一件事就绝不回头；或者拍着胸脯向别人保证“我一定能做到”。"
+    },
+    "usages": [
+      {
+        "chunk": "free will",
+        "sentence": "Humans have free will to make their own choices.",
+        "translation": "人类拥有做出自己选择的自由意志。",
+        "role": "名词意志"
+      },
+      {
+        "chunk": "will happen",
+        "sentence": "I'm sure everything will be fine tomorrow.",
+        "translation": "我确信明天一切都会好的。",
+        "role": "助动词表将来"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "well",
+        "tip": "will是短i发音（威），well是短e发音（威尔的变音），拼写只差一个字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "determination",
+        "scenario": "指克服困难坚持到底的决心和毅力"
+      },
+      {
+        "word": "shall",
+        "scenario": "古体或正式用法中表示将来的助动词"
+      }
+    ],
+    "memory_hook": "“我嘞(will)”发誓，我一定（will）凭借坚强的意志完成它！",
+    "pos": "modal v. / n."
+  },
+  {
+    "id": 4336,
+    "word": "white",
+    "phonetic": "/waɪt/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "不含任何杂质的纯白，视觉上一尘不染。",
+      "imagery": "想象一张刚买回来的纯白宣纸，上面什么都没有，干净得反光，透出一股毫无遮掩的清爽感。"
+    },
+    "usages": [
+      {
+        "chunk": "white lie",
+        "sentence": "It was just a white lie to protect her feelings.",
+        "translation": "这只是为了保护她感受的一个善意的谎言。",
+        "role": "善良谎言"
+      },
+      {
+        "chunk": "in white",
+        "sentence": "The bride looked stunning in white.",
+        "translation": "新娘穿一身白纱，美得惊艳。",
+        "role": "穿白色"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "quite",
+        "tip": "q 带尾巴且意思完全不同，white 是白色，quite 是相当。"
+      },
+      {
+        "word": "while",
+        "tip": "l 像一根竖棍，while 表示当...时候，white 是白色。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pure",
+        "scenario": "强调毫无污染的纯洁度。"
+      },
+      {
+        "word": "blank",
+        "scenario": "强调没有填写的空白状态。"
+      }
+    ],
+    "memory_hook": "联想 wh（问号声）+ it（它），为什么它这么白？因为一尘不染！",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 4337,
+    "word": "turkey",
+    "phonetic": "/ˈtɜːki/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "西方节日餐桌上那只胖乎乎的烤火鸡。",
+      "imagery": "感恩节聚会，烤得金黄油亮的巨型火鸡被端上桌，大家围坐在一起准备大快朵颐。"
+    },
+    "usages": [
+      {
+        "chunk": "roast turkey",
+        "sentence": "We always have roast turkey for Thanksgiving.",
+        "translation": "我们感恩节总是吃烤火鸡。",
+        "role": "传统节日食物"
+      },
+      {
+        "chunk": "cold turkey",
+        "sentence": "He decided to quit smoking cold turkey.",
+        "translation": "他决定一下子彻底戒烟。",
+        "role": "彻底戒掉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "turnkey",
+        "tip": "多了一个n，是交钥匙工程的意思，别和火鸡搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "poultry",
+        "scenario": "指家禽的总称，比较宽泛。"
+      }
+    ],
+    "memory_hook": "土耳其（Turkey）的国家名和火鸡拼写一模一样，记住土耳其人爱吃大火鸡。",
+    "pos": "n."
+  },
+  {
+    "id": 4338,
+    "word": "vibrate",
+    "phonetic": "/ˈvaɪbreɪt/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "细微而快速地颤动，带起一阵阵酥麻的波纹。",
+      "imagery": "手机静音放在木桌上突然震动，嗡嗡作响并带动整个桌面一起抖动的物理感受。"
+    },
+    "usages": [
+      {
+        "chunk": "vibrate on silent",
+        "sentence": "Keep your phone to vibrate during the meeting.",
+        "translation": "开会时把手机调到震动状态。",
+        "role": "设备震动"
+      },
+      {
+        "chunk": "air vibrate",
+        "sentence": "Her powerful voice made the windows vibrate.",
+        "translation": "她强有力的嗓音震得窗户嗡嗡直响。",
+        "role": "声波共振"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "validate",
+        "tip": "d 代表确认，vibrate 里面有 br 像在发抖。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shake",
+        "scenario": "大幅度的摇晃，不一定细微。"
+      },
+      {
+        "word": "tremble",
+        "scenario": "多指人或物因为害怕或寒冷而发抖。"
+      }
+    ],
+    "memory_hook": "vi（威）+ brate（bra 呢），威严的胸罩在剧烈震动，画面感拉满。",
+    "pos": "v."
+  },
+  {
+    "id": 4339,
+    "word": "travel",
+    "phonetic": "/ˈtrævl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "带着行李去远方，在路上探索未知世界。",
+      "imagery": "拉着行李箱走在异国他乡的石板路上，看着陌生的风景，心里充满了新鲜感。"
+    },
+    "usages": [
+      {
+        "chunk": "travel abroad",
+        "sentence": "She loves to travel abroad during the summer.",
+        "translation": "她喜欢在夏天去国外旅游。",
+        "role": "出国旅游"
+      },
+      {
+        "chunk": "travel light",
+        "sentence": "It is better to travel light when backpacking.",
+        "translation": "背包旅行时最好轻装简行。",
+        "role": "轻装简行"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "gravel",
+        "tip": "g 代表地面碎石，travel 是带着行囊去旅行。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "journey",
+        "scenario": "强调过程漫长的远行。"
+      },
+      {
+        "word": "trip",
+        "scenario": "侧重短途的、有目的的出行。"
+      }
+    ],
+    "memory_hook": "tra（拖着）+ vel（行李），拖着行李到处跑，这就是旅行。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4340,
+    "word": "whether",
+    "phonetic": "/ˈweðər/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "在两个选项之间左右摇摆、拿不定主意。",
+      "imagery": "站在十字路口，左边是森林右边是大海，两手一摊：到底是走左边还是右边呢？"
+    },
+    "usages": [
+      {
+        "chunk": "whether or not",
+        "sentence": "I don't care whether or not you like it.",
+        "translation": "我才不管你喜不喜欢呢。",
+        "role": "不论是否"
+      },
+      {
+        "chunk": "wonder whether",
+        "sentence": "I wonder whether it will rain tomorrow.",
+        "translation": "我在琢磨明天到底会不会下雨。",
+        "role": "纠结是否"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "weather",
+        "tip": "中间带 ea 代表天气，whether 是二选一的连词。"
+      },
+      {
+        "word": "ither",
+        "tip": "形近词干扰，日常注意 wh 开头表疑问选择。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "if",
+        "scenario": "常可互换，但 whether 专门用于抉择和纠结。"
+      }
+    ],
+    "memory_hook": "wh（为什么）+ ether（或者），为什么或者这样或者那样？纠结呀！",
+    "pos": "conj."
+  },
+  {
+    "id": 4341,
+    "word": "would",
+    "phonetic": "/wʊd/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "站在过去看未来的假设，或礼貌委婉的试探。",
+      "imagery": "如果当初我选了另一条路，现在会是什么样呢？脑子里充满温柔的假设。"
+    },
+    "usages": [
+      {
+        "chunk": "would like to",
+        "sentence": "I would like to order a cup of coffee.",
+        "translation": "我想点一杯咖啡。",
+        "role": "礼貌表达"
+      },
+      {
+        "chunk": "would rather",
+        "sentence": "I would rather stay home than go out.",
+        "translation": "我宁愿呆在家也不想出门。",
+        "role": "宁愿选择"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wood",
+        "tip": "wood 是木头，would 是 will 的过去式。"
+      },
+      {
+        "word": "good",
+        "tip": "首字母 g 和 w 的区别，注意不要拼错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "could",
+        "scenario": "强调过去有能力做，would 强调意愿或虚拟。"
+      }
+    ],
+    "memory_hook": "w（我）+ ould（愿望），我内心深处的愿望和假设，就是 would。",
+    "pos": "modal v."
+  },
+  {
+    "id": 4342,
+    "word": "upstairs",
+    "phonetic": "/ˌʌpˈsteərz/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "双脚往上迈一步，直接到达楼上的空间。",
+      "imagery": "你站在一楼客厅，扯着嗓子对楼上的朋友喊话，手同时往天花板方向指了指。"
+    },
+    "usages": [
+      {
+        "chunk": "go upstairs",
+        "sentence": "Please go upstairs and clean your room.",
+        "translation": "请上楼去把你的房间收拾一下。",
+        "role": "上楼去"
+      },
+      {
+        "chunk": "upstairs neighbor",
+        "sentence": "The upstairs neighbor is making noise again.",
+        "translation": "楼上邻居又在制造噪音了。",
+        "role": "楼上的"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "downstairs",
+        "tip": "down 是往下，up 是往上，千万别搞反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "above",
+        "scenario": "空间上的在上方，不特指楼上楼梯结构。"
+      }
+    ],
+    "memory_hook": "up（向上）+ stairs（楼梯），往楼梯上面走，秒记 upstairs。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 4343,
+    "word": "who",
+    "phonetic": "/huː/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "精准锁定人群中的某个具体个体。",
+      "imagery": "夜黑风高听到敲门声，你隔着门警惕地问一句：“外面到底是哪位？”"
+    },
+    "usages": [
+      {
+        "chunk": "who are you",
+        "sentence": "Who are you looking for in this building?",
+        "translation": "你在这栋楼里找谁啊？",
+        "role": "询问身份"
+      },
+      {
+        "chunk": "the person who",
+        "sentence": "The person who broke the window must pay.",
+        "translation": "打破窗户的那个人必须赔偿。",
+        "role": "指代某人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "how",
+        "tip": "how 问方式，who 问具体是哪个人。"
+      },
+      {
+        "word": "whom",
+        "tip": "whom 是宾格，who 是主格，现在口语经常统用 who。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "which",
+        "scenario": "which 用于在范围内选择，who 专门指人。"
+      }
+    ],
+    "memory_hook": "wh（疑问）+ o，谁在圆圈（o）里？一眼锁定那个“谁”。",
+    "pos": "pron."
+  },
+  {
+    "id": 4344,
+    "word": "word",
+    "phonetic": "/wɜːd/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "由字母组合而成的、能够传递人意的具体字词。",
+      "imagery": "你拿起笔在纸上写下一个个英文单词，这些小小的方块字组合起来就能表达复杂的思想。"
+    },
+    "usages": [
+      {
+        "chunk": "in other words",
+        "sentence": "In other words, you are rejecting my offer.",
+        "translation": "换句话说，你是在拒绝我的提议咯。",
+        "role": "换句话说"
+      },
+      {
+        "chunk": "keep your word",
+        "sentence": "A real man always keeps his word.",
+        "translation": "真正的男子汉一言九鼎、说话算话。",
+        "role": "守信用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "world",
+        "tip": "world 比 word 多了个 l（世界），别漏写了。"
+      },
+      {
+        "word": "work",
+        "tip": "k 是工作，d 是单词，注意尾字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "term",
+        "scenario": "偏向专业的术语或专有名词。"
+      },
+      {
+        "word": "vocabulary",
+        "scenario": "指词汇总量，而不是单个字词。"
+      }
+    ],
+    "memory_hook": "工作（work）需要用到很多字词（word），把 k 改成 d 就是单词。",
+    "pos": "n."
+  },
+  {
+    "id": 4345,
+    "word": "vulnerable",
+    "phonetic": "/ˈvʌlnərəbl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "毫无防备、极其脆弱，一碰就容易受伤害。",
+      "imagery": "一只刚出生的小猫露出软乎乎的肚皮，没有任何铠甲保护，只要轻轻一戳就会受伤。"
+    },
+    "usages": [
+      {
+        "chunk": "vulnerable to",
+        "sentence": "Elderly people are vulnerable to the flu.",
+        "translation": "老年人很容易感染流感病毒。",
+        "role": "易受伤害的"
+      },
+      {
+        "chunk": "feel vulnerable",
+        "sentence": "It is okay to feel vulnerable sometimes.",
+        "translation": "有时候感到脆弱和无助是没有问题的。",
+        "role": "内心脆弱"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "valuable",
+        "tip": "valuable 是有价值的，vulnerable 是易受攻击的，长得像但意思相反。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fragile",
+        "scenario": "多指物品易碎，vulnerable 多指人或系统易受伤害。"
+      },
+      {
+        "word": "weak",
+        "scenario": "纯粹指力量弱，vulnerable 强调缺乏防御。"
+      }
+    ],
+    "memory_hook": "外表看似稳（vuln）的，其实里面极其脆弱，一戳就破防。",
+    "pos": "adj."
+  }
+]

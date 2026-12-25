@@ -1,0 +1,2162 @@
+[
+  {
+    "id": 4251,
+    "word": "upgrade",
+    "phonetic": "/ˈʌpɡreɪd/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "打怪升级，从破装备换成神装的高配跃迁。",
+      "imagery": "你的手机弹出系统更新提示，点击后从卡顿的老版本变成了丝滑的新系统，界面焕然一新。"
+    },
+    "usages": [
+      {
+        "chunk": "upgrade software",
+        "sentence": "You need to upgrade your browser to view this page.",
+        "translation": "你需要升级浏览器才能查看此页面。",
+        "role": "技术更新"
+      },
+      {
+        "chunk": "get an upgrade",
+        "sentence": "We were lucky to get an upgrade to first class.",
+        "translation": "我们很幸运地被免费升到了头等舱。",
+        "role": "舱位升级"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "upward",
+        "tip": "一个是动词/名词升级，一个是副词向上，尾巴完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "improve",
+        "scenario": "泛指改进或变好，不如upgrade有阶梯式升级感。"
+      },
+      {
+        "word": "update",
+        "scenario": "更新内容或补丁，不一定比原来高级。"
+      }
+    ],
+    "memory_hook": "up（往上）+ grade（级别），往上提一个级别就是升级。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4252,
+    "word": "X-ray",
+    "phonetic": "/ˈeks reɪ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "透视眼，把皮肉隐形、直接看清骨头内部的光波。",
+      "imagery": "你去医院拍片子，黑色的胶片上清晰地显现出你骨折的手臂骨头断裂的痕迹。"
+    },
+    "usages": [
+      {
+        "chunk": "take an X-ray",
+        "sentence": "The doctor decided to take an X-ray of my ankle.",
+        "translation": "医生决定给我的脚踝拍个X光片。",
+        "role": "医疗检查"
+      },
+      {
+        "chunk": "X-ray vision",
+        "sentence": "Superman has X-ray vision.",
+        "translation": "超人拥有透视眼能力。",
+        "role": "超能力比喻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "array",
+        "tip": "不要把x-ray看成排列组合的array，带个横杠是关键。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "radiograph",
+        "scenario": "更专业的医学术语，指X光照片。"
+      }
+    ],
+    "memory_hook": "X代表未知射线，ray是光线，未知射线透视你的身体就是X光。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4253,
+    "word": "window",
+    "phonetic": "/ˈwɪndəʊ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "阻挡风雨、但能让阳光和风景透进来的方形眼晴。",
+      "imagery": "周末早晨，你推开卧室的玻璃窗，清新的空气扑面而来，阳光洒在书桌上。"
+    },
+    "usages": [
+      {
+        "chunk": "look out the window",
+        "sentence": "She stood by the window, watching the rain fall.",
+        "translation": "她站在窗前，看着雨落下来。",
+        "role": "动作场景"
+      },
+      {
+        "chunk": "time window",
+        "sentence": "We have a very narrow time window to finish this task.",
+        "translation": "我们完成这项任务的时间窗口非常有限。",
+        "role": "时间契机"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pillow",
+        "tip": "尾巴都是ow，但pillow是枕头，window是窗户。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "opening",
+        "scenario": "偏建筑或抽象意义上的开口。"
+      },
+      {
+        "word": "opportunity",
+        "scenario": "比喻义的“机会窗口”。"
+      }
+    ],
+    "memory_hook": "wind（风）+ ow（洞），让风吹进来的洞，就是窗户。",
+    "pos": "n."
+  },
+  {
+    "id": 4254,
+    "word": "up",
+    "phonetic": "/ʌp/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "重心往上提、数字往上飙的最简单方向词。",
+      "imagery": "电梯显示屏的数字从1楼向上跳到10楼，或者你早上从被窝里猛地坐起来。"
+    },
+    "usages": [
+      {
+        "chunk": "wake up",
+        "sentence": "I usually wake up at 7 a.m. every day.",
+        "translation": "我通常每天早上7点醒来。",
+        "role": "起床动作"
+      },
+      {
+        "chunk": "prices are up",
+        "sentence": "Gas prices are up again this week.",
+        "translation": "这周汽油价格又上涨了。",
+        "role": "价格上涨"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "upon",
+        "tip": "upon是up的升级版介词，意思是“在……之上”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "upward",
+        "scenario": "更正式的向上方向。"
+      },
+      {
+        "word": "rise",
+        "scenario": "动词形式的上升。"
+      }
+    ],
+    "memory_hook": "两个字母短小精悍，看到它脑子里就直接浮现向上的箭头。",
+    "pos": "adv. / prep."
+  },
+  {
+    "id": 4255,
+    "word": "usage",
+    "phonetic": "/ˈjuːsɪdʒ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "语言或物品在社会里被大家习惯的正确打开方式。",
+      "imagery": "词典里专门有一栏告诉你某个词怎么搭配才算地道，这就是它的惯用规则。"
+    },
+    "usages": [
+      {
+        "chunk": "correct usage",
+        "sentence": "This dictionary provides examples of modern English usage.",
+        "translation": "这本词典提供了现代英语用法的示例。",
+        "role": "语言规则"
+      },
+      {
+        "chunk": "data usage",
+        "sentence": "Check your mobile data usage before watching videos.",
+        "translation": "看视频前先检查一下你的手机流量使用情况。",
+        "role": "资源消耗"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "useful",
+        "tip": "usage是名词“用法”，useful是形容词“有用的”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "employment",
+        "scenario": "偏书面语的“使用、运用”。"
+      },
+      {
+        "word": "convention",
+        "scenario": "侧重习惯和传统用法。"
+      }
+    ],
+    "memory_hook": "use（使用）+ age（名词后缀，表行为结果），使用的规矩就是用法。",
+    "pos": "n."
+  },
+  {
+    "id": 4256,
+    "word": "workshop",
+    "phonetic": "/ˈwɜːrkʃɑːp/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "大家围坐在一起动手干活、搞研究的小空间",
+      "imagery": "想象一间堆满工具和木料的车间里，几个人正低头敲敲打打，或者在一间小会议室里热火朝天地头脑风暴，这就是干实事的workshop。"
+    },
+    "usages": [
+      {
+        "chunk": "host a workshop",
+        "sentence": "She will host a workshop on digital marketing tomorrow.",
+        "translation": "她明天将主持一个数字营销工作坊。",
+        "role": "举办活动"
+      },
+      {
+        "chunk": "repair workshop",
+        "sentence": "My bike is currently at the local repair workshop.",
+        "translation": "我的自行车目前在当地的修理车间里。",
+        "role": "实体场所"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "workplace",
+        "tip": "place指上班的办公大楼或公司全境，workshop侧重动手干活的车间或专题研讨班。"
+      },
+      {
+        "word": "bookmark",
+        "tip": "尾巴都是shop/mark，但workshop是工作坊，bookmark是书签，千万别混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "seminar",
+        "scenario": "更偏向学术或理论的讨论会，而workshop强调动手参与。"
+      },
+      {
+        "word": "studio",
+        "scenario": "多指艺术家或设计工作室，带有一点个人创作的空间感。"
+      }
+    ],
+    "memory_hook": "work（工作）加上shop（店铺），合起来就是大家一起工作的店——工作坊。",
+    "pos": "n."
+  },
+  {
+    "id": 4257,
+    "word": "trousers",
+    "phonetic": "/ˈtraʊzərz/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "把两条腿分开套住的日常长裤",
+      "imagery": "脑子里浮现出一条有两只裤管的裤子，不管是西装裤还是休闲长裤，只要是两边分开的下衣，老外通常就叫trousers（英式常用）。"
+    },
+    "usages": [
+      {
+        "chunk": "a pair of trousers",
+        "sentence": "He bought a new pair of trousers for the interview.",
+        "translation": "他为面试买了一条新裤子。",
+        "role": "标准计量"
+      },
+      {
+        "chunk": "wear trousers",
+        "sentence": "It is required to wear dark trousers at the ceremony.",
+        "translation": "仪式上要求穿着深色长裤。",
+        "role": "穿着状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "blouses",
+        "tip": "blouse是女式衬衫，trousers是长裤，拼写里都有ousers/ouses但意思完全不同。"
+      },
+      {
+        "word": "trouble",
+        "tip": "长相前半部分像trouble（麻烦），别把裤子穿成麻烦。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pants",
+        "scenario": "美式英语中最常用的裤子统称，英式英语中pants有时指内裤。"
+      },
+      {
+        "word": "slacks",
+        "scenario": "通常指质地比较宽松、偏商务休闲的男裤或女裤。"
+      }
+    ],
+    "memory_hook": "裤子有两条腿，所以自带复数后缀s，就像老外觉得裤子是一对（pair）一样。",
+    "pos": "n."
+  },
+  {
+    "id": 4258,
+    "word": "university",
+    "phonetic": "/ˌjuːnɪˈvɜːrsəti/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "把各种知识包罗万象融为一体的高等学府",
+      "imagery": "站在气派的大学校门前，里面有图书馆、大操场和形形色色的学院，包容着无数年轻人的青春梦想。"
+    },
+    "usages": [
+      {
+        "chunk": "go to university",
+        "sentence": "She decided to go to university after graduating from high school.",
+        "translation": "她高中毕业后决定去上大学。",
+        "role": "求学阶段"
+      },
+      {
+        "chunk": "university student",
+        "sentence": "He is a university student majoring in computer science.",
+        "translation": "他是一名主修计算机科学的大学生。",
+        "role": "身份定义"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "diversity",
+        "tip": "后缀一样但前缀不同，diversity是多样性，university是大学。"
+      },
+      {
+        "word": "universe",
+        "tip": "universe是宇宙，university是大学，大学就像是知识的小宇宙。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "college",
+        "scenario": "美式英语中常用来泛指大学，或者指大学底下的学院。"
+      },
+      {
+        "word": "institute",
+        "scenario": "通常指更偏向理工科或专科研究的高等教育机构。"
+      }
+    ],
+    "memory_hook": "uni（统一、单个）加上verse（旋转、世界），把各路知识统一收容的世界——大学。",
+    "pos": "n."
+  },
+  {
+    "id": 4259,
+    "word": "too",
+    "phonetic": "/tuː/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "程度过头了，或者“我也一样”",
+      "imagery": "吃撑了拍着肚子说“吃得太多了（too much）”那种溢出来的感觉，或者朋友说“我喜欢咖啡”，你笑着接一句“我也是（me too）”。"
+    },
+    "usages": [
+      {
+        "chunk": "too expensive",
+        "sentence": "I like this jacket, but it is a bit too expensive.",
+        "translation": "我喜欢这件夹克，但它有点太贵了。",
+        "role": "程度过头"
+      },
+      {
+        "chunk": "me too",
+        "sentence": "A: I want to grab a coffee. B: Me too.",
+        "translation": "甲：我想去买杯咖啡。乙：我也是。",
+        "role": "表赞同"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "to",
+        "tip": "to是方向介词（去哪儿），too多一个o表示“太”或“也”。"
+      },
+      {
+        "word": "two",
+        "tip": "数字2带有字母w，too则是一个双o组合，读音完全一样但意思大相径庭。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "also",
+        "scenario": "通常放在句中或句首表示“也”，比too稍微正式一点。"
+      },
+      {
+        "word": "as well",
+        "scenario": "常放在句尾，和too的用法很像，但多用于比较口语且自然的语境。"
+      }
+    ],
+    "memory_hook": "o太多（too many o's）了，所以程度就“太”过分了。",
+    "pos": "adv."
+  },
+  {
+    "id": 4260,
+    "word": "worse",
+    "phonetic": "/wɜːrs/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "本来就挺糟，结果还不如从前",
+      "imagery": "感冒本来没好利索，今天又淋了雨，躺在床上感觉比昨天还要难受，这种直线下降的糟糕状态就是worse。"
+    },
+    "usages": [
+      {
+        "chunk": "get worse",
+        "sentence": "The weather seems to get worse as the afternoon goes on.",
+        "translation": "随着下午的推移，天气似乎变得更糟糕了。",
+        "role": "恶化趋势"
+      },
+      {
+        "chunk": "worse than",
+        "sentence": "His latest movie is even worse than his previous one.",
+        "translation": "他最近这部电影甚至比上一部还要烂。",
+        "role": "对比劣势"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "worst",
+        "tip": "worse是更坏（两者比较），worst是超级无敌最坏（最高级）。"
+      },
+      {
+        "word": "horse",
+        "tip": "把h换成w，把骑马的骏马变成了更糟糕的心情。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lower",
+        "scenario": "指位置或水平变低，而worse专指质量或状况变坏。"
+      },
+      {
+        "word": "inferior",
+        "scenario": "更偏向品质低劣或地位次要，书面色彩较浓。"
+      }
+    ],
+    "memory_hook": "bad的比较级是worse，记住字母比bad长，受罪的程度也更长更坏。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 4261,
+    "word": "worry",
+    "phonetic": "/ˈwɜːri/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "脑子里像有一百只蚂蚁在爬，七上八下地瞎琢磨",
+      "imagery": "深夜两点躺在床上，翻来覆去想着明天考试能不能过、房租还没着落，心里揪成一团的那种焦虑感。"
+    },
+    "usages": [
+      {
+        "chunk": "don't worry",
+        "sentence": "Don't worry about the presentation; you've prepared well.",
+        "translation": "别担心这次演讲，你已经准备得很好了。",
+        "role": "安慰他人"
+      },
+      {
+        "chunk": "worry about",
+        "sentence": "Parents always worry about their children's safety.",
+        "translation": "父母总是担心孩子们的安全。",
+        "role": "焦虑对象"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "urry",
+        "tip": "常和hurry（匆忙）搞混，worry开头是w，代表心里没底在瞎琢磨。"
+      },
+      {
+        "word": "sorry",
+        "tip": "字形只差一个首字母，sorry是道歉，worry是焦虑。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anxious",
+        "scenario": "作为形容词，强调那种坐立难安的焦虑生理状态。"
+      },
+      {
+        "word": "concern",
+        "scenario": "表达关切或担忧，语气比worry更加客观和正式。"
+      }
+    ],
+    "memory_hook": "word里带个rr，就像心里有两块大石头滚来滚去，让人揪心worry。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4262,
+    "word": "turn",
+    "phonetic": "/tɜːrn/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "方向变了，或者轮到谁上场了",
+      "imagery": "开车到一个路口方向盘往右打（转弯），或者排队玩游戏时听到管理员说“下一个，轮到你了（your turn）”。"
+    },
+    "usages": [
+      {
+        "chunk": "turn around",
+        "sentence": "He heard a voice calling his name and turned around.",
+        "translation": "他听到有人叫他的名字，便转过身去。",
+        "role": "转身动作"
+      },
+      {
+        "chunk": "it's my turn",
+        "sentence": "Please wait patiently; it will be your turn soon.",
+        "translation": "请耐心等待，马上就轮到你了。",
+        "role": "轮流顺序"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "burn",
+        "tip": "把t换成b，turn（转弯）就变成了burn（燃烧），注意字形只有首字母不同。"
+      },
+      {
+        "word": "return",
+        "tip": "re-turn是再转回来，也就是返回或归还的意思。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "rotate",
+        "scenario": "特指围绕着中心轴做圆周转动，比turn听起来科学正规。"
+      },
+      {
+        "word": "shift",
+        "scenario": "多指位置、方向或观点的位移与转变。"
+      }
+    ],
+    "memory_hook": "车到山前必有路，方向不对赶紧turn（转弯）。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4263,
+    "word": "twelfth",
+    "phonetic": "/twelfθ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "排在第十二个的那一格",
+      "imagery": "数日历，从1数到12，把切成十二块的披萨吃掉十一块，剩下或指向的最后那一块就是twelfth。"
+    },
+    "usages": [
+      {
+        "chunk": "the twelfth floor",
+        "sentence": "Our office is located on the twelfth floor of the building.",
+        "translation": "我们的办公室位于这栋大楼的第十二层。",
+        "role": "楼层定位"
+      },
+      {
+        "chunk": "twelfth century",
+        "sentence": "This ancient castle was built in the twelfth century.",
+        "translation": "这座古老的城堡建于十二世纪。",
+        "role": "历史纪年"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "twelve",
+        "tip": "twelve是基数词12，变序数词要把ve去掉改成f再加th，变成twelfth。"
+      },
+      {
+        "word": "tenth",
+        "tip": "都是表示第几的序数词，千万别把twelfth写成twelth（漏掉f）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "twelve",
+        "scenario": "twelve是数量“十二”，twelfth是秩序“第十二”，不能混用。"
+      }
+    ],
+    "memory_hook": "记住twelve去e加f再加th，虽然拗口但它是独特的twelfth。",
+    "pos": "num."
+  },
+  {
+    "id": 4264,
+    "word": "toilet",
+    "phonetic": "/ˈtɔɪlɪt/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "方便、解决内急的那个白色洁具小隔间",
+      "imagery": "急匆匆走进商场，一眼看到门上挂着洗手间标志，直奔那个能让人瞬间轻松下来的马桶舱。"
+    },
+    "usages": [
+      {
+        "chunk": "use the toilet",
+        "sentence": "Excuse me, where is the toilet? I need to wash my hands.",
+        "translation": "请问洗手间在哪里？我需要洗个手。",
+        "role": "日常寻问"
+      },
+      {
+        "chunk": "public toilet",
+        "sentence": "It is hard to find a clean public toilet in crowded areas.",
+        "translation": "在拥挤的区域很难找到一个干净的公共厕所。",
+        "role": "公共设施"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "target",
+        "tip": "别把toilet和target（目标）搞混，一个是解决内急的，一个是射箭靶子的。"
+      },
+      {
+        "word": "token",
+        "tip": "长相有点像，但token是代币，toilet是马桶。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "restroom",
+        "scenario": "美式英语中常用词，听起来比toilet更文雅礼貌。"
+      },
+      {
+        "word": "loo",
+        "scenario": "英式口语中非常地道的说法，相当于中文里的“茅房/洗手间”。"
+      }
+    ],
+    "memory_hook": "to-i-let，去上厕所前要先let自己解放一下。",
+    "pos": "n."
+  },
+  {
+    "id": 4265,
+    "word": "weep",
+    "phonetic": "/wiːp/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "眼泪默默往下淌的无声哭泣",
+      "imagery": "不是那种嚎啕大哭，而是心里极度悲伤或感动时，眼泪一颗颗静静滑落、肩膀微微抽动的隐忍画面。"
+    },
+    "usages": [
+      {
+        "chunk": "weep for joy",
+        "sentence": "She began to weep for joy when she heard the good news.",
+        "translation": "当她听到这个好消息时，高兴得流下了眼泪。",
+        "role": "喜极而泣"
+      },
+      {
+        "chunk": "weep bitterly",
+        "sentence": "The little boy sat in the corner, weeping bitterly over his broken toy.",
+        "translation": "小男孩坐在角落里，为他摔坏的玩具伤心地痛哭。",
+        "role": "伤心痛哭"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "week",
+        "tip": "把p换成k，weep（哭泣）就变成了week（星期），千万别把星期哭成眼泪。"
+      },
+      {
+        "word": "sweep",
+        "tip": "sweep是扫地，weep是流泪，扫地时尘土飞扬可能会让你weep。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cry",
+        "scenario": "最通用、最口语的哭，包含声音很大或很小的各种哭泣。"
+      },
+      {
+        "word": "sob",
+        "scenario": "指一抽一泣、上气不接下气的哽咽抽泣。"
+      }
+    ],
+    "memory_hook": "ee看起来像两行挂着泪珠的眼睛，闭上眼睛默默weep（哭泣）。",
+    "pos": "v."
+  },
+  {
+    "id": 4266,
+    "word": "triangle",
+    "phonetic": "/ˈtraɪæŋɡl/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "三个角三条边的几何图形，稳固而锋利",
+      "imagery": "脑海中浮现一块切好的三明治或者三角尺，三个顶点牢牢锁住彼此，形成最不容易变形的坚固结构。"
+    },
+    "usages": [
+      {
+        "chunk": "love triangle",
+        "sentence": "The movie is a classic story of a love triangle.",
+        "translation": "这部电影是一个经典的三角恋故事。",
+        "role": "感情纠葛"
+      },
+      {
+        "chunk": "form a triangle",
+        "sentence": "Three trees can form a triangle in the field.",
+        "translation": "三棵树可以在田野里形成一个三角形。",
+        "role": "几何形状"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rectangle",
+        "tip": "都有angle结尾，但tri-是三，rect-代表直角矩形"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "triad",
+        "scenario": "多指三元组合或三人帮，比几何图形更抽象"
+      }
+    ],
+    "memory_hook": "tri（三）加angle（角），合起来就是三条边三个角的三角形。",
+    "pos": "n."
+  },
+  {
+    "id": 4267,
+    "word": "whatever",
+    "phonetic": "/wɒtˈevə(r)/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "随你便、管他什么，敷衍中带着老娘不在乎的洒脱",
+      "imagery": "当朋友问你中午吃什么，你一边刷手机一边无所谓地挥挥手：随便啦，什么都行！"
+    },
+    "usages": [
+      {
+        "chunk": "do whatever it takes",
+        "sentence": "We will do whatever it takes to win the game.",
+        "translation": "我们将不惜一切代价赢得比赛。",
+        "role": "下定决心"
+      },
+      {
+        "chunk": "whatever you say",
+        "sentence": "Fine, whatever you say.",
+        "translation": "好吧，你说了算（敷衍/妥协）。",
+        "role": "顺从或敷衍"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "whenever",
+        "tip": "whatever指任何事情，whenever指任何时间"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anything",
+        "scenario": "指代任何事物，语气比较客观中性"
+      },
+      {
+        "word": "no matter what",
+        "scenario": "无论如何，强调不妥协的坚定立场"
+      }
+    ],
+    "memory_hook": "what（什么）加上ever（无论），不管什么都无所谓，敷衍神器。",
+    "pos": "pron. / det. / adv."
+  },
+  {
+    "id": 4268,
+    "word": "vinegar",
+    "phonetic": "/ˈvɪnɪɡə(r)/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "酸得让人直哆嗦的液体，厨房必备调味剂",
+      "imagery": "吃饺子时倒了一大勺老陈醋，还没沾嘴鼻腔里就窜上一股刺鼻的酸爽气味。"
+    },
+    "usages": [
+      {
+        "chunk": "oil and vinegar",
+        "sentence": "We need some oil and vinegar for the salad.",
+        "translation": "我们需要一些油和醋来拌沙拉。",
+        "role": "调味搭配"
+      },
+      {
+        "chunk": "white vinegar",
+        "sentence": "White vinegar can be used to clean glass.",
+        "translation": "白醋可以用来擦玻璃。",
+        "role": "清洁妙用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "finger",
+        "tip": "尾缀都是-ger，但vinegar开头是vine（葡萄藤），因为醋最初由葡萄酒发酵而来"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "acetic acid",
+        "scenario": "指代醋酸，偏化学和专业实验室语境"
+      }
+    ],
+    "memory_hook": "vine（葡萄藤）加上gar，葡萄酒变酸了就是醋（vinegar）。",
+    "pos": "n."
+  },
+  {
+    "id": 4269,
+    "word": "visualize",
+    "phonetic": "/ˈvɪʒuəlaɪz/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "在脑海里放电影，把抽象概念变成具象画面",
+      "imagery": "闭上眼睛想象未来的海景别墅，听着海浪声，连墙壁的颜色都在脑子里清晰浮现。"
+    },
+    "usages": [
+      {
+        "chunk": "visualize success",
+        "sentence": "Top athletes often visualize success before a race.",
+        "translation": "顶尖运动员在比赛前经常想象成功的画面。",
+        "role": "心理训练"
+      },
+      {
+        "chunk": "hard to visualize",
+        "sentence": "It is hard to visualize the scale of the universe.",
+        "translation": "很难在脑海中想象宇宙的规模。",
+        "role": "难以想象"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "visual",
+        "tip": "visual是形容词（视觉的），visualize是动词（去想象/可视化）"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "imagine",
+        "scenario": "单纯的想象，不一定有画面感，而visualize强调脑中有图"
+      }
+    ],
+    "memory_hook": "visual（视觉的）加上ize（使……化），就是让它在脑子里变成看得见的画面。",
+    "pos": "v."
+  },
+  {
+    "id": 4270,
+    "word": "winter",
+    "phonetic": "/ˈwɪntə(r)/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "万物休眠、寒风刺骨的冷酷季节",
+      "imagery": "呼出一团白气，把大衣领子竖起来，走在雪地里踩出咯吱咯吱的声响。"
+    },
+    "usages": [
+      {
+        "chunk": "in the dead of winter",
+        "sentence": "It is freezing in the dead of winter.",
+        "translation": "数九寒冬的天气冰冷刺骨。",
+        "role": "严冬时节"
+      },
+      {
+        "chunk": "winter sports",
+        "sentence": "Skiing is one of my favorite winter sports.",
+        "translation": "滑雪是我最喜欢的冬季运动之一。",
+        "role": "季节运动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "window",
+        "tip": "字形都有win，但window是窗户，winter是冬天"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cold season",
+        "scenario": "泛指寒冷的季节，没有winter那么具体和诗意"
+      }
+    ],
+    "memory_hook": "赢（win）了特（ter）别不容易，熬过漫长的冬天就赢了。",
+    "pos": "n."
+  },
+  {
+    "id": 4271,
+    "word": "two",
+    "phonetic": "/tuː/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "最简单的数字2，成双成对的起点",
+      "imagery": "竖起食指和中指比出一个“耶”的V字手势，代表刚刚好两个。"
+    },
+    "usages": [
+      {
+        "chunk": "two by two",
+        "sentence": "The animals went into the ark two by two.",
+        "translation": "动物们两两成双地进入方舟。",
+        "role": "成双结对"
+      },
+      {
+        "chunk": "take two",
+        "sentence": "Take two pills and call me in the morning.",
+        "translation": "吃两片药，明天早上给我打电话。",
+        "role": "数量要求"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "too",
+        "tip": "发音完全一样，但too表示“也”或“太”，two是数字2"
+      },
+      {
+        "word": "to",
+        "tip": "to是介词（朝向），发音较轻，two是数字"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "pair",
+        "scenario": "强调一对、一双，通常指关联的两个物品"
+      }
+    ],
+    "memory_hook": "中间藏着w，两边像两个人，记住t-w-o就是数字2。",
+    "pos": "n. / num."
+  },
+  {
+    "id": 4272,
+    "word": "ugly",
+    "phonetic": "/ˈʌɡli/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "让人看了想移开眼睛的难看或丑陋",
+      "imagery": "看到一只身上长满疙瘩、龇牙咧嘴的怪兽，忍不住倒吸一口凉气说太丑了。"
+    },
+    "usages": [
+      {
+        "chunk": "ugly truth",
+        "sentence": "Sometimes people refuse to face the ugly truth.",
+        "translation": "有时人们拒绝面对残酷丑陋的真相。",
+        "role": "残酷现实"
+      },
+      {
+        "chunk": "ugly duckling",
+        "sentence": "The story is about an ugly duckling turning into a swan.",
+        "translation": "这个故事讲的是丑小鸭变成白天鹅。",
+        "role": "经典童话"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "angry",
+        "tip": "后缀都是-gry，但ugly开头是ug-（表达厌恶的拟声），angry是生气"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unattractive",
+        "scenario": "委婉地表达没有吸引力，比ugly客气得多"
+      },
+      {
+        "word": "hideous",
+        "scenario": "极度丑陋、狰狞，通常带有恐怖色彩"
+      }
+    ],
+    "memory_hook": "啊（u）哥长得离谱（gly），太丑了！",
+    "pos": "adj."
+  },
+  {
+    "id": 4273,
+    "word": "twin",
+    "phonetic": "/twɪn/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "从同一个模子刻出来的双胞胎或长得一模一样的东西",
+      "imagery": "街上走过来两个穿着一模一样衣服、连走路姿势都复制粘贴的亲兄弟。"
+    },
+    "usages": [
+      {
+        "chunk": "identical twins",
+        "sentence": "It is hard to tell the identical twins apart.",
+        "translation": "很难分清这对同卵双胞胎。",
+        "role": "双胞胎"
+      },
+      {
+        "chunk": "twin cities",
+        "sentence": "Minneapolis and St. Paul are known as twin cities.",
+        "translation": "明尼阿波利斯和圣保罗被称为双子城。",
+        "role": "紧邻城市"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "twelve",
+        "tip": "开头都有tw-代表双或二，但twin是双胞胎，twelve是十二"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "double",
+        "scenario": "双倍的、翻倍的，不特指生物双胞胎"
+      }
+    ],
+    "memory_hook": "tw（代表二）加上in（在里面），两个人住在同一个肚子里，是双胞胎。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 4274,
+    "word": "verse",
+    "phonetic": "/vɜːs/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "诗歌里的行、韵文或者流行歌里主歌部分",
+      "imagery": "翻开一本旧诗集，读到一行行工整押韵、充满美感的浪漫诗句。"
+    },
+    "usages": [
+      {
+        "chunk": "verse and chorus",
+        "sentence": "Listen to how the verse transitions into the chorus.",
+        "translation": "听听主歌是如何过渡到副歌的。",
+        "role": "音乐结构"
+      },
+      {
+        "chunk": "Bible verse",
+        "sentence": "She recited a comforting Bible verse.",
+        "translation": "她背诵了一段抚慰人心的圣经经文。",
+        "role": "宗教经文"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "voice",
+        "tip": "都有v和元音，但voice是声音，verse是诗句或歌词段落"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "poem",
+        "scenario": "指整首诗，而verse通常指诗中的一节或一行"
+      }
+    ],
+    "memory_hook": "玩（v）音乐和写诗（erse），写歌词时常用verse（主歌）。",
+    "pos": "n."
+  },
+  {
+    "id": 4275,
+    "word": "yourself",
+    "phonetic": "/jɔːˈself/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "照镜子时看到的你自己，独一无二的本体",
+      "imagery": "你站在镜子前拍了拍自己的肩膀，微笑着对自己说：今天也要加油啊！"
+    },
+    "usages": [
+      {
+        "chunk": "by yourself",
+        "sentence": "Did you build this website all by yourself?",
+        "translation": "这个网站是你自己一个人独立搭建的吗？",
+        "role": "独立完成"
+      },
+      {
+        "chunk": "be yourself",
+        "sentence": "Don't pretend to be someone else; just be yourself.",
+        "translation": "别装成别人，做你自己就好。",
+        "role": "做回真我"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yourselves",
+        "tip": "yourself是单数“你自己”，yourselves是复数“你们自己”"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "you",
+        "scenario": "普通的你，而yourself是反身代词，强调动作回扣到本人身上"
+      }
+    ],
+    "memory_hook": "your（你的）加上self（自己），合起来就是你自己。",
+    "pos": "pron."
+  },
+  {
+    "id": 4276,
+    "word": "wicked",
+    "phonetic": "/ˈwɪkɪd/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "骨子里坏得带劲，或者非主流的极度炫酷。",
+      "imagery": "就像万圣节南瓜阴险的坏笑，既代表童话里邪恶的女巫，在年轻人嘴里又用来形容一块滑板动作帅得掉渣。"
+    },
+    "usages": [
+      {
+        "chunk": "a wicked smile",
+        "sentence": "He gave a wicked smile before pulling the prank.",
+        "translation": "他恶作剧前露出了一个坏坏的微笑。",
+        "role": "形容调皮或邪恶"
+      },
+      {
+        "chunk": "wicked awesome",
+        "sentence": "That live concert last night was wicked awesome.",
+        "translation": "昨晚的那场现场演唱会酷毙了。",
+        "role": "口语中表极赞"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wicket",
+        "tip": "多了一个t，指板球门或售票小窗口。"
+      },
+      {
+        "word": "worked",
+        "tip": "过去式拼法，中间是r，意思是工作了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "evil",
+        "scenario": "指道德上深重的邪恶与残忍。"
+      },
+      {
+        "word": "cool",
+        "scenario": "英式口语中常用来表示极好、太棒了。"
+      }
+    ],
+    "memory_hook": "wi（我）+ cked（刻的）：我在南瓜上刻的鬼脸又邪恶又酷。",
+    "pos": "adj."
+  },
+  {
+    "id": 4277,
+    "word": "van",
+    "phonetic": "/væn/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "方方正正的大面包车，能拉货也能搬家。",
+      "imagery": "马路上常见的厢式货车或小型客货两用车，车屁股有两扇大对开门，随时准备装满行李去公路旅行。"
+    },
+    "usages": [
+      {
+        "chunk": "delivery van",
+        "sentence": "The delivery van parked outside the office.",
+        "translation": "送货的小货车停在了办公室外面。",
+        "role": "货运车辆"
+      },
+      {
+        "chunk": "camper van",
+        "sentence": "They traveled across the country in a camper van.",
+        "translation": "他们开着一辆露营车横穿了全国。",
+        "role": "旅行车辆"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pan",
+        "tip": "首字母p是平底锅，v则是尖底车。"
+      },
+      {
+        "word": "vin",
+        "tip": "常见于外文名或缩写，主干单词认准v-a-n。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "truck",
+        "scenario": "指更大更重型的卡车。"
+      },
+      {
+        "word": "minivan",
+        "scenario": "专指家用的多功能小型客车。"
+      }
+    ],
+    "memory_hook": "v像一个张开的车斗，an是冠词，连起来就是装货的大车van。",
+    "pos": "n."
+  },
+  {
+    "id": 4278,
+    "word": "way",
+    "phonetic": "/weɪ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "脚下的路、做事的方法，或者程度上的远和多。",
+      "imagery": "你走在一条通往远方的小路上，既指代具体的路线，也代表你独特的为人处世风格。"
+    },
+    "usages": [
+      {
+        "chunk": "on the way",
+        "sentence": "I am on the way to the supermarket.",
+        "translation": "我在去超市的路上。",
+        "role": "行程途中"
+      },
+      {
+        "chunk": "way better",
+        "sentence": "This new phone is way better than the old one.",
+        "translation": "这部新手机比旧的好太多了。",
+        "role": "程度加强"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "weight",
+        "tip": "带有一堆字母ght，意思是重量。"
+      },
+      {
+        "word": "whey",
+        "tip": "多了一个h，指乳清。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "path",
+        "scenario": "侧重指具体的林间小路。"
+      },
+      {
+        "word": "method",
+        "scenario": "侧重指解决问题的抽象方法。"
+      }
+    ],
+    "memory_hook": "w像波浪，ay是发音，顺着波浪去探索属于你的way（道路与方法）。",
+    "pos": "n. / adv."
+  },
+  {
+    "id": 4279,
+    "word": "watch",
+    "phonetic": "/wɒtʃ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "睁大眼睛盯屏幕或注意看，手腕上戴的手表。",
+      "imagery": "你坐在沙发上津津有味地看电影，或者时不时低头瞥一眼手腕上的机械表计算时间。"
+    },
+    "usages": [
+      {
+        "chunk": "watch TV",
+        "sentence": "We like to watch movies on Friday nights.",
+        "translation": "我们喜欢在周五晚上看电影。",
+        "role": "观看娱乐"
+      },
+      {
+        "chunk": "watch out",
+        "sentence": "Watch out! There is a car coming.",
+        "translation": "小心！有车开过来了。",
+        "role": "警示提醒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "water",
+        "tip": "少了一个t，尾巴变成er就成了水。"
+      },
+      {
+        "word": "match",
+        "tip": "首字母m是火柴，w则是观看。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "look",
+        "scenario": "指看这个动作本身，不一定持续注视。"
+      },
+      {
+        "word": "observe",
+        "scenario": "指带有科学或研究目的的严密观察。"
+      }
+    ],
+    "memory_hook": "wa（娃）+ tch（去吃）：娃一边吃零食，一边目不转睛地watch电视。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4280,
+    "word": "writer",
+    "phonetic": "/ˈraɪtə(r)/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "靠笔杆子和键盘构筑精神世界的作家。",
+      "imagery": "深夜的书桌前，台灯下一位作家正噼里啪啦敲击键盘，或者手里握着钢笔在纸沙沙书写。"
+    },
+    "usages": [
+      {
+        "chunk": "famous writer",
+        "sentence": "She is a famous writer of children's books.",
+        "translation": "她是一位著名的儿童读物作家。",
+        "role": "职业身份"
+      },
+      {
+        "chunk": "freelance writer",
+        "sentence": "He works as a freelance writer for magazines.",
+        "translation": "他为杂志社担任自由撰稿人。",
+        "role": "工作性质"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "white",
+        "tip": "意思是白色，字母顺序完全不同。"
+      },
+      {
+        "word": "rider",
+        "tip": "首字母r是骑马的人，w则是写字的人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "author",
+        "scenario": "指正式出版书籍的作者。"
+      },
+      {
+        "word": "novelist",
+        "scenario": "专指写长篇小说的作家。"
+      }
+    ],
+    "memory_hook": "write（写）+ er（人）= 靠写字为生的人，即writer（作家）。",
+    "pos": "n."
+  },
+  {
+    "id": 4281,
+    "word": "understand",
+    "phonetic": "/ˌʌndəˈstænd/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "脑子转过弯来了，彻底听懂并明白了。",
+      "imagery": "本来一团乱麻的知识点，经人一点拨，你一拍大腿：‘哦！原来是这样！’那种恍然大悟的瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "fully understand",
+        "sentence": "I fully understand your current situation.",
+        "translation": "我完全理解你目前的处境。",
+        "role": "表示理解"
+      },
+      {
+        "chunk": "make yourself understood",
+        "sentence": "Speak slowly to make yourself understood.",
+        "translation": "说慢一点以便别人能听懂你的意思。",
+        "role": "表达清楚"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "undertake",
+        "tip": "后半部分是take（承担），不是stand（站立）。"
+      },
+      {
+        "word": "outstanding",
+        "tip": "虽然都有stand，但前缀不同，意思是杰出的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "comprehend",
+        "scenario": "书面语，指深度和完全地理解。"
+      },
+      {
+        "word": "get",
+        "scenario": "口语中极常用，表示听懂或明白了。"
+      }
+    ],
+    "memory_hook": "under（在…下面）+ stand（站立）：站在别人的立场去体会，就能understand（理解）。",
+    "pos": "v."
+  },
+  {
+    "id": 4282,
+    "word": "worm",
+    "phonetic": "/wɜːm/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "没有骨头、在地里钻来钻去的软体小虫。",
+      "imagery": "刚下过雨的湿润泥土里，一条蚯蚓正扭动着软绵绵的长条身体慢慢往前蠕动。"
+    },
+    "usages": [
+      {
+        "chunk": "earthworm",
+        "sentence": "Early birds catch the earthworm.",
+        "translation": "早起的鸟儿有虫吃。",
+        "role": "生物名称"
+      },
+      {
+        "chunk": "computer worm",
+        "sentence": "The computer worm infected thousands of files.",
+        "translation": "电脑蠕虫病毒感染了数千个文件。",
+        "role": "数码病毒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "warm",
+        "tip": "字母a和o的区别，warm是温暖，worm是虫子。"
+      },
+      {
+        "word": "word",
+        "tip": "结尾是d是单词，结尾是m是虫子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bug",
+        "scenario": "泛指各种昆虫或小爬虫。"
+      },
+      {
+        "word": "maggot",
+        "scenario": "特指苍蝇的幼虫或蛆。"
+      }
+    ],
+    "memory_hook": "w像波浪，orm像蠕动，虫子就是像波浪一样worm（蠕动）的生物。",
+    "pos": "n."
+  },
+  {
+    "id": 4283,
+    "word": "we",
+    "phonetic": "/wiː/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "我和你，咱们齐心协力的群体。",
+      "imagery": "你和同伴手挽着手，或者一个团队围坐在一起开会，齐声说‘我们一定能行’。"
+    },
+    "usages": [
+      {
+        "chunk": "we are ready",
+        "sentence": "We are ready to start the presentation.",
+        "translation": "我们已经准备好开始演示了。",
+        "role": "团队宣示"
+      },
+      {
+        "chunk": "we should",
+        "sentence": "We should talk about this later.",
+        "translation": "我们应该过一会儿再谈这个。",
+        "role": "提出建议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "be",
+        "tip": "首字母不同，be是系动词。"
+      },
+      {
+        "word": "he",
+        "tip": "首字母h是指他，w是指我们。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "us",
+        "scenario": "作为宾格形式使用，指代我们（受事者）。"
+      },
+      {
+        "word": "our",
+        "scenario": "作为物主代词，表示我们的所有物。"
+      }
+    ],
+    "memory_hook": "w代表win（赢），e代表everyone（每个人），we（我们）一起赢。",
+    "pos": "pron."
+  },
+  {
+    "id": 4284,
+    "word": "yours",
+    "phonetic": "/jɔːz/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "属于你的那份东西，信件结尾的礼貌署名。",
+      "imagery": "指着桌上那部新手机说‘这不是我的，是你的’，或者在手写信件最后落款‘Yours, Tom’。"
+    },
+    "usages": [
+      {
+        "chunk": "Yours sincerely",
+        "sentence": "Yours sincerely, John Smith.",
+        "translation": "谨上，约翰·史密斯（信件落款）。",
+        "role": "书信客套"
+      },
+      {
+        "chunk": "yours and mine",
+        "sentence": "This success is both yours and mine.",
+        "translation": "这份成功既属于你，也属于我。",
+        "role": "归属表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "your",
+        "tip": "没有s，后面必须紧跟名词（如your book）。"
+      },
+      {
+        "word": "you're",
+        "tip": "带有缩写撇号，是you are的缩写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mine",
+        "scenario": "指代属于我的东西。"
+      },
+      {
+        "word": "theirs",
+        "scenario": "指代属于他们的东西。"
+      }
+    ],
+    "memory_hook": "your（你的）后面加个s，变成独立的名词性物主代词yours（你的东西）。",
+    "pos": "pron."
+  },
+  {
+    "id": 4285,
+    "word": "you",
+    "phonetic": "/juː/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "对话里正对面的你，或者泛指每一个人。",
+      "imagery": "你伸出手指着对面正在听你说话的人，眼神锁定，全神贯注地交流。"
+    },
+    "usages": [
+      {
+        "chunk": "Thank you",
+        "sentence": "Thank you for your help today.",
+        "translation": "谢谢你今天的帮助。",
+        "role": "日常感谢"
+      },
+      {
+        "chunk": "How are you?",
+        "sentence": "Hello, how are you doing?",
+        "translation": "你好，你最近怎么样？",
+        "role": "寒暄问候"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yew",
+        "tip": "同音不同字，指紫杉树。"
+      },
+      {
+        "word": "ewe",
+        "tip": "发音一样，但指母羊。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thou",
+        "scenario": "古英语中的‘你’，现在仅在诗歌或宗教中可见。"
+      },
+      {
+        "word": "y'all",
+        "scenario": "美式口语中特指‘你们大家’。"
+      }
+    ],
+    "memory_hook": "y-o-u，永远把‘你’放在第一位交流。",
+    "pos": "pron."
+  },
+  {
+    "id": 4286,
+    "word": "volt",
+    "phonetic": "/voʊlt/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "电力的压力与推力，即电压的单位",
+      "imagery": "想象电流是一群狂奔的赛马，电压就是皮鞭抽打的力度，伏特（volt）就是衡量这股推动电流前进的力量有多猛的标尺。"
+    },
+    "usages": [
+      {
+        "chunk": "a 12-volt battery",
+        "sentence": "This car requires a 12-volt battery to start properly.",
+        "translation": "这辆车需要一个12伏的电瓶才能正常启动。",
+        "role": "日常车用"
+      },
+      {
+        "chunk": "high voltage",
+        "sentence": "Warning signs were posted everywhere to indicate high voltage.",
+        "translation": "到处都贴着警示牌以标明高压危险。",
+        "role": "警示标语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bolt",
+        "tip": "把v换成b就成了bolt（螺栓/门栓），注意电（volt）是带v的vibrator能量。"
+      },
+      {
+        "word": "vote",
+        "tip": "少了个l，vote是投票，volt是电压，千万别把选票投给高压电。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "voltage",
+        "scenario": "电压（名词全称，日常常直接用volt简称）"
+      },
+      {
+        "word": "potential difference",
+        "scenario": "电位差，物理学中的学术正式说法"
+      }
+    ],
+    "memory_hook": "联想伏特（Volta）发明电池，volt直接定格为电压单位，带v就是来电。",
+    "pos": "n."
+  },
+  {
+    "id": 4287,
+    "word": "vegetable",
+    "phonetic": "/ˈvɛdʒ.tə.bəl/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "餐桌上那些清脆健康的各色蔬菜",
+      "imagery": "早市上刚摘带露水的西红柿和绿叶菜，散发着泥土与植物的清新芬芳，嚼起来嘎吱嘎吱，是身体天然的排毒剂。"
+    },
+    "usages": [
+      {
+        "chunk": "fresh vegetables",
+        "sentence": "Eating fresh vegetables every day is essential for good health.",
+        "translation": "每天吃新鲜蔬菜对身体健康至关重要。",
+        "role": "健康饮食"
+      },
+      {
+        "chunk": "root vegetable",
+        "sentence": "Carrots and potatoes are common types of root vegetables.",
+        "translation": "胡萝卜和土豆是常见的根茎类蔬菜。",
+        "role": "食材分类"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vegetable",
+        "tip": "拼写巨长易多写漏写，中间是ge-ta-ble，注意别漏掉第一个e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "veggie",
+        "scenario": "口语中对蔬菜的萌化缩写，年轻人聚餐常说"
+      },
+      {
+        "word": "greens",
+        "scenario": "指绿叶蔬菜，强调天然绿色营养"
+      }
+    ],
+    "memory_hook": "vege（像vege草木）+ table（桌子），摆在餐桌上的草木精华就是蔬菜。",
+    "pos": "n."
+  },
+  {
+    "id": 4288,
+    "word": "wrong",
+    "phonetic": "/rɔːŋ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "偏离了正确轨道，不对劲或出错了",
+      "imagery": "就像写字时突然笔锋一歪写错了行，心里咯噔一下那种“糟糕、不对劲、搞砸了”的违和感和挫败感。"
+    },
+    "usages": [
+      {
+        "chunk": "go wrong",
+        "sentence": "Nothing can possibly go wrong with this foolproof plan.",
+        "translation": "这个万无一失的计划绝对不会出任何差错。",
+        "role": "常见动词短语"
+      },
+      {
+        "chunk": "get it wrong",
+        "sentence": "I think you got it wrong; the meeting is tomorrow.",
+        "translation": "我想你搞错了，会议是在明天。",
+        "role": "指出错误"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "long",
+        "tip": "把w换成l就是long（长的），wrong前面有w，暗示弯弯曲曲走错了路。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "incorrect",
+        "scenario": "书面或考试中常用于指答案不正确"
+      },
+      {
+        "word": "mistaken",
+        "scenario": "指某人对某事的看法或判断是错误的"
+      }
+    ],
+    "memory_hook": "w（歪）+ rong（容），字写歪了内容就不对，w起手代表不顺。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 4289,
+    "word": "unusual",
+    "phonetic": "/ʌnˈjuː.ʒu.əl/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "打破常规，不同寻常的稀奇古怪",
+      "imagery": "一群排队整齐的鸭子里突然混入了一只戴墨镜的企鹅，这种格格不入、让人忍不住多看两眼的罕见画面。"
+    },
+    "usages": [
+      {
+        "chunk": "unusual behavior",
+        "sentence": "The cat started showing unusual behavior late last night.",
+        "translation": "昨晚深夜这只猫开始表现出异常的行为。",
+        "role": "异常表现"
+      },
+      {
+        "chunk": "nothing unusual",
+        "sentence": "I checked the system logs, but found nothing unusual.",
+        "translation": "我检查了系统日志，但没有发现任何异常。",
+        "role": "排查结果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "usually",
+        "tip": "usually是通常，unusual加了否定前缀un变成不通常，注意词根拼写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "extraordinary",
+        "scenario": "非凡的、出众的，侧重褒义的惊艳"
+      },
+      {
+        "word": "peculiar",
+        "scenario": "古怪的、特有的，带有一点诡异色彩"
+      }
+    ],
+    "memory_hook": "un（不）+ usual（平常的），不平常的事情就是稀奇古怪的unusual。",
+    "pos": "adj."
+  },
+  {
+    "id": 4290,
+    "word": "yesterday",
+    "phonetic": "/ˈjɛs.tɚ.deɪ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "已经翻篇的昨天，昨日的时光",
+      "imagery": "翻过日历的撕页，看着昨天发生的一切已经变成镜中月水中花，永远留在了过去无法倒流。"
+    },
+    "usages": [
+      {
+        "chunk": "yesterday morning",
+        "sentence": "I bumped into an old friend yesterday morning.",
+        "translation": "我昨天早上偶遇了一位老朋友。",
+        "role": "时间状语"
+      },
+      {
+        "chunk": "since yesterday",
+        "sentence": "My internet connection has been down since yesterday.",
+        "translation": "我的网络连接从昨天开始就断了。",
+        "role": "持续时间"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tomorrow",
+        "tip": "tomorrow是明天，yesterday是昨天，千万别把过去和未来搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "the day before yesterday",
+        "scenario": "前天，比yesterday更往前推一天"
+      }
+    ],
+    "memory_hook": "yes（过去是）+ ter（听着像他）+ day（天），昨天就是属于“他的那一天”。",
+    "pos": "n. / adv."
+  },
+  {
+    "id": 4291,
+    "word": "when",
+    "phonetic": "/wɛn/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "时间切入点，当……的时候",
+      "imagery": "像一把剪刀咔嚓剪准时间轴上的某一刻，定格某个动作发生的瞬间，专门用来卡点问时间或连接从句。"
+    },
+    "usages": [
+      {
+        "chunk": "when to start",
+        "sentence": "We haven't decided yet when to start the project.",
+        "translation": "我们还没决定什么时候启动这个项目。",
+        "role": "宾语从句"
+      },
+      {
+        "chunk": "since when",
+        "sentence": "Since when do you care about fashion?",
+        "translation": "你从什么时候开始关心起时尚了？",
+        "role": "反问语气"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "then",
+        "tip": "then是当时/然后，when是疑问或连接的“当……时”，首字母wh代表疑问。"
+      },
+      {
+        "word": "where",
+        "tip": "where问地点，when问时间，形似但方向完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "at the time that",
+        "scenario": "在……的时候，较长的解释性连词短语"
+      },
+      {
+        "word": "whenever",
+        "scenario": "无论何时，泛指任何时间都可以"
+      }
+    ],
+    "memory_hook": "wh-开头天生带疑问基因，when就是卡住时间的那个黄金节点。",
+    "pos": "adv. / conj. / pron."
+  },
+  {
+    "id": 4292,
+    "word": "verify",
+    "phonetic": "/ˈvɛr.ɪ.faɪ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "火眼金睛查验真伪，核实事实",
+      "imagery": "海关安检时用紫外线灯反复照身份证，或者程序员敲代码核对数据，直到百分百确认没猫腻、是真的为止。"
+    },
+    "usages": [
+      {
+        "chunk": "verify your identity",
+        "sentence": "Please click the link in the email to verify your identity.",
+        "translation": "请点击邮件中的链接来验证您的身份。",
+        "role": "账号安全"
+      },
+      {
+        "chunk": "verify the facts",
+        "sentence": "Journalists must always verify the facts before publishing a story.",
+        "translation": "记者在发表报道前必须核实事实。",
+        "role": "职场规范"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "very",
+        "tip": "very是“非常”，多了一个fy尾巴就成了动词“核实”，注意词性变化。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "confirm",
+        "scenario": "确认，侧重消除疑虑使之得到证实"
+      },
+      {
+        "word": "authenticate",
+        "scenario": "鉴别真伪，多用于艺术品、签名或官方文件的鉴定"
+      }
+    ],
+    "memory_hook": "ver（真实）+ ify（使……），让真相显露出来，就是去核实（verify）。",
+    "pos": "v."
+  },
+  {
+    "id": 4293,
+    "word": "wrist",
+    "phonetic": "/rɪst/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "连接手掌与手臂的灵活关节，手腕",
+      "imagery": "戴手表或转动手腕时那个灵活旋转的部位，打羽毛球或敲键盘时全靠它发力甩出灵巧的弧度。"
+    },
+    "usages": [
+      {
+        "chunk": "sprain your wrist",
+        "sentence": "She fell off the skateboard and managed to sprain her wrist.",
+        "translation": "她从滑板上摔了下来，不小心扭伤了手腕。",
+        "role": "运动受伤"
+      },
+      {
+        "chunk": "on the wrist",
+        "sentence": "He received a mere slap on the wrist for his minor offense.",
+        "translation": "他因犯轻罪只受到了象征性的轻微惩罚。",
+        "role": "习语搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "rist",
+        "tip": "不发音的w千万别漏掉，它是wrist不是rist，写的时候必须带上w。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "carpus",
+        "scenario": "腕骨，医学或解剖学上的专业称呼"
+      }
+    ],
+    "memory_hook": "w（握）+ rist，能被双手握住转动的关节部位就是手腕（wrist）。",
+    "pos": "n."
+  },
+  {
+    "id": 4294,
+    "word": "Tuesday",
+    "phonetic": "/ˈtjuːz.deɪ/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "一周里忙碌推进的周二",
+      "imagery": "周末狂欢已经彻底远去，周二正坐在办公桌前疯狂开会、处理堆积如山邮件的写实打工日。"
+    },
+    "usages": [
+      {
+        "chunk": "next Tuesday",
+        "sentence": "The big product launch is scheduled for next Tuesday.",
+        "translation": "大型产品发布会定在下周二举行。",
+        "role": "安排日程"
+      },
+      {
+        "chunk": "Tuesday afternoon",
+        "sentence": "We usually hold our weekly sync meeting on Tuesday afternoon.",
+        "translation": "我们通常在周二下午开每周的同步会。",
+        "role": "固定会议"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "Thursday",
+        "tip": "Thursday是周四，Tuesday是周二，两者都有s和day，千万别张冠李戴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "Tue.",
+        "scenario": "Tuesday在日历或非正式文件中的标准缩写"
+      }
+    ],
+    "memory_hook": "Tues-（源自战神Tiw）+ day，周二带有战斗力，挺过周二胜利就在眼前。",
+    "pos": "n."
+  },
+  {
+    "id": 4295,
+    "word": "to",
+    "phonetic": "/tuː/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "指向目标的方向箭头，朝向某处",
+      "imagery": "就像一根拉直的指针，坚定不移地从A点出发，箭头直指B点，充满朝向、到达和连接的动态指向感。"
+    },
+    "usages": [
+      {
+        "chunk": "go to work",
+        "sentence": "I usually take the subway when I go to work.",
+        "translation": "我上班时通常坐地铁。",
+        "role": "日常出行"
+      },
+      {
+        "chunk": "listen to music",
+        "sentence": "She loves to relax and listen to music after dinner.",
+        "translation": "她晚饭后喜欢放松并听听音乐。",
+        "role": "生活习惯"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "too",
+        "tip": "too多了一个o，意思是“也”或“太”，单身的to才是纯正的方向小箭头。"
+      },
+      {
+        "word": "two",
+        "tip": "two是数字“2”，发音相同但拼写天差地别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "toward",
+        "scenario": "朝向、向着，强调方向但未必真正到达"
+      }
+    ],
+    "memory_hook": "短小精悍的to就是英文里的方向箭头，带你去你想去的任何地方。",
+    "pos": "prep. / particle"
+  },
+  {
+    "id": 4296,
+    "word": "weave",
+    "phonetic": "/wiːv/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "把细线或各种碎片交错穿插，最终编织成一个整体。",
+      "imagery": "想象一只蜘蛛在清晨的草尖上，用细丝左右穿梭，把乱七八糟的蛛网织成一张结实完美的几何图形；或者老奶奶织毛衣时，针线在毛线间上下翻飞的动作。"
+    },
+    "usages": [
+      {
+        "chunk": "weave a story",
+        "sentence": "She knows how to weave a story that keeps everyone on the edge of their seats.",
+        "translation": "她很懂得编织一个让所有人都捏一把汗的故事。",
+        "role": "虚构创作"
+      },
+      {
+        "chunk": "weave through traffic",
+        "sentence": "The motorcycle managed to weave through the heavy morning traffic.",
+        "translation": "摩托车成功地在早高峰的拥堵车流中左穿右插。",
+        "role": "灵活穿梭"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wave",
+        "tip": "少了个e，发音也短促。wave是挥手、海浪，weave是有e的，像线在穿梭。"
+      },
+      {
+        "word": "weigh",
+        "tip": "拼写完全不同，但容易听混。weigh是称重，注意gh不发音。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "knit",
+        "scenario": "专指用毛线针一圈圈“织”毛衣，偏向针织工艺。"
+      },
+      {
+        "word": "braid",
+        "scenario": "指把三股或多股头发、绳子“编”成辫子。"
+      }
+    ],
+    "memory_hook": "联想记忆：w-e-a-v-e中间有个ea像蚕丝，像织布机上的经纬线在交错穿梭，编织万物。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4297,
+    "word": "well",
+    "phonetic": "/wel/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "状态好、做得妥当，或者地下涌出的那一汪清泉。",
+      "imagery": "做副词时就像竖起大拇指说“干得漂亮”；做名词时，则是荒漠中深不见底、哗哗往外冒清凉地下水的石砌老水井。"
+    },
+    "usages": [
+      {
+        "chunk": "do well",
+        "sentence": "If you prepare thoroughly, you are bound to do well in the interview.",
+        "translation": "如果你准备充分，你在面试中肯定能表现得很好。",
+        "role": "状态优秀"
+      },
+      {
+        "chunk": "a wishing well",
+        "sentence": "The children tossed coins into the old village well and made wishes.",
+        "translation": "孩子们把硬币投进村里的老水井并许下了心愿。",
+        "role": "实体水井"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "will",
+        "tip": "元音是i不是e。will表示将要或意志，well表示好或水井。"
+      },
+      {
+        "word": "wall",
+        "tip": "元音是a不是e。wall是墙壁，well是好/井。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "nicely",
+        "scenario": "强调做得漂亮、舒适，语气柔和。"
+      },
+      {
+        "word": "properly",
+        "scenario": "强调做得规范、合乎标准，中规中矩。"
+      }
+    ],
+    "memory_hook": "既能当口头禅表示“嗯/好”，又能当水井。记住“好水井（well）里涌出好（well）状态”！",
+    "pos": "adv. / n. / adj."
+  },
+  {
+    "id": 4298,
+    "word": "whichever",
+    "phonetic": "/wɪtʃˈevər/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "面对一堆选项，管它是哪一个，随便挑、随你便。",
+      "imagery": "站在奶茶店点单台前，面对五花八门的新品，你大手一挥：“管它哪一杯卖得最好，随便拿哪个我都行！”那种完全不纠结的爽快感。"
+    },
+    "usages": [
+      {
+        "chunk": "whichever comes first",
+        "sentence": "Replace the car oil every 5,000 miles or six months, whichever comes first.",
+        "translation": "每行驶5000英里或半年更换一次机油，以两者中较早到的为准。",
+        "role": "条件任选"
+      },
+      {
+        "chunk": "take whichever you like",
+        "sentence": "There are several colors left, so take whichever you like best.",
+        "translation": "还剩几种颜色，你最喜欢哪一个就拿哪个吧。",
+        "role": "自由挑选"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "whatever",
+        "tip": "what是指代任何事情，which是有范围的选择。whichever强调在“限定范围”里任选一个。"
+      },
+      {
+        "word": "whoever",
+        "tip": "whichever是物或选择，whoever专指“无论哪个人”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "any one",
+        "scenario": "强调具体某一个都可以，表达更口语直白。"
+      },
+      {
+        "word": "either",
+        "scenario": "限定在两者之间的“任一个”，而whichever可以针对多个选项。"
+      }
+    ],
+    "memory_hook": "which（哪一个）加上ever（无论），合起来就是“无论哪一个都可以，随你挑”。",
+    "pos": "pron. / adj."
+  },
+  {
+    "id": 4299,
+    "word": "trunk",
+    "phonetic": "/trʌŋk/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "身体最粗的主干、大象标志性的长鼻子，或汽车屁股后装大物件的后备箱。",
+      "imagery": "一棵参天大树那粗壮得几个人都合抱不过来的主树干；动物园里大象甩来甩去的灵活长鼻；还有自驾游时塞满行李箱的汽车大尾箱。"
+    },
+    "usages": [
+      {
+        "chunk": "car trunk",
+        "sentence": "Can you help me put these heavy grocery bags into the trunk?",
+        "translation": "你能帮我把这些沉重的购物袋放进后备箱吗？",
+        "role": "车尾箱"
+      },
+      {
+        "chunk": "elephant's trunk",
+        "sentence": "The baby elephant used its trunk to splash water on its back.",
+        "translation": "小象用它的长鼻子把水泼在自己背上。",
+        "role": "动物器官"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "drunk",
+        "tip": "首字母不同。d开头是喝醉的(drunk)，t开头是树干/后备箱(trunk)。"
+      },
+      {
+        "word": "track",
+        "tip": "track是轨道或足迹，中间是a，而trunk中间是u。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "boot",
+        "scenario": "英式英语中对汽车“后备箱”的称呼（美式叫trunk）。"
+      },
+      {
+        "word": "torso",
+        "scenario": "指人体的躯干部分，不包含四肢。"
+      }
+    ],
+    "memory_hook": "联想：大象用粗壮的树干（trunk）当成自己的长鼻子（trunk），最后把行李塞进后备箱（trunk）。一词多义串起来！",
+    "pos": "n."
+  },
+  {
+    "id": 4300,
+    "word": "violin",
+    "phonetic": "/ˌvaɪəˈlɪn/",
+    "unit": 86,
+    "core_vibe": {
+      "summary": "需要优雅夹在肩膀上、用弓毛摩擦出悠扬高音的小提琴。",
+      "imagery": "音乐厅里，演奏家微微闭眼，将一把木质泛着温润光泽的小提琴轻柔地搭在锁骨上，琴弓一拉，流淌出如泣如诉的浪漫旋律。"
+    },
+    "usages": [
+      {
+        "chunk": "play the violin",
+        "sentence": "She has been practicing the violin for over ten years.",
+        "translation": "她练习小提琴已经超过十年了。",
+        "role": "乐器演奏"
+      },
+      {
+        "chunk": "violin concerto",
+        "sentence": "Tchaikovsky's violin concerto is widely considered a masterpiece.",
+        "translation": "柴可夫斯基的小提琴协奏曲被广泛认为是一部杰作。",
+        "role": "音乐作品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "violence",
+        "tip": "前缀长得很像(vio-)，但violence是暴力，violin是乐器小提琴，注意尾缀。"
+      },
+      {
+        "word": "viola",
+        "tip": "viola是比小提琴更大、音色更低沉的中提琴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "fiddle",
+        "scenario": "口语或民间音乐中对“小提琴”的昵称，常指苏格兰或乡村风格演奏。"
+      },
+      {
+        "word": "strings",
+        "scenario": "交响乐团中泛指整个“弦乐器组”。"
+      }
+    ],
+    "memory_hook": "词根联想：前面像vio（暴力），但后面加上lin（铃声般的音符），用弓弦把激烈化为美妙的音乐。",
+    "pos": "n."
+  }
+]

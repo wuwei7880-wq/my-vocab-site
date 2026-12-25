@@ -29713,5 +29713,705 @@
     "phonetic": "/ˈʌpraɪt/",
     "summary": "挺直腰板的，正直正派的",
     "unit": 85
+  },
+  {
+    "id": 4246,
+    "word": "upwards",
+    "phonetic": "/ˈʌpwədz/",
+    "summary": "朝着天空或更高的数字方向不断延伸。",
+    "unit": 85
+  },
+  {
+    "id": 4247,
+    "word": "TV",
+    "phonetic": "/ˌtiːˈviː/",
+    "summary": "发光的方盒子，连接客厅与外部世界的娱乐窗口。",
+    "unit": 85
+  },
+  {
+    "id": 4248,
+    "word": "utmost",
+    "phonetic": "/ˈʌtməʊst/",
+    "summary": "油箱见底前的最后一滴力气，极限的程度。",
+    "unit": 85
+  },
+  {
+    "id": 4249,
+    "word": "used",
+    "phonetic": "/juːzd/",
+    "summary": "别人盘过、留下使用痕迹的二手货。",
+    "unit": 85
+  },
+  {
+    "id": 4250,
+    "word": "tropical",
+    "phonetic": "/ˈtrɒpɪkl/",
+    "summary": "椰风海韵、闷热潮湿的热带风情。",
+    "unit": 85
+  },
+  {
+    "id": 4251,
+    "word": "upgrade",
+    "phonetic": "/ˈʌpɡreɪd/",
+    "summary": "打怪升级，从破装备换成神装的高配跃迁。",
+    "unit": 86
+  },
+  {
+    "id": 4252,
+    "word": "X-ray",
+    "phonetic": "/ˈeks reɪ/",
+    "summary": "透视眼，把皮肉隐形、直接看清骨头内部的光波。",
+    "unit": 86
+  },
+  {
+    "id": 4253,
+    "word": "window",
+    "phonetic": "/ˈwɪndəʊ/",
+    "summary": "阻挡风雨、但能让阳光和风景透进来的方形眼晴。",
+    "unit": 86
+  },
+  {
+    "id": 4254,
+    "word": "up",
+    "phonetic": "/ʌp/",
+    "summary": "重心往上提、数字往上飙的最简单方向词。",
+    "unit": 86
+  },
+  {
+    "id": 4255,
+    "word": "usage",
+    "phonetic": "/ˈjuːsɪdʒ/",
+    "summary": "语言或物品在社会里被大家习惯的正确打开方式。",
+    "unit": 86
+  },
+  {
+    "id": 4256,
+    "word": "workshop",
+    "phonetic": "/ˈwɜːrkʃɑːp/",
+    "summary": "大家围坐在一起动手干活、搞研究的小空间",
+    "unit": 86
+  },
+  {
+    "id": 4257,
+    "word": "trousers",
+    "phonetic": "/ˈtraʊzərz/",
+    "summary": "把两条腿分开套住的日常长裤",
+    "unit": 86
+  },
+  {
+    "id": 4258,
+    "word": "university",
+    "phonetic": "/ˌjuːnɪˈvɜːrsəti/",
+    "summary": "把各种知识包罗万象融为一体的高等学府",
+    "unit": 86
+  },
+  {
+    "id": 4259,
+    "word": "too",
+    "phonetic": "/tuː/",
+    "summary": "程度过头了，或者“我也一样”",
+    "unit": 86
+  },
+  {
+    "id": 4260,
+    "word": "worse",
+    "phonetic": "/wɜːrs/",
+    "summary": "本来就挺糟，结果还不如从前",
+    "unit": 86
+  },
+  {
+    "id": 4261,
+    "word": "worry",
+    "phonetic": "/ˈwɜːri/",
+    "summary": "脑子里像有一百只蚂蚁在爬，七上八下地瞎琢磨",
+    "unit": 86
+  },
+  {
+    "id": 4262,
+    "word": "turn",
+    "phonetic": "/tɜːrn/",
+    "summary": "方向变了，或者轮到谁上场了",
+    "unit": 86
+  },
+  {
+    "id": 4263,
+    "word": "twelfth",
+    "phonetic": "/twelfθ/",
+    "summary": "排在第十二个的那一格",
+    "unit": 86
+  },
+  {
+    "id": 4264,
+    "word": "toilet",
+    "phonetic": "/ˈtɔɪlɪt/",
+    "summary": "方便、解决内急的那个白色洁具小隔间",
+    "unit": 86
+  },
+  {
+    "id": 4265,
+    "word": "weep",
+    "phonetic": "/wiːp/",
+    "summary": "眼泪默默往下淌的无声哭泣",
+    "unit": 86
+  },
+  {
+    "id": 4266,
+    "word": "triangle",
+    "phonetic": "/ˈtraɪæŋɡl/",
+    "summary": "三个角三条边的几何图形，稳固而锋利",
+    "unit": 86
+  },
+  {
+    "id": 4267,
+    "word": "whatever",
+    "phonetic": "/wɒtˈevə(r)/",
+    "summary": "随你便、管他什么，敷衍中带着老娘不在乎的洒脱",
+    "unit": 86
+  },
+  {
+    "id": 4268,
+    "word": "vinegar",
+    "phonetic": "/ˈvɪnɪɡə(r)/",
+    "summary": "酸得让人直哆嗦的液体，厨房必备调味剂",
+    "unit": 86
+  },
+  {
+    "id": 4269,
+    "word": "visualize",
+    "phonetic": "/ˈvɪʒuəlaɪz/",
+    "summary": "在脑海里放电影，把抽象概念变成具象画面",
+    "unit": 86
+  },
+  {
+    "id": 4270,
+    "word": "winter",
+    "phonetic": "/ˈwɪntə(r)/",
+    "summary": "万物休眠、寒风刺骨的冷酷季节",
+    "unit": 86
+  },
+  {
+    "id": 4271,
+    "word": "two",
+    "phonetic": "/tuː/",
+    "summary": "最简单的数字2，成双成对的起点",
+    "unit": 86
+  },
+  {
+    "id": 4272,
+    "word": "ugly",
+    "phonetic": "/ˈʌɡli/",
+    "summary": "让人看了想移开眼睛的难看或丑陋",
+    "unit": 86
+  },
+  {
+    "id": 4273,
+    "word": "twin",
+    "phonetic": "/twɪn/",
+    "summary": "从同一个模子刻出来的双胞胎或长得一模一样的东西",
+    "unit": 86
+  },
+  {
+    "id": 4274,
+    "word": "verse",
+    "phonetic": "/vɜːs/",
+    "summary": "诗歌里的行、韵文或者流行歌里主歌部分",
+    "unit": 86
+  },
+  {
+    "id": 4275,
+    "word": "yourself",
+    "phonetic": "/jɔːˈself/",
+    "summary": "照镜子时看到的你自己，独一无二的本体",
+    "unit": 86
+  },
+  {
+    "id": 4276,
+    "word": "wicked",
+    "phonetic": "/ˈwɪkɪd/",
+    "summary": "骨子里坏得带劲，或者非主流的极度炫酷。",
+    "unit": 86
+  },
+  {
+    "id": 4277,
+    "word": "van",
+    "phonetic": "/væn/",
+    "summary": "方方正正的大面包车，能拉货也能搬家。",
+    "unit": 86
+  },
+  {
+    "id": 4278,
+    "word": "way",
+    "phonetic": "/weɪ/",
+    "summary": "脚下的路、做事的方法，或者程度上的远和多。",
+    "unit": 86
+  },
+  {
+    "id": 4279,
+    "word": "watch",
+    "phonetic": "/wɒtʃ/",
+    "summary": "睁大眼睛盯屏幕或注意看，手腕上戴的手表。",
+    "unit": 86
+  },
+  {
+    "id": 4280,
+    "word": "writer",
+    "phonetic": "/ˈraɪtə(r)/",
+    "summary": "靠笔杆子和键盘构筑精神世界的作家。",
+    "unit": 86
+  },
+  {
+    "id": 4281,
+    "word": "understand",
+    "phonetic": "/ˌʌndəˈstænd/",
+    "summary": "脑子转过弯来了，彻底听懂并明白了。",
+    "unit": 86
+  },
+  {
+    "id": 4282,
+    "word": "worm",
+    "phonetic": "/wɜːm/",
+    "summary": "没有骨头、在地里钻来钻去的软体小虫。",
+    "unit": 86
+  },
+  {
+    "id": 4283,
+    "word": "we",
+    "phonetic": "/wiː/",
+    "summary": "我和你，咱们齐心协力的群体。",
+    "unit": 86
+  },
+  {
+    "id": 4284,
+    "word": "yours",
+    "phonetic": "/jɔːz/",
+    "summary": "属于你的那份东西，信件结尾的礼貌署名。",
+    "unit": 86
+  },
+  {
+    "id": 4285,
+    "word": "you",
+    "phonetic": "/juː/",
+    "summary": "对话里正对面的你，或者泛指每一个人。",
+    "unit": 86
+  },
+  {
+    "id": 4286,
+    "word": "volt",
+    "phonetic": "/voʊlt/",
+    "summary": "电力的压力与推力，即电压的单位",
+    "unit": 86
+  },
+  {
+    "id": 4287,
+    "word": "vegetable",
+    "phonetic": "/ˈvɛdʒ.tə.bəl/",
+    "summary": "餐桌上那些清脆健康的各色蔬菜",
+    "unit": 86
+  },
+  {
+    "id": 4288,
+    "word": "wrong",
+    "phonetic": "/rɔːŋ/",
+    "summary": "偏离了正确轨道，不对劲或出错了",
+    "unit": 86
+  },
+  {
+    "id": 4289,
+    "word": "unusual",
+    "phonetic": "/ʌnˈjuː.ʒu.əl/",
+    "summary": "打破常规，不同寻常的稀奇古怪",
+    "unit": 86
+  },
+  {
+    "id": 4290,
+    "word": "yesterday",
+    "phonetic": "/ˈjɛs.tɚ.deɪ/",
+    "summary": "已经翻篇的昨天，昨日的时光",
+    "unit": 86
+  },
+  {
+    "id": 4291,
+    "word": "when",
+    "phonetic": "/wɛn/",
+    "summary": "时间切入点，当……的时候",
+    "unit": 86
+  },
+  {
+    "id": 4292,
+    "word": "verify",
+    "phonetic": "/ˈvɛr.ɪ.faɪ/",
+    "summary": "火眼金睛查验真伪，核实事实",
+    "unit": 86
+  },
+  {
+    "id": 4293,
+    "word": "wrist",
+    "phonetic": "/rɪst/",
+    "summary": "连接手掌与手臂的灵活关节，手腕",
+    "unit": 86
+  },
+  {
+    "id": 4294,
+    "word": "Tuesday",
+    "phonetic": "/ˈtjuːz.deɪ/",
+    "summary": "一周里忙碌推进的周二",
+    "unit": 86
+  },
+  {
+    "id": 4295,
+    "word": "to",
+    "phonetic": "/tuː/",
+    "summary": "指向目标的方向箭头，朝向某处",
+    "unit": 86
+  },
+  {
+    "id": 4296,
+    "word": "weave",
+    "phonetic": "/wiːv/",
+    "summary": "把细线或各种碎片交错穿插，最终编织成一个整体。",
+    "unit": 86
+  },
+  {
+    "id": 4297,
+    "word": "well",
+    "phonetic": "/wel/",
+    "summary": "状态好、做得妥当，或者地下涌出的那一汪清泉。",
+    "unit": 86
+  },
+  {
+    "id": 4298,
+    "word": "whichever",
+    "phonetic": "/wɪtʃˈevər/",
+    "summary": "面对一堆选项，管它是哪一个，随便挑、随你便。",
+    "unit": 86
+  },
+  {
+    "id": 4299,
+    "word": "trunk",
+    "phonetic": "/trʌŋk/",
+    "summary": "身体最粗的主干、大象标志性的长鼻子，或汽车屁股后装大物件的后备箱。",
+    "unit": 86
+  },
+  {
+    "id": 4300,
+    "word": "violin",
+    "phonetic": "/ˌvaɪəˈlɪn/",
+    "summary": "需要优雅夹在肩膀上、用弓毛摩擦出悠扬高音的小提琴。",
+    "unit": 86
+  },
+  {
+    "id": 4301,
+    "word": "tomorrow",
+    "phonetic": "/təˈmɑːroʊ/",
+    "summary": "今天还没过完，那充满无限可能与拖延借口的“明天”。",
+    "unit": 87
+  },
+  {
+    "id": 4302,
+    "word": "tongue",
+    "phonetic": "/tʌŋ/",
+    "summary": "嘴里灵活软烂、既管品尝美食又负责口吐莲花的舌头。",
+    "unit": 87
+  },
+  {
+    "id": 4303,
+    "word": "whenever",
+    "phonetic": "/wenˈevər/",
+    "summary": "无论是哪个时间点，只要那个时刻一到，就必然发生。",
+    "unit": 87
+  },
+  {
+    "id": 4304,
+    "word": "voice",
+    "phonetic": "/vɔɪs/",
+    "summary": "从喉咙里震动发出的声音，或者你内心真实的想法与态度。",
+    "unit": 87
+  },
+  {
+    "id": 4305,
+    "word": "wheat",
+    "phonetic": "/wiːt/",
+    "summary": "金灿灿、压弯了腰，磨成面粉用来做面包面条的麦子。",
+    "unit": 87
+  },
+  {
+    "id": 4306,
+    "word": "today",
+    "phonetic": "/təˈdeɪ/",
+    "summary": "就是此时此刻的今天，只有当下的这一天",
+    "unit": 87
+  },
+  {
+    "id": 4307,
+    "word": "vapor",
+    "phonetic": "/ˈveɪpər/",
+    "summary": "看得见却抓不住的虚无气雾",
+    "unit": 87
+  },
+  {
+    "id": 4308,
+    "word": "volleyball",
+    "phonetic": "/ˈvɑːlibɔːl/",
+    "summary": "在空中飞来飞去、绝不落地的大气球运动",
+    "unit": 87
+  },
+  {
+    "id": 4309,
+    "word": "tobacco",
+    "phonetic": "/təˈbækoʊ/",
+    "summary": "能让人上瘾、点燃冒烟的苦涩叶子",
+    "unit": 87
+  },
+  {
+    "id": 4310,
+    "word": "uncle",
+    "phonetic": "/ˈʌŋkl/",
+    "summary": "逢年过节总爱塞零花钱的亲切长辈",
+    "unit": 87
+  },
+  {
+    "id": 4311,
+    "word": "viewpoint",
+    "phonetic": "/ˈvjuːpɔɪnt/",
+    "summary": "你站在哪个位置、朝哪个方向看世界的视角",
+    "unit": 87
+  },
+  {
+    "id": 4312,
+    "word": "tire",
+    "phonetic": "/ˈtaɪər/",
+    "summary": "要么是车轮外圈那层黑橡胶，要么是累得精疲力竭的状态",
+    "unit": 87
+  },
+  {
+    "id": 4313,
+    "word": "ton",
+    "phonetic": "/tʌn/",
+    "summary": "重得让人直不起腰的超级大分量",
+    "unit": 87
+  },
+  {
+    "id": 4314,
+    "word": "waitress",
+    "phonetic": "/ˈweɪtrəs/",
+    "summary": "餐厅里端茶送水、笑容甜美的女服务员",
+    "unit": 87
+  },
+  {
+    "id": 4315,
+    "word": "torch",
+    "phonetic": "/tɔːrtʃ/",
+    "summary": "驱散黑暗、带来光明与希望的火把",
+    "unit": 87
+  },
+  {
+    "id": 4316,
+    "word": "while",
+    "phonetic": "/waɪl/",
+    "summary": "在……期间或同时，也常用来形成鲜明的对比",
+    "unit": 87
+  },
+  {
+    "id": 4317,
+    "word": "without",
+    "phonetic": "/wɪðˈaʊt/",
+    "summary": "身边缺了某样东西，心里空落落的没有着落",
+    "unit": 87
+  },
+  {
+    "id": 4318,
+    "word": "tube",
+    "phonetic": "/tuːb/",
+    "summary": "长长的圆管子，能装牙膏也能通地铁",
+    "unit": 87
+  },
+  {
+    "id": 4319,
+    "word": "wish",
+    "phonetic": "/wɪʃ/",
+    "summary": "心里直犯嘀咕的美好愿望，巴不得它马上实现",
+    "unit": 87
+  },
+  {
+    "id": 4320,
+    "word": "virus",
+    "phonetic": "/ˈvaɪrəs/",
+    "summary": "肉眼看不见的隐形破坏分子，专搞破坏",
+    "unit": 87
+  },
+  {
+    "id": 4321,
+    "word": "tower",
+    "phonetic": "/ˈtaʊə(r)/",
+    "summary": "高高耸立的巨型建筑，直插云霄很有压迫感",
+    "unit": 87
+  },
+  {
+    "id": 4322,
+    "word": "worst",
+    "phonetic": "/wɜːst/",
+    "summary": "底线被彻底击穿，再也没有比这更糟糕的了",
+    "unit": 87
+  },
+  {
+    "id": 4323,
+    "word": "wipe",
+    "phonetic": "/waɪp/",
+    "summary": "拿布或手用力一抹，把脏东西彻底擦干净",
+    "unit": 87
+  },
+  {
+    "id": 4324,
+    "word": "twentieth",
+    "phonetic": "/ˈtwentɪəθ/",
+    "summary": "排在第二十个的那个，不多不少刚刚好",
+    "unit": 87
+  },
+  {
+    "id": 4325,
+    "word": "wind",
+    "phonetic": "/wɪnd/ /waɪnd/",
+    "summary": "既是吹过耳边的风，也能指弯弯曲曲缠绕",
+    "unit": 87
+  },
+  {
+    "id": 4326,
+    "word": "torture",
+    "phonetic": "/ˈtɔːrtʃər/",
+    "summary": "肉体或精神上的极度折磨与煎熬",
+    "unit": 87
+  },
+  {
+    "id": 4327,
+    "word": "tremble",
+    "phonetic": "/ˈtrembəl/",
+    "summary": "因为害怕、寒冷或激动而浑身发抖",
+    "unit": 87
+  },
+  {
+    "id": 4328,
+    "word": "wall",
+    "phonetic": "/wɔːl/",
+    "summary": "垂直阻隔空间的墙壁或障碍",
+    "unit": 87
+  },
+  {
+    "id": 4329,
+    "word": "writing",
+    "phonetic": "/ˈraɪtɪŋ/",
+    "summary": "用文字表达思想的书写作品或写作行为",
+    "unit": 87
+  },
+  {
+    "id": 4330,
+    "word": "vocabulary",
+    "phonetic": "/vəˈkæbjuləri/",
+    "summary": "一个人掌握的所有词汇量或词表",
+    "unit": 87
+  },
+  {
+    "id": 4331,
+    "word": "waste",
+    "phonetic": "/weɪst/",
+    "summary": "白白消耗或没有发挥价值的浪费",
+    "unit": 87
+  },
+  {
+    "id": 4332,
+    "word": "year",
+    "phonetic": "/jɪr/",
+    "summary": "地球绕太阳一周的完整十二个月周期",
+    "unit": 87
+  },
+  {
+    "id": 4333,
+    "word": "valley",
+    "phonetic": "/ˈvæli/",
+    "summary": "两座高山之间夹着的低洼地带",
+    "unit": 87
+  },
+  {
+    "id": 4334,
+    "word": "verbal",
+    "phonetic": "/ˈvɜːrbəl/",
+    "summary": "用嘴巴说出来的口头言语交流",
+    "unit": 87
+  },
+  {
+    "id": 4335,
+    "word": "will",
+    "phonetic": "/wɪl/",
+    "summary": "坚定的意志力或对未来的确定推测",
+    "unit": 87
+  },
+  {
+    "id": 4336,
+    "word": "white",
+    "phonetic": "/waɪt/",
+    "summary": "不含任何杂质的纯白，视觉上一尘不染。",
+    "unit": 87
+  },
+  {
+    "id": 4337,
+    "word": "turkey",
+    "phonetic": "/ˈtɜːki/",
+    "summary": "西方节日餐桌上那只胖乎乎的烤火鸡。",
+    "unit": 87
+  },
+  {
+    "id": 4338,
+    "word": "vibrate",
+    "phonetic": "/ˈvaɪbreɪt/",
+    "summary": "细微而快速地颤动，带起一阵阵酥麻的波纹。",
+    "unit": 87
+  },
+  {
+    "id": 4339,
+    "word": "travel",
+    "phonetic": "/ˈtrævl/",
+    "summary": "带着行李去远方，在路上探索未知世界。",
+    "unit": 87
+  },
+  {
+    "id": 4340,
+    "word": "whether",
+    "phonetic": "/ˈweðər/",
+    "summary": "在两个选项之间左右摇摆、拿不定主意。",
+    "unit": 87
+  },
+  {
+    "id": 4341,
+    "word": "would",
+    "phonetic": "/wʊd/",
+    "summary": "站在过去看未来的假设，或礼貌委婉的试探。",
+    "unit": 87
+  },
+  {
+    "id": 4342,
+    "word": "upstairs",
+    "phonetic": "/ˌʌpˈsteərz/",
+    "summary": "双脚往上迈一步，直接到达楼上的空间。",
+    "unit": 87
+  },
+  {
+    "id": 4343,
+    "word": "who",
+    "phonetic": "/huː/",
+    "summary": "精准锁定人群中的某个具体个体。",
+    "unit": 87
+  },
+  {
+    "id": 4344,
+    "word": "word",
+    "phonetic": "/wɜːd/",
+    "summary": "由字母组合而成的、能够传递人意的具体字词。",
+    "unit": 87
+  },
+  {
+    "id": 4345,
+    "word": "vulnerable",
+    "phonetic": "/ˈvʌlnərəbl/",
+    "summary": "毫无防备、极其脆弱，一碰就容易受伤害。",
+    "unit": 87
   }
 ]
