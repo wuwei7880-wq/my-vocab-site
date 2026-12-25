@@ -1,0 +1,2046 @@
+[
+  {
+    "id": 4201,
+    "word": "thing",
+    "phonetic": "/θɪŋ/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "万能代词，指代任何摸得到或抽象的事物",
+      "imagery": "当你一时想不起某个具体名字时，随手一指任何东西都可以用这个词概括，堪称英语里的“万能胶”。"
+    },
+    "usages": [
+      {
+        "chunk": "first thing",
+        "sentence": "I'll check my emails first thing tomorrow morning.",
+        "translation": "明天一大早（头一件事）我就查邮件。",
+        "role": "时间高频"
+      },
+      {
+        "chunk": "the right thing",
+        "sentence": "Apologizing when you're wrong is the right thing to do.",
+        "translation": "错了就道歉是应该做的事（正确的事）。",
+        "role": "道德观点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "think",
+        "tip": "后面多了一个k，意思是思考，别把名词当成动词。"
+      },
+      {
+        "word": "thin",
+        "tip": "把g去掉变成thin，意思是瘦的、薄的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "object",
+        "scenario": "偏向实体、看得见的具体物品。"
+      },
+      {
+        "word": "matter",
+        "scenario": "指事情、状况或抽象的问题。"
+      }
+    ],
+    "memory_hook": "西恩（th-ing）买了很多乱七八糟的东西，什么杂物都叫 thing。",
+    "pos": "n."
+  },
+  {
+    "id": 4202,
+    "word": "software",
+    "phonetic": "/ˈsɔːftwer/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "电脑和手机里看不见摸不着的程序灵魂",
+      "imagery": "与沉重的硬件（hardware）相对，它是屏幕上跳动的代码、精美的APP界面和让你顺畅刷视频的幕后功臣。"
+    },
+    "usages": [
+      {
+        "chunk": "software engineer",
+        "sentence": "He works as a software engineer at a tech startup.",
+        "translation": "他在一家科技初创公司担任软件工程师。",
+        "role": "职业岗位"
+      },
+      {
+        "chunk": "install software",
+        "sentence": "You need to install this software to open the file.",
+        "translation": "你需要安装这个软件才能打开该文件。",
+        "role": "日常操作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "hardware",
+        "tip": "hard是硬的，soft是软的，hardware是硬件，software是软件，绝对的反义词组。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "application",
+        "scenario": "通常指手机或电脑上的具体应用软件（App）。"
+      },
+      {
+        "word": "program",
+        "scenario": "侧重指具体的程序代码和运行指令。"
+      }
+    ],
+    "memory_hook": "soft（软的）+ ware（制品），摸不着又软绵绵的电脑程序就是软件。",
+    "pos": "n."
+  },
+  {
+    "id": 4203,
+    "word": "tall",
+    "phonetic": "/tɔːl/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "细长、高挑的竖向高度",
+      "imagery": "想象一个身高两米的篮球运动员站在你面前，你必须高高仰起头才能看到他的脸。"
+    },
+    "usages": [
+      {
+        "chunk": "tall building",
+        "sentence": "The city skyline is filled with tall glass buildings.",
+        "translation": "城市的林际线布满了高耸的玻璃大楼。",
+        "role": "建筑描述"
+      },
+      {
+        "chunk": "stand tall",
+        "sentence": "Despite the difficulties, she managed to stand tall.",
+        "translation": "尽管困难重重，她依然昂首挺胸（坚强面对）。",
+        "role": "精神状态"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "toll",
+        "tip": "o变成o的发音不同，toll是过路费，tall是高的。"
+      },
+      {
+        "word": "tail",
+        "tip": "字母顺序变了，tail是动物的尾巴。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "high",
+        "scenario": "指距离地面很高的物体（如高山、高空），通常不用来形容人高。"
+      },
+      {
+        "word": "lofty",
+        "scenario": "崇高的、高耸的，多用于文学修辞（如高尚的理想）。"
+      }
+    ],
+    "memory_hook": "太奥（t-all）运冠军个个都长得非常高大威猛。",
+    "pos": "adj."
+  },
+  {
+    "id": 4204,
+    "word": "sofa",
+    "phonetic": "/ˈsoʊfə/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "客厅里让人陷进去就不想起来的舒服沙发",
+      "imagery": "下班回到家，整个人呈大字型重重地砸进厚实柔软的布艺沙发里，舒服得发出长长的一声叹息。"
+    },
+    "usages": [
+      {
+        "chunk": "on the sofa",
+        "sentence": "He fell asleep on the sofa while watching TV.",
+        "translation": "他在看电视时不知不觉在沙发上睡着了。",
+        "role": "居家状态"
+      },
+      {
+        "chunk": "couch potato",
+        "sentence": "Stop being a couch potato and go for a walk.",
+        "translation": "别整天窝在沙发里当土豆了，出去走走吧。",
+        "role": "习惯用语"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "soda",
+        "tip": "把f换成d就是苏打水，坐在沙发（sofa）上喝苏打水（soda），别把家具喝进肚子里。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "couch",
+        "scenario": "美式英语中最常用的说法，和sofa几乎完全同义。"
+      },
+      {
+        "word": "settee",
+        "scenario": "指带有靠背的双人或多人小长椅，偏向复古或英式说法。"
+      }
+    ],
+    "memory_hook": "搜发（sofa）快递，结果运来一张巨大无比的软沙发，直接摆在客厅中央。",
+    "pos": "n."
+  },
+  {
+    "id": 4205,
+    "word": "starve",
+    "phonetic": "/stɑːrv/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "饿得前胸贴后背，极度饥饿的状态",
+      "imagery": "肚子饿得直叫，胃里空空如坊像要烧起来一样，恨不得把眼前看到的所有东西都吞进肚子里。"
+    },
+    "usages": [
+      {
+        "chunk": "I'm starving",
+        "sentence": "Hurry up with the food; I'm starving!",
+        "translation": "快点上菜，我快饿死了！",
+        "role": "日常口语"
+      },
+      {
+        "chunk": "starve to death",
+        "sentence": "Many stray animals starve to death in cold winters.",
+        "translation": "许多流浪动物在寒冬中饿死。",
+        "role": "严重后果"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "start",
+        "tip": "t和v的差别，start是开始，starve是挨饿，千万别把开始当成挨饿。"
+      },
+      {
+        "word": "curve",
+        "tip": "首字母不同，curve是弯曲。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "famish",
+        "scenario": "极度饥饿，常用于被动语态（be famished），意思和starve相当。"
+      },
+      {
+        "word": "fast",
+        "scenario": "指主动不吃东西（禁食、斋戒），而starve是被动或极度痛苦的挨饿。"
+      }
+    ],
+    "memory_hook": "死太（star）威（ve）风也没用，没饭吃照样会饿得要死。",
+    "pos": "v."
+  },
+  {
+    "id": 4206,
+    "word": "strive",
+    "phonetic": "/straɪv/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "咬着牙拼命使劲，跟命运死磕到底",
+      "imagery": "想象一个拔河比赛里最后压阵的人，脸憋得通红，青筋暴起，脚死死地抠进泥土里，死也不肯松手往后退半步的那种绝不服输的使劲感。"
+    },
+    "usages": [
+      {
+        "chunk": "strive for success",
+        "sentence": "We must strive for success despite the heavy odds.",
+        "translation": "尽管困难重重，我们必须全力以赴去争取成功。",
+        "role": "目标冲刺"
+      },
+      {
+        "chunk": "strive to improve",
+        "sentence": "She continues to strive to improve her English.",
+        "translation": "她一直在努力提高自己的英语水平。",
+        "role": "持续精进"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "strike",
+        "tip": "少了个r多了个k。strike是打、罢工，而strive是使劲、奋斗。"
+      },
+      {
+        "word": "starve",
+        "tip": "字母a和i位置变了。starve是快饿死了，strive是使劲干活。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "strive",
+        "scenario": "最强调那种咬牙坚持、克服巨大阻力的奋斗。"
+      },
+      {
+        "word": "struggle",
+        "scenario": "强调在困境中挣扎、痛苦地抗争，比strive更显狼狈。"
+      },
+      {
+        "word": "endeavor",
+        "scenario": "偏正式书面，听起来像是企业老总在做宏大规划的“努力”。"
+      }
+    ],
+    "memory_hook": "发音联想“死拽夫”：为了生活，两口子死拽着丈夫去努力奋斗，天天strive。",
+    "pos": "v."
+  },
+  {
+    "id": 4207,
+    "word": "string",
+    "phonetic": "/strɪŋ/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "一根细细长长的线，能把散乱的东西串起来",
+      "imagery": "想象你小时候拿一根棉线，把院子里散落的爆竹或者山楂一颗一颗串成一长串，手里一拉，整串东西就跟着动了。"
+    },
+    "usages": [
+      {
+        "chunk": "a string of",
+        "sentence": "A string of bad luck ruined his entire vacation.",
+        "translation": "一连串的倒霉事毁掉了他的整个假期。",
+        "role": "一连串事件"
+      },
+      {
+        "chunk": "pull strings",
+        "sentence": "He managed to get the job by pulling strings.",
+        "translation": "他通过拉关系走后门拿到了这份工作。",
+        "role": "暗中运作"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "spring",
+        "tip": "把t换成p。spring是春天或弹簧，string是细绳。"
+      },
+      {
+        "word": "strong",
+        "tip": "元音由i变成o。strong是强壮的，string是绳子。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "string",
+        "scenario": "泛指各种细绳、线，也可以引申为一连串。"
+      },
+      {
+        "word": "thread",
+        "scenario": "特指缝衣服用的细线，或者穿针引线的那种线。"
+      },
+      {
+        "word": "rope",
+        "scenario": "指粗重结实的绳子、缆绳，能用来拉船那种。"
+      }
+    ],
+    "memory_hook": "联想“死钉”：把东西用绳子（string）死死钉在墙上，或者一根绳子把东西串起来。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4208,
+    "word": "still",
+    "phonetic": "/stɪl/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "时间在走，但它偏偏纹丝不动、老样子",
+      "imagery": "想象深夜森林里的一面绝对平静的湖水，风停了，树叶不摇了，月亮倒映在水里，整个世界安静得连一粒沙子掉落的声音都没有。"
+    },
+    "usages": [
+      {
+        "chunk": "still work",
+        "sentence": "Even though it is old, the computer still works.",
+        "translation": "这台电脑虽然旧了，但依然能用。",
+        "role": "保持现状"
+      },
+      {
+        "chunk": "sit still",
+        "sentence": "The little boy cannot sit still for a minute.",
+        "translation": "这个小男孩一分钟都坐不安稳。",
+        "role": "静止不动"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "skill",
+        "tip": "双l前面是k不是t。skill是技能，still是静止或仍然。"
+      },
+      {
+        "word": "steal",
+        "tip": "元音是ea组合。steal是偷窃，still是保持原样。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "still",
+        "scenario": "最日常，表示“直到现在依然如此”或物理上的“静止”。"
+      },
+      {
+        "word": "yet",
+        "scenario": "常用于否定句或疑问句末尾，表示“还（没）”。"
+      },
+      {
+        "word": "motionless",
+        "scenario": "高级书面词，专指身体一点动作都没有，死鱼般静止。"
+      }
+    ],
+    "memory_hook": "死铁（still）：这块铁像死了一样，放在那里千百年纹丝不动，依然如故。",
+    "pos": "adv. / adj."
+  },
+  {
+    "id": 4209,
+    "word": "somewhat",
+    "phonetic": "/ˈsʌm.wʌt/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "多多少少有那么一点，但又没完全到那程度",
+      "imagery": "你吃了一碗朋友煮的面，味道说不上多惊艳，但也绝不难吃。你咂咂嘴，心里想：嗯，多多少少还是有点咸味的。"
+    },
+    "usages": [
+      {
+        "chunk": "somewhat surprised",
+        "sentence": "I was somewhat surprised by his sudden decision.",
+        "translation": "我对他的突然决定感到有点儿吃惊。",
+        "role": "程度副词"
+      },
+      {
+        "chunk": "somewhat better",
+        "sentence": "My health is feeling somewhat better today.",
+        "translation": "我今天的身体感觉稍微好了一点。",
+        "role": "情况改善"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "somewhere",
+        "tip": "后半截是where不是what。somewhere是某处，somewhat是稍微。"
+      },
+      {
+        "word": "sometimes",
+        "tip": "后半截是times不是what。sometimes是有时候，somewhat是有点。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "somewhat",
+        "scenario": "偏正式或书面，表示客观的“稍微、有点”。"
+      },
+      {
+        "word": "a bit",
+        "scenario": "极度口语化，平时聊天最爱用，轻松随意。"
+      },
+      {
+        "word": "slightly",
+        "scenario": "强调程度非常轻微，常用于科学、测量或比较级前。"
+      }
+    ],
+    "memory_hook": "some（一些）+ what（什么）：心里觉得有“一些什么”，说不清，反正就是“多多少少有点”。",
+    "pos": "adv."
+  },
+  {
+    "id": 4210,
+    "word": "thousand",
+    "phonetic": "/ˈθaʊ.zənd/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "数到手酸、厚厚一大叠的一千",
+      "imagery": "过年时妈妈发压岁钱，厚厚的一沓百元大钞，拿在手里沉甸甸的，数到眼花才确认正好是一千块钱。"
+    },
+    "usages": [
+      {
+        "chunk": "thousands of",
+        "sentence": "Thousands of fans gathered outside the stadium.",
+        "translation": "成千上万的粉丝聚集在体育场外。",
+        "role": "海量人群"
+      },
+      {
+        "chunk": "one thousand",
+        "sentence": "The ticket costs one thousand dollars.",
+        "translation": "这张票花费一千美元。",
+        "role": "具体数字"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thought",
+        "tip": "虽然都有th开头发音相似，但结尾完全不同。thought是想法。"
+      },
+      {
+        "word": "tenant",
+        "tip": "拼写长得很像但毫无关系。tenant是租客。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "thousand",
+        "scenario": "固定的数字1000。"
+      },
+      {
+        "word": "grand",
+        "scenario": "俚语中常用来代指一千块钱（如 5 grand = 5000美元）。"
+      }
+    ],
+    "memory_hook": "联想谐音“骚人”：古代有一千个骚人墨客聚集在一起吟诗作对，成千上万（thousand）。",
+    "pos": "n. / num."
+  },
+  {
+    "id": 4211,
+    "word": "sore",
+    "phonetic": "/sɔːr/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "一碰就钻心疼、酸爽难耐的肌肉痛",
+      "imagery": "昨天去健身房撸铁太猛，今天早上刚睁眼想伸个懒腰，结果胳膊和腿刚一动，那种乳酸堆积带来的酸痛感瞬间直击灵魂。"
+    },
+    "usages": [
+      {
+        "chunk": "sore throat",
+        "sentence": "I woke up this morning with a bad sore throat.",
+        "translation": "我今天早上醒来喉咙痛得厉害。",
+        "role": "身体不适"
+      },
+      {
+        "chunk": "muscle sore",
+        "sentence": "My legs are very sore after yesterday's hike.",
+        "translation": "昨天爬山之后我的腿非常酸痛。",
+        "role": "肌肉酸痛"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "store",
+        "tip": "中间多了一个t。store是商店，sore是酸痛。"
+      },
+      {
+        "word": "sure",
+        "tip": "发音容易混淆。sure是确定的，sore是痛的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sore",
+        "scenario": "多指肌肉发酸、红肿发炎引起的隐痛或触痛（如喉咙痛）。"
+      },
+      {
+        "word": "painful",
+        "scenario": "泛指一切生理或心理上的剧烈疼痛。"
+      },
+      {
+        "word": "aching",
+        "scenario": "强调持续不断的钝痛、酸痛（如牙疼、腰酸背痛）。"
+      }
+    ],
+    "memory_hook": "谐音“搜儿”：感冒嗓子痛，到处搜消炎药。一开口说话就sore（嗓子痛）。",
+    "pos": "adj."
+  },
+  {
+    "id": 4212,
+    "word": "studio",
+    "phonetic": "/ˈstuː.di.oʊ/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "艺术家、网红或导演关起门来创作的小天地",
+      "imagery": "走进一个工业风的高挑房间，墙角立着画架和颜料，天花板垂下专业麦克风，桌上摆着剪辑电脑，空气里弥漫着咖啡和灵感的气息。"
+    },
+    "usages": [
+      {
+        "chunk": "recording studio",
+        "sentence": "The band is currently recording an album in the studio.",
+        "translation": "乐队目前正在录音室里录制一张专辑。",
+        "role": "专业场地"
+      },
+      {
+        "chunk": "studio apartment",
+        "sentence": "She lives alone in a cozy downtown studio.",
+        "translation": "她独自住在市中心一间温馨的单身公寓里。",
+        "role": "开间公寓"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "student",
+        "tip": "前半截像，后面是dent。student是学生，studio是工作室。"
+      },
+      {
+        "word": "stadium",
+        "tip": "字母结构相似。stadium是露天大型体育场，studio是室内工作室。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "studio",
+        "scenario": "专指艺术家、摄影师、电台或单间公寓。"
+      },
+      {
+        "word": "workshop",
+        "scenario": "强调动手干活、修理或开展手艺培训的工作坊。"
+      },
+      {
+        "word": "office",
+        "scenario": "普通的写字楼办公室，偏向商务和日常行政办公。"
+      }
+    ],
+    "memory_hook": "stu（学生缩写）+ dio（掉）：学生把画掉在工作室里，这个房间就是studio。",
+    "pos": "n."
+  },
+  {
+    "id": 4213,
+    "word": "tea",
+    "phonetic": "/tiː/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "中国人刻在DNA里的那杯解渴热茶",
+      "imagery": "下午三点，阳光洒在木桌上，透明玻璃杯里翠绿的茶叶上下翻滚，氤氲出淡淡的清香，轻啜一口，瞬间整个人都放松了下来。"
+    },
+    "usages": [
+      {
+        "chunk": "cup of tea",
+        "sentence": "Horror movies are not really my cup of tea.",
+        "translation": "恐怖电影其实并不是我的菜（我不太喜欢）。",
+        "role": "个人喜好"
+      },
+      {
+        "chunk": "green tea",
+        "sentence": "Drinking green tea is good for your health.",
+        "translation": "喝绿茶对你的健康有好处。",
+        "role": "健康饮品"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tee",
+        "tip": "发音完全一样但少见。tee是T恤衫或高尔夫球座。"
+      },
+      {
+        "word": "eat",
+        "tip": "字母倒过来。eat是吃，tea是茶。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tea",
+        "scenario": "泛指茶水。"
+      },
+      {
+        "word": "infusion",
+        "scenario": "指花草茶等草本植物浸泡液，偏医药或健康养生。"
+      }
+    ],
+    "memory_hook": "世界上最好认的单词之一，形状就像一根吸管插在茶杯里，直接念“踢”或者“梯”，秒记tea。",
+    "pos": "n."
+  },
+  {
+    "id": 4214,
+    "word": "surrender",
+    "phonetic": "/səˈren.dɚ/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "双手高举白旗，彻底认输不玩了",
+      "imagery": "电影里战败的士兵被逼到墙角，扔下手中的钢盔和步枪，双膝跪地、高高举起双手，无奈地对敌人喊着：“我投降，别开枪！”"
+    },
+    "usages": [
+      {
+        "chunk": "surrender to",
+        "sentence": "The enemy troops had no choice but to surrender.",
+        "translation": "敌军走投无路，除了投降别无选择。",
+        "role": "战场投降"
+      },
+      {
+        "chunk": "surrender control",
+        "sentence": "He refused to surrender control of the company.",
+        "translation": "他拒绝交出公司的控制权。",
+        "role": "交出权力"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "surround",
+        "tip": "后缀不同。surround是包围，surrender是投降。"
+      },
+      {
+        "word": "cylinder",
+        "tip": "词尾有点像。cylinder是圆柱体，surrender是投降。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "surrender",
+        "scenario": "最标准，常用于战争投降或交出控制权、权利。"
+      },
+      {
+        "word": "give up",
+        "scenario": "最口语、最万能的“放弃、认输”。"
+      },
+      {
+        "word": "yield",
+        "scenario": "屈服、让步，常指在压力下妥协（如交通让行标志 Yield）。"
+      }
+    ],
+    "memory_hook": "谐音“杀死热男儿”：战场上敌人太凶猛，再不投降（surrender）就要杀死热血男儿了。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4215,
+    "word": "someone",
+    "phonetic": "/ˈsʌm.wʌn/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "茫茫人海中不知名的某个人",
+      "imagery": "夜里走在回家的黑弄堂里，突然听到身后传来一阵清晰的脚步声，你猛地回头警惕地问：“是谁在那儿？”"
+    },
+    "usages": [
+      {
+        "chunk": "someone special",
+        "sentence": "I am looking for someone special to spend my life with.",
+        "translation": "我在寻找那个能共度一生的特别的人。",
+        "role": "真命天子"
+      },
+      {
+        "chunk": "tell someone",
+        "sentence": "Please don't tell someone about this secret.",
+        "translation": "请不要把这个秘密告诉任何人（别人）。",
+        "role": "告知他人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "anyone",
+        "tip": "把some换成any。anyone是任何人，someone是某个人。"
+      },
+      {
+        "word": "something",
+        "tip": "词尾是thing不是one。something是某事，someone是某人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "someone",
+        "scenario": "特指某一个不确定的具体人（肯定句常用）。"
+      },
+      {
+        "word": "somebody",
+        "scenario": "和someone完全同义，语气更口语化、更生动。"
+      }
+    ],
+    "memory_hook": "some（某个）+ one（人）：字面意思直接就是“某个人”，毫无记忆负担。",
+    "pos": "pron."
+  },
+  {
+    "id": 4216,
+    "word": "summer",
+    "phonetic": "/ˈsʌmər/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "一年中最热、阳光最刺眼、万物疯长的夏天。",
+      "imagery": "烈日当空，知了在树上疯狂嘶鸣，空气被烤得微微扭曲，空气里满是冰镇西瓜和防晒霜的甜腻气味。"
+    },
+    "usages": [
+      {
+        "chunk": "spend the summer",
+        "sentence": "We plan to spend the summer by the lake.",
+        "translation": "我们计划在湖畔度过这个夏天。",
+        "role": "度过夏天"
+      },
+      {
+        "chunk": "summer vacation",
+        "sentence": "Kids are always excited about summer vacation.",
+        "translation": "孩子们总是对暑假感到兴奋。",
+        "role": "暑假"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sum",
+        "tip": "少了一个字母er，意思是总数、金额，和季节完全无关。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "summertime",
+        "scenario": "指夏天这段浪漫、温暖的季节时光，常用于怀旧或描写氛围。"
+      }
+    ],
+    "memory_hook": "联想“洒满(summer)阳光的季节就是夏天”，双m发音像被热得直喘气。",
+    "pos": "n."
+  },
+  {
+    "id": 4217,
+    "word": "soar",
+    "phonetic": "/sɔːr/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "像火箭或老鹰一样，瞬间直冲云霄、猛烈飙升。",
+      "imagery": "一只雄鹰突然收起翅膀又猛地张开，借助强烈的上升气流瞬间窜入云端，俯瞰大地。"
+    },
+    "usages": [
+      {
+        "chunk": "soar high",
+        "sentence": "House prices continue to soar high this year.",
+        "translation": "今年的房价继续飙升。",
+        "role": "价格暴涨"
+      },
+      {
+        "chunk": "soar into the sky",
+        "sentence": "The rocket began to soar into the sky.",
+        "translation": "火箭开始腾空冲向天空。",
+        "role": "直冲云霄"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sour",
+        "tip": "字母o和u的位置换了，sour意思是酸的，千万别把飙升吃成了酸溜溜。"
+      },
+      {
+        "word": "score",
+        "tip": "多了一个c，意思是得分，切勿和soar的腾空混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "skyrocket",
+        "scenario": "形容价格或数据像窜天猴一样垂直暴涨，画面感极强。"
+      },
+      {
+        "word": "rise",
+        "scenario": "最普通的上升，毫无感情色彩，而soar强调速度快、幅度大。"
+      }
+    ],
+    "memory_hook": "联想“搜(soar)的一下飞上天”，读音像“索儿”，索性飞上高空。",
+    "pos": "v."
+  },
+  {
+    "id": 4218,
+    "word": "squeeze",
+    "phonetic": "/skwiːz/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "用力把里面的东西挤出来，或者硬生生塞进狭窄空间。",
+      "imagery": "你用尽吃奶的劲儿去挤最后一滴牙膏，或者在早高峰的地铁里把自己硬生生挤进沙丁鱼般的人群中。"
+    },
+    "usages": [
+      {
+        "chunk": "squeeze in",
+        "sentence": "Can you squeeze me into your schedule tomorrow?",
+        "translation": "明天你能腾出一点时间塞我进去吗？",
+        "role": "勉强挤出时间"
+      },
+      {
+        "chunk": "squeeze orange juice",
+        "sentence": "She likes to squeeze fresh orange juice every morning.",
+        "translation": "她喜欢每天早晨榨新鲜橙汁。",
+        "role": "挤果汁"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "screen",
+        "tip": "结尾是n而不是ze，意思是屏幕，不要把挤压看成显示器。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "press",
+        "scenario": "单纯的按压，不需要像squeeze那样把液体或空间压到极致。"
+      },
+      {
+        "word": "crowd",
+        "scenario": "指人多拥挤，而squeeze强调通过外力挤压变形或硬塞。"
+      }
+    ],
+    "memory_hook": "读音像“死鬼挤”，像极了高峰期坐地铁时嘴里骂着死鬼却还在拼命往里挤的画面。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4219,
+    "word": "sock",
+    "phonetic": "/sɑːk/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "包裹脚丫子、吸收汗液的贴身短袜。",
+      "imagery": "刚洗完澡光着脚，从抽屉里掏出一双毛茸茸、带有洗衣粉清香的干净棉袜套在脚上。"
+    },
+    "usages": [
+      {
+        "chunk": "put on socks",
+        "sentence": "Hurry up and put on your socks!",
+        "translation": "快点把袜子穿上！",
+        "role": "穿袜子"
+      },
+      {
+        "chunk": "sock drawer",
+        "sentence": "I keep my spare keys hidden in the sock drawer.",
+        "translation": "我把备用钥匙藏在袜子抽屉里。",
+        "role": "袜子抽屉"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sick",
+        "tip": "元音是i而不是o，意思是生病的，穿错袜子可别吃药。"
+      },
+      {
+        "word": "lock",
+        "tip": "首字母是l，意思是锁，跟脚上穿的完全两码事。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "stocking",
+        "scenario": "通常指长筒袜或丝袜，比日常穿的短sock更有复古或正式感。"
+      }
+    ],
+    "memory_hook": "联想“锁(sock)定脚丫”，袜子就像一把织物锁，把冰冷的脚丫子紧紧锁在温暖里。",
+    "pos": "n."
+  },
+  {
+    "id": 4220,
+    "word": "teach",
+    "phonetic": "/tiːtʃ/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "把自己的知识或技能毫无保留地倒给别人。",
+      "imagery": "三尺讲台前，老师手里拿着粉笔，在黑板上飞速写下公式，台下一双双眼睛充满期待地望着。"
+    },
+    "usages": [
+      {
+        "chunk": "teach English",
+        "sentence": "He travels around the world to teach English.",
+        "translation": "他环游世界教英语。",
+        "role": "教英语"
+      },
+      {
+        "chunk": "teach a lesson",
+        "sentence": "Life will teach him a hard lesson.",
+        "translation": "生活会给他狠狠上一课的。",
+        "role": "给个教训"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "reach",
+        "tip": "首字母是r，意思是伸手够到，千万别把“伸手够”当成“教书”。"
+      },
+      {
+        "word": "beach",
+        "tip": "首字母是b，意思是沙滩，别去沙滩上教书。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "educate",
+        "scenario": "侧重长期的系统性教育和人格培养，而teach更偏向具体技能的传授。"
+      },
+      {
+        "word": "instruct",
+        "scenario": "偏向官方、指令性的指导，比如教练教动作或操作指南。"
+      }
+    ],
+    "memory_hook": "联想谐音“踢吃”，老师一边踢你屁股让你努力，一边教你知识让你懂得吃苦。",
+    "pos": "v."
+  },
+  {
+    "id": 4221,
+    "word": "stem",
+    "phonetic": "/stem/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "植物支撑花叶的茎，或是事物向上延伸的根基与源头。",
+      "imagery": "一朵娇艳的玫瑰，下面是一段带着倒刺、绿油油且微微发黏的粗壮茎秆。"
+    },
+    "usages": [
+      {
+        "chunk": "stem from",
+        "sentence": "Most of our problems stem from poor communication.",
+        "translation": "我们的多数问题都源于沟通不良。",
+        "role": "起源于"
+      },
+      {
+        "chunk": "plant stem",
+        "sentence": "Cut the plant stem at an angle before putting it in water.",
+        "translation": "把植物的茎斜着剪一刀再放进水里。",
+        "role": "植物的茎"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "team",
+        "tip": "首字母是t而不是st，意思是团队，没有植物的茎那种粗糙感。"
+      },
+      {
+        "word": "step",
+        "tip": "尾字母是p而不是m，意思是脚步，走台阶可不是长茎秆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "origin",
+        "scenario": "强调抽象事物的起源、发端，而stem常用于有形事物的根基。"
+      },
+      {
+        "word": "stalk",
+        "scenario": "常用来指蔬菜、花朵较长、纤细的茎或梗（如西兰花的茎）。"
+      }
+    ],
+    "memory_hook": "联想“石头(stone)旁边的茎(stem)”，岩石缝里长出来的植物茎干总是格外顽强。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4222,
+    "word": "those",
+    "phonetic": "/ðoʊz/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "指代远处那些复数的人或物，语气自带距离感。",
+      "imagery": "你站在货架前，指着远处货架最高层、够不着的那些五颜六色的零食罐。"
+    },
+    "usages": [
+      {
+        "chunk": "those days",
+        "sentence": "I really miss those carefree childhood days.",
+        "translation": "我真的很怀念那些无忧无虑的童年时光。",
+        "role": "那些日子"
+      },
+      {
+        "chunk": "those people",
+        "sentence": "Don't pay attention to what those people say.",
+        "translation": "别去理会那些人说的话。",
+        "role": "那些人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "these",
+        "tip": "元音是e且指近处，而those指远处，一远一近千万别瞎用。"
+      },
+      {
+        "word": "this",
+        "tip": "这是单数近指，those是复数远指，单复数和距离全不对。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "the",
+        "scenario": "最基础的定冠词，而those具有强烈的指示代词空间指向性（那些）。"
+      }
+    ],
+    "memory_hook": "联想“盗贼(those)”，远处那些鬼鬼祟祟的家伙就是盗贼。",
+    "pos": "pron. / adj."
+  },
+  {
+    "id": 4223,
+    "word": "splash",
+    "phonetic": "/splæʃ/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "液体飞溅开来，或者兴奋地往水里扑腾。",
+      "imagery": "夏日泳池里，一个小胖子猛地跳进去，刹那间水花四溅，周围的人猝不及防被溅了一脸水。"
+    },
+    "usages": [
+      {
+        "chunk": "make a splash",
+        "sentence": "Her new movie is expected to make a huge splash.",
+        "translation": "她的新电影预计会引起巨大轰动。",
+        "role": "引起轰动"
+      },
+      {
+        "chunk": "splash water",
+        "sentence": "He splashed cold water on his face to wake up.",
+        "translation": "他往脸上泼了冷水来让自己清醒。",
+        "role": "泼水"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "flash",
+        "tip": "首字母是f而不是spl，意思是闪光，发光的不是水花。"
+      },
+      {
+        "word": "crash",
+        "tip": "首字母是c，意思是碰撞坠毁，虽然动静都很大但没有液体飞溅。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spatter",
+        "scenario": "指液体零星地向四周飞溅，多带有一点脏乱感（如泥水飞溅）。"
+      },
+      {
+        "word": "spray",
+        "scenario": "指像喷雾一样细密地喷射出来，而splash是粗暴的大水花。"
+      }
+    ],
+    "memory_hook": "联想“死扑啦(splash)”，像旱鸭子掉进水里死命扑腾，溅起巨大的水花。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4224,
+    "word": "side",
+    "phonetic": "/saɪd/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "物体边缘、侧面，或者在争论中选择的阵营、立场。",
+      "imagery": "你靠在汽车的车身侧面，看着马路牙子旁边川流不息的车流，手里拿着一包炸薯条作为配菜。"
+    },
+    "usages": [
+      {
+        "chunk": "on the side",
+        "sentence": "He works as a delivery driver on the side.",
+        "translation": "他私下里兼职做外卖员。",
+        "role": "兼职/额外"
+      },
+      {
+        "chunk": "take sides",
+        "sentence": "As a manager, you shouldn't take sides in an argument.",
+        "translation": "作为经理，你在争论中不应该偏袒任何一方。",
+        "role": "站队/偏袒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "site",
+        "tip": "尾字母是t而不是d，意思是网站、遗址，可别在网页上走侧面。"
+      },
+      {
+        "word": "size",
+        "tip": "尾字母是z，意思是尺寸大小，和物体的边边角角无关。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "edge",
+        "scenario": "偏向锋利的边缘或悬崖边缘，side更强调平坦宽阔的侧面。"
+      },
+      {
+        "word": "flank",
+        "scenario": "军事或正式用语，指动物或军队的侧翼。"
+      }
+    ],
+    "memory_hook": "联想“塞的(side)”，把多余的东西塞在桌子侧面，就是边边角角的位置。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 4225,
+    "word": "some",
+    "phonetic": "/sʌm/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "不确定的某一些、一部分，或者数量不多的意思。",
+      "imagery": "你走进零食屋，看着琳琅满目的货架，随手抓了“一些”自己最爱吃的巧克力豆。"
+    },
+    "usages": [
+      {
+        "chunk": "some day",
+        "sentence": "I know I will travel around the world some day.",
+        "translation": "我知道总有一天我会去环游世界。",
+        "role": "总有一天"
+      },
+      {
+        "chunk": "some of",
+        "sentence": "Some of my friends are vegan.",
+        "translation": "我的某些朋友是纯素食主义者。",
+        "role": "……中的一部分"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "same",
+        "tip": "元音是a而不是o，意思是相同的，千万别把“一些”看成“一样”。"
+      },
+      {
+        "word": "come",
+        "tip": "首字母是c，意思是来，和表示不确定数量的some完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "certain",
+        "scenario": "指“某些特定的”，比模糊的some听起来更具体、更确定。"
+      },
+      {
+        "word": "several",
+        "scenario": "指数量比some稍微多一点、好几个，通常指3到5个左右。"
+      }
+    ],
+    "memory_hook": "联想谐音“三木”，森林里有三木（一些）树木，这就是一部分的含义。",
+    "pos": "adj. / pron."
+  },
+  {
+    "id": 4226,
+    "word": "synthetic",
+    "phonetic": "/sɪnˈθetɪk/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "纯靠人工化学拼凑出来的假东西，不是大自然长出来的",
+      "imagery": "想象你走进实验室，看到科学家穿着白大褂，把各种化学药水倒进烧杯里，咕嘟咕嘟煮出了一块人造皮革。它不是真皮，是化学合成的假货。"
+    },
+    "usages": [
+      {
+        "chunk": "synthetic materials",
+        "sentence": "Most modern sportswear is made from synthetic materials.",
+        "translation": "大部分现代运动服都是用合成材料制作的。",
+        "role": "人造材料"
+      },
+      {
+        "chunk": "synthetic fertilizer",
+        "sentence": "The farm switched from synthetic fertilizer to organic compost.",
+        "translation": "这家农场从化肥转成了有机堆肥。",
+        "role": "化学肥料"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sympathetic",
+        "tip": "多了一个pa，意思是同情的、有同理心的，千万别把人造和同情搞混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "artificial",
+        "scenario": "最常用的对立词，强调非天然、人工制造的。"
+      },
+      {
+        "word": "man-made",
+        "scenario": "偏向口语，强调人类亲手制造而非自然生成的。"
+      }
+    ],
+    "memory_hook": "联想 syn（相同）+ thetic（放一起），把一堆东西硬凑在一起，不就是人造合成的吗？",
+    "pos": "adj."
+  },
+  {
+    "id": 4227,
+    "word": "subsequent",
+    "phonetic": "/ˈsʌbsɪkwənt/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "排在后面的、紧接着发生的那一个",
+      "imagery": "就像排队买奶茶，你前面那个人点完单之后，紧接着上场的‘接盘侠’就是你。它专门用来形容在某个事情之后接着发生的事。"
+    },
+    "usages": [
+      {
+        "chunk": "subsequent years",
+        "sentence": "The company grew rapidly in subsequent years.",
+        "translation": "这家公司在随后的几年里迅速发展。",
+        "role": "随后几年"
+      },
+      {
+        "chunk": "subsequent events",
+        "sentence": "Subsequent events proved that he was completely right.",
+        "translation": "后来的事件证明他是完全正确的。",
+        "role": "后续事件"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "frequent",
+        "tip": "长得像但意思是频繁的，subsequent 是指按顺序接在后面的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "following",
+        "scenario": "最日常的替换词，指接下来的。"
+      },
+      {
+        "word": "later",
+        "scenario": "更口语化，泛指以后的某个时间。"
+      }
+    ],
+    "memory_hook": "sub（在下面、随后）+ sequ（跟随）+ ent，像尾巴一样紧紧跟在后面发生的事。",
+    "pos": "adj."
+  },
+  {
+    "id": 4228,
+    "word": "stove",
+    "phonetic": "/stəʊv/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "厨房里用来开火做饭的炉子",
+      "imagery": "冬天的傍晚，屋里的老式铁炉子烧得通红，上面坐着一口大锅，咕嘟咕嘟冒着热气，整个厨房都暖烘烘的。"
+    },
+    "usages": [
+      {
+        "chunk": "gas stove",
+        "sentence": "She turned on the gas stove to boil some water.",
+        "translation": "她打开燃气灶烧了点水。",
+        "role": "燃气灶"
+      },
+      {
+        "chunk": "kitchen stove",
+        "sentence": "Keep the handle of the pan turned away from the edge of the stove.",
+        "translation": "把平底锅的手柄朝向炉子里面，别伸出来。",
+        "role": "厨房炉灶"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "store",
+        "tip": "把v换成r就变成了商店，买炉子得去商场 store 里的 stove。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cooker",
+        "scenario": "英式英语中常用的炉灶统称。"
+      }
+    ],
+    "memory_hook": "石头（stone）拿掉n变成 stove，以前的人最早不就是用石头搭炉灶生火做饭的吗？",
+    "pos": "n."
+  },
+  {
+    "id": 4229,
+    "word": "thirteen",
+    "phonetic": "/ˌθɜːˈtiːn/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "数字 13，十加三的尴尬年纪",
+      "imagery": "一个十岁大哥哥带着三个调皮的小不点，加起来刚好是 13。西方文化里还觉得这是个不太吉利的数字。"
+    },
+    "usages": [
+      {
+        "chunk": "thirteen years old",
+        "sentence": "My younger brother is thirteen years old this year.",
+        "translation": "我弟弟今年十三岁了。",
+        "role": "十三岁"
+      },
+      {
+        "chunk": "thirteen people",
+        "sentence": "There were thirteen people at the dinner party.",
+        "translation": "晚宴上一共有十三个人。",
+        "role": "十三个人"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "thirty",
+        "tip": "三十是 thirty，千万别把重音和拼写搞混了，thirteen 带长音 teen。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "13",
+        "scenario": "阿拉伯数字直接表达形式。"
+      }
+    ],
+    "memory_hook": "three（三）加上 teen（青少年后缀），十三岁正是青春期的开始，带点叛逆。",
+    "pos": "num."
+  },
+  {
+    "id": 4230,
+    "word": "sorry",
+    "phonetic": "/ˈsɒri/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "嘴上说对不起，心里觉得有点不好意思或难过",
+      "imagery": "你踩了别人一脚，或者考试没考好心情沮丧，脸上带着尴尬和歉意，脱口而出一句“不好意思啊”。"
+    },
+    "usages": [
+      {
+        "chunk": "I'm sorry",
+        "sentence": "I'm sorry for being late for the meeting.",
+        "translation": "我很抱歉开会迟到了。",
+        "role": "我很抱歉"
+      },
+      {
+        "chunk": "feel sorry for",
+        "sentence": "I really feel sorry for the stray dogs in winter.",
+        "translation": "冬天看到这些流浪狗，我真的很替它们难过。",
+        "role": "同情/怜悯"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sorrow",
+        "tip": "结尾是row，名词形式，意思是巨大的悲伤和痛苦。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "apologetic",
+        "scenario": "更正式的说法，表示正在道歉的。"
+      },
+      {
+        "word": "regretful",
+        "scenario": "强调内心感到后悔、遗憾。"
+      }
+    ],
+    "memory_hook": "脱口而出的道歉口头禅，不用记，幼儿园小朋友都会说。",
+    "pos": "adj. / interj."
+  },
+  {
+    "id": 4231,
+    "word": "soup",
+    "phonetic": "/suːp/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "暖胃又滋润的液态汤羹",
+      "imagery": "寒风凛冽的冬日，妈妈端上一碗热气腾腾的排骨汤，用勺子舀起来浓香扑鼻，喝下去浑身舒坦。"
+    },
+    "usages": [
+      {
+        "chunk": "tomato soup",
+        "sentence": "Nothing beats a hot bowl of tomato soup on a rainy day.",
+        "translation": "下雨天没有什么比一碗热腾腾的番茄汤更带劲了。",
+        "role": "番茄汤"
+      },
+      {
+        "chunk": "chicken soup",
+        "sentence": "Grandma made some chicken soup to help me recover from the cold.",
+        "translation": "奶奶炖了点鸡汤帮我感冒快点好起来。",
+        "role": "鸡汤"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "soap",
+        "tip": "中间字母是a不是u，soap是用来洗澡的肥皂，可千万别喝。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "broth",
+        "scenario": "清汤、肉汤，通常质地比较清澈。"
+      },
+      {
+        "word": "potage",
+        "scenario": "浓汤，偏西式的厚重汤品。"
+      }
+    ],
+    "memory_hook": "s-o-u-p，喝汤时发出‘簌簌’（sou）的声音，热汤进肚超级满足。",
+    "pos": "n."
+  },
+  {
+    "id": 4232,
+    "word": "submarine",
+    "phonetic": "/ˌsʌbməˈriːn/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "潜入深海底下偷偷巡航的潜艇",
+      "imagery": "漆黑幽暗的深海世界里，一个巨大的钢铁巨兽悄无声息地滑过，只有顶部的潜望镜露在水面上观察四周。"
+    },
+    "usages": [
+      {
+        "chunk": "nuclear submarine",
+        "sentence": "The nuclear submarine can stay underwater for months.",
+        "translation": "这艘核潜艇可以在水下待好几个月。",
+        "role": "核潜艇"
+      },
+      {
+        "chunk": "submarine sandwich",
+        "sentence": "He bought a huge submarine sandwich for lunch.",
+        "translation": "他午饭买了一个巨大的潜艇堡三明治。",
+        "role": "长条三明治"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "marine",
+        "tip": "marine 是海洋的，前面加个 sub（在下面）就是海地底下的潜艇。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sub",
+        "scenario": "潜艇或潜艇堡的超级口语缩写。"
+      }
+    ],
+    "memory_hook": "sub（在水面下）+ marine（海洋的），合起来就是在大海底下跑的潜艇。",
+    "pos": "n."
+  },
+  {
+    "id": 4233,
+    "word": "stubborn",
+    "phonetic": "/ˈstʌbən/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "像驴一样倔、十头牛都拉不回来的性格",
+      "imagery": "一头老毛驴站在路中间，任凭主人怎么鞭打拉扯，四条腿像钉在地上一样，脑袋一扭，就是不肯往前走半步。"
+    },
+    "usages": [
+      {
+        "chunk": "stubborn person",
+        "sentence": "He is too stubborn to admit that he made a mistake.",
+        "translation": "他太固执了，死活不肯承认自己犯了错。",
+        "role": "固执的人"
+      },
+      {
+        "chunk": "stubborn stain",
+        "sentence": "This specialized cleaner can remove stubborn grease stains.",
+        "translation": "这种专用清洁剂可以去除顽固的油污。",
+        "role": "顽固的污渍"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "student",
+        "tip": "长得有点像学生，但stubborn指的是脾气倔得像桩子一样的人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "obstinate",
+        "scenario": "书面语，贬义更强，形容冥顽不灵。"
+      },
+      {
+        "word": "pigheaded",
+        "scenario": "老外超生动的俚语，字面意思是猪头猪脑的、极其固执。"
+      }
+    ],
+    "memory_hook": "stub（树桩）+ born（生出来的），像树桩一样生在土里，怎么拔都纹丝不动。",
+    "pos": "adj."
+  },
+  {
+    "id": 4234,
+    "word": "stereo",
+    "phonetic": "/ˈsteriəʊ/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "追求立体声环绕音效的音响设备",
+      "imagery": "八十年代复古客厅里，摆着一个巨大的双卡录音机音箱，动感的音乐从左右两个喇叭轰鸣出来，房间里充满立体声感。"
+    },
+    "usages": [
+      {
+        "chunk": "stereo system",
+        "sentence": "He connected his phone to the living room stereo system.",
+        "translation": "他把手机连上了客厅的立体声音响系统。",
+        "role": "音响系统"
+      },
+      {
+        "chunk": "stereo sound",
+        "sentence": "Put on your headphones to enjoy the full stereo sound.",
+        "translation": "戴上耳机，享受完整的立体声音效。",
+        "role": "立体声音效"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "storey",
+        "tip": "楼层是 storey，虽然发音像，但音响 stereo 结尾是 o。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sound system",
+        "scenario": "现代更常用来指代大型音响组合。"
+      }
+    ],
+    "memory_hook": "来自希腊语，原意是‘立体的、空间的’，能发出立体环绕声的设备就是 stereo。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 4235,
+    "word": "sphere",
+    "phonetic": "/sfɪə(r)/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "完美光滑的球体，或者抽象的势力范围",
+      "imagery": "深夜抬头看天上的水晶球月亮，或者实验室里一颗晶莹剔透、毫无瑕疵的玻璃弹珠，绝对的圆润对称。"
+    },
+    "usages": [
+      {
+        "chunk": "public sphere",
+        "sentence": "Social media has greatly changed the modern public sphere.",
+        "translation": "社交媒体极大地改变了现代公共舆论场。",
+        "role": "公共领域"
+      },
+      {
+        "chunk": "influence sphere",
+        "sentence": "The country tried to expand its sphere of influence in the region.",
+        "translation": "该国试图在该地区扩大其势力范围。",
+        "role": "势力范围"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "severe",
+        "tip": "严重的 severe 和球体 sphere 毫无关系，别把字母拼混了。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "globe",
+        "scenario": "特指地球或球状模型。"
+      },
+      {
+        "word": "ball",
+        "scenario": "更日常、通俗的球状物体。"
+      }
+    ],
+    "memory_hook": "发音像‘死皮儿’，想象一个光滑到连一丝死皮都没有的完美大圆球。",
+    "pos": "n."
+  },
+  {
+    "id": 4236,
+    "word": "spare",
+    "phonetic": "/speə(r)/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "多出来的、备用的，或者大发慈悲放人一马",
+      "imagery": "想象你车里后备箱塞着一个备用轮胎，随时准备应对爆胎；或者在游戏里向乞丐随手扔出富余的金币，说句“饶你不死”或“这枚给你”。"
+    },
+    "usages": [
+      {
+        "chunk": "spare tire",
+        "sentence": "I always keep a spare tire in the trunk.",
+        "translation": "我总在后备箱里放个备胎。",
+        "role": "物品备份"
+      },
+      {
+        "chunk": "spare some time",
+        "sentence": "Could you spare a few minutes to talk?",
+        "translation": "你能腾出几分钟聊聊吗？",
+        "role": "时间空余"
+      },
+      {
+        "chunk": "spare someone's life",
+        "sentence": "The hero decided to spare the villain.",
+        "translation": "英雄决定饶了恶棍一命。",
+        "role": "手下留情"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "share",
+        "tip": "把 s 换成 sh。spare 是自己留作备用的，share 是和别人分享的。"
+      },
+      {
+        "word": "spark",
+        "tip": "词尾多了一个 k。spark 是火花，spare 是备用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spare",
+        "scenario": "指多余的物品或宽裕的时间、手下留情。"
+      },
+      {
+        "word": "extra",
+        "scenario": "纯粹指数量上额外增加的，没有“备用”或“饶恕”的意思。"
+      },
+      {
+        "word": "surplus",
+        "scenario": "偏正式，通常指大批量生产或财政上的盈余、过剩。"
+      }
+    ],
+    "memory_hook": "备用轮胎（spare tire）在关键时刻能救你，平时多出来（spare）不占地方，还能顺便放（spare）别人一马。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 4237,
+    "word": "soda",
+    "phonetic": "/ˈsəʊdə/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "气泡滋滋作响的甜味碳酸饮料，夏天的快乐水",
+      "imagery": "炎热的午后，你猛地拉开冰镇易拉罐的拉环，“啵”的一声，白色泡沫伴随着白雾瞬间冲出来，咕嘟咕嘟喝下去直打嗝。"
+    },
+    "usages": [
+      {
+        "chunk": "drink soda",
+        "sentence": "Drinking too much soda is bad for your teeth.",
+        "translation": "喝太多碳酸饮料对牙齿不好。",
+        "role": "日常饮食"
+      },
+      {
+        "chunk": "soda can",
+        "sentence": "He crushed the empty soda can with his hand.",
+        "translation": "他用手捏扁了空易拉罐。",
+        "role": "容器包装"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sofa",
+        "tip": "d 和 f 的区别。soda 是喝的气泡水，sofa 是躺的沙发。"
+      },
+      {
+        "word": "solar",
+        "tip": "词尾是 lar。solar 是太阳能的，soda 是苏打水。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "soda",
+        "scenario": "美国人常用的碳酸饮料泛称（部分地区也叫 pop 或 coke）。"
+      },
+      {
+        "word": "soft drink",
+        "scenario": "偏书面或商业用语，指所有不含酒精的软饮料。"
+      },
+      {
+        "word": "fizzy drink",
+        "scenario": "英国人常用的口语说法，强调里面有咕嘟咕嘟的气泡。"
+      }
+    ],
+    "memory_hook": "sofa（沙发）和 soda（苏打水）只差一个字母，躺在沙发上喝冰镇苏打水是绝配。",
+    "pos": "n."
+  },
+  {
+    "id": 4238,
+    "word": "sparingly",
+    "phonetic": "/ˈspeərɪŋli/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "抠门地、省着用、一点点地用",
+      "imagery": "面对一罐昂贵的松露酱，你每次用小勺只挖牙膏那么大的一点，盖子拧得紧紧的，生怕多浪费了一丝一毫。"
+    },
+    "usages": [
+      {
+        "chunk": "use sparingly",
+        "sentence": "This cream is very rich, so use it sparingly.",
+        "translation": "这款面霜很滋润，所以每次少用一点。",
+        "role": "用量控制"
+      },
+      {
+        "chunk": "spend sparingly",
+        "sentence": "They had to live sparingly during the hard times.",
+        "translation": "他们在困难时期不得不节衣缩食。",
+        "role": "生活开销"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "surprisingly",
+        "tip": "虽然都有 ings，但 surprisingly 是出人意料地，sparingly 是节省地。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sparingly",
+        "scenario": "强调克制、限量、省着点用（源自 spare 备用、吝啬）。"
+      },
+      {
+        "word": "frugally",
+        "scenario": "强调生活方式上的俭朴、精打细算。"
+      },
+      {
+        "word": "conservatively",
+        "scenario": "偏保守地、打折或留有余地使用，多用于数据或资源。"
+      }
+    ],
+    "memory_hook": "来自 spare（省出、备用），后面加 ingly 变成副词，画面就是抠门地省着点用。",
+    "pos": "adv."
+  },
+  {
+    "id": 4239,
+    "word": "sit",
+    "phonetic": "/sɪt/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "屁股落座，稳稳地待在某个地方",
+      "imagery": "跑累了的你，一屁股重重陷进公园的长椅里，长舒了一口气，全身的肌肉瞬间放松下来。"
+    },
+    "usages": [
+      {
+        "chunk": "sit down",
+        "sentence": "Please sit down and make yourself comfortable.",
+        "translation": "请坐下，随便一点。",
+        "role": "基本动作"
+      },
+      {
+        "chunk": "sit back",
+        "sentence": "Just sit back and let me handle this.",
+        "translation": "放轻松坐着，这事让我来处理。",
+        "role": "放松旁观"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "seat",
+        "tip": "seat 是名词或动词“座位/使就座”，sit 则是纯粹的“坐”这个动作。"
+      },
+      {
+        "word": "set",
+        "tip": "元音是 e。set 是放置、设置，sit 是坐着。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sit",
+        "scenario": "最基础、最口语的“坐下”。"
+      },
+      {
+        "word": "be seated",
+        "scenario": "更正式、更礼貌的表达（常用于活动开场或服务行业）。"
+      }
+    ],
+    "memory_hook": "最短小精悍的动作词，i 发短音，像你坐下时发出的轻轻叹气声。",
+    "pos": "v."
+  },
+  {
+    "id": 4240,
+    "word": "smile",
+    "phonetic": "/smaɪl/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "嘴角微微上扬，释放善意的微笑",
+      "imagery": "早上出门迎面碰见邻居，你没有说话，只是眼睛弯成月牙，嘴角向两边咧开，露出友好的八颗牙齿。"
+    },
+    "usages": [
+      {
+        "chunk": "wear a smile",
+        "sentence": "She always wears a bright smile on her face.",
+        "translation": "她脸上总是挂着灿烂的笑容。",
+        "role": "面部表情"
+      },
+      {
+        "chunk": "smile at",
+        "sentence": "The baby smiled at his mother.",
+        "translation": "宝宝向妈妈笑了笑。",
+        "role": "互动对象"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "smell",
+        "tip": "e 变 i。smell 是闻气味，smile 是笑。"
+      },
+      {
+        "word": "slim",
+        "tip": "少了一个 e。slim 是苗条的，smile 是微笑。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "smile",
+        "scenario": "无声的微笑，嘴角上扬。"
+      },
+      {
+        "word": "grin",
+        "scenario": "咧嘴大笑（通常因为开心、坏笑或得意）。"
+      },
+      {
+        "word": "beam",
+        "scenario": "喜形于色、眉开眼笑，笑容非常灿烂发光。"
+      }
+    ],
+    "memory_hook": "s-mile，看到这词就想迈开（mile）步子笑，生活处处有阳光。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4241,
+    "word": "subway",
+    "phonetic": "/ˈsʌbweɪ/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "穿梭在地底下的城市大动脉，地铁",
+      "imagery": "你刷卡冲过闸机，顺着长长的扶梯轰鸣着下到地下几层，远处传来列车进站时沉闷的轰隆声和刺耳的刹车声。"
+    },
+    "usages": [
+      {
+        "chunk": "take the subway",
+        "sentence": "I usually take the subway to avoid the traffic jam.",
+        "translation": "我通常坐地铁以避开塞车。",
+        "role": "出行方式"
+      },
+      {
+        "chunk": "subway station",
+        "sentence": "Where is the nearest subway station?",
+        "translation": "最近的地铁站在哪里？",
+        "role": "地点方位"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "highway",
+        "tip": "high（高处的）对 sub（底下的）。highway 是高速公路，subway 是地下铁。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "subway",
+        "scenario": "美国及中国大陆常用的“地铁”说法。"
+      },
+      {
+        "word": "underground",
+        "scenario": "英国人常用的“地铁”说法（伦敦地铁也常被亲切称为 the Tube）。"
+      },
+      {
+        "word": "metro",
+        "scenario": "许多欧洲及国际大都市通用的地铁称呼。"
+      }
+    ],
+    "memory_hook": "sub（在……下面）+ way（路），在马路底下跑的车，当然就是地铁啦。",
+    "pos": "n."
+  },
+  {
+    "id": 4242,
+    "word": "static",
+    "phonetic": "/ˈstætɪk/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "静止不动的，或者收音机里刺耳的杂音电波",
+      "imagery": "老旧电视屏幕上那一闪一闪的黑白雪花点，伴随着“沙沙沙”的干扰杂音；或者一幅毫无生气的统计图表，纹丝不动。"
+    },
+    "usages": [
+      {
+        "chunk": "static electricity",
+        "sentence": "Dry weather often causes static electricity in clothes.",
+        "translation": "干燥的天气经常会导致衣服产生静电。",
+        "role": "科学物理"
+      },
+      {
+        "chunk": "remain static",
+        "sentence": "Prices have remained static for the past few months.",
+        "translation": "过去几个月里价格一直保持不变。",
+        "role": "状态停滞"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "statistic",
+        "tip": "前面加了 sta。statistic 是统计数字，static 是静止的或杂音。"
+      },
+      {
+        "word": "status",
+        "tip": "status 是地位、状态，static 是形容词静止的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "static",
+        "scenario": "强调固定不动、缺乏变化，或电磁杂音。"
+      },
+      {
+        "word": "stationary",
+        "scenario": "专门指物体在空间上静止不动、没有移动（注意和文具 stationery 的区别）。"
+      },
+      {
+        "word": "motionless",
+        "scenario": "纯粹指物理上一点动作都没有。"
+      }
+    ],
+    "memory_hook": "读音像“死呆剔克”，死死呆住不动，就是静止（static）的。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 4243,
+    "word": "show",
+    "phonetic": "/ʃəʊ/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "亮出来给别人看，演出或展示",
+      "imagery": "魔术师双手一挥，掀开黑布，把藏在底下的白鸽“啪”地亮给全场观众看，大喊一声：“瞧我的！”"
+    },
+    "usages": [
+      {
+        "chunk": "show me",
+        "sentence": "Can you show me how it works?",
+        "translation": "你能演示给我看这是怎么运作的吗？",
+        "role": "请求演示"
+      },
+      {
+        "chunk": "show up",
+        "sentence": "He didn't show up for the meeting.",
+        "translation": "他没有出席这次会议。",
+        "role": "露面现身"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "slow",
+        "tip": "h 换成 l。slow 是慢的，show 是展示。"
+      },
+      {
+        "word": "shoe",
+        "tip": "shoe 是鞋子，show 是展示。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "show",
+        "scenario": "最通用的“展示、给……看、表演”。"
+      },
+      {
+        "word": "display",
+        "scenario": "强调陈列、摆出来供人观赏（如商店橱窗展示）。"
+      },
+      {
+        "word": "demonstrate",
+        "scenario": "偏正式或技术性，手把手操作演示、证明原理。"
+      }
+    ],
+    "memory_hook": "秀（show）出你的才华，把东西亮出来给全场看。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4244,
+    "word": "vice",
+    "phonetic": "/vaɪs/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "恶习、不良嗜好，或者副职（紧咬不放的副手）",
+      "imagery": "脑子里一边是抽烟、熬夜、贪吃这些戒不掉的小恶习；另一边是在机械车间里，死死把金属钳住的强力“台虎钳（vice）”。"
+    },
+    "usages": [
+      {
+        "chunk": "vice president",
+        "sentence": "She was elected as the vice president of the company.",
+        "translation": "她被选为公司的副总裁。",
+        "role": "职位称呼"
+      },
+      {
+        "chunk": "crime and vice",
+        "sentence": "The police are trying to clean up crime and vice in the city.",
+        "translation": "警察正试图清理市内的犯罪和不良风气。",
+        "role": "道德恶习"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "voice",
+        "tip": "多了一个 o。voice 是声音，vice 是恶习或副职。"
+      },
+      {
+        "word": "nice",
+        "tip": "v 换成 n。nice 是美好的，vice 是邪恶/副手的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "vice",
+        "scenario": "指道德上的恶习、不良嗜好，或前缀“副的”。"
+      },
+      {
+        "word": "bad habit",
+        "scenario": "通俗口语中的“坏习惯”。"
+      },
+      {
+        "word": "sin",
+        "scenario": "带有宗教或严重道德谴责色彩的“罪孽”。"
+      }
+    ],
+    "memory_hook": "带着坏习惯（vice）的人，做事往往喜欢“歪”（谐音），副手（vice）则像一把死死咬住不放的台虎钳。",
+    "pos": "n."
+  },
+  {
+    "id": 4245,
+    "word": "upright",
+    "phonetic": "/ˈʌpraɪt/",
+    "unit": 85,
+    "core_vibe": {
+      "summary": "挺直腰板的，正直正派的",
+      "imagery": "升国旗时，全场军人刷的一下把脊椎骨挺得笔直，身姿像一棵顶天立地的苍松，眼神里写满了正直和坚毅。"
+    },
+    "usages": [
+      {
+        "chunk": "sit upright",
+        "sentence": "Keep your back straight and sit upright.",
+        "translation": "保持背部挺直，坐端正。",
+        "role": "身体姿势"
+      },
+      {
+        "chunk": "upright citizen",
+        "sentence": "He is known as an honest and upright man.",
+        "translation": "他是个出了名的诚实正直的人。",
+        "role": "品德性格"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "upward",
+        "tip": "upright 是挺直/正直，upward 是向上。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "upright",
+        "scenario": "强调身体笔直或品行端正、正直。"
+      },
+      {
+        "word": "vertical",
+        "scenario": "纯几何学上的“垂直的”，不涉及道德。"
+      },
+      {
+        "word": "honest",
+        "scenario": "单纯指诚实，没有 upright 那种身姿挺拔的画面感。"
+      }
+    ],
+    "memory_hook": "up（向上）+ right（笔直/正确），向上且直，人当然就又直立又正直啦。",
+    "pos": "adj. / adv."
+  }
+]

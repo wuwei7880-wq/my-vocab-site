@@ -2052,5 +2052,207 @@
     ],
     "memory_hook": "starve（挨饿）的名词形式，连星星（star）都看不到的绝境，只有极度饥饿（starvation）。",
     "pos": "n."
+  },
+  {
+    "id": 4146,
+    "word": "sixty",
+    "phonetic": "/ˈsɪksti/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "代表数字六十，常用于年龄、温度或速度的整数大关。",
+      "imagery": "就像老年人退休的年纪，或者车速开到每小时六十迈的平稳状态，是一个人生或日常中的重要数字刻度。"
+    },
+    "usages": [
+      {
+        "chunk": "at sixty",
+        "sentence": "He started learning to paint at sixty.",
+        "translation": "他在六十岁时开始学画画。",
+        "role": "年龄节点"
+      },
+      {
+        "chunk": "sixty percent",
+        "sentence": "Sixty percent of the students passed the exam.",
+        "translation": "百分之六十的学生通过了考试。",
+        "role": "比例表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "sixteen",
+        "tip": "sixteen 是十六，多了个 -teen 后缀，重音在后面，不要跟 sixty 混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "sixty",
+        "scenario": "指代具体的数量 60。"
+      }
+    ],
+    "memory_hook": "把 six（六）加上代表十的 -ty，就是 6 后面加 0 的 sixty 啦。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 4147,
+    "word": "teacher",
+    "phonetic": "/ˈtiːtʃər/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "传道受业解惑的教育者，站在讲台上引领学生的人。",
+      "imagery": "粉笔灰落在黑板前，一个温和而坚定的身影正在耐心地给台下一双双求知的眼睛讲着道理。"
+    },
+    "usages": [
+      {
+        "chunk": "math teacher",
+        "sentence": "My math teacher is very strict.",
+        "translation": "我的数学老师非常严格。",
+        "role": "职业搭配"
+      },
+      {
+        "chunk": "English teacher",
+        "sentence": "She works as an English teacher in Beijing.",
+        "translation": "她在北京担任英语老师。",
+        "role": "职业描述"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "teach",
+        "tip": "teach 是动词“教”，加上代表人的后缀 -er 就变成了名词“老师”。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "instructor",
+        "scenario": "通常指大学讲师、教练或进行具体技能培训的人。"
+      },
+      {
+        "word": "educator",
+        "scenario": "更书面、更宏观，指教育家或从事教育事业的专业人士。"
+      }
+    ],
+    "memory_hook": "teach（教）+ er（人）= 经常教你知识的那个人，妥妥的老师。",
+    "pos": "n."
+  },
+  {
+    "id": 4148,
+    "word": "steel",
+    "phonetic": "/stiːl/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "坚硬无比的钢铁，象征着永不妥协的钢铁意志。",
+      "imagery": "火星四溅的工厂里，泛着冷冽金属光泽的巨大钢梁，沉甸甸的，风吹雨打也压不垮。"
+    },
+    "usages": [
+      {
+        "chunk": "steel structure",
+        "sentence": "The bridge is built with a steel structure.",
+        "translation": "这座桥是钢结构建造的。",
+        "role": "建筑材料"
+      },
+      {
+        "chunk": "steel yourself",
+        "sentence": "Steel yourself for some bad news.",
+        "translation": "做好心理准备迎接坏消息吧。",
+        "role": "心理打气"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "steal",
+        "tip": "steal 是“偷窃”（ea 组合发音一样，但意思是偷东西而不是硬邦邦的钢材）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "metal",
+        "scenario": "泛指金属，范围比 steel 更广。"
+      },
+      {
+        "word": "iron",
+        "scenario": "指铁，钢是在铁的基础上炼出来的，通常比纯铁更硬。"
+      }
+    ],
+    "memory_hook": "双ee连在一起像两根并排的铁轨，钢铁（steel）就是这么硬核。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4149,
+    "word": "then",
+    "phonetic": "/ðen/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "顺着时间或逻辑往下走，表示“然后”、“当时”或“那么”。",
+      "imagery": "就像流水顺流而下，做完了这件事，镜头一转，紧接着就发生了下一幕。"
+    },
+    "usages": [
+      {
+        "chunk": "back then",
+        "sentence": "Life was much simpler back then.",
+        "translation": "那时候的生活简单多了。",
+        "role": "回忆过去"
+      },
+      {
+        "chunk": "if... then...",
+        "sentence": "If you are ready, then let's go.",
+        "translation": "如果你准备好了，那我们就走吧。",
+        "role": "逻辑推论"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "than",
+        "tip": "than 用在比较级中（比...），注意元音字母是 a 而不是 e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "at that time",
+        "scenario": "强调过去的某个具体时间点，意为“当时”。"
+      },
+      {
+        "word": "subsequently",
+        "scenario": "更高级的书面表达，意为“随后”、“接着”。"
+      }
+    ],
+    "memory_hook": "th-e-n，e 代表 event（事件发生后接着往下走），就是“然后、当时”。",
+    "pos": "adv. / conj."
+  },
+  {
+    "id": 4150,
+    "word": "tennis",
+    "phonetic": "/ˈtenɪs/",
+    "unit": 83,
+    "core_vibe": {
+      "summary": "优雅而激烈的网球运动，隔着网子你来我往的击球。",
+      "imagery": "阳光洒在绿色的红土球场上，球员高高跃起挥拍，网球在空中划出一道优美的弧线。"
+    },
+    "usages": [
+      {
+        "chunk": "play tennis",
+        "sentence": "Do you want to play tennis this weekend?",
+        "translation": "你这周末想去打网球吗？",
+        "role": "运动爱好"
+      },
+      {
+        "chunk": "tennis court",
+        "sentence": "They are practicing on the tennis court.",
+        "translation": "他们正在网球场上训练。",
+        "role": "场地名词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tenor",
+        "tip": "tenor 是男高音，不要把尾缀搞错成 -is。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "badminton",
+        "scenario": "羽毛球，也是隔网相对的球类运动但拍子和球不同。"
+      }
+    ],
+    "memory_hook": "十（ten）个nis在网球场上挥汗如雨，记住 tennis 就是网球。",
+    "pos": "n."
   }
 ]
