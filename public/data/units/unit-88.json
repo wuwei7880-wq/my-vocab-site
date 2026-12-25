@@ -1,0 +1,2278 @@
+[
+  {
+    "id": 4351,
+    "word": "worried",
+    "phonetic": "/ˈwʌrid/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "心里像有小鹿乱撞般的焦虑、担心与不安",
+      "imagery": "深夜两点还没睡，一边在屋里转圈一边揪头发，嘴里念叨着“明天的面试怎么办”，满脸写着焦虑。"
+    },
+    "usages": [
+      {
+        "chunk": "worried about",
+        "sentence": "Don't be worried about things you can't control.",
+        "translation": "不要为你无法掌控的事情担心。",
+        "role": "核心搭配"
+      },
+      {
+        "chunk": "look worried",
+        "sentence": "Why do you look so worried today?",
+        "translation": "你今天怎么看起来这么忧心忡忡的？",
+        "role": "神态描写"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "worries",
+        "tip": "worries是名词烦恼的复数或者动词三单，worried是形容词感到担心的。"
+      },
+      {
+        "word": "carried",
+        "tip": "carried是carry的过去式，长相相似但意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anxious",
+        "scenario": "带有生理或心理高度紧张的焦虑感。"
+      },
+      {
+        "word": "concerned",
+        "scenario": "礼貌、理智地表现出关心或隐隐担忧。"
+      }
+    ],
+    "memory_hook": "worry（担心）变过去分词当形容词，心里直打“窝里斗（worry）”，能不worried吗？",
+    "pos": "adj."
+  },
+  {
+    "id": 4352,
+    "word": "welcome",
+    "phonetic": "/ˈwelkəm/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "张开双臂迎接、热情说“请进”的欢迎姿态",
+      "imagery": "站在门口笑脸相迎，递上一杯热茶，对远道而来的朋友说“欢迎欢迎，快进屋坐”。"
+    },
+    "usages": [
+      {
+        "chunk": "welcome to",
+        "sentence": "Welcome to my new apartment!",
+        "translation": "欢迎来到我的新公寓！",
+        "role": "经典客套"
+      },
+      {
+        "chunk": "you're welcome",
+        "sentence": "—Thank you so much. —You're welcome.",
+        "translation": "—非常感谢。—不客气。",
+        "role": "日常回应"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wellcome",
+        "tip": "拼写陷阱！虽然发音像两个l，但正确拼写只有一个l（welcome）。"
+      },
+      {
+        "word": "income",
+        "tip": "income是收入，welcome是欢迎，尾巴都是come。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "greet",
+        "scenario": "更侧重于打招呼、迎接的动作行为。"
+      },
+      {
+        "word": "receive",
+        "scenario": "正式地接待、收容或接收。"
+      }
+    ],
+    "memory_hook": "well（好）+ come（来）= 带着好意来到这里，自然就是“欢迎（welcome）”。",
+    "pos": "excl. / v. / adj."
+  },
+  {
+    "id": 4353,
+    "word": "veto",
+    "phonetic": "/ˈviːtəʊ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "霸气挥手一票否决，坚决说“不行”",
+      "imagery": "开会时所有人都在拍手通过方案，只有大佬慢悠悠抬起手盖上红章：“我否决，这事儿到此为止。”"
+    },
+    "usages": [
+      {
+        "chunk": "use a veto",
+        "sentence": "The president decided to use his veto power.",
+        "translation": "总统决定行使他的否决权。",
+        "role": "政治权力"
+      },
+      {
+        "chunk": "veto a proposal",
+        "sentence": "The board voted to veto the new budget.",
+        "translation": "董事会投票否决了新的预算案。",
+        "role": "动宾搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "video",
+        "tip": "video是视频，veto是否决。少看点video，开会别随便veto别人。"
+      },
+      {
+        "word": "vote",
+        "tip": "vote是投票，veto是投反对票的否决，字母组成很像但少了个e。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "reject",
+        "scenario": "普通人的拒绝、退回或不接受。"
+      },
+      {
+        "word": "ban",
+        "scenario": "官方或法律层面下令禁止。"
+      }
+    ],
+    "memory_hook": "长得像vote（投票）加了个e，想象投完票后直接“V”字手一挥——否决（veto）！",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4354,
+    "word": "timing",
+    "phonetic": "/ˈtaɪmɪŋ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "时机拿捏得刚刚好的巧劲儿与节奏感",
+      "imagery": "歌手在音乐高潮瞬间完美开嗓，或者炒菜时恰到好处地把盐撒下去，多一秒少一秒都不对。"
+    },
+    "usages": [
+      {
+        "chunk": "bad timing",
+        "sentence": "Sorry, I can't talk now. Such bad timing.",
+        "translation": "抱歉，我现在不能聊。时机太不巧了。",
+        "role": "日常抱怨"
+      },
+      {
+        "chunk": "perfect timing",
+        "sentence": "You arrived with perfect timing; the pizza just came out.",
+        "translation": "你来得太是时候了，披萨刚出炉。",
+        "role": "赞美巧合"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "taming",
+        "tip": "taming是驯服，timing是时机。驯服猛兽需要讲究好时机（timing）。"
+      },
+      {
+        "word": "tuning",
+        "tip": "tuning是调音，不要把吉他调音（tuning）和把握时机（timing）搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "opportunity",
+        "scenario": "指更宏观的良机或机遇。"
+      },
+      {
+        "word": "moment",
+        "scenario": "泛指某一个具体的时间点或瞬间。"
+      }
+    ],
+    "memory_hook": "time（时间）加上ing，把“看时间”变成了一种动态的艺术——这就叫“把握时机（timing）”。",
+    "pos": "n."
+  },
+  {
+    "id": 4355,
+    "word": "twelve",
+    "phonetic": "/twelv/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "代表数字12，充满周期循环圆满的感觉",
+      "imagery": "时钟走到正上方，指针稳稳指向12点，新的一轮循环即将开始，或者一打鸡蛋整整齐齐12个。"
+    },
+    "usages": [
+      {
+        "chunk": "at twelve o'clock",
+        "sentence": "We usually have lunch at twelve o'clock.",
+        "translation": "我们通常在十二点吃午饭。",
+        "role": "时间表达"
+      },
+      {
+        "chunk": "twelve months",
+        "sentence": "There are twelve months in a year.",
+        "translation": "一年有十二个月。",
+        "role": "常识数词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "twenty",
+        "tip": "twenty是二十，twelve是十二，拼写开头都是tw，千万别看花了眼。"
+      },
+      {
+        "word": "eleven",
+        "tip": "eleven是十一，twelve是十二，数字相邻但拼写完全不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "dozen",
+        "scenario": "指12个（一打），常用于买水果、鸡蛋等买卖场景。"
+      },
+      {
+        "word": "midnight",
+        "scenario": "指十二点整的深夜。"
+      }
+    ],
+    "memory_hook": "tw（像两个手指比出的数字）+ elve（精灵）——12个小精灵在钟表12点时一起跳舞。",
+    "pos": "num."
+  },
+  {
+    "id": 4356,
+    "word": "toe",
+    "phonetic": "/toʊ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "身体最末端的脚趾头，也是踩刹车或试探边界的触角。",
+      "imagery": "想象你光着脚站在游泳池边，伸出一根脚趾头去试探水温，或者穿高跟鞋时挤得生疼的大脚趾。它永远冲在最前面。"
+    },
+    "usages": [
+      {
+        "chunk": "stub one's toe",
+        "sentence": "I always stub my toe on the bedpost in the dark.",
+        "translation": "我总是在黑暗中把脚趾头撞到床柱上。",
+        "role": "意外受伤"
+      },
+      {
+        "chunk": "from head to toe",
+        "sentence": "She was soaked from head to toe in the rain.",
+        "translation": "她在雨中从头到脚都湿透了。",
+        "role": "全身各处"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "tow",
+        "tip": "少了个e。tow是拖车、牵引的意思，想象两辆车绑在一起拉走。"
+      },
+      {
+        "word": "to",
+        "tip": "少了e。to是最常用的介词，表示朝向，而toe是身体部位的名词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "digit",
+        "scenario": "医学或生物学上更正式地指手指或脚趾。"
+      },
+      {
+        "word": "foot",
+        "scenario": "指整个脚掌，范围比单个的toe大得多。"
+      }
+    ],
+    "memory_hook": "脚趾头（toe）踩在鞋子里，就像小脚丫在『偷（toe）』着乐。",
+    "pos": "n."
+  },
+  {
+    "id": 4357,
+    "word": "yearly",
+    "phonetic": "/ˈjɪrli/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "一年一次的规律轮回，像打卡日历上的年度大事件。",
+      "imagery": "脑海中浮现公司的年度总结大会，或者是每年春节雷打不动要回老家的场景，时间刻度被拉长到以年为单位。"
+    },
+    "usages": [
+      {
+        "chunk": "yearly income",
+        "sentence": "His yearly income has increased significantly this year.",
+        "translation": "他今年的年收入显著增长了。",
+        "role": "年度财务"
+      },
+      {
+        "chunk": "yearly subscription",
+        "sentence": "You can save money by signing up for a yearly plan.",
+        "translation": "你可以通过购买年付套餐来省钱。",
+        "role": "长期订阅"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "early",
+        "tip": "只差一个首字母。early是早到的，yearly是按年来的。"
+      },
+      {
+        "word": "year",
+        "tip": "yearly是year加了形容词后缀ly，指每年的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "annual",
+        "scenario": "更常用于正式的商务、官方报告或年度活动中。"
+      },
+      {
+        "word": "per annum",
+        "scenario": "书面或合同中常用的拉丁借词，意为‘每年’。"
+      }
+    ],
+    "memory_hook": "year（年）加上ly变成yearly，就像给时间盖上了每年一次的专属戳记。",
+    "pos": "adj. / adv."
+  },
+  {
+    "id": 4358,
+    "word": "twice",
+    "phonetic": "/twaɪs/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "动作重复了两次，刚好卡在‘一次嫌少、三次嫌多’的黄金节点。",
+      "imagery": "想象你过马路时，向左看一次，向右看一次，然后又习惯性地各看了一遍，总共看了两次才放心过街。"
+    },
+    "usages": [
+      {
+        "chunk": "twice a week",
+        "sentence": "I go to the gym twice a week to stay fit.",
+        "translation": "我一周去两次健身房来保持身材。",
+        "role": "频率表达"
+      },
+      {
+        "chunk": "think twice",
+        "sentence": "You should think twice before quitting your job.",
+        "translation": "你在辞职前应该三思而后行。",
+        "role": "谨慎考虑"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ice",
+        "tip": "去掉tw就是冰块ice，注意发音和拼写的完全不同。"
+      },
+      {
+        "word": "device",
+        "tip": "尾缀像但毫无关系，device是设备。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "double",
+        "scenario": "多用作动词或形容词表示数量加倍，而twice是纯副词表示次数。"
+      },
+      {
+        "word": "two times",
+        "scenario": "口语中完全可以替代twice，但twice显得更简练地道。"
+      }
+    ],
+    "memory_hook": "数字 two（二）演变出了两次（twice），做事要像 tw-ice 一样，冷静得像冰块两次确认。",
+    "pos": "adv."
+  },
+  {
+    "id": 4359,
+    "word": "use",
+    "phonetic": "/juːz/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "发挥物品或方法的价值，让它为你所用而不是闲置灰尘。",
+      "imagery": "拿起桌上的杯子喝水，或者熟练地敲击键盘打字。只要你让工具动起来了，就是在use它。"
+    },
+    "usages": [
+      {
+        "chunk": "make use of",
+        "sentence": "We should make good use of our spare time.",
+        "translation": "我们应该好好利用空闲时间。",
+        "role": "充分利用"
+      },
+      {
+        "chunk": "use up",
+        "sentence": "Who used up all the milk in the fridge?",
+        "translation": "谁把冰箱里的牛奶全喝光了？",
+        "role": "耗尽用光"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "user",
+        "tip": "在use后面加r，变成了‘使用者、用户’。"
+      },
+      {
+        "word": "useful",
+        "tip": "加了ful变成形容词‘有用的’。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "utilize",
+        "scenario": "比use更正式、更书面，强调高效率或巧用资源。"
+      },
+      {
+        "word": "employ",
+        "scenario": "不仅指用人，也可以指运用某种策略或方法。"
+      }
+    ],
+    "memory_hook": "遇到什么东西就去『优思（use）』着怎么用它，发挥最大价值。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4360,
+    "word": "whisky",
+    "phonetic": "/ˈwɪski/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "琥珀色烈酒带来的微醺与成熟男人的深夜独白。",
+      "imagery": "昏暗的爵士酒吧里，冰块在晶莹的威士忌杯中轻轻碰撞，空气中弥漫着麦芽的醇香与成年人的疲惫。"
+    },
+    "usages": [
+      {
+        "chunk": "a glass of whisky",
+        "sentence": "He likes to unwind with a glass of whisky after work.",
+        "translation": "他喜欢下班后喝一杯威士忌来放松身心。",
+        "role": "休闲饮品"
+      },
+      {
+        "chunk": "whisky on the rocks",
+        "sentence": "I'll take a whisky on the rocks, please.",
+        "translation": "请给我来一杯加冰威士忌。",
+        "role": "点酒搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "whiskey",
+        "tip": "爱尔兰和美国产的通常拼作whiskey（带e），苏格兰和加拿大产的拼作whisky。"
+      },
+      {
+        "word": "white",
+        "tip": "视觉上容易眼花看错，white是白色。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bourbon",
+        "scenario": "特指美国产的波旁威士忌（主要由玉米酿制）。"
+      },
+      {
+        "word": "spirit",
+        "scenario": "更广义的烈酒统称（常用复数spirits）。"
+      }
+    ],
+    "memory_hook": "喝威士忌（whisky）时，借着酒劲在耳边『whisper（低语）』心事。",
+    "pos": "n."
+  },
+  {
+    "id": 4361,
+    "word": "water",
+    "phonetic": "/ˈwɔːtər/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "万物赖以生存的生命之源，清凉且无孔不入。",
+      "imagery": "拧开水龙头时哗啦啦流出的清澈水流，或者大汗淋漓时大口吞咽矿泉水的痛快感。"
+    },
+    "usages": [
+      {
+        "chunk": "drink water",
+        "sentence": "Make sure to drink enough water during the hot summer.",
+        "translation": "炎热的夏天一定要多喝水。",
+        "role": "日常饮用"
+      },
+      {
+        "chunk": "water the plants",
+        "sentence": "Can you help me water the plants while I'm away?",
+        "translation": "我不在的时候，你能帮我给植物浇浇水吗？",
+        "role": "园艺动词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "winter",
+        "tip": "字母nt和at的区别，winter是冬天，water是水。"
+      },
+      {
+        "word": "waiter",
+        "tip": "字母顺序微调，waiter是餐厅服务员。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "H2O",
+        "scenario": "科学化学名称，日常生活中极少直接口头这样说。"
+      },
+      {
+        "word": "liquid",
+        "scenario": "指代所有液体泛称，水只是其中一种。"
+      }
+    ],
+    "memory_hook": "渴了就要喝 water，发音像‘挖特’，仿佛在地下挖出了清澈的水源。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4362,
+    "word": "tin",
+    "phonetic": "/tɪn/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "轻便防潮的马口铁罐，装满了儿时的曲奇饼干或应急罐头。",
+      "imagery": "打开爷爷奶奶珍藏的那一盒铁皮曲奇饼干盒，发出‘咔哒’一声清脆的开盖声，里面往往没装饼干，而是针线活。"
+    },
+    "usages": [
+      {
+        "chunk": "tin can",
+        "sentence": "They opened a tin of tuna for a quick lunch.",
+        "translation": "他们为了吃个快手午餐，打开了一罐金枪鱼罐头。",
+        "role": "罐头包装"
+      },
+      {
+        "chunk": "cookie tin",
+        "sentence": "Grandma keeps her sewing kit in an old cookie tin.",
+        "translation": "奶奶把针线包放在一个旧曲奇铁罐里。",
+        "role": "收纳铁盒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "ten",
+        "tip": "元音字母e和i的区别。ten是数字10，tin是铁罐。"
+      },
+      {
+        "word": "pin",
+        "tip": "押韵词，pin是大头针，tin是铁盒。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "can",
+        "scenario": "美式英语中更常用can来指代罐头，而英式常说tin。"
+      },
+      {
+        "word": "container",
+        "scenario": "泛指所有容器，不够tin那么具体。"
+      }
+    ],
+    "memory_hook": "铁盒（tin）里装满了听（tin）话的小秘密，发音完全一样。",
+    "pos": "n."
+  },
+  {
+    "id": 4363,
+    "word": "tray",
+    "phonetic": "/treɪ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "托起杂物或美食的扁平托盘，保持桌面整洁的得力助手。",
+      "imagery": "在学校食堂或快餐店，双手端着盛满汉堡、薯条和可乐的塑料托盘，在人群中小心翼翼地找座位。"
+    },
+    "usages": [
+      {
+        "chunk": "serving tray",
+        "sentence": "She carried the drinks on a silver serving tray.",
+        "translation": "她用一个银制托盘把饮料端了过来。",
+        "role": "端茶送水"
+      },
+      {
+        "chunk": "inbox tray",
+        "sentence": "Keep your desk tidy and check your paper tray.",
+        "translation": "保持桌子整洁，记得检查你的文件收纳盘。",
+        "role": "办公文件盘"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "try",
+        "tip": "注意中间多了个字母a。try是尝试，tray是托盘。"
+      },
+      {
+        "word": "gray",
+        "tip": "押韵形近词，gray是灰色。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "platter",
+        "scenario": "指更大、更豪华的盛菜大盘子，常用于派对或烤肉。"
+      },
+      {
+        "word": "pan",
+        "scenario": "通常指带深度用于烹饪的锅，而不是用来端东西的托盘。"
+      }
+    ],
+    "memory_hook": "端着托盘（tray）去‘try（尝试）’新做好的菜品，别把盘子打翻了。",
+    "pos": "n."
+  },
+  {
+    "id": 4364,
+    "word": "where",
+    "phonetic": "/wer/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "灵魂拷问：人在哪里？精确定位空间方位的坐标探针。",
+      "imagery": "在商场找洗手间时，站在地图前一脸迷茫地自言自语：‘我现在究竟在哪儿？’"
+    },
+    "usages": [
+      {
+        "chunk": "Where are you?",
+        "sentence": "Where are you now? I'm waiting outside.",
+        "translation": "你现在在哪儿？我在外面等你呢。",
+        "role": "询问地点"
+      },
+      {
+        "chunk": "know where",
+        "sentence": "Do you know where the nearest subway station is?",
+        "translation": "你知道最近的地铁站在哪里吗？",
+        "role": "探寻方向"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "were",
+        "tip": "少了首字母h。were是are的过去式，千万别拼混。"
+      },
+      {
+        "word": "when",
+        "tip": "wh开头的疑问词兄弟。when问时间，where问地点。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "in which",
+        "scenario": "从句中更正式的替代表达，指代具体的地点或场景。"
+      },
+      {
+        "word": "whither",
+        "scenario": "古英语或诗歌里用的‘往何处去’，现代极少用。"
+      }
+    ],
+    "memory_hook": "where（哪里）里面藏着这里（here），问你在哪儿，就在这里或那里。",
+    "pos": "adv. / conj. / pron."
+  },
+  {
+    "id": 4365,
+    "word": "want",
+    "phonetic": "/wɑːnt/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "内心深处的渴望与本能追求，抓心挠肝地想要得到某物。",
+      "imagery": "隔着甜品店的玻璃橱窗，双眼放光地盯着里面那块草莓蛋糕，心里疯狂呐喊：‘我一定要吃到它！’"
+    },
+    "usages": [
+      {
+        "chunk": "want to",
+        "sentence": "I want to learn how to play the guitar this year.",
+        "translation": "我今年想学弹吉他。",
+        "role": "表达愿望"
+      },
+      {
+        "chunk": "What do you want?",
+        "sentence": "What do you want for your birthday?",
+        "translation": "你生日想要什么礼物？",
+        "role": "询问诉求"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "won't",
+        "tip": "will not的缩写，长得很像但意思是‘不会’。"
+      },
+      {
+        "word": "went",
+        "tip": "go的过去式，注意中间元音字母a和e的天壤之别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "desire",
+        "scenario": "带有强烈的情感或欲望色彩，比want更书面、更深沉。"
+      },
+      {
+        "word": "would like",
+        "scenario": "礼貌客气版本的‘想要’，在餐厅点餐时最常用。"
+      }
+    ],
+    "memory_hook": "玩（wan）到很晚（t），心里就越发想要（want）去冒险。",
+    "pos": "v."
+  },
+  {
+    "id": 4366,
+    "word": "useful",
+    "phonetic": "/ˈjuːsfʊl/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "能真正派上用场，绝对不当花瓶的实在好帮手。",
+      "imagery": "想象你手里拿一把瑞士军刀，遇到开瓶、割绳子、削苹果它全都能搞定，这就是那种随时能帮到你的踏实感。"
+    },
+    "usages": [
+      {
+        "chunk": "a useful tool",
+        "sentence": "This website is a useful tool for learning new languages.",
+        "translation": "这个网站是学习新语言的一个实用工具。",
+        "role": "实用工具"
+      },
+      {
+        "chunk": "useful information",
+        "sentence": "Thanks for sharing such useful information with us.",
+        "translation": "谢谢你跟我们分享这么有用的信息。",
+        "role": "有用信息"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "userful",
+        "tip": "这是一个典型的错误拼写。正确的是 use 去掉 e 再加 ful，中间没有 r。"
+      },
+      {
+        "word": "used",
+        "tip": "used 是二手的或习惯的，而 useful 是强调正面的‘有用’属性。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "helpful",
+        "scenario": "侧重于对人的帮助和配合，比如态度热心、提供协助。"
+      },
+      {
+        "word": "practical",
+        "scenario": "侧重于做法切实可行、不玩虚的，非常接地气。"
+      }
+    ],
+    "memory_hook": "use（使用）加上 ful（充满的），浑身充满能被使用的价值，当然就是有用的啦！",
+    "pos": "adj."
+  },
+  {
+    "id": 4367,
+    "word": "vacant",
+    "phonetic": "/ˈveɪkənt/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "空着没人占，随时欢迎你来坐或来住的空旷状态。",
+      "imagery": "你走进地铁车厢，一眼望去正前方有一个座位空空如也，连个包都没放，这就是最标准的 vacant。"
+    },
+    "usages": [
+      {
+        "chunk": "a vacant seat",
+        "sentence": "Excuse me, is this seat vacant or taken?",
+        "translation": "请问，这个座位是空的还是有人坐了？",
+        "role": "空座位"
+      },
+      {
+        "chunk": "a vacant position",
+        "sentence": "The company is looking for people to fill a vacant position.",
+        "translation": "公司正在找人填补一个空缺职位。",
+        "role": "空缺职位"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vacation",
+        "tip": "长得很像，但 vacation 是假期，vacant 是空的，度假是为了让大脑变空。"
+      },
+      {
+        "word": "vector",
+        "tip": "词根有点像但数学味很重，不要和表示方向的 vector 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "empty",
+        "scenario": "最日常的空，杯子、盒子里面没有东西都可以用它。"
+      },
+      {
+        "word": "available",
+        "scenario": "强调目前空闲、随时可以被调配或使用的状态。"
+      }
+    ],
+    "memory_hook": "联想 evacuate（撤离），人都撤空了，留下的地方自然就是 vacant 空着的。",
+    "pos": "adj."
+  },
+  {
+    "id": 4368,
+    "word": "yard",
+    "phonetic": "/jɑːd/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "房子前后那片可以种花除草、晒太阳的自家小院子。",
+      "imagery": "周末午后，你穿着拖鞋踩在自家后院的草坪上，吹着微风，看着小狗在草地上打滚，这片专属领地就是 yard。"
+    },
+    "usages": [
+      {
+        "chunk": "in the front yard",
+        "sentence": "The kids are playing football in the front yard.",
+        "translation": "孩子们正在前院踢足球。",
+        "role": "前院"
+      },
+      {
+        "chunk": "a backyard",
+        "sentence": "We had a wonderful barbecue party in our backyard last night.",
+        "translation": "昨晚我们在后院举行了一场超棒的烧烤派对。",
+        "role": "后院"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yarn",
+        "tip": "只差一个字母 d 和 n，yarn 是织毛衣的‘纱线’，yard 是院子。"
+      },
+      {
+        "word": "hard",
+        "tip": "首字母 h 和 y 的区别，hard 是困难或坚硬。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "garden",
+        "scenario": "侧重于种满了花草植物的园子，更有观赏美感。"
+      },
+      {
+        "word": "courtyard",
+        "scenario": "指被房屋环绕的庭院或中庭，偏建筑风格。"
+      }
+    ],
+    "memory_hook": "牙医（yard 谐音‘牙得’）在院子里支了个摊位看牙，画面感拉满绝不忘。",
+    "pos": "n."
+  },
+  {
+    "id": 4369,
+    "word": "try",
+    "phonetic": "/traɪ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "不管结果成不成，先撸起袖子干一次再说。",
+      "imagery": "面对一块从未吃过的奇特甜点，或者一道超难的数学题，你挑起眉毛说‘我来试试’，伸出手去付诸行动的那个瞬间。"
+    },
+    "usages": [
+      {
+        "chunk": "try your best",
+        "sentence": "Don't worry about winning, just try your best.",
+        "translation": "别担心赢不赢，尽力去试就好。",
+        "role": "尽力"
+      },
+      {
+        "chunk": "try out",
+        "sentence": "I want to try out this new coffee machine.",
+        "translation": "我想试用一下这台新咖啡机。",
+        "role": "试用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trie",
+        "tip": "计算机里常见的数据结构前缀树，普通英语写作中极少用到，别拼错。"
+      },
+      {
+        "word": "tire",
+        "tip": "tire 是累了或者轮胎，别把 try 写成有 r 的多音节词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "attempt",
+        "scenario": "偏正式，多用于严肃、大型、甚至可能失败的宏大尝试。"
+      },
+      {
+        "word": "test",
+        "scenario": "侧重于通过检测来验证性能或品质，不仅是行动。"
+      }
+    ],
+    "memory_hook": "买彩票时心里默念‘台（try）上一搏’，搏一搏单车变摩托。",
+    "pos": "v. / n."
+  },
+  {
+    "id": 4370,
+    "word": "whoever",
+    "phonetic": "/huːˈevər/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "管他是张三还是李四，反正涵盖了任何一个人。",
+      "imagery": "公司会议室门口挂着个牌子：‘无论谁先进来，请先把灯打开。’这里不管是谁，只要沾边都算数。"
+    },
+    "usages": [
+      {
+        "chunk": "whoever you are",
+        "sentence": "Whoever you are, you need to follow the rules here.",
+        "translation": "不管你是谁，在这里都得遵守规矩。",
+        "role": "无论你是谁"
+      },
+      {
+        "chunk": "whoever comes",
+        "sentence": "We will welcome whoever comes to the event.",
+        "translation": "我们会热烈欢迎任何来参加活动的人。",
+        "role": "无论谁来"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "however",
+        "tip": "把 wh 换成 h 意思就变成‘然而’了，千万别张冠李戴。"
+      },
+      {
+        "word": "whichever",
+        "tip": "whichever 是在有限选项里‘无论哪一个’，whoever 专指人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "anyone who",
+        "scenario": "最口语化、最好理解的替换表达，意思完全对等。"
+      },
+      {
+        "word": "no matter who",
+        "scenario": "强调无论何人，语气更加斩钉截铁、不容商量。"
+      }
+    ],
+    "memory_hook": "who（谁）+ ever（到底），是谁到底不重要，反正‘无论谁’都可以。",
+    "pos": "pron."
+  },
+  {
+    "id": 4371,
+    "word": "west",
+    "phonetic": "/west/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "太阳落山的方向，自带一种夕阳无限好的浪漫。",
+      "imagery": "傍晚下班站在天桥上，看着金色的落日缓缓沉入地平线的另一端，那个方向就是西方。"
+    },
+    "usages": [
+      {
+        "chunk": "the West Coast",
+        "sentence": "I've always dreamed of taking a road trip along the West Coast.",
+        "translation": "我一直梦想着去美国西海岸自驾游。",
+        "role": "西海岸"
+      },
+      {
+        "chunk": "west wind",
+        "sentence": "The cold west wind tells us that winter is coming.",
+        "translation": "刺骨的西风告诉我们冬天快要来了。",
+        "role": "西风"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vest",
+        "tip": "首字母 v 是背心，w 是西方，千万别把穿的背心和方位搞混了。"
+      },
+      {
+        "word": "best",
+        "tip": "只差首字母 b 和 w，best 是最好。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "western",
+        "scenario": "用作形容词时表示西方的、西部的文化或地理特征。"
+      },
+      {
+        "word": "occidental",
+        "scenario": "极度书面化的高级词汇，专指西方世界的。"
+      }
+    ],
+    "memory_hook": "我（w）饿（e）时（s）躺（t）着，正好面向太阳落下的西方。",
+    "pos": "n. / adj."
+  },
+  {
+    "id": 4372,
+    "word": "why",
+    "phonetic": "/waɪ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "打破砂锅问到底的那个‘凭什么’和‘为什么’。",
+      "imagery": "小侄子指着天空十万个为什么：‘天为什么是蓝的？鸟为什么会飞？’那双充满求知欲的眼睛里全是 why。"
+    },
+    "usages": [
+      {
+        "chunk": "that's why",
+        "sentence": "I missed my alarm, and that's why I was late.",
+        "translation": "我闹钟没响，这就是我迟到的原因。",
+        "role": "这就是为什么"
+      },
+      {
+        "chunk": "why not",
+        "sentence": "We should grab some bubble tea. Why not?",
+        "translation": "我们去买杯奶茶吧。为什么不呢？（好啊！）",
+        "role": "为什么不呢"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "while",
+        "tip": "while 后面多几个字母，意思是‘当……的时候’。"
+      },
+      {
+        "word": "wry",
+        "tip": "发音一样但拼写极短，wry 表示苦笑的、歪曲的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "how come",
+        "scenario": "口语中超级常用，语气比 why 更惊奇、更有质问感。"
+      },
+      {
+        "word": "what for",
+        "scenario": "专门用来问‘为了什么目的、凭什么要这样做’。"
+      }
+    ],
+    "memory_hook": "歪（why 谐音）着头想半天，满脑子都是‘为什么会这样’？",
+    "pos": "adv. / n."
+  },
+  {
+    "id": 4373,
+    "word": "whose",
+    "phonetic": "/huːz/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "宣示主权，一针见血地揪出东西的真正主人。",
+      "imagery": "桌上凭空多了一支高级钢笔，你拿起来向全办公室大喊：‘这是谁的笔？快来认领！’那股追问归属感的劲儿。"
+    },
+    "usages": [
+      {
+        "chunk": "whose car",
+        "sentence": "Whose car is parked right in front of our driveway?",
+        "translation": "谁的车停在我们车道正前方？",
+        "role": "谁的车"
+      },
+      {
+        "chunk": "whose responsibility",
+        "sentence": "We need to figure out whose responsibility this mess is.",
+        "translation": "我们得弄清楚这个烂摊子到底是谁的责任。",
+        "role": "谁的责任"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "who's",
+        "tip": "长得几乎一模一样，但 who's 是 who is 或 who has 的缩写，whose 才是纯正的所有格。"
+      },
+      {
+        "word": "who",
+        "tip": "who 是主格谁，whose 是‘谁的’，带 s 才有归属。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "belonging to whom",
+        "scenario": "书面语或极其客气的正式表达，等同于 whose。"
+      },
+      {
+        "word": "of whom",
+        "scenario": "从句中常用的结构，指代前面的人的所属关系。"
+      }
+    ],
+    "memory_hook": "who（谁）后面加个 se，就像盖了个私有印章，专属‘谁的’。",
+    "pos": "pron. / adj."
+  },
+  {
+    "id": 4374,
+    "word": "woman",
+    "phonetic": "/ˈwʊmən/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "成熟独立、撑起半边天的成年女性力量。",
+      "imagery": "职场上雷厉风行、生活里精致优雅的现代女性，举手投足间散发着成熟与自信的魅力。"
+    },
+    "usages": [
+      {
+        "chunk": "a strong woman",
+        "sentence": "She is a strong woman who overcame many challenges.",
+        "translation": "她是一个克服了重重挑战的坚强女性。",
+        "role": "坚强的女性"
+      },
+      {
+        "chunk": "working woman",
+        "sentence": "Balancing career and family is tough for every working woman.",
+        "translation": "平衡事业与家庭对每个职场女性来说都很不容易。",
+        "role": "职场女性"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "women",
+        "tip": "复数形式！把中间的 a 变成 e 读音就变成了 /ˈwɪmɪn/，千万别单复数混用。"
+      },
+      {
+        "word": "man",
+        "tip": "虽然带个 man，但指的是成年女性，可别误会成男人。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "lady",
+        "scenario": "带有优雅、尊贵、淑女色彩的称呼，常用于礼貌社交。"
+      },
+      {
+        "word": "female",
+        "scenario": "偏生物学或客观属性，指女性的、雌性的。"
+      }
+    ],
+    "memory_hook": "前面是 wo（噢），后面是 man（男人），噢！原来这个顶天立地的成年人是 woman（女人）。",
+    "pos": "n."
+  },
+  {
+    "id": 4375,
+    "word": "waiter",
+    "phonetic": "/ˈweɪtər/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "餐厅里随时听候召唤、端茶送饭的男服务生。",
+      "imagery": "你坐在西餐厅靠窗的卡座里，高高举起手喊了一声，不一会儿穿着制服的男服务员就带着菜单小跑过来了。"
+    },
+    "usages": [
+      {
+        "chunk": "call the waiter",
+        "sentence": "Excuse me, could we call the waiter to order now?",
+        "translation": "打扰一下，我们可以叫服务员点餐了吗？",
+        "role": "叫服务员"
+      },
+      {
+        "chunk": "friendly waiter",
+        "sentence": "The waiter gave us some great wine recommendations.",
+        "translation": "这位服务生给我们推荐了非常棒的葡萄酒。",
+        "role": "友好的服务生"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "water",
+        "tip": "终极易混词！water 是水，waiter 是送水端盘子的人，千万别把服务员当水喝了。"
+      },
+      {
+        "word": "waitress",
+        "tip": "waitress 是女服务员，waiter 默认指男服务员。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "server",
+        "scenario": "现代美式英语中最常用、也最政治正确的通用词，男女服务员都能叫。"
+      },
+      {
+        "word": "attendant",
+        "scenario": "偏向于公共场所、停车场或航班上的服务随从人员。"
+      }
+    ],
+    "memory_hook": "wait（等待）+ er（人），在餐馆里专门负责‘等’客人吩咐、端盘子的那个人。",
+    "pos": "n."
+  },
+  {
+    "id": 4376,
+    "word": "wine",
+    "phonetic": "/waɪn/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "葡萄发酵后沉淀出的微醺与社交液体艺术",
+      "imagery": "烛光晚餐中，高脚杯里摇晃着深红色的液体，空气中弥漫着橡木桶与果香交织的微醺氛围。"
+    },
+    "usages": [
+      {
+        "chunk": "a glass of wine",
+        "sentence": "She likes to relax with a glass of wine after work.",
+        "translation": "她喜欢在下班后喝一杯葡萄酒放松一下。",
+        "role": "日常饮用"
+      },
+      {
+        "chunk": "red and white wine",
+        "sentence": "The restaurant offers a great selection of red and white wine.",
+        "translation": "这家餐厅提供丰富的红葡萄酒和白葡萄酒选择。",
+        "role": "餐厅点单"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "wind",
+        "tip": "少了一个e，发音和意思完全变了，wind是风，wine是酒。"
+      },
+      {
+        "word": "wing",
+        "tip": "把n换成g就成了翅膀(wing)，喝酒的wine带n。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wine",
+        "scenario": "特指由葡萄发酵酿造而成的酒。"
+      },
+      {
+        "word": "alcohol",
+        "scenario": "泛指所有含酒精的饮料，范围比wine大得多。"
+      }
+    ],
+    "memory_hook": "喝酒(wine)需要摇晃高脚杯，多了一个e就像酒杯的底座一样稳当。",
+    "pos": "n."
+  },
+  {
+    "id": 4377,
+    "word": "typhoon",
+    "phonetic": "/taɪˈfuːn/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "太平洋上咆哮而来的狂风暴雨天灾",
+      "imagery": "窗外狂风大作，大树被吹得直不起腰，暴雨砸在玻璃上劈啪作响，新闻正紧急播报台风登陆。"
+    },
+    "usages": [
+      {
+        "chunk": "hit by a typhoon",
+        "sentence": "The coastal city was hit by a powerful typhoon last night.",
+        "translation": "这座沿海城市昨晚遭到了一场强台风的袭击。",
+        "role": "灾害报道"
+      },
+      {
+        "chunk": "typhoon warning",
+        "sentence": "Schools are closed because of the red typhoon warning.",
+        "translation": "由于发布了台风红色预警，学校停课了。",
+        "role": "气象预警"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "typical",
+        "tip": "虽然开头都有typh-，但typical是典型的，typhoon是台风，千万别认错。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "typhoon",
+        "scenario": "专门指发生在中国南海和西北太平洋地区的强烈热带气旋。"
+      },
+      {
+        "word": "hurricane",
+        "scenario": "指发生在大西洋或东北太平洋地区的飓风，本质一样，叫法不同。"
+      }
+    ],
+    "memory_hook": "读音像“台风”的谐音，加上ph组合，狂风怒吼时风力(typhoon)冲破一切。",
+    "pos": "n."
+  },
+  {
+    "id": 4378,
+    "word": "Walkman",
+    "phonetic": "/ˈwɔːkmən/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "挂在腰间陪伴一代人磁带记忆的随身听",
+      "imagery": "八十年代的街头，年轻人戴着海绵耳机，腰间别着索尼随身听，伴随着磁带转动的沙沙声踩着节奏前行。"
+    },
+    "usages": [
+      {
+        "chunk": "listen to a Walkman",
+        "sentence": "My father used to listen to a Walkman when he was a student.",
+        "translation": "我父亲当学生时经常用随身听听歌。",
+        "role": "怀旧叙事"
+      },
+      {
+        "chunk": "vintage Walkman",
+        "sentence": "Collectors are willing to pay high prices for a vintage Walkman.",
+        "translation": "收藏家们愿意花高价购买复古的随身听。",
+        "role": "收藏圈"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "workman",
+        "tip": "workman是工人，walkman是走路带风听歌的随身听，中间一个是a一个o。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "walkman",
+        "scenario": "索尼经典的便携式磁带播放器代名词。"
+      },
+      {
+        "word": "MP3 player",
+        "scenario": "数码时代的便携音乐播放器。"
+      }
+    ],
+    "memory_hook": "一边走路(walk)一边当男人(man)听歌，这就是风靡全球的随身听Walkman。",
+    "pos": "n."
+  },
+  {
+    "id": 4379,
+    "word": "yes",
+    "phonetic": "/jes/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "毫无保留的痛快答应与绝对肯定",
+      "imagery": "面试官笑着向你点头宣布录取的那一刻，你激动地握紧拳头在空中用力一挥喊出的那个字。"
+    },
+    "usages": [
+      {
+        "chunk": "say yes",
+        "sentence": "She didn't hesitate to say yes to the proposal.",
+        "translation": "她毫不犹豫地答应了求婚。",
+        "role": "表态确认"
+      },
+      {
+        "chunk": "Oh yes",
+        "sentence": "Oh yes, I remember that movie very well.",
+        "translation": "哦是的，我对那部电影印象很深。",
+        "role": "强力附和"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yet",
+        "tip": "yet表示然而或尚且，末尾是t不是s，别把肯定答复写成否定边缘。"
+      },
+      {
+        "word": "yell",
+        "tip": "yell是叫喊，yes是答应，拼写只差最后一个字母。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "yes",
+        "scenario": "最标准的肯定回答，日常且直接。"
+      },
+      {
+        "word": "sure",
+        "scenario": "带有“没问题、当然”的爽快语气。"
+      },
+      {
+        "word": "definitely",
+        "scenario": "斩钉截铁的“绝对是、当然啦”。"
+      }
+    ],
+    "memory_hook": "生活处处需要肯定，大声喊出yes，把所有怀疑和拒绝通通赶跑。",
+    "pos": "interj. / n."
+  },
+  {
+    "id": 4380,
+    "word": "unfold",
+    "phonetic": "/ʌnˈfəʊld/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "把叠得整整齐齐的秘密或地图一层层展开",
+      "imagery": "侦探在桌面上慢慢铺开那张泛黄的藏宝图，折痕被一点点抚平，隐藏的路线清晰地呈现在眼前。"
+    },
+    "usages": [
+      {
+        "chunk": "unfold a map",
+        "sentence": "He stopped at the corner to unfold the map.",
+        "translation": "他在拐角处停下来展开地图。",
+        "role": "动作场景"
+      },
+      {
+        "chunk": "events unfold",
+        "sentence": "Let's wait and watch how the situation will unfold.",
+        "translation": "我们拭目以待，看看局势会如何发展。",
+        "role": "剧情发展"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "unload",
+        "tip": "unload是卸货，unfold是展开折叠物，一个是load（装载）一个是fold（折叠）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unfold",
+        "scenario": "强调将折叠的东西打开，或事件逐渐展开。"
+      },
+      {
+        "word": "open",
+        "scenario": "最基础的打开，不一定特指折叠物。"
+      },
+      {
+        "word": "reveal",
+        "scenario": "侧重于揭露秘密或真相。"
+      }
+    ],
+    "memory_hook": "un（解开）+ fold（折叠），把折起来的东西像变戏法一样解开铺平。",
+    "pos": "v."
+  },
+  {
+    "id": 4381,
+    "word": "waterproof",
+    "phonetic": "/ˈwɔːtəpruːf/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "水泼不进、严防死守的硬核防水防御层",
+      "imagery": "暴雨中戴着专业潜水表，水珠落在表盘和冲锋衣表面像荷叶上的露珠一样自然滚落，里面滴水不漏。"
+    },
+    "usages": [
+      {
+        "chunk": "waterproof jacket",
+        "sentence": "Make sure you pack a waterproof jacket for the hike.",
+        "translation": "去徒步一定要带上一件防水夹克。",
+        "role": "装备选择"
+      },
+      {
+        "chunk": "waterproof watch",
+        "sentence": "This watch is waterproof up to 50 meters.",
+        "translation": "这款手表防水深度达50米。",
+        "role": "产品性能"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "waterfall",
+        "tip": "waterfall是瀑布，waterproof是防水的，不要把proof（防）和fall（落）搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "waterproof",
+        "scenario": "完全阻挡水分渗透的专业级防水。"
+      },
+      {
+        "word": "water-resistant",
+        "scenario": "只能抗溅水、防生活泼溅，不能长时间泡水。"
+      }
+    ],
+    "memory_hook": "water（水）+ proof（证明/防护），能向水证明自己毫发无伤的，就是防水的。",
+    "pos": "adj."
+  },
+  {
+    "id": 4382,
+    "word": "visual",
+    "phonetic": "/ˈvɪʒuəl/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "用眼睛直接捕捉并震撼大脑的视觉世界",
+      "imagery": "imax巨幕电影里浩瀚的星空银河扑面而来，纯粹的光影冲击让视觉神经瞬间兴奋起来。"
+    },
+    "usages": [
+      {
+        "chunk": "visual effects",
+        "sentence": "The movie is famous for its stunning visual effects.",
+        "translation": "这部电影以其震撼的视觉效果而闻名。",
+        "role": "影视评论"
+      },
+      {
+        "chunk": "visual arts",
+        "sentence": "She is a talented student majoring in visual arts.",
+        "translation": "她是一个主修视觉艺术的有天赋的学生。",
+        "role": "艺术领域"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "vital",
+        "tip": "vital是生死攸关的，visual是视觉的，长得很像但意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "visual",
+        "scenario": "纯粹指眼睛看到的、视觉层面的。"
+      },
+      {
+        "word": "optical",
+        "scenario": "侧重于光学原理或眼科的专业视觉。"
+      }
+    ],
+    "memory_hook": "词根vis就是“看”，能被眼睛捕捉到的画面，统统都是visual视觉的。",
+    "pos": "adj."
+  },
+  {
+    "id": 4383,
+    "word": "Wednesday",
+    "phonetic": "/ˈwenzdeɪ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "跨过一周工作山头、迎来曙光的小周末",
+      "imagery": "周三下午坐在办公室办公桌前，伸个懒腰意识到最难熬的两天已经过去，周末的脚步正在靠近。"
+    },
+    "usages": [
+      {
+        "chunk": "next Wednesday",
+        "sentence": "The meeting has been rescheduled to next Wednesday.",
+        "translation": "会议已改期到下周三举行。",
+        "role": "商务安排"
+      },
+      {
+        "chunk": "Wednesday afternoon",
+        "sentence": "I have a dentist appointment on Wednesday afternoon.",
+        "translation": "我周三下午有个看牙医的预约。",
+        "role": "日程规划"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "Tuesday",
+        "tip": "Tuesday是周二，Wednesday是周三，中间的d千万别漏掉不发音就不写。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "Wednesday",
+        "scenario": "标准的工作日周三。"
+      },
+      {
+        "word": "Hump Day",
+        "scenario": "俚语中的周三，意为“跨过工作周的山峰”，充满趣味。"
+      }
+    ],
+    "memory_hook": "拼写魔鬼Wednesday，中间的d和nes不发音，死记硬背拆解为：wed（结婚）+ nes（呢）+ day（天）。",
+    "pos": "n."
+  },
+  {
+    "id": 4384,
+    "word": "write",
+    "phonetic": "/raɪt/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "让思想在纸上或屏幕上流淌成文字的动作",
+      "imagery": "夜深人静时，台灯下一支钢笔在稿纸上沙沙作响，将脑海中的灵感和故事一行行记录下来。"
+    },
+    "usages": [
+      {
+        "chunk": "write a letter",
+        "sentence": "In the old days, people used to write a letter to communicate.",
+        "translation": "在过去，人们习惯写信来交流。",
+        "role": "书信往来"
+      },
+      {
+        "chunk": "write down",
+        "sentence": "Make sure you write down the phone number before you forget.",
+        "translation": "趁你还没忘，赶紧把电话号码记下来。",
+        "role": "速记要点"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "right",
+        "tip": "同音词，right是对的或右边，write是动词写，开头必须带w（象征握笔的手wield）。"
+      },
+      {
+        "word": "white",
+        "tip": "white是白色，write是写，只把h换成r。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "write",
+        "scenario": "最基础的书写、写作动作。"
+      },
+      {
+        "word": "jot down",
+        "scenario": "匆忙、快速地记下要点。"
+      },
+      {
+        "word": "author",
+        "scenario": "作为动词时指撰写、著书立说。"
+      }
+    ],
+    "memory_hook": "写字(write)前面藏着无形的w（wing/work），动起手来才能把字写好。",
+    "pos": "v."
+  },
+  {
+    "id": 4385,
+    "word": "yourselves",
+    "phonetic": "/jɔːˈselvz/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "复数的“你们自己”在照镜子时的映射",
+      "imagery": "老师站在讲台前对台下一群学生说：“这场演出全靠你们自己去完成了，加油！”"
+    },
+    "usages": [
+      {
+        "chunk": "help yourselves",
+        "sentence": "Please help yourselves to some food at the party.",
+        "translation": "请大家在派对上随意享用美食吧。",
+        "role": "聚会招呼"
+      },
+      {
+        "chunk": "protect yourselves",
+        "sentence": "Always remember to protect yourselves during outdoor activities.",
+        "translation": "户外活动时时刻记得保护好你们自己。",
+        "role": "安全提醒"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yourself",
+        "tip": "yourself是单数“你自己”，yourselves是复数“你们自己”，f变ves是复数规律。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "yourselves",
+        "scenario": "指代你们多个人自身（反身代词复数）。"
+      }
+    ],
+    "memory_hook": "your（你们的）+ selves（self的复数身躯），把多个人各自的身体连在一起就是你们自己。",
+    "pos": "pron."
+  },
+  {
+    "id": 4386,
+    "word": "typewriter",
+    "phonetic": "/ˈtaɪpˌraɪtər/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "敲键盘出文字的老式打字机，带着机械工业时代的复古浪漫。",
+      "imagery": "想象上个世纪的办公室里，侦探或记者坐在木桌前，手指疯狂猛砸按键，金属字锤啪啪地撞击着色带，纸上一行行字跳出来，伴随着每行结束时清脆的“叮”声。"
+    },
+    "usages": [
+      {
+        "chunk": "an old typewriter",
+        "sentence": "He collects and restores old typewriters from the 1950s.",
+        "translation": "他收集并修复20世纪50年代的老式打字机。",
+        "role": "物品搭配"
+      },
+      {
+        "chunk": "typewriter ribbon",
+        "sentence": "It is hard to find a replacement typewriter ribbon these days.",
+        "translation": "如今很难找到替代的打字机色带了。",
+        "role": "配件搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "typesetter",
+        "tip": "setter 是排字工/排版机，writer 才是打字机，不要把人机搞混。"
+      },
+      {
+        "word": "typewriter",
+        "tip": "注意中间没有连字符，是 type 和 writer 直接拼在一起。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "keyboard",
+        "scenario": "现代电子设备输入的键盘，更加高频常见。"
+      },
+      {
+        "word": "word processor",
+        "scenario": "文字处理机或早期电子打字机，比机械打字机更偏向数码时代。"
+      }
+    ],
+    "memory_hook": "type（打字）加 writer（写字的人），合起来就是能自己帮你‘打字写信’的机械装置——打字机。",
+    "pos": "n."
+  },
+  {
+    "id": 4387,
+    "word": "widow",
+    "phonetic": "/ˈwɪdoʊ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "失去了伴侣而独自生存的寡妇，自带一种岁月沉淀的孤寂感。",
+      "imagery": "一个穿着素色衣服的老人独自坐在摇椅上，夕阳透过窗户拉长了孤单的影子，手边放着一张泛黄的旧结婚照，空气里满是无声的怀念。"
+    },
+    "usages": [
+      {
+        "chunk": "a wealthy widow",
+        "sentence": "The story revolves around a wealthy widow living in a large mansion.",
+        "translation": "这个故事围绕着一个住在豪宅里的富有寡妇展开。",
+        "role": "人物形容"
+      },
+      {
+        "chunk": "black widow",
+        "sentence": "The black widow spider is known for its dangerous venom.",
+        "translation": "黑寡妇蜘蛛以其危险的毒液而闻名。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "window",
+        "tip": "window 有个 n 代表窗户，widow 少了 n 变成寡妇，千万别把窗户写成寡妇。"
+      },
+      {
+        "word": "widower",
+        "tip": "加了 er 指的是失去妻子的‘鳏夫’，注意区分性别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "widow",
+        "scenario": "特指丧偶的女性，没有任何多余感情色彩的中性词。"
+      },
+      {
+        "word": "surviving spouse",
+        "scenario": "法律或正式文书中的‘在世配偶’，不论男女。"
+      }
+    ],
+    "memory_hook": "联想‘window（窗户）’少了个 n，就像原本完整的家‘破了一个大洞’，只剩孤身一人——寡妇。",
+    "pos": "n."
+  },
+  {
+    "id": 4388,
+    "word": "yellow",
+    "phonetic": "/ˈjeloʊ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "像灿烂阳光和熟透柠檬的黄色，既温暖亮眼又透着一丝警示。",
+      "imagery": "盛夏午后大片大片盛开的向日葵，或者马路边醒目的黄色交通警示牌，空气里仿佛弥漫着新鲜柠檬汽水的酸甜味。"
+    },
+    "usages": [
+      {
+        "chunk": "yellow light",
+        "sentence": "Slow down when you see the yellow light at the intersection.",
+        "translation": "看到路口的黄灯时要减速。",
+        "role": "交通场景"
+      },
+      {
+        "chunk": "turn yellow",
+        "sentence": "The leaves on the trees begin to turn yellow in autumn.",
+        "translation": "秋天树上的叶子开始变黄。",
+        "role": "自然变化"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "pillow",
+        "tip": "pillow 是枕头，首字母是 p，不要和 y 开头的 yellow 弄混。"
+      },
+      {
+        "word": "yell",
+        "tip": "yell 是大喊，yellow 后面多了 low，代表黄颜色。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "golden",
+        "scenario": "金黄色的，比普通的 yellow 听起来更有质感、更高级。"
+      },
+      {
+        "word": "amber",
+        "scenario": "琥珀黄/深黄色，常用于形容光线或液体颜色。"
+      }
+    ],
+    "memory_hook": "ye（夜）+llow（流）：夜里流淌的金色月光，其实就是耀眼的黄色。",
+    "pos": "adj. / n."
+  },
+  {
+    "id": 4389,
+    "word": "tractor",
+    "phonetic": "/ˈtræktər/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "带着粗犷轰鸣声在泥地里狂飙的大马力拖拉机，农业生产的钢铁硬汉。",
+      "imagery": "广袤无垠的农田上，一辆底盘极高、装着巨型轮胎的绿色大拖拉机轰隆隆地开过，后面翻起整齐肥沃的黑泥土，空气里满是泥土和柴油混合的味道。"
+    },
+    "usages": [
+      {
+        "chunk": "drive a tractor",
+        "sentence": "He learned how to drive a tractor when he was a teenager.",
+        "translation": "他十几岁时就学会了开拖拉机。",
+        "role": "动作搭配"
+      },
+      {
+        "chunk": "farm tractor",
+        "sentence": "Modern farm tractors are equipped with GPS navigation systems.",
+        "translation": "现代农用拖拉机都配备了GPS导航系统。",
+        "role": "设备搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "actor",
+        "tip": "actor 是演员，前面加上 trac 变成拉东西的 tractor（拖拉机）。"
+      },
+      {
+        "word": "factory",
+        "tip": "factory 是工厂，后缀虽然都是 or/y，但意思风马牛不相及。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "tractor",
+        "scenario": "最标准的农用或牵引拖拉机。"
+      },
+      {
+        "word": "haulage truck",
+        "scenario": "大型重载货车，虽然也是大车但主要用于公路长途运输。"
+      }
+    ],
+    "memory_hook": "tract（拉、拖）+ or（者）= 在前面拼命拉货的钢铁机器——拖拉机。",
+    "pos": "n."
+  },
+  {
+    "id": 4390,
+    "word": "trademark",
+    "phonetic": "/ˈtreɪdmɑːrk/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "企业独一无二的注册商标，既是身份防伪密码也是品质金字招牌。",
+      "imagery": "一件高档衣服内侧缝着的精致刺绣Logo，或者某个大品牌饮料瓶身上那个谁也模仿不来的经典图形，代表着‘这绝对是我家的正品’。"
+    },
+    "usages": [
+      {
+        "chunk": "registered trademark",
+        "sentence": "The company protects its logo as a registered trademark.",
+        "translation": "该公司将自己的标志作为注册商标进行保护。",
+        "role": "法律搭配"
+      },
+      {
+        "chunk": "trademark style",
+        "sentence": "The filmmaker's trademark style includes long tracking shots.",
+        "translation": "这位电影制作人的标志性风格包括长镜头追踪。",
+        "role": "引申用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "trade-in",
+        "tip": "trade-in 是以旧换新，不要把 trademark（商标）和置换搞混。"
+      },
+      {
+        "word": "landmark",
+        "tip": "landmark 是地标建筑，不要把大地标和商业商标记混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "brand name",
+        "scenario": "品牌名称，侧重商业知名度。"
+      },
+      {
+        "word": "logo",
+        "scenario": "徽标或图标，更偏向视觉设计本身。"
+      }
+    ],
+    "memory_hook": "trade（商业交易）+ mark（标记）= 做生意用来做记号的‘注册商标’。",
+    "pos": "n. / v."
+  },
+  {
+    "id": 4391,
+    "word": "television",
+    "phonetic": "/ˈtelɪvɪʒn/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "客厅里播放着万千世界画面的电视机，全家人围坐的精神磁石。",
+      "imagery": "晚饭后一家人其乐融融地坐在沙发上，客厅角落的黑匣子亮着五光十色的光，里面正播放着精彩的球赛或电视剧，发出滋滋的电流声和欢声笑语。"
+    },
+    "usages": [
+      {
+        "chunk": "watch television",
+        "sentence": "Children should not spend too much time watching television.",
+        "translation": "小孩子不应该花太多时间看电视。",
+        "role": "日常习惯"
+      },
+      {
+        "chunk": "on television",
+        "sentence": "I saw that breaking news live on television last night.",
+        "translation": "昨晚我在电视上直播看到了那个突发新闻。",
+        "role": "媒体介词"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "telecommunication",
+        "tip": "tele 是远程前缀，不要把短的 television 拼成冗长的电信词汇。"
+      },
+      {
+        "word": "telescope",
+        "tip": "telescope 是望远镜（看远的），television 是电视（传画面的），前缀同源但字根不同。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "TV",
+        "scenario": "television 的口语缩写，日常生活中90%的情况都直接用 TV。"
+      },
+      {
+        "word": "the tube",
+        "scenario": "美式俚语中的‘荧屏/电视机’，非常地道复古。"
+      }
+    ],
+    "memory_hook": "tele（远距离）+ vision（视线、看见）= 把远处的画面传到你家眼前的神器——电视。",
+    "pos": "n."
+  },
+  {
+    "id": 4392,
+    "word": "with",
+    "phonetic": "/wɪð/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "形影不离的伴随与粘合，‘带着、和……在一起’的超高频万能小帮手。",
+      "imagery": "左手牵着热气腾腾的咖啡，右手拿着三明治走在路上，或者咖啡里加着伴侣，这种‘打包绑定、不离左右’的亲密感就是 with。"
+    },
+    "usages": [
+      {
+        "chunk": "with confidence",
+        "sentence": "She answered all the interview questions with confidence.",
+        "translation": "她充满信心地回答了所有的面试问题。",
+        "role": "状态伴随"
+      },
+      {
+        "chunk": "coffee with milk",
+        "sentence": "I prefer to drink my coffee with milk and no sugar.",
+        "translation": "我喜欢喝加牛奶不加糖的咖啡。",
+        "role": "物质伴随"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "without",
+        "tip": "with 是带着，前面加了 out（出去）就变成了‘没有’，反义词要分清。"
+      },
+      {
+        "word": "within",
+        "tip": "within 是在……之内，不要把尾巴的 th 和 in 搞混。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "accompanied by",
+        "scenario": "书面或正式用语中的‘在……陪同/伴随下’。"
+      },
+      {
+        "word": "possessing",
+        "scenario": "强调‘具有、带有’某种特征属性。"
+      }
+    ],
+    "memory_hook": "谐音‘威斯’：威斯（with）是个跟屁虫，走到哪儿都要‘带着、和谁在一起’。",
+    "pos": "prep."
+  },
+  {
+    "id": 4393,
+    "word": "warm",
+    "phonetic": "/wɔːrm/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "不冷不热刚刚好的温暖，像冬日暖阳或烘手热茶带来的治愈感。",
+      "imagery": "寒风呼啸的冬夜，双手捧着一杯刚泡好的热红茶，温热的蒸汽熏着手心和脸颊，整个人从里到外都松弛了下来，舒服得想叹气。"
+    },
+    "usages": [
+      {
+        "chunk": "warm water",
+        "sentence": "Please wash your face with warm water before going to bed.",
+        "translation": "睡觉前请用温水洗脸。",
+        "role": "温度修饰"
+      },
+      {
+        "chunk": "warm welcome",
+        "sentence": "The international guests received a very warm welcome.",
+        "translation": "国际来宾受到了热烈的欢迎。",
+        "role": "情感引申"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "worm",
+        "tip": "worm 是讨厌的虫子，千万别把 warm（温暖）中间的 a 写成 o，否则温暖变虫子。"
+      },
+      {
+        "word": "alarm",
+        "tip": "alarm 带有 arm 词根，warm 则是独立表示温度的形容词。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "cozy",
+        "scenario": "舒适惬意的温暖，常用来形容房间或氛围。"
+      },
+      {
+        "word": "mild",
+        "scenario": "温和的（天气、性格等），没有极端波动。"
+      }
+    ],
+    "memory_hook": "w（我）+ arm（手臂）：被爱人的手臂紧紧抱住，感觉浑身好‘温暖’。",
+    "pos": "adj. / v."
+  },
+  {
+    "id": 4394,
+    "word": "voltage",
+    "phonetic": "/ˈvoʊltɪdʒ/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "肉眼看不见却暗流汹涌的电势差与电压，随时能让人触电的能量压强。",
+      "imagery": "高压变压器上刺眼的闪电骷髅头标志，电线杆上写着‘高压危险’，空气中仿佛有微弱的静电啪啪作响，提醒你千万别乱碰。"
+    },
+    "usages": [
+      {
+        "chunk": "high voltage",
+        "sentence": "Warning: Keep away from the high voltage power lines.",
+        "translation": "警告：请远离高压电线。",
+        "role": "电力场景"
+      },
+      {
+        "chunk": "voltage drop",
+        "sentence": "Long cables can cause a significant voltage drop.",
+        "translation": "长电缆会导致明显的电压降。",
+        "role": "技术专业"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "voyage",
+        "tip": "voyage 是航海旅行，把 y 改成 l 就成了电学词汇 voltage（电压）。"
+      },
+      {
+        "word": "bandage",
+        "tip": "age 是常见后缀，别把医疗用的绷带和电学电压混淆。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "electric potential",
+        "scenario": "物理学上的专业术语‘电势’。"
+      },
+      {
+        "word": "tension",
+        "scenario": "法语外来语中常用来表示‘电压’的隐含义（如高压输电）。"
+      }
+    ],
+    "memory_hook": "volt（伏特，电压单位）+ age（名词后缀）= 专门测量电的压强指标——电压。",
+    "pos": "n."
+  },
+  {
+    "id": 4395,
+    "word": "upon",
+    "phonetic": "/əˈpɑːn/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "更高级也更正式的‘在……之上’，带着一种稳稳落下的笃定感。",
+      "imagery": "童话书翻开的第一页写着‘Once upon a time...’，一只小鸟轻轻落满枝头，或者重物稳稳压在桌面上的那种接触感。"
+    },
+    "usages": [
+      {
+        "chunk": "once upon a time",
+        "sentence": "Once upon a time, there lived a wise old king in a faraway land.",
+        "translation": "从前，在一个遥远的国度里住着一位聪明的老国王。",
+        "role": "故事开场"
+      },
+      {
+        "chunk": "rely upon",
+        "sentence": "You can always rely upon him in times of crisis.",
+        "translation": "在危机时刻你总是可以信赖他。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "open",
+        "tip": "open 是打开，upon 是介词在……上，拼写字母完全不同但极易眼花写错。"
+      },
+      {
+        "word": "apon",
+        "tip": "压根没有 apon 这个词，首字母必须是 u 开头。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "on",
+        "scenario": "日常最常用的‘在……上’，upon 语气更正式、更有文学色彩。"
+      },
+      {
+        "word": "onto",
+        "scenario": "强调‘运动到……上面去’的动态过程。"
+      }
+    ],
+    "memory_hook": "up（向上）+ on（在上面）= 稳稳地落到高处并贴在上面——在……之上。",
+    "pos": "prep."
+  },
+  {
+    "id": 4396,
+    "word": "us",
+    "phonetic": "/ʌs/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "我们（宾格），把自己和对方圈在同一个小圈子里",
+      "imagery": "就像你和好朋友并肩站在雨中，指着自己和对方对别人说“雨淋到我们了”，这种抱团感、命运共同体的代入感极强。"
+    },
+    "usages": [
+      {
+        "chunk": "join us",
+        "sentence": "Feel free to join us for dinner tonight.",
+        "translation": "今晚随时来加入我们的晚餐吧。",
+        "role": "邀请加入"
+      },
+      {
+        "chunk": "help us",
+        "sentence": "Can you help us with this problem?",
+        "translation": "你能帮我们解决一下这个问题吗？",
+        "role": "寻求协助"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "use",
+        "tip": "多了一个字母e，发音也从短促的/ʌs/变成了长音/juːz/，意思是使用。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "we",
+        "scenario": "作主语时用we，而us专门用在动词或介词后面作宾语。"
+      },
+      {
+        "word": "ourselves",
+        "scenario": "强调“我们自己”时用ourselves，比单纯的us更有反身强化的意味。"
+      }
+    ],
+    "memory_hook": "字母u代表你，s代表我（self），你和我合在一起就是“我们（us）”。",
+    "pos": "pron."
+  },
+  {
+    "id": 4397,
+    "word": "warn",
+    "phonetic": "/wɔːrn/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "提前敲警钟，别踩坑",
+      "imagery": "就像看到朋友快要踩到香蕉皮，你在背后大喊一声“小心！”，这种为了保护对方而发出的提前警告。"
+    },
+    "usages": [
+      {
+        "chunk": "warn sb about",
+        "sentence": "I need to warn you about the heavy traffic.",
+        "translation": "我得提醒你注意拥堵的交通。",
+        "role": "提前警示"
+      },
+      {
+        "chunk": "warn sb not to",
+        "sentence": "My mom warned me not to touch the hot stove.",
+        "translation": "我妈警告我不要碰烫的炉子。",
+        "role": "告诫禁止"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "warm",
+        "tip": "把n换成m就成了warm（温暖），千万别把“警告”写成了“温暖”哦。"
+      },
+      {
+        "word": "worn",
+        "tip": "元音字母变了，worn是wear的过去分词，意思是破旧的。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "caution",
+        "scenario": "多用于正式告示或提醒注意安全，语气偏客观。"
+      },
+      {
+        "word": "alert",
+        "scenario": "带有紧迫感，通常指突发危险或敌情时的拉响警报。"
+      }
+    ],
+    "memory_hook": "华丽（wa）的rn（rn像电脑里的红牛标志）在拉响警报，提醒你注意安全。",
+    "pos": "v."
+  },
+  {
+    "id": 4398,
+    "word": "wallet",
+    "phonetic": "/ˈwɑːlɪt/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "贴身揣着的小钱包，装满钞票和卡片",
+      "imagery": "男生从屁股兜里、女生从大包里掏出折叠皮夹，付钱时那一捏一掏的日常动作感。"
+    },
+    "usages": [
+      {
+        "chunk": "lose your wallet",
+        "sentence": "I am so clumsy that I lost my wallet yesterday.",
+        "translation": "我太笨手笨脚了，昨天把钱包弄丢了。",
+        "role": "日常遭遇"
+      },
+      {
+        "chunk": "dig into your wallet",
+        "sentence": "You have to dig into your wallet for this luxury item.",
+        "translation": "买这件奢侈品你可得狠狠掏钱包了。",
+        "role": "花费开销"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "bullet",
+        "tip": "首字母b和w的区别，bullet是子弹，可别把钱包当子弹发射出去了。"
+      },
+      {
+        "word": "pallet",
+        "tip": "首字母p是货盘，w是钱包，别认错对象。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "purse",
+        "scenario": "通常指女士手提包，或者里面有拉链的小钱包。"
+      },
+      {
+        "word": "billfold",
+        "scenario": "美式英语中专指那种只能放纸币和卡片的男士折叠钱包。"
+      }
+    ],
+    "memory_hook": "wall（墙）加let（让），钱包太薄了，连墙都让它过去，赶紧赚钱吧！",
+    "pos": "n."
+  },
+  {
+    "id": 4399,
+    "word": "wolf",
+    "phonetic": "/wʊlf/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "凶猛孤傲的野狼，透着一股危险与野性",
+      "imagery": "月圆之夜，孤狼站在雪地山头仰天长啸，绿油油的眼睛在黑暗中闪烁，自带冷酷滤镜。"
+    },
+    "usages": [
+      {
+        "chunk": "lone wolf",
+        "sentence": "He prefers to work alone as a lone wolf.",
+        "translation": "他喜欢单打独斗，像个独行侠。",
+        "role": "性格形容"
+      },
+      {
+        "chunk": "cry wolf",
+        "sentence": "If you cry wolf too often, nobody will believe you.",
+        "translation": "如果你谎报军情太多次，就没人会信你了。",
+        "role": "成语惯用"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "golf",
+        "tip": "把w换成g就是高尔夫球，注意词尾都是lf，但画面差十万八千里。"
+      },
+      {
+        "word": "wool",
+        "tip": "羊毛，拼写有重叠但没有f，注意区分狼和羊毛。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "canine",
+        "scenario": "生物学或学术上指犬科动物，比较书面化。"
+      },
+      {
+        "word": "predator",
+        "scenario": "泛指捕食性猛兽，范围比wolf更广。"
+      }
+    ],
+    "memory_hook": "wo（我）+ lf（老夫），老夫在森林里碰到了大灰狼，赶紧逃命！",
+    "pos": "n."
+  },
+  {
+    "id": 4400,
+    "word": "zoo",
+    "phonetic": "/zuː/",
+    "unit": 88,
+    "core_vibe": {
+      "summary": "喧闹的动物园，充满欢笑与奇异气味",
+      "imagery": "周末带小孩去动物园，大象甩着鼻子、猴子在假山上荡秋千，空气中混杂着爆米花和动物粪便的味道。"
+    },
+    "usages": [
+      {
+        "chunk": "visit the zoo",
+        "sentence": "We plan to visit the zoo this coming Sunday.",
+        "translation": "我们计划这个周日去动物园玩。",
+        "role": "出行计划"
+      },
+      {
+        "chunk": "like a zoo",
+        "sentence": "The office gets like a zoo on Friday afternoons.",
+        "translation": "周五下午的办公室乱得像个动物园。",
+        "role": "生动比喻"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "too",
+        "tip": "多了个t，意思是也或者太，不要把zoo拼成tooo。"
+      },
+      {
+        "word": "zoom",
+        "tip": "多了个m，意思是镜头拉近或飞速掠过。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "safari park",
+        "scenario": "指可以开车进去看野生动物的开放式自然动物园。"
+      },
+      {
+        "word": "menagerie",
+        "scenario": "古老的词汇，指以前供人观赏的私家动物展览。"
+      }
+    ],
+    "memory_hook": "两个o就像动物园里两只圆溜溜的大眼睛，正隔着铁丝网好奇地看着你。",
+    "pos": "n."
+  }
+]

@@ -1968,5 +1968,235 @@
     ],
     "memory_hook": "外表看似稳（vuln）的，其实里面极其脆弱，一戳就破防。",
     "pos": "adj."
+  },
+  {
+    "id": 4346,
+    "word": "young",
+    "phonetic": "/jʌŋ/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "充满生命力的年轻状态，浑身有使不完的劲儿",
+      "imagery": "想象一个刚跑完步的年轻人，额头上挂着汗珠，眼睛里闪烁着对世界的好奇与不服输的光芒，浑身透着生机。"
+    },
+    "usages": [
+      {
+        "chunk": "young and restless",
+        "sentence": "When I was young and restless, I wanted to travel the world.",
+        "translation": "当我年轻且不安分时，我想要周游世界。",
+        "role": "形容状态"
+      },
+      {
+        "chunk": "young at heart",
+        "sentence": "She is eighty years old, but she is always young at heart.",
+        "translation": "她已经八十岁了，但内心永远年轻。",
+        "role": "固定搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "yawn",
+        "tip": "少了个g，多了一个a。yawn是打哈欠，young是年轻，年轻人可不会总打哈欠。"
+      },
+      {
+        "word": "yuan",
+        "tip": "拼写很像，但少了个g。yuan是元（人民币单位），young是年轻。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "youthful",
+        "scenario": "强调具有年轻人的外貌、活力或风格，即使年龄不小也能用。"
+      },
+      {
+        "word": "juvenile",
+        "scenario": "多指未成年人，有时带有贬义或法律色彩，指幼稚或少年犯罪。"
+      }
+    ],
+    "memory_hook": "用字面联想：y是“丫”，oung像“昂”——小丫头昂首挺胸，正值年轻充满朝气！",
+    "pos": "adj."
+  },
+  {
+    "id": 4347,
+    "word": "utter",
+    "phonetic": "/ˈʌtə(r)/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "彻底、十足的；或者憋不住把话吐露出来",
+      "imagery": "就像一个人把卡在喉咙里的话狠狠地喷出来，或者形容一件事坏得“彻彻底底”，没有一丝挽回余地。"
+    },
+    "usages": [
+      {
+        "chunk": "utter nonsense",
+        "sentence": "Everything he said was utter nonsense.",
+        "translation": "他说的全是纯粹的胡说八道。",
+        "role": "加强语气"
+      },
+      {
+        "chunk": "utter a word",
+        "sentence": "He sat there without uttering a single word.",
+        "translation": "他坐在那儿，一句话也没说。",
+        "role": "动词搭配"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "butter",
+        "tip": "把utter前面的u换成b就是黄油（butter），吃黄油吃得太彻底就是utter。"
+      },
+      {
+        "word": "outer",
+        "tip": "outer是外部的，utter是彻底的，注意元音字母的区别。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "complete",
+        "scenario": "最常见的完全、彻底，语气中性自然。"
+      },
+      {
+        "word": "total",
+        "scenario": "强调总计或程度上的绝对全面。"
+      }
+    ],
+    "memory_hook": "把butter（黄油）的b去掉，剩下utter，代表把黄油吃得“彻彻底底（utter）”。",
+    "pos": "v. / adj."
+  },
+  {
+    "id": 4348,
+    "word": "town",
+    "phonetic": "/taʊn/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "比城市小、比村庄热闹的小镇或集市",
+      "imagery": "想象一条主街串起几家咖啡馆、杂货铺和邮局，大家抬头不见低头见，充满了烟火气的人情味聚集地。"
+    },
+    "usages": [
+      {
+        "chunk": "downtown",
+        "sentence": "Let's go downtown and grab some coffee.",
+        "translation": "我们去市中心喝杯咖啡吧。",
+        "role": "地点方向"
+      },
+      {
+        "chunk": "all over town",
+        "sentence": "The news spread all over town in a day.",
+        "translation": "这个消息一天之内传遍了整个小镇。",
+        "role": "范围表达"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "down",
+        "tip": "down是向下，town在前面加个t（代表tree），小镇里有很多树。"
+      },
+      {
+        "word": "clown",
+        "tip": "clown是小丑，town是小镇，小镇里来了个小丑。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "city",
+        "scenario": "规模更大、高楼林立的现代化大都市。"
+      },
+      {
+        "word": "village",
+        "scenario": "比镇更小、更乡村田园风的村庄。"
+      }
+    ],
+    "memory_hook": "谐音“套儿”——小镇虽然不大，却像个温暖的“套儿”，把所有居民的心套在一起。",
+    "pos": "n."
+  },
+  {
+    "id": 4349,
+    "word": "western",
+    "phonetic": "/ˈwestən/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "来自西方世界的，或者指吹着凉爽西风的",
+      "imagery": "手握一杯红酒，面向日落的西方，带着一种欧美现代工业或牛仔旷野的粗犷与时髦感。"
+    },
+    "usages": [
+      {
+        "chunk": "Western culture",
+        "sentence": "It is important to understand Western culture before traveling.",
+        "translation": "旅行前了解西方文化是很重要的。",
+        "role": "文化领域"
+      },
+      {
+        "chunk": "Western countries",
+        "sentence": "Many Western countries have high living standards.",
+        "translation": "许多西方国家的生活水平很高。",
+        "role": "国家范畴"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "easterm",
+        "tip": "无此常规词，应为eastern（东方的），对比west（西）和east（东）的区别即可。"
+      },
+      {
+        "word": "wrestle",
+        "tip": "wrestle是摔跤，字母交错很像，千万别把西部片看成摔跤片。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "occidental",
+        "scenario": "较正式或文学化的说法，专门指西方（对应东方oriental）。"
+      },
+      {
+        "word": "european",
+        "scenario": "更具体指代欧洲风格的。"
+      }
+    ],
+    "memory_hook": "west（西方）后面加上表形容词后缀ern，合起来就是西方的。",
+    "pos": "adj."
+  },
+  {
+    "id": 4350,
+    "word": "wheel",
+    "phonetic": "/wiːl/",
+    "unit": 87,
+    "core_vibe": {
+      "summary": "圆圆的车轮，转动带来滚滚向前的动力",
+      "imagery": "一辆老式自行车的车轮在石板路上咕噜噜地转动，尘土飞扬，带着车子去向远方。"
+    },
+    "usages": [
+      {
+        "chunk": "behind the wheel",
+        "sentence": "I feel most relaxed when I am behind the wheel.",
+        "translation": "当我握着方向盘时，我感觉最放松。",
+        "role": "驾驶状态"
+      },
+      {
+        "chunk": "wheel of fortune",
+        "sentence": "Life is like a wheel of fortune; ups and downs are normal.",
+        "translation": "人生就像命运之轮，起起落落是常态。",
+        "role": "比喻用法"
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "whale",
+        "tip": "whale是鲸鱼，wheel是车轮。鲸鱼可装不上车轮子。"
+      },
+      {
+        "word": "heel",
+        "tip": "heel是脚后跟，wheel比heel多了一个w（代表wheelbarrow独轮车）。"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "circle",
+        "scenario": "纯粹的几何圆形，不带滚动机械感。"
+      },
+      {
+        "word": "steering wheel",
+        "scenario": "专指汽车的方向盘。"
+      }
+    ],
+    "memory_hook": "wh（发乌/微音）+ eel（鳗鱼）——像一条长鳗鱼首尾相接，卷成了一个转动的车轮。",
+    "pos": "n. / v."
   }
 ]
